@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Βαλκανικοί Πόλεμοι 1912–1913 · Balkan Wars map</title>
+<link rel="stylesheet" href="ui/css/app.css">
+<link rel="stylesheet" href="ui/css/perf.css">
+<link rel="stylesheet" href="ui/css/play.css">
+<link rel="stylesheet" href="ui/css/timeline.css">
+<link rel="stylesheet" href="ui/css/tours.css">
+<link rel="stylesheet" href="ui/css/battles.css">
+</head>
+<body data-mode="digital">
+<div id="app">
+  <aside id="side" data-sheet="half" aria-label="Sidebar">
+    <div class="sheet-handle" id="sheetHandle" title="Drag or tap to resize"><span></span></div>
+    <header class="brand">
+      <div class="brand-t">
+        <h1>Βαλκανικοί Πόλεμοι <span>1912–1913</span></h1>
+        <div class="sub">Ιστορικοί Χάρται Λουκοπούλου · Balkan Wars wall map, digitised</div>
+      </div>
+      <button class="icon-btn" id="sideHide" title="Hide the sidebar" aria-label="Hide the sidebar">
+        <svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6"/></svg>
+      </button>
+    </header>
+    <nav class="tabs" id="tabs" role="tablist">
+      <button data-tab="info" role="tab" title="The story of whatever you click on the map"><svg viewBox="0 0 20 20"><path d="M4 3.5h9.5L16 6v10.5H4z"/><path d="M7 8h6M7 11h6M7 14h4"/></svg><span>History</span></button>
+      <button data-tab="places" role="tab"><svg viewBox="0 0 20 20"><path d="M10 17.5s-5.5-5.2-5.5-9.2a5.5 5.5 0 0 1 11 0c0 4-5.5 9.2-5.5 9.2z"/><circle cx="10" cy="8.3" r="2"/></svg><span>Places</span></button>
+      <button data-tab="events" role="tab"><svg viewBox="0 0 20 20"><path d="M4 4.5h12M4 8.5h12M4 12.5h8M4 16.5h6"/></svg><span>Events</span></button>
+      <button data-tab="tours" role="tab" title="Guided story tours of the wars"><svg viewBox="0 0 20 20"><path d="M4 3.5h5.5a2 2 0 0 1 2 2V17a2 2 0 0 0-2-2H4zM16 3.5h-4.5"/><path d="M11.5 5.5a2 2 0 0 1 2-2H16V15h-2.5a2 2 0 0 0-2 2"/></svg><span>Stories</span></button>
+    </nav>
+
+    <!-- PLACES -->
+    <section class="pane" id="pane-places" role="tabpanel">
+      <div class="pane-head">
+        <div class="search"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+          <input id="search" type="search" placeholder="Search places, dates, rivers…  ( / )" autocomplete="off"></div>
+        <div class="chips small" id="placeChips"></div>
+      </div>
+      <div class="list" id="placeList"></div>
+    </section>
+
+    <!-- EVENTS: every dated fact, one war at a time, phase by phase (stages.js renderTimeline) -->
+    <section class="pane" id="pane-events" role="tabpanel">
+      <div id="tlBody"></div>
+    </section>
+
+    <!-- STORIES (guided tours) -->
+    <section class="pane" id="pane-tours" role="tabpanel">
+      <div id="toursBody"></div>
+    </section>
+
+    <!-- INFO -->
+    <section class="pane" id="pane-info" role="tabpanel">
+      <div class="info-bar">
+        <button class="link-btn" id="infoBack" hidden>← Back</button>
+        <span class="grow"></span>
+        <div class="seg seg-lang" id="langSeg"><button data-lang="en">EN</button><button data-lang="el">ΕΛ</button></div>
+      </div>
+      <div id="infoBody"></div>
+    </section>
+  </aside>
+
+  <main id="view">
+    <div id="world"><svg id="ov" xmlns="http://www.w3.org/2000/svg"></svg></div>
+    <div class="warbar" id="warbar" aria-label="Choose a war"></div>
+    <aside class="tools" id="tools" aria-label="Map tools" hidden>
+      <header class="tools-h"><b>Map tools</b><button class="icon-btn" id="toolsClose" title="Close" aria-label="Close"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button></header>
+      <div class="tools-b" id="pane-map">
+        <details class="tsec" data-k="base">
+          <summary>Base map <em id="tsBase"></em></summary>
+          <div class="seg seg-3" id="modeSeg">
+            <button data-mode="digital">Digital</button><button data-mode="paper">Paper</button><button data-mode="blend">Blend</button>
+          </div>
+          <label class="slider-row" id="scanRow"><span>Scan under the vectors</span><input type="range" id="scanOp" min="0.1" max="0.9" step="0.05"><output id="scanOut"></output></label>
+          <input type="range" id="scanOp2" min="0.1" max="0.9" step="0.05" hidden>
+          <p class="hint" id="modeHint"></p>
+        </details>
+        <details class="tsec" data-k="sheet">
+          <summary>Map sheet <em id="tsSheet"></em></summary>
+          <div class="mapbar-v" id="mapbar" aria-label="Choose a map"></div>
+        </details>
+        <details class="tsec" data-k="layers">
+          <summary>Layers</summary>
+          <div class="bh-act tline"><button data-vall="1">all</button><button data-vall="0">none</button></div>
+          <div id="layerGroups"><p class="hint">Loading vector layers…</p></div>
+        </details>
+        <details class="tsec" data-k="labels">
+          <summary>Labels</summary>
+          <div class="bh-act tline"><button data-call="1">all</button><button data-call="0">none</button></div>
+          <label class="opt"><input type="checkbox" id="optBoxes"> <span id="optBoxesTxt">Label boxes on the scan</span></label>
+          <label class="opt"><input type="checkbox" id="optLetter" checked> Map lettering (digital &amp; blend)</label>
+          <div class="chips cats" id="catChips"></div>
+        </details>
+        <details class="tsec" data-k="area">
+          <summary>Map area</summary>
+          <div class="chips" id="areaChips"></div>
+        </details>
+        <details class="tsec" data-k="display">
+          <summary>Display</summary>
+          <label class="opt"><input type="checkbox" id="optLegend" checked> Map legend</label>
+          <label class="opt"><input type="checkbox" id="optGreg"> Dates: also show the modern calendar (+13 days)</label>
+          <label class="opt"><input type="checkbox" id="optFill"> Tint label boxes</label>
+          <label class="opt"><input type="checkbox" id="optText"> Write the transcribed text above the boxes</label>
+        </details>
+        <details class="tsec datastat" data-k="data">
+          <summary>About the data</summary>
+          <div id="dataStatus"></div>
+        </details>
+      </div>
+    </aside>
+    <div class="ctrl">
+      <button class="tools-tab" id="toolsTab" title="Map tools: base map, map sheet, layers, labels" aria-label="Map tools"><svg viewBox="0 0 20 20"><path d="M2.5 5 7.5 3l5 2 5-2v12l-5 2-5-2-5 2zM7.5 3v12M12.5 5v12"/></svg><span>Map tools</span></button>
+      <button id="sideShow" title="Show the sidebar" aria-label="Show the sidebar"><svg viewBox="0 0 20 20"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
+      <button id="zin" title="Zoom in" aria-label="Zoom in"><svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg></button>
+      <button id="zout" title="Zoom out" aria-label="Zoom out"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button>
+      <button id="zfit" title="Fit the whole sheet" aria-label="Fit the whole sheet"><svg viewBox="0 0 20 20"><path d="M3 7.5V3h4.5M17 7.5V3h-4.5M3 12.5V17h4.5M17 12.5V17h-4.5"/></svg></button>
+    </div>
+    <div id="playbar" class="playbar" hidden></div>
+    <div id="legend" class="legend"></div>
+    <div id="stagechip" class="stagechip" hidden></div>
+    <div id="callout" class="callout" hidden></div>
+    <div id="hud"></div>
+  </main>
+</div>
+<div id="tip"></div>
+
+<script src="ui/js/util.js"></script>
+<script src="ui/js/map.js"></script>
+<script src="ui/js/carto.js"></script>
+<script src="ui/js/sheets.js"></script>
+<script src="ui/js/war.js"></script>
+<script src="ui/js/stages.js"></script>
+<script src="ui/js/panel.js"></script>
+<script src="ui/js/links.js"></script>
+<script src="ui/js/play.js"></script>
+<script src="ui/js/battles.js"></script>
+<script src="ui/js/tours.js"></script>
+<script src="ui/js/main.js"></script>
+</body>
+</html>
