@@ -1,0 +1,436 @@
+[
+ {
+  "id": "p00_prewar_1912",
+  "war": 0,
+  "order": 0,
+  "title_en": "Before the war: the Balkan League",
+  "title_el": "Πριν από τον πόλεμο: η Βαλκανική Συμμαχία",
+  "date_os_start": null,
+  "date_os_end": "1912-09-24",
+  "date_greg_start": null,
+  "date_greg_end": "1912-10-07",
+  "summary_en": "In 1912 Serbia and Bulgaria (March), Greece and Bulgaria (May) and Montenegro with its neighbours concluded the treaties that formed the Balkan League against the Ottoman Empire, which was weakened by the war with Italy over Libya and by Albanian revolts. The Serbian–Bulgarian treaty divided Macedonia into zones with a 'contested zone' left to Russian arbitration; the Greek–Bulgarian treaty fixed no borders. The allies ordered mobilisation on 17 Sep 1912 OS.",
+  "summary_el": "Το 1912 Σερβία και Βουλγαρία (Μάρτιος), Ελλάδα και Βουλγαρία (Μάιος) και το Μαυροβούνιο με τους γείτονές του σύναψαν τις συνθήκες που σχημάτισαν τη Βαλκανική Συμμαχία κατά της Οθωμανικής Αυτοκρατορίας, που ήταν εξασθενημένη από τον πόλεμο με την Ιταλία για τη Λιβύη και τις αλβανικές εξεγέρσεις. Η σερβοβουλγαρική συνθήκη χώριζε τη Μακεδονία σε ζώνες, με μια «αμφισβητούμενη ζώνη» για ρωσική διαιτησία· η ελληνοβουλγαρική δεν όριζε σύνορα. Οι σύμμαχοι κήρυξαν επιστράτευση στις 17 Σεπτ. 1912 (π.η.).",
+  "event_ids": [
+   "pre_serbian_bulgarian_treaty",
+   "pre_greek_bulgarian_treaty",
+   "pre_montenegro_agreements",
+   "pre_mobilisation"
+  ],
+  "stage_ids": [
+   "s00_prewar_1912"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Balkan_League",
+   "https://en.wikipedia.org/wiki/First_Balkan_War"
+  ]
+ },
+ {
+  "id": "p01_outbreak",
+  "war": 1,
+  "order": 1,
+  "title_en": "Outbreak and first victories",
+  "title_el": "Έκρηξη του πολέμου και πρώτες νίκες",
+  "date_os_start": "1912-09-25",
+  "date_os_end": "1912-10-12",
+  "date_greg_start": "1912-10-08",
+  "date_greg_end": "1912-10-25",
+  "summary_en": "Montenegro declared war on 25 Sep 1912 OS; the Ottomans declared war on Serbia and Bulgaria on 4 Oct and Greece entered on 5 Oct. Within a week the Greeks won at Sarantaporo, the Bulgarians at Kirk Kilisse and the Serbs at Kumanovo, and the Greek fleet took Lemnos as its base off the Dardanelles.",
+  "summary_el": "Το Μαυροβούνιο κήρυξε πόλεμο στις 25 Σεπτ. 1912 (π.η.)· οι Οθωμανοί κήρυξαν πόλεμο σε Σερβία και Βουλγαρία στις 4 Οκτ. και η Ελλάδα μπήκε στις 5 Οκτ. Μέσα σε μια εβδομάδα οι Έλληνες νίκησαν στο Σαραντάπορο, οι Βούλγαροι στις Σαράντα Εκκλησιές και οι Σέρβοι στο Κουμάνοβο, ενώ ο ελληνικός στόλος πήρε τη Λήμνο ως βάση έξω από τα Δαρδανέλια.",
+  "event_ids": [
+   "w1_podgorica",
+   "w1_war_declarations",
+   "pre_ouchy",
+   "w1_arta_start",
+   "w1_larissa_start",
+   "w1_trikala_start",
+   "w1_deskati",
+   "w1_elassona",
+   "w1_lemnos",
+   "w1_sarantaporo",
+   "w1_pristina",
+   "w1_kirk_kilisse",
+   "w1_kumanovo",
+   "w1_novi_pazar",
+   "w1_servia",
+   "w1_petra",
+   "w1_kozani",
+   "w1_philippias",
+   "r_w1_kardzhali"
+  ],
+  "stage_ids": [
+   "s01_first_week"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Balkan_War",
+   "https://en.wikipedia.org/wiki/Battle_of_Sarantaporo",
+   "https://en.wikipedia.org/wiki/Battle_of_Kirk_Kilisse",
+   "https://en.wikipedia.org/wiki/Battle_of_Kumanovo"
+  ]
+ },
+ {
+  "id": "p02_decisive_october",
+  "war": 1,
+  "order": 2,
+  "title_en": "The decisive weeks of October 1912",
+  "title_el": "Οι αποφασιστικές εβδομάδες του Οκτωβρίου 1912",
+  "date_os_start": "1912-10-13",
+  "date_os_end": "1912-10-27",
+  "date_greg_start": "1912-10-26",
+  "date_greg_end": "1912-11-09",
+  "summary_en": "The Serbs entered Skopje (13 Oct OS) and the Bulgarians defeated the main Ottoman army at Lule Burgas (15–20 Oct), driving it to the Çatalca lines, while Adrianople and Scutari were invested. The Greeks won at Giannitsa and took the surrender of Thessaloniki on 26 Oct, though their 5th Division was beaten at Sorovich. In Epirus Preveza fell; the fleet took Thasos, Samothrace and other islands.",
+  "summary_el": "Οι Σέρβοι μπήκαν στα Σκόπια (13 Οκτ., π.η.) και οι Βούλγαροι νίκησαν τον κύριο οθωμανικό στρατό στο Λουλέ Μπουργκάς (15–20 Οκτ.), απωθώντας τον στις γραμμές της Τσατάλτζας, ενώ αποκλείστηκαν η Αδριανούπολη και η Σκόδρα. Οι Έλληνες νίκησαν στα Γιαννιτσά και δέχθηκαν την παράδοση της Θεσσαλονίκης στις 26 Οκτ., αν και η 5η Μεραρχία τους ηττήθηκε στο Σόροβιτς. Στην Ήπειρο έπεσε η Πρέβεζα· ο στόλος πήρε τη Θάσο, τη Σαμοθράκη και άλλα νησιά.",
+  "event_ids": [
+   "w1_tenedos",
+   "w1_skopje",
+   "w1_stip",
+   "w1_katerini",
+   "w1_lule_burgas",
+   "w1_scutari_siege_start",
+   "w1_adrianople_siege_start",
+   "w1_veria",
+   "w1_peja",
+   "w1_prizren",
+   "w1_thasos",
+   "w1_veles",
+   "w1_edessa",
+   "w1_giannitsa",
+   "w1_samothrace",
+   "w1_nicopolis",
+   "w1_prilep",
+   "w1_preveza",
+   "w1_psara",
+   "w1_sorovich",
+   "w1_nigrita",
+   "w1_pente_pigadia",
+   "w1_kavala_bulgarian",
+   "w1_serres_bulgarian",
+   "w1_lagadas",
+   "w1_thessaloniki",
+   "w1_grevena",
+   "w1_imbros",
+   "r_w1_serbs_at_adrianople",
+   "r_w1_smolyan"
+  ],
+  "stage_ids": [
+   "s02_late_oct_1912"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Balkan_War",
+   "https://en.wikipedia.org/wiki/Battle_of_Lule_Burgas",
+   "https://en.wikipedia.org/wiki/Battle_of_Yenidje",
+   "https://en.wikipedia.org/wiki/Battle_of_Sorovich"
+  ]
+ },
+ {
+  "id": "p03_november_1912",
+  "war": 1,
+  "order": 3,
+  "title_en": "Monastir, Çatalca and the November armistice",
+  "title_el": "Μοναστήρι, Τσατάλτζα και η ανακωχή του Νοεμβρίου",
+  "date_os_start": "1912-10-28",
+  "date_os_end": "1912-11-20",
+  "date_greg_start": "1912-11-10",
+  "date_greg_end": "1912-12-03",
+  "summary_en": "The Serbs broke the Ottoman Western Army at Monastir (3–6 Nov OS) and reached the Adriatic at Durazzo; the Bulgarian attack on Çatalca failed (4–5 Nov) and Yaver Pasha's corps surrendered at Merhamli. Albania declared independence at Vlorë (15 Nov), Greek forces landed on Lesbos and Chios, and an armistice between the Ottomans and Bulgaria, Serbia and Montenegro was signed on 20 Nov; Greece fought on.",
+  "summary_el": "Οι Σέρβοι διέλυσαν την οθωμανική Στρατιά της Δύσης στο Μοναστήρι (3–6 Νοε., π.η.) και έφτασαν στην Αδριατική στο Δυρράχιο· η βουλγαρική επίθεση στην Τσατάλτζα απέτυχε (4–5 Νοε.) και το σώμα του Γιαβέρ πασά παραδόθηκε στο Μερχαμλί. Η Αλβανία κήρυξε ανεξαρτησία στην Αυλώνα (15 Νοε.), ελληνικές δυνάμεις αποβιβάστηκαν σε Λέσβο και Χίο και στις 20 Νοε. υπογράφηκε ανακωχή ανάμεσα στους Οθωμανούς και σε Βουλγαρία, Σερβία και Μαυροβούνιο· η Ελλάδα συνέχισε τον πόλεμο.",
+  "event_ids": [
+   "w1_monastir",
+   "w1_athos",
+   "w1_aridaia",
+   "w1_catalca",
+   "w1_ikaria",
+   "w1_arnissa",
+   "w1_chimara",
+   "w1_florina",
+   "w1_lesbos_landing",
+   "w1_dedeagach_bg",
+   "w1_chios",
+   "w1_samos",
+   "w1_kastoria",
+   "w1_albanian_independence",
+   "w1_merhamli",
+   "w1_durres",
+   "w1_armistice_1912",
+   "r_w1_xanthi_bg",
+   "r_w1_gumuljina",
+   "r_w1_kaliakra"
+  ],
+  "stage_ids": [
+   "s03_armistice_nov_1912"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Balkan_War",
+   "https://en.wikipedia.org/wiki/Battle_of_Monastir",
+   "https://en.wikipedia.org/wiki/First_Battle_of_Çatalca",
+   "https://en.wikipedia.org/wiki/Battle_of_Merhamli"
+  ]
+ },
+ {
+  "id": "p04_winter_conference",
+  "war": 1,
+  "order": 4,
+  "title_en": "Winter 1912–13: London talks and the war at sea",
+  "title_el": "Χειμώνας 1912–13: διαπραγματεύσεις στο Λονδίνο και πόλεμος στη θάλασσα",
+  "date_os_start": "1912-11-21",
+  "date_os_end": "1913-01-20",
+  "date_greg_start": "1912-12-04",
+  "date_greg_end": "1913-02-02",
+  "summary_en": "Peace talks and an ambassadors' conference opened in London in December 1912. The Greek fleet won at Elli (3 Dec OS) and Lemnos (5 Jan 1913), keeping the Ottoman navy in the Straits, while Greek attacks on Bizani before Ioannina failed. The CUP coup in Constantinople on 10 Jan 1913 OS rejected the cession of Adrianople and the talks collapsed.",
+  "summary_el": "Οι ειρηνευτικές συνομιλίες και η διάσκεψη των πρέσβεων άρχισαν στο Λονδίνο τον Δεκέμβριο 1912. Ο ελληνικός στόλος νίκησε στη Έλλη (3 Δεκ., π.η.) και στη Λήμνο (5 Ιαν. 1913), κρατώντας το οθωμανικό ναυτικό στα Στενά, ενώ οι ελληνικές επιθέσεις στο Μπιζάνι απέτυχαν. Το πραξικόπημα της Ένωσης και Προόδου στην Κωνσταντινούπολη στις 10 Ιαν. 1913 (π.η.) απέρριψε την παραχώρηση της Αδριανούπολης και οι συνομιλίες κατέρρευσαν.",
+  "event_ids": [
+   "w1_driskos",
+   "w1_ioannina_siege_start",
+   "w1_elli",
+   "w1_london_conference",
+   "w1_korytsa",
+   "w1_chios_end",
+   "w1_lemnos_naval",
+   "w1_bizani_january",
+   "w1_ottoman_coup",
+   "r_w1_hamidiye_syros",
+   "r_w1_epirus_reinforced"
+  ],
+  "stage_ids": [
+   "s03_armistice_nov_1912"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/London_Conference_of_1912–1913",
+   "https://en.wikipedia.org/wiki/Battle_of_Elli",
+   "https://en.wikipedia.org/wiki/Battle_of_Lemnos_(1913)",
+   "https://en.wikipedia.org/wiki/1913_Ottoman_coup_d'état"
+  ]
+ },
+ {
+  "id": "p05_spring_sieges",
+  "war": 1,
+  "order": 5,
+  "title_en": "Spring 1913: the great sieges fall",
+  "title_el": "Άνοιξη 1913: πέφτουν οι μεγάλες πολιορκίες",
+  "date_os_start": "1913-01-21",
+  "date_os_end": "1913-03-31",
+  "date_greg_start": "1913-02-03",
+  "date_greg_end": "1913-04-13",
+  "summary_en": "Fighting resumed on 21 Jan 1913 OS. The Ottoman counter-offensive at Bulair and Şarköy failed and Çatalca held. Ioannina surrendered to the Greeks on 21 Feb, and Greek troops occupied Northern Epirus; Adrianople fell to the Bulgarians and Serbs on 13 Mar. King George I was assassinated in Thessaloniki on 5 Mar.",
+  "summary_el": "Οι μάχες ξανάρχισαν στις 21 Ιαν. 1913 (π.η.). Η οθωμανική αντεπίθεση στο Μπουλαΐρ και στο Σαρκιοΐ απέτυχε και η Τσατάλτζα άντεξε. Τα Ιωάννινα παραδόθηκαν στους Έλληνες στις 21 Φεβ. και ο ελληνικός στρατός κατέλαβε τη Βόρεια Ήπειρο· η Αδριανούπολη έπεσε στους Βουλγάρους και στους Σέρβους στις 13 Μαρτ. Ο βασιλιάς Γεώργιος Α΄ δολοφονήθηκε στη Θεσσαλονίκη στις 5 Μαρτ.",
+  "event_ids": [
+   "w1_war_resumes",
+   "w1_scutari_february",
+   "w1_bulair",
+   "w1_sarkoy",
+   "w1_catalca_second",
+   "w1_bizani",
+   "w1_ioannina",
+   "w1_premeti",
+   "w1_berat",
+   "w1_argyrokastro",
+   "w1_king_george",
+   "w1_tepeleni",
+   "w1_adrianople_assault",
+   "w1_adrianople",
+   "w1_scutari_naval_demonstration",
+   "r_w1_hamidiye_medua"
+  ],
+  "stage_ids": [
+   "s04_spring_1913_sieges"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Bulair",
+   "https://en.wikipedia.org/wiki/Battle_of_Şarköy",
+   "https://en.wikipedia.org/wiki/Battle_of_Bizani",
+   "https://en.wikipedia.org/wiki/Siege_of_Adrianople_(1912–1913)",
+   "https://en.wikipedia.org/wiki/George_I_of_Greece"
+  ]
+ },
+ {
+  "id": "p06_scutari_london",
+  "war": 1,
+  "order": 6,
+  "title_en": "Scutari and the Treaty of London",
+  "title_el": "Η Σκόδρα και η Συνθήκη του Λονδίνου",
+  "date_os_start": "1913-04-01",
+  "date_os_end": "1913-05-17",
+  "date_greg_start": "1913-04-14",
+  "date_greg_end": "1913-05-30",
+  "summary_en": "A second armistice began on 1 Apr 1913 OS. Scutari surrendered to Montenegro on 9–10 Apr but the Powers forced its handover on 1 May; the St Petersburg protocol gave Silistra to Romania. The Treaty of London (17 May OS / 30 May NS) set the Ottoman border on the Enos–Midia line and left Albania and the islands to the Powers, while Greek–Bulgarian clashes broke out in Macedonia.",
+  "summary_el": "Μια δεύτερη ανακωχή άρχισε την 1η Απρ. 1913 (π.η.). Η Σκόδρα παραδόθηκε στο Μαυροβούνιο στις 9–10 Απρ., αλλά οι Δυνάμεις επέβαλαν την παράδοσή της την 1η Μαΐου· το πρωτόκολλο της Αγίας Πετρούπολης έδωσε τη Σιλίστρα στη Ρουμανία. Η Συνθήκη του Λονδίνου (17 Μαΐου π.η. / 30 Μαΐου ν.η.) έβαλε το οθωμανικό σύνορο στη γραμμή Αίνου–Μήδειας και άφησε την Αλβανία και τα νησιά στις Δυνάμεις, ενώ στη Μακεδονία ξέσπασαν ελληνοβουλγαρικές συγκρούσεις.",
+  "event_ids": [
+   "w1_armistice_april_1913",
+   "w1_scutari",
+   "w1_st_petersburg_protocol",
+   "w1_scutari_handover",
+   "w1_greek_bulgarian_clashes",
+   "w1_london"
+  ],
+  "stage_ids": [
+   "s04_spring_1913_sieges",
+   "s05_treaty_london"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Siege_of_Scutari_(1912–1913)",
+   "https://en.wikipedia.org/wiki/Treaty_of_London_(1913)",
+   "https://en.wikipedia.org/wiki/London_Conference_of_1912–1913"
+  ]
+ },
+ {
+  "id": "p07_eve_second_war",
+  "war": 0,
+  "order": 7,
+  "title_en": "The allies fall out",
+  "title_el": "Η διάσπαση των συμμάχων",
+  "date_os_start": "1913-05-18",
+  "date_os_end": "1913-06-15",
+  "date_greg_start": "1913-05-31",
+  "date_greg_end": "1913-06-28",
+  "summary_en": "Greece and Serbia signed an alliance against Bulgaria on 19 May 1913 OS. Russian attempts at arbitration failed, and Bulgaria concentrated its armies on the Macedonian front facing the Serbian and Greek lines.",
+  "summary_el": "Ελλάδα και Σερβία υπέγραψαν συμμαχία κατά της Βουλγαρίας στις 19 Μαΐου 1913 (π.η.). Οι ρωσικές προσπάθειες διαιτησίας απέτυχαν και η Βουλγαρία συγκέντρωσε τις στρατιές της στο μακεδονικό μέτωπο απέναντι στις σερβικές και ελληνικές γραμμές.",
+  "event_ids": [
+   "w1_greek_serbian_alliance"
+  ],
+  "stage_ids": [
+   "s06_eve_second_war"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Second_Balkan_War"
+  ]
+ },
+ {
+  "id": "p08_bulgarian_attack",
+  "war": 2,
+  "order": 8,
+  "title_en": "The Bulgarian attack and the allied response",
+  "title_el": "Η βουλγαρική επίθεση και η απάντηση των συμμάχων",
+  "date_os_start": "1913-06-16",
+  "date_os_end": "1913-06-26",
+  "date_greg_start": "1913-06-29",
+  "date_greg_end": "1913-07-09",
+  "summary_en": "On the night of 16–17 Jun 1913 OS Bulgaria attacked Serbian and Greek positions without declaring war. The Serbs held on the Bregalnica, the Bulgarian battalion in Thessaloniki was disarmed, and the Greeks won at Kilkis–Lachanas (19–21 Jun) and took Doiran; the Bulgarians withdrew from Kavala.",
+  "summary_el": "Τη νύχτα 16–17 Ιουν. 1913 (π.η.) η Βουλγαρία επιτέθηκε στις σερβικές και ελληνικές θέσεις χωρίς κήρυξη πολέμου. Οι Σέρβοι κράτησαν στη Βρεγαλνίτσα, το βουλγαρικό τάγμα της Θεσσαλονίκης αφοπλίστηκε και οι Έλληνες νίκησαν στο Κιλκίς–Λαχανά (19–21 Ιουν.) και πήραν τη Δοϊράνη· οι Βούλγαροι αποχώρησαν από την Καβάλα.",
+  "event_ids": [
+   "w2_bulgarian_attack",
+   "w2_bregalnica",
+   "w2_thessaloniki_garrison",
+   "w2_kilkis",
+   "w2_lachanas",
+   "w2_doiran",
+   "w2_kavala",
+   "r_w2_gevgelija_retaken",
+   "r_w2_nigrita",
+   "r_w2_knjazevac",
+   "r_w2_pirot"
+  ],
+  "stage_ids": [
+   "s07_second_war_july"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Second_Balkan_War",
+   "https://en.wikipedia.org/wiki/Battle_of_Kilkis%E2%80%93Lachanas"
+  ]
+ },
+ {
+  "id": "p09_allied_counteroffensive",
+  "war": 2,
+  "order": 9,
+  "title_en": "Bulgaria surrounded",
+  "title_el": "Η Βουλγαρία περικυκλωμένη",
+  "date_os_start": "1913-06-27",
+  "date_os_end": "1913-07-17",
+  "date_greg_start": "1913-07-10",
+  "date_greg_end": "1913-07-30",
+  "summary_en": "Romania declared war on 27 Jun 1913 OS, occupied Southern Dobruja and crossed the Danube toward Sofia; the Ottomans re-crossed the Enos–Midia line and retook Adrianople (9 Jul). The Greeks took Serres, Drama and the Thracian coast and pushed up the Struma to Kresna, where Bulgarian counter-attacks stopped them.",
+  "summary_el": "Η Ρουμανία κήρυξε πόλεμο στις 27 Ιουν. 1913 (π.η.), κατέλαβε τη Νότια Δοβρουτσά και πέρασε τον Δούναβη προς τη Σόφια· οι Οθωμανοί ξαναπέρασαν τη γραμμή Αίνου–Μήδειας και ανέκτησαν την Αδριανούπολη (9 Ιουλ.). Οι Έλληνες πήραν τις Σέρρες, τη Δράμα και τη θρακική ακτή και προχώρησαν στον Στρυμόνα ως την Κρέσνα, όπου τους σταμάτησαν βουλγαρικές αντεπιθέσεις.",
+  "event_ids": [
+   "w2_romania_war",
+   "w2_sidirokastro",
+   "w2_serres",
+   "w2_ottoman_advance",
+   "w2_doxato",
+   "w2_vidin_siege",
+   "w2_drama",
+   "w2_romania_danube",
+   "w2_kalimantsi",
+   "w2_byala_slatina_7",
+   "w2_pleven",
+   "w2_adrianople_retaken",
+   "w2_feres",
+   "w2_dedeagach",
+   "w2_kresna",
+   "w2_xanthi",
+   "w2_dzhumaya",
+   "w2_komotini",
+   "w2_bucharest_conference",
+   "w2_varna",
+   "r_w2_serb_greek_junction",
+   "r_w2_nevrokop",
+   "r_w2_vrazhdebna",
+   "r_w2_belogradchik_link",
+   "r_w2_kresna_counter",
+   "r_w2_yambol"
+  ],
+  "stage_ids": [
+   "s07_second_war_july"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Second_Balkan_War",
+   "https://en.wikipedia.org/wiki/Southern_Dobruja_Offensive",
+   "https://en.wikipedia.org/wiki/Battle_of_Kresna_Gorge"
+  ]
+ },
+ {
+  "id": "p10_armistice_bucharest",
+  "war": 2,
+  "order": 10,
+  "title_en": "Armistice and the Treaty of Bucharest",
+  "title_el": "Ανακωχή και Συνθήκη του Βουκουρεστίου",
+  "date_os_start": "1913-07-18",
+  "date_os_end": "1913-07-28",
+  "date_greg_start": "1913-07-31",
+  "date_greg_end": "1913-08-10",
+  "summary_en": "An armistice took effect on 18 Jul 1913 OS. The Treaty of Bucharest (28 Jul OS / 10 Aug NS) divided Macedonia among Greece, Serbia and Bulgaria, gave Southern Dobruja to Romania and left Bulgaria a strip of the Aegean coast with Dedeagach.",
+  "summary_el": "Ανακωχή ίσχυσε στις 18 Ιουλ. 1913 (π.η.). Η Συνθήκη του Βουκουρεστίου (28 Ιουλ. π.η. / 10 Αυγ. ν.η.) μοίρασε τη Μακεδονία σε Ελλάδα, Σερβία και Βουλγαρία, έδωσε τη Νότια Δοβρουτσά στη Ρουμανία και άφησε στη Βουλγαρία μια λωρίδα ακτής στο Αιγαίο με το Δεδέαγατς.",
+  "event_ids": [
+   "w2_armistice",
+   "w2_byala_slatina_18",
+   "w2_etropole",
+   "w2_vratsa",
+   "w2_zlatitsa",
+   "w2_bucharest"
+  ],
+  "stage_ids": [
+   "s08_armistice_july_1913",
+   "s09_bucharest"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Treaty_of_Bucharest_(1913)",
+   "https://en.wikipedia.org/wiki/Second_Balkan_War"
+  ]
+ },
+ {
+  "id": "p11_final_settlements",
+  "war": 2,
+  "order": 11,
+  "title_en": "Final settlements, 1913–14",
+  "title_el": "Οι τελικές ρυθμίσεις, 1913–14",
+  "date_os_start": "1913-07-29",
+  "date_os_end": null,
+  "date_greg_start": "1913-08-11",
+  "date_greg_end": null,
+  "summary_en": "The Treaty of Constantinople (16 Sep 1913 OS) returned Adrianople to the Ottomans, and the Treaty of Athens (1 Nov OS) made peace between Greece and the Ottoman Empire. The Protocol of Florence (Dec 1913) gave Northern Epirus to Albania, and the Powers' decision of early 1914 left the north-east Aegean islands to Greece except Imbros and Tenedos.",
+  "summary_el": "Η Συνθήκη της Κωνσταντινούπολης (16 Σεπτ. 1913, π.η.) επέστρεψε την Αδριανούπολη στους Οθωμανούς και η Συνθήκη των Αθηνών (1 Νοε., π.η.) έκλεισε την ειρήνη Ελλάδας–Οθωμανικής Αυτοκρατορίας. Το Πρωτόκολλο της Φλωρεντίας (Δεκ. 1913) έδωσε τη Βόρεια Ήπειρο στην Αλβανία και η απόφαση των Δυνάμεων στις αρχές του 1914 άφησε στην Ελλάδα τα νησιά του βορειοανατολικού Αιγαίου εκτός από την Ίμβρο και την Τένεδο.",
+  "event_ids": [
+   "w2_western_thrace_republic",
+   "w2_constantinople",
+   "w2_athens_treaty",
+   "w2_florence_protocol",
+   "w2_islands_decision"
+  ],
+  "stage_ids": [
+   "s10_constantinople_athens_1913"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Treaty_of_Constantinople_(1913)",
+   "https://en.wikipedia.org/wiki/Treaty_of_Athens_(1913)",
+   "https://en.wikipedia.org/wiki/Protocol_of_Florence"
+  ]
+ }
+]
