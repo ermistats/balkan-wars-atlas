@@ -1,0 +1,372 @@
+/* stages.js: the Timeline tab: map stages (stages/stages.json, insets/stages/stages.json) drawn over the map, with Play */
+'use strict';
+
+const STG = {list: {main: [], inset1878: [], inset1913: []}, byId: {}, area: 'main', idx: 0, on: false, cur: null,
+  cache: new Map(), play: 0, loaded: false, fronts: [], ev: {idx: 0, list: []}};
+const AREA_BOX = {main: [3095, 1015, 11895, 9109], inset1878: [380, 2250, 3040, 4450], inset1913: [380, 4450, 3780, 9109]};
+const AREA_TITLE = {main: 'Main map', inset1878: '1878 inset', inset1913: '1913 inset'};
+const grpOfArea = a => a === 'main' ? 'main' : String(a).includes('1878') ? '1878' : '1913';
+
+async function loadStages(){
+  const [a, b] = await Promise.all([getJ('stages/stages.json', []), getJ('insets/stages/stages.json', [])]);
+  for (const [dir, arr] of [['stages/', a], ['insets/stages/', b]]){
+    for (const s of (Array.isArray(arr) ? arr : [])){
+      if (!s || !s.id) continue;
+      s._dir = dir;
+      s.area = s.area || (dir === 'stages/' ? 'main' : 'inset1913');
+      (STG.list[s.area] = STG.list[s.area] || []).push(s);
+      STG.byId[s.id] = s;
+    }
+  }
+  const key = s => [s.order ?? 1e9, s.date_greg || gregOf(s.date_os) || ''];
+  Object.values(STG.list).forEach(arr => arr.sort((x, y) => { const a = key(x), b = key(y); return a[0] - b[0] || a[1].localeCompare(b[1]); }));
+  STG.area = Object.keys(STG.list).find(k => STG.list[k].length) || 'main';
+  STG.loaded = true;
+  STG.ev.list = [...EVENTS].filter(e => e.date_os || e.date_greg).sort((x, y) => (x.date_greg || gregOf(x.date_os)).localeCompare(y.date_greg || gregOf(y.date_os)));
+  renderTimeline();
+}
+const hasStages = () => Object.values(STG.list).some(a => a.length);
+const stageTxt = (s, f) => s ? (s[f + '_' + LANG] || s[f + '_en'] || s[f + '_el'] || '') : '';
+
+async function showStage(area, idx, opts = {}){
+  const arr = STG.list[area]; if (!arr || !arr.length) return;
+  idx = clamp(idx, 0, arr.length - 1); STG.area = area; STG.idx = idx;
+  const s = arr[idx];
+  let fc = STG.cache.get(s.id);
+  if (!fc){
+    renderTimeline(true);
+    fc = s.file ? await getJ(s._dir + s.file, null) : null;
+    fc = fc && Array.isArray(fc.features) ? fc : {type: 'FeatureCollection', features: [], _missing: true};
+    STG.cache.set(s.id, fc);
+  }
+  if (STG.area !== area || STG.idx !== idx) return;          // a newer request won
+  STG.cur = {s, fc}; STG.on = true;
+  drawStage(); renderTimeline(); buildLegend();
+  if (!opts.noHash) setHash('stage=' + encodeURIComponent(s.id));
+  if (opts.fly !== false){
+    const b = AREA_BOX[area] || AREA_BOX.main;
+    if (!inView(b) || S < Math.min(view.clientWidth / (b[2] - b[0]), view.clientHeight / (b[3] - b[1])) * .6) fitArea(b);
+  }
+  const nx = arr[idx + 1];                                    // prefetch the next stage
+  if (nx && nx.file && !STG.cache.has(nx.id)) getJ(nx._dir + nx.file, null).then(j => { if (j && j.features) STG.cache.set(nx.id, j); });
+}
+function fitArea(b){
+  const {w, h} = visibleViewRect();
+  flyTo(b, {scale: Math.min(w / ((b[2] - b[0]) * 1.06), h / ((b[3] - b[1]) * 1.06))});
+}
+function stageOff(){
+  STG.on = false; stopPlay(); drawStage(); renderTimeline(); buildLegend();
+  if (/^#stage=/.test(location.hash)) setHash('');
+}
+function ensureHatch(k){
+  const id = 'hatch-' + (k || 'x');
+  if (!document.getElementById(id)){
+    const c = CTRL[k] || '#7a6f5c';
+    G.defs.insertAdjacentHTML('beforeend', `<pattern id="${id}" patternUnits="userSpaceOnUse" width="34" height="34" patternTransform="rotate(45)"><rect width="34" height="34" fill="${c}" fill-opacity=".14"/><rect width="10" height="34" fill="${c}" fill-opacity=".6"/></pattern>`);
+  }
+  return id;
+}
+function drawStage(){
+  G.stage.textContent = ''; STG.fronts = [];
+  ov.classList.remove('stage-main', 'stage-1878', 'stage-1913');
+  const chip = $('#stagechip');
+  if (!STG.on || !STG.cur){ chip.hidden = true; return; }
+  const {s, fc} = STG.cur;
+  ov.classList.add('stage-' + grpOfArea(s.area));
+  const L = {};
+  for (const k of ['control', 'change', 'line', 'front', 'label', 'siege']) L[k] = svgEl('g', {class: 'st-' + k + 's'}, G.stage);
+  for (const f of fc.features || []){
+    const g = f.geometry, p = f.properties = f.properties || {};
+    if (!g) continue;
+    const kind = p.kind || (g.type === 'Point' ? 'siege' : /Polygon/.test(g.type) ? 'control' : 'front');
+    let el = null;
+    if (kind === 'control'){
+      const k = ctrlKey(p.controller, p.label_en), c = CTRL[k] || '#b8b0a0';
+      el = svgEl('path', {d: geomD(g), class: 'st-ctrl', 'fill-rule': 'evenodd'}, L.control);
+      el.style.setProperty('--c', c); el.style.setProperty('--t', tint(c, .5));
+    } else if (kind === 'change'){
+      const k = ctrlKey(p.to);
+      el = svgEl('path', {d: geomD(g), class: 'st-change', fill: `url(#${ensureHatch(k)})`, 'fill-rule': 'evenodd'}, L.change);
+      el.style.setProperty('--c', CTRL[k] || '#6d1a12');
+    } else if (kind === 'front'){
+      const lines = g.type === 'LineString' ? [g.coordinates] : g.type === 'MultiLineString' ? g.coordinates : [];
+      const k = ctrlKey((p.sides || [])[0]);
+      el = svgEl('g', {class: 'st-front'}, L.front);
+      svgEl('path', {d: geomD(g), class: 'fl'}, el);
+      const teeth = svgEl('path', {class: 'ft'}, el); teeth.style.fill = CTRL[k] ? mix(CTRL[k], '#000', .25) : '#6d1a12';
+      STG.fronts.push({lines, teeth});
+    } else if (kind === 'line'){
+      const id = 'tl' + Math.random().toString(36).slice(2, 8);
+      el = svgEl('g', {class: 'st-line'}, L.line);
+      svgEl('path', {d: geomD(g), id, class: 'tl'}, el);
+      if (p.name){ const t = svgEl('text', {class: 'tl-t', dy: '-0.5em'}, el); const tp = svgEl('textPath', {href: '#' + id, startOffset: '50%', 'text-anchor': 'middle'}, t); tp.textContent = p.name; }
+    } else if (kind === 'siege'){
+      const [x, y] = g.coordinates, kb = ctrlKey(p.besieger), kd = ctrlKey(p.defender);
+      el = svgEl('g', {class: 'sym s-siege'}, L.siege);
+      el.style.setProperty('--x', x + 'px'); el.style.setProperty('--y', y + 'px');
+      el.style.setProperty('--bes', CTRL[kb] || '#6d1a12'); el.style.setProperty('--def', CTRL[kd] ? tint(CTRL[kd], .45) : '#eee');
+      svgEl('use', {href: '#sym-siege'}, el);
+    } else if (kind === 'label' && g.type === 'Point'){
+      el = svgEl('text', {class: 'st-label', x: g.coordinates[0], y: g.coordinates[1], 'text-anchor': 'middle'}, L.label);
+      el.textContent = p['text_' + LANG] || p.text_en || p.text_el || '';
+    }
+    if (el){
+      el.classList.add('st-f');
+      el.onclick = e => { if (!moved) openStageFeature(f, s, e); };
+      el.onmouseenter = e => tipHTML(`<div class="c">${esc(stageTxt(s, 'title'))}</div><div class="t">${esc(stageFeatTitle(f))}</div>`, e);
+      el.onmousemove = moveTip; el.onmouseleave = hideTip;
+    }
+  }
+  updateFronts();
+  const arr = STG.list[s.area];
+  chip.hidden = false;
+  chip.innerHTML = `<button class="sc-b" data-step="-1" title="Previous stage" aria-label="Previous stage">‹</button>
+    <button class="sc-m" title="Open the Timeline tab"><b>${esc(stageTxt(s, 'title'))}</b><span>${esc(fmtD(s.date_os))} O.S. · ${STG.idx + 1}/${arr.length}</span></button>
+    <button class="sc-b" data-step="1" title="Next stage" aria-label="Next stage">›</button><button class="sc-x" title="Hide the stage overlay" aria-label="Hide the stage overlay">×</button>`;
+  chip.querySelectorAll('[data-step]').forEach(b => b.onclick = () => showStage(STG.area, STG.idx + +b.dataset.step, {fly: false}));
+  chip.querySelector('.sc-m').onclick = () => { setTab('events'); if (isNarrow()) setSheet('half'); };
+  chip.querySelector('.sc-x').onclick = stageOff;
+}
+function updateFronts(){
+  if (!STG.fronts.length) return;
+  const step = 30 / S, w = 10 / S, h = 8 / S;
+  for (const fr of STG.fronts){
+    let d = '';
+    for (const c of fr.lines){
+      if (c.length < 2 || polyLen(c) < step * 1.5) continue;
+      const r = resample(c, step);
+      for (let i = 1; i < r.length - 1; i++){
+        const [ax, ay] = r[i - 1], [bx, by] = r[i + 1], [px, py] = r[i];
+        let tx = bx - ax, ty = by - ay; const L = Math.hypot(tx, ty) || 1; tx /= L; ty /= L;
+        const nx = ty, ny = -tx;
+        d += `M${(px - tx * w / 2).toFixed(1)},${(py - ty * w / 2).toFixed(1)}L${(px + nx * h).toFixed(1)},${(py + ny * h).toFixed(1)}L${(px + tx * w / 2).toFixed(1)},${(py + ty * w / 2).toFixed(1)}Z`;
+      }
+    }
+    fr.teeth.setAttribute('d', d);
+  }
+}
+function stageFeatTitle(f){
+  const p = f.properties || {}, k = p.kind;
+  if (k === 'control') return (p['label_' + LANG] || p.label_en || ctrlName(ctrlKey(p.controller), LANG) || 'Controlled area');
+  if (k === 'change') return `${ctrlName(ctrlKey(p.from), LANG) || p.from || '?'} → ${ctrlName(ctrlKey(p.to), LANG) || p.to || '?'}`;
+  if (k === 'front') return 'Front: ' + (p.sides || []).map(x => ctrlName(ctrlKey(x), LANG) || x).join(' / ');
+  if (k === 'siege') return 'Siege of ' + placeName(p.place_key);
+  if (k === 'line') return p.name || 'Line';
+  return p['text_' + LANG] || p.text_en || '';
+}
+function placeName(k){ const d = k && DOSS[k]; return d && d.names ? (LANG === 'el' ? d.names.map_el || d.names.modern_en : d.names.modern_en || d.names.map_el) : (k || '').replace(/_/g, ' '); }
+function openStageFeature(f, s, e){
+  const r = view.getBoundingClientRect(), x = (e.clientX - r.left - TX) / S, y = (e.clientY - r.top - TY) / S;
+  setHighlight([x - 4, y - 4, x + 4, y + 4], stageFeatTitle(f), stageTxt(s, 'title'), {point: true});
+  const p = f.properties || {};
+  if (p.kind === 'control'){ const k = ctrlKey(p.controller); if (k && DOSS[k]) return showInfo(() => infoStageFeature(f, s) + infoPlace(k, null, {embedded: true}), {key: 'sf'}); }
+  if (p.kind === 'siege' && p.place_key && DOSS[p.place_key]) return showInfo(() => infoStageFeature(f, s) + infoPlace(p.place_key, null, {embedded: true}), {key: 'sf'});
+  showInfo(() => infoStageFeature(f, s), {key: 'sf'});
+}
+
+/* ---------------- play ---------------- */
+function togglePlay(){
+  if (STG.play){ stopPlay(); renderTimeline(); return; }
+  const stepping = hasStages();
+  STG.play = setInterval(() => {
+    if (stepping){
+      const arr = STG.list[STG.area];
+      if (STG.idx >= arr.length - 1){ stopPlay(); renderTimeline(); return; }
+      showStage(STG.area, STG.idx + 1, {fly: false});
+    } else {
+      if (STG.ev.idx >= STG.ev.list.length - 1){ stopPlay(); renderTimeline(); return; }
+      stepEvent(STG.ev.idx + 1);
+    }
+  }, stepping ? 3800 : 3200);
+  if (stepping && !STG.on) showStage(STG.area, STG.idx);
+  if (!stepping) stepEvent(STG.ev.idx);
+  renderTimeline();
+}
+function stopPlay(){ clearInterval(STG.play); STG.play = 0; }
+function stepEvent(i){
+  const L = STG.ev.list; if (!L.length) return;
+  STG.ev.idx = clamp(i, 0, L.length - 1);
+  focusEvent(L[STG.ev.idx]);
+  renderTimeline();
+}
+
+/* ---------------- the Events tab (the former Timeline merged in) ---------------- */
+// One war at a time: a short card about the war, the fronts as filters, then the dated facts phase by phase.
+// A fact opens in place (what happened, the result, the commanders) with buttons to show it on the map or to watch
+// that day in the playback. The map stages sit in the list at their dates. During playback the list follows the day.
+const TL = {war: null, front: 'all', open: new Set(), now: null, q: '', qRaw: '', army: null, verd: ''};
+const T2 = (en, el) => LANG === 'el' ? el : en;
+const ARMY_EL = {greek: 'Ελληνικός', serbian: 'Σερβικός', bulgarian: 'Βουλγαρικός', montenegrin: 'Μαυροβουνιακός', romanian: 'Ρουμανικός', turkish: 'Οθωμανικός', ottoman: 'Οθωμανικός'};
+const armyNm = a => LANG === 'el' ? ARMY_EL[a] || a : ARMY_NAME[a] || a;
+const TL_WARS = {
+  1: {from: '1912-09-25', to: '1913-05-17', play: '1912-09-25', k: 'Α΄',
+    t: ['First Balkan War', 'Α΄ Βαλκανικός πόλεμος'], d: ['Oct 1912 – May 1913', 'Οκτ. 1912 – Μάιος 1913'],
+    armies: ['bulgarian', 'serbian', 'greek', 'montenegrin', 'turkish'],
+    s: ['The Balkan League (Bulgaria, Serbia, Greece and Montenegro) attacked the Ottoman Empire in October 1912. Within six weeks the Ottomans had lost nearly all their European lands; Adrianople, Ioannina and Scutari held out until the spring of 1913, and the Treaty of London ended the war on 17 May 1913 (O.S.).',
+        'Η Βαλκανική Συμμαχία (Βουλγαρία, Σερβία, Ελλάδα, Μαυροβούνιο) επιτέθηκε στην Οθωμανική Αυτοκρατορία τον Οκτώβριο του 1912. Σε έξι εβδομάδες οι Οθωμανοί έχασαν σχεδόν όλα τα ευρωπαϊκά τους εδάφη· η Αδριανούπολη, τα Ιωάννινα και η Σκόδρα αντέστησαν ως την άνοιξη του 1913, και η Συνθήκη του Λονδίνου τερμάτισε τον πόλεμο στις 17 Μαΐου 1913 (π.η.).']},
+  2: {from: '1913-05-18', to: '1913-11-14', play: '1913-06-14', k: 'Β΄',
+    t: ['Second Balkan War', 'Β΄ Βαλκανικός πόλεμος'], d: ['June – July 1913', 'Ιούνιος – Ιούλιος 1913'],
+    armies: ['bulgarian', 'greek', 'serbian', 'montenegrin', 'romanian', 'turkish'],
+    s: ['Dissatisfied with its share of Macedonia, Bulgaria attacked its former allies Serbia and Greece on the night of 16/17 June 1913 (O.S.). Defeats at Kilkis–Lachanas and on the Bregalnica, the Romanian march on Sofia and the Ottoman return to Adrianople left Bulgaria isolated; the Treaty of Bucharest (28 July 1913 O.S.) divided Macedonia.',
+        'Δυσαρεστημένη με το μερίδιό της στη Μακεδονία, η Βουλγαρία επιτέθηκε στους πρώην συμμάχους της Σερβία και Ελλάδα τη νύχτα 16/17 Ιουνίου 1913 (π.η.). Οι ήττες στο Κιλκίς–Λαχανά και στη Βρεγαλνίτσα, η ρουμανική προέλαση προς τη Σόφια και η επιστροφή των Οθωμανών στην Αδριανούπολη απομόνωσαν τη Βουλγαρία· η Συνθήκη του Βουκουρεστίου (28 Ιουλίου 1913 π.η.) μοίρασε τη Μακεδονία.']}
+};
+const TL_FRONT = {macedonia: ['Macedonia', 'Μακεδονία'], thrace: ['Thrace', 'Θράκη'], epirus: ['Epirus', 'Ήπειρος'], aegean: ['Aegean & sea', 'Αιγαίο & θάλασσα'],
+  albania: ['Albania', 'Αλβανία'], kosovo_sanjak: ['Kosovo & Sanjak', 'Κόσοβο & Σαντζάκι'], bulgaria: ['Bulgaria', 'Βουλγαρία'], dobruja: ['Dobruja', 'Δοβρουτσά'], other: ['Diplomacy', 'Διπλωματία']};
+const tlWarOf = e => { const d = e.date_os || ''; return +e.war === 2 || (+e.war !== 1 && d >= '1913-05-18') ? 2 : 1; };
+const tlFront = e => e.front || 'other';
+function tlKind(e){
+  const s = (e.title_en || '') + ' ' + (e.event || '');
+  if (/treaty|armistice|conference|declar|ultimatum|alliance|protocol|peace|mobili/i.test(e.title_en || '')) return 'dip';
+  if (/naval|fleet|cruiser|torpedo|sea battle|Hamidiye|Averof/i.test(s)) return 'sea';
+  if (/siege/i.test(e.title_en || '')) return 'siege';
+  if (/battle|fight|attack|counter|assault|clash/i.test(e.title_en || '')) return 'battle';
+  if (/liberat|captur|takes|take |enter|surrender|occup|fall|annex|unit/i.test(e.title_en || '')) return 'take';
+  return 'ev';
+}
+const TL_ICON = {
+  battle: '<svg viewBox="0 0 20 20"><path d="M4 4l12 12M16 4 4 16M3 7l4-4M13 3l4 4"/></svg>',
+  siege: '<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="6" stroke-dasharray="2.6 2"/><circle cx="10" cy="10" r="1.6"/></svg>',
+  sea: '<svg viewBox="0 0 20 20"><path d="M10 3v12M6 6h8M4 11q1 5 6 5t6-5"/></svg>',
+  dip: '<svg viewBox="0 0 20 20"><path d="M5 3h7l3 3v11H5z"/><path d="M8 9h4M8 12h4"/></svg>',
+  take: '<svg viewBox="0 0 20 20"><path d="M6 17V3M6 4h9l-2 3 2 3H6"/></svg>',
+  ev: '<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="3"/></svg>'
+};
+const TL_KIND = {battle: ['Battle', 'Μάχη'], siege: ['Siege', 'Πολιορκία'], sea: ['At sea', 'Στη θάλασσα'], dip: ['Diplomacy', 'Διπλωματία'], take: ['Capture', 'Κατάληψη'], ev: ['Event', 'Γεγονός']};
+
+// The Events tab: one war at a time (a search looks through both), a card about the war, search and filters,
+// then every dated fact phase by phase, with the map snapshots slotted in by date. Built once per war; the filters
+// only redraw the list, so typing in the search box keeps its focus.
+function renderTimeline(){
+  const el = $('#tlBody'); if (!el) return;
+  if (!STG.loaded || !EVENTS.length){ el.innerHTML = '<p class="hint pad">Loading the events…</p>'; return; }
+  if (TL.war == null) TL.war = typeof WAR !== 'undefined' && (WAR === '1' || WAR === '2') ? +WAR : 0;
+  const W = TL_WARS[TL.war];
+  const nAll = EVENTS.filter(e => e.date_os).length;
+  const playing = typeof PLAYBACK !== 'undefined' && PLAYBACK.on;
+  const armies = ['greek', 'serbian', 'bulgarian', 'montenegrin', 'romanian', 'turkish'].filter(a => EVENTS.some(e => (e.armies || []).some(x => x === a || (a === 'turkish' && x === 'ottoman'))));
+  el.innerHTML = `
+    <div class="tlx-wars" role="tablist"><button class="tlx-w wa${TL.war === 0 ? ' on' : ''}" data-tlw="0" role="tab"><b>${nAll}</b><span>${T2('All events', 'Όλα')}</span><em>1912 – 1913</em></button>${[1, 2].map(w => `<button class="tlx-w w${w}${TL.war === w ? ' on' : ''}" data-tlw="${w}" role="tab"><b>${TL_WARS[w].k}</b><span>${w === 1 ? T2('First war', 'Α΄ πόλεμος') : T2('Second war', 'Β΄ πόλεμος')}</span><em>${T2(...TL_WARS[w].d)}</em></button>`).join('')}</div>
+    ${!W ? `<div class="tlx-allbar"><button class="tlx-play" data-tlplay="1"><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>${playing ? T2('Playing on the map', 'Αναπαραγωγή στον χάρτη') : T2('Play the wars on the map', 'Αναπαραγωγή στον χάρτη')}</button><span>${T2('Every dated event of both wars and the treaties, in order. Pick a war to read its story.', 'Όλα τα χρονολογημένα γεγονότα και των δύο πολέμων και οι συνθήκες, με τη σειρά.')}</span></div>` : `
+    <section class="tlx-card w${TL.war}">
+      <div class="tlx-dates">${dualDate(W.from, null, TL.war === 1 ? W.to : '1913-07-28')}</div>
+      <p>${typeof lk === 'function' ? lk(T2(...W.s)) : esc(T2(...W.s))}</p>
+      <div class="tlx-armies">${W.armies.map(a => `<span class="army-pill"><i style="background:${armyCol(a)}"></i>${esc(armyNm(a))}</span>`).join('')}</div>
+      <div class="tlx-acts">
+        <button class="tlx-play" data-tlplay="1"><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>${playing ? T2('Playing on the map', 'Αναπαραγωγή στον χάρτη') : T2('Play this war on the map', 'Αναπαραγωγή στον χάρτη')}</button>
+        <button class="tlx-btn" data-tlmap="1">${T2('Show only this war', 'Μόνο αυτός ο πόλεμος')}</button>
+      </div>
+    </section>`}
+    <div class="tlx-filt">
+      <div class="search"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+        <input id="evSearch" type="search" placeholder="${T2('Search events, places, people…', 'Αναζήτηση γεγονότων, τόπων, προσώπων…')}" autocomplete="off" value="${esc(TL.qRaw || '')}"></div>
+      <div class="tlx-fronts" id="tlFronts"></div>
+      <div class="tlx-more-f">
+        <div class="tlx-armyf">${armies.map(a => `<button class="chip sm" data-tla="${a}" title="${esc(armyNm(a))}"><i style="background:${armyCol(a)}"></i>${esc(armyNm(a))}</button>`).join('')}</div>
+        <select id="verdSel" aria-label="${T2('Printed date check', 'Έλεγχος ημερομηνίας')}"><option value="">${T2('Any date check', 'Κάθε έλεγχος')}</option>${Object.entries(VERD).map(([k, v]) => `<option value="${k}"${TL.verd === k ? ' selected' : ''}>${esc(v)}</option>`).join('')}</select>
+      </div>
+    </div>
+    <div class="tlx-count" id="tlCount"></div>
+    <div class="tlx-list" id="tlList"></div>`;
+  el.querySelectorAll('[data-tlw]').forEach(b => b.onclick = () => { TL.war = +b.dataset.tlw; TL.front = 'all'; renderTimeline(); $('#pane-events').scrollTop = 0; });
+  el.querySelector('[data-tlplay]').onclick = () => { if (typeof playSetDate === 'function'){ playSetDate(W ? W.play : '1912-09-25'); playStart(); renderTimeline(); } };
+  const sw = el.querySelector('[data-tlmap]'); if (sw) sw.onclick = () => { if (typeof setWar === 'function') setWar(String(TL.war)); };
+  const q = $('#evSearch');
+  q.oninput = () => { TL.qRaw = q.value; TL.q = norm(q.value.trim()); tlRenderList(); };
+  el.querySelectorAll('[data-tla]').forEach(b => b.onclick = () => { TL.army = TL.army === b.dataset.tla ? null : b.dataset.tla; tlRenderList(); });
+  $('#verdSel').onchange = e => { TL.verd = e.target.value; tlRenderList(); };
+  tlRenderList();
+}
+function tlPass(e){
+  if (TL.army && !(e.armies || []).some(a => a === TL.army || (TL.army === 'turkish' && a === 'ottoman'))) return false;
+  if (TL.verd && e.verified !== TL.verd) return false;
+  if (TL.q && !norm([e.title_en, e.title_el, e.place, e.place_modern, e.event, e.event_el, e.map_text, e.result,
+    ...(e.commanders || []).map(c => typeof c === 'string' ? c : c.name)].join(' ')).includes(TL.q)) return false;
+  return true;
+}
+function tlRenderList(){
+  const L = $('#tlList'); if (!L) return;
+  const searching = !!TL.q;
+  // a search looks through both wars; otherwise the war chosen above
+  const allWars = searching || TL.war === 0;
+  const base = EVENTS.filter(e => e.date_os && (allWars || tlWarOf(e) === TL.war) && tlPass(e))
+    .sort((a, b) => a.date_os.localeCompare(b.date_os) || String(a.date_os_end || '').localeCompare(String(b.date_os_end || '')));
+  const fronts = {}; base.forEach(e => fronts[tlFront(e)] = (fronts[tlFront(e)] || 0) + 1);
+  if (TL.front !== 'all' && !fronts[TL.front]) TL.front = 'all';
+  const evs = base.filter(e => TL.front === 'all' || tlFront(e) === TL.front);
+  $('#tlFronts').innerHTML = [['all', [T2('All fronts', 'Όλα τα μέτωπα')]], ...Object.keys(TL_FRONT).filter(k => fronts[k]).map(k => [k, TL_FRONT[k]])]
+    .map(([k, t]) => `<button class="chip${TL.front === k ? ' on' : ''}" data-tlf="${k}">${esc(k === 'all' ? t[0] : T2(...t))}<em>${k === 'all' ? base.length : fronts[k]}</em></button>`).join('');
+  $$('#tlFronts [data-tlf]').forEach(b => b.onclick = () => { TL.front = b.dataset.tlf; tlRenderList(); });
+  $$('#tlBody [data-tla]').forEach(b => b.classList.toggle('on', b.dataset.tla === TL.army));
+  const filtered = searching || TL.army || TL.verd || TL.front !== 'all';
+  $('#tlCount').innerHTML = filtered ? `${evs.length} ${T2(evs.length === 1 ? 'event' : 'events', 'γεγονότα')}${searching && TL.war ? ' · ' + T2('both wars', 'και οι δύο πόλεμοι') : ''} <button class="link-btn" id="tlClear">${T2('Clear filters', 'Καθαρισμός')}</button>` : '';
+  const clr = $('#tlClear'); if (clr) clr.onclick = () => { TL.q = ''; TL.qRaw = ''; TL.army = null; TL.verd = ''; TL.front = 'all'; renderTimeline(); };
+  // phases, each with its facts; the map stages slot in by date (not while filtering)
+  const phs = PHASES.filter(p => allWars || tlWarOf({war: p.war, date_os: p.date_os_start || p.date_os_end || ''}) === TL.war);
+  const phOf = e => (e.phase_id && phs.find(p => p.id === e.phase_id)) || phs.find(p => (!p.date_os_start || e.date_os >= p.date_os_start) && (!p.date_os_end || e.date_os <= p.date_os_end)) || null;
+  const groups = new Map(); phs.forEach(p => groups.set(p.id, {p, items: []}));
+  const loose = {p: null, items: []};
+  evs.forEach(e => { const p = phOf(e); (p ? groups.get(p.id) : loose).items.push({e, d: e.date_os}); });
+  if (!filtered){
+    const stages = (STG.list.main || []).filter(s => s.date_os && (!TL.war || (TL.war === 1 ? s.date_os < '1913-05-18' : s.date_os >= '1913-05-18')));
+    stages.forEach(s => { const p = phs.find(q => (!q.date_os_start || s.date_os >= q.date_os_start) && (!q.date_os_end || s.date_os <= q.date_os_end)); (p ? groups.get(p.id) : loose).items.push({s, d: s.date_os}); });
+  }
+  const G = [...groups.values(), loose].filter(g => g.items.length);
+  G.forEach(g => g.items.sort((a, b) => a.d.localeCompare(b.d) || (a.s ? -1 : 1)));
+  L.innerHTML = G.map(g => `
+      <section class="tlx-ph">
+        ${g.p ? `<header class="tlx-phh" data-ph="${esc(g.p.id)}"><div class="tlx-phk">${+g.p.war === 2 ? 'Β΄ · ' : +g.p.war === 1 ? 'Α΄ · ' : ''}${T2('Phase', 'Φάση')} ${esc(g.p.order ?? '')} · ${esc(dateRange(g.p.date_os_start, g.p.date_os_end, LANG))}</div><h3>${esc(stageTxt(g.p, 'title'))}</h3>${stageTxt(g.p, 'summary') ? `<details class="tlx-phs"><summary>${T2('About this phase', 'Για τη φάση')}</summary><p>${typeof lk === 'function' ? lk(stageTxt(g.p, 'summary')) : esc(stageTxt(g.p, 'summary'))}</p></details>` : ''}</header>` : ''}
+        <ol class="tlx-items">${g.items.map(it => it.s ? tlStageRow(it.s) : tlRow(it.e)).join('')}</ol>
+      </section>`).join('') || `<p class="hint pad">${T2('No events match these filters.', 'Κανένα γεγονός με αυτά τα φίλτρα.')}</p>`;
+  L.querySelectorAll('.tlx-it[data-tlev]').forEach(li => {
+    li.querySelector('.tlx-head').onclick = () => { const id = li.dataset.tlev; TL.open.has(id) ? TL.open.delete(id) : TL.open.add(id); li.classList.toggle('open'); li.querySelector('.tlx-more').innerHTML = TL.open.has(id) ? tlMore(evById[id]) : ''; tlWireMore(li); if (TL.open.has(id)) focusEvent(evById[id]); };
+    tlWireMore(li);
+  });
+  L.querySelectorAll('[data-tlstage]').forEach(b => b.onclick = () => { const s = STG.byId[b.dataset.tlstage]; if (!s) return; const i = STG.list[s.area].indexOf(s); STG.on && STG.idx === i ? stageOff() : showStage(s.area, i); });
+  setHud(`${evs.length} ${T2('events', 'γεγονότα')}`);
+  if (typeof PLAYBACK !== 'undefined' && PLAYBACK.on) tlSync(PLAYBACK.date, true);
+}
+function tlRow(e){
+  const k = tlKind(e), open = TL.open.has(e.id), arm = (e.armies || []).slice(0, 3);
+  const g = e.date_greg || gregOf(e.date_os), d = e.date_os, d2 = e.date_os_end && e.date_os_end !== d ? e.date_os_end : '';
+  const day = s => { const [y, m, dd] = s.split('-'); return +dd + ' ' + (LANG === 'el' ? MON_EL : MON_EN)[+m - 1] + (+y < 1912 ? ' ' + y : ''); };
+  return `<li class="tlx-it k-${k}${open ? ' open' : ''}" data-tlev="${esc(e.id)}" data-d="${esc(d)}">
+    <button class="tlx-head" aria-expanded="${open}">
+      <span class="tlx-date"><b>${day(d)}${d2 ? '–' + day(d2) : ''}</b><em>${esc(fmtD(g, LANG))}</em></span>
+      <span class="tlx-dot" style="--c:${arm.length ? armyCol(arm[0]) : '#7a6f5c'}">${TL_ICON[k]}</span>
+      <span class="tlx-txt"><b>${esc(evTitle(e))}</b>${tlRes(e) ? `<em>${esc(tlRes(e))}</em>` : ''}<i>${arm.map(a => `<s style="background:${armyCol(a)}" title="${esc(armyNm(a))}"></s>`).join('')}${esc(T2(...TL_KIND[k]))}${e.place_modern || e.place ? ' · ' + esc(e.place_modern || e.place) : ''}</i></span>
+    </button>
+    <div class="tlx-more">${open ? tlMore(e) : ''}</div>
+  </li>`;
+}
+const tlRes = e => LANG === 'el' ? e.result_el || '' : e.result || '';
+function tlMore(e){
+  if (!e) return '';
+  const cm = (e.commanders || []).map(c => typeof c === 'string' ? c : c.name).filter(Boolean);
+  return `<p>${typeof lk === 'function' ? lk(evText(e)) : esc(evText(e))}</p>
+    ${cm.length ? `<p class="tlx-cm"><b>${T2('Commanders', 'Διοικητές')}:</b> ${cm.map(c => typeof lk === 'function' ? lk(c) : esc(c)).join(', ')}</p>` : ''}
+    ${tx(e, 'significance') ? `<p class="tlx-why"><b>${T2('Why it mattered', 'Γιατί μέτρησε')}:</b> ${typeof lk === 'function' ? lk(tx(e, 'significance')) : esc(tx(e, 'significance'))}</p>` : ''}
+    <div class="tlx-acts"><button class="tlx-btn" data-tlopen="${esc(e.id)}">${T2('Full page', 'Πλήρης σελίδα')} →</button><button class="tlx-btn" data-tlfly="${esc(e.id)}">${T2('Show on the map', 'Στον χάρτη')}</button>${typeof playSetDate === 'function' ? `<button class="tlx-btn pl" data-tlday="${esc(e.date_os)}"><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>${T2('Watch this day', 'Δες αυτή τη μέρα')}</button>` : ''}</div>`;
+}
+function tlWireMore(li){
+  li.querySelectorAll('[data-tlopen]').forEach(b => b.onclick = () => openEvent(evById[b.dataset.tlopen]));
+  li.querySelectorAll('[data-tlfly]').forEach(b => b.onclick = () => focusEvent(evById[b.dataset.tlfly]));
+  li.querySelectorAll('[data-tlday]').forEach(b => b.onclick = () => { playSetDate(b.dataset.tlday); const e = evById[li.dataset.tlev]; if (e) focusEvent(e); });
+}
+function tlStageRow(s){
+  const on = STG.on && STG.cur && STG.cur.s === s;
+  return `<li class="tlx-stage${on ? ' on' : ''}" data-d="${esc(s.date_os)}"><button data-tlstage="${esc(s.id)}" title="${T2('Show the map as it was at this date', 'Ο χάρτης όπως ήταν αυτή την ημερομηνία')}">
+    <svg viewBox="0 0 20 20"><path d="M2.5 5 7.5 3l5 2 5-2v12l-5 2-5-2-5 2zM7.5 3v12M12.5 5v12"/></svg>
+    <span><em>${T2('Map snapshot', 'Ο χάρτης')} · ${esc(fmtD(s.date_os, LANG))}</em><b>${esc(stageTxt(s, 'title'))}</b></span><i>${on ? T2('shown', 'εμφανίζεται') : T2('show', 'εμφάνιση')}</i></button></li>`;
+}
+// playback → the list: mark the latest fact up to the day being played and keep it in view
+function tlSync(date, force){
+  if (TAB !== 'events' || !date || TL.q) return;
+  const w = date >= '1913-05-18' ? 2 : 1;
+  if (TL.war && w !== TL.war){ TL.war = w; TL.front = 'all'; renderTimeline(); return; }
+  const items = $$('#tlList .tlx-it');
+  let cur = null; for (const li of items) if (li.dataset.d <= date) cur = li;
+  if (cur === TL.now && !force) return;
+  if (TL.now) TL.now.classList.remove('now');
+  TL.now = cur;
+  if (cur){ cur.classList.add('now'); cur.scrollIntoView({block: 'nearest', behavior: 'smooth'}); }
+}

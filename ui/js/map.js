@@ -1,0 +1,410 @@
+/* map.js: the view (tiles, pan/zoom), overlay groups, label boxes, selection highlight, callout, base mode */
+'use strict';
+
+const CATS = {
+  C:{n:'Cities & towns', g:'Πόλεις', col:'#c62828'},
+  P:{n:'Countries & regions', g:'Χώρες/περιοχές', col:'#2e7d32'},
+  S:{n:'Seas, gulfs, lakes', g:'Θάλασσες/λίμνες', col:'#00838f'},
+  R:{n:'Rivers', g:'Ποταμοί', col:'#1565c0'},
+  M:{n:'Mountains', g:'Όρη', col:'#795548'},
+  I:{n:'Islands', g:'Νησιά', col:'#00897b'},
+  D:{n:'Dates', g:'Ημερομηνίες', col:'#c2185b'},
+  E:{n:'Naval battles', g:'Ναυμαχίες', col:'#3949ab'},
+  B:{n:'Border-year notes', g:'Σύνορα/έτη', col:'#ef6c00'},
+  L:{n:'Legend & title', g:'Υπόμνημα/τίτλος', col:'#455a64'},
+  G:{n:'Grid degrees', g:'Μοίρες', col:'#757575'},
+  Y:{n:'Symbols', g:'Σύμβολα', col:'#8e24aa'},
+  H:{n:'Handwritten marks', g:'Χειρόγραφα', col:'#f9a825'},
+};
+const AREAS = {main:'Main map', inset1878:'1878 inset', inset1913:'1913 inset', title:'Title'};
+const AREA_LONG = {main:'Main map', inset1878:'Inset · San Stefano treaty (1878)', inset1913:'Inset · borders after the wars (1913)', title:'Title & publisher blocks'};
+// main-map frame and legend box (from vectors/REPORT.md)
+// bottom extended from 8830 (printed neat line) to the 1913 inset's bottom edge, then (south_ext) beyond the sheet to Crete, the Dodecanese and Kastellorizo
+const MAIN_FRAME = [[3095,1015],[11895,1015],[11895,9109],[12950,9109],[12950,11800],[3800,11800],[3800,4440],[3095,4440]];
+// the drawn world: the sheet plus the southern extension beyond it; fit / zoom limits use it (set in initOverlay)
+const EXT_BOX = [3800, 9109, 12950, 11800], GREECE_BOX = [4250, 4700, 12950, 11780];
+let WORLD_W = 0, WORLD_H = 0;
+const LEGEND_BOX = [10465, 7630, 11895, 8830];
+
+const view = $('#view'), world = $('#world'), ov = $('#ov'), tip = $('#tip');
+let META = null, LABELS = [], byId = {};
+let S = 1, TX = 0, TY = 0;                     // screen = canvas * S + T
+const onCat = {}, onArea = {};
+let query = '';
+let MODE = sessionStorage.getItem('bw.mode2') || 'digital';  // the digital map is the main view; paper and blend are side options
+if (!['paper', 'digital', 'blend'].includes(MODE)) MODE = 'digital';
+let SCAN_OP = +(localStorage.getItem('bw.scan') || 0.45);
+const G = {};
+
+function initOverlay(){
+  WORLD_W = Math.max(META.W, EXT_BOX[2]); WORLD_H = Math.max(META.H, EXT_BOX[3]);
+  ov.setAttribute('width', WORLD_W); ov.setAttribute('height', WORLD_H); ov.setAttribute('viewBox', `0 0 ${WORLD_W} ${WORLD_H}`);
+  world.style.width = WORLD_W + 'px'; world.style.height = WORLD_H + 'px';
+  G.defs = svgEl('defs', null, ov);
+  // the lettering, label boxes, sheet veil and highlight live in a second SVG (#ovt) right above #ov, promoted to its
+  // own compositor layer (perf.css): while the view zooms, the compositor scales that layer instead of re-rasterising
+  // hundreds of haloed glyphs every frame; settle() re-rasterises it once at the final scale. #ovt mirrors #ov's classes.
+  G.ovt = svgEl('svg', {id: 'ovt', width: WORLD_W, height: WORLD_H, viewBox: `0 0 ${WORLD_W} ${WORLD_H}`});
+  ov.after(G.ovt);
+  const mirror = () => G.ovt.setAttribute('class', ov.getAttribute('class') || '');
+  mirror(); new MutationObserver(mirror).observe(ov, {attributes: true, attributeFilter: ['class']});
+  for (const k of ['base', 'stage', 'army', 'sym']) G[k] = svgEl('g', {id: 'g-' + k}, ov);
+  for (const k of ['text', 'boxes', 'texts', 'hl']) G[k] = svgEl('g', {id: 'g-' + k}, G.ovt);
+}
+
+/* ---------------- label boxes (paper mode) ---------------- */
+const visible = o => onCat[o.c] && onArea[o.a] && (!query || o.k.includes(query)) && (typeof warOkLabel !== 'function' || warOkLabel(o)) && (typeof playOkLabel !== 'function' || playOkLabel(o));
+function buildBoxes(){
+  const sorted = [...LABELS].sort((a, b) => b.area - a.area);     // small boxes on top
+  for (const o of sorted){
+    const [x0, y0, x1, y1] = o.b, p = 4;
+    const r = svgEl('rect', {x: x0 - p, y: y0 - p, width: x1 - x0 + 2 * p, height: y1 - y0 + 2 * p, rx: 4, class: 'lbox' + (o.u ? ' unc' : '')}, G.boxes);
+    r.style.stroke = CATS[o.c].col; r.style.fill = CATS[o.c].col;
+    r.onmouseenter = e => showTip(o, e); r.onmousemove = moveTip; r.onmouseleave = hideTip;
+    r.onclick = () => { if (!moved) selectLabel(o, false); };
+    o.el = r;
+  }
+}
+function labelText(o){
+  if (o.c === 'D'){ let s = o.t; if ($('#optGreg').checked && o.g) s += '  →  ' + o.g; return s; }
+  if (o.c === 'Y' && !o.t) return 'σύμβολο χάρτη';
+  return o.t;
+}
+// apply search / category / area filters to the map and the lists
+function refresh(){
+  const showBoxes = $('#optBoxes').checked, showText = $('#optText').checked;
+  G.texts.textContent = '';
+  let n = 0;
+  for (const o of LABELS){
+    const v = visible(o); if (v) n++;
+    if (o.el) o.el.style.display = (v && showBoxes) || o === SELL ? '' : 'none';
+    if (v && showText && MODE === 'paper'){
+      const [x0, y0, x1, y1] = o.b, h = Math.max(14, Math.min(60, (y1 - y0) * .55, (x1 - x0) * .25 + 10));
+      const t = svgEl('text', {x: x0, y: y0 - 8, 'font-size': h, fill: CATS[o.c].col}, G.texts); t.textContent = labelText(o);
+    }
+  }
+  setHud(`${n} of ${LABELS.length} labels`);
+  if (typeof renderPlaces === 'function') renderPlaces();
+  settleSoon();
+}
+
+/* ---------------- tooltip ---------------- */
+const VERD = {match:'✓ matches history', partial:'≈ partly matches', mismatch:'✗ differs from history', not_on_map:'not printed on the map', unverified:'? date not yet verified'};
+const VERD_SHORT = {match:'✓ match', partial:'≈ partial', mismatch:'✗ differs', not_on_map:'∅ not on map', unverified:'? unverified'};
+function showTip(o, e){
+  const c = CATS[o.c];
+  let h = `<div class="c">${c.n} · ${c.g}</div><div class="t">${esc(labelText(o))}</div>`;
+  if (o.c === 'D'){ if (o.p) h += `<div class="n">at ${esc(o.p)}</div>`; if (o.g) h += `<div class="n">modern calendar: ${esc(fmtD(o.g))}</div>`; }
+  const mn = modernName(o); if (mn) h += `<div class="n">today: ${esc(mn)}</div>`;
+  if (o.ev && o.ev.length) h += `<div class="n">${esc(o.ev[0].title_en || '')}${o.ev.length > 1 ? ` (+${o.ev.length - 1})` : ''}</div>`;
+  tipHTML(h, e);
+}
+function tipHTML(h, e){ tip.innerHTML = h; tip.style.display = 'block'; moveTip(e); }
+function moveTip(e){
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  let x = e.clientX + 14, y = e.clientY + 14;
+  if (x + w > innerWidth - 8) x = e.clientX - w - 14;
+  if (y + h > innerHeight - 8) y = e.clientY - h - 14;
+  tip.style.left = x + 'px'; tip.style.top = y + 'px';
+}
+const hideTip = () => { tip.style.display = 'none'; };
+function modernName(o){
+  const d = o.pk && DOSS[o.pk], p = o.place, h = o.hist;
+  if (d && d.names && d.names.modern_en) return d.names.modern_en + (d.names.modern_local && d.names.modern_local !== d.names.modern_en ? ' / ' + d.names.modern_local : '') + (d.country_today ? ', ' + d.country_today : '');
+  if (p && p.modern_name) return p.modern_name + (p.modern_name_local && p.modern_name_local !== p.modern_name ? ' / ' + p.modern_name_local : '') + (p.country_today ? ', ' + p.country_today : '') + (p.identified === false ? ' (uncertain)' : '');
+  if (h && h.modern_name && !/^n\/a/.test(h.modern_name)) return h.modern_name + (h.country_today && h.country_today !== 'n/a' ? ', ' + h.country_today : '');
+  return '';
+}
+
+/* ---------------- selection highlight + small callout ---------------- */
+let SELL = null;                // selected label
+let CALL = null;                // {b:[x0,y0,x1,y1], title, sub, pt?}
+function setHighlight(b, title, sub, opts = {}){
+  G.hl.textContent = ''; HLL = null;
+  CALL = b ? {b, title, sub} : null;
+  if (b){
+    const p = 10, [x0, y0, x1, y1] = b;
+    if (opts.point) svgEl('circle', {cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, class: 'hl-ring'}, G.hl);
+    else svgEl('rect', {x: x0 - p, y: y0 - p, width: x1 - x0 + 2 * p, height: y1 - y0 + 2 * p, rx: 8, class: 'hl-box'}, G.hl);
+  }
+  paintCallout();
+}
+function clearSelection(){
+  if (SELL && SELL.el) SELL.el.classList.remove('sel');
+  SELL = null; setHighlight(null); clearRouteHot(); refresh();
+}
+// × on the map: clear the selection and the item open in the History tab
+function closeSelection(){
+  clearSelection();
+  if (typeof SELF !== 'undefined') SELF = null;
+  if (typeof INFO !== 'undefined'){ INFO.cur = null; INFO.stack.length = 0; if (typeof paintInfo === 'function') paintInfo(); }
+  setHash('');
+}
+// the selection box follows the drawn lettering (its size changes with the zoom), not the box of the print
+let HLL = null;                 // labels the highlight wraps (an event: its name and its date); default: the selected label
+function fitHighlight(){
+  if (!CALL || MODE === 'paper') return;
+  const ls = (HLL || (SELL ? [SELL] : [])).filter(o => o && o.dt && o.dt.isConnected && o.dt.style.display !== 'none');
+  const boxes = [];
+  for (const o of ls){
+    let bb; try { bb = o.dt.getBBox(); } catch (_){ continue; }
+    if (!bb || !(bb.width > 0)) continue;
+    boxes.push({o, bb, m: o.dt.getCTM()});
+  }
+  if (!boxes.length) return;
+  const p = 6 / S, ext = [Infinity, Infinity, -Infinity, -Infinity];
+  G.hl.textContent = '';
+  for (const {o, bb, m} of boxes){
+    svgEl('rect', {x: bb.x - p, y: bb.y - p, width: bb.width + 2 * p, height: bb.height + 2 * p, rx: 5 / S, class: 'hl-box', transform: o.dt.getAttribute('transform') || ''}, G.hl);
+    if (!m) continue;
+    [[bb.x, bb.y], [bb.x + bb.width, bb.y], [bb.x, bb.y + bb.height], [bb.x + bb.width, bb.y + bb.height]].forEach(([x, y]) => {
+      const X = m.a * x + m.c * y + m.e, Y = m.b * x + m.d * y + m.f;
+      ext[0] = Math.min(ext[0], X - p); ext[1] = Math.min(ext[1], Y - p); ext[2] = Math.max(ext[2], X + p); ext[3] = Math.max(ext[3], Y + p);
+    });
+  }
+  if (isFinite(ext[0])){ CALL.b = ext; placeCallout(); }
+}
+function paintCallout(){
+  const c = $('#callout');
+  if (!CALL || !CALL.title){ c.hidden = true; return; }
+  c.innerHTML = `<button class="co-main" title="Show the details in the Info tab"><b>${esc(CALL.title)}</b>${CALL.sub ? `<span>${esc(CALL.sub)}</span>` : ''}</button><button class="co-x" title="Clear (Esc)" aria-label="Clear">×</button>`;
+  c.hidden = false;
+  c.querySelector('.co-main').onclick = () => { setTab('info'); if (isNarrow()) setSheet('half'); };
+  c.querySelector('.co-x').onclick = () => closeSelection();
+  placeCallout();
+}
+function placeCallout(){
+  const c = $('#callout');
+  if (!CALL || c.hidden) return;
+  const [x0, y0, x1, y1] = CALL.b, vw = view.clientWidth;
+  const cx = (x0 + x1) / 2 * S + TX, top = y0 * S + TY - 12;
+  const w = c.offsetWidth, h = c.offsetHeight;          // all reads before the writes: one layout, not three
+  c.style.left = clamp(cx - w / 2, 8, vw - w - 8) + 'px';
+  c.classList.toggle('below', top - h < 8);
+  c.style.top = (top - h < 8 ? y1 * S + TY + 14 : Math.max(8, top - h)) + 'px';
+}
+
+function selectLabel(o, fly = true, opts = {}){
+  if (!o) return;
+  if (SELL && SELL.el) SELL.el.classList.remove('sel');
+  SELL = o;
+  if (o.el){ o.el.classList.remove('sel'); void o.el.getBBox(); o.el.classList.add('sel'); o.el.parentNode.appendChild(o.el); }
+  setHighlight(o.b, labelText(o), shortModern(o));
+  setHash('id=' + o.id);
+  if (opts.info !== false) showInfo(() => infoLabel(o), {key: 'l' + o.id});
+  refresh();
+  if (MODE !== 'paper' && typeof layoutLettering === 'function'){ layoutLettering(); fitHighlight(); }
+  if (fly) flyTo(o.b);
+}
+function shortModern(o){
+  const d = o.pk && DOSS[o.pk];
+  if (d && d.names && d.names.modern_en && norm(d.names.modern_en) !== norm(o.t)) return d.names.modern_en;
+  if (o.place && o.place.modern_name) return o.place.modern_name;
+  if (o.hist && o.hist.modern_name && !/^n\/a/.test(o.hist.modern_name)) return o.hist.modern_name;
+  if (o.c === 'D' && o.p) return o.p;
+  return '';
+}
+function setHash(h){ history.replaceState(null, '', h ? '#' + h : location.pathname + location.search); }
+
+/* ---------------- base mode ---------------- */
+let PAPER_URL = null;
+function setMode(m){
+  if (!['paper', 'digital', 'blend'].includes(m)) m = 'digital';
+  MODE = m; sessionStorage.setItem('bw.mode2', m);
+  document.body.dataset.mode = m;
+  ov.classList.toggle('dig', m !== 'paper'); ov.classList.toggle('blend', m === 'blend'); ov.classList.toggle('paper', m === 'paper');
+  view.classList.toggle('dig', m !== 'paper');
+  world.style.setProperty('--scan', m === 'blend' ? SCAN_OP : 1);
+  $$('[data-mode]').forEach(b => b.classList.toggle('on', b.dataset.mode === m));
+  $('#optBoxes').checked = m === 'paper';
+  if (typeof applyModeLayers === 'function') applyModeLayers();
+  const hint = {paper:'The photographed wall map. Turn on vector layers below to draw on top of it.',
+    digital:'The map redrawn from the vector layers and the transcribed lettering.',
+    blend:'The scan shown faintly under the redrawn map.'}[m];
+  $('#modeHint').textContent = hint;
+  $('#scanRow').hidden = m !== 'blend';
+  refresh(); render(); settleSoon(true);
+  if (typeof buildLegend === 'function') buildLegend();
+}
+function setScan(v){
+  SCAN_OP = +v; localStorage.setItem('bw.scan', SCAN_OP);
+  $('#scanOp').value = $('#scanOp2').value = SCAN_OP; $('#scanOut').textContent = Math.round(SCAN_OP * 100) + '%';
+  if (MODE === 'blend') world.style.setProperty('--scan', SCAN_OP);
+}
+async function initPaper(){
+  const meta = await getJ('vectors/paper_texture.json', null);
+  const im = await imgExists('vectors/paper_texture.jpg');
+  let base = [240, 232, 211];
+  if (meta && meta.mean_color){
+    const mc = meta.mean_color;
+    base = Array.isArray(mc) ? mc.slice(0, 3) : hexRGB(mc);
+    world.style.backgroundColor = `rgb(${base.join(',')})`;
+  }
+  PAPER_URL = im ? new URL('vectors/paper_texture.jpg', location.href).href : makePaperTexture(512, base);
+  const tile = im ? (meta && meta.tile_px ? meta.tile_px : 1024) : 900;
+  world.style.setProperty('--paper-img', `url("${PAPER_URL}")`);
+  world.style.setProperty('--paper-size', tile + 'px');
+  DATA['vectors/paper_texture.jpg'] = im ? 'loaded' : 'missing';
+}
+
+/* ---------------- pan / zoom / tiles ---------------- */
+function fit(){
+  const vw = view.clientWidth, vh = view.clientHeight;
+  const ww = WORLD_W || META.W, wh = WORLD_H || META.H;       // the sheet + the southern extension
+  S = Math.min(vw / ww, vh / wh) * .98; TX = (vw - ww * S) / 2; TY = (vh - wh * S) / 2;
+}
+function clampS(s){ const mn = Math.min(view.clientWidth / (WORLD_W || META.W), view.clientHeight / (WORLD_H || META.H)) * .5; return Math.max(mn, Math.min(4, s)); }
+function zoomAt(px, py, f){
+  const ns = clampS(S * f); f = ns / S;
+  TX = px - (px - TX) * f; TY = py - (py - TY) * f; S = ns; render();
+}
+function visibleViewRect(){        // part of the view not covered by the bottom sheet
+  const vw = view.clientWidth, vh = view.clientHeight;
+  let h = vh;
+  if (isNarrow()){ const sh = $('#side').getBoundingClientRect(); h = Math.max(160, sh.top - view.getBoundingClientRect().top); }
+  return {w: vw, h};
+}
+let anim = null, FLYING = false;
+function flyTo(b, opts = {}){
+  if (!META) return;
+  const [x0, y0, x1, y1] = b, {w: vw, h: vh} = visibleViewRect();
+  const pad = opts.pad != null ? opts.pad : 4;
+  const ts = opts.scale ? clampS(opts.scale) : opts.keepScale ? S : clampS(Math.min(vw / ((x1 - x0) * pad + 1400), vh / ((y1 - y0) * pad + 1100), opts.maxS || .6));
+  const tx = vw / 2 - (x0 + x1) / 2 * ts, ty = vh / 2 - (y0 + y1) / 2 * ts;
+  const s0 = S, x0_ = TX, y0_ = TY, t0 = performance.now(), dur = opts.dur || 650;
+  cancelAnimationFrame(anim); FLYING = true;
+  const step = now => {
+    let k = Math.min(1, (now - t0) / dur); k = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+    S = s0 + (ts - s0) * k; TX = x0_ + (tx - x0_) * k; TY = y0_ + (ty - y0_) * k; render();
+    if (k < 1) anim = requestAnimationFrame(step); else { FLYING = false; settleSoon(); }
+  };
+  anim = requestAnimationFrame(step);
+}
+function inView(b){
+  const vx0 = -TX / S, vy0 = -TY / S, vx1 = vx0 + view.clientWidth / S, vy1 = vy0 + view.clientHeight / S;
+  return b[2] > vx0 && b[0] < vx1 && b[3] > vy0 && b[1] < vy1;
+}
+const tiles = new Map();
+let raf = 0, lastS = 0;
+function render(){ if (!raf) raf = requestAnimationFrame(() => { raf = 0; draw(); }); }
+// --k (1/scale) drives the screen-constant line widths of thousands of SVG nodes: changing it restyles and repaints
+// all of them, so while the view moves it is only refreshed in ~20% steps; settle() sets the exact value.
+let K_ON = 0;
+function setK(k, all){ K_ON = k; const v = k.toFixed(4); ov.style.setProperty('--k', v); if (all && G.ovt) G.ovt.style.setProperty('--k', v); }   // #ovt (lettering: sizes set by placeLabels) follows on settle
+// the lettering layer keeps the raster scale it had when the gesture began (cheap, slightly soft while zooming in);
+// dropping and restoring its layer hint makes the compositor raster it afresh at the settled scale
+let crispT = 0;
+function crispLetters(){
+  if (!G.ovt) return;
+  cancelAnimationFrame(crispT);
+  G.ovt.style.willChange = 'auto';
+  crispT = requestAnimationFrame(() => { crispT = requestAnimationFrame(() => { G.ovt.style.willChange = ''; }); });
+}
+function draw(){
+  if (!META) return;
+  placeCallout();                            // reads layout before the writes below (no forced restyle)
+  world.style.transform = `translate(${TX}px,${TY}px) scale(${S})`;
+  const k = 1 / S;
+  if (!K_ON || Math.abs(Math.log(k / K_ON)) > .18) setK(k, !K_ON);
+  if (S !== lastS){ lastS = S; settleSoon(); }
+  if (MODE === 'digital') return;            // no scan in the digital map
+  const top = META.levels.length - 1, T = META.tile;
+  let lv = Math.floor(Math.log2(1 / (S * devicePixelRatio)));
+  lv = Math.max(0, Math.min(top, lv));
+  const need = new Set();
+  const want = (L, all) => {
+    const f = 2 ** L, info = META.levels[L], span = T * f;
+    let i0 = 0, i1 = info.nx - 1, j0 = 0, j1 = info.ny - 1;
+    if (!all){
+      const vx0 = -TX / S, vy0 = -TY / S, vx1 = vx0 + view.clientWidth / S, vy1 = vy0 + view.clientHeight / S;
+      i0 = Math.max(0, Math.floor(vx0 / span)); i1 = Math.min(info.nx - 1, Math.floor(vx1 / span));
+      j0 = Math.max(0, Math.floor(vy0 / span)); j1 = Math.min(info.ny - 1, Math.floor(vy1 / span));
+    }
+    for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++){
+      const key = `${L}/${i}_${j}`; need.add(key);
+      if (!tiles.has(key)){
+        const im = new Image(); im.decoding = 'async'; im.alt = '';
+        im.style.left = i * span + 'px'; im.style.top = j * span + 'px';
+        im.style.width = Math.min(T, info.w - i * T) * f + 'px'; im.style.height = Math.min(T, info.h - j * T) * f + 'px';
+        im.style.zIndex = top - L;
+        im.src = `tiles/${key}.jpg`; tiles.set(key, im); world.insertBefore(im, ov);
+      }
+    }
+  };
+  want(top, true); if (top - 1 >= lv) want(Math.max(lv, top - 1), lv >= top - 1);
+  if (lv < top - 1) want(lv, false);
+  for (const [k, im] of tiles) if (!need.has(k)){ im.remove(); tiles.delete(k); }
+}
+
+/* zoom-dependent work (label declutter, symbol visibility) runs once the view settles */
+let settleT = 0, ZB = -1, CRISP_S = 0;
+function settleSoon(){ clearTimeout(settleT); settleT = setTimeout(settle, 110); }
+function settle(){
+  if (!META) return;
+  if (FLYING){ settleSoon(); return; }       // never re-lay the map in the middle of a flight
+  setK(1 / S, true);
+  if (typeof updateLod === 'function') updateLod();
+  const zb = S < .1 ? 0 : S < .16 ? 1 : S < .26 ? 2 : S < .45 ? 3 : S < .8 ? 4 : 5;
+  if (zb !== ZB){ ZB = zb; ov.dataset.z = zb; }
+  if (typeof layoutLettering === 'function') layoutLettering();
+  if (typeof updateFronts === 'function') updateFronts();
+  fitHighlight();
+  if (S !== CRISP_S){ CRISP_S = S; crispLetters(); }
+}
+
+let drag = null, moved = false;
+const pts = new Map();
+const UI_SEL = '.ctrl, .modebar, .mapbar, .warbar, .tools, .tools-tab, #legend, #callout, #stagechip, #playbar, [data-ui]';
+view.addEventListener('pointerdown', e => {
+  if (e.target.closest(UI_SEL)) return;
+  pts.set(e.pointerId, {x: e.clientX, y: e.clientY});
+  drag = {x: e.clientX, y: e.clientY, tx: TX, ty: TY}; moved = false; cancelAnimationFrame(anim); FLYING = false;
+});
+view.addEventListener('pointermove', e => {
+  if (!pts.has(e.pointerId)){ updateCoords(e); return; }
+  const prev = pts.get(e.pointerId); pts.set(e.pointerId, {x: e.clientX, y: e.clientY});
+  if (pts.size === 2){
+    const [a, b] = [...pts.values()], other = [...pts.entries()].find(([k]) => k !== e.pointerId)[1];
+    const d0 = Math.hypot(prev.x - other.x, prev.y - other.y), d1 = Math.hypot(a.x - b.x, a.y - b.y);
+    const r = view.getBoundingClientRect();
+    if (d0 > 0) zoomAt((a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top, d1 / d0); moved = true; return;
+  }
+  if (!drag) return;
+  const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+  if (!moved && Math.abs(dx) + Math.abs(dy) > 4){ moved = true; view.classList.add('drag'); hideTip(); try { view.setPointerCapture(e.pointerId); } catch (_){} }
+  if (moved){ TX = drag.tx + dx; TY = drag.ty + dy; render(); }
+});
+const up = e => { pts.delete(e.pointerId); if (!pts.size){ drag = null; view.classList.remove('drag'); setTimeout(() => moved = false, 0); } else { const p = [...pts.values()][0]; drag = {x: p.x, y: p.y, tx: TX, ty: TY}; } };
+view.addEventListener('pointerup', up); view.addEventListener('pointercancel', up);
+view.addEventListener('wheel', e => {
+  if (e.target.closest('#legend')) return;
+  e.preventDefault(); const r = view.getBoundingClientRect();
+  zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-e.deltaY * (e.ctrlKey ? .01 : .0018)));
+}, {passive: false});
+view.addEventListener('dblclick', e => { if (e.target.closest(UI_SEL)) return; const r = view.getBoundingClientRect(); zoomAt(e.clientX - r.left, e.clientY - r.top, 2); });
+addEventListener('resize', () => { render(); placeCallout(); });
+
+/* cursor position in degrees (vectors/georef.json), main map only */
+let GEOREF = null, hudBase = '';
+function px2ll(x, y){
+  if (!GEOREF || !GEOREF.coeffs) return null;
+  const u = (x - 7500) / 4000, v = (y - 5000) / 4000, t = [1, u, v, u * u, u * v, v * v];
+  const f = c => c.reduce((s, k, i) => s + k * t[i], 0);
+  return [f(GEOREF.coeffs.lon), f(GEOREF.coeffs.lat)];
+}
+function ll2px(lon, lat){
+  const inv = GEOREF && GEOREF.inverse && GEOREF.inverse.coeffs; if (!inv) return null;
+  const u = (lon - 24) / 4, v = (lat - 41) / 4, t = [1, u, v, u * u, u * v, v * v];
+  const f = c => c.reduce((s, k, i) => s + k * t[i], 0);
+  return [f(inv.px_x), f(inv.px_y)];
+}
+function inMain(x, y){ return (x > 3095 && x < 11895 && y > 1015 && y < 9109 && !(x < 3800 && y > 4440)) || (x > EXT_BOX[0] && x < EXT_BOX[2] && y >= EXT_BOX[1] && y < EXT_BOX[3]); }
+function updateCoords(e){
+  if (!META || !GEOREF) return;
+  const r = view.getBoundingClientRect(), x = (e.clientX - r.left - TX) / S, y = (e.clientY - r.top - TY) / S;
+  const ll = inMain(x, y) ? px2ll(x, y) : null;
+  $('#hud').innerHTML = esc(hudBase) + (ll ? ` <span class="ll">${ll[1].toFixed(2)}°N ${ll[0].toFixed(2)}°E</span>` : '');
+}
+function setHud(t){ hudBase = t; $('#hud').textContent = t; }
+// the view never scrolls: focusing or scrolling an element inside it into view (a slider, a popup) must not shift the map
+view.addEventListener('scroll', () => { if (view.scrollLeft || view.scrollTop){ view.scrollLeft = 0; view.scrollTop = 0; } });

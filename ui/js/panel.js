@@ -1,0 +1,497 @@
+/* panel.js: the sidebar: tabs, bottom sheet, Map / Places / Events / Info panes */
+'use strict';
+
+let LANG = localStorage.getItem('bw.lang') === 'el' ? 'el' : 'en';
+let TAB = 'info', PREV_TAB = 'places';
+const TAB_NAME = {info: 'History', places: 'Places', events: 'Events', tours: 'Stories'};
+const tx = (o, base) => o ? (o[base + '_' + LANG] || o[base + '_en'] || o[base + '_el'] || '') : '';
+const evTitle = e => (LANG === 'el' ? e.title_el || e.title_en : e.title_en || e.title_el) || e.place || e.id;
+const evText = e => (LANG === 'el' ? e.event_el || e.event : e.event || e.event_el) || '';
+const warName = w => w === 1 ? 'First Balkan War' : w === 2 ? 'Second Balkan War' : w === 0 ? 'Treaty / settlement' : '';
+const vbadge = v => v ? `<span class="vd ${esc(v)}" title="${esc(VERD[v] || v)}">${esc(VERD_SHORT[v] || v)}</span>` : '';
+const armyBars = arr => (arr || []).map(a => `<i class="ab" style="background:${armyCol(a)}" title="${esc(ARMY_NAME[a] || a)}"></i>`).join('');
+
+/* ---------------- tabs and the bottom sheet ---------------- */
+function setTab(t){
+  if (t === 'map'){ openTools(true); return; }
+  if (t === 'timeline') t = 'events';                    // the Timeline is now part of Events        // the old Map tab is now the Map tools drawer on the right
+  if (!TAB_NAME[t]) t = 'info';
+  if (t === 'info' && TAB !== 'info') PREV_TAB = TAB;
+  TAB = t; $('#side').dataset.tab = t;
+  $$('#tabs [data-tab]').forEach(b => { b.classList.toggle('on', b.dataset.tab === t); b.setAttribute('aria-selected', b.dataset.tab === t); });
+  $$('.pane').forEach(p => p.hidden = p.id !== 'pane-' + t);
+  if (t === 'events') renderEvents();
+  if (t === 'places') renderPlaces();
+  if (t === 'tours' && typeof renderTours === 'function') renderTours();
+  if (t === 'info') paintInfoBack();
+  if (isNarrow() && $('#side').dataset.sheet === 'peek') setSheet('half');
+}
+/* ---------------- Map tools drawer (right side): base map, map sheet, layers, labels ---------------- */
+function openTools(v){
+  const t = $('#tools'); if (!t) return;
+  t.hidden = !v; document.body.classList.toggle('tools-on', !!v);
+  localStorage.setItem('bw.tools', v ? '1' : '');
+}
+function initTools(){
+  const t = $('#tools'); if (!t) return;
+  $('#toolsTab').onclick = () => openTools(t.hidden);
+  $('#toolsClose').onclick = () => openTools(false);
+  const open = JSON.parse(localStorage.getItem('bw.tsec') || '{}');
+  $$('#tools details.tsec').forEach(d => { d.open = !!open[d.dataset.k]; d.addEventListener('toggle', () => { open[d.dataset.k] = d.open; localStorage.setItem('bw.tsec', JSON.stringify(open)); }); });
+  const MODE_T = {digital: 'Digital', paper: 'Paper', blend: 'Blend'}, FOC_T = {all: 'Whole sheet', main: 'Main map', inset1878: 'Inset 1878', inset1913: 'Inset 1913'};
+  const sync = () => { $('#tsBase').textContent = MODE_T[document.body.dataset.mode] || ''; $('#tsSheet').textContent = FOC_T[document.body.dataset.focus] || ''; };
+  new MutationObserver(sync).observe(document.body, {attributes: true, attributeFilter: ['data-mode', 'data-focus']});
+  sync();
+  openTools(localStorage.getItem('bw.tools') === '1');
+}
+function setSheet(s){
+  const side = $('#side'); side.dataset.sheet = s; side.style.height = '';
+  setTimeout(() => { render(); placeCallout(); }, 260);
+}
+function initSheet(){
+  const h = $('#sheetHandle'), side = $('#side');
+  let st = null;
+  h.addEventListener('pointerdown', e => { st = {y: e.clientY, h: side.getBoundingClientRect().height, moved: false}; h.setPointerCapture(e.pointerId); });
+  h.addEventListener('pointermove', e => {
+    if (!st) return; const dy = e.clientY - st.y; if (Math.abs(dy) > 4) st.moved = true;
+    if (st.moved){ side.style.transition = 'none'; side.style.height = clamp(st.h - dy, 56, innerHeight * .92) + 'px'; }
+  });
+  h.addEventListener('pointerup', () => {
+    if (!st) return; side.style.transition = '';
+    if (!st.moved){ const cur = side.dataset.sheet; setSheet(cur === 'peek' ? 'half' : cur === 'half' ? 'full' : 'peek'); }
+    else { const r = side.getBoundingClientRect().height / innerHeight; setSheet(r < .25 ? 'peek' : r < .68 ? 'half' : 'full'); }
+    st = null;
+  });
+}
+function setSide(open){
+  document.body.classList.toggle('side-off', !open);
+  localStorage.setItem('bw.side', open ? '' : 'off');
+  setTimeout(() => { render(); placeCallout(); }, 280);
+}
+
+/* ---------------- Map pane ---------------- */
+const PLACE_CATS = ['C', 'P', 'S', 'R', 'M', 'I', 'E', 'B'];
+function initMapPane(){
+  const cnt = {}, acnt = {};
+  LABELS.forEach(o => { cnt[o.c] = (cnt[o.c] || 0) + 1; acnt[o.a] = (acnt[o.a] || 0) + 1; });
+  $('#catChips').innerHTML = Object.entries(CATS).map(([k, c]) =>
+    `<button class="chip${onCat[k] ? ' on' : ''}" data-cat="${k}" title="${esc(c.g)} · ${cnt[k] || 0}"><i style="background:${c.col}"></i>${esc(c.n)}</button>`).join('');
+  $('#areaChips').innerHTML = Object.entries(AREAS).map(([k, n]) =>
+    `<button class="chip${onArea[k] ? ' on' : ''}" data-area="${k}" title="${esc(AREA_LONG[k])} · ${acnt[k] || 0} labels">${esc(n)}</button>`).join('');
+  $$('#catChips [data-cat]').forEach(b => b.onclick = () => { onCat[b.dataset.cat] = !onCat[b.dataset.cat]; b.classList.toggle('on'); refresh(); });
+  $$('#areaChips [data-area]').forEach(b => b.onclick = () => { onArea[b.dataset.area] = !onArea[b.dataset.area]; b.classList.toggle('on'); refresh(); });
+  $$('[data-call]').forEach(b => b.onclick = () => { const v = b.dataset.call === '1'; Object.keys(onCat).forEach(k => onCat[k] = v); $$('#catChips [data-cat]').forEach(x => x.classList.toggle('on', v)); refresh(); });
+  $$('[data-vall]').forEach(b => b.onclick = () => { const v = b.dataset.vall === '1'; VL.forEach(l => setLayer(l, v)); vshow(); syncLayerUI(); });
+  $('#optBoxes').onchange = refresh;
+  $('#optLetter').onchange = () => { settle(); };
+  $('#optFill').onchange = e => ov.classList.toggle('fill', e.target.checked);
+  $('#optText').onchange = refresh;
+  $('#optGreg').onchange = () => { refresh(); if (TAB === 'info') paintInfo(); };
+  $('#optLegend').onchange = buildLegend;
+  $$('[data-mode]').forEach(b => b.onclick = () => setMode(b.dataset.mode));
+  $('#scanOp').oninput = $('#scanOp2').oninput = e => setScan(e.target.value);
+  setScan(SCAN_OP);
+}
+function layerSwatch(l){
+  const c = l.color;
+  if (l.adv){ const dot = l.feats.some(f => String(f.properties.line_style || '').startsWith('dotted')); return lineSwatch(c, dot ? 'dot' : l.war === 2 ? 'w2' : ''); }
+  if (l.type === 'battles') return symSwatch('battle'); if (l.type === 'naval_battles') return symSwatch('naval'); if (l.type === 'landings') return symSwatch('landing');
+  if (l.type === 'sea' || l.type === 'lakes') return '<span class="sq" style="background:#b7d0d4;border-color:#5f8fa3"></span>';
+  if (l.type === 'regions') return '<span class="sq tri"></span>';
+  if (l.type === 'towns') return '<svg class="lsw" viewBox="-8 -8 16 16" width="16" height="16"><circle r="4.2" fill="#2a231c" stroke="#f6efdc" stroke-width="1.2"/></svg>';
+  if (l.geom === 'Point') return symSwatch('generic');
+  const col = l.type === 'rivers' ? '#3f78a6' : l.type === 'coastline' ? '#46708a' : l.type === 'borders' ? '#4a3b30' : l.type === 'graticule' ? '#9a8f78' : c;
+  return `<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 6H38" stroke="${col}" stroke-width="2" ${l.type === 'borders' ? 'stroke-dasharray="7 3 1.5 3"' : ''}/></svg>`;
+}
+function buildLayerUI(){
+  const idx = l => VL.indexOf(l);
+  const row = l => `<label class="lr" title="${esc(l.title + (l.title_el ? ' · ' + l.title_el : ''))}"><input type="checkbox" data-vl="${idx(l)}"><span class="sw">${layerSwatch(l)}</span><span class="ln">${esc(l.title)}</span><span class="cnt">${l.feats.length}</span></label>`;
+  const groups = [];
+  const main = VL.filter(l => l.grp === 'main');
+  for (const [th, n, nel] of THEMES){
+    const ls = main.filter(l => l.theme === th); if (!ls.length) continue;
+    let body;
+    if (th === 'military'){
+      const w1 = ls.filter(l => l.adv && l.war === 1), w2 = ls.filter(l => l.adv && l.war === 2), ops = ls.filter(l => !l.adv);
+      body = (w1.length ? `<div class="lsub">First Balkan War · Α΄</div><div class="lgrid">${w1.map(row).join('')}</div>` : '')
+        + (w2.length ? `<div class="lsub">Second Balkan War · Β΄</div><div class="lgrid">${w2.map(row).join('')}</div>` : '')
+        + (ops.length ? `<div class="lsub">Operations</div><div class="lgrid">${ops.map(row).join('')}</div>` : '');
+    } else body = `<div class="lgrid">${ls.map(row).join('')}</div>`;
+    groups.push({id: th, n, nel, ls, body, open: th === 'military'});
+  }
+  for (const [g, n, nel] of [['1878', '1878 inset · San Stefano', 'Ένθετο 1878'], ['1913', '1913 inset · after the wars', 'Ένθετο 1913']]){
+    const ls = VL.filter(l => l.grp === g); if (!ls.length) continue;
+    groups.push({id: 'ins' + g, n, nel, ls, body: `<div class="lgrid">${ls.map(row).join('')}</div>`, inset: true});
+  }
+  const closed = JSON.parse(localStorage.getItem('bw.lgclosed') || 'null');
+  $('#layerGroups').innerHTML = !groups.length ? '<p class="hint">No vector data yet.</p>' : (groups.map(g => {
+    const isOpen = closed ? !closed.includes(g.id) : g.open;
+    return `<div class="lgrp${isOpen ? '' : ' shut'}${g.inset ? ' inset' : ''}" data-g="${g.id}">
+      <div class="lg-head"><label><input type="checkbox" data-gall="${g.id}"><span class="lg-n">${esc(g.n)}</span><span class="lg-el">${esc(g.nel)}</span></label>
+      <span class="cnt" data-gcnt="${g.id}"></span><button class="chev" aria-label="Expand ${esc(g.n)}"><svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg></button></div>
+      <div class="lg-body">${g.body}</div></div>`;
+  }).join('') + '<div class="lg-insets-note hint">Insets group the two small maps on the left of the sheet.</div>');
+  LGROUPS = Object.fromEntries(groups.map(g => [g.id, g.ls]));
+  $$('#layerGroups [data-vl]').forEach(e => e.onchange = () => { setLayer(VL[e.dataset.vl], e.checked); vshow(); syncLayerUI(); });
+  $$('#layerGroups [data-gall]').forEach(e => e.onchange = () => { LGROUPS[e.dataset.gall].forEach(l => setLayer(l, e.checked)); vshow(); syncLayerUI(); });
+  $$('#layerGroups .chev').forEach(b => b.onclick = () => {
+    b.closest('.lgrp').classList.toggle('shut');
+    localStorage.setItem('bw.lgclosed', JSON.stringify($$('#layerGroups .lgrp.shut').map(x => x.dataset.g)));
+  });
+  syncLayerUI();
+}
+let LGROUPS = {};
+function syncLayerUI(){
+  $$('#layerGroups [data-vl]').forEach(e => e.checked = !!VL[e.dataset.vl].on);
+  for (const [id, ls] of Object.entries(LGROUPS)){
+    const n = ls.filter(l => l.on).length, cb = $(`[data-gall="${id}"]`);
+    if (cb){ cb.checked = n === ls.length; cb.indeterminate = n > 0 && n < ls.length; }
+    const c = $(`[data-gcnt="${id}"]`); if (c) c.textContent = `${n}/${ls.length}`;
+  }
+}
+function renderDataStatus(){
+  const files = [['tiles/meta.json', 'scan tiles'], ['labels.json', 'labels'], ['vectors/manifest.json', 'main-map vectors'], ['vectors/label_layout.json', 'lettering layout'],
+    ['vectors/paper_texture.jpg', 'paper texture'], ['vectors/georef.json', 'georeference'], ['insets/manifest.json', 'inset vectors'],
+    ['history/events.json', 'events'], ['history/phases.json', 'phases'], ['history/dossiers.json', 'place dossiers'], ['insets/dossiers.json', 'inset dossiers'],
+    ['history/label_history.json', 'label notes'], ['stages/stages.json', 'map stages'], ['insets/stages/stages.json', 'inset stages']];
+  $('#dataStatus').innerHTML = `<ul class="ds">${files.map(([f, n]) => { const s = DATA[f] || 'missing';
+    return `<li class="${s}"><i></i><span>${esc(n)}</span><code>${esc(f)}</code></li>`; }).join('')}</ul><p class="hint">Missing files light up automatically on reload once the data files are there.</p>`;
+}
+
+/* ---------------- Places pane ---------------- */
+let PCAT = 'all';
+const PCHIPS = [['all', 'All places'], ['C', 'Towns'], ['P', 'Regions'], ['S', 'Water'], ['M', 'Mountains'], ['I', 'Islands'], ['D', 'Dates'], ['L', 'Map text']];
+function initPlaces(){
+  $('#placeChips').innerHTML = PCHIPS.map(([k, n]) => `<button class="chip${k === PCAT ? ' on' : ''}" data-pc="${k}">${n}</button>`).join('');
+  $$('#placeChips [data-pc]').forEach(b => b.onclick = () => { PCAT = b.dataset.pc; $$('#placeChips .chip').forEach(x => x.classList.toggle('on', x === b)); renderPlaces(); });
+  $('#search').oninput = e => { query = norm(e.target.value.trim()); refresh(); };
+}
+function pcatPass(o){
+  if (PCAT === 'all') return PLACE_CATS.includes(o.c);
+  if (PCAT === 'S') return o.c === 'S' || o.c === 'R';
+  if (PCAT === 'L') return 'LGYHB'.includes(o.c);
+  return o.c === PCAT;
+}
+function renderPlaces(){
+  if (TAB !== 'places') return;
+  const L = $('#placeList');
+  const vis = LABELS.filter(o => visible(o) && pcatPass(o));
+  const order = Object.keys(CATS);
+  if (query) vis.sort((a, b) => (norm(a.t).startsWith(query) ? 0 : 1) - (norm(b.t).startsWith(query) ? 0 : 1) || a.t.localeCompare(b.t, 'el'));
+  else vis.sort((a, b) => a.c === b.c ? a.t.localeCompare(b.t, 'el') : order.indexOf(a.c) - order.indexOf(b.c));
+  const max = 500;
+  let lastC = null;
+  L.innerHTML = (vis.length ? '' : '<p class="hint pad">Nothing matches. Check the search, the category chips here, and the label and area filters in the Map tab.</p>')
+    + vis.slice(0, max).map(o => {
+      let hd = '';
+      if (!query && o.c !== lastC){ lastC = o.c; hd = `<div class="lh">${esc(CATS[o.c].n)} <span>${esc(CATS[o.c].g)}</span></div>`; }
+      const meta = o.c === 'D' ? [o.p, o.g ? 'modern: ' + fmtD(o.g) : ''].filter(Boolean).join(' · ') : modernName(o);
+      const nev = (o.ev || []).length, dz = o.pk && DOSS[o.pk];
+      return hd + `<div class="pl${o === SELL ? ' sel' : ''}" data-label="${o.id}"><span class="pl-dot" style="background:${CATS[o.c].col}"></span>
+        <span class="pl-m"><b>${esc(labelText(o))}</b>${o.u ? ' <span class="warn" title="partly hidden on the map">⚠</span>' : ''}<span>${esc(meta || '')}</span></span>
+        <span class="pl-r">${dz ? '<i class="dz" title="Has a dossier">❦</i>' : ''}${nev ? `<i class="nev" title="${nev} linked event(s)">${nev}</i>` : ''}<em>${esc(AREAS[o.a])}</em></span></div>`;
+    }).join('') + (vis.length > max ? `<p class="hint pad">…and ${vis.length - max} more. Narrow the search.</p>` : '');
+  const cur = L.querySelector('.pl.sel'); if (cur) cur.scrollIntoView({block: 'nearest'});
+}
+
+/* ---------------- Events pane: drawn by renderTimeline() in stages.js ---------------- */
+const EVF = {war: 'all', army: null, front: '', verd: '', q: ''};     // kept for older callers (war switch, links)
+function initEvents(){}
+const evFront = e => e.front || (e.region ? e.region.replace(/\s*\(.*\)/, '') : '');
+const FRONT_NAMES = {macedonia: 'Macedonia', thrace: 'Thrace', epirus: 'Epirus', albania: 'Albania', aegean: 'Aegean', kosovo_sanjak: 'Kosovo & Sanjak', dobruja: 'Dobruja', bulgaria: 'Bulgaria'};
+const frontName = f => FRONT_NAMES[f] || f;
+function evPass(e){
+  if (EVF.war !== 'all' && String(e.war ?? (e.inset ? 0 : '')) !== EVF.war) return false;
+  if (EVF.army && !(e.armies || []).some(a => a === EVF.army || (EVF.army === 'turkish' && a === 'ottoman'))) return false;
+  if (EVF.front && evFront(e) !== EVF.front) return false;
+  if (EVF.verd && e.verified !== EVF.verd) return false;
+  if (EVF.q && !norm([e.title_en, e.title_el, e.place, e.place_modern, e.event, e.event_el, e.map_text].join(' ')).includes(EVF.q)) return false;
+  return true;
+}
+const evDate = e => e.date_greg || gregOf(e.date_os) || '';
+function evRow(e){
+  const [y, m, d] = String(e.date_os || '').split('-');
+  return `<div class="evr${SELE === e ? ' sel' : ''}" data-ev="${esc(e.id)}" title="${esc(dateRange(e.date_greg || gregOf(e.date_os), e.date_greg_end))} (modern calendar)">
+    <div class="evr-d"><b>${d ? +d : ''}</b><span>${m ? MON_EN[+m - 1] : ''} ${y ? y.slice(2) === '12' || y.slice(2) === '13' ? "'" + y.slice(2) : y : ''}</span></div>
+    <div class="evr-m"><div class="evr-t">${esc(evTitle(e))}</div><div class="evr-s">${armyBars(e.armies)}<span>${esc(e.place_modern || e.place || '')}</span>${vbadge(e.verified)}</div></div></div>`;
+}
+function renderEvents(){
+  // the war switch on the map picks the war shown here
+  // only a change of the war switch moves the list; a re-render (language, data) keeps the war picked here
+  if (typeof TL !== 'undefined' && EVF.war !== EVF._seen){ EVF._seen = EVF.war; const w = EVF.war === '1' || EVF.war === '2' ? +EVF.war : 0; if (TL.war !== w){ TL.war = w; TL.front = 'all'; } }
+  if (TAB === 'events') renderTimeline();
+}
+
+/* ---------------- events on the map ---------------- */
+let SELE = null;
+function eventLabel(e){ return byId[e.date_label_id] || (e.label_ids || []).map(i => byId[i]).find(Boolean); }
+function focusEvent(e, opts = {}){
+  if (!e) return;
+  SELE = e;
+  const o = eventLabel(e);
+  const sub = dateRange(e.date_os, e.date_os_end) + ' O.S.';
+  if (o){
+    selectLabel(o, opts.fly !== false, {info: false});
+    const ls = [o, ...(e.label_ids || []).map(i => byId[i]).filter(x => x && x.a === o.a)];
+    const b = [Math.min(...ls.map(x => x.b[0])), Math.min(...ls.map(x => x.b[1])), Math.max(...ls.map(x => x.b[2])), Math.max(...ls.map(x => x.b[3]))];
+    setHighlight(b, evTitle(e), sub);
+    if (typeof fitHighlight === 'function'){ HLL = ls; fitHighlight(); }
+  } else if (e.xy){
+    const [x, y] = e.xy, b = [x - 20, y - 20, x + 20, y + 20];
+    setHighlight(b, evTitle(e), sub, {point: true}); if (opts.fly !== false) flyTo(b);
+  } else if (e.lat != null && GEOREF){
+    const p = ll2px(e.lon, e.lat); if (p){ const b = [p[0] - 20, p[1] - 20, p[0] + 20, p[1] + 20]; setHighlight(b, evTitle(e), sub, {point: true}); if (opts.fly !== false) flyTo(b); }
+  }
+  // the army routes of this event
+  const ids = new Set([...(e.label_ids || []), e.date_label_id].filter(x => x != null));
+  const armies = (e.armies || []).map(a => a === 'ottoman' ? 'turkish' : a);
+  const fs = FEATS.filter(fb => fb.l.adv && (fb.f.properties.label_ids || []).some(i => ids.has(i)) && (!armies.length || armies.includes(fb.l.army)));
+  fs.forEach(fb => { if (!fb.l.on){ setLayer(fb.l, true); } flash(fb); });
+  if (fs.length){ vshow(); syncLayerUI(); }
+  setHash('ev=' + encodeURIComponent(e.id));
+  $$('.evr').forEach(r => r.classList.toggle('sel', r.dataset.ev === e.id));
+}
+function openEvent(e){ if (!e) return; focusEvent(e); showInfo(() => infoEvent(e), {key: 'e' + e.id}); }
+function primaryLabel(d){
+  const ls = (d.label_ids || []).map(i => byId[i]).filter(Boolean);
+  return ls.find(o => o.a === 'main' && o.c !== 'D') || ls.find(o => o.c !== 'D') || ls[0] || null;
+}
+function openPlace(key, fly = true){
+  const d = DOSS[key]; if (!d) return;
+  const o = primaryLabel(d);
+  if (o) selectLabel(o, fly, {info: false});
+  else if (d.lat != null && GEOREF){ const p = ll2px(d.lon, d.lat); if (p){ const b = [p[0] - 30, p[1] - 30, p[0] + 30, p[1] + 30]; setHighlight(b, placeTitle(d), d.names && d.names.modern_en, {point: true}); if (fly) flyTo(b); } }
+  setHash('place=' + encodeURIComponent(key));
+  showInfo(() => infoPlace(key), {key: 'p' + key});
+}
+
+/* ---------------- Info pane ---------------- */
+const INFO = {stack: [], cur: null};
+function showInfo(fn, {key} = {}){
+  if (INFO.cur && INFO.cur.key === key && key) INFO.cur.fn = fn;
+  else { if (INFO.cur) INFO.stack.push(INFO.cur); INFO.cur = {fn, key}; if (INFO.stack.length > 40) INFO.stack.shift(); }
+  paintInfo(); setTab('info');
+  $('#pane-info').scrollTop = 0;
+}
+function paintInfo(){
+  let h;
+  try { h = INFO.cur ? INFO.cur.fn() : ''; } catch (err){ console.error(err); h = `<p class="hint pad">Could not show this item (${esc(err.message)}).</p>`; }
+  $('#infoBody').innerHTML = h || `<div class="empty"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.5"/><path d="M10 9v5M10 6.2v.1"/></svg>
+    <p>Click anything on the map, a place, a label, an army line, a stage area, or pick an item in the lists. Its story appears here.</p></div>`;
+  paintInfoBack();
+}
+function paintInfoBack(){
+  const b = $('#infoBack');
+  b.hidden = !INFO.cur;
+  b.textContent = INFO.stack.length ? '← Back' : '← ' + TAB_NAME[PREV_TAB];
+}
+function infoBack(){
+  if (INFO.stack.length){ INFO.cur = INFO.stack.pop(); paintInfo(); }
+  else setTab(PREV_TAB);
+}
+const ihead = (kicker, title, sub, extra = '') => `<header class="ih"><div class="ik">${kicker}</div><h2 class="it">${esc(title)}</h2>${sub ? `<div class="is">${sub}</div>` : ''}${extra}</header>`;
+const isec = (t, body, cls = '') => body ? `<section class="isec ${cls}"><h3 class="sh">${t}</h3>${body}</section>` : '';
+const para = s => s ? `<p class="ip">${typeof lk === 'function' ? lk(s) : esc(s)}</p>` : '';
+const lkx = s => typeof lk === 'function' ? lk(s) : esc(s);
+// sources: collapsed by default
+const srcSec = a => (a || []).length ? `<details class="isec src-d"><summary class="sh">Sources <em>${a.length}</em></summary><ul class="src">${links(a)}</ul></details>` : '';
+function links(a){
+  return (a || []).filter(Boolean).map(u => { let t = u; try { t = decodeURI(u); } catch (_){} return `<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t.replace(/^https?:\/\/(www\.)?/, '').slice(0, 90))}</a></li>`; }).join('');
+}
+const chipL = o => `<button class="chip" data-label="${o.id}" title="${esc(AREA_LONG[o.a])}"><i style="background:${CATS[o.c].col}"></i>${esc(o.t.slice(0, 28))}<em>${esc(AREAS[o.a])}</em></button>`;
+const chipF = fb => `<button class="chip" data-feat="${fb.id}"><i style="background:${fb.l.color}"></i>${esc(featTitle(fb).slice(0, 40))}</button>`;
+function placeTitle(d){ const n = d.names || {}; return n.map_el || n.modern_local || n.modern_en || '?'; }
+function placeEvents(key, o){
+  const d = DOSS[key] || {}, set = new Set();
+  EVENTS.forEach(e => { if (e.place_key === key) set.add(e); });
+  (d.timeline || []).forEach(t => t.event_id && evById[t.event_id] && set.add(evById[t.event_id]));
+  (d.key_event_ids || []).forEach(i => evById[i] && set.add(evById[i]));
+  (d.label_ids || []).forEach(i => (byId[i] && byId[i].ev || []).forEach(e => set.add(e)));
+  if (o) (o.ev || []).forEach(e => set.add(e));
+  return [...set].sort((a, b) => evDate(a).localeCompare(evDate(b)));
+}
+function infoPlace(key, o, opts = {}){
+  const d = DOSS[key]; if (!d) return '';
+  if (typeof KB !== 'undefined') KB.self = {kind: 'place', target: key};
+  const n = d.names || {}, title = placeTitle(d);
+  const alt = [n.modern_en, n.modern_local, n.ottoman_tr && 'Ott. ' + n.ottoman_tr, n.bulgarian && 'Bg. ' + n.bulgarian, ...(n.other || [])].filter((x, i, a) => x && x !== title && a.indexOf(x) === i);
+  const isCountry = d.type === 'country' || CTRL[key];
+  const col = CTRL[key];
+  let h = opts.embedded ? `<div class="embed-sep"></div>` : '';
+  h += ihead(`${esc(d.type || 'place')}${d.country_today ? ' · today ' + esc(d.country_today) : ''}${d.importance ? ` · <span class="imp" title="importance ${d.importance}/5">${'●'.repeat(d.importance)}${'○'.repeat(5 - d.importance)}</span>` : ''}`,
+    title, alt.length ? esc(alt.join(' · ')) : '', col ? `<span class="ctrl-bar" style="background:${col}"></span>` : '');
+  h += `<div class="iact">${primaryLabel(d) ? `<button class="btn" data-label="${primaryLabel(d).id}">Show on the map</button>` : ''}${d.lat != null ? `<span class="coord">${(+d.lat).toFixed(2)}°N ${(+d.lon).toFixed(2)}°E</span>` : ''}</div>`;
+  h += para(tx(d, 'overview')).replace('class="ip"', 'class="ip lead"');
+  if (isCountry){
+    h += isec('War aims', para(tx(d, 'war_aims')));
+    if ((d.commanders || []).length) h += isec('Commanders', `<ul class="kv">${d.commanders.map(c => `<li><b>${esc(c.name)}</b><span>${esc(c.role || '')}</span></li>`).join('')}</ul>`);
+    if ((d.armies || []).length) h += isec('Armies', `<ul class="kv">${d.armies.map(a => `<li><b>${esc(a.name)}</b><span>${esc([a.commander, a.theatre].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`);
+    h += isec('Gains &amp; losses', para(tx(d, 'gains_losses')));
+  }
+  const eras = [['before_1912', 'Before 1912'], ['war1', 'First Balkan War'], ['war2', 'Second Balkan War'], ['after_1913', 'After 1913']].map(([k, t]) => [t, tx(d, k), k]).filter(x => x[1]);
+  if (eras.length) h += isec('Through the wars', `<ol class="eras">${eras.map(([t, s, k]) => `<li class="era-${k}"><b>${t}</b><p>${lkx(s)}</p></li>`).join('')}</ol>`);
+  if ((d.timeline || []).length) h += isec('Timeline', `<ol class="vtl">${d.timeline.map(t => {
+    const e = t.event_id && evById[t.event_id];
+    return `<li${e ? ` data-ev="${esc(e.id)}" class="link"` : ''}><span class="vtl-d">${esc(fmtD(t.date_os))}<i>${esc(fmtD(t.date_greg || gregOf(t.date_os)))}</i></span><span class="vtl-t">${lkx(t['text_' + LANG] || t.text_en || t.text_el || (e ? evTitle(e) : ''))}${e ? ' ' + vbadge(e.verified) : ''}</span></li>`; }).join('')}</ol>`);
+  const evs = placeEvents(key, o);
+  if (evs.length) h += isec(`Events (${evs.length})`, `<div class="evl">${evs.map(evRow).join('')}</div>`);
+  if (o) h += labelBits(o);
+  const ls = (d.label_ids || []).map(i => byId[i]).filter(x => x && x !== o);
+  if (ls.length) h += isec('On the sheet', `<div class="chips">${ls.slice(0, 30).map(chipL).join('')}</div>`);
+  if (d.stats && (d.stats.population_1910s || d.stats.notes)) h += isec('Figures', `<p class="ip small">${d.stats.population_1910s ? 'Population (1910s): <b>' + esc(d.stats.population_1910s) + '</b>. ' : ''}${esc(d.stats.notes || '')}</p>`);
+  if (typeof backlinks === 'function') h += backlinks('place', key);
+  if ((d.sources || []).length) h += srcSec(d.sources);
+  return h;
+}
+// details that belong to the printed label itself
+function labelBits(o){
+  let h = '';
+  if (o.c === 'D'){
+    h += `<div class="krow"><span>Printed (Old Style)</span><b>${esc(o.t)}</b></div>`;
+    if (o.g) h += `<div class="krow"><span>Modern calendar</span><b>${esc(fmtD(o.g))}</b></div>`;
+    if (o.p){ const t = LABELS.find(x => x.t === o.p && x.c !== 'D' && x.a === o.a); h += `<div class="krow"><span>Place</span>${t ? `<button class="link-btn" data-label="${t.id}">${esc(o.p)}</button>` : `<b>${esc(o.p)}</b>`}</div>`; }
+  }
+  if (o.dates && o.dates.length) h += isec('Dates printed here', `<div class="chips">${o.dates.map(i => `<button class="chip red" data-label="${i}">${esc(byId[i].t)}${byId[i].g ? `<em>${esc(fmtD(byId[i].g))}</em>` : ''}</button>`).join('')}</div>`);
+  if (o.n) h += `<div class="note">⚠ ${esc(o.n)}</div>`;
+  if (o.feats && o.feats.length) h += isec('On the vector layers', `<div class="chips">${o.feats.slice(0, 16).map(chipF).join('')}</div>`);
+  return h;
+}
+function infoLabel(o){
+  if (o.pk && DOSS[o.pk]) return infoPlace(o.pk, o);
+  const c = CATS[o.c];
+  let h = ihead(`${esc(c.n)} · ${esc(AREA_LONG[o.a])}`, labelText(o), esc(modernName(o)));
+  h += `<div class="iact"><button class="btn" data-label="${o.id}">Show on the map</button></div>`;
+  h += labelBits(o);
+  const same = LABELS.filter(x => x !== o && x.t === o.t && x.c === o.c);
+  if (same.length) h += isec('Same name elsewhere on the sheet', `<div class="chips">${same.map(chipL).join('')}</div>`);
+  if (o.hist) h += isec('History behind this label', para(LANG === 'el' ? o.hist.summary_el || o.hist.summary_en : o.hist.summary_en || o.hist.summary_el));
+  const evs = (o.ev || []);
+  if (evs.length) h += isec(`Events (${evs.length})`, `<div class="evl">${evs.map(evRow).join('')}</div>`);
+  if (!o.hist && !evs.length && !o.place) h += `<p class="hint">No research notes for this label yet.</p>`;
+  h += `<p class="foot">Box in the merged scan: ${o.b.join(', ')} · label #${o.id}</p>`;
+  return h;
+}
+function infoEvent(e){
+  if (typeof KB !== 'undefined') KB.self = {kind: 'event', target: e.id};
+  const ph = e.phase_id && phById[e.phase_id];
+  let h = ihead(`${esc(warName(e.war) || (e.inset ? 'Treaty / settlement' : ''))}${evFront(e) ? ' · ' + esc(frontName(evFront(e))) : ''}`, evTitle(e),
+    LANG === 'el' ? esc(e.title_en || '') : esc(e.title_el || ''));
+  h += `<div class="idate">${dualDate(e.date_os, e.date_greg, e.date_os_end, e.date_greg_end)}</div>`;
+  if (e.history_date_os && e.history_date_os !== e.date_os) h += `<div class="krow warnrow"><span>Historians date it</span><b>${dualDate(e.history_date_os, e.history_date_greg)}</b></div>`;
+  if ((e.armies || []).length) h += `<div class="pills">${e.armies.map(a => `<span class="army-pill"><i style="background:${armyCol(a)}"></i>${esc(ARMY_NAME[a] || a)}</span>`).join('')}</div>`;
+  const pk = e.place_key && DOSS[e.place_key] ? e.place_key : null, o = eventLabel(e);
+  h += `<div class="iact"><button class="btn" data-evmap="${esc(e.id)}">Show on the map</button>${pk ? `<button class="btn ghost" data-place="${esc(pk)}">${esc(placeTitle(DOSS[pk]))} — dossier</button>` : o ? `<button class="btn ghost" data-label="${o.id}">${esc(o.t)}</button>` : ''}</div>`;
+  h += para(evText(e)).replace('class="ip"', 'class="ip lead"');
+  if (typeof battleCardHTML === 'function') h += battleCardHTML(e.id);   // battles.js: rich battle card
+  if (e.result) h += `<div class="krow"><span>Result</span><b>${esc(e.result)}</b></div>`;
+  h += isec('Why it mattered', para(tx(e, 'significance')));
+  if ((e.commanders || []).length) h += isec('Commanders', `<ul class="kv">${e.commanders.map(c => `<li><b>${lkx(c.name)}</b><span>${esc(ARMY_NAME[c.side] || ctrlName(ctrlKey(c.side)) || c.side || '')}</span></li>`).join('')}</ul>`);
+  if (e.forces || e.casualties) h += isec('Forces &amp; losses', (e.forces ? `<div class="krow"><span>Forces</span><b>${esc(e.forces)}</b></div>` : '') + (e.casualties ? `<div class="krow"><span>Casualties</span><b>${esc(e.casualties)}</b></div>` : ''));
+  if (ph) h += isec('Phase', `<button class="link-btn" data-phase="${esc(ph.id)}">${esc(tx(ph, 'title'))}</button><p class="ip small">${esc(dateRange(ph.date_os_start, ph.date_os_end))} O.S.</p>`);
+  h += isec('On the map', `${e.map_text ? `<div class="krow"><span>Printed</span><b>${esc(e.map_text)}</b></div>` : ''}<div class="krow"><span>Check</span>${vbadge(e.verified)}</div>${e.verification_note ? `<p class="ip small">${esc(e.verification_note)}</p>` : ''}${e.verification_en ? `<details class="more"><summary>English-language sources</summary><p class="ip small">${esc(e.verification_en)}</p></details>` : ''}${e.history_note ? `<p class="ip small">${esc(e.history_note)}</p>` : ''}`);
+  const rel = (e.related_event_ids || []).map(i => evById[i]).filter(Boolean);
+  if (rel.length) h += isec('Related events', `<div class="evl">${rel.map(evRow).join('')}</div>`);
+  const ls = [...new Set([...(e.label_ids || []), e.date_label_id])].map(i => byId[i]).filter(Boolean);
+  if (ls.length) h += isec('Labels', `<div class="chips">${ls.map(chipL).join('')}</div>`);
+  const src = [...(e.sources || []), ...(e.sources_en || [])];
+  if (typeof backlinks === 'function') h += backlinks('event', e.id);
+  if (src.length) h += srcSec([...new Set(src)]);
+  return h;
+}
+function infoFeature(fb){
+  const p = fb.f.properties, l = fb.l;
+  if (typeof KB !== 'undefined') KB.self = l.adv && p.route_id ? {kind: 'route', target: p.route_id} : null;
+  const ls = (p.label_ids || []).map(i => byId[i]).filter(Boolean);
+  let h;
+  if (l.adv){
+    const warT = `${l.war === 1 ? 'First' : 'Second'} Balkan War`, warEl = `${l.war === 1 ? 'Α΄' : 'Β΄'} Βαλκανικός πόλεμος`;
+    const named = !!(p.name_en || p.name_el);
+    h = ihead(`Army route · ${warT}${p.printed === false ? ' · <span class="added-tag" title="Not drawn on the printed map; added from historical sources">added</span>' : ''}`,
+      named ? tx(p, 'name') : `${ARMY_NAME[l.army] || l.army} army`,
+      esc(named ? (LANG === 'el' ? p.name_en || '' : p.name_el || '') : `${ARMY_NAME_EL[l.army] || ''} στρατός · ${warEl}`),
+      `<div class="lswbig">${lineSwatch(l.color, String(p.line_style || '').startsWith('dotted') ? 'dot' : l.war === 2 ? 'w2' : '')}</div>`);
+    if (p.date_os_start || p.date_greg_start) h += `<div class="idate">${dualDate(p.date_os_start, p.date_greg_start, p.date_os_end, p.date_greg_end)}</div>`;
+    h += `<div class="pills"><span class="army-pill"><i style="background:${l.color}"></i>${esc(ARMY_NAME[l.army] || l.army)} army</span></div>`;
+    const form = tx(p, 'formation');
+    if (form) h += `<div class="krow"><span>Formation</span><b>${esc(form)}</b></div>`;
+    if (p.commander) h += `<div class="krow"><span>Commander</span><b>${lkx(p.commander)}</b></div>`;
+    h += para(tx(p, 'summary')).replace('class="ip"', 'class="ip lead"');
+    h += isec('Outcome', para(tx(p, 'outcome')));
+    const route = ROUTES.get(fb.route) || [fb];
+    // the way, town by town
+    const via = (p.via || []).filter(Boolean);
+    const keyName = k => String(k).replace(/^river_/, 'river ').replace(/_/g, ' ').replace(/(^|\s)\w/g, c => c.toUpperCase());
+    if (via.length) h += isec('The way', `<ol class="via">${via.map(k => DOSS[k] ? `<li><button class="link-btn" data-place="${esc(k)}">${esc(placeTitle(DOSS[k]))}</button><span>${esc((DOSS[k].names || {}).modern_en || '')}</span></li>` : `<li><b>${esc(keyName(k))}</b></li>`).join('')}</ol>`);
+    const rls = [...new Set(route.flatMap(x => (x.f.properties.label_ids || []).map(i => byId[i]).filter(Boolean)))];
+    if (rls.length) h += isec(via.length ? 'Printed along the route' : 'Places along the route', `<div class="chips">${rls.map(chipL).join('')}</div>`);
+    const own = route.flatMap(x => (x.f.properties.event_ids || []).map(i => evById[i]).filter(Boolean));
+    const near = rls.flatMap(o => o.ev || []).filter(e => !(e.armies || []).length || e.armies.some(a => a === l.army || (l.army === 'turkish' && a === 'ottoman')));
+    const evs = [...new Set([...own, ...(own.length ? [] : near)])].sort((a, b) => evDate(a).localeCompare(evDate(b)));
+    if (evs.length) h += isec(`Battles &amp; events on this route (${evs.length})`, `<div class="evl">${evs.map(evRow).join('')}</div>`);
+    h += `<div class="krow"><span>On the print</span><b>${p.printed === false ? 'not drawn — added from historical sources' : esc((p.line_style || '—') + (p.arrow && p.arrow !== 'none' ? ', with arrowhead' : ''))}</b></div>`;
+    if (p.confidence != null) h += `<div class="krow"><span>Confidence</span><b>${Math.round(p.confidence * 100)}%</b></div>`;
+    if (p.route_id && typeof backlinks === 'function') h += backlinks('route', p.route_id);
+    if ((p.sources || []).length) h += srcSec(p.sources);
+    h += `<p class="ip small muted">The print notes: «Όλαι αι γραμμαί κατευθύνσεως αφορούν μόνον προελάσεις στρατευμάτων» — the direction lines show troop advances only.</p>`;
+  } else {
+    h = ihead(esc(l.title_el ? `${l.title} · ${l.title_el}` : l.title), featTitle(fb), esc(p.kind || ''));
+    const hasHist = (p.event_ids || []).length > 0;
+    if (p.note && !hasHist) h += `<p class="ip small">${esc(p.note)}</p>`;
+    if (p.confidence != null && !hasHist) h += `<div class="krow"><span>Tracing confidence</span><b>${Math.round(p.confidence * 100)}%</b></div>`;
+    if (ls.length) h += isec(hasHist ? 'On the map' : 'Labels', `<div class="chips">${ls.map(chipL).join('')}</div>`);
+    const own = (p.event_ids || []).map(i => evById[i]).filter(Boolean);
+    const evs = own.length ? own : [...new Set(ls.flatMap(o => o.ev || []))];
+    if (own.length) h = h.replace('</header>', `</header>${own[0] ? `<div class="idate">${dualDate(own[0].date_os, own[0].date_greg, own[0].date_os_end, own[0].date_greg_end)}</div>` : ''}`);
+    if (own.length && evText(own[0])) h += para(evText(own[0])).replace('class="ip"', 'class="ip lead"');
+    if (typeof battleCardsHTML === 'function' && (own.length || l.type === 'battles' || l.type === 'naval_battles')) h += battleCardsHTML(evs.map(e => e.id));   // battles.js
+    if (evs.length) h += isec(`Events (${evs.length})`, `<div class="evl">${evs.map(evRow).join('')}</div>`);
+  }
+  return h;
+}
+function infoStageFeature(f, s){
+  const p = f.properties || {};
+  let h = ihead(`Stage · ${esc(fmtD(s.date_os))} O.S.`, stageFeatTitle(f), esc(stageTxt(s, 'title')));
+  if (p.kind === 'control'){ const k = ctrlKey(p.controller); h += `<div class="krow"><span>Held by</span><b><i class="dot" style="background:${CTRL[k] || '#aaa'}"></i>${esc(ctrlName(k, LANG) || p.controller || '')}</b></div>`; }
+  if (p.kind === 'change') h += `<div class="krow"><span>Changed hands</span><b>${esc(ctrlName(ctrlKey(p.from), LANG) || p.from)} → ${esc(ctrlName(ctrlKey(p.to), LANG) || p.to)}</b></div>`;
+  if (p.kind === 'siege') h += `<div class="krow"><span>Besieger</span><b>${esc(ctrlName(ctrlKey(p.besieger), LANG) || p.besieger || '')}</b></div><div class="krow"><span>Defender</span><b>${esc(ctrlName(ctrlKey(p.defender), LANG) || p.defender || '')}</b></div>`;
+  if (p.note) h += `<p class="ip small">${esc(p.note)}</p>`;
+  const evs = (p.event_ids || []).map(i => evById[i]).filter(Boolean);
+  if (evs.length) h += isec('Events', `<div class="evl">${evs.map(evRow).join('')}</div>`);
+  h += `<div class="iact"><button class="btn ghost" data-stage="${esc(s.id)}">Open this stage in the Timeline</button></div>`;
+  return h;
+}
+
+/* ---------------- one delegated click handler for all links in the sidebar ---------------- */
+function initPanel(){
+  $$('#tabs [data-tab]').forEach(b => b.onclick = () => setTab(b.dataset.tab));
+  $$('#langSeg [data-lang]').forEach(b => b.onclick = () => setLang(b.dataset.lang));
+  $('#infoBack').onclick = infoBack;
+  $('#sideHide').onclick = () => isNarrow() ? setSheet('peek') : setSide(false);
+  $('#sideShow').onclick = () => isNarrow() ? setSheet($('#side').dataset.sheet === 'peek' ? 'half' : 'peek') : setSide(!document.body.classList.contains('side-off') ? false : true);
+  if (localStorage.getItem('bw.side') === 'off' && !isNarrow()) document.body.classList.add('side-off');
+  initSheet();
+  $('#side').addEventListener('click', e => {
+    const a = e.target.closest('[data-label],[data-ev],[data-place],[data-feat],[data-stage],[data-evmap],[data-phase]');
+    if (!a) return;
+    const d = a.dataset;
+    if (d.label != null){ const o = byId[d.label]; if (o){ if (TAB === 'info' && a.classList.contains('btn')) flyTo(o.b); else selectLabel(o, true); } }
+    else if (d.evmap){ focusEvent(evById[d.evmap]); if (isNarrow()) setSheet('peek'); }
+    else if (d.ev){ openEvent(evById[d.ev]); }
+    else if (d.place) openPlace(d.place, true);
+    else if (d.feat != null){ const fb = FEATS[+d.feat]; if (fb){ if (!fb.l.on){ setLayer(fb.l, true); vshow(); syncLayerUI(); } flyTo(fb.b); openFeature(fb); } }
+    else if (d.stage){ const s = STG.byId[d.stage]; if (s){ setTab('events'); showStage(s.area, STG.list[s.area].indexOf(s)); } }
+    else if (d.phase){ const ph = phById[d.phase]; if (ph && typeof TL !== 'undefined'){ TL.war = +ph.war === 2 ? 2 : 1; TL.front = 'all'; } setTab('events'); const h = ph && $(`.tlx-phh[data-ph="${ph.id}"]`); if (h) h.scrollIntoView({block: 'start'}); }
+  });
+  addEventListener('keydown', e => {
+    if (e.target.matches('input,select,textarea') && e.key !== 'Escape') return;
+    if (e.key === '/'){ e.preventDefault(); setTab('places'); $('#search').focus(); }
+    if (e.key === 'Escape'){ if (document.activeElement === $('#search') && $('#search').value){ $('#search').value = ''; query = ''; refresh(); } else { clearSelection(); SELE = null; SELF = null; setHash(''); } document.activeElement.blur(); }
+  });
+}
+function setLang(l){
+  LANG = l === 'el' ? 'el' : 'en'; localStorage.setItem('bw.lang', LANG);
+  $$('#langSeg [data-lang]').forEach(b => b.classList.toggle('on', b.dataset.lang === LANG));
+  paintInfo(); renderEvents(); renderTimeline(); if (STG.on) drawStage();
+  if (typeof PLAYBACK !== 'undefined' && PLAYBACK.on){ pbBar(); PLAYBACK.nowKey = ''; pbPaint(); }
+  if (typeof renderTours === 'function' && TAB === 'tours') renderTours();
+}

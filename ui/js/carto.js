@@ -1,0 +1,589 @@
+/* carto.js: vector layers and the cartography of the Digital map (base, towns, symbols, army routes, lettering, legend) */
+'use strict';
+
+// data shared by every module (filled in main.js)
+let DOSS = {}, LAYOUT = {}, EVENTS = [], evById = {}, PHASES = [], phById = {};
+
+const THEMES = [
+  ['physical', 'Physical', 'Φυσικά'], ['political', 'Political', 'Πολιτικά'], ['military', 'Military', 'Στρατιωτικά'],
+  ['places', 'Places', 'Οικισμοί'], ['reference', 'Reference', 'Αναφορά'], ['other', 'Other', 'Άλλα']
+];
+const baseType = layer => String(layer || '').replace(/^(1878|1913)_/, '');
+function themeOf(t){
+  if (/advance|battle|landing|naval|siege|front|army|fort/.test(t)) return 'military';
+  if (/coast|sea|lake|river|mount|relief|marsh|water|island/.test(t)) return 'physical';
+  if (/region|border|countr|state|territor/.test(t)) return 'political';
+  if (/town|cit|place|village/.test(t)) return 'places';
+  if (/grati|frame|grid|neat|legend/.test(t)) return 'reference';
+  return 'other';
+}
+const DRAW_ORDER = {sea: 0, lakes: 2, regions: 1, rivers: 4, coastline: 5, borders: 6, graticule: 7, frame: 8};
+const PAPER_ON = new Set(['battles', 'landings', 'naval_battles']);
+const VL = [];                     // vector layers
+let FEATS = [];                    // every drawn feature {id, f, l, el, b, ...}
+const ROUTES = new Map();
+const modeKey = () => MODE === 'paper' ? 'paper' : 'digital';
+
+/* ---------------- loading ---------------- */
+async function loadVectors(){
+  const sets = [['vectors/', await getJ('vectors/manifest.json', [])], ['insets/', await getJ('insets/manifest.json', [])]];
+  const jobs = [];
+  for (const [dir, man] of sets) for (const m of (Array.isArray(man) ? man : [])){
+    if (!m || !m.file || !/\.(geo)?json$/i.test(m.file)) continue;      // the manifest also lists images (paper texture)
+    const lodUrl = LOD_SKIP.test(baseType(m.layer)) || !/\.geojson$/.test(m.file) ? null : (dir === 'vectors/' ? 'vectors/lod/' : 'vectors/lod/insets/') + m.file;
+    jobs.push(Promise.all([getJ(dir + m.file, null), lodUrl ? getJ(lodUrl, null) : null]).then(([gj, lod]) => ({dir, m, gj, lod})));
+  }
+  const res = await Promise.all(jobs);
+  LOD.lv = lodLevel(S);
+  for (const {dir, m, gj, lod} of res){
+    if (!gj || !Array.isArray(gj.features)) continue;
+    attachLod(gj, lod);
+    const feats = gj.features.filter(f => f && f.geometry);
+    const tag = String(m.inset || m.area || (feats[0] && feats[0].properties && feats[0].properties.inset) || m.file);
+    const grp = dir === 'vectors/' ? 'main' : tag.includes('1878') ? '1878' : '1913';
+    const type = baseType(m.layer);
+    const base = {type, layer: m.layer, geom: m.geom || (feats[0] && feats[0].geometry.type) || '', color: m.color || '#555',
+      title: (m.title_en || m.layer).replace(/\s*\((18|19)\d\d inset\)/, ''), title_el: m.title_el || '', dir, grp, theme: themeOf(type)};
+    if (type === 'advances'){
+      const by = {};
+      feats.forEach(f => { const p = f.properties || {}, k = (p.army || 'unknown') + '|' + (p.war || 1); (by[k] = by[k] || []).push(f); });
+      Object.entries(by).sort().forEach(([k, fs]) => { const [a, w] = k.split('|');
+        VL.push({...base, key: dir + 'adv_' + k, adv: true, army: a, war: +w, color: armyCol(a),
+          title: `${ARMY_NAME[a] || a} army`, title_el: `${ARMY_NAME_EL[a] || a} στρατός`, feats: fs,
+          onBy: {paper: grp === 'main', digital: true}}); });
+    } else {
+      VL.push({...base, key: dir + m.layer, feats,
+        onBy: {paper: grp === 'main' && PAPER_ON.has(type), digital: !(grp === 'main' && type === 'frame' && false)}});
+    }
+  }
+  // the main map's neat line (not in the data: from the frame given in vectors/REPORT.md)
+  if (VL.some(l => l.grp === 'main'))
+    VL.push({type: 'frame', layer: 'frame', key: 'main_frame', geom: 'Polygon', color: '#2a231c', title: 'Map frame', title_el: 'Πλαίσιο', grp: 'main', theme: 'reference',
+      feats: [{type: 'Feature', properties: {name: 'Main map frame'}, geometry: {type: 'Polygon', coordinates: [[...MAIN_FRAME, MAIN_FRAME[0]]]}}], onBy: {paper: false, digital: true}});
+  VL.forEach(l => l.on = l.onBy[modeKey()]);
+  drawVectors();
+}
+
+/* ---------------- level of detail ----------------
+   vectors/lod/<file> (built by a script from the source files, same feature order) holds each polygon / line simplified
+   at 1.4 and 4 canvas px. Zoomed out, where those are under ~0.5 screen px, the paths draw the lighter geometry; the
+   full geometry comes back when zooming in (swapped once the view settles). A feature whose bbox no longer matches
+   its source (the data was edited after the LOD was built) keeps its full geometry. */
+const LOD = {lv: 0, tol: [0, 1.4, 4], reg: []};
+const LOD_SKIP = /^(borders|advances|towns|battles|landings|naval_battles|frame|graticule)$/;
+function lodLevel(s){ let lv = 0; for (let i = 1; i < LOD.tol.length; i++) if (LOD.tol[i] * s <= .56) lv = i; return lv; }
+function attachLod(gj, lod){
+  if (!lod || !Array.isArray(lod.f) || lod.f.length !== gj.features.length) return;
+  if (Array.isArray(lod.tol)) LOD.tol = [0, ...lod.tol];
+  gj.features.forEach((f, i) => {
+    const e = lod.f[i];
+    if (!f || !f.geometry || !e || !Array.isArray(e.g) || !e.b) return;
+    const b = bboxOf(f.geometry.coordinates);
+    if (b.every((v, j) => Math.abs(v - e.b[j]) < .01)) f._lod = e.g;
+  });
+}
+function featD(f, lv){
+  const c = f._dc || (f._dc = []), L = lv && f._lod && f._lod[lv - 1] ? lv : 0;
+  return c[L] ?? (c[L] = geomD(L ? {type: f.geometry.type, coordinates: f._lod[L - 1]} : f.geometry));
+}
+// the path data of these features at the current level; the element follows later level changes
+function lodPath(el, fs){ if (fs.some(f => f._lod)) LOD.reg.push({el, fs}); return fs.map(f => featD(f, LOD.lv)).join(''); }
+function updateLod(){
+  const lv = lodLevel(S);
+  if (lv === LOD.lv) return;
+  LOD.lv = lv;
+  for (const r of LOD.reg) r.el.setAttribute('d', r.fs.map(f => featD(f, lv)).join(''));
+}
+
+/* ---------------- drawing ---------------- */
+function drawVectors(){
+  addSymbolDefs();
+  const rank = l => l.adv ? 100 : (l.geom === 'Point' ? 200 : (DRAW_ORDER[l.type] ?? 3) + (l.grp === 'main' ? 0 : 20));
+  [...VL].sort((a, b) => rank(a) - rank(b)).forEach(l => {
+    const parent = l.adv ? G.army : (l.geom === 'Point' ? G.sym : G.base);
+    l.g = svgEl('g', {class: `vl t-${l.type} grp-${l.grp} th-${l.theme}`}, parent);
+    l.feats.forEach(f => drawFeat(l, f));
+  });
+  decorate();
+  buildRoutes();
+  // labels <-> features
+  VL.forEach(l => l.feats.forEach(f => (f.properties.label_ids || []).forEach(i => { const o = byId[i]; if (o && f._fb) (o.feats = o.feats || []).push(f._fb); })));
+  vshow();
+}
+function featCtrl(p){
+  if (/untinted|uncolou?red/i.test(p.name || '')) return 'neutral_zone';
+  return ctrlKey(p.controller, p.country, p.name, p.name_el);
+}
+function drawFeat(l, f){
+  const g = f.geometry, p = f.properties = f.properties || {};
+  const fb = {id: FEATS.length, f, l}; FEATS.push(fb); f._fb = fb;
+  fb.b = bboxOf(g.coordinates);
+  const col = l.adv ? l.color : (p.color || l.color);
+  if (g.type === 'Polygon' || g.type === 'MultiPolygon'){
+    // the frame's soft shadow: three faint wide strokes instead of a drop-shadow filter over the whole map
+    if (l.type === 'frame') [11, 6, 3].forEach(w => svgEl('path', {d: geomD(g), class: 'frame-halo h' + w}, l.g));
+    const e = svgEl('path', {class: 'poly', 'fill-rule': 'evenodd'}, l.g);
+    e.setAttribute('d', lodPath(e, [f]));
+    e.style.setProperty('--c', col);
+    if (l.type === 'regions'){
+      const k = fb.ctrl = featCtrl(p);
+      e.style.setProperty('--tint', k ? (k === 'neutral_zone' ? '#e8e1cf' : printTint(k, p)) : mix(col, PAPER, .3));
+      if (k && /^#[0-9a-f]{6}$/i.test(p.color || '') && !PRINT_COL[k]) PRINT_COL[k] = p.color;
+      e.onclick = ev => { if (!moved && MODE !== 'paper') openFeature(fb, ev); };
+    }
+    fb.el = e;
+  } else if (g.type === 'LineString' || g.type === 'MultiLineString'){
+    const d = geomD(g);
+    if (l.adv){
+      // naval moves (added, not on the print): a dash-dot line over the sea, in either war
+      const st = String(p.line_style || ''), cls = st === 'naval' ? ' nav' : st.startsWith('dotted') ? ' dot' : l.war === 2 ? ' w2' : '';
+      fb.case = svgEl('path', {d, class: 'adv-case' + cls}, l.g);
+      if (cls === ' nav') fb.case.style.strokeOpacity = '.55';
+      // the print's "ladder" (Montenegrin, Romanian): a rail with cross ticks
+      if (cls === ' dot'){ fb.rail = svgEl('path', {d, class: 'adv-rail'}, l.g); fb.rail.style.stroke = col; }
+      const e = svgEl('path', {d, class: 'adv' + cls + (p.printed === false ? ' added' : '')}, l.g);
+      e.style.stroke = col;
+      if (cls === ' nav') e.style.strokeDasharray = 'calc(12px * var(--k)) calc(4px * var(--k)) calc(2.5px * var(--k)) calc(4px * var(--k))';
+      if (p.arrow === 'end' || p.arrow === 'both') e.setAttribute('marker-end', `url(#ah_${l.army})`);
+      if (p.arrow === 'start' || p.arrow === 'both') e.setAttribute('marker-start', `url(#ah_${l.army})`);
+      fb.el = e;
+      hookFeat(svgEl('path', {d, class: 'adv-hit'}, l.g), fb);
+    } else {
+      let cls = 'line';
+      if (l.type === 'borders'){
+        const k = String(p.kind || '');
+        cls += /new|sanstefano|treaty/.test(k) ? ' b-new' : /old|constantinople|pre-war|1912/.test(k) ? ' b-old' : /maritime/.test(k) ? ' b-sea' : '';
+      }
+      const e = svgEl('path', {class: cls}, l.g); e.setAttribute('d', lodPath(e, [f])); e.style.setProperty('--c', col); fb.el = e;
+    }
+  } else if (g.type === 'Point'){
+    const [x, y] = g.coordinates;
+    if (l.type === 'towns'){
+      const r = fb.rank = townRank(p);
+      const e = svgEl('circle', {cx: x, cy: y, class: 'town r' + r}, l.g);
+      if (r === 5) svgEl('circle', {cx: x, cy: y, class: 'town-c'}, l.g);
+      fb.el = e; hookFeat(e, fb);
+      (p.label_ids || []).forEach(i => { const o = byId[i]; if (o && !o.town) o.town = fb; });
+    } else {
+      const sym = l.type === 'battles' ? 'battle' : l.type === 'naval_battles' ? 'naval' : l.type === 'landings' ? 'landing' : 'generic';
+      const e = svgEl('g', {class: 'sym s-' + sym}, l.g);
+      e.style.setProperty('--x', x + 'px'); e.style.setProperty('--y', y + 'px');
+      svgEl('use', {href: '#sym-' + sym}, e);
+      fb.el = e; hookFeat(e, fb);
+    }
+  }
+}
+// the base (1912) map keeps the hand-coloured tints of the print: orange Greece, pale yellow Ottoman lands, pink Bulgaria …
+const PRINT_COL = {};
+function printTint(k, p){
+  if (p && /^#[0-9a-f]{6}$/i.test(p.color || '') && /1912/.test(p.kind || '')) return mix(p.color, PAPER, .12);
+  return PRINT_COL[k] ? mix(PRINT_COL[k], PAPER, .12) : tint(CTRL[k], .58);
+}
+const printEdge = k => PRINT_COL[k] ? mix(PRINT_COL[k], '#3a2614', .32) : CTRL[k];
+function townRank(p){
+  if (p.rank != null && isFinite(+p.rank)) return clamp(Math.round(+p.rank), 1, 5);
+  const s = String(p.rank || '') + ' ' + String(p.symbol || '') + ' ' + String(p.kind || '');
+  if (/double/.test(s)) return 5;
+  if (/capital/.test(s)) return 5;
+  if (/\bcity|large/.test(s)) return 4;
+  if (/village|hamlet/.test(s)) return 1;
+  const d = +p.symbol_diam_px || 0;
+  return d >= 26 ? 4 : d >= 17 ? 3 : 2;
+}
+// water lining along the coasts and the colour ribbons along borders: the hand-coloured look of the print
+function decorate(){
+  for (const grp of ['main', '1878', '1913']){
+    const sea = VL.find(l => l.grp === grp && l.type === 'sea');
+    if (sea && sea.feats.length){
+      const id = 'clip-sea-' + grp, cp = svgEl('clipPath', {id}, G.defs);
+      const ce = svgEl('path', {'clip-rule': 'evenodd'}, cp); ce.setAttribute('d', lodPath(ce, sea.feats));
+      const coast = VL.find(l => l.grp === grp && l.type === 'coastline');
+      const cf = coast && coast.feats.length ? coast.feats : sea.feats;
+      const rg = svgEl('g', {class: 'ripples', 'clip-path': `url(#${id})`}, sea.g);
+      [[90, .07], [54, .09], [26, .13], [9, .2]].forEach(([w, o]) => { const e = svgEl('path', {class: 'rip', 'stroke-width': w, 'stroke-opacity': o}, rg); e.setAttribute('d', lodPath(e, cf)); });
+    }
+    const reg = VL.find(l => l.grp === grp && l.type === 'regions');
+    if (reg){
+      const by = {};
+      reg.feats.forEach(f => { const k = f._fb && f._fb.ctrl; if (k && k !== 'neutral_zone') (by[k] = by[k] || []).push(f); });
+      const rg = svgEl('g', {class: 'ribbons'}, reg.g);
+      Object.entries(by).forEach(([k, fs]) => {
+        const id = `clip-${grp}-${k}`, cp = svgEl('clipPath', {id}, G.defs);
+        const ce = svgEl('path', {'clip-rule': 'evenodd'}, cp); ce.setAttribute('d', lodPath(ce, fs));
+        const e = svgEl('path', {class: 'ribbon', 'clip-path': `url(#${id})`, 'stroke-width': grp === 'main' ? 46 : 22}, rg);
+        e.setAttribute('d', lodPath(e, fs));
+        e.style.stroke = printEdge(k);
+      });
+    }
+  }
+}
+function addSymbolDefs(){
+  if ($('#sym-battle')) return;
+  let h = '';
+  Object.keys(ARMY_CTRL).forEach(a => {
+    h += `<marker id="ah_${a}" viewBox="0 0 12 12" refX="5" refY="6" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M1,1.2 L11,6 L1,10.8 L3.2,6 z" fill="${armyCol(a)}" stroke="#f7f1e2" stroke-width="1" stroke-linejoin="round"/></marker>`;
+  });
+  h += `<g id="sym-battle"><circle r="13" fill="#fbf6ea" fill-opacity=".9" stroke="#a3241b" stroke-width="1.2"/><path d="M-7,-7 L7,7 M7,-7 L-7,7 M-9.5,-3.5 L-3.5,-9.5 M3.5,-9.5 L9.5,-3.5" stroke="#a3241b" stroke-width="2.4" stroke-linecap="round" fill="none"/></g>`;
+  h += `<g id="sym-naval"><circle r="11" fill="#fbf6ea" stroke="#1f3f79" stroke-width="2.6"/><circle r="3.6" fill="#1f3f79"/></g>`;
+  h += `<g id="sym-landing"><circle r="13" fill="#fbf6ea" fill-opacity=".9" stroke="#1f3f79" stroke-width="1.2"/><path d="M0,-6.5 V7.5 M-5,-3 H5 M-8,1.5 Q-7,8.5 0,8 Q7,8.5 8,1.5" stroke="#1f3f79" stroke-width="2" fill="none" stroke-linecap="round"/><circle cy="-8.2" r="2" fill="none" stroke="#1f3f79" stroke-width="1.6"/></g>`;
+  h += `<g id="sym-generic"><circle r="7" fill="#fbf6ea" stroke="#3a2f25" stroke-width="2.2"/></g>`;
+  h += `<g id="sym-siege"><circle r="10" fill="var(--def,#ddd)" stroke="var(--bes,#555)" stroke-width="4.5" stroke-dasharray="3.2 2.4"/><circle r="3" fill="var(--bes,#555)"/></g>`;
+  G.defs.insertAdjacentHTML('beforeend', h);
+}
+
+/* ---------------- army routes: whole-route hover ---------------- */
+function buildRoutes(){
+  const adv = FEATS.filter(fb => fb.l.adv);
+  const par = adv.map((_, i) => i), find = i => par[i] === i ? i : (par[i] = find(par[i]));
+  const ends = fb => { const g = fb.f.geometry, c = g.type === 'LineString' ? g.coordinates : g.coordinates.flat(); return [c[0], c[c.length - 1]]; };
+  const E = adv.map(ends);
+  for (let i = 0; i < adv.length; i++) for (let j = i + 1; j < adv.length; j++){
+    const a = adv[i], b = adv[j];
+    if (a.l !== b.l) continue;
+    const ra = a.f.properties.route_id, rb = b.f.properties.route_id;
+    let join = ra != null && ra === rb;
+    if (!join && ra == null) for (const p of E[i]) for (const q of E[j]) if (Math.hypot(p[0] - q[0], p[1] - q[1]) < 95) join = true;
+    if (join) par[find(i)] = find(j);
+  }
+  ROUTES.clear();
+  adv.forEach((fb, i) => { const r = find(i); fb.route = r; if (!ROUTES.has(r)) ROUTES.set(r, []); ROUTES.get(r).push(fb); });
+}
+function routeHot(fb, on){
+  clearRouteHot();
+  if (!on || !fb || fb.route == null) return;
+  G.army.classList.add('hot');
+  ROUTES.get(fb.route).forEach(x => { x.el.classList.add('hot'); if (x.case) x.case.classList.add('hot'); if (x.rail) x.rail.classList.add('hot'); });
+}
+function clearRouteHot(){ G.army && G.army.classList.remove('hot'); $$('#g-army .hot').forEach(e => e.classList.remove('hot')); }
+
+/* ---------------- feature hover/click ---------------- */
+function featTitle(fb){
+  const p = fb.f.properties, l = fb.l;
+  if (l.adv) return p.name_en || p.name_el ? tx(p, 'name') : `${ARMY_NAME[l.army] || l.army} army · ${l.war === 1 ? 'First' : 'Second'} Balkan War`;
+  if (l.type === 'towns'){ const o = (p.label_ids || []).map(i => byId[i]).find(Boolean); return (o ? o.t : p.name) || 'Town'; }
+  if (l.type === 'regions'){ const k = fb.ctrl; return k ? ctrlName(k) + (p.kind && /1912/.test(p.kind) ? ' (1912)' : '') : (p.name || 'Region'); }
+  return (p.name ? p.name + ' · ' : '') + l.title;
+}
+function hookFeat(el, fb){
+  el.onmouseenter = e => {
+    if (fb.l.adv) routeHot(fb, true);
+    const p = fb.f.properties, ls = (p.label_ids || []).map(i => byId[i]).filter(Boolean);
+    tipHTML(`<div class="c">${esc(fb.l.title)}${fb.l.adv ? ' · ' + (fb.l.war === 1 ? '1st' : '2nd') + ' war' : ''}</div><div class="t">${esc(featTitle(fb))}</div>`
+      + (ls.length && !fb.l.adv ? '' : ls.length ? `<div class="n">${ls.slice(0, 6).map(o => esc(o.t)).join(' · ')}</div>` : ''), e);
+  };
+  el.onmousemove = moveTip;
+  el.onmouseleave = () => { if (fb.l.adv && !(SELF && SELF.route === fb.route)) clearRouteHot(); hideTip(); };
+  el.onclick = e => { if (!moved) openFeature(fb, e); };
+}
+let SELF = null;                         // selected feature
+function openFeature(fb, e){
+  const p = fb.f.properties;
+  // a town opens its label; a region opens its country
+  if (fb.l.type === 'towns'){ const o = (p.label_ids || []).map(i => byId[i]).find(Boolean); if (o) return selectLabel(o, false); }
+  if (SELL && SELL.el) SELL.el.classList.remove('sel'); SELL = null;
+  SELF = fb;
+  if (fb.l.adv) routeHot(fb, true); else clearRouteHot();
+  let b = fb.b;
+  if (e && (fb.l.adv || fb.l.type === 'regions')){ const r = view.getBoundingClientRect(), x = (e.clientX - r.left - TX) / S, y = (e.clientY - r.top - TY) / S; b = [x - 4, y - 4, x + 4, y + 4]; }
+  const pt = fb.l.geom === 'Point' || fb.l.adv || fb.l.type === 'regions';
+  setHighlight(fb.l.type === 'regions' ? null : b, featTitle(fb), fb.l.adv ? (p.line_style || '') : '', {point: pt});
+  if (fb.l.type === 'regions'){ CALL = {b, title: featTitle(fb), sub: ''}; paintCallout(); }
+  flash(fb);
+  if (fb.l.type === 'regions' && fb.ctrl && DOSS[fb.ctrl]) showInfo(() => infoPlace(fb.ctrl), {key: 'p' + fb.ctrl});
+  else showInfo(() => infoFeature(fb), {key: 'f' + fb.id});
+}
+function flash(fb){ const e = fb.el; if (!e) return; e.classList.remove('flash'); void e.getBoundingClientRect(); e.classList.add('flash'); }
+
+/* ---------------- layer visibility ---------------- */
+const advWarOk = l => !l.adv || typeof WAR === 'undefined' || WAR === 'all' || String(l.war) === WAR;
+function vshow(){ VL.forEach(l => { if (l.g) l.g.style.display = l.on && advWarOk(l) ? '' : 'none'; }); if (typeof buildLegend === 'function') buildLegend(); }
+function setLayer(l, v){ l.on = v; l.onBy[modeKey()] = v; }
+function applyModeLayers(){ VL.forEach(l => l.on = l.onBy[modeKey()]); vshow(); if (typeof syncLayerUI === 'function') syncLayerUI(); }
+
+/* ---------------- lettering (Digital and Blend) ---------------- */
+const LSTY = {
+  P: {family: F_DISPLAY, fill: '#4a2f1f', weight: 400},
+  S: {family: F_SERIF, fill: '#2b5c86', italic: true, weight: 400},
+  R: {family: F_SERIF, fill: '#2d6596', italic: true, weight: 400},
+  M: {family: F_SERIF, fill: '#7a4c26', italic: true, weight: 400},
+  C: {family: F_SERIF, fill: '#211a14', weight: 400},
+  I: {family: F_SERIF, fill: '#2b2520', weight: 400},
+  D: {family: F_SANS, fill: '#b0281c', weight: 600},
+  E: {family: F_SERIF, fill: '#1f3f79', italic: true, weight: 600},
+  B: {family: F_SANS, fill: '#6b3d7a', weight: 600},
+  L: {family: F_DISPLAY, fill: '#2a221b', weight: 400},
+  G: {family: F_SANS, fill: '#7a6f5c', weight: 400},
+};
+const MINSCR = {5: 13.5, 4: 11.5, 3: 0, 2: 0, 1: 0};     // boosted screen size (px) of important labels
+const MAXSCR = {5: 32, 4: 23, 3: 19, 2: 17, 1: 14};      // cap when zoomed far in
+const HIDE_BELOW = 7.2;
+const TOWN_MIN = {5: 13.5, 4: 11.5, 3: 10, 2: 9, 1: 8.5};   // screen px floor for town names
+const LETTER = [];
+const inBox = (b, B) => b[0] >= B[0] && b[1] >= B[1] && b[2] <= B[2] + 40 && b[3] <= B[3] + 40;
+
+function fbRank(o, fs){
+  let r;
+  switch (o.c){
+    case 'P': r = fs >= 150 ? 5 : fs >= 85 ? 4 : 3; break;
+    case 'S': r = fs >= 105 ? 5 : fs >= 70 ? 4 : /^Λ\.|ΛΙΜΝ/.test(o.t) ? 2 : 3; break;
+    case 'C': r = o.town ? Math.min(o.town.rank, 5) : fs >= 70 ? 3 : 2; if (o.town && o.town.rank <= 2 && fs >= 60) r = 3; break;
+    case 'M': case 'I': r = fs >= 70 ? 3 : 2; break;
+    case 'R': r = fs >= 70 ? 3 : 2; break;
+    case 'E': r = 3; break;
+    case 'L': r = fs >= 200 ? 5 : fs >= 90 ? 3 : 1; break;
+    default: r = 1;
+  }
+  const d = o.pk && DOSS[o.pk];
+  if (d && d.importance && o.a === 'main') r = Math.max(r, Math.min(5, +d.importance));
+  if (o.a === 'inset1878' || o.a === 'inset1913') r = Math.min(r, 3);
+  return r;
+}
+function splitLines(t, n){
+  if (n === 1) return [t];
+  const words = t.split(/(?<=[\s-])/).map(s => s).filter(Boolean);
+  if (words.length < n) return null;
+  // balance by characters
+  let best = null;
+  const total = t.length;
+  const rec = (i, k, acc) => {
+    if (k === 1){ const ln = acc.concat([words.slice(i).join('').trim()]); const m = Math.max(...ln.map(s => s.length)); if (!best || m < best.m) best = {m, ln}; return; }
+    for (let j = i + 1; j <= words.length - k + 1; j++) rec(j, k - 1, acc.concat([words.slice(i, j).join('').trim()]));
+  };
+  rec(0, n, []);
+  return best && best.m < total ? best.ln : null;
+}
+function specFromBox(o){
+  const [x0, y0, x1, y1] = o.b, w = Math.max(4, x1 - x0), h = Math.max(4, y1 - y0), t = o.t.replace(/\s+/g, ' ').trim();
+  const st = LSTY[o.c] || LSTY.C;
+  const upper = t === t.toUpperCase() && /[A-ZΑ-Ω]/.test(t);
+  const capR = upper ? .70 : .96;
+  let best = null;
+  for (const n of [1, 2, 3]){
+    const lines = splitLines(t, n); if (!lines) continue;
+    const wEm = Math.max(...lines.map(s => measureEm(s, st)));
+    const fsW = w / wEm, fsH = h / (capR + (n - 1) * 1.15);
+    const fs = Math.min(fsW, fsH), score = fs * (n === 1 ? 1 : n === 2 ? .86 : .74);
+    if (!best || score > best.score) best = {lines, wEm, fs, score};
+  }
+  if (!best) return null;
+  let {lines, fs} = best, ls = 0;
+  const chars = Math.max(...lines.map(s => s.length));
+  if ((o.c === 'P' || (o.c === 'S' && upper) || (o.c === 'L' && fs > 120)) && upper && chars > 2){
+    const fsH = h / (capR + (lines.length - 1) * 1.15);
+    const lsMin = o.c === 'P' ? .2 : .12;
+    fs = Math.min(fsH * .9, w / (best.wEm + lsMin * (chars - 1)));
+    ls = clamp((w / fs - best.wEm) / (chars - 1), lsMin, 1.4);
+  }
+  return {x: (x0 + x1) / 2, y: (y0 + y1) / 2, angle: 0, fs, lines, ls, gap: 1.15, anchor: 'middle', upper};
+}
+function specFromLayout(o, L){
+  const st = L.style || {};
+  const sp = specFromBox(o) || {x: 0, y: 0, lines: [o.t], ls: 0, gap: 1.15};
+  if (L.font_px) sp.fs = L.font_px / (st.case === 'mixed' ? .68 : .70);
+  if (Array.isArray(L.lines) && L.lines.length) sp.lines = L.lines;
+  if (L.letter_spacing_px != null) sp.ls = Math.max(0, L.letter_spacing_px / sp.fs);
+  if (L.line_gap_px) sp.gap = Math.max(1, (Math.max(L.line_gap_px, L.font_px || 0) + (L.line_gap_px < (L.font_px || 0) ? L.font_px * .45 : 0)) / sp.fs);
+  if (Array.isArray(L.anchor)){ sp.x = L.anchor[0]; sp.y = L.anchor[1]; }
+  let a = +L.angle || 0; if (a > 100) a -= 180; if (a < -100) a += 180; sp.angle = a;
+  // only the geometry is taken from the print; the typeface follows the category styles (serif caps, blue italics …)
+  if (o.c === 'L' && st.weight === 'bold' && (L.rank || 0) >= 5) sp.weight = 600;
+  if (L.rank) sp.rank = clamp(+L.rank, 1, 5);
+  if (Array.isArray(L.path) && L.path.length >= 2){
+    let pts = L.path.map(p => [+p[0], +p[1]]);
+    const dx = pts[pts.length - 1][0] - pts[0][0], dy = pts[pts.length - 1][1] - pts[0][1];
+    if (dx < 0 && Math.abs(dx) > Math.abs(dy) * .25) pts = pts.reverse();      // never upside down
+    sp.path = pts; sp.pathLen = polyLen(pts);
+  }
+  return sp;
+}
+function extendPath(pts, by){
+  const a = pts[0], b = pts[1], y = pts[pts.length - 1], z = pts[pts.length - 2];
+  const u = (p, q) => { const L = Math.hypot(p[0] - q[0], p[1] - q[1]) || 1; return [(p[0] - q[0]) / L, (p[1] - q[1]) / L]; };
+  const s = u(a, b), e = u(y, z);
+  return [[a[0] + s[0] * by, a[1] + s[1] * by], ...pts, [y[0] + e[0] * by, y[1] + e[1] * by]];
+}
+function buildLettering(){
+  G.text.textContent = ''; LETTER.length = 0;
+  for (const o of LABELS){
+    o.dt = null;
+    if (!o.t || o.c === 'Y' || o.c === 'H' || o.t.length > 90) continue;
+    if (o.a === 'main' && !o.extra && inBox(o.b, LEGEND_BOX)) continue;     // the floating legend replaces the printed one
+    const L = LAYOUT[o.id];
+    const tall = (o.b[3] - o.b[1]) > 1.8 * (o.b[2] - o.b[0]) && o.t.length > 3;
+    const sp = L && !(tall && !L.path && !+L.angle && !(L.lines && L.lines.length > 1)) ? specFromLayout(o, L) : specFromBox(o);
+    if (!sp || !(sp.fs > 0)) continue;
+    const st = LSTY[o.c] || LSTY.C;
+    sp.family = sp.family || st.family; sp.italic = sp.italic ?? !!st.italic; sp.weight = sp.weight || st.weight;
+    sp.rank = o.c === 'C' ? Math.max(sp.rank || 0, fbRank(o, sp.fs)) : sp.rank || fbRank(o, sp.fs);
+    if (o.c === 'C' && sp.rank >= 5) sp.weight = 600;
+    sp.wEm = Math.max(...sp.lines.map(s => measureEm(s, sp) + sp.ls * s.length));
+    // a town name grows away from its dot, as on the print
+    if (!sp.path && o.town && !sp.angle){
+      const [tx] = o.town.f.geometry.coordinates, [x0, , x1] = o.b;
+      if (tx < x0 + (x1 - x0) * .15){ sp.anchor = 'start'; sp.x = x0; }
+      else if (tx > x1 - (x1 - x0) * .15){ sp.anchor = 'end'; sp.x = x1; }
+    }
+    const t = svgEl('text', {class: `lt c${o.c} r${sp.rank}${sp.italic ? ' it' : ''} a-${o.a}`}, G.text);
+    t.style.fontFamily = sp.family; if (sp.weight !== 400) t.style.fontWeight = sp.weight;
+    if (sp.ls) t.style.letterSpacing = sp.ls.toFixed(3) + 'em';
+    if (sp.path){
+      const id = 'lp' + o.id;
+      svgEl('path', {id, d: ptsD(extendPath(sp.path, sp.pathLen * .7).map(p => [Math.round(p[0]), Math.round(p[1])]))}, G.defs);
+      const tp = svgEl('textPath', {href: '#' + id, startOffset: '50%', 'text-anchor': 'middle'}, t);
+      tp.textContent = sp.lines.join(' ');
+      t.setAttribute('dominant-baseline', 'central');
+      sp.pb = bboxOf(sp.path);
+    } else {
+      t.setAttribute('transform', `translate(${sp.x.toFixed(1)} ${sp.y.toFixed(1)})${sp.angle ? ` rotate(${sp.angle})` : ''}`);
+      t.setAttribute('text-anchor', sp.anchor);
+      const n = sp.lines.length;
+      sp.lines.forEach((ln, i) => {
+        const ts = svgEl('tspan', {x: 0, dy: (i === 0 ? (-(n - 1) / 2 * sp.gap + .34) : sp.gap).toFixed(3) + 'em'}, t);
+        if (sp.ls && sp.anchor === 'middle') ts.setAttribute('dx', (sp.ls / 2).toFixed(3) + 'em');
+        ts.textContent = ln;
+      });
+    }
+    sp.imp = (o.pk && DOSS[o.pk] && +DOSS[o.pk].importance) || 0;
+    o.ls = sp; o.dt = t; o.dfs = 0; LETTER.push(o);
+    t.onmouseenter = e => showTip(o, e); t.onmousemove = moveTip; t.onmouseleave = hideTip;
+    t.onclick = () => { if (!moved) selectLabel(o, false); };
+  }
+  layoutLettering();
+}
+// greedy declutter in screen space: important labels first, then whatever still fits
+function layoutLettering(){
+  if (!LETTER.length) return;
+  const show = MODE !== 'paper' && $('#optLetter').checked;
+  G.text.style.display = show ? '' : 'none';
+  if (show) placeLabels();
+  updateTowns();
+}
+function placeLabels(){
+  const s = S, cand = [];
+  for (const o of LETTER){
+    const sp = o.ls;
+    if (!visible(o)){ o.dt.style.display = 'none'; o.placed = false; continue; }
+    let scr = sp.fs * s;
+    // every town name gets a readable minimum size; the declutter below then keeps the ones that fit,
+    // so towns stay spread evenly at every zoom (Greece's small print no longer vanishes first)
+    const boost = (o.c === 'C' ? TOWN_MIN[sp.rank] : 0) || MINSCR[sp.rank] || 0;
+    if (scr < boost) scr = sp.path ? Math.min(boost, scr * 2.2) : boost;
+    scr = Math.min(scr, MAXSCR[sp.rank] || 16, o.c === 'C' || o.c === 'D' ? (o.c === 'C' ? 21 : 13) : 99);
+    if (scr < HIDE_BELOW && o !== SELL){ o.dt.style.display = 'none'; o.placed = false; continue; }
+    cand.push({o, scr, pri: (o === SELL ? 1e6 : 0) + sp.rank * 100 + Math.min(scr, 40) + sp.imp * 4});
+  }
+  cand.sort((a, b) => b.pri - a.pri);
+  // big spaced names (countries, regions, seas) are printed across the towns, as on the paper map:
+  // they only make room for each other, never hide a town name
+  const cell = 90, grid = new Map(), soft = new Map(), pad = 2.5;
+  const keys = b => { const out = []; for (let i = Math.floor(b[0] / cell); i <= Math.floor(b[2] / cell); i++) for (let j = Math.floor(b[1] / cell); j <= Math.floor(b[3] / cell); j++) out.push(i + ',' + j); return out; };
+  const hits = (g, ks, b) => { for (const k of ks){ const arr = g.get(k); if (arr) for (const q of arr) if (q[0] < b[2] && q[2] > b[0] && q[1] < b[3] && q[3] > b[1]) return true; } return false; };
+  for (const c of cand){
+    const {o, scr} = c, sp = o.ls, fe = scr / s;
+    const isSoft = isSpread(o);
+    const b = labelBox(sp, fe).map(v => v * s);
+    b[0] -= pad; b[1] -= pad; b[2] += pad; b[3] += pad;
+    const ks = keys(b), g = isSoft ? soft : grid;
+    let hit = o !== SELL && hits(g, ks, b);
+    if (!hit && o !== SELL){ const cb = b.map(v => v / s); if (!boxInSheet(o, [cb[0], cb[1], cb[2], cb[3]])) hit = true; }
+    if (hit){ o.dt.style.display = 'none'; o.placed = false; continue; }
+    ks.forEach(k => { let a = g.get(k); if (!a) g.set(k, a = []); a.push(b); });
+    o.placed = true; o.dt.style.display = '';
+    if (Math.abs(fe - o.dfs) > o.dfs * .015){ o.dfs = fe; o.dt.style.fontSize = fe.toFixed(1) + 'px'; o.dt.style.strokeWidth = (fe * .2).toFixed(1) + 'px'; }
+  }
+}
+function isSpread(o){
+  const sp = o.ls;
+  if (o.c === 'P') return true;
+  if (o.c === 'S') return sp.upper !== false && (sp.ls > .15 || sp.rank >= 4 || !!sp.path);
+  return false;
+}
+function labelBox(sp, fe){
+  if (sp.path){
+    const [x0, y0, x1, y1] = sp.pb, grow = Math.max(0, sp.wEm * fe - sp.pathLen) / 2, r = fe * .6 + grow * .7;
+    return [x0 - r, y0 - r, x1 + r, y1 + r];
+  }
+  const W = sp.wEm * fe, H = (sp.lines.length - 1) * sp.gap * fe + fe * .85;
+  const lx0 = sp.anchor === 'start' ? 0 : sp.anchor === 'end' ? -W : -W / 2, lx1 = lx0 + W;
+  if (!sp.angle) return [sp.x + lx0, sp.y - H / 2, sp.x + lx1, sp.y + H / 2];
+  const a = sp.angle * Math.PI / 180, c = Math.cos(a), si = Math.sin(a);
+  const pts = [[lx0, -H / 2], [lx1, -H / 2], [lx1, H / 2], [lx0, H / 2]].map(([x, y]) => [sp.x + x * c - y * si, sp.y + x * si + y * c]);
+  return [Math.min(...pts.map(p => p[0])), Math.min(...pts.map(p => p[1])), Math.max(...pts.map(p => p[0])), Math.max(...pts.map(p => p[1]))];
+}
+// town symbols follow the lettering: a dot without its name is clutter at low zoom
+function updateTowns(){
+  const dig = MODE !== 'paper' && $('#optLetter').checked;
+  for (const fb of FEATS){
+    if (fb.l.type !== 'towns') continue;
+    const o = (fb.f.properties.label_ids || []).map(i => byId[i]).find(x => x && x.dt);
+    let v = true;
+    if (dig) v = fb.rank >= 4 || S >= .5 || (o ? o.placed : S >= .3);
+    else v = fb.rank >= 4 || S >= .14 || fb.l.grp === 'main';
+    fb.el.style.display = v ? '' : 'none';
+  }
+}
+
+/* ---------------- legend ---------------- */
+function lineSwatch(col, kind, arrow = true, op = 1){
+  const da = kind === 'w2' ? 'stroke-dasharray="6 3.5"' : kind === 'nav' ? 'stroke-dasharray="7 2.5 1.5 2.5" stroke-opacity=".9"' : '';
+  if (op !== 1) return lineSwatch(col, kind, arrow).replace('<svg class="lsw"', `<svg class="lsw" style="opacity:${op}"`);
+  const L = arrow ? 30 : 38;
+  if (kind === 'dot') return `<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 6H${L}" stroke="#f7f1e2" stroke-width="8"/><path d="M2 6H${L}" stroke="${col}" stroke-width="1.3"/><path d="M3 6H${L}" stroke="${col}" stroke-width="6" stroke-dasharray="1.3 2.9"/>${arrow ? `<path d="M29 1.5 39 6 29 10.5 31.5 6z" fill="${col}"/>` : ''}</svg>`;
+  return `<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 6H${arrow ? 30 : 38}" stroke="#f7f1e2" stroke-width="6" stroke-linecap="round"/><path d="M2 6H${arrow ? 30 : 38}" stroke="${col}" stroke-width="3" stroke-linecap="round" ${da}/>${arrow ? `<path d="M29 1.5 39 6 29 10.5 31.5 6z" fill="${col}"/>` : ''}</svg>`;
+}
+function symSwatch(id, extra = ''){ return `<svg class="lsw sym" viewBox="-15 -15 30 30" width="22" height="22" ${extra}><use href="#sym-${id}"/></svg>`; }
+function buildLegend(){
+  const el = $('#legend');
+  if (!$('#optLegend').checked){ el.hidden = true; return; }
+  const dig = MODE !== 'paper', rows = [];
+  const sec = (t, items) => { if (items.length) rows.push(`<div class="lg-s"><div class="lg-st">${t}</div>${items.join('')}</div>`); };
+  const it = (sw, t, sub) => `<div class="lg-i">${sw}<span>${esc(t)}${sub ? `<i>${esc(sub)}</i>` : ''}</span></div>`;
+  const on = t => VL.some(l => l.on && l.type === t);
+  // stage overlay
+  if (typeof STG !== 'undefined' && STG.on && STG.cur){
+    const fc = STG.cur.fc, kinds = new Set((fc.features || []).map(f => f.properties && f.properties.kind));
+    const ctrls = [...new Set((fc.features || []).filter(f => f.properties && f.properties.kind === 'control').map(f => ctrlKey(f.properties.controller)).filter(Boolean))];
+    sec('Stage · ' + esc(STG.cur.s.title_en || ''), [
+      ...ctrls.map(k => it(`<span class="sq" style="background:${tint(CTRL[k], .35)};border-color:${CTRL[k]}"></span>`, ctrlName(k), ctrlName(k, 'el'))),
+      kinds.has('change') ? it(`<span class="sq hatch"></span>`, 'Changed hands', 'since the previous stage') : '',
+      kinds.has('front') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 8H38" stroke="#6d1a12" stroke-width="2.4"/><path d="M6 8l3-5 3 5M18 8l3-5 3 5M30 8l3-5 3 5" fill="#6d1a12"/></svg>`, 'Front line') : '',
+      kinds.has('siege') ? it(symSwatch('siege', 'style="--def:#eee;--bes:#6d1a12"'), 'Siege') : '',
+      kinds.has('line') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 6H38" stroke="#1d1a17" stroke-width="2.2" stroke-dasharray="8 3 2 3"/></svg>`, 'Treaty line') : ''
+    ].filter(Boolean));
+  }
+  // armies by war
+  for (const w of [1, 2]){
+    const ls = VL.filter(l => l.adv && l.on && l.war === w && l.grp === 'main' && advWarOk(l));
+    sec(w === 1 ? 'First Balkan War · Α΄ πόλεμος' : 'Second Balkan War · Β΄ πόλεμος',
+      ls.map(l => { const dot = l.feats.some(f => String(f.properties.line_style || '').startsWith('dotted'));
+        // a layer with no printed line at all (e.g. Bulgarian moves of the 2nd war, Ottoman moves of the 1st): fainter swatch, flagged
+        const added = l.feats.every(f => f.properties.printed === false);
+        return it(lineSwatch(l.color, dot ? 'dot' : w === 2 ? 'w2' : '', true, added ? .78 : 1), l.title,
+          added ? `${l.title_el} · not on the print` : l.title_el); }));
+  }
+  const navOn = VL.some(l => l.adv && l.on && l.grp === 'main' && advWarOk(l) && l.feats.some(f => f.properties.line_style === 'naval'));
+  sec('Operations', [
+    navOn ? it(lineSwatch('#3a4660', 'nav'), 'Naval movement (not on the print)', 'Ναυτική κίνηση') : '',
+    on('battles') ? it(symSwatch('battle'), 'Main battle', 'Κυριώτεραι μάχαι') : '',
+    on('naval_battles') ? it(symSwatch('naval'), 'Naval battle', 'Ναυμαχία') : '',
+    on('landings') ? it(symSwatch('landing'), 'Amphibious landing', 'Απόβασις') : ''
+  ].filter(Boolean));
+  if (dig){
+    const tw = on('towns') ? [
+      it(`<svg class="lsw" viewBox="-8 -8 16 16" width="16" height="16"><circle r="6" fill="#f6efdc" stroke="#2a231c" stroke-width="1.8"/><circle r="2.4" fill="#2a231c"/></svg>`, 'Capital'),
+      it(`<svg class="lsw" viewBox="-8 -8 16 16" width="16" height="16"><circle r="4.6" fill="#2a231c" stroke="#f6efdc" stroke-width="1.2"/></svg>`, 'City'),
+      it(`<svg class="lsw" viewBox="-8 -8 16 16" width="16" height="16"><circle r="3" fill="#2a231c" stroke="#f6efdc" stroke-width="1"/></svg>`, 'Town')
+    ] : [];
+    const reg = !STG.on && on('regions') ? [...new Set(VL.filter(l => l.type === 'regions' && l.on && l.grp === 'main').flatMap(l => l.feats.map(f => f._fb && f._fb.ctrl)).filter(k => k && k !== 'neutral_zone'))]
+      .map(k => it(`<span class="sq" style="background:${printTint(k)};border-color:${printEdge(k)}"></span>`, ctrlName(k) + ' (1912)')) : [];
+    sec('Map', [...tw,
+      on('borders') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 6H38" stroke="#4a3b30" stroke-width="1.8" stroke-dasharray="7 3 1.5 3"/></svg>`, 'Frontier, 1912') : '',
+      on('rivers') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 8C12 2 22 10 38 4" stroke="#3f78a6" stroke-width="1.6" fill="none"/></svg>`, 'River') : '',
+      ...reg].filter(Boolean));
+  }
+  const min = localStorage.getItem('bw.legend') === 'min';
+  el.hidden = !rows.length;
+  el.classList.toggle('min', min);
+  el.innerHTML = `<button class="lg-h" title="Show or hide the legend"><b>Legend</b><span>Υπόμνημα</span><svg viewBox="0 0 20 20"><path d="m5 12.5 5-5 5 5"/></svg></button><div class="lg-b">${rows.join('')}</div>`;
+  el.querySelector('.lg-h').onclick = () => { localStorage.setItem('bw.legend', el.classList.toggle('min') ? 'min' : ''); };
+}
