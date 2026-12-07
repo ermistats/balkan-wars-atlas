@@ -163,6 +163,8 @@ function playOpen(opts = {}){
     PLAYBACK.g.style.display = '';
     PLAYBACK.stageIdx = -1; PLAYBACK.shownDates = -1;
     pbBar(); PLAYBACK.nowKey = '';
+    // the Events tab lists and highlights the day's facts while playing
+    if (!document.body.classList.contains('touring') && typeof setTab === 'function' && TAB !== 'events') setTab('events');
   }
   if (opts.date) PLAYBACK.t = clamp(dayN(opts.date), dayN(PB_START), dayN(PB_END));
   pbApply(true);

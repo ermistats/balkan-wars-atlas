@@ -33,7 +33,7 @@ body.side-off #side{visibility:hidden}
 .tabs button:hover{color:var(--ink2)}
 .tabs button.on{color:var(--accent);border-bottom-color:var(--accent)}
 .pane{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--rule2) transparent}
-#pane-places,#pane-events{display:flex;flex-direction:column;overflow:hidden}
+#pane-places{display:flex;flex-direction:column;overflow:hidden}
 #pane-places .list,#pane-events .list{flex:1;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--rule2) transparent}
 .block{padding:14px 20px;border-bottom:1px solid var(--rule)}
 .bh,.sh{font:600 11px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.11em;color:var(--muted);margin:0 0 9px;display:flex;align-items:center;justify-content:space-between}

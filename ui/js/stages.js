@@ -368,5 +368,14 @@ function tlSync(date, force){
   if (cur === TL.now && !force) return;
   if (TL.now) TL.now.classList.remove('now');
   TL.now = cur;
-  if (cur){ cur.classList.add('now'); cur.scrollIntoView({block: 'nearest', behavior: 'smooth'}); }
+  if (cur){ cur.classList.add('now'); tlScrollTo(cur); }
+}
+// bring the day's row into view below the sticky phase header: a short glide, or a jump when it is far away
+function tlScrollTo(li){
+  const p = $('#pane-events'); if (!p) return;
+  const r = li.getBoundingClientRect(), pr = p.getBoundingClientRect();
+  const hd = li.closest('.tlx-ph')?.querySelector('.tlx-phh'), top = pr.top + (hd ? hd.offsetHeight : 0) + 8;
+  if (r.top >= top && r.bottom <= pr.bottom - 8) return;
+  const d = r.top - top - Math.min(120, (pr.bottom - top) / 4);
+  p.scrollTo({top: p.scrollTop + d, behavior: Math.abs(d) < p.clientHeight * 1.5 ? 'smooth' : 'auto'});
 }

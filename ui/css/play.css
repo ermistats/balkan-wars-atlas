@@ -69,11 +69,10 @@ body.playing #stagechip{display:none !important}
 .pb-quiet{font-size:12px;opacity:.55;padding:5px 2px}
 @keyframes pbin{from{opacity:0;transform:translateY(4px)}}
 /* make room: the legend and the label counter move up while the bar is open */
-body.playing .legend{bottom:calc(14px + var(--pbh, 132px))}
 body.playing #hud{display:none}
-@media (max-width:1100px){ .playbar{width:calc(100% - 28px);min-width:0} body.playing .legend{display:none} }
+@media (max-width:1100px){ .playbar{min-width:0} }
 @media (max-width:860px){
-  .playbar{bottom:auto;top:54px;padding:8px 10px 7px}   /* the sidebar is a bottom sheet on phones: the bar goes up under the war switch */
+  .playbar{bottom:auto;top:54px;left:10px;right:56px;width:auto;transform:none;padding:8px 10px 7px}   /* the sidebar is a bottom sheet on phones: the bar goes up under the war switch, clear of the buttons */
   .pb-months{display:none}
   .pb-now{max-height:58px;overflow:hidden}
   .pb-date b{font-size:16px}

@@ -1,0 +1,68 @@
+/* controls.css: the map's own controls (8 Dec 2026 redesign)
+   - Map tools: a compact popover under its button, not a full-height drawer
+   - zoom + full screen: a small group in the bottom-right corner
+   - no label counter in the bottom-left corner */
+
+#hud{display:none !important}
+
+/* ---------- zoom group ---------- */
+.zoomctl{position:absolute;right:14px;bottom:14px;z-index:30;display:flex;flex-direction:column;
+  background:rgba(251,248,240,.97);border:1px solid rgba(60,40,20,.15);border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.18);overflow:hidden}
+.zoomctl button{width:34px;height:34px;display:grid;place-items:center;border:0;background:none;cursor:pointer;color:#4a4036}
+.zoomctl button+button{border-top:1px solid rgba(60,40,20,.12)}
+.zoomctl button:hover{background:#fff}
+.zoomctl button:active{background:#efe6d4}
+.zoomctl svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+/* the playbar: bottom, between the legend (left) and the zoom group (right); when the map is too narrow for that,
+   it goes to the top, under the war switch. The legend never moves. */
+#view{container:mapview / inline-size}
+.playbar{left:278px;right:62px;width:auto;max-width:760px;min-width:0;margin:0 auto;transform:none}
+@container mapview (max-width: 900px){
+  .playbar{left:14px;right:14px;top:58px;bottom:auto;max-width:none}
+  body.tools-on .playbar{right:324px}
+}
+
+/* ---------- Map tools popover ---------- */
+.tools{top:58px;right:14px;bottom:auto;left:auto;width:296px;max-height:min(560px, calc(100% - 196px));border:1px solid #e0d2b8;border-radius:14px;
+  box-shadow:0 12px 32px rgba(30,20,10,.26);transform-origin:top right;animation:toolsIn .14s ease-out}
+@keyframes toolsIn{from{opacity:0;transform:translateY(-4px) scale(.98)}}
+.tools::before{content:'';position:absolute;top:-6px;right:34px;width:10px;height:10px;background:rgba(251,248,240,.985);border-left:1px solid #e0d2b8;border-top:1px solid #e0d2b8;transform:rotate(45deg)}
+.tools-h{padding:9px 8px 7px 14px;border-bottom:0}
+.tools-h b{font-size:14px}
+.tools-h .icon-btn{width:28px;height:28px}
+.tools-b{padding:0 0 6px;overscroll-behavior:contain;scrollbar-width:thin}
+
+/* the always-visible rows: base map, go to */
+.tq{padding:2px 14px 10px}
+.tq-h{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8a7d6a;margin:2px 0 6px}
+.tq .seg{margin:0}
+.tq .seg button{padding:6px 0;font-size:12.5px}
+.tq .slider-row{margin:8px 0 0;font-size:12px}
+.tq .hint:empty{display:none}
+.tq .hint{margin:6px 0 0;font-size:11.5px}
+.tools .mapbar-v{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px}
+.tools .mapbar-v button{flex:none;width:auto;padding:5px 10px;border:1px solid #e0d2b8;border-radius:999px;background:#fff;font-size:12px;font-weight:600;color:#4a4036;cursor:pointer;text-align:center}
+.tools .mapbar-v button:hover{border-color:#b9a27c}
+.tools .mapbar-v button.on{background:#4a4036;border-color:#4a4036;color:#fff}
+
+/* the folding sections: one open at a time */
+.tools .tsec{border-bottom:0;border-top:1px solid var(--rule2, #e7dcc8);padding:0 14px}
+.tools .tsec>summary{padding:10px 0;font-size:11px}
+.tools .tsec[open]{padding-bottom:10px;background:rgba(0,0,0,.015)}
+.tools .tsec .lgrid{grid-template-columns:1fr}
+.tools .lr{font-size:12.5px}
+.tools .chips{gap:5px}
+.tools .opt{font-size:12.5px;line-height:1.35}
+
+@media (max-width:860px){
+  .zoomctl{top:106px;bottom:auto;right:10px}
+  .zoomctl button{width:36px;height:34px}
+  .tools{left:auto;right:56px;top:62px;width:min(296px, calc(100% - 66px));max-height:calc(100% - 140px)}
+  .tools::before{display:none}
+  .playbar,body.tools-on .playbar{left:10px;right:56px;top:54px;bottom:auto}
+}
+
+/* the playbar: just the controls and the track. The day's facts are listed (and highlighted) in the sidebar's
+   Events tab, so the chips under the track only show when the sidebar is hidden */
+body:not(.side-off) .pb-now{display:none}
+@media (max-width:860px){ .pb-now{display:none} }

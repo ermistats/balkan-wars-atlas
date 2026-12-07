@@ -354,7 +354,7 @@ function settle(){
 
 let drag = null, moved = false;
 const pts = new Map();
-const UI_SEL = '.ctrl, .modebar, .mapbar, .warbar, .tools, .tools-tab, #legend, #callout, #stagechip, #playbar, [data-ui]';
+const UI_SEL = '.ctrl, .zoomctl, .modebar, .mapbar, .warbar, .tools, .tools-tab, #legend, #callout, #stagechip, #playbar, [data-ui]';
 view.addEventListener('pointerdown', e => {
   if (e.target.closest(UI_SEL)) return;
   pts.set(e.pointerId, {x: e.clientX, y: e.clientY});
@@ -408,3 +408,39 @@ function updateCoords(e){
 function setHud(t){ hudBase = t; $('#hud').textContent = t; }
 // the view never scrolls: focusing or scrolling an element inside it into view (a slider, a popup) must not shift the map
 view.addEventListener('scroll', () => { if (view.scrollLeft || view.scrollTop){ view.scrollLeft = 0; view.scrollTop = 0; } });
+
+/* ---------------- zoom buttons and full screen ---------------- */
+function zoomCenter(f){
+  const {w, h} = visibleViewRect();
+  cancelAnimationFrame(anim); FLYING = false;
+  zoomAt(w / 2, h / 2, f); settleSoon();
+}
+function toggleFullscreen(){
+  const d = document;
+  if (d.fullscreenElement || d.webkitFullscreenElement) (d.exitFullscreen || d.webkitExitFullscreen).call(d);
+  else {
+    const r = d.documentElement, req = r.requestFullscreen || r.webkitRequestFullscreen;
+    // where full screen is not allowed (some embedded browsers, iPhone Safari), give the map the whole window instead
+    const fallback = () => { if (!(d.fullscreenElement || d.webkitFullscreenElement) && typeof setSide === 'function') setSide(document.body.classList.contains('side-off')); };
+    if (!req) return fallback();
+    try { const p = req.call(r); if (p && p.catch) p.catch(fallback); } catch (e){ return fallback(); }
+    setTimeout(fallback, 700);
+  }
+}
+function syncFsBtn(){
+  const on = !!(document.fullscreenElement || document.webkitFullscreenElement), b = $('#zfit'); if (!b) return;
+  b.title = on ? 'Exit full screen (F)' : 'Full screen (F)';
+  b.innerHTML = on ? '<svg viewBox="0 0 20 20"><path d="M7.5 3v4.5H3M12.5 3v4.5H17M7.5 17v-4.5H3M12.5 17v-4.5H17"/></svg>'
+                   : '<svg viewBox="0 0 20 20"><path d="M3 7.5V3h4.5M17 7.5V3h-4.5M3 12.5V17h4.5M17 12.5V17h-4.5"/></svg>';
+}
+$('#zin').onclick = () => zoomCenter(1.6);
+$('#zout').onclick = () => zoomCenter(1 / 1.6);
+$('#zfit').onclick = toggleFullscreen;
+document.addEventListener('fullscreenchange', () => { syncFsBtn(); setTimeout(() => { render(); if (typeof placeCallout === 'function') placeCallout(); }, 120); });
+document.addEventListener('webkitfullscreenchange', syncFsBtn);
+document.addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test((e.target.tagName || '')) || e.target.isContentEditable) return;
+  if (e.key === '+' || e.key === '=') zoomCenter(1.6);
+  else if (e.key === '-' || e.key === '_') zoomCenter(1 / 1.6);
+  else if (e.key === 'f' || e.key === 'F') toggleFullscreen();
+});

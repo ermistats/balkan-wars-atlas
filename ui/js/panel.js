@@ -37,12 +37,19 @@ function initTools(){
   $('#toolsTab').onclick = () => openTools(t.hidden);
   $('#toolsClose').onclick = () => openTools(false);
   const open = JSON.parse(localStorage.getItem('bw.tsec') || '{}');
-  $$('#tools details.tsec').forEach(d => { d.open = !!open[d.dataset.k]; d.addEventListener('toggle', () => { open[d.dataset.k] = d.open; localStorage.setItem('bw.tsec', JSON.stringify(open)); }); });
+  const secs = $$('#tools details.tsec');
+  secs.forEach(d => { d.open = false; d.addEventListener('toggle', () => {
+    if (d.open) secs.forEach(o => { if (o !== d) o.open = false; });          // an accordion: one section at a time
+    const o = {}; secs.forEach(x => o[x.dataset.k] = x.open); localStorage.setItem('bw.tsec', JSON.stringify(o));
+  }); });
+  // a popover: a click on the map or Esc closes it
+  document.addEventListener('pointerdown', e => { if (!t.hidden && !e.target.closest('#tools, #toolsTab')) openTools(false); }, true);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !t.hidden) openTools(false); });
   const MODE_T = {digital: 'Digital', paper: 'Paper', blend: 'Blend'}, FOC_T = {all: 'Whole sheet', main: 'Main map', inset1878: 'Inset 1878', inset1913: 'Inset 1913'};
-  const sync = () => { $('#tsBase').textContent = MODE_T[document.body.dataset.mode] || ''; $('#tsSheet').textContent = FOC_T[document.body.dataset.focus] || ''; };
+  const sync = () => {};
   new MutationObserver(sync).observe(document.body, {attributes: true, attributeFilter: ['data-mode', 'data-focus']});
   sync();
-  openTools(localStorage.getItem('bw.tools') === '1');
+  openTools(false);
 }
 function setSheet(s){
   const side = $('#side'); side.dataset.sheet = s; side.style.height = '';

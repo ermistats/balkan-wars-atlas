@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="ui/css/timeline.css">
 <link rel="stylesheet" href="ui/css/tours.css">
 <link rel="stylesheet" href="ui/css/battles.css">
+<link rel="stylesheet" href="ui/css/controls.css">
 </head>
 <body data-mode="digital">
 <div id="app">
@@ -68,19 +69,19 @@
     <aside class="tools" id="tools" aria-label="Map tools" hidden>
       <header class="tools-h"><b>Map tools</b><button class="icon-btn" id="toolsClose" title="Close" aria-label="Close"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button></header>
       <div class="tools-b" id="pane-map">
-        <details class="tsec" data-k="base">
-          <summary>Base map <em id="tsBase"></em></summary>
+        <div class="tq">
+          <div class="tq-h">Base map</div>
           <div class="seg seg-3" id="modeSeg">
             <button data-mode="digital">Digital</button><button data-mode="paper">Paper</button><button data-mode="blend">Blend</button>
           </div>
           <label class="slider-row" id="scanRow"><span>Scan under the vectors</span><input type="range" id="scanOp" min="0.1" max="0.9" step="0.05"><output id="scanOut"></output></label>
           <input type="range" id="scanOp2" min="0.1" max="0.9" step="0.05" hidden>
           <p class="hint" id="modeHint"></p>
-        </details>
-        <details class="tsec" data-k="sheet">
-          <summary>Map sheet <em id="tsSheet"></em></summary>
+        </div>
+        <div class="tq">
+          <div class="tq-h">Go to</div>
           <div class="mapbar-v" id="mapbar" aria-label="Choose a map"></div>
-        </details>
+        </div>
         <details class="tsec" data-k="layers">
           <summary>Layers</summary>
           <div class="bh-act tline"><button data-vall="1">all</button><button data-vall="0">none</button></div>
@@ -113,9 +114,11 @@
     <div class="ctrl">
       <button class="tools-tab" id="toolsTab" title="Map tools: base map, map sheet, layers, labels" aria-label="Map tools"><svg viewBox="0 0 20 20"><path d="M2.5 5 7.5 3l5 2 5-2v12l-5 2-5-2-5 2zM7.5 3v12M12.5 5v12"/></svg><span>Map tools</span></button>
       <button id="sideShow" title="Show the sidebar" aria-label="Show the sidebar"><svg viewBox="0 0 20 20"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
-      <button id="zin" title="Zoom in" aria-label="Zoom in"><svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg></button>
-      <button id="zout" title="Zoom out" aria-label="Zoom out"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button>
-      <button id="zfit" title="Fit the whole sheet" aria-label="Fit the whole sheet"><svg viewBox="0 0 20 20"><path d="M3 7.5V3h4.5M17 7.5V3h-4.5M3 12.5V17h4.5M17 12.5V17h-4.5"/></svg></button>
+    </div>
+    <div class="zoomctl" id="zoomctl">
+      <button id="zin" title="Zoom in (+)" aria-label="Zoom in"><svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg></button>
+      <button id="zout" title="Zoom out (−)" aria-label="Zoom out"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button>
+      <button id="zfit" title="Full screen (F)" aria-label="Full screen"><svg viewBox="0 0 20 20"><path d="M3 7.5V3h4.5M17 7.5V3h-4.5M3 12.5V17h4.5M17 12.5V17h-4.5"/></svg></button>
     </div>
     <div id="playbar" class="playbar" hidden></div>
     <div id="legend" class="legend"></div>
