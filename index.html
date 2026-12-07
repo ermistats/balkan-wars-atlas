@@ -70,40 +70,41 @@
       <header class="tools-h"><b>Map tools</b><button class="icon-btn" id="toolsClose" title="Close" aria-label="Close"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button></header>
       <div class="tools-b" id="pane-map">
         <div class="tq">
-          <div class="tq-h">Base map</div>
+          <div class="tq-h">Show</div>
+          <div class="mapbar-v" id="mapbar" aria-label="Choose a map"></div>
+        </div>
+        <div class="tq">
+          <div class="tq-h">Map style</div>
           <div class="seg seg-3" id="modeSeg">
-            <button data-mode="digital">Digital</button><button data-mode="paper">Paper</button><button data-mode="blend">Blend</button>
+            <button data-mode="digital" title="The redrawn map">Digital</button><button data-mode="paper" title="The scanned print">Paper</button><button data-mode="blend" title="The redrawn map over the scan">Blend</button>
           </div>
-          <label class="slider-row" id="scanRow"><span>Scan under the vectors</span><input type="range" id="scanOp" min="0.1" max="0.9" step="0.05"><output id="scanOut"></output></label>
+          <label class="slider-row" id="scanRow"><span>Scan strength</span><input type="range" id="scanOp" min="0.1" max="0.9" step="0.05"><output id="scanOut"></output></label>
           <input type="range" id="scanOp2" min="0.1" max="0.9" step="0.05" hidden>
           <p class="hint" id="modeHint"></p>
         </div>
         <div class="tq">
-          <div class="tq-h">Go to</div>
-          <div class="mapbar-v" id="mapbar" aria-label="Choose a map"></div>
+          <div class="tq-h">On the map</div>
+          <div class="qtog" id="quickToggles"></div>
+          <label class="opt qrow"><input type="checkbox" id="optLetter" checked><span>Place names</span></label>
+          <label class="opt qrow"><input type="checkbox" id="optGreg"><span>Dates also in the modern calendar <em>+13 days</em></span></label>
         </div>
         <details class="tsec" data-k="layers">
-          <summary>Layers</summary>
+          <summary>All layers</summary>
           <div class="bh-act tline"><button data-vall="1">all</button><button data-vall="0">none</button></div>
           <div id="layerGroups"><p class="hint">Loading vector layers…</p></div>
         </details>
         <details class="tsec" data-k="labels">
-          <summary>Labels</summary>
+          <summary>Names by kind</summary>
           <div class="bh-act tline"><button data-call="1">all</button><button data-call="0">none</button></div>
-          <label class="opt"><input type="checkbox" id="optBoxes"> <span id="optBoxesTxt">Label boxes on the scan</span></label>
-          <label class="opt"><input type="checkbox" id="optLetter" checked> Map lettering (digital &amp; blend)</label>
           <div class="chips cats" id="catChips"></div>
         </details>
-        <details class="tsec" data-k="area">
-          <summary>Map area</summary>
-          <div class="chips" id="areaChips"></div>
-        </details>
-        <details class="tsec" data-k="display">
-          <summary>Display</summary>
-          <label class="opt"><input type="checkbox" id="optLegend" checked> Map legend</label>
-          <label class="opt"><input type="checkbox" id="optGreg"> Dates: also show the modern calendar (+13 days)</label>
+        <details class="tsec" data-k="scan">
+          <summary>Scan and transcription</summary>
+          <label class="opt"><input type="checkbox" id="optBoxes"> <span id="optBoxesTxt">Label boxes on the scan</span></label>
           <label class="opt"><input type="checkbox" id="optFill"> Tint label boxes</label>
           <label class="opt"><input type="checkbox" id="optText"> Write the transcribed text above the boxes</label>
+          <div class="tq-h tsub">Names from</div>
+          <div class="chips" id="areaChips"></div>
         </details>
         <details class="tsec datastat" data-k="data">
           <summary>About the data</summary>
@@ -112,7 +113,7 @@
       </div>
     </aside>
     <div class="ctrl">
-      <button class="tools-tab" id="toolsTab" title="Map tools: base map, map sheet, layers, labels" aria-label="Map tools"><svg viewBox="0 0 20 20"><path d="M2.5 5 7.5 3l5 2 5-2v12l-5 2-5-2-5 2zM7.5 3v12M12.5 5v12"/></svg><span>Map tools</span></button>
+      <button class="tools-tab" id="toolsTab" title="Map tools: which map, its style, what is drawn" aria-label="Map tools"><svg viewBox="0 0 20 20"><path d="M2.5 5 7.5 3l5 2 5-2v12l-5 2-5-2-5 2zM7.5 3v12M12.5 5v12"/></svg><span>Map tools</span></button>
       <button id="sideShow" title="Show the sidebar" aria-label="Show the sidebar"><svg viewBox="0 0 20 20"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
     </div>
     <div class="zoomctl" id="zoomctl">

@@ -30,6 +30,7 @@ function setTab(t){
 function openTools(v){
   const t = $('#tools'); if (!t) return;
   t.hidden = !v; document.body.classList.toggle('tools-on', !!v);
+  if (v) syncQuick();
   localStorage.setItem('bw.tools', v ? '1' : '');
 }
 function initTools(){
@@ -94,7 +95,7 @@ function initMapPane(){
   $('#optFill').onchange = e => ov.classList.toggle('fill', e.target.checked);
   $('#optText').onchange = refresh;
   $('#optGreg').onchange = () => { refresh(); if (TAB === 'info') paintInfo(); };
-  $('#optLegend').onchange = buildLegend;
+  buildQuickToggles();
   $$('[data-mode]').forEach(b => b.onclick = () => setMode(b.dataset.mode));
   $('#scanOp').oninput = $('#scanOp2').oninput = e => setScan(e.target.value);
   setScan(SCAN_OP);
@@ -148,7 +149,31 @@ function buildLayerUI(){
   syncLayerUI();
 }
 let LGROUPS = {};
+// "On the map": one switch per kind of thing, over the detailed layer list
+const QUICK = [
+  ['armies', 'Army movements', l => l.adv],
+  ['ops', 'Battles, naval actions, landings', l => ['battles', 'naval_battles', 'landings'].includes(baseType(l.type))],
+  ['towns', 'Towns', l => l.grp === 'main' && baseType(l.type) === 'towns'],
+  ['physical', 'Rivers, lakes, coasts', l => l.grp === 'main' && ['rivers', 'minor_rivers', 'lakes', 'coastline'].includes(baseType(l.type))],
+];
+function buildQuickToggles(){
+  const el = $('#quickToggles'); if (!el) return;
+  el.innerHTML = QUICK.map(([k, t]) => `<label class="opt qrow"><input type="checkbox" data-q="${k}"><span>${esc(t)}</span></label>`).join('');
+  // on click, not change: a document click handler re-syncs the switches before the change event would run
+  el.querySelectorAll('[data-q]').forEach(cb => cb.onclick = () => {
+    const f = QUICK.find(q => q[0] === cb.dataset.q)[2];
+    VL.filter(f).forEach(l => setLayer(l, cb.checked)); vshow(); syncLayerUI();
+  });
+  syncQuick();
+}
+function syncQuick(){
+  $$('#quickToggles [data-q]').forEach(cb => {
+    const ls = VL.filter(QUICK.find(q => q[0] === cb.dataset.q)[2]), n = ls.filter(l => l.on).length;
+    cb.closest('label').hidden = !ls.length; cb.checked = ls.length > 0 && n === ls.length; cb.indeterminate = n > 0 && n < ls.length;
+  });
+}
 function syncLayerUI(){
+  syncQuick();
   $$('#layerGroups [data-vl]').forEach(e => e.checked = !!VL[e.dataset.vl].on);
   for (const [id, ls] of Object.entries(LGROUPS)){
     const n = ls.filter(l => l.on).length, cb = $(`[data-gall="${id}"]`);
@@ -202,7 +227,7 @@ function renderPlaces(){
 }
 
 /* ---------------- Events pane: drawn by renderTimeline() in stages.js ---------------- */
-const EVF = {war: 'all', army: null, front: '', verd: '', q: ''};     // kept for older callers (war switch, links)
+const EVF = {war: '1', army: null, front: '', verd: '', q: ''};     // kept for older callers (war switch, links)
 function initEvents(){}
 const evFront = e => e.front || (e.region ? e.region.replace(/\s*\(.*\)/, '') : '');
 const FRONT_NAMES = {macedonia: 'Macedonia', thrace: 'Thrace', epirus: 'Epirus', albania: 'Albania', aegean: 'Aegean', kosovo_sanjak: 'Kosovo & Sanjak', dobruja: 'Dobruja', bulgaria: 'Bulgaria'};

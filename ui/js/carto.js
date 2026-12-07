@@ -559,7 +559,6 @@ function lineSwatch(col, kind, arrow = true, op = 1){
 function symSwatch(id, extra = ''){ return `<svg class="lsw sym" viewBox="-15 -15 30 30" width="22" height="22" ${extra}><use href="#sym-${id}"/></svg>`; }
 function buildLegend(){
   const el = $('#legend');
-  if (!$('#optLegend').checked){ el.hidden = true; return; }
   const dig = MODE !== 'paper', rows = [];
   const sec = (t, items) => { if (items.length) rows.push(`<div class="lg-s"><div class="lg-st">${t}</div>${items.join('')}</div>`); };
   const it = (sw, t, sub) => `<div class="lg-i">${sw}<span>${esc(t)}${sub ? `<i>${esc(sub)}</i>` : ''}</span></div>`;
@@ -606,9 +605,10 @@ function buildLegend(){
       on('rivers') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 8C12 2 22 10 38 4" stroke="#3f78a6" stroke-width="1.6" fill="none"/></svg>`, 'River') : '',
       ...reg].filter(Boolean));
   }
-  const min = localStorage.getItem('bw.legend') === 'min';
+  // bottom right; its header folds it down to one line (kept across visits)
   el.hidden = !rows.length;
-  el.classList.toggle('min', min);
+  const lgs = localStorage.getItem('bw.legend');      // on a phone it starts folded
+  el.classList.toggle('min', lgs === 'min' || (lgs == null && typeof isNarrow === 'function' && isNarrow()));
   el.innerHTML = `<button class="lg-h" title="Show or hide the legend"><b>Legend</b><span>Υπόμνημα</span><svg viewBox="0 0 20 20"><path d="m5 12.5 5-5 5 5"/></svg></button><div class="lg-b">${rows.join('')}</div>`;
   el.querySelector('.lg-h').onclick = () => { localStorage.setItem('bw.legend', el.classList.toggle('min') ? 'min' : ''); };
 }

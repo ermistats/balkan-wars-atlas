@@ -3,8 +3,8 @@
    and the Events list. */
 'use strict';
 
-let WAR = sessionStorage.getItem('bw.war') || 'all';
-if (!['all', '1', '2'].includes(WAR)) WAR = 'all';
+let WAR = sessionStorage.getItem('bw.war2') || '1';            // default: the First Balkan War
+if (!['all', '1', '2'].includes(WAR)) WAR = '1';
 // Old Style dates as printed: the First war ends with the Treaty of London (17/30 May 1913),
 // the Second starts on 16/29 June 1913
 const W2_FROM_OS = '1913-06-01';
@@ -65,7 +65,7 @@ function initWar(){
 }
 function setWar(w, quiet){
   WAR = ['1', '2'].includes(String(w)) ? String(w) : 'all';
-  sessionStorage.setItem('bw.war', WAR);
+  sessionStorage.setItem('bw.war2', WAR);
   document.body.dataset.war = WAR;
   $$('#warbar [data-war]').forEach(b => b.classList.toggle('on', b.dataset.war === WAR));
   const cur = $('#wbCur'); if (cur) cur.innerHTML = WAR === '1' ? '<b>Α΄</b> First Balkan War' : WAR === '2' ? '<b>Β΄</b> Second Balkan War' : 'Both wars';

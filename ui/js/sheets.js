@@ -13,7 +13,7 @@ const SHEETS = {
 const boxPoly = b => [[b[0], b[1]], [b[2], b[1]], [b[2], b[3]], [b[0], b[3]]];
 Object.values(SHEETS).forEach(s => { s.poly = s.poly || boxPoly(s.box); s.bbox = bboxOf([s.poly]); });
 const GRP2AREA = {main: 'main', '1878': 'inset1878', '1913': 'inset1913'};
-let FOCUS = sessionStorage.getItem('bw.focus') || 'all';
+let FOCUS = sessionStorage.getItem('bw.focus2') || 'main';      // default: the main map alone
 
 function polyD(p){ return 'M' + p.map(q => q.join(',')).join('L') + 'Z'; }
 function inPoly(x, y, p){
@@ -47,9 +47,11 @@ function initSheets(){
   // map bar
   const bar = $('#mapbar');
   if (bar){
-    bar.innerHTML = `<button data-focus="all" title="The whole sheet and the drawn extension to the south">Whole sheet</button>` +
+    bar.innerHTML = `<button data-focus="main" title="The main map alone, 1912–1913, as a full rectangle (the insets and the title hidden)">Main map</button>` +
+      `<button data-focus="all" title="The whole sheet: the main map, the two insets and the title">Whole sheet</button>` +
       `<button data-focus="greece" title="All of today's Greece, including Crete and the Dodecanese drawn beyond the sheet">All Greece</button>` +
-      Object.entries(SHEETS).map(([k, s]) => `<button data-focus="${k}" title="${k === 'main' ? 'The main map alone, 1912–1913, as a full rectangle (the insets and the title hidden)' : k === 'inset1878' ? 'Inset: San Stefano and Berlin, 1878' : 'Inset: the Balkans after the wars, 1913'}">${k === 'main' ? s.title : 'Inset ' + s.title}</button>`).join('');
+      `<button data-focus="inset1878" title="Inset: San Stefano and Berlin, 1878">Inset 1878</button>` +
+      `<button data-focus="inset1913" title="Inset: the Balkans after the wars, 1913">Inset 1913</button>`;
     bar.querySelectorAll('button').forEach(b => b.onclick = () => focusMap(b.dataset.focus, true));
   }
   focusMap(FOCUS, false);
@@ -71,7 +73,7 @@ function focusOkLabel(o){
 }
 function focusMap(k, fly){
   if (k !== 'all' && k !== 'greece' && !SHEETS[k]) k = 'all';
-  FOCUS = k; sessionStorage.setItem('bw.focus', k);
+  FOCUS = k; sessionStorage.setItem('bw.focus2', k);
   const was = document.body.dataset.focus;
   document.body.dataset.focus = k;
   // the main map's clip: its printed outline, or the full rectangle when it is shown alone

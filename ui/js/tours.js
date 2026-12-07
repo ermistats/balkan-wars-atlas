@@ -208,7 +208,7 @@ function tourFreeRect(){
   if (isNarrow()) y0 = 96;
   else {
     const lg = $('#legend');
-    if (lg && lg.offsetHeight > 120 && !lg.classList.contains('min')){ const r = lg.getBoundingClientRect(); if (x1 - (r.right - vr.left) > 420) x0 = r.right - vr.left + 8; }
+    if (lg && !lg.hidden && lg.offsetHeight > 120){ const r = lg.getBoundingClientRect(); if ((r.left - vr.left) - x0 > 420) x1 = Math.min(x1, r.left - vr.left - 8); }
   }
   if (y1 - y0 < 120) y0 = Math.max(0, y1 - 120);
   return {x0, y0, x1: Math.max(x0 + 160, x1), y1, w, h};

@@ -111,3 +111,21 @@ body:is([data-focus="main"],[data-focus="inset1878"],[data-focus="inset1913"]) :
 body[data-focus="main"] #ov :is(.grp-1878,.grp-1913,.gutter,.t-frame),#ov .off-focus{display:none}
 /* playback: months without a name (the quiet months before and after the wars) are a small tick */
 .pb-months span.tk{width:1px;height:4px;top:1px;background:#b9aa92}
+
+/* ---------- 9 Dec: the legend in the bottom-right corner; zoom and full screen up top, under Map tools ---------- */
+.legend{left:auto;right:14px;top:auto;bottom:14px;width:250px;max-height:calc(100% - 214px)}
+.zoomctl{top:58px;bottom:auto;right:14px}
+.playbar{left:14px;right:278px}
+@container mapview (max-width: 900px){ .playbar{right:62px} }
+/* Map tools: "On the map" switches */
+.tools .qtog{display:flex;flex-direction:column}
+.tools .qrow{display:flex;align-items:center;gap:8px;padding:3px 0;margin:0;cursor:pointer}
+.tools .qrow input{margin:0;accent-color:#6d1a12}
+.tools .qrow em{font-style:normal;color:#9a8b75;font-size:10.5px;margin-left:4px}
+.tools .qrow[hidden]{display:none}
+.tools .tsub{margin:10px 0 5px}
+@media (max-width:860px){
+  .legend{left:auto;right:56px;top:106px;bottom:auto;width:min(230px, calc(100% - 70px));max-height:40vh}
+  .legend:not(.min){max-height:40vh}
+  .zoomctl{top:106px;right:10px}
+}
