@@ -1,6 +1,7 @@
 /* sheets.js: the three maps on the sheet (main map, 1878 inset, 1913 inset) kept apart:
    each map's drawing is clipped to its own frame, lettering may not cross a frame, the sheet margin
-   between them is tinted, and the map bar can focus one map (zoom + veil over the others). */
+   between them is tinted, and the map bar can focus one map (zoom + veil over the others). "Greece only" hides
+   everything outside GREECE_BOX (map.js) behind an opaque veil and keeps the view on that rectangle. */
 'use strict';
 
 const SHEETS = {
@@ -46,7 +47,7 @@ function initSheets(){
   const bar = $('#mapbar');
   if (bar){
     bar.innerHTML = `<button data-focus="all" title="The whole sheet and the drawn extension to the south">Whole sheet</button>` +
-      `<button data-focus="greece" title="All of today's Greece, including Crete and the Dodecanese drawn beyond the sheet">All Greece</button>` +
+      `<button data-focus="greece" title="Only Greece and its neighbours, cropped to a rectangle: today's Greece with Crete, the Dodecanese and the Anatolian coast, the rest of the sheet hidden">Greece only</button>` +
       Object.entries(SHEETS).map(([k, s]) => `<button data-focus="${k}" title="${k === 'main' ? 'The main map, 1912–1913' : k === 'inset1878' ? 'Inset: San Stefano and Berlin, 1878' : 'Inset: the Balkans after the wars, 1913'}">${k === 'main' ? s.title : 'Inset ' + s.title}</button>`).join('');
     bar.querySelectorAll('button').forEach(b => b.onclick = () => focusMap(b.dataset.focus, true));
   }
@@ -57,18 +58,28 @@ function clipSheets(){
   VL.forEach(l => { if (l.g && SHEETS[GRP2AREA[l.grp]]) l.g.setAttribute('clip-path', `url(#clip-sheet-${l.grp})`); });
   if (G.army) G.army.setAttribute('clip-path', 'url(#clip-sheet-main)');
 }
+// used by map.js visible(): in the Greece-only view a name shows only if it lies wholly inside the rectangle
+function focusOkLabel(o){
+  if (FOCUS !== 'greece') return true;
+  const b = o.b, B = GREECE_BOX;
+  return o.a === 'main' && b[0] >= B[0] && b[1] >= B[1] && b[2] <= B[2] && b[3] <= B[3];
+}
 function focusMap(k, fly){
   if (k !== 'all' && k !== 'greece' && !SHEETS[k]) k = 'all';
   FOCUS = k; sessionStorage.setItem('bw.focus', k);
+  const was = document.body.dataset.focus;
   document.body.dataset.focus = k;
+  if (was && was !== k && (was === 'greece' || k === 'greece') && typeof layoutLettering === 'function') layoutLettering();
   $$('#mapbar [data-focus]').forEach(b => b.classList.toggle('on', b.dataset.focus === k));
   if (G.veil){
-    if (k === 'all' || k === 'greece') G.veil.setAttribute('d', '');
+    const all = polyD([[-4000, -4000], [META.W + 4000, -4000], [META.W + 4000, META.H + 4000], [-4000, META.H + 4000]]);
+    if (k === 'all') G.veil.setAttribute('d', '');
+    else if (k === 'greece') G.veil.setAttribute('d', all + polyD(boxPoly(GREECE_BOX)));     // opaque (CSS): only the rectangle shows
     else G.veil.setAttribute('d', polyD([[-4000, -4000], [META.W + 4000, -4000], [META.W + 4000, META.H + 4000], [-4000, META.H + 4000]]) + polyD(SHEETS[k].poly));
   }
   if (fly){
     if (k === 'all'){ fit(); render(); settleSoon(); }
-    else if (k === 'greece') flyTo(GREECE_BOX, {pad: 1.02, maxS: 4});
+    else if (k === 'greece'){ const {w, h} = visibleViewRect(), [x0, y0, x1, y1] = GREECE_BOX; flyTo(GREECE_BOX, {scale: Math.min(w / (x1 - x0), h / (y1 - y0)) * .98, keepFocus: true}); }
     else { const b = SHEETS[k].bbox; flyTo(b, {pad: 1.04, maxS: 4}); }
   }
 }

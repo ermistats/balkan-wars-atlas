@@ -104,3 +104,8 @@ body:not(.side-off) .pb-now{display:none}
 #ov.dig #g-boxes .lbox.sel,#ovt.dig #g-boxes .lbox.sel{display:none}
 /* a clicked symbol stays lit */
 .sym.picked{filter:drop-shadow(0 0 calc(4px * var(--k)) #fff) drop-shadow(0 0 calc(7px * var(--k)) rgba(194,65,12,.95))}
+
+/* ---------- 8 Dec: Greece-only view: the rest of the sheet is hidden, the rectangle gets a neat line ---------- */
+body[data-focus="greece"] #ov .veil,body[data-focus="greece"] #ovt .veil{fill:#2e2a25;fill-opacity:1;stroke:#2a231c;stroke-width:calc(3px * var(--k))}
+/* playback: months without a name (the quiet months before and after the wars) are a small tick */
+.pb-months span.tk{width:1px;height:4px;top:1px;background:#b9aa92}

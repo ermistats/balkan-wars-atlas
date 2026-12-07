@@ -11,11 +11,13 @@ const TOUR_UI = {
   en: {stories: 'Stories', intro: 'Short narrated tours of the wars. The map flies to each moment, the armies move to that day, and a card tells the story.',
     start: 'Start', resume: 'Resume', steps: 'steps', min: 'min', next: 'Next', back: 'Back', finish: 'Finish', exit: 'Exit',
     auto: 'Auto-play', step: 'Step', of: 'of', more: 'Read more', w1: 'First Balkan War', w2: 'Second Balkan War', wall: 'Both wars',
-    none: 'No tours yet (history/tours.json).', exitT: 'Exit the tour (Esc)', keys: '← → to step · Esc to exit', running: 'Now playing'},
+    none: 'No tours yet (history/tours.json).', exitT: 'Exit the tour (Esc)', keys: '← → to step · Esc to exit', running: 'Now playing',
+    mainH: 'Start here: the two wars', mainB: 'Main story', more: 'More stories'},
   el: {stories: 'Ιστορίες', intro: 'Σύντομες αφηγημένες περιηγήσεις στους πολέμους. Ο χάρτης πετά σε κάθε στιγμή, οι στρατοί κινούνται στη μέρα εκείνη και μια κάρτα αφηγείται την ιστορία.',
     start: 'Έναρξη', resume: 'Συνέχεια', steps: 'βήματα', min: 'λεπτά', next: 'Επόμενο', back: 'Πίσω', finish: 'Τέλος', exit: 'Έξοδος',
     auto: 'Αυτόματα', step: 'Βήμα', of: 'από', more: 'Περισσότερα', w1: 'Α΄ Βαλκανικός Πόλεμος', w2: 'Β΄ Βαλκανικός Πόλεμος', wall: 'Και οι δύο πόλεμοι',
-    none: 'Δεν υπάρχουν ακόμη περιηγήσεις.', exitT: 'Έξοδος από την περιήγηση (Esc)', keys: '← → για βήματα · Esc για έξοδο', running: 'Σε εξέλιξη'}
+    none: 'Δεν υπάρχουν ακόμη περιηγήσεις.', exitT: 'Έξοδος από την περιήγηση (Esc)', keys: '← → για βήματα · Esc για έξοδο', running: 'Σε εξέλιξη',
+    mainH: 'Ξεκίνα εδώ: οι δύο πόλεμοι', mainB: 'Κύρια ιστορία', more: 'Περισσότερες ιστορίες'}
 };
 const tu = k => (TOUR_UI[LANG] || TOUR_UI.en)[k] || TOUR_UI.en[k] || k;
 const tourWarName = w => String(w) === '1' ? tu('w1') : String(w) === '2' ? tu('w2') : tu('wall');
@@ -48,22 +50,41 @@ function renderTours(){
   const el = $('#toursBody'); if (!el) return;
   if (!TOUR.list.length){ el.innerHTML = `<p class="hint pad">${esc(tu('none'))}</p>`; return; }
   const seg = `<div class="seg seg-lang tr-lang"><button data-tlang="en" class="${LANG === 'en' ? 'on' : ''}">EN</button><button data-tlang="el" class="${LANG === 'el' ? 'on' : ''}">ΕΛ</button></div>`;
-  let h = `<header class="tr-head"><div><h2>${esc(tu('stories'))}</h2><p>${esc(tu('intro'))}</p></div>${seg}</header><div class="tr-list">`;
-  for (const t of TOUR.list){
+  // the main story of each war first (tours.json "main", else the war's first tour), then the others grouped by war
+  const wars = [...new Set(TOUR.list.map(t => String(t.war || 'all')))];
+  const mains = wars.map(w => TOUR.list.find(t => String(t.war || 'all') === w && t.main) || TOUR.list.find(t => String(t.war || 'all') === w));
+  const play = '<svg viewBox="0 0 20 20"><path d="M7 4.5 13.5 10 7 15.5z"/></svg>';
+  const meta = t => `<b>${t.steps.length}</b> ${esc(tu('steps'))} · ~${t.minutes || Math.max(2, Math.round(t.steps.length * .6))} ${esc(tu('min'))}`;
+  const liveTxt = t => `${esc(tu('running'))} · ${TOUR.idx + 1}/${t.steps.length}`;
+  let h = `<header class="tr-head"><div><h2>${esc(tu('stories'))}</h2><p>${esc(tu('intro'))}</p></div>${seg}</header>
+    <div class="tr-sech">${esc(tu('mainH'))}</div><div class="tr-list">`;
+  for (const t of mains){
     const w = String(t.war || 'all'), live = TOUR.on && TOUR.cur === t;
-    const mins = t.minutes || Math.max(2, Math.round(t.steps.length * .6));
-    h += `<article class="tr-card w${esc(w)}${live ? ' live' : ''}" data-tour="${esc(t.id)}">
-      <div class="tr-band"><span class="tr-war">${esc(tourWarName(w))}</span>${live ? `<span class="tr-live">${esc(tu('running'))} · ${TOUR.idx + 1}/${t.steps.length}</span>` : ''}</div>
+    h += `<article class="tr-card tr-main w${esc(w)}${live ? ' live' : ''}" data-tour="${esc(t.id)}">
+      <div class="tr-band"><span class="tr-war">${esc(tourWarName(w))}</span>${live ? `<span class="tr-live">${liveTxt(t)}</span>` : `<span class="tr-badge">${esc(tu('mainB'))}</span>`}</div>
       <h3>${esc(tx(t, 'title'))}</h3>
       ${tx(t, 'subtitle') ? `<div class="tr-sub">${esc(tx(t, 'subtitle'))}</div>` : ''}
       <p class="tr-cover">${esc(tx(t, 'cover'))}</p>
-      <div class="tr-foot"><span class="tr-meta"><b>${t.steps.length}</b> ${esc(tu('steps'))} · ~${mins} ${esc(tu('min'))}</span>
-        <button class="tr-go" data-tgo="${esc(t.id)}">${esc(live ? tu('resume') : tu('start'))}<svg viewBox="0 0 20 20"><path d="M7 4.5 13.5 10 7 15.5z"/></svg></button></div>
+      <div class="tr-foot"><span class="tr-meta">${meta(t)}</span>
+        <button class="tr-go" data-tgo="${esc(t.id)}">${esc(live ? tu('resume') : tu('start'))}${play}</button></div>
     </article>`;
   }
-  el.innerHTML = h + '</div>';
+  h += '</div>';
+  for (const w of wars){
+    const subs = TOUR.list.filter(t => String(t.war || 'all') === w && !mains.includes(t));
+    if (!subs.length) continue;
+    h += `<div class="tr-sech w${esc(w)}"><i></i>${esc(tourWarName(w))} · ${esc(tu('more'))}<em>${subs.length}</em></div><ol class="tr-subs">`;
+    for (const t of subs){
+      const live = TOUR.on && TOUR.cur === t;
+      h += `<li class="tr-row w${esc(w)}${live ? ' live' : ''}" data-tour="${esc(t.id)}" title="${esc(tx(t, 'cover'))}">
+        <span class="tr-rt"><b>${esc(tx(t, 'title'))}</b>${tx(t, 'subtitle') ? `<em>${esc(tx(t, 'subtitle'))}</em>` : ''}<i>${live ? liveTxt(t) : meta(t)}</i></span>
+        <button class="tr-rgo" data-tgo="${esc(t.id)}" aria-label="${esc((live ? tu('resume') : tu('start')) + ': ' + tx(t, 'title'))}">${play}</button></li>`;
+    }
+    h += '</ol>';
+  }
+  el.innerHTML = h;
   el.querySelectorAll('[data-tgo]').forEach(b => b.onclick = e => { e.stopPropagation(); const t = TOUR.byId[b.dataset.tgo]; startTour(t.id, TOUR.on && TOUR.cur === t ? TOUR.idx : 0); });
-  el.querySelectorAll('.tr-card').forEach(c => c.onclick = e => { if (!e.target.closest('button,a')) c.querySelector('[data-tgo]').click(); });
+  el.querySelectorAll('.tr-card, .tr-row').forEach(c => c.onclick = e => { if (!e.target.closest('button,a')) c.querySelector('[data-tgo]').click(); });
   el.querySelectorAll('[data-tlang]').forEach(b => b.onclick = () => { setLang(b.dataset.tlang); tourRepaint(); });
 }
 function tourRepaint(){ if (TOUR_TAB_ON()) renderTours(); if (TOUR.on) paintTourCard(); }
