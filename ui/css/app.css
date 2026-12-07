@@ -383,11 +383,12 @@ main.dig #hud{background:rgba(70,55,38,.55)}
 .adv-case.w2{stroke-opacity:.7}
 .adv{stroke-width:calc(3.4px * var(--k));pointer-events:none}
 .adv.w2{stroke-dasharray:calc(10px * var(--k)) calc(5.5px * var(--k))}
-.adv.dot{stroke-dasharray:calc(1.8px * var(--k)) calc(4.2px * var(--k));stroke-width:calc(8px * var(--k));stroke-linecap:butt}
-.adv-case.dot{stroke-width:calc(11px * var(--k))}
-.adv-rail{fill:none;stroke-width:calc(2px * var(--k));pointer-events:none}
+/* the print's dotted army lines (Montenegrin, Romanian…): round dots as thin as the solid lines */
+.adv.dot{stroke-dasharray:calc(.01px * var(--k)) calc(6.5px * var(--k));stroke-width:calc(4.2px * var(--k));stroke-linecap:round}
+.adv-case.dot{stroke-width:calc(7px * var(--k))}
+.adv-rail{fill:none;stroke-width:calc(1.3px * var(--k));pointer-events:none}
 #g-army.hot .adv-rail:not(.hot){opacity:.22}
-.adv.dot.hot{stroke-width:calc(10px * var(--k))}
+.adv.dot.hot{stroke-width:calc(5.6px * var(--k))}
 .adv-hit{stroke:transparent;stroke-width:calc(16px * var(--k));pointer-events:stroke;cursor:pointer}
 #g-army.hot .adv:not(.hot),#g-army.hot .adv-case:not(.hot){opacity:.22}
 .adv.hot{stroke-width:calc(5px * var(--k))}

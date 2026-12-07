@@ -528,7 +528,7 @@ function lineSwatch(col, kind, arrow = true, op = 1){
   const da = kind === 'w2' ? 'stroke-dasharray="6 3.5"' : kind === 'nav' ? 'stroke-dasharray="7 2.5 1.5 2.5" stroke-opacity=".9"' : '';
   if (op !== 1) return lineSwatch(col, kind, arrow).replace('<svg class="lsw"', `<svg class="lsw" style="opacity:${op}"`);
   const L = arrow ? 30 : 38;
-  if (kind === 'dot') return `<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 6H${L}" stroke="#f7f1e2" stroke-width="8"/><path d="M2 6H${L}" stroke="${col}" stroke-width="1.3"/><path d="M3 6H${L}" stroke="${col}" stroke-width="6" stroke-dasharray="1.3 2.9"/>${arrow ? `<path d="M29 1.5 39 6 29 10.5 31.5 6z" fill="${col}"/>` : ''}</svg>`;
+  if (kind === 'dot') return `<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 6H${L}" stroke="#f7f1e2" stroke-width="6" stroke-linecap="round"/><path d="M2 6H${L}" stroke="${col}" stroke-width="1"/><path d="M3 6H${L}" stroke="${col}" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="0.01 5"/>${arrow ? `<path d="M29 1.5 39 6 29 10.5 31.5 6z" fill="${col}"/>` : ''}</svg>`;
   return `<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 6H${arrow ? 30 : 38}" stroke="#f7f1e2" stroke-width="6" stroke-linecap="round"/><path d="M2 6H${arrow ? 30 : 38}" stroke="${col}" stroke-width="3" stroke-linecap="round" ${da}/>${arrow ? `<path d="M29 1.5 39 6 29 10.5 31.5 6z" fill="${col}"/>` : ''}</svg>`;
 }
 function symSwatch(id, extra = ''){ return `<svg class="lsw sym" viewBox="-15 -15 30 30" width="22" height="22" ${extra}><use href="#sym-${id}"/></svg>`; }

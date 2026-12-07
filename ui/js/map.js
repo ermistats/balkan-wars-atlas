@@ -379,9 +379,31 @@ view.addEventListener('pointerup', up); view.addEventListener('pointercancel', u
 view.addEventListener('wheel', e => {
   if (e.target.closest('#legend')) return;
   e.preventDefault(); const r = view.getBoundingClientRect();
-  zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-e.deltaY * (e.ctrlKey ? .01 : .0018)));
+  const dy = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaY, x = e.clientX - r.left, y = e.clientY - r.top;
+  // a mouse wheel moves in big notches: glide to the new scale. Trackpads and pinches already send small, smooth steps.
+  if (!e.ctrlKey && Math.abs(dy) >= 40) zoomSmooth(x, y, Math.exp(-dy * .0024));
+  else { zoomStop(); zoomAt(x, y, Math.exp(-dy * (e.ctrlKey ? .01 : .0018))); }
 }, {passive: false});
-view.addEventListener('dblclick', e => { if (e.target.closest(UI_SEL)) return; const r = view.getBoundingClientRect(); zoomAt(e.clientX - r.left, e.clientY - r.top, 2); });
+view.addEventListener('dblclick', e => { if (e.target.closest(UI_SEL)) return; const r = view.getBoundingClientRect(); zoomSmooth(e.clientX - r.left, e.clientY - r.top, 2); });
+
+/* smooth zoom: the scale glides (in log space) to a target; new wheel notches or button presses move the target */
+const ZM = {raf: 0, target: 0, px: 0, py: 0, last: 0};
+function zoomSmooth(px, py, f){
+  if (!ZM.raf) ZM.target = S;
+  if (FLYING){ cancelAnimationFrame(anim); FLYING = false; }
+  ZM.target = clampS(ZM.target * f); ZM.px = px; ZM.py = py;
+  if (!ZM.raf){ ZM.last = performance.now(); ZM.raf = requestAnimationFrame(zoomStep); }
+}
+function zoomStep(now){
+  const dt = Math.min(50, Math.max(1, now - ZM.last)); ZM.last = now;
+  const ls = Math.log(S), lt = Math.log(ZM.target), k = 1 - Math.exp(-dt / 75);
+  const done = Math.abs(lt - ls) < .003, ns = done ? ZM.target : Math.exp(ls + (lt - ls) * k);
+  zoomAt(ZM.px, ZM.py, ns / S);
+  ZM.raf = done ? 0 : requestAnimationFrame(zoomStep);
+  if (done) settleSoon();
+}
+function zoomStop(){ if (ZM.raf){ cancelAnimationFrame(ZM.raf); ZM.raf = 0; } }
+view.addEventListener('pointerdown', zoomStop, true);
 addEventListener('resize', () => { render(); placeCallout(); });
 
 /* cursor position in degrees (vectors/georef.json), main map only */
@@ -412,8 +434,7 @@ view.addEventListener('scroll', () => { if (view.scrollLeft || view.scrollTop){ 
 /* ---------------- zoom buttons and full screen ---------------- */
 function zoomCenter(f){
   const {w, h} = visibleViewRect();
-  cancelAnimationFrame(anim); FLYING = false;
-  zoomAt(w / 2, h / 2, f); settleSoon();
+  zoomSmooth(w / 2, h / 2, f);
 }
 function toggleFullscreen(){
   const d = document;

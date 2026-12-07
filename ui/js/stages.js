@@ -3,7 +3,8 @@
 
 const STG = {list: {main: [], inset1878: [], inset1913: []}, byId: {}, area: 'main', idx: 0, on: false, cur: null,
   cache: new Map(), play: 0, loaded: false, fronts: [], ev: {idx: 0, list: []}};
-const AREA_BOX = {main: [3095, 1015, 11895, 9109], inset1878: [380, 2250, 3040, 4450], inset1913: [380, 4450, 3780, 9109]};
+const AREA_BOX = {main: [3095, 1015, 12950, 11800],   // the sheet + the land added to the south and east
+  inset1878: [380, 2250, 3040, 4450], inset1913: [380, 4450, 3780, 9109]};
 const AREA_TITLE = {main: 'Main map', inset1878: '1878 inset', inset1913: '1913 inset'};
 const grpOfArea = a => a === 'main' ? 'main' : String(a).includes('1878') ? '1878' : '1913';
 
@@ -241,41 +242,67 @@ function renderTimeline(){
   if (!STG.loaded || !EVENTS.length){ el.innerHTML = '<p class="hint pad">Loading the events…</p>'; return; }
   if (TL.war == null) TL.war = typeof WAR !== 'undefined' && (WAR === '1' || WAR === '2') ? +WAR : 0;
   const W = TL_WARS[TL.war];
-  const nAll = EVENTS.filter(e => e.date_os).length;
+  const dated = EVENTS.filter(e => e.date_os), nWar = w => dated.filter(e => tlWarOf(e) === w).length;
+  const phOfWar = w => PHASES.filter(p => !w || tlWarOf({war: p.war, date_os: p.date_os_start || p.date_os_end || ''}) === w).length;
   const playing = typeof PLAYBACK !== 'undefined' && PLAYBACK.on;
   const armies = ['greek', 'serbian', 'bulgarian', 'montenegrin', 'romanian', 'turkish'].filter(a => EVENTS.some(e => (e.armies || []).some(x => x === a || (a === 'turkish' && x === 'ottoman'))));
+  const C = W ? {cls: 'w' + TL.war, kick: T2(...W.t), title: TL.war === 1 ? T2('The First Balkan War', 'Ο Α΄ Βαλκανικός Πόλεμος') : T2('The Second Balkan War', 'Ο Β΄ Βαλκανικός Πόλεμος'),
+                 sub: dualDate(W.from, null, TL.war === 1 ? W.to : '1913-07-28'), text: T2(...W.s), n: nWar(TL.war), ph: phOfWar(TL.war)}
+               : {cls: 'wa', kick: T2('Both wars', 'Και οι δύο πόλεμοι'), title: T2('Every event, 1912–1913', 'Όλα τα γεγονότα, 1912–1913'),
+                 sub: T2('From the Balkan League to the last peace treaty', 'Από τη Βαλκανική Συμμαχία ως την τελευταία συνθήκη ειρήνης'),
+                 text: T2('Every dated event of both wars and the treaties, in order and phase by phase. Pick a war above to read its story, or press play to watch the armies move day by day.',
+                          'Όλα τα χρονολογημένα γεγονότα και των δύο πολέμων και οι συνθήκες, με τη σειρά, φάση προς φάση. Διάλεξε πόλεμο για να διαβάσεις την ιστορία του ή πάτησε αναπαραγωγή για να δεις τους στρατούς να κινούνται μέρα με τη μέρα.'),
+                 n: dated.length, ph: phOfWar(0)};
+  const ic = {search: '<svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>', play: '<svg viewBox="0 0 20 20"><path d="M7 4.5 13.5 10 7 15.5z"/></svg>',
+    chev: '<svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg>'};
   el.innerHTML = `
-    <div class="tlx-wars" role="tablist"><button class="tlx-w wa${TL.war === 0 ? ' on' : ''}" data-tlw="0" role="tab"><b>${nAll}</b><span>${T2('All events', 'Όλα')}</span><em>1912 – 1913</em></button>${[1, 2].map(w => `<button class="tlx-w w${w}${TL.war === w ? ' on' : ''}" data-tlw="${w}" role="tab"><b>${TL_WARS[w].k}</b><span>${w === 1 ? T2('First war', 'Α΄ πόλεμος') : T2('Second war', 'Β΄ πόλεμος')}</span><em>${T2(...TL_WARS[w].d)}</em></button>`).join('')}</div>
-    ${!W ? `<div class="tlx-allbar"><button class="tlx-play" data-tlplay="1"><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>${playing ? T2('Playing on the map', 'Αναπαραγωγή στον χάρτη') : T2('Play the wars on the map', 'Αναπαραγωγή στον χάρτη')}</button><span>${T2('Every dated event of both wars and the treaties, in order. Pick a war to read its story.', 'Όλα τα χρονολογημένα γεγονότα και των δύο πολέμων και οι συνθήκες, με τη σειρά.')}</span></div>` : `
-    <section class="tlx-card w${TL.war}">
-      <div class="tlx-dates">${dualDate(W.from, null, TL.war === 1 ? W.to : '1913-07-28')}</div>
-      <p>${typeof lk === 'function' ? lk(T2(...W.s)) : esc(T2(...W.s))}</p>
-      <div class="tlx-armies">${W.armies.map(a => `<span class="army-pill"><i style="background:${armyCol(a)}"></i>${esc(armyNm(a))}</span>`).join('')}</div>
-      <div class="tlx-acts">
-        <button class="tlx-play" data-tlplay="1"><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>${playing ? T2('Playing on the map', 'Αναπαραγωγή στον χάρτη') : T2('Play this war on the map', 'Αναπαραγωγή στον χάρτη')}</button>
-        <button class="tlx-btn" data-tlmap="1">${T2('Show only this war', 'Μόνο αυτός ο πόλεμος')}</button>
+    <div class="tlx-seg" role="tablist">${[[0, T2('All', 'Όλα'), dated.length], [1, T2('First war', 'Α΄ πόλεμος'), nWar(1)], [2, T2('Second war', 'Β΄ πόλεμος'), nWar(2)]]
+      .map(([w, t, n]) => `<button class="w${w || 'a'}${TL.war === w ? ' on' : ''}" data-tlw="${w}" role="tab" aria-selected="${TL.war === w}">${esc(t)}<em>${n}</em></button>`).join('')}</div>
+    <article class="tr-card tlx-hero ${C.cls}">
+      <div class="tr-band"><span class="tr-war">${esc(C.kick)}</span></div>
+      <h3>${esc(C.title)}</h3>
+      <div class="tr-sub">${C.sub}</div>
+      <p class="tr-cover">${typeof lk === 'function' ? lk(C.text) : esc(C.text)}</p>
+      ${W ? `<div class="tlx-armies">${W.armies.map(a => `<span class="army-pill"><i style="background:${armyCol(a)}"></i>${esc(armyNm(a))}</span>`).join('')}</div>` : ''}
+      <div class="tr-foot"><span class="tr-meta"><b>${C.n}</b> ${T2('events', 'γεγονότα')} · <b>${C.ph}</b> ${T2('phases', 'φάσεις')}</span>
+        ${W ? `<button class="tlx-only" data-tlmap="1" title="${T2('Show only this war’s armies on the map', 'Μόνο οι στρατοί αυτού του πολέμου στον χάρτη')}">${T2('Only this war', 'Μόνο αυτός')}</button>` : ''}
+        <button class="tr-go" data-tlplay="1">${playing ? T2('Playing', 'Παίζει') : T2('Play', 'Αναπαραγωγή')}${ic.play}</button></div>
+    </article>
+    <div class="tlx-bar">
+      <div class="tlx-dd" id="tlFrontDD">
+        <button class="tlx-ddb" id="tlFrontBtn" aria-haspopup="listbox" aria-expanded="false"><span id="tlFrontLbl"></span><em id="tlFrontN"></em>${ic.chev}</button>
+        <div class="tlx-ddm" id="tlFronts" role="listbox" hidden></div>
       </div>
-    </section>`}
-    <div class="tlx-filt">
-      <div class="search"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
-        <input id="evSearch" type="search" placeholder="${T2('Search events, places, people…', 'Αναζήτηση γεγονότων, τόπων, προσώπων…')}" autocomplete="off" value="${esc(TL.qRaw || '')}"></div>
-      <div class="tlx-fronts" id="tlFronts"></div>
-      <div class="tlx-more-f">
-        <div class="tlx-armyf">${armies.map(a => `<button class="chip sm" data-tla="${a}" title="${esc(armyNm(a))}"><i style="background:${armyCol(a)}"></i>${esc(armyNm(a))}</button>`).join('')}</div>
-        <select id="verdSel" aria-label="${T2('Printed date check', 'Έλεγχος ημερομηνίας')}"><option value="">${T2('Any date check', 'Κάθε έλεγχος')}</option>${Object.entries(VERD).map(([k, v]) => `<option value="${k}"${TL.verd === k ? ' selected' : ''}>${esc(v)}</option>`).join('')}</select>
-      </div>
+      <button class="tlx-sbtn${TL.qRaw ? ' on' : ''}" id="tlSearchBtn" title="${T2('Search', 'Αναζήτηση')}" aria-label="${T2('Search', 'Αναζήτηση')}">${ic.search}</button>
     </div>
+    <div class="tlx-search" id="tlSearchRow"${TL.qRaw ? '' : ' hidden'}>
+      <div class="search">${ic.search}<input id="evSearch" type="search" placeholder="${T2('Search events, places, people…', 'Αναζήτηση γεγονότων, τόπων, προσώπων…')}" autocomplete="off" value="${esc(TL.qRaw || '')}"></div>
+    </div>
+    <div class="tlx-armyf">${armies.map(a => `<button class="chip sm" data-tla="${a}" title="${esc(armyNm(a))}"><i style="background:${armyCol(a)}"></i>${esc(armyNm(a))}</button>`).join('')}</div>
     <div class="tlx-count" id="tlCount"></div>
     <div class="tlx-list" id="tlList"></div>`;
   el.querySelectorAll('[data-tlw]').forEach(b => b.onclick = () => { TL.war = +b.dataset.tlw; TL.front = 'all'; renderTimeline(); $('#pane-events').scrollTop = 0; });
   el.querySelector('[data-tlplay]').onclick = () => { if (typeof playSetDate === 'function'){ playSetDate(W ? W.play : '1912-09-25'); playStart(); renderTimeline(); } };
   const sw = el.querySelector('[data-tlmap]'); if (sw) sw.onclick = () => { if (typeof setWar === 'function') setWar(String(TL.war)); };
-  const q = $('#evSearch');
+  // the search hides behind its button until wanted
+  const q = $('#evSearch'), row = $('#tlSearchRow'), sb = $('#tlSearchBtn');
+  sb.onclick = () => {
+    if (row.hidden){ row.hidden = false; sb.classList.add('on'); q.focus(); }
+    else if (!q.value){ row.hidden = true; sb.classList.remove('on'); }
+    else q.focus();
+  };
   q.oninput = () => { TL.qRaw = q.value; TL.q = norm(q.value.trim()); tlRenderList(); };
+  q.onkeydown = e => { if (e.key === 'Escape'){ e.stopPropagation(); q.value = ''; TL.qRaw = ''; TL.q = ''; row.hidden = true; sb.classList.remove('on'); tlRenderList(); } };
+  // the fronts dropdown
+  const dd = $('#tlFronts'), db = $('#tlFrontBtn');
+  db.onclick = () => { dd.hidden = !dd.hidden; db.setAttribute('aria-expanded', String(!dd.hidden)); };
   el.querySelectorAll('[data-tla]').forEach(b => b.onclick = () => { TL.army = TL.army === b.dataset.tla ? null : b.dataset.tla; tlRenderList(); });
-  $('#verdSel').onchange = e => { TL.verd = e.target.value; tlRenderList(); };
   tlRenderList();
 }
+document.addEventListener('pointerdown', e => {          // a click elsewhere closes the fronts dropdown
+  const dd = document.getElementById('tlFronts');
+  if (dd && !dd.hidden && !e.target.closest('#tlFrontDD')){ dd.hidden = true; $('#tlFrontBtn').setAttribute('aria-expanded', 'false'); }
+});
 function tlPass(e){
   if (TL.army && !(e.armies || []).some(a => a === TL.army || (TL.army === 'turkish' && a === 'ottoman'))) return false;
   if (TL.verd && e.verified !== TL.verd) return false;
@@ -293,9 +320,12 @@ function tlRenderList(){
   const fronts = {}; base.forEach(e => fronts[tlFront(e)] = (fronts[tlFront(e)] || 0) + 1);
   if (TL.front !== 'all' && !fronts[TL.front]) TL.front = 'all';
   const evs = base.filter(e => TL.front === 'all' || tlFront(e) === TL.front);
-  $('#tlFronts').innerHTML = [['all', [T2('All fronts', 'Όλα τα μέτωπα')]], ...Object.keys(TL_FRONT).filter(k => fronts[k]).map(k => [k, TL_FRONT[k]])]
-    .map(([k, t]) => `<button class="chip${TL.front === k ? ' on' : ''}" data-tlf="${k}">${esc(k === 'all' ? t[0] : T2(...t))}<em>${k === 'all' ? base.length : fronts[k]}</em></button>`).join('');
-  $$('#tlFronts [data-tlf]').forEach(b => b.onclick = () => { TL.front = b.dataset.tlf; tlRenderList(); });
+  const FR = [['all', T2('All fronts', 'Όλα τα μέτωπα'), base.length], ...Object.keys(TL_FRONT).filter(k => fronts[k]).map(k => [k, T2(...TL_FRONT[k]), fronts[k]])];
+  const curF = FR.find(f => f[0] === TL.front) || FR[0];
+  $('#tlFrontLbl').textContent = curF[1]; $('#tlFrontN').textContent = curF[2];
+  $('#tlFrontBtn').classList.toggle('set', TL.front !== 'all');
+  $('#tlFronts').innerHTML = FR.map(([k, t, n]) => `<button role="option" aria-selected="${TL.front === k}" class="${TL.front === k ? 'on' : ''}" data-tlf="${k}"><span>${esc(t)}</span><em>${n}</em></button>`).join('');
+  $$('#tlFronts [data-tlf]').forEach(b => b.onclick = () => { TL.front = b.dataset.tlf; $('#tlFronts').hidden = true; $('#tlFrontBtn').setAttribute('aria-expanded', 'false'); tlRenderList(); });
   $$('#tlBody [data-tla]').forEach(b => b.classList.toggle('on', b.dataset.tla === TL.army));
   const filtered = searching || TL.army || TL.verd || TL.front !== 'all';
   $('#tlCount').innerHTML = filtered ? `${evs.length} ${T2(evs.length === 1 ? 'event' : 'events', 'γεγονότα')}${searching && TL.war ? ' · ' + T2('both wars', 'και οι δύο πόλεμοι') : ''} <button class="link-btn" id="tlClear">${T2('Clear filters', 'Καθαρισμός')}</button>` : '';
