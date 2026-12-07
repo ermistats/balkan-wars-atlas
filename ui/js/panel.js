@@ -232,11 +232,18 @@ function renderEvents(){
 /* ---------------- events on the map ---------------- */
 let SELE = null;
 function eventLabel(e){ return byId[e.date_label_id] || (e.label_ids || []).map(i => byId[i]).find(Boolean); }
+// the places an event is shown at when nothing about it is printed on the map: place_keys (several, or a stand-in for a
+// place off the map, see map_note), else place_key
+const eventPlaceKeys = e => [...(e.place_keys || []), e.place_key].filter((k, i, a) => k && DOSS[k] && a.indexOf(k) === i);
+const evMapNote = e => tx(e, 'map_note');
 function focusEvent(e, opts = {}){
   if (!e) return;
   SELE = e;
-  const o = eventLabel(e);
+  const o = eventLabel(e), fly = opts.fly !== false;
   const sub = dateRange(e.date_os, e.date_os_end) + ' O.S.';
+  // an event placed by its coordinates or its places: drop the previous selection first, so it never stands in for this one
+  const fresh = () => { if (SELL && SELL.el) SELL.el.classList.remove('sel'); SELL = null; };
+  const pks = eventPlaceKeys(e), pls = pks.map(k => primaryLabel(DOSS[k])).filter(Boolean);
   if (o){
     selectLabel(o, opts.fly !== false, {info: false});
     const ls = [o, ...(e.label_ids || []).map(i => byId[i]).filter(x => x && x.a === o.a)];
@@ -244,11 +251,27 @@ function focusEvent(e, opts = {}){
     setHighlight(b, evTitle(e), sub);
     if (typeof fitHighlight === 'function'){ HLL = ls; fitHighlight(); }
   } else if (e.xy){
+    fresh();
     const [x, y] = e.xy, b = [x - 20, y - 20, x + 20, y + 20];
-    setHighlight(b, evTitle(e), sub, {point: true}); if (opts.fly !== false) flyTo(b);
-  } else if (e.lat != null && GEOREF){
-    const p = ll2px(e.lon, e.lat); if (p){ const b = [p[0] - 20, p[1] - 20, p[0] + 20, p[1] + 20]; setHighlight(b, evTitle(e), sub, {point: true}); if (opts.fly !== false) flyTo(b); }
-  }
+    setHighlight(b, evTitle(e), sub, {point: true}); if (fly) flyTo(b);
+  } else if (e.lat != null && GEOREF && ll2px(e.lon, e.lat)){
+    fresh();
+    const p = ll2px(e.lon, e.lat), b = [p[0] - 20, p[1] - 20, p[0] + 20, p[1] + 20]; setHighlight(b, evTitle(e), sub, {point: true}); if (fly) flyTo(b);
+  } else if (pls.length){
+    // the names of its places on the map, each boxed, the callout over them all
+    fresh();
+    const ls = pls.filter(x => x.a === pls[0].a);
+    const b = [Math.min(...ls.map(x => x.b[0])), Math.min(...ls.map(x => x.b[1])), Math.max(...ls.map(x => x.b[2])), Math.max(...ls.map(x => x.b[3]))];
+    if (fly && ls[0].a !== 'main' && typeof FOCUS !== 'undefined' && FOCUS === 'main') focusMap('all', false);
+    setHighlight(b, evTitle(e), sub); refresh();
+    if (MODE !== 'paper' && typeof layoutLettering === 'function') layoutLettering();
+    if (typeof fitHighlight === 'function'){ HLL = ls; fitHighlight(); }
+    if (fly) flyTo(b, ls.length > 1 ? {pad: 1.25} : {});
+  } else if (pks.length && GEOREF && DOSS[pks[0]].lat != null && ll2px(DOSS[pks[0]].lon, DOSS[pks[0]].lat)){
+    fresh();
+    const d = DOSS[pks[0]], p = ll2px(d.lon, d.lat), b = [p[0] - 30, p[1] - 30, p[0] + 30, p[1] + 30];
+    setHighlight(b, evTitle(e), sub, {point: true}); if (fly) flyTo(b);
+  } else clearSelection();      // nowhere on this map: no highlight at all rather than the last one
   // the army routes of this event
   const ids = new Set([...(e.label_ids || []), e.date_label_id].filter(x => x != null));
   const armies = (e.armies || []).map(a => a === 'ottoman' ? 'turkish' : a);
@@ -310,7 +333,7 @@ const chipF = fb => `<button class="chip" data-feat="${fb.id}"><i style="backgro
 function placeTitle(d){ const n = d.names || {}; return n.map_el || n.modern_local || n.modern_en || '?'; }
 function placeEvents(key, o){
   const d = DOSS[key] || {}, set = new Set();
-  EVENTS.forEach(e => { if (e.place_key === key) set.add(e); });
+  EVENTS.forEach(e => { if (e.place_key === key || (e.place_keys || []).includes(key)) set.add(e); });
   (d.timeline || []).forEach(t => t.event_id && evById[t.event_id] && set.add(evById[t.event_id]));
   (d.key_event_ids || []).forEach(i => evById[i] && set.add(evById[i]));
   (d.label_ids || []).forEach(i => (byId[i] && byId[i].ev || []).forEach(e => set.add(e)));
@@ -386,7 +409,7 @@ function infoEvent(e){
   h += `<div class="idate">${dualDate(e.date_os, e.date_greg, e.date_os_end, e.date_greg_end)}</div>`;
   if (e.history_date_os && e.history_date_os !== e.date_os) h += `<div class="krow warnrow"><span>Historians date it</span><b>${dualDate(e.history_date_os, e.history_date_greg)}</b></div>`;
   if ((e.armies || []).length) h += `<div class="pills">${e.armies.map(a => `<span class="army-pill"><i style="background:${armyCol(a)}"></i>${esc(ARMY_NAME[a] || a)}</span>`).join('')}</div>`;
-  const pk = e.place_key && DOSS[e.place_key] ? e.place_key : null, o = eventLabel(e);
+  const pks = eventPlaceKeys(e), pk = pks.length === 1 ? pks[0] : e.place_key && DOSS[e.place_key] ? e.place_key : null, o = eventLabel(e);
   h += `<div class="iact"><button class="btn" data-evmap="${esc(e.id)}">Show on the map</button>${pk ? `<button class="btn ghost" data-place="${esc(pk)}">${esc(placeTitle(DOSS[pk]))} — dossier</button>` : o ? `<button class="btn ghost" data-label="${o.id}">${esc(o.t)}</button>` : ''}</div>`;
   h += para(evText(e)).replace('class="ip"', 'class="ip lead"');
   if (typeof battleCardHTML === 'function') h += battleCardHTML(e.id);   // battles.js: rich battle card
@@ -395,7 +418,7 @@ function infoEvent(e){
   if ((e.commanders || []).length) h += isec('Commanders', `<ul class="kv">${e.commanders.map(c => `<li><b>${lkx(c.name)}</b><span>${esc(ARMY_NAME[c.side] || ctrlName(ctrlKey(c.side)) || c.side || '')}</span></li>`).join('')}</ul>`);
   if (e.forces || e.casualties) h += isec('Forces &amp; losses', (e.forces ? `<div class="krow"><span>Forces</span><b>${esc(e.forces)}</b></div>` : '') + (e.casualties ? `<div class="krow"><span>Casualties</span><b>${esc(e.casualties)}</b></div>` : ''));
   if (ph) h += isec('Phase', `<button class="link-btn" data-phase="${esc(ph.id)}">${esc(tx(ph, 'title'))}</button><p class="ip small">${esc(dateRange(ph.date_os_start, ph.date_os_end))} O.S.</p>`);
-  h += isec('On the map', `${e.map_text ? `<div class="krow"><span>Printed</span><b>${esc(e.map_text)}</b></div>` : ''}<div class="krow"><span>Check</span>${vbadge(e.verified)}</div>${e.verification_note ? `<p class="ip small">${esc(e.verification_note)}</p>` : ''}${e.verification_en ? `<details class="more"><summary>English-language sources</summary><p class="ip small">${esc(e.verification_en)}</p></details>` : ''}${e.history_note ? `<p class="ip small">${esc(e.history_note)}</p>` : ''}`);
+  h += isec('On the map', `${evMapNote(e) ? `<p class="ip small">${esc(evMapNote(e))}</p>` : ''}${!o && pks.length > 1 ? `<div class="chips">${pks.map(k => `<button class="chip" data-place="${esc(k)}">${esc(placeTitle(DOSS[k]))}</button>`).join('')}</div>` : ''}${e.map_text ? `<div class="krow"><span>Printed</span><b>${esc(e.map_text)}</b></div>` : ''}<div class="krow"><span>Check</span>${vbadge(e.verified)}</div>${e.verification_note ? `<p class="ip small">${esc(e.verification_note)}</p>` : ''}${e.verification_en ? `<details class="more"><summary>English-language sources</summary><p class="ip small">${esc(e.verification_en)}</p></details>` : ''}${e.history_note ? `<p class="ip small">${esc(e.history_note)}</p>` : ''}`);
   const rel = (e.related_event_ids || []).map(i => evById[i]).filter(Boolean);
   if (rel.length) h += isec('Related events', `<div class="evl">${rel.map(evRow).join('')}</div>`);
   const ls = [...new Set([...(e.label_ids || []), e.date_label_id])].map(i => byId[i]).filter(Boolean);

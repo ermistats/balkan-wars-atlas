@@ -172,7 +172,8 @@ function tourEventPt(id){
   const e = evById[id]; if (!e) return null;
   if (Array.isArray(e.xy) && e.xy.length === 2) return e.xy;
   if (e.lat != null && e.lon != null && typeof ll2px === 'function'){ const p = ll2px(+e.lon, +e.lat); if (p) return p; }
-  return e.place_key ? tourPlacePt(e.place_key) : null;
+  const k = e.place_key || (e.place_keys || [])[0];
+  return k ? tourPlacePt(k) : null;
 }
 const tourRouteFeats = id => (typeof FEATS !== 'undefined' ? FEATS : []).filter(fb => fb.l.adv && fb.f.properties.route_id === id);
 // the points to pulse and the box to frame

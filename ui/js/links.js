@@ -154,7 +154,7 @@ function kbBuildBack(){
   }
   // explicit links in the data count too (event place_key, people's event_ids / place_keys / route_ids, route via / event_ids)
   const link = (kind, key, title, tk, tt) => { const k = tk + ':' + tt; if (!KB.back.has(k)) KB.back.set(k, []); const a = KB.back.get(k); if (!a.some(x => x.kind === kind && x.key === key)) a.push({kind, key, title, snip: ''}); };
-  EVENTS.forEach(e => { if (e.place_key && DOSS[e.place_key]) link('event', e.id, evTitle(e), 'place', e.place_key); });
+  EVENTS.forEach(e => [...new Set([e.place_key, ...(e.place_keys || [])])].forEach(k => { if (k && DOSS[k]) link('event', e.id, evTitle(e), 'place', k); }));
   Object.entries(KB.people).forEach(([k, p]) => {
     (p.event_ids || []).forEach(i => evById[i] && link('person', k, kbName(p), 'event', i));
     (p.place_keys || []).forEach(i => DOSS[i] && link('person', k, kbName(p), 'place', i));
