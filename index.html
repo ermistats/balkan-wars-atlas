@@ -35,9 +35,15 @@
     <!-- PLACES -->
     <section class="pane" id="pane-places" role="tabpanel">
       <div class="pane-head">
-        <div class="search"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
-          <input id="search" type="search" placeholder="Search places, dates, rivers…  ( / )" autocomplete="off"></div>
-        <div class="chips small" id="placeChips"></div>
+        <div class="tlx-bar">
+          <div class="tlx-dd" id="plDD">
+            <button class="tlx-ddb" id="plDDBtn" aria-haspopup="listbox" aria-expanded="false"><span id="plDDLbl"></span><em id="plDDN"></em><svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg></button>
+            <div class="tlx-ddm" id="plDDMenu" role="listbox" hidden></div>
+          </div>
+          <button class="tlx-sbtn" id="plSearchBtn" title="Αναζήτηση ( / )" aria-label="Αναζήτηση"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg></button>
+        </div>
+        <div class="search" id="plSearchRow" hidden><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+          <input id="search" type="search" placeholder="Αναζήτηση τόπων, ποταμών, ημερομηνιών…" autocomplete="off"></div>
       </div>
       <div class="list" id="placeList"></div>
     </section>

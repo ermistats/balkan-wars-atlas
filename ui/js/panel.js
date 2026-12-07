@@ -190,40 +190,116 @@ function renderDataStatus(){
     return `<li class="${s}"><i></i><span>${esc(n)}</span><code>${esc(f)}</code></li>`; }).join('')}</ul><p class="hint">Missing files light up automatically on reload once the data files are there.</p>`;
 }
 
-/* ---------------- Places pane ---------------- */
+/* ---------------- Places pane ----------------
+   one dropdown picks the kind of place (and the order), the search hides behind its button; with "All places" every kind
+   is its own section that folds (kept across visits) and shows its most important places first */
 let PCAT = 'all';
-const PCHIPS = [['all', 'All places'], ['C', 'Towns'], ['P', 'Regions'], ['S', 'Water'], ['M', 'Mountains'], ['I', 'Islands'], ['D', 'Dates'], ['L', 'Map text']];
+let PSORT = localStorage.getItem('bw.psort') === 'az' ? 'az' : 'imp';
+const PCOL = new Set(JSON.parse(localStorage.getItem('bw.pcol') || '[]'));     // folded sections
+const PMORE = new Set();                                                       // sections opened past their first places
+const PTOP = 12;
+const PCHIPS = [['all', 'All places', 'Όλοι οι τόποι'], ['C', 'Towns', 'Πόλεις'], ['P', 'Regions', 'Χώρες και περιοχές'], ['S', 'Water', 'Θάλασσες, λίμνες, ποταμοί'],
+  ['M', 'Mountains', 'Όρη'], ['I', 'Islands', 'Νησιά'], ['D', 'Dates', 'Ημερομηνίες'], ['L', 'Map text', 'Κείμενα του χάρτη']];
+const P2 = (en, el) => LANG === 'el' ? el : en;
 function initPlaces(){
-  $('#placeChips').innerHTML = PCHIPS.map(([k, n]) => `<button class="chip${k === PCAT ? ' on' : ''}" data-pc="${k}">${n}</button>`).join('');
-  $$('#placeChips [data-pc]').forEach(b => b.onclick = () => { PCAT = b.dataset.pc; $$('#placeChips .chip').forEach(x => x.classList.toggle('on', x === b)); renderPlaces(); });
-  $('#search').oninput = e => { query = norm(e.target.value.trim()); refresh(); };
+  const dd = $('#plDDMenu'), db = $('#plDDBtn');
+  db.onclick = () => { dd.hidden = !dd.hidden; db.setAttribute('aria-expanded', String(!dd.hidden)); };
+  document.addEventListener('pointerdown', e => { if (!dd.hidden && !e.target.closest('#plDD')){ dd.hidden = true; db.setAttribute('aria-expanded', 'false'); } });
+  const q = $('#search'), row = $('#plSearchRow'), sb = $('#plSearchBtn');
+  sb.onclick = () => {
+    if (row.hidden) openPlaceSearch();
+    else if (!q.value){ row.hidden = true; sb.classList.remove('on'); }
+    else q.focus();
+  };
+  q.oninput = e => { query = norm(e.target.value.trim()); refresh(); };
 }
-function pcatPass(o){
-  if (PCAT === 'all') return PLACE_CATS.includes(o.c);
-  if (PCAT === 'S') return o.c === 'S' || o.c === 'R';
-  if (PCAT === 'L') return 'LGYHB'.includes(o.c);
-  return o.c === PCAT;
+function openPlaceSearch(){ $('#plSearchRow').hidden = false; $('#plSearchBtn').classList.add('on'); $('#search').focus(); }
+function closePlaceSearch(){ const q = $('#search'); if (q.value){ q.value = ''; query = ''; refresh(); } $('#plSearchRow').hidden = true; $('#plSearchBtn').classList.remove('on'); }
+function pcatPass(o, k = PCAT){
+  if (k === 'all') return PLACE_CATS.includes(o.c);
+  if (k === 'S') return o.c === 'S' || o.c === 'R';
+  if (k === 'L') return 'LGYHB'.includes(o.c);
+  return o.c === k;
+}
+// how much a place matters: its dossier's importance (1–5), the events linked to it, then the size of its lettering on the
+// sheet (the cartographer printed the big towns and regions in bigger letters)
+const plDoss = o => o.pk && DOSS[o.pk];
+const plImp = o => { const d = plDoss(o); return d ? +d.importance || 0 : 0; };
+const plSize = o => { const w = o.b[2] - o.b[0], h = o.b[3] - o.b[1]; return Math.min(w, h); };
+function plScore(o){
+  if (o._ps != null) return o._ps;
+  return (o._ps = plImp(o) * 100 + Math.min((o.ev || []).length, 20) * 4 + Math.min(plSize(o), 400) / 10);
+}
+// population around 1912 for towns, from the dossier ("157,889 (Greek census 1913)" → 157.889)
+function plPop(o){
+  const d = plDoss(o), t = d && d.stats && d.stats.population_1910s; if (!t) return '';
+  // the first figure: "2.66 million" or "157,889" (never a year)
+  const m = String(t).match(/(\d+(?:\.\d+)?)\s*million|\d{1,3}(?:,\d{3})+|\d{5,}/); if (!m) return '';
+  const approx = /about|c\.|estimate|approx|~/i.test(t.slice(0, m.index + 2)) ? '≈' : '';
+  if (m[1]) return '≈' + (+m[1]).toLocaleString('el-GR') + P2(' million', ' εκ.');
+  return approx + (+m[0].replace(/,/g, '')).toLocaleString('el-GR');
+}
+const plPips = n => `<i class="pl-imp" title="${P2('Importance', 'Σημασία')} ${n}/5">${[1, 2, 3, 4, 5].map(i => `<b${i <= n ? ' class="on"' : ''}></b>`).join('')}</i>`;
+function plRow(o){
+  const meta = o.c === 'D' ? [o.p, o.g ? P2('modern: ', 'σημερινή: ') + fmtD(o.g) : ''].filter(Boolean).join(' · ')
+    : [modernName(o), plPop(o) ? plPop(o) + P2(' people', ' κάτ.') : ''].filter(Boolean).join(' · ');
+  const nev = (o.ev || []).length, imp = plImp(o), dup = o._dup || 0;
+  return `<div class="pl${o === SELL ? ' sel' : ''}" data-label="${o.id}"><span class="pl-dot" style="background:${CATS[o.c].col}"></span>
+    <span class="pl-m"><b>${esc(labelText(o))}</b>${o.u ? ' <span class="warn" title="partly hidden on the map">⚠</span>' : ''}<span>${esc(meta || '')}</span></span>
+    <span class="pl-r">${dup > 1 ? `<i class="pl-dup" title="${P2(`printed ${dup} times on the map`, `τυπωμένο ${dup} φορές στον χάρτη`)}">×${dup}</i>` : ''}${imp ? plPips(imp) : ''}${nev ? `<i class="nev" title="${nev} ${P2('linked event(s)', 'συνδεδεμένα γεγονότα')}">${nev}</i>` : ''}${o.a !== 'main' ? `<em>${esc(AREAS[o.a])}</em>` : ''}</span></div>`;
+}
+// one row per place: a river or region printed several times shows once (the selected one, else the biggest lettering)
+function plUniq(ls, count){
+  const m = new Map();
+  ls.forEach(o => { const k = o.pk && o.c !== 'D' ? o.c + o.pk : 'id' + o.id, r = m.get(k);
+    if (!r) m.set(k, {o, n: 1});
+    else { r.n++; if (o === SELL || (r.o !== SELL && plSize(o) > plSize(r.o))) r.o = o; } });
+  return [...m.values()].map(r => { if (!count) r.o._dup = r.n; return r.o; });
 }
 function renderPlaces(){
   if (TAB !== 'places') return;
   const L = $('#placeList');
-  const vis = LABELS.filter(o => visible(o) && pcatPass(o));
-  const order = Object.keys(CATS);
-  if (query) vis.sort((a, b) => (norm(a.t).startsWith(query) ? 0 : 1) - (norm(b.t).startsWith(query) ? 0 : 1) || a.t.localeCompare(b.t, 'el'));
-  else vis.sort((a, b) => a.c === b.c ? a.t.localeCompare(b.t, 'el') : order.indexOf(a.c) - order.indexOf(b.c));
-  const max = 500;
-  let lastC = null;
-  L.innerHTML = (vis.length ? '' : '<p class="hint pad">Nothing matches. Check the search, the category chips here, and the label and area filters in the Map tab.</p>')
-    + vis.slice(0, max).map(o => {
-      let hd = '';
-      if (!query && o.c !== lastC){ lastC = o.c; hd = `<div class="lh">${esc(CATS[o.c].n)} <span>${esc(CATS[o.c].g)}</span></div>`; }
-      const meta = o.c === 'D' ? [o.p, o.g ? 'modern: ' + fmtD(o.g) : ''].filter(Boolean).join(' · ') : modernName(o);
-      const nev = (o.ev || []).length, dz = o.pk && DOSS[o.pk];
-      return hd + `<div class="pl${o === SELL ? ' sel' : ''}" data-label="${o.id}"><span class="pl-dot" style="background:${CATS[o.c].col}"></span>
-        <span class="pl-m"><b>${esc(labelText(o))}</b>${o.u ? ' <span class="warn" title="partly hidden on the map">⚠</span>' : ''}<span>${esc(meta || '')}</span></span>
-        <span class="pl-r">${dz ? '<i class="dz" title="Has a dossier">❦</i>' : ''}${nev ? `<i class="nev" title="${nev} linked event(s)">${nev}</i>` : ''}<em>${esc(AREAS[o.a])}</em></span></div>`;
-    }).join('') + (vis.length > max ? `<p class="hint pad">…and ${vis.length - max} more. Narrow the search.</p>` : '');
-  const cur = L.querySelector('.pl.sel'); if (cur) cur.scrollIntoView({block: 'nearest'});
+  const base = LABELS.filter(o => visible(o));
+  // the dropdown: the kinds with how many of each are showing, then the order
+  const cur = PCHIPS.find(c => c[0] === PCAT) || PCHIPS[0];
+  $('#plDDLbl').textContent = P2(cur[1], cur[2]) + (PSORT === 'az' ? ' · Α–Ω' : '');
+  $('#plDDBtn').classList.toggle('set', PCAT !== 'all');
+  $('#plDDMenu').innerHTML = PCHIPS.map(([k, en, el]) => `<button role="option" aria-selected="${PCAT === k}" class="${PCAT === k ? 'on' : ''}" data-pc="${k}"><span>${esc(P2(en, el))}</span><em>${plUniq(base.filter(o => pcatPass(o, k)), true).length}</em></button>`).join('')
+    + `<div class="tlx-ddsep">${P2('Order', 'Σειρά')}</div>`
+    + [['imp', P2('Most important first', 'Τα σημαντικότερα πρώτα')], ['az', P2('A to Z', 'Αλφαβητικά')]].map(([k, t]) => `<button class="${PSORT === k ? 'on' : ''}" data-ps="${k}"><span>${esc(t)}</span></button>`).join('');
+  const closeDD = () => { $('#plDDMenu').hidden = true; $('#plDDBtn').setAttribute('aria-expanded', 'false'); };
+  $$('#plDDMenu [data-pc]').forEach(b => b.onclick = () => { PCAT = b.dataset.pc; closeDD(); L.scrollTop = 0; renderPlaces(); });
+  $$('#plDDMenu [data-ps]').forEach(b => b.onclick = () => { PSORT = b.dataset.ps; localStorage.setItem('bw.psort', PSORT); closeDD(); renderPlaces(); });
+
+  const vis = plUniq(base.filter(o => pcatPass(o)));
+  const az = (a, b) => labelText(a).localeCompare(labelText(b), 'el');
+  const cmp = PSORT === 'az' ? az : (a, b) => plScore(b) - plScore(a) || az(a, b);
+  const hit = o => query && norm(o.t).startsWith(query) ? 0 : 1;
+  const order = Object.keys(CATS), groups = new Map();
+  vis.forEach(o => { if (!groups.has(o.c)) groups.set(o.c, []); groups.get(o.c).push(o); });
+  const G = [...groups.entries()].sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0]));
+  $('#plDDN').textContent = vis.length;
+  const one = G.length === 1 || PCAT !== 'all';          // a single kind chosen: no folding, everything listed
+  if (!vis.length){ L.innerHTML = `<p class="hint pad">${P2('Nothing matches. Check the search, the kind of place above, and the label and area filters in Map tools.', 'Δεν βρέθηκε τίποτα. Δες την αναζήτηση, το είδος τόπου επάνω και τα φίλτρα στα Εργαλεία χάρτη.')}</p>`; return; }
+  L.innerHTML = G.map(([c, ls]) => {
+    ls.sort((a, b) => hit(a) - hit(b) || cmp(a, b));
+    const has = SELL && ls.includes(SELL);
+    const folded = !one && !query && PCOL.has(c) && !has;
+    const full = one || query || PMORE.has(c) || PSORT === 'az';
+    let show = full ? ls.slice(0, 500) : ls.slice(0, PTOP);
+    if (has && !show.includes(SELL)) show = ls.slice(0, ls.indexOf(SELL) + 1);
+    const rest = ls.length - show.length;
+    const hd = `<button class="lh pl-h${folded ? ' folded' : ''}" data-pg="${c}" aria-expanded="${!folded}"><svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg><b>${esc(P2(CATS[c].n, CATS[c].g))}</b><em>${ls.length}</em></button>`;
+    if (folded) return `<section class="pl-g">${hd}</section>`;
+    return `<section class="pl-g">${hd}${show.map(plRow).join('')}`
+      + (rest > 0 ? `<button class="pl-more" data-pm="${c}">${full ? P2(`…and ${rest} more. Narrow the search.`, `…και ${rest} ακόμη. Στένεψε την αναζήτηση.`) : P2(`Show all ${ls.length}`, `Όλοι οι ${ls.length}`) + ` <span>+${rest}</span>`}</button>` : '')
+      + (PMORE.has(c) && !one && !query && PSORT !== 'az' && ls.length > PTOP ? `<button class="pl-more less" data-pl="${c}">${P2('Show fewer', 'Λιγότεροι')}</button>` : '')
+      + `</section>`;
+  }).join('');
+  $$('#placeList [data-pg]').forEach(b => b.onclick = () => { const c = b.dataset.pg; PCOL.has(c) ? PCOL.delete(c) : PCOL.add(c); localStorage.setItem('bw.pcol', JSON.stringify([...PCOL])); renderPlaces(); });
+  $$('#placeList [data-pm]').forEach(b => b.onclick = () => { PMORE.add(b.dataset.pm); renderPlaces(); });
+  $$('#placeList [data-pl]').forEach(b => b.onclick = () => { PMORE.delete(b.dataset.pl); renderPlaces(); const h = L.querySelector(`[data-pg="${b.dataset.pl}"]`); if (h) h.scrollIntoView({block: 'nearest'}); });
+  const sel = L.querySelector('.pl.sel'); if (sel) sel.scrollIntoView({block: 'nearest'});
 }
 
 /* ---------------- Events pane: drawn by renderTimeline() in stages.js ---------------- */
@@ -554,8 +630,8 @@ function initPanel(){
   });
   addEventListener('keydown', e => {
     if (e.target.matches('input,select,textarea') && e.key !== 'Escape') return;
-    if (e.key === '/'){ e.preventDefault(); setTab('places'); $('#search').focus(); }
-    if (e.key === 'Escape'){ if (document.activeElement === $('#search') && $('#search').value){ $('#search').value = ''; query = ''; refresh(); } else { clearSelection(); SELE = null; SELF = null; setHash(''); } document.activeElement.blur(); }
+    if (e.key === '/'){ e.preventDefault(); setTab('places'); openPlaceSearch(); }
+    if (e.key === 'Escape'){ if (document.activeElement === $('#search')){ closePlaceSearch(); } else { clearSelection(); SELE = null; SELF = null; setHash(''); } document.activeElement.blur(); }
   });
 }
 function setLang(l){
