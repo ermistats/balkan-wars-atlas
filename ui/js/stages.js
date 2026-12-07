@@ -158,6 +158,7 @@ function stageFeatTitle(f){
 function placeName(k){ const d = k && DOSS[k]; return d && d.names ? (LANG === 'el' ? d.names.map_el || d.names.modern_en : d.names.modern_en || d.names.map_el) : (k || '').replace(/_/g, ' '); }
 function openStageFeature(f, s, e){
   const r = view.getBoundingClientRect(), x = (e.clientX - r.left - TX) / S, y = (e.clientY - r.top - TY) / S;
+  if ((f.properties || {}).kind === 'control' && typeof islandLabelAt === 'function'){ const isl = islandLabelAt(f.geometry, x, y); if (isl) return selectLabel(isl, false); }
   setHighlight([x - 4, y - 4, x + 4, y + 4], stageFeatTitle(f), stageTxt(s, 'title'), {point: true});
   const p = f.properties || {};
   if (p.kind === 'control'){ const k = ctrlKey(p.controller); if (k && DOSS[k]) return showInfo(() => infoStageFeature(f, s) + infoPlace(k, null, {embedded: true}), {key: 'sf'}); }

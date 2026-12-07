@@ -285,8 +285,12 @@ function openFeature(fb, e){
   if (fb.l.adv) routeHot(fb, true); else clearRouteHot();
   let b = fb.b;
   if (e && (fb.l.adv || fb.l.type === 'regions')){ const r = view.getBoundingClientRect(), x = (e.clientX - r.left - TX) / S, y = (e.clientY - r.top - TY) / S; b = [x - 4, y - 4, x + 4, y + 4]; }
+  // a click on an island that is drawn as part of a country opens the island, not the country
+  if (fb.l.type === 'regions' && e){ const isl = islandLabelAt(fb.f.geometry, (b[0] + b[2]) / 2, (b[1] + b[3]) / 2); if (isl){ SELF = null; return selectLabel(isl, false); } }
   const pt = fb.l.geom === 'Point' || fb.l.adv || fb.l.type === 'regions';
-  setHighlight(fb.l.type === 'regions' ? null : b, featTitle(fb), fb.l.adv ? (p.line_style || '') : '', {point: pt});
+  // the route or symbol under the cursor is what gets selected: it lights up itself, no extra ring
+  setHighlight(fb.l.type === 'regions' ? null : b, featTitle(fb), fb.l.adv ? (p.line_style || '') : '', {point: pt, ring: false});
+  if (!fb.l.adv && fb.l.geom === 'Point') pick(fb.el);
   if (fb.l.type === 'regions'){ CALL = {b, title: featTitle(fb), sub: ''}; paintCallout(); }
   flash(fb);
   if (fb.l.type === 'regions' && fb.ctrl && DOSS[fb.ctrl]) showInfo(() => infoPlace(fb.ctrl), {key: 'p' + fb.ctrl});
@@ -318,6 +322,7 @@ const MINSCR = {5: 13.5, 4: 11.5, 3: 0, 2: 0, 1: 0};     // boosted screen size 
 const MAXSCR = {5: 32, 4: 23, 3: 19, 2: 17, 1: 14};      // cap when zoomed far in
 const HIDE_BELOW = 7.2;
 const TOWN_MIN = {5: 13.5, 4: 11.5, 3: 10, 2: 9, 1: 8.5};   // screen px floor for town names
+const ISLE_MIN = {5: 13, 4: 11.5, 3: 10.5, 2: 9.5, 1: 9};    // …and for island names (an island outranks its villages)
 const LETTER = [];
 const inBox = (b, B) => b[0] >= B[0] && b[1] >= B[1] && b[2] <= B[2] + 40 && b[3] <= B[3] + 40;
 
@@ -466,11 +471,11 @@ function placeLabels(){
     let scr = sp.fs * s;
     // every town name gets a readable minimum size; the declutter below then keeps the ones that fit,
     // so towns stay spread evenly at every zoom (Greece's small print no longer vanishes first)
-    const boost = (o.c === 'C' ? TOWN_MIN[sp.rank] : 0) || MINSCR[sp.rank] || 0;
+    const boost = (o.c === 'C' ? TOWN_MIN[sp.rank] : o.c === 'I' ? ISLE_MIN[sp.rank] : 0) || MINSCR[sp.rank] || 0;
     if (scr < boost) scr = sp.path ? Math.min(boost, scr * 2.2) : boost;
     scr = Math.min(scr, MAXSCR[sp.rank] || 16, o.c === 'C' || o.c === 'D' ? (o.c === 'C' ? 21 : 13) : 99);
     if (scr < HIDE_BELOW && o !== SELL){ o.dt.style.display = 'none'; o.placed = false; continue; }
-    cand.push({o, scr, pri: (o === SELL ? 1e6 : 0) + sp.rank * 100 + Math.min(scr, 40) + sp.imp * 4});
+    cand.push({o, scr, pri: (o === SELL ? 1e6 : 0) + sp.rank * 100 + (o.c === 'I' ? 60 : 0) + Math.min(scr, 40) + sp.imp * 4});
   }
   cand.sort((a, b) => b.pri - a.pri);
   // big spaced names (countries, regions, seas) are printed across the towns, as on the paper map:
@@ -479,18 +484,38 @@ function placeLabels(){
   const keys = b => { const out = []; for (let i = Math.floor(b[0] / cell); i <= Math.floor(b[2] / cell); i++) for (let j = Math.floor(b[1] / cell); j <= Math.floor(b[3] / cell); j++) out.push(i + ',' + j); return out; };
   const hits = (g, ks, b) => { for (const k of ks){ const arr = g.get(k); if (arr) for (const q of arr) if (q[0] < b[2] && q[2] > b[0] && q[1] < b[3] && q[3] > b[1]) return true; } return false; };
   for (const c of cand){
-    const {o, scr} = c, sp = o.ls, fe = scr / s;
-    const isSoft = isSpread(o);
-    const b = labelBox(sp, fe).map(v => v * s);
-    b[0] -= pad; b[1] -= pad; b[2] += pad; b[3] += pad;
-    const ks = keys(b), g = isSoft ? soft : grid;
-    let hit = o !== SELL && hits(g, ks, b);
-    if (!hit && o !== SELL){ const cb = b.map(v => v / s); if (!boxInSheet(o, [cb[0], cb[1], cb[2], cb[3]])) hit = true; }
+    const {o} = c, sp = o.ls;
+    const isSoft = isSpread(o), g = isSoft ? soft : grid;
+    // an island's name steps down a size or two rather than vanish next to a mainland town
+    let scr = c.scr, fe, b, ks, hit;
+    for (let tries = o.c === 'I' ? 3 : 1; tries-- > 0; scr *= .86){
+      fe = scr / s;
+      b = labelBox(sp, fe).map(v => v * s);
+      b[0] -= pad; b[1] -= pad; b[2] += pad; b[3] += pad;
+      ks = keys(b);
+      hit = o !== SELL && hits(g, ks, b);
+      if (!hit && o !== SELL){ const cb = b.map(v => v / s); if (!boxInSheet(o, [cb[0], cb[1], cb[2], cb[3]])) hit = true; }
+      if (!hit || scr * .86 < HIDE_BELOW) break;
+    }
+    // zoomed out, a small town on an island shows only if the island's own name made it
+    if (!hit && o.c === 'C' && sp.rank <= 3 && s < .25 && o !== SELL){ const isl = isleOf(o); if (isl && !isl.placed) hit = true; }
     if (hit){ o.dt.style.display = 'none'; o.placed = false; continue; }
     ks.forEach(k => { let a = g.get(k); if (!a) g.set(k, a = []); a.push(b); });
     o.placed = true; o.dt.style.display = '';
     if (Math.abs(fe - o.dfs) > o.dfs * .015){ o.dfs = fe; o.dt.style.fontSize = fe.toFixed(1) + 'px'; o.dt.style.strokeWidth = (fe * .2).toFixed(1) + 'px'; }
   }
+}
+// the island a town stands on (its dot inside a small piece of a country polygon), as that island's label; else null
+function isleOf(o){
+  if (o._isle !== undefined) return o._isle;
+  o._isle = null;
+  const d = o.town && o.town.f.geometry.coordinates;
+  if (d) for (const fb of FEATS){
+    if (fb.l.type !== 'regions' || !fb.b || d[0] < fb.b[0] || d[0] > fb.b[2] || d[1] < fb.b[1] || d[1] > fb.b[3]) continue;
+    const isl = islandLabelAt(fb.f.geometry, d[0], d[1]);
+    if (isl){ o._isle = isl; break; }
+  }
+  return o._isle;
 }
 function isSpread(o){
   const sp = o.ls;
@@ -586,4 +611,36 @@ function buildLegend(){
   el.classList.toggle('min', min);
   el.innerHTML = `<button class="lg-h" title="Show or hide the legend"><b>Legend</b><span>Υπόμνημα</span><svg viewBox="0 0 20 20"><path d="m5 12.5 5-5 5 5"/></svg></button><div class="lg-b">${rows.join('')}</div>`;
   el.querySelector('.lg-h').onclick = () => { localStorage.setItem('bw.legend', el.classList.toggle('min') ? 'min' : ''); };
+}
+
+/* ---------------- islands inside a country polygon ---------------- */
+// Small islands (Kastellorizo, Lesbos, the Cyclades…) are pieces of their country's region polygon. A click on such
+// a piece finds the island's own name: the nearest island label (class I) to that piece.
+function pipRing(r, x, y){
+  let inside = false;
+  for (let i = 0, j = r.length - 1; i < r.length; j = i++){
+    const [xi, yi] = r[i], [xj, yj] = r[j];
+    if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+function islandLabelAt(g, x, y){
+  if (!g) return null;
+  const polys = g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : [];
+  for (const poly of polys){
+    const ring = poly[0];
+    if (!ring || !pipRing(ring, x, y)) continue;
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const [a, b] of ring){ if (a < x0) x0 = a; if (a > x1) x1 = a; if (b < y0) y0 = b; if (b > y1) y1 = b; }
+    const size = Math.max(x1 - x0, y1 - y0);
+    if (size > 900) return null;                        // mainland, or a big island with a region of its own
+    let best = null, bd = Infinity;
+    for (const o of LABELS){
+      if (o.c !== 'I' || !o.b || (o.a && o.a !== 'main')) continue;
+      const dx = Math.max(o.b[0] - x1, 0, x0 - o.b[2]), dy = Math.max(o.b[1] - y1, 0, y0 - o.b[3]), d = Math.hypot(dx, dy);
+      if (d < bd){ bd = d; best = o; }
+    }
+    return best && bd <= Math.max(160, size) ? best : null;
+  }
+  return null;
 }

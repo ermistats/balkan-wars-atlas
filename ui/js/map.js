@@ -119,16 +119,24 @@ function modernName(o){
 /* ---------------- selection highlight + small callout ---------------- */
 let SELL = null;                // selected label
 let CALL = null;                // {b:[x0,y0,x1,y1], title, sub, pt?}
+let HL_T = 0;                   // when the current selection was made: its box glows for the first few seconds only
+const hlAge = el => { el.style.animationDelay = -Math.min(performance.now() - HL_T, 9999) + 'ms'; return el; };
 function setHighlight(b, title, sub, opts = {}){
-  G.hl.textContent = ''; HLL = null;
+  G.hl.textContent = ''; HLL = null; HL_T = performance.now();
   CALL = b ? {b, title, sub} : null;
+  unpick();
   if (b){
     const p = 10, [x0, y0, x1, y1] = b;
-    if (opts.point) svgEl('circle', {cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, class: 'hl-ring'}, G.hl);
+    // a route or a symbol lights up itself (see pick()); the ring only marks a spot with nothing exact under it
+    if (opts.point){ if (opts.ring !== false) svgEl('circle', {cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, class: 'hl-ring'}, G.hl); }
     else svgEl('rect', {x: x0 - p, y: y0 - p, width: x1 - x0 + 2 * p, height: y1 - y0 + 2 * p, rx: 8, class: 'hl-box'}, G.hl);
   }
   paintCallout();
 }
+// the clicked map element itself stays lit (a battle symbol, a landing…)
+let PICKED = null;
+function pick(el){ unpick(); if (el){ PICKED = el; el.classList.add('picked'); } }
+function unpick(){ if (PICKED){ PICKED.classList.remove('picked'); PICKED = null; } }
 function clearSelection(){
   if (SELL && SELL.el) SELL.el.classList.remove('sel');
   SELL = null; setHighlight(null); clearRouteHot(); refresh();
@@ -155,7 +163,7 @@ function fitHighlight(){
   const p = 6 / S, ext = [Infinity, Infinity, -Infinity, -Infinity];
   G.hl.textContent = '';
   for (const {o, bb, m} of boxes){
-    svgEl('rect', {x: bb.x - p, y: bb.y - p, width: bb.width + 2 * p, height: bb.height + 2 * p, rx: 5 / S, class: 'hl-box', transform: o.dt.getAttribute('transform') || ''}, G.hl);
+    hlAge(svgEl('rect', {x: bb.x - p, y: bb.y - p, width: bb.width + 2 * p, height: bb.height + 2 * p, rx: 5 / S, class: 'hl-box', transform: o.dt.getAttribute('transform') || ''}, G.hl));
     if (!m) continue;
     [[bb.x, bb.y], [bb.x + bb.width, bb.y], [bb.x, bb.y + bb.height], [bb.x + bb.width, bb.y + bb.height]].forEach(([x, y]) => {
       const X = m.a * x + m.c * y + m.e, Y = m.b * x + m.d * y + m.f;

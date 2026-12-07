@@ -95,3 +95,12 @@ body:not(.side-off) .pb-now{display:none}
 .tools .chips .chip{font-size:11px;padding:3px 8px}
 .tools .hint{font-size:11px}
 .tq #modeHint{display:none}
+
+/* ---------- 8 Dec: selection ---------- */
+/* one box around the word: it glows three times, then stays dashed (map.js hlAge keeps the timing across re-fits) */
+.hl-box,.hl-ring{animation:hlglow 1.1s ease-in-out 3 both}
+@keyframes hlglow{0%,100%{stroke-opacity:1}50%{stroke-opacity:.35;filter:drop-shadow(0 0 calc(6px * var(--k)) rgba(194,65,12,.8))}}
+/* the print's box is only meaningful over the scan: hide it while the digital lettering is shown */
+#ov.dig #g-boxes .lbox.sel,#ovt.dig #g-boxes .lbox.sel{display:none}
+/* a clicked symbol stays lit */
+.sym.picked{filter:drop-shadow(0 0 calc(4px * var(--k)) #fff) drop-shadow(0 0 calc(7px * var(--k)) rgba(194,65,12,.95))}
