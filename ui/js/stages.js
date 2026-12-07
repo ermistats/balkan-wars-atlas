@@ -196,7 +196,7 @@ function stepEvent(i){
 // One war at a time: a short card about the war, the fronts as filters, then the dated facts phase by phase.
 // A fact opens in place (what happened, the result, the commanders) with buttons to show it on the map or to watch
 // that day in the playback. The map stages sit in the list at their dates. During playback the list follows the day.
-const TL = {war: null, front: 'all', open: new Set(), now: null, q: '', qRaw: '', army: null, verd: ''};
+const TL = {war: null, front: 'all', open: new Set(), now: null, pin: null, q: '', qRaw: '', army: null, verd: ''};
 const T2 = (en, el) => LANG === 'el' ? el : en;
 const ARMY_EL = {greek: 'Ελληνικός', serbian: 'Σερβικός', bulgarian: 'Βουλγαρικός', montenegrin: 'Μαυροβουνιακός', romanian: 'Ρουμανικός', turkish: 'Οθωμανικός', ottoman: 'Οθωμανικός'};
 const armyNm = a => LANG === 'el' ? ARMY_EL[a] || a : ARMY_NAME[a] || a;
@@ -364,7 +364,7 @@ function tlRow(e){
     <button class="tlx-head" aria-expanded="${open}">
       <span class="tlx-date"><b>${day(d)}${d2 ? '–' + day(d2) : ''}</b><em>${esc(fmtD(g, LANG))}</em></span>
       <span class="tlx-dot" style="--c:${arm.length ? armyCol(arm[0]) : '#7a6f5c'}">${TL_ICON[k]}</span>
-      <span class="tlx-txt"><b>${esc(evTitle(e))}</b>${tlRes(e) ? `<em>${esc(tlRes(e))}</em>` : ''}<i>${arm.map(a => `<s style="background:${armyCol(a)}" title="${esc(armyNm(a))}"></s>`).join('')}${esc(T2(...TL_KIND[k]))}${e.place_modern || e.place ? ' · ' + esc(e.place_modern || e.place) : ''}</i></span>
+      <span class="tlx-txt"><b>${esc(evTitle(e))}</b>${tlRes(e) ? `<em>${esc(tlRes(e))}</em>` : ''}<i>${arm.map(a => `<s style="background:${armyCol(a)}" title="${esc(armyNm(a))}"></s>`).join('')}${esc(T2(...TL_KIND[k]))}${evPlaceText(e) ? ' · ' + esc(evPlaceText(e)) : ''}</i></span>
     </button>
     <div class="tlx-more">${open ? tlMore(e) : ''}</div>
   </li>`;
@@ -376,12 +376,13 @@ function tlMore(e){
   return `<p>${typeof lk === 'function' ? lk(evText(e)) : esc(evText(e))}</p>
     ${cm.length ? `<p class="tlx-cm"><b>${T2('Commanders', 'Διοικητές')}:</b> ${cm.map(c => typeof lk === 'function' ? lk(c) : esc(c)).join(', ')}</p>` : ''}
     ${tx(e, 'significance') ? `<p class="tlx-why"><b>${T2('Why it mattered', 'Γιατί μέτρησε')}:</b> ${typeof lk === 'function' ? lk(tx(e, 'significance')) : esc(tx(e, 'significance'))}</p>` : ''}
+    ${evMapNote(e) ? `<p class="tlx-where">${esc(evMapNote(e))}</p>` : ''}
     <div class="tlx-acts"><button class="tlx-btn" data-tlopen="${esc(e.id)}">${T2('Full page', 'Πλήρης σελίδα')} →</button><button class="tlx-btn" data-tlfly="${esc(e.id)}">${T2('Show on the map', 'Στον χάρτη')}</button>${typeof playSetDate === 'function' ? `<button class="tlx-btn pl" data-tlday="${esc(e.date_os)}"><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>${T2('Watch this day', 'Δες αυτή τη μέρα')}</button>` : ''}</div>`;
 }
 function tlWireMore(li){
   li.querySelectorAll('[data-tlopen]').forEach(b => b.onclick = () => openEvent(evById[b.dataset.tlopen]));
   li.querySelectorAll('[data-tlfly]').forEach(b => b.onclick = () => focusEvent(evById[b.dataset.tlfly]));
-  li.querySelectorAll('[data-tlday]').forEach(b => b.onclick = () => { playSetDate(b.dataset.tlday); const e = evById[li.dataset.tlev]; if (e) focusEvent(e); });
+  li.querySelectorAll('[data-tlday]').forEach(b => b.onclick = () => { TL.pin = li.dataset.tlev; playSetDate(b.dataset.tlday); const e = evById[li.dataset.tlev]; if (e) focusEvent(e); });
 }
 function tlStageRow(s){
   const on = STG.on && STG.cur && STG.cur.s === s;
@@ -396,6 +397,8 @@ function tlSync(date, force){
   if (TL.war && w !== TL.war){ TL.war = w; TL.front = 'all'; renderTimeline(); return; }
   const items = $$('#tlList .tlx-it');
   let cur = null; for (const li of items) if (li.dataset.d <= date) cur = li;
+  // the row whose "Watch this day" was pressed stays the marked one on its day (not the last row of that day)
+  if (TL.pin){ const p = items.find(li => li.dataset.tlev === TL.pin); if (p && p.dataset.d === date) cur = p; else TL.pin = null; }
   if (cur === TL.now && !force) return;
   if (TL.now) TL.now.classList.remove('now');
   TL.now = cur;

@@ -77,6 +77,23 @@ function pbBuild(){
   // dated events for the ticker and the slider ticks
   PLAYBACK.evs = EVENTS.filter(e => e.date_os && e.date_os >= PB_START && e.date_os <= PB_END)
     .map(e => ({e, a: dayN(e.date_os), b: dayN(e.date_os_end || e.date_os) + .999})).sort((x, y) => x.a - y.a);
+  // a marker for each event at its place (eventPoints, panel.js), shown while it happens and briefly after
+  const symEv = new Set(PLAYBACK.syms.flatMap(x => x.fb.f.properties.event_ids || []));
+  PLAYBACK.marks = [];
+  const mg = PLAYBACK.evmG = svgEl('g', {class: 'pb-evms'});
+  PLAYBACK.evs.forEach(x => {
+    if (symEv.has(x.e.id) || typeof eventPoints !== 'function') return;
+    eventPoints(x.e).forEach(p => {
+      if (!p || !isFinite(p[0])) return;
+      const g = svgEl('g', {class: 'sym pb-evm w' + (+x.e.war || 0)}, mg);
+      g.style.setProperty('--x', p[0] + 'px'); g.style.setProperty('--y', p[1] + 'px'); g.style.display = 'none';
+      svgEl('circle', {r: 14, class: 'ring'}, g); svgEl('circle', {r: 6.5, class: 'dot'}, g);
+      g.onclick = () => { if (moved) return; playPause(); openEvent(x.e); };
+      g.onmouseenter = ev => tipHTML(`<div class="c">${esc(dateRange(x.e.date_os, x.e.date_os_end))} O.S.</div><div class="t">${esc(evTitle(x.e))}</div>`, ev);
+      g.onmousemove = moveTip; g.onmouseleave = hideTip;
+      PLAYBACK.marks.push({x, g, state: ''});
+    });
+  });
   // the printed dates on the map
   PLAYBACK.dateLabels = LABELS.filter(o => (o.c === 'D' || o.c === 'E') && printedDate(o.t)).map(o => dayN(printedDate(o.t))).sort((a, b) => a - b);
   // the drawing group, above the stage overlay and the normal routes, below the symbols
@@ -100,6 +117,7 @@ function pbBuild(){
     r.head.onmousemove = moveTip; r.head.onmouseleave = hideTip;
     r.g = g;
   });
+  if (PLAYBACK.evmG) PLAYBACK.g.appendChild(PLAYBACK.evmG);      // the event markers above the routes
 }
 // a place's point on the canvas: its town symbol, else its main-map label, else its coordinates; the one nearest the line wins
 function pbPlacePt(k, c){
@@ -240,6 +258,13 @@ function pbApply(force){
     r.el.setAttribute('d', d); r.caseEl.setAttribute('d', d); r.hit.setAttribute('d', d); if (r.rail) r.rail.setAttribute('d', d);
     r.head.style.setProperty('--x', head[0] + 'px'); r.head.style.setProperty('--y', head[1] + 'px');
   }
+  // event markers: pulsing while the event happens, faint for three days after
+  for (const m of PLAYBACK.marks || []){
+    const st = t < m.x.a ? 'pre' : t <= m.x.b + .5 ? 'live' : t - m.x.b < 3 ? 'past' : 'pre';
+    if (st === m.state && !force) continue;
+    m.state = st; m.g.style.display = st === 'pre' ? 'none' : '';
+    m.g.classList.toggle('live', st === 'live'); m.g.classList.toggle('past', st === 'past');
+  }
   // battle symbols
   for (const x of PLAYBACK.syms){
     const st = x.a == null ? 'past' : t < x.a - .5 ? 'pre' : t <= x.b + 1.5 ? 'live' : 'past';
@@ -340,7 +365,7 @@ function pbPaint(){
   if (typeof tlSync === 'function') tlSync(os);
   // what is happening today, else what happened last (within a week)
   const t = PLAYBACK.t, now = PLAYBACK.evs.filter(x => t >= x.a && t <= x.b + .02);
-  let list = now.slice(-3), ago = false;
+  let list = now.slice(-7), ago = false;
   if (!list.length){ const prev = PLAYBACK.evs.filter(x => x.a <= t && t - x.b < 7); list = prev.slice(-1); ago = !!list.length; }
   const key = LANG + (ago ? 'a' : 'n') + list.map(x => x.e.id).join();
   if (key === PLAYBACK.nowKey) return;

@@ -79,3 +79,10 @@ body.playing #hud{display:none}
   .pb-b[data-pbd]{display:none}
   .pb-ev span{display:none}
 }
+/* every event at its place while it happens (play.js marks; battles keep their own symbol) */
+#g-play .pb-evm{pointer-events:auto;--ec:#7a2e22}
+#g-play .pb-evm.w2{--ec:#2f4a66}#g-play .pb-evm.w0{--ec:#6b5f4a}
+#g-play .pb-evm .dot{fill:var(--ec);stroke:#fbf6ea;stroke-width:2.4}
+#g-play .pb-evm .ring{fill:var(--ec);fill-opacity:.2;stroke:var(--ec);stroke-width:1.6;transform-box:fill-box;transform-origin:center;animation:plring 1.6s ease-out infinite}
+#g-play .pb-evm.past{opacity:.5}
+#g-play .pb-evm.past .ring{display:none}

@@ -220,7 +220,7 @@ function evRow(e){
   const [y, m, d] = String(e.date_os || '').split('-');
   return `<div class="evr${SELE === e ? ' sel' : ''}" data-ev="${esc(e.id)}" title="${esc(dateRange(e.date_greg || gregOf(e.date_os), e.date_greg_end))} (modern calendar)">
     <div class="evr-d"><b>${d ? +d : ''}</b><span>${m ? MON_EN[+m - 1] : ''} ${y ? y.slice(2) === '12' || y.slice(2) === '13' ? "'" + y.slice(2) : y : ''}</span></div>
-    <div class="evr-m"><div class="evr-t">${esc(evTitle(e))}</div><div class="evr-s">${armyBars(e.armies)}<span>${esc(e.place_modern || e.place || '')}</span>${vbadge(e.verified)}</div></div></div>`;
+    <div class="evr-m"><div class="evr-t">${esc(evTitle(e))}</div><div class="evr-s">${armyBars(e.armies)}<span>${esc(evPlaceText(e))}</span>${vbadge(e.verified)}</div></div></div>`;
 }
 function renderEvents(){
   // the war switch on the map picks the war shown here
@@ -236,6 +236,21 @@ function eventLabel(e){ return byId[e.date_label_id] || (e.label_ids || []).map(
 // place off the map, see map_note), else place_key
 const eventPlaceKeys = e => [...(e.place_keys || []), e.place_key].filter((k, i, a) => k && DOSS[k] && a.indexOf(k) === i);
 const evMapNote = e => tx(e, 'map_note');
+// the place named in event lists: the printed/modern place, else the names of its places
+function evPlaceText(e){
+  if (e.place_modern || e.place) return e.place_modern || e.place;
+  return eventPlaceKeys(e).map(k => { const d = DOSS[k], n = d.names || {}; return LANG === 'el' ? placeTitle(d) : n.modern_en || placeTitle(d); }).join(', ');
+}
+// where an event sits on the canvas (the same order focusEvent uses): its printed label, xy, coordinates, its places' names, their coordinates
+function eventPoints(e){
+  const mid = o => [(o.b[0] + o.b[2]) / 2, (o.b[1] + o.b[3]) / 2], ll = (lon, lat) => GEOREF && lat != null ? ll2px(+lon, +lat) : null;
+  const o = eventLabel(e); if (o) return [mid(o)];
+  if (Array.isArray(e.xy) && e.xy.length === 2) return [e.xy];
+  let p = ll(e.lon, e.lat); if (p) return [p];
+  const pks = eventPlaceKeys(e), pls = pks.map(k => primaryLabel(DOSS[k])).filter(Boolean);
+  if (pls.length) return pls.filter(x => x.a === pls[0].a).map(mid);
+  p = pks.length && ll(DOSS[pks[0]].lon, DOSS[pks[0]].lat); return p ? [p] : [];
+}
 function focusEvent(e, opts = {}){
   if (!e) return;
   SELE = e;
