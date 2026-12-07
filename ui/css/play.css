@@ -1,0 +1,82 @@
+/* play.css: the day-by-day playback (play.js) */
+#g-play path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+#g-play .pr.pl-done .adv{stroke-opacity:.62}
+#g-play .pr.pl-done .adv-case{stroke-opacity:.55}
+#g-play .pr.pl-act .adv{stroke-width:calc(4.6px * var(--k));filter:drop-shadow(0 0 calc(3px * var(--k)) rgba(255,248,230,.9))}
+#g-play .pr.pl-act .adv-case{stroke-width:calc(9px * var(--k))}
+#g-play .pl-head{display:none;pointer-events:auto}
+#g-play .pr.pl-act .pl-head{display:block}
+#g-play .pl-head .dot{fill:var(--hc);stroke:#fbf6ea;stroke-width:2.6}
+#g-play .pl-head .ring{fill:var(--hc);fill-opacity:.28;stroke:var(--hc);stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:plring 1.5s ease-out infinite}
+@keyframes plring{0%{transform:scale(.45);opacity:.95}100%{transform:scale(1.5);opacity:0}}
+/* battles while they are being fought, and after */
+.sym.pl-live use{animation:pllive 1.1s ease-in-out infinite;transform-origin:0 0}
+@keyframes pllive{50%{transform:scale(1.35)}}
+.sym.pl-live{filter:drop-shadow(0 0 6px rgba(200,40,20,.85))}
+.sym.pl-past{opacity:.8}
+body.playing #stagechip{display:none !important}
+
+/* the launcher inside the war pill */
+.warbar .pb-launch{display:flex;align-items:center;gap:5px;margin-left:3px;padding:6px 12px 6px 9px;border-left:1px solid var(--rule2, #e0d2b8);border-radius:0 999px 999px 0;color:#6d1a12;font-weight:700}
+.warbar .pb-launch svg{width:13px;height:13px;fill:currentColor}
+.warbar .pb-launch.on{background:#6d1a12;color:#fff}
+/* the Timeline tab's invitation */
+.pb-promo{display:flex;align-items:center;gap:12px;width:100%;margin:0 0 12px;padding:12px 14px;border:1px solid #d9c6a3;border-radius:12px;background:linear-gradient(135deg,#fbf3e2,#f3e3c4);cursor:pointer;text-align:left;color:#3a2614}
+.pb-promo:hover{background:linear-gradient(135deg,#fdf6e8,#f6e7cb)}
+.pb-promo svg{flex:none;width:34px;height:34px;padding:9px;border-radius:50%;background:#6d1a12;fill:#fff}
+.pb-promo span{display:flex;flex-direction:column;gap:2px}
+.pb-promo b{font-family:var(--serif, Georgia, serif);font-size:15px}
+.pb-promo em{font-style:normal;font-size:12px;opacity:.75}
+
+/* the bar */
+.playbar{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);width:min(760px, calc(100% - 300px));min-width:420px;z-index:31;
+  background:rgba(251,248,240,.97);border:1px solid #e0d2b8;border-radius:14px;box-shadow:0 10px 30px rgba(30,20,10,.25);padding:10px 14px 9px;color:#2f261d;user-select:none;-webkit-user-select:none}
+.playbar[hidden]{display:none}
+.pb-row{display:flex;align-items:center;gap:10px}
+.pb-b{flex:none;display:grid;place-items:center;width:30px;height:30px;border:0;border-radius:8px;background:none;cursor:pointer;color:#4a3b2c}
+.pb-b:hover{background:rgba(0,0,0,.06)}
+.pb-b svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pb-b[data-pbj] svg{fill:currentColor;stroke-width:1.2}
+.pb-play{width:40px;height:40px;border-radius:50%;background:#6d1a12;color:#fff}
+.pb-play:hover{background:#82231a}
+.pb-play svg{width:17px;height:17px;fill:#fff;stroke:none}
+.pb-date{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.15}
+.pb-date b{font-family:var(--serif, Georgia, serif);font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pb-date b i{font-style:normal;font-size:11px;font-weight:600;opacity:.55;letter-spacing:.04em}
+.pb-date span{font-size:11.5px;opacity:.72;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pb-ctl{display:flex;align-items:center;gap:1px}
+.pb-speed{width:auto;padding:0 8px;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+.pb-x{margin-left:4px}
+.pb-track{position:relative;height:22px;margin:8px 2px 0}
+.pb-track::before{content:'';position:absolute;left:0;right:0;top:9px;height:4px;border-radius:2px;background:#e6dac3}
+.pb-band{position:absolute;top:7px;height:8px;border-radius:3px;opacity:.35;pointer-events:none}
+.pb-band.w1{background:#7a2e22}.pb-band.w2{background:#2f4a66}.pb-band.arm{background:repeating-linear-gradient(90deg,#7a2e22 0 3px,transparent 3px 6px)}
+.pb-ticks i{position:absolute;top:2px;width:2px;height:6px;margin-left:-1px;border-radius:1px;background:#7a2e22;opacity:.7;pointer-events:none}
+.pb-ticks i.w2{background:#2f4a66}.pb-ticks i.w0{background:#7a6f5c}
+.pb-fill{position:absolute;left:0;top:9px;height:4px;border-radius:2px;background:#6d1a12;pointer-events:none}
+.pb-knob{position:absolute;top:4px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#fff;border:3px solid #6d1a12;box-shadow:0 1px 4px rgba(0,0,0,.3);pointer-events:none}
+.pb-track input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.pb-months{position:relative;height:13px;margin:0 2px;font-size:10px;color:#7a6a55}
+.pb-months span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.pb-now{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;min-height:26px}
+.pb-ev{display:flex;align-items:baseline;gap:6px;max-width:100%;padding:4px 10px;border:1px solid #e0d2b8;border-radius:8px;background:#fff;cursor:pointer;font-size:12.5px;text-align:left;color:#2f261d}
+.pb-ev:hover{border-color:#b9a27c}
+.pb-ev i{align-self:center;flex:none;width:8px;height:8px;border-radius:50%;background:#7a2e22}
+.pb-ev.w2 i{background:#2f4a66}.pb-ev.w0 i{background:#7a6f5c}
+.pb-ev b{font-weight:700;white-space:nowrap}
+.pb-ev span{opacity:.72;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.pb-ev.ago{opacity:.6}
+.pb-quiet{font-size:12px;opacity:.55;padding:5px 2px}
+@keyframes pbin{from{opacity:0;transform:translateY(4px)}}
+/* make room: the legend and the label counter move up while the bar is open */
+body.playing .legend{bottom:calc(14px + var(--pbh, 132px))}
+body.playing #hud{display:none}
+@media (max-width:1100px){ .playbar{width:calc(100% - 28px);min-width:0} body.playing .legend{display:none} }
+@media (max-width:860px){
+  .playbar{bottom:auto;top:54px;padding:8px 10px 7px}   /* the sidebar is a bottom sheet on phones: the bar goes up under the war switch */
+  .pb-months{display:none}
+  .pb-now{max-height:58px;overflow:hidden}
+  .pb-date b{font-size:16px}
+  .pb-b[data-pbd]{display:none}
+  .pb-ev span{display:none}
+}
