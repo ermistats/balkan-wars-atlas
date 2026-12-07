@@ -49,14 +49,13 @@ function tourFromHash(id, step){
 function renderTours(){
   const el = $('#toursBody'); if (!el) return;
   if (!TOUR.list.length){ el.innerHTML = `<p class="hint pad">${esc(tu('none'))}</p>`; return; }
-  const seg = `<div class="seg seg-lang tr-lang"><button data-tlang="en" class="${LANG === 'en' ? 'on' : ''}">EN</button><button data-tlang="el" class="${LANG === 'el' ? 'on' : ''}">ΕΛ</button></div>`;
   // the main story of each war first (tours.json "main", else the war's first tour), then the others grouped by war
   const wars = [...new Set(TOUR.list.map(t => String(t.war || 'all')))];
   const mains = wars.map(w => TOUR.list.find(t => String(t.war || 'all') === w && t.main) || TOUR.list.find(t => String(t.war || 'all') === w));
   const play = '<svg viewBox="0 0 20 20"><path d="M7 4.5 13.5 10 7 15.5z"/></svg>';
   const meta = t => `<b>${t.steps.length}</b> ${esc(tu('steps'))} · ~${t.minutes || Math.max(2, Math.round(t.steps.length * .6))} ${esc(tu('min'))}`;
   const liveTxt = t => `${esc(tu('running'))} · ${TOUR.idx + 1}/${t.steps.length}`;
-  let h = `<header class="tr-head"><div><h2>${esc(tu('stories'))}</h2><p>${esc(tu('intro'))}</p></div>${seg}</header>
+  let h = `<header class="tr-head"><div><h2>${esc(tu('stories'))}</h2><p>${esc(tu('intro'))}</p></div></header>
     <div class="tr-sech">${esc(tu('mainH'))}</div><div class="tr-list">`;
   for (const t of mains){
     const w = String(t.war || 'all'), live = TOUR.on && TOUR.cur === t;
@@ -131,11 +130,11 @@ function goStep(i){
   if (first) TOUR.stepT = performance.now();
   setHash(`tour=${encodeURIComponent(t.id)}&step=${i + 1}`);
   // the map on that day: playback when present (it shows both wars by date), else the step's war + the nearest stage
+  const w = String(s.war || t.war || 'all');
+  if (typeof setWar === 'function' && WAR !== (['1', '2'].includes(w) ? w : 'all')) setWar(w);
   if (s.date_os && typeof playSetDate === 'function'){
     try { playSetDate(s.date_os); } catch (err){ console.error(err); }
   } else {
-    const w = String(s.war || t.war || 'all');
-    if (typeof setWar === 'function' && WAR !== (['1', '2'].includes(w) ? w : 'all')) setWar(w);
     const st = tourStage(s);
     if (st && typeof showStage === 'function'){ const arr = STG.list[st.area] || []; showStage(st.area, arr.indexOf(st), {fly: false, noHash: true}).then(() => { if (TOUR.on) setHash(`tour=${encodeURIComponent(t.id)}&step=${TOUR.idx + 1}`); }); }
   }
@@ -317,7 +316,6 @@ function paintTourCard(){
     <header class="tc-h">
       <div class="tc-k"><span class="tc-tour">${esc(tx(t, 'title'))}</span><span class="tc-n">${esc(tu('step'))} ${i + 1} ${esc(tu('of'))} ${n}</span></div>
       <div class="tc-tools">
-        <span class="tc-lang"><button data-tact="lang" data-l="en" class="${LANG === 'en' ? 'on' : ''}">EN</button><button data-tact="lang" data-l="el" class="${LANG === 'el' ? 'on' : ''}">ΕΛ</button></span>
         <button class="tc-fold" data-tact="fold" title="Fold" aria-label="Fold"><svg viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg></button>
         <button class="tc-x" data-tact="exit" title="${esc(tu('exitT'))}" aria-label="${esc(tu('exit'))}"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
       </div>

@@ -283,7 +283,7 @@ function renderTimeline(){
     <div class="tlx-count" id="tlCount"></div>
     <div class="tlx-list" id="tlList"></div>`;
   el.querySelectorAll('[data-tlw]').forEach(b => b.onclick = () => { TL.war = +b.dataset.tlw; TL.front = 'all'; renderTimeline(); $('#pane-events').scrollTop = 0; });
-  el.querySelector('[data-tlplay]').onclick = () => { if (typeof playSetDate === 'function'){ playSetDate(W ? W.play : PB_START); playStart(); renderTimeline(); } };
+  el.querySelector('[data-tlplay]').onclick = () => { if (typeof playSetDate === 'function'){ if (typeof setWar === 'function') setWar(TL.war ? String(TL.war) : 'all'); playSetDate(W ? W.play : PB_START); playStart(); renderTimeline(); } };
   const sw = el.querySelector('[data-tlmap]'); if (sw) sw.onclick = () => { if (typeof setWar === 'function') setWar(String(TL.war)); };
   // the search hides behind its button until wanted
   const q = $('#evSearch'), row = $('#tlSearchRow'), sb = $('#tlSearchBtn');

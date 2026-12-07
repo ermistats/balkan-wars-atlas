@@ -12,6 +12,18 @@ const PLAYBACK = {on: false, t: 0, date: '', playing: false, speed: 1, raf: 0, l
   dateLabels: [], shownDates: -1, stageIdx: -1, prevWar: null, stageWasOn: false, g: null, built: false, layT: 0};
 // the whole span of the Events list: from the first alliance treaty (Feb 1912) to the last decision on the islands (Jan 1914)
 const PB_START = '1912-02-25', PB_END = '1914-02-05';
+// the bar covers only the war being played: the First War from the eve of the war to the Treaty of London, the Second
+// from the break-up of the League to the last peace treaty; "both wars" covers everything; a story covers its war and all its steps
+const PB_SPANS = {'1': ['1912-09-12', '1913-05-20'], '2': ['1913-05-15', '1913-11-16'], all: [PB_START, PB_END]};
+const pbAddD = (os, n) => osOf(dayN(os) + n);
+function pbWantSpan(){
+  let w = typeof WAR !== 'undefined' ? WAR : 'all', steps = [];
+  if (typeof TOUR !== 'undefined' && TOUR.on && TOUR.cur){ const tw = String(TOUR.cur.war || 'all'); w = ['1', '2'].includes(tw) ? tw : 'all'; steps = TOUR.cur.steps.map(s => s.date_os).filter(Boolean); }
+  let [a, b] = PB_SPANS[w] || PB_SPANS.all;
+  steps.forEach(d => { if (d < a) a = pbAddD(d, -3); if (d > b) b = pbAddD(d, 3); });
+  return {w, a: dayN(a), b: dayN(b), key: w + a + b};
+}
+const pbA = () => PLAYBACK.A ?? dayN(PB_START), pbB = () => PLAYBACK.B ?? dayN(PB_END);
 const PB_SPEEDS = [0.5, 1, 2, 4];
 const PB_DAYS_PER_SEC = 0.6;            // at 1×; quiet stretches with nothing moving run PB_QUIET× faster
 const PB_QUIET = 12;
@@ -173,11 +185,13 @@ function pbPartial(r, s){
 function playOpen(opts = {}){
   if (!FEATS.length) return;
   pbBuild();
+  const sp = pbWantSpan(), respan = sp.key !== PLAYBACK.spanKey;
+  if (respan){ PLAYBACK.A = sp.a; PLAYBACK.B = sp.b; PLAYBACK.spanKey = sp.key; if (PLAYBACK.t < sp.a || PLAYBACK.t > sp.b + .999) PLAYBACK.t = sp.a; }
+  if (PLAYBACK.on && respan){ pbBar(); PLAYBACK.nowKey = ''; }
   if (!PLAYBACK.on){
+    if (!opts.date) PLAYBACK.t = pbA();          // a fresh Play starts at the beginning of the war it covers
     PLAYBACK.on = true;
-    PLAYBACK.prevWar = typeof WAR !== 'undefined' ? WAR : 'all';
     PLAYBACK.stageWasOn = STG.on;
-    if (typeof setWar === 'function' && WAR !== 'all') setWar('all', true);
     document.body.classList.add('playing');
     G.army.style.display = 'none';
     PLAYBACK.g.style.display = '';
@@ -186,7 +200,7 @@ function playOpen(opts = {}){
     // the Events tab lists and highlights the day's facts while playing
     if (!document.body.classList.contains('touring') && typeof setTab === 'function' && TAB !== 'events') setTab('events');
   }
-  if (opts.date) PLAYBACK.t = clamp(dayN(opts.date), dayN(PB_START), dayN(PB_END));
+  if (opts.date) PLAYBACK.t = clamp(dayN(opts.date), pbA(), pbB());
   pbApply(true);
   if (opts.play) playStart(); else pbPaint();
 }
@@ -200,7 +214,6 @@ function playClose(){
   G.army.style.display = '';
   PLAYBACK.syms.forEach(x => { x.fb.el.classList.remove('pl-live', 'pl-past'); x.state = ''; });
   if (typeof applyWar === 'function') applyWar();
-  if (PLAYBACK.prevWar && PLAYBACK.prevWar !== 'all' && typeof setWar === 'function') setWar(PLAYBACK.prevWar, true);
   if (!PLAYBACK.stageWasOn && typeof stageOff === 'function') stageOff();
   if (typeof layoutLettering === 'function') layoutLettering();
   const l = $('#pbLaunch'); if (l) l.classList.remove('on');
@@ -214,7 +227,7 @@ function playSetDate(os, opts = {}){
 function playToggle(){ PLAYBACK.playing ? playPause() : playStart(); }
 function playStart(){
   if (!PLAYBACK.on) return playOpen({play: true});
-  if (PLAYBACK.t >= dayN(PB_END)) PLAYBACK.t = dayN(PB_START);
+  if (PLAYBACK.t >= pbB()) PLAYBACK.t = pbA();
   PLAYBACK.playing = true; PLAYBACK.last = performance.now();
   cancelAnimationFrame(PLAYBACK.raf); PLAYBACK.raf = requestAnimationFrame(pbTick);
   pbPaint();
@@ -225,12 +238,12 @@ function pbTick(now){
   const dt = Math.min(.1, (now - PLAYBACK.last) / 1000); PLAYBACK.last = now;
   const busy = PLAYBACK.routes.some(r => r.state === 'act') || PLAYBACK.evs.some(x => PLAYBACK.t >= x.a - .5 && PLAYBACK.t <= x.b + .5);
   PLAYBACK.t += dt * PB_DAYS_PER_SEC * PLAYBACK.speed * (busy ? 1 : PB_QUIET);
-  if (PLAYBACK.t >= dayN(PB_END)){ PLAYBACK.t = dayN(PB_END); pbApply(); playPause(); return; }
+  if (PLAYBACK.t >= pbB()){ PLAYBACK.t = pbB(); pbApply(); playPause(); return; }
   pbApply();
   PLAYBACK.raf = requestAnimationFrame(pbTick);
 }
 function pbJump(dir){
-  const t = PLAYBACK.t, L = PLAYBACK.evs;
+  const t = PLAYBACK.t, L = PLAYBACK.evs.filter(v => v.a >= pbA() && v.a <= pbB());
   const x = dir > 0 ? L.find(v => v.a > Math.floor(t) + .5) : [...L].reverse().find(v => v.a < Math.floor(t) - .5);
   if (x){ PLAYBACK.t = x.a + .02; pbApply(true); }
 }
@@ -307,15 +320,15 @@ function pbWarOf(os){
   if (os < '1913-08-01') return pbT(['Armistice · Treaty of Bucharest', 'Ανακωχή · Συνθήκη του Βουκουρεστίου']);
   return pbT(['After the wars · the last treaties', 'Μετά τους πολέμους · οι τελευταίες συνθήκες']);
 }
-const pbPos = n => ((n - dayN(PB_START)) / (dayN(PB_END) - dayN(PB_START)) * 100).toFixed(2) + '%';
+const pbPos = n => ((clamp(n, pbA(), pbB()) - pbA()) / (pbB() - pbA()) * 100).toFixed(2) + '%';
 function pbBar(){
   const bar = $('#playbar'); bar.hidden = false;
-  const a = dayN(PB_START), b = dayN(PB_END);
+  const a = pbA(), b = pbB();
   // month ticks; the names of every other month only, outside the wars, where the months are thin on events
-  const months = []; for (let y = 1912, m = 3; y < 1914 || m <= 2; m++){ if (m > 12){ m = 1; y++; } const os = `${y}-${String(m).padStart(2, '0')}-01`, n = dayN(os);
-    if (n <= a || n >= b) continue; const war = os >= '1912-09-01' && os <= '1913-08-01';
+  const months = []; for (let y = 1912, m = 2; y < 1914 || m <= 2; m++){ if (m > 12){ m = 1; y++; } const os = `${y}-${String(m).padStart(2, '0')}-01`, n = dayN(os);
+    if (n <= a || n >= b) continue; const war = os >= '1912-09-01' && os <= '1913-08-01' || b - a < 400;
     months.push([n, war || m % 2 || m === 1 ? (LANG === 'el' ? MON_EL : MON_EN)[m - 1] + (m === 1 ? ' ' + y : '') : '']); }
-  const band = (x, y, cls, t) => `<span class="pb-band ${cls}" style="left:${pbPos(dayN(x))};width:calc(${pbPos(dayN(y))} - ${pbPos(dayN(x))})" title="${esc(t)}"></span>`;
+  const band = (x, y, cls, t) => dayN(y) <= a || dayN(x) >= b ? '' : `<span class="pb-band ${cls}" style="left:${pbPos(dayN(x))};width:calc(${pbPos(dayN(y))} - ${pbPos(dayN(x))})" title="${esc(t)}"></span>`;
   bar.innerHTML = `
     <div class="pb-row">
       <button class="pb-b pb-play" id="pbPlay" title="Play / pause (Space)" aria-label="Play or pause"></button>
@@ -331,7 +344,7 @@ function pbBar(){
     </div>
     <div class="pb-track" id="pbTrack">
       ${band('1912-09-30', '1912-11-20', 'w1', 'First Balkan War')}${band('1912-11-20', '1913-01-21', 'arm', 'Armistice of Çatalca')}${band('1913-01-21', '1913-05-17', 'w1', 'First Balkan War resumes')}${band('1913-06-16', '1913-07-18', 'w2', 'Second Balkan War')}
-      <div class="pb-ticks">${PLAYBACK.evs.map(x => `<i class="w${x.e.war}" style="left:${pbPos(x.a)}"></i>`).join('')}</div>
+      <div class="pb-ticks">${PLAYBACK.evs.filter(x => x.a >= a && x.a <= b).map(x => `<i class="w${x.e.war}" style="left:${pbPos(x.a)}"></i>`).join('')}</div>
       <div class="pb-fill" id="pbFill"></div><div class="pb-knob" id="pbKnob"></div>
       <input type="range" id="pbRange" min="${a}" max="${b}" step="0.05" aria-label="Date">
     </div>

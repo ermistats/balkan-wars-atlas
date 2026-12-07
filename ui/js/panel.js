@@ -1,7 +1,7 @@
 /* panel.js: the sidebar: tabs, bottom sheet, Map / Places / Events / Info panes */
 'use strict';
 
-let LANG = localStorage.getItem('bw.lang') === 'el' ? 'el' : 'en';
+let LANG = 'el';          // Greek only for now (the English texts stay in the data)
 let TAB = 'info', PREV_TAB = 'places';
 const TAB_NAME = {info: 'History', places: 'Places', events: 'Events', tours: 'Stories'};
 const tx = (o, base) => o ? (o[base + '_' + LANG] || o[base + '_en'] || o[base + '_el'] || '') : '';
@@ -559,7 +559,7 @@ function initPanel(){
   });
 }
 function setLang(l){
-  LANG = l === 'el' ? 'el' : 'en'; localStorage.setItem('bw.lang', LANG);
+  LANG = 'el';
   $$('#langSeg [data-lang]').forEach(b => b.classList.toggle('on', b.dataset.lang === LANG));
   paintInfo(); renderEvents(); renderTimeline(); if (STG.on) drawStage();
   if (typeof PLAYBACK !== 'undefined' && PLAYBACK.on){ pbBar(); PLAYBACK.nowKey = ''; pbPaint(); }

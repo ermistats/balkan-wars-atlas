@@ -54,9 +54,9 @@ function initWar(){
   if (bar){
     // collapsed: one pill with the current choice; open: the three choices
     bar.innerHTML = `<button class="wb-cur" title="Choose which war to show"><span id="wbCur"></span><svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg></button>` +
-      `<div class="wb-opts"><button data-war="all" title="Show both wars">Both wars</button>` +
-      `<button data-war="1" title="October 1912 – May 1913: the Balkan League against the Ottoman Empire"><b>Α΄</b> First Balkan War <span>1912–13</span></button>` +
-      `<button data-war="2" title="June – August 1913: Bulgaria against Serbia, Greece, Romania and the Ottomans"><b>Β΄</b> Second Balkan War <span>1913</span></button></div>`;
+      `<div class="wb-opts"><button data-war="all" title="Και οι δύο πόλεμοι">Και οι δύο πόλεμοι</button>` +
+      `<button data-war="1" title="Οκτώβριος 1912 – Μάιος 1913: η Βαλκανική Συμμαχία κατά της Οθωμανικής Αυτοκρατορίας"><b>Α΄</b> Βαλκανικός Πόλεμος <span>1912–13</span></button>` +
+      `<button data-war="2" title="Ιούνιος – Ιούλιος 1913: η Βουλγαρία κατά Σερβίας, Ελλάδας, Ρουμανίας και Οθωμανών"><b>Β΄</b> Βαλκανικός Πόλεμος <span>1913</span></button></div>`;
     bar.querySelector('.wb-cur').onclick = e => { e.stopPropagation(); bar.classList.toggle('open'); };
     bar.querySelectorAll('[data-war]').forEach(b => b.onclick = e => { e.stopPropagation(); setWar(b.dataset.war); bar.classList.remove('open'); });
     document.addEventListener('pointerdown', e => { if (!bar.contains(e.target)) bar.classList.remove('open'); });
@@ -68,11 +68,12 @@ function setWar(w, quiet){
   sessionStorage.setItem('bw.war2', WAR);
   document.body.dataset.war = WAR;
   $$('#warbar [data-war]').forEach(b => b.classList.toggle('on', b.dataset.war === WAR));
-  const cur = $('#wbCur'); if (cur) cur.innerHTML = WAR === '1' ? '<b>Α΄</b> First Balkan War' : WAR === '2' ? '<b>Β΄</b> Second Balkan War' : 'Both wars';
+  const cur = $('#wbCur'); if (cur) cur.innerHTML = WAR === '1' ? '<b>Α΄</b> Βαλκανικός Πόλεμος' : WAR === '2' ? '<b>Β΄</b> Βαλκανικός Πόλεμος' : 'Και οι δύο πόλεμοι';
   applyWar();
   // the Events list follows the switch
   if (typeof EVF !== 'undefined'){ EVF.war = WAR; if (typeof renderEvents === 'function') renderEvents(); }
   if (!quiet){ if (typeof render === 'function') render(); if (typeof layoutLettering === 'function') layoutLettering(); }
+  if (typeof PLAYBACK !== 'undefined' && PLAYBACK.on && typeof playOpen === 'function') playOpen({});     // the bar spans the war now chosen
 }
 function applyWar(){
   if (typeof FEATS === 'undefined') return;
