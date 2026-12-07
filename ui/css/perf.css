@@ -1,0 +1,24 @@
+/* perf.css: rendering-cost overrides for the digital map (loaded after app.css) */
+
+/* layers: #world is no longer one big promoted layer (its stuck raster scale made zooming out raster the whole sheet
+   at the old, larger scale); the lettering SVG #ovt (map.js) is promoted instead, so zooming scales its raster */
+#world{will-change:auto}
+#ovt{position:absolute;left:0;top:0;overflow:visible;--k:1;z-index:101;pointer-events:none;will-change:transform}
+#ovt > g{pointer-events:visiblePainted}
+/* app.css rules written for #ov that concern the groups now in #ovt */
+#ovt.fill .lbox{fill-opacity:.13}
+#ovt.dig #g-boxes .lbox:not(.sel){display:none}
+#ovt.dig #g-text{display:inline}
+#ovt.blend .lt{stroke-opacity:.95}
+#ovt .veil{fill:#241c14;fill-opacity:.62;pointer-events:none}
+#ovt text::selection, #ovt tspan::selection, #ovt textPath::selection{background:transparent}
+
+/* the frames' soft shadow: a drop-shadow filter on a path the size of the whole map forced an offscreen surface of the
+   whole map on every repaint; three faint wide strokes under the frame (carto.js .frame-halo) draw the same halo */
+#ov.dig .t-frame .poly{filter:none}
+#ov .frame-halo{display:none}
+#ov.dig .frame-halo{display:inline;fill:none;stroke:rgb(40,28,16);pointer-events:none;--fw:max(5px,calc(1.6px * var(--k)))}
+#ov.dig .grp-main .frame-halo{--fw:max(9px,calc(2.2px * var(--k)))}
+#ov.dig .frame-halo.h11{stroke-opacity:.03;stroke-width:calc(var(--fw) + 11px * var(--k))}
+#ov.dig .frame-halo.h6{stroke-opacity:.06;stroke-width:calc(var(--fw) + 6px * var(--k))}
+#ov.dig .frame-halo.h3{stroke-opacity:.1;stroke-width:calc(var(--fw) + 3px * var(--k))}
