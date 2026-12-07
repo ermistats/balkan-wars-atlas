@@ -22,6 +22,8 @@ const AREA_LONG = {main:'Main map', inset1878:'Inset · San Stefano treaty (1878
 // bottom extended from 8830 (printed neat line) to the 1913 inset's bottom edge, then (south_ext) beyond the sheet to Crete, the Dodecanese and Kastellorizo,
 // and (east_strip, east_strip.py) right of the printed edge x 11895 to 12950, so the main map is a full rectangle
 const MAIN_FRAME = [[3095,1015],[12950,1015],[12950,11800],[3800,11800],[3800,4440],[3095,4440]];
+// the main map as a full rectangle: in the "Main map" view (sheets.js) the notch under the 1913 inset is drawn too
+const MAIN_RECT = [3095, 1015, 12950, 11800];
 // the drawn world: the sheet plus the southern extension beyond it; fit / zoom limits use it (set in initOverlay)
 const EXT_BOX = [3800, 9109, 12950, 11800], GREECE_BOX = [4250, 4700, 12950, 11780];
 let WORLD_W = 0, WORLD_H = 0;
@@ -203,6 +205,7 @@ function selectLabel(o, fly = true, opts = {}){
   if (opts.info !== false) showInfo(() => infoLabel(o), {key: 'l' + o.id});
   refresh();
   if (MODE !== 'paper' && typeof layoutLettering === 'function'){ layoutLettering(); fitHighlight(); }
+  if (fly && o.a !== 'main' && typeof FOCUS !== 'undefined' && FOCUS === 'main') focusMap('all', false);   // a name on an inset: show the whole sheet
   if (fly) flyTo(o.b);
 }
 function shortModern(o){
@@ -257,15 +260,15 @@ async function initPaper(){
 }
 
 /* ---------------- pan / zoom / tiles ---------------- */
-// the area the whole view shows: the sheet + the drawn extensions, or only the Greece rectangle (sheets.js focus)
-const greeceOnly = () => typeof FOCUS !== 'undefined' && FOCUS === 'greece';
-function fitBox(){ return greeceOnly() ? GREECE_BOX : [0, 0, WORLD_W || META.W, WORLD_H || META.H]; }
+// the area the whole view shows: the sheet + the drawn extensions, or only the main map's rectangle (sheets.js focus)
+const mainOnly = () => typeof FOCUS !== 'undefined' && FOCUS === 'main';
+function fitBox(){ return mainOnly() ? MAIN_RECT : [0, 0, WORLD_W || META.W, WORLD_H || META.H]; }
 function fit(){
   const vw = view.clientWidth, vh = view.clientHeight, [x0, y0, x1, y1] = fitBox(), ww = x1 - x0, wh = y1 - y0;
   S = Math.min(vw / ww, vh / wh) * .98; TX = (vw - ww * S) / 2 - x0 * S; TY = (vh - wh * S) / 2 - y0 * S;
 }
-// zooming out stops at half the whole map (or, in the Greece-only view, a little beyond the rectangle)
-function clampS(s){ const [x0, y0, x1, y1] = fitBox(), mn = Math.min(view.clientWidth / (x1 - x0), view.clientHeight / (y1 - y0)) * (greeceOnly() ? .9 : .5); return Math.max(mn, Math.min(4, s)); }
+// zooming out stops at half the whole map (or, in the Main map view, a little beyond its rectangle)
+function clampS(s){ const [x0, y0, x1, y1] = fitBox(), mn = Math.min(view.clientWidth / (x1 - x0), view.clientHeight / (y1 - y0)) * (mainOnly() ? .9 : .5); return Math.max(mn, Math.min(4, s)); }
 function zoomAt(px, py, f){
   const ns = clampS(S * f); f = ns / S;
   TX = px - (px - TX) * f; TY = py - (py - TY) * f; S = ns; render();
@@ -279,9 +282,9 @@ function visibleViewRect(){        // part of the view not covered by the bottom
 let anim = null, FLYING = false;
 function flyTo(b, opts = {}){
   if (!META) return;
-  // a place outside the Greece rectangle brings the whole map back
-  if (greeceOnly() && !opts.keepFocus){ const cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2;
-    if (cx < GREECE_BOX[0] || cx > GREECE_BOX[2] || cy < GREECE_BOX[1] || cy > GREECE_BOX[3]) focusMap('all', false); }
+  // a place outside the main map brings the whole sheet back
+  if (mainOnly() && !opts.keepFocus){ const cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2;
+    if (cx < MAIN_RECT[0] || cx > MAIN_RECT[2] || cy < MAIN_RECT[1] || cy > MAIN_RECT[3]) focusMap('all', false); }
   const [x0, y0, x1, y1] = b, {w: vw, h: vh} = visibleViewRect();
   const pad = opts.pad != null ? opts.pad : 4;
   const ts = opts.scale ? clampS(opts.scale) : opts.keepScale ? S : clampS(Math.min(vw / ((x1 - x0) * pad + 1400), vh / ((y1 - y0) * pad + 1100), opts.maxS || .6));

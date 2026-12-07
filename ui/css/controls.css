@@ -105,7 +105,9 @@ body:not(.side-off) .pb-now{display:none}
 /* a clicked symbol stays lit */
 .sym.picked{filter:drop-shadow(0 0 calc(4px * var(--k)) #fff) drop-shadow(0 0 calc(7px * var(--k)) rgba(194,65,12,.95))}
 
-/* ---------- 8 Dec: Greece-only view: the rest of the sheet is hidden, the rectangle gets a neat line ---------- */
-body[data-focus="greece"] #ov .veil,body[data-focus="greece"] #ovt .veil{fill:#2e2a25;fill-opacity:1;stroke:#2a231c;stroke-width:calc(3px * var(--k))}
+/* ---------- 8 Dec: one map alone: the rest of the sheet is hidden, the map gets a neat line ---------- */
+body:is([data-focus="main"],[data-focus="inset1878"],[data-focus="inset1913"]) :is(#ov,#ovt) .veil{fill:#2e2a25;fill-opacity:1;stroke:#2a231c;stroke-width:calc(3px * var(--k))}
+/* the main map alone: the insets (which sit over its south-west corner on the sheet) and the sheet margin are not drawn */
+body[data-focus="main"] #ov :is(.grp-1878,.grp-1913,.gutter,.t-frame),#ov .off-focus{display:none}
 /* playback: months without a name (the quiet months before and after the wars) are a small tick */
 .pb-months span.tk{width:1px;height:4px;top:1px;background:#b9aa92}
