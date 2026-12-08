@@ -1,4 +1,6 @@
-/* stages.js: the Timeline tab: map stages (stages/stages.json, insets/stages/stages.json) drawn over the map, with Play */
+/* stages.js: the map stages (stages/stages.json, insets/stages/stages.json) drawn over the map, with their chip;
+   and the Events side of the timeline dock: the drawer list (renderTimeline), its filters, the dock's popover (#tlPop)
+   and the calls other areas use (tlOpenList, tlFocusPhase, tlOpenEvent). The dock's body is play.js. */
 'use strict';
 
 const STG = {list: {main: [], inset1878: [], inset1913: []}, byId: {}, area: 'main', idx: 0, on: false, cur: null,
@@ -71,7 +73,7 @@ function drawStage(){
   G.stage.textContent = ''; STG.fronts = [];
   ov.classList.remove('stage-main', 'stage-1878', 'stage-1913');
   const chip = $('#stagechip');
-  if (!STG.on || !STG.cur){ chip.hidden = true; return; }
+  if (!STG.on || !STG.cur){ chip.hidden = true; if (typeof tlStageMarks === 'function') tlStageMarks(); return; }
   const {s, fc} = STG.cur;
   ov.classList.add('stage-' + grpOfArea(s.area));
   const L = {};
@@ -125,8 +127,9 @@ function drawStage(){
     <button class="sc-m" title="Open the Timeline tab"><b>${esc(stageTxt(s, 'title'))}</b><span>${esc(fmtD(s.date_os))} O.S. · ${STG.idx + 1}/${arr.length}</span></button>
     <button class="sc-b" data-step="1" title="Next stage" aria-label="Next stage">›</button><button class="sc-x" title="Hide the stage overlay" aria-label="Hide the stage overlay">×</button>`;
   chip.querySelectorAll('[data-step]').forEach(b => b.onclick = () => showStage(STG.area, STG.idx + +b.dataset.step, {fly: false}));
-  chip.querySelector('.sc-m').onclick = () => { setTab('events'); if (isNarrow()) setSheet('half'); };
+  chip.querySelector('.sc-m').onclick = () => tlOpenList(true);
   chip.querySelector('.sc-x').onclick = stageOff;
+  if (typeof tlStageMarks === 'function') tlStageMarks();
 }
 function updateFronts(){
   if (!STG.fronts.length) return;
@@ -196,7 +199,8 @@ function stepEvent(i){
 // One war at a time: a short card about the war, the fronts as filters, then the dated facts phase by phase.
 // A fact opens in place (what happened, the result, the commanders) with buttons to show it on the map or to watch
 // that day in the playback. The map stages sit in the list at their dates. During playback the list follows the day.
-const TL = {war: null, front: 'all', open: new Set(), now: null, pin: null, q: '', qRaw: '', army: null, verd: ''};
+const TL = {war: null, front: 'all', open: new Set(), now: null, pin: null, q: '', qRaw: '', army: null, verd: '',
+  listOpen: false, sel: null, pop: null, about: false, cl: [], pre: [], post: [], dockN: 0, trackKey: ''};
 const T2 = (en, el) => LANG === 'el' ? el : en;
 const ARMY_EL = {greek: 'Ελληνικός', serbian: 'Σερβικός', bulgarian: 'Βουλγαρικός', montenegrin: 'Μαυροβουνιακός', romanian: 'Ρουμανικός', turkish: 'Οθωμανικός', ottoman: 'Οθωμανικός'};
 const armyNm = a => LANG === 'el' ? ARMY_EL[a] || a : ARMY_NAME[a] || a;
@@ -240,6 +244,7 @@ const TL_KIND = {battle: ['Battle', 'Μάχη'], siege: ['Siege', 'Πολιορ�
 // only redraw the list, so typing in the search box keeps its focus.
 function renderTimeline(){
   const el = $('#tlBody'); if (!el) return;
+  if (!TL.listOpen){ if (typeof tlSyncListBtn === 'function') tlSyncListBtn(); return; }   // the drawer renders when it opens
   if (!STG.loaded || !EVENTS.length){ el.innerHTML = '<p class="hint pad">Loading the events…</p>'; return; }
   if (TL.war == null) TL.war = typeof WAR !== 'undefined' && (WAR === '1' || WAR === '2') ? +WAR : 0;
   const W = TL_WARS[TL.war];
@@ -255,20 +260,12 @@ function renderTimeline(){
                           'Όλα τα χρονολογημένα γεγονότα και των δύο πολέμων και οι συνθήκες, με τη σειρά, φάση προς φάση. Διάλεξε πόλεμο για να διαβάσεις την ιστορία του ή πάτησε αναπαραγωγή για να δεις τους στρατούς να κινούνται μέρα με τη μέρα.'),
                  n: dated.length, ph: phOfWar(0)};
   const ic = {search: '<svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>', play: '<svg viewBox="0 0 20 20"><path d="M7 4.5 13.5 10 7 15.5z"/></svg>',
-    chev: '<svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg>'};
+    chev: '<svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg>', x: '<svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg>'};
+  const close = T2('Close', 'Κλείσιμο');
+  // the drawer: a sticky head (Events · count · ×), the filters, the war card folded away, then the phases
   el.innerHTML = `
-    <div class="tlx-seg" role="tablist">${[[0, T2('All', 'Όλα'), dated.length], [1, T2('First war', 'Α΄ πόλεμος'), nWar(1)], [2, T2('Second war', 'Β΄ πόλεμος'), nWar(2)]]
-      .map(([w, t, n]) => `<button class="w${w || 'a'}${TL.war === w ? ' on' : ''}" data-tlw="${w}" role="tab" aria-selected="${TL.war === w}">${esc(t)}<em>${n}</em></button>`).join('')}</div>
-    <article class="tr-card tlx-hero ${C.cls}">
-      <div class="tr-band"><span class="tr-war">${esc(C.kick)}</span></div>
-      <h3>${esc(C.title)}</h3>
-      <div class="tr-sub">${C.sub}</div>
-      <p class="tr-cover">${typeof lk === 'function' ? lk(C.text) : esc(C.text)}</p>
-      ${W ? `<div class="tlx-armies">${W.armies.map(a => `<span class="army-pill"><i style="background:${armyCol(a)}"></i>${esc(armyNm(a))}</span>`).join('')}</div>` : ''}
-      <div class="tr-foot"><span class="tr-meta"><b>${C.n}</b> ${T2('events', 'γεγονότα')} · <b>${C.ph}</b> ${T2('phases', 'φάσεις')}</span>
-        ${W ? `<button class="tlx-only" data-tlmap="1" title="${T2('Show only this war’s armies on the map', 'Μόνο οι στρατοί αυτού του πολέμου στον χάρτη')}">${T2('Only this war', 'Μόνο αυτός')}</button>` : ''}
-        <button class="tr-go" data-tlplay="1">${playing ? T2('Playing', 'Παίζει') : T2('Play', 'Αναπαραγωγή')}${ic.play}</button></div>
-    </article>
+    <div class="tlx-dh"><b>${esc(TAB_NAME.events)}</b><em id="tlDN"></em><span class="tlx-dhw ${C.cls}">${esc(C.kick)}</span>
+      <button class="tlx-dx" type="button" data-tlclose="1" title="${esc(close)}" aria-label="${esc(close)}">${ic.x}</button></div>
     <div class="tlx-bar">
       <div class="tlx-dd" id="tlFrontDD">
         <button class="tlx-ddb" id="tlFrontBtn" aria-haspopup="listbox" aria-expanded="false"><span id="tlFrontLbl"></span><em id="tlFrontN"></em>${ic.chev}</button>
@@ -281,8 +278,20 @@ function renderTimeline(){
     </div>
     <div class="tlx-armyf">${armies.map(a => `<button class="chip sm" data-tla="${a}" title="${esc(armyNm(a))}"><i style="background:${armyCol(a)}"></i>${esc(armyNm(a))}</button>`).join('')}</div>
     <div class="tlx-count" id="tlCount"></div>
+    <details class="tlx-about ${C.cls}"${TL.about ? ' open' : ''}><summary><span>${T2('About this war', 'Για τον πόλεμο')}</span><em>${esc(C.kick)} · ${C.n} ${T2('events', 'γεγονότα')}</em></summary>
+    <article class="tr-card tlx-hero ${C.cls}">
+      <div class="tr-band"><span class="tr-war">${esc(C.kick)}</span></div>
+      <h3>${esc(C.title)}</h3>
+      <div class="tr-sub">${C.sub}</div>
+      <p class="tr-cover">${typeof lk === 'function' ? lk(C.text) : esc(C.text)}</p>
+      ${W ? `<div class="tlx-armies">${W.armies.map(a => `<span class="army-pill"><i style="background:${armyCol(a)}"></i>${esc(armyNm(a))}</span>`).join('')}</div>` : ''}
+      <div class="tr-foot"><span class="tr-meta"><b>${C.n}</b> ${T2('events', 'γεγονότα')} · <b>${C.ph}</b> ${T2('phases', 'φάσεις')}</span>
+        ${W ? `<button class="tlx-only" data-tlmap="1" title="${T2('Show only this war’s armies on the map', 'Μόνο οι στρατοί αυτού του πολέμου στον χάρτη')}">${T2('Only this war', 'Μόνο αυτός')}</button>` : ''}
+        <button class="tr-go" data-tlplay="1">${playing ? T2('Playing', 'Παίζει') : T2('Play', 'Αναπαραγωγή')}${ic.play}</button></div>
+    </article></details>
     <div class="tlx-list" id="tlList"></div>`;
-  el.querySelectorAll('[data-tlw]').forEach(b => b.onclick = () => { TL.war = +b.dataset.tlw; TL.front = 'all'; renderTimeline(); $('#pane-events').scrollTop = 0; });
+  el.querySelector('[data-tlclose]').onclick = () => tlOpenList(false);
+  el.querySelector('.tlx-about').ontoggle = e => { TL.about = e.target.open; };
   el.querySelector('[data-tlplay]').onclick = () => { if (typeof playSetDate === 'function'){ if (typeof setWar === 'function') setWar(TL.war ? String(TL.war) : 'all'); playSetDate(W ? W.play : PB_START); playStart(); renderTimeline(); } };
   const sw = el.querySelector('[data-tlmap]'); if (sw) sw.onclick = () => { if (typeof setWar === 'function') setWar(String(TL.war)); };
   // the search hides behind its button until wanted
@@ -330,6 +339,11 @@ function tlRenderList(){
   $$('#tlBody [data-tla]').forEach(b => b.classList.toggle('on', b.dataset.tla === TL.army));
   const filtered = searching || TL.army || TL.verd || TL.front !== 'all';
   $('#tlCount').innerHTML = filtered ? `${evs.length} ${T2(evs.length === 1 ? 'event' : 'events', 'γεγονότα')}${searching && TL.war ? ' · ' + T2('both wars', 'και οι δύο πόλεμοι') : ''} <button class="link-btn" id="tlClear">${T2('Clear filters', 'Καθαρισμός')}</button>` : '';
+  // the head names what the list covers: a search looks through both wars
+  const dhw = $('#tlBody .tlx-dhw');
+  if (dhw && TL.war){ dhw.className = 'tlx-dhw ' + (searching ? 'wa' : 'w' + TL.war); dhw.textContent = searching ? T2('Both wars', 'Και οι δύο πόλεμοι') : T2(...TL_WARS[TL.war].t); }
+  // the folded card about one war does not sit over results from both
+  const ab = $('#tlBody .tlx-about'); if (ab) ab.hidden = searching && !!TL.war;
   const clr = $('#tlClear'); if (clr) clr.onclick = () => { TL.q = ''; TL.qRaw = ''; TL.army = null; TL.verd = ''; TL.front = 'all'; renderTimeline(); };
   // phases, each with its facts; the map stages slot in by date (not while filtering)
   const phs = PHASES.filter(p => allWars || tlWarOf({war: p.war, date_os: p.date_os_start || p.date_os_end || ''}) === TL.war);
@@ -349,11 +363,18 @@ function tlRenderList(){
         <ol class="tlx-items">${g.items.map(it => it.s ? tlStageRow(it.s) : tlRow(it.e)).join('')}</ol>
       </section>`).join('') || `<p class="hint pad">${T2('No events match these filters.', 'Κανένα γεγονός με αυτά τα φίλτρα.')}</p>`;
   L.querySelectorAll('.tlx-it[data-tlev]').forEach(li => {
-    li.querySelector('.tlx-head').onclick = () => { const id = li.dataset.tlev; TL.open.has(id) ? TL.open.delete(id) : TL.open.add(id); li.classList.toggle('open'); li.querySelector('.tlx-more').innerHTML = TL.open.has(id) ? tlMore(evById[id]) : ''; tlWireMore(li); if (TL.open.has(id)) focusEvent(evById[id]); };
+    li.querySelector('.tlx-head').onclick = () => { const id = li.dataset.tlev; TL.open.has(id) ? TL.open.delete(id) : TL.open.add(id); li.classList.toggle('open'); li.querySelector('.tlx-more').innerHTML = TL.open.has(id) ? tlMore(evById[id]) : ''; tlWireMore(li);
+      // desktop: the map frames the event beside the drawer; on phones the drawer covers the map, so the map moves only
+      // from the row's own buttons, which step the drawer aside
+      if (TL.open.has(id) && !isNarrow()) focusEvent(evById[id]); };
     tlWireMore(li);
   });
   L.querySelectorAll('[data-tlstage]').forEach(b => b.onclick = () => { const s = STG.byId[b.dataset.tlstage]; if (!s) return; const i = STG.list[s.area].indexOf(s); STG.on && STG.idx === i ? stageOff() : showStage(s.area, i); });
   setHud(`${evs.length} ${T2('events', 'γεγονότα')}`);
+  const dn = $('#tlDN'); if (dn) dn.textContent = evs.length;
+  // the dock follows the filters: its clusters, the list button's count and dot
+  if (typeof tlBuildTrack === 'function') tlBuildTrack();
+  tlSyncListBtn();
   if (typeof PLAYBACK !== 'undefined' && PLAYBACK.on) tlSync(PLAYBACK.date, true);
 }
 function tlRow(e){
@@ -379,10 +400,12 @@ function tlMore(e){
     ${evMapNote(e) ? `<p class="tlx-where">${esc(evMapNote(e))}</p>` : ''}
     <div class="tlx-acts"><button class="tlx-btn" data-tlopen="${esc(e.id)}">${T2('Full page', 'Πλήρης σελίδα')} →</button><button class="tlx-btn" data-tlfly="${esc(e.id)}">${T2('Show on the map', 'Στον χάρτη')}</button>${typeof playSetDate === 'function' ? `<button class="tlx-btn pl" data-tlday="${esc(e.date_os)}"><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>${T2('Watch this day', 'Δες αυτή τη μέρα')}</button>` : ''}</div>`;
 }
+// a row's buttons; on phones the drawer steps aside so the map shows (on desktop the map frames right of it: tlDrawerL)
 function tlWireMore(li){
-  li.querySelectorAll('[data-tlopen]').forEach(b => b.onclick = () => openEvent(evById[b.dataset.tlopen]));
-  li.querySelectorAll('[data-tlfly]').forEach(b => b.onclick = () => focusEvent(evById[b.dataset.tlfly]));
-  li.querySelectorAll('[data-tlday]').forEach(b => b.onclick = () => { TL.pin = li.dataset.tlev; playSetDate(b.dataset.tlday); const e = evById[li.dataset.tlev]; if (e) focusEvent(e); });
+  const away = () => { if (isNarrow()) tlOpenList(false); };
+  li.querySelectorAll('[data-tlopen]').forEach(b => b.onclick = () => { away(); TL.sel = b.dataset.tlopen; openEvent(evById[b.dataset.tlopen]); if (typeof tlMarkSel === 'function') tlMarkSel(); });
+  li.querySelectorAll('[data-tlfly]').forEach(b => b.onclick = () => { away(); focusEvent(evById[b.dataset.tlfly]); });
+  li.querySelectorAll('[data-tlday]').forEach(b => b.onclick = () => { away(); TL.pin = li.dataset.tlev; playSetDate(b.dataset.tlday); const e = evById[li.dataset.tlev]; if (e) focusEvent(e); });
 }
 function tlStageRow(s){
   const on = STG.on && STG.cur && STG.cur.s === s;
@@ -392,7 +415,7 @@ function tlStageRow(s){
 }
 // playback → the list: mark the latest fact up to the day being played and keep it in view
 function tlSync(date, force){
-  if (TAB !== 'events' || !date || TL.q) return;
+  if (!TL.listOpen || !date || TL.q) return;
   const w = date >= '1913-05-18' ? 2 : 1;
   if (TL.war && w !== TL.war){ TL.war = w; TL.front = 'all'; renderTimeline(); return; }
   const items = $$('#tlList .tlx-it');
@@ -407,9 +430,208 @@ function tlSync(date, force){
 // bring the day's row into view below the sticky phase header: a short glide, or a jump when it is far away
 function tlScrollTo(li){
   const p = $('#pane-events'); if (!p) return;
-  const r = li.getBoundingClientRect(), pr = p.getBoundingClientRect();
-  const hd = li.closest('.tlx-ph')?.querySelector('.tlx-phh'), top = pr.top + (hd ? hd.offsetHeight : 0) + 8;
+  const r = li.getBoundingClientRect(), pr = p.getBoundingClientRect(), dh = p.querySelector('.tlx-dh');
+  const hd = li.closest('.tlx-ph')?.querySelector('.tlx-phh'), top = pr.top + (dh ? dh.offsetHeight : 0) + (hd ? hd.offsetHeight : 0) + 8;
   if (r.top >= top && r.bottom <= pr.bottom - 8) return;
   const d = r.top - top - Math.min(120, (pr.bottom - top) / 4);
   p.scrollTo({top: p.scrollTop + d, behavior: Math.abs(d) < p.clientHeight * 1.5 ? 'smooth' : 'auto'});
 }
+
+/* ---------------- Events state + renderEvents (moved from panel.js, Dec 2026 structure round) ---------------- */
+const EVF = {war: '1', army: null, front: '', verd: '', q: ''};     // kept for older callers (war switch, links)
+function initEvents(){}
+function evPass(e){
+  if (EVF.war !== 'all' && String(e.war ?? (e.inset ? 0 : '')) !== EVF.war) return false;
+  if (EVF.army && !(e.armies || []).some(a => a === EVF.army || (EVF.army === 'turkish' && a === 'ottoman'))) return false;
+  if (EVF.front && evFront(e) !== EVF.front) return false;
+  if (EVF.verd && e.verified !== EVF.verd) return false;
+  if (EVF.q && !norm([e.title_en, e.title_el, e.place, e.place_modern, e.event, e.event_el, e.map_text].join(' ')).includes(EVF.q)) return false;
+  return true;
+}
+function renderEvents(){
+  // the war switch picks the war the drawer lists; a re-render (language, data) keeps the war picked
+  if (typeof TL !== 'undefined' && EVF.war !== EVF._seen){ EVF._seen = EVF.war; const w = EVF.war === '1' || EVF.war === '2' ? +EVF.war : 0; if (TL.war !== w){ TL.war = w; TL.front = 'all'; } }
+  tlPopClose();
+  if (TL.listOpen) renderTimeline();
+  if (typeof tlBuildTrack === 'function') tlBuildTrack();
+  tlSyncListBtn();
+}
+
+/* ---------------- the timeline dock: the Events drawer, the popover, opening an event (Dec 2026 structure round) ---------------- */
+// the events the drawer lists: the war it follows (a search looks through both), the army/check/search filters, the front
+function tlListEvents(){
+  if (TL.war == null) TL.war = typeof WAR !== 'undefined' && (WAR === '1' || WAR === '2') ? +WAR : 0;
+  const allWars = !!TL.q || !TL.war;
+  return EVENTS.filter(e => e.date_os && (allWars || tlWarOf(e) === TL.war) && tlPass(e) && (TL.front === 'all' || tlFront(e) === TL.front));
+}
+const tlFiltered = () => !!(TL.q || TL.army || TL.verd || (TL.front && TL.front !== 'all'));
+// the dock's Events button: the count of the list, a dot while a filter is on, pressed while the drawer is open
+function tlSyncListBtn(){
+  const b = document.getElementById('tlListBtn'); if (!b || !EVENTS.length) return;
+  $('#tlListN').textContent = tlListEvents().length;
+  if (typeof pbIdleSub === 'function') pbIdleSub();            // the idle dock's subline shows the same count
+  b.classList.toggle('f', tlFiltered()); b.classList.toggle('on', TL.listOpen); b.setAttribute('aria-expanded', String(TL.listOpen));
+}
+// open, close or (no argument) toggle the Events drawer; it renders on opening
+function tlOpenList(open){
+  const pe = $('#pane-events'); if (!pe) return;
+  if (open === undefined) open = !TL.listOpen;
+  open = !!open;
+  const was = TL.listOpen;
+  TL.listOpen = open; pe.hidden = !open;
+  tlPopClose();
+  if (open && !was){
+    renderTimeline();
+    // the shown day, else the open event, else the top
+    if (!(typeof PLAYBACK !== 'undefined' && PLAYBACK.on)){ const li = TL.sel && $(`#tlList .tlx-it[data-tlev="${CSS.escape(TL.sel)}"]`); if (li) tlScrollTo(li); else pe.scrollTop = 0; }
+  }
+  if (open && isNarrow() && $('#side').dataset.sheet !== 'peek') setSheet('peek');
+  if (!open){ const dd = $('#tlFronts'); if (dd) dd.hidden = true; }
+  if (open !== was) tlReframe();
+  tlSyncListBtn();
+}
+// the dock's search button: the drawer, with its search open and focused
+function tlFind(){
+  tlOpenList(true);
+  const row = $('#tlSearchRow'), q = $('#evSearch'), sb = $('#tlSearchBtn'); if (!row || !q) return;
+  row.hidden = false; if (sb) sb.classList.add('on');
+  $('#pane-events').scrollTop = 0; q.focus(); q.select();
+}
+// a phase from a link or the phase card: the drawer at that phase (its war shown), the band flashes on the track
+function tlFocusPhase(id){
+  const ph = phById[id]; if (!ph) return;
+  tlPopClose();
+  TL.front = 'all';
+  const pw = tlWarOf({war: ph.war, date_os: ph.date_os_start || ph.date_os_end || ''});
+  if (typeof WAR !== 'undefined' && WAR !== 'all' && String(pw) !== WAR) setWar(String(pw));
+  else if (TL.war && TL.war !== pw){ TL.war = pw; }
+  if (TL.listOpen) renderTimeline(); else tlOpenList(true);
+  const pe = $('#pane-events'), h = $(`#tlList .tlx-phh[data-ph="${CSS.escape(id)}"]`);
+  if (pe && h){ const sec = h.closest('.tlx-ph') || h, dh = pe.querySelector('.tlx-dh');
+    pe.scrollTop += sec.getBoundingClientRect().top - pe.getBoundingClientRect().top - (dh ? dh.offsetHeight : 0); }
+  const b = $(`#timeline .tl-band[data-tlph="${CSS.escape(id)}"]`);
+  if (b){ b.classList.remove('flash'); void b.offsetWidth; b.classList.add('flash'); setTimeout(() => b.classList.remove('flash'), 1600); }
+}
+// an event from the dock: pause, show its war, open its page (the panel) and frame it on the map
+function tlOpenEvent(e){
+  if (!e) return;
+  if (typeof PLAYBACK !== 'undefined' && PLAYBACK.playing) playPause();
+  if (typeof WAR !== 'undefined' && WAR !== 'all' && tlWarOf(e) !== +WAR) setWar(String(tlWarOf(e)));
+  tlPopClose();
+  if (isNarrow() && TL.listOpen) tlOpenList(false);
+  TL.sel = e.id;
+  openEvent(e);
+  if (typeof tlMarkSel === 'function') tlMarkSel();
+  if (TL.listOpen){ const li = $(`#tlList .tlx-it[data-tlev="${CSS.escape(e.id)}"]`); if (li) tlScrollTo(li); }
+}
+// desktop, drawer open: the drawer covers the left of the free map area, so the map frames right of it. shell.js computes
+// INSETS (panel, dock); each time it announces them ('insets', on document; this listener is registered before the
+// others) the left inset is widened to the drawer's right edge + 12, and opening or closing the drawer moves the map
+// the same way the panel does (shellRecenter). The CSS variables stay the shell's: the dock itself never moves.
+// Fit, flights, per-day playback, story cameras and the callout all read INSETS through visibleViewRect().
+TL.shellL = null;
+function tlDrawerL(baseL){
+  const pe = document.getElementById('pane-events');
+  if (isNarrow() || !TL.listOpen || !pe || pe.hidden || !pe.offsetWidth) return baseL;
+  const l = Math.max(12, baseL) + pe.offsetWidth + 12;        // the drawer's left = the dock's left (max(gap, --inset-l))
+  return l > baseL && view.clientWidth - l - ((INSETS && INSETS.r) || 0) >= 360 ? l : baseL;
+}
+document.addEventListener('insets', e => {
+  if ((e.detail && e.detail.tlDrawer) || typeof INSETS === 'undefined' || !INSETS) return;
+  TL.shellL = INSETS.l; INSETS.l = tlDrawerL(TL.shellL);
+});
+function tlReframe(){
+  if (typeof INSETS === 'undefined' || !INSETS || typeof view === 'undefined') return;
+  const old = {...INSETS}, l = tlDrawerL(TL.shellL ?? INSETS.l);
+  if (l === old.l) return;
+  const map = typeof META !== 'undefined' && META;
+  // the whole map in view (zoomed out to its fit or beyond, no flight): it is fitted again into the new free area, so
+  // the drawer never hides its edges; closing the drawer fits it back. A closer view keeps its centre (shellRecenter).
+  const f0 = map && !FLYING ? tlFitOf() : null, whole = f0 && S <= f0.S * 1.04;
+  INSETS.l = l;
+  const vw = view.clientWidth, vh = view.clientHeight;
+  if (whole) tlTween(tlFitOf());
+  else if (typeof shellRecenter === 'function' && map) shellRecenter({...old, vw, vh}, {...INSETS, vw, vh});
+  document.dispatchEvent(new CustomEvent('insets', {detail: {...INSETS, tlDrawer: true}}));
+}
+// the whole-map fit for the current free area (map.js fit(), computed without moving the map)
+function tlFitOf(){ const s = S, x = TX, y = TY; fit(); const r = {S, TX, TY}; S = s; TX = x; TY = y; return r; }
+// a short glide to a framing (a flight started meanwhile takes over)
+function tlTween(to){
+  if (typeof SHELL !== 'undefined' && SHELL.rc){ cancelAnimationFrame(SHELL.rc.raf); SHELL.rc = null; }
+  cancelAnimationFrame(TL.twRaf);
+  const s0 = S, x0 = TX, y0 = TY, t0 = performance.now();
+  const step = now => {
+    if (FLYING) return;
+    let k = Math.min(1, (now - t0) / 260); k = 1 - Math.pow(1 - k, 3);
+    S = s0 + (to.S - s0) * k; TX = x0 + (to.TX - x0) * k; TY = y0 + (to.TY - y0) * k; render();
+    if (k < 1) TL.twRaf = requestAnimationFrame(step); else settleSoon();
+  };
+  TL.twRaf = requestAnimationFrame(step);
+}
+
+/* the popover over the dock: a cluster's events, the events before/after the span, a phase card */
+function tlPopRows(evs){
+  const day = s => { const [y, m, d] = s.split('-'); return +d + ' ' + (LANG === 'el' ? MON_EL : MON_EN)[+m - 1] + ' ' + y; };
+  return `<div class="tlp-list">${evs.map(e => { const k = tlKind(e), arm = (e.armies || []).slice(0, 4);
+    return `<button class="tlp-r${TL.sel === e.id ? ' sel' : ''}" type="button" data-tlpev="${esc(e.id)}"><span class="tlp-d">${esc(day(e.date_os))}</span>
+      <span class="tlp-i w${tlWarOf(e)} k-${k}">${TL_ICON[k]}</span>
+      <span class="tlp-t"><b>${esc(evTitle(e))}</b><i>${arm.map(a => `<s style="background:${armyCol(a)}" title="${esc(armyNm(a))}"></s>`).join('')}${esc(T2(...TL_KIND[k]))}${evPlaceText(e) ? ' · ' + esc(evPlaceText(e)) : ''}</i></span></button>`; }).join('')}</div>`;
+}
+function tlPopOpen(kind, key, anchor, pinned){
+  const pop = $('#tlPop'), tl = $('#timeline'); if (!pop || !tl) return;
+  let h = '', cls = 'tl-pop';
+  if (kind === 'c' || kind === 'e'){
+    const evs = kind === 'c' ? ((TL.cl || [])[key] || {}).evs : key < 0 ? TL.pre : TL.post;
+    if (!evs || !evs.length) return tlPopClose();
+    const head = kind === 'e' ? T2(key < 0 ? 'Earlier' : 'Later', key < 0 ? 'Νωρίτερα' : 'Αργότερα') : dateRange(evs[0].date_os, evs[evs.length - 1].date_os, LANG);
+    h = `<div class="tlp-h"><b>${esc(head)}</b><em>${evs.length} ${T2(evs.length === 1 ? 'event' : 'events', 'γεγονότα')}</em></div>${tlPopRows(evs)}`;
+  } else {
+    const p = phById[key]; if (!p) return tlPopClose();
+    const sum = stageTxt(p, 'summary'), w = tlPhWar(p);
+    const n = EVENTS.filter(e => e.date_os && (e.phase_id ? e.phase_id === p.id : tlPhOf(e.date_os) === p)).length;
+    const d = dateRange(p.date_os_start, p.date_os_end, LANG);
+    cls += ' tlp-phc w' + w;
+    h = `<div class="tlp-ph"><div class="tlp-k">${esc(tlPhKick(p))}${d ? ' · ' + esc(d) : ''}</div><h4>${esc(stageTxt(p, 'title'))}</h4>
+      ${sum ? `<p>${typeof lk === 'function' ? lk(sum) : esc(sum)}</p>` : ''}
+      <div class="tlp-n"><b>${n}</b> ${T2('events', 'γεγονότα')}</div>
+      <div class="tlp-acts"><button class="tlp-btn pri" type="button" data-tlpplay="${esc(p.id)}"><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>${T2('Play this phase', 'Αναπαραγωγή φάσης')}</button>
+        <button class="tlp-btn" type="button" data-tlplist="${esc(p.id)}">${T2('In the list', 'Στη λίστα')}</button></div></div>`;
+  }
+  if (TL.pop && TL.pop.anchor && TL.pop.anchor !== anchor) TL.pop.anchor.classList.remove('pop');
+  pop.className = cls; pop.innerHTML = h; pop.hidden = false; pop.scrollTop = 0;
+  TL.pop = {kind, key, anchor, pinned: !!pinned};
+  if (anchor) anchor.classList.add('pop');
+  // above its trigger, kept inside the dock (phones: full width, by CSS)
+  const tr = tl.getBoundingClientRect(), ar = anchor ? anchor.getBoundingClientRect() : tr, pw = pop.offsetWidth;
+  pop.style.left = Math.round(clamp(ar.left + ar.width / 2 - tr.left - pw / 2, 0, Math.max(0, tr.width - pw))) + 'px';
+}
+function tlPopToggle(kind, key, anchor){
+  if (TL.pop && TL.pop.kind === kind && TL.pop.key === key && TL.pop.pinned) return tlPopClose();
+  clearTimeout(TL.hovT); tlPopOpen(kind, key, anchor, true);
+}
+function tlPopClose(){
+  const pop = document.getElementById('tlPop'); if (!pop || pop.hidden) { TL.pop = null; return; }
+  pop.hidden = true; pop.innerHTML = '';
+  if (TL.pop && TL.pop.anchor) TL.pop.anchor.classList.remove('pop');
+  TL.pop = null;
+}
+function tlPopHoverOut(){
+  clearTimeout(TL.outT);
+  TL.outT = setTimeout(() => { const pop = $('#tlPop'); if (TL.pop && !TL.pop.pinned && !pop.matches(':hover') && !(TL.pop.anchor && TL.pop.anchor.matches(':hover'))) tlPopClose(); }, 220);
+}
+(function initTlPop(){
+  const pop = document.getElementById('tlPop'); if (!pop) return;
+  pop.addEventListener('click', e => {
+    const r = e.target.closest('[data-tlpev]'); if (r) return tlOpenEvent(evById[r.dataset.tlpev]);
+    const pl = e.target.closest('[data-tlpplay]');
+    if (pl){ const p = phById[pl.dataset.tlpplay]; if (!p) return; const w = tlWarOf({war: p.war, date_os: p.date_os_start || p.date_os_end || ''});
+      tlPopClose(); if (typeof WAR !== 'undefined' && WAR !== 'all' && String(w) !== WAR) setWar(String(w));
+      playSetDate(p.date_os_start || osOf(pbA())); playStart(); return; }
+    const li = e.target.closest('[data-tlplist]'); if (li) return tlFocusPhase(li.dataset.tlplist);
+  });
+  pop.addEventListener('pointerover', () => clearTimeout(TL.outT));
+  pop.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') tlPopHoverOut(); });
+  // a press anywhere else closes it (its triggers toggle it themselves)
+  document.addEventListener('pointerdown', e => { if (!pop.hidden && !e.target.closest('#tlPop, .tl-c, .tl-band, .tl-edge')) tlPopClose(); }, true);
+})();

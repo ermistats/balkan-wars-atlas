@@ -35,6 +35,14 @@
   --sh-sheet:0 -2px 6px rgba(16,24,40,.06),0 -8px 28px rgba(16,24,40,.16);
   --ring:0 0 0 3px rgba(13,94,175,.28);
   /* map lettering keeps its own faces: only map SVG rules may use these */
+  /* ===== layout of the map product (Dec 2026 structure round). ===== */
+  /* the floating panel (desktop) and the gap every floating surface keeps from the window edge and from each other */
+  --panel-w:clamp(340px, 27vw, 400px); --gap:12px;
+  /* the free map area, in px from each window edge, gap included. shell.js (shellInsets) rewrites these on
+     documentElement.style whenever the panel, the sheet or the timeline dock changes; these are the start values */
+  --inset-l:0px; --inset-r:0px; --inset-t:0px; --inset-b:0px; --sheet-h:0px; --tl-h:0px;
+  /* one stacking scale for everything over the map (#world is z auto; #ov/#ovt live inside its own context) */
+  --z-hud:25; --z-chrome:30; --z-callout:35; --z-dock:40; --z-panel:50; --z-pop:60; --z-tour:70; --z-tip:80;
   --map-serif:"Palatino Linotype","Book Antiqua",Palatino,"Sitka Text",Cambria,Georgia,serif;
   --map-display:"Sitka Heading","Palatino Linotype","Book Antiqua",Palatino,Cambria,Georgia,serif;
 
@@ -44,31 +52,41 @@
   --rule:var(--line); --rule2:var(--line-2);
   --accent:var(--accent-c); --accent2:var(--accent-hover); --accentbg:var(--accent-soft); --sel:var(--sel-c);
   --serif:var(--font); --display:var(--font-display); --sans:var(--font);
-  --side:388px; --shadow:var(--sh-3);
+  --shadow:var(--sh-3);
 }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;font:var(--fs-sm)/1.4 var(--font);color:var(--text);background:var(--backdrop);overflow:hidden}
 button{font:inherit;color:inherit}
 svg{stroke-linecap:round;stroke-linejoin:round}
 [hidden]{display:none!important}
-#app{display:grid;grid-template-columns:var(--side) 1fr;height:100%;transition:grid-template-columns .25s ease}
-body.side-off #app{grid-template-columns:0 1fr}
-body.side-off #side{visibility:hidden}
+/* ---------------- the frame (Dec 2026 structure round). ----------------
+   The map (#view) fills the window and never changes size. The panel (#side) is a floating card at the left on desktop
+   and a bottom sheet on phones; the timeline dock (#timeline, timeline.css) runs along the bottom. shell.js measures them
+   and writes --inset-*, --sheet-h and --tl-h, which frame the map (map.js) and place the chrome around it.
+   #app and #view make no stacking context (no z-index, transform or will-change): the floating surfaces stack by --z-*. */
+#app{position:relative;height:100%}
 
 /* ---------------- focus (global; rows keep the ring inside their scroller) ---------------- */
 :focus-visible{outline:2px solid var(--focus-c);outline-offset:2px}
 nav#tabs.tabs button:focus-visible,.pl-h:focus-visible,.pl:focus-visible,.pl-more:focus-visible,.backl button.bl:focus-visible,
 .evr:focus-visible,details.isec>summary:focus-visible{outline-offset:-2px}
 
-/* ---------------- sidebar ---------------- */
-#side{background:var(--bg);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0;min-width:0;position:relative;z-index:20}
+/* ---------------- the panel: a floating card (desktop) ---------------- */
+#side{position:absolute;left:var(--gap);top:var(--gap);bottom:var(--gap);width:var(--panel-w);z-index:var(--z-panel);
+  display:flex;flex-direction:column;min-height:0;min-width:0;overflow:hidden;
+  background:var(--surface);border:1px solid rgba(16,24,40,.08);border-radius:var(--r-xl);box-shadow:var(--sh-3);
+  transition:transform .22s cubic-bezier(.2,.8,.2,1),visibility 0s linear 0s}
+/* collapsed: only the card moves (the map never resizes); visibility drops once the slide has ended */
+body.side-off #side{transform:translateX(calc(-100% - 2 * var(--gap)));visibility:hidden;
+  transition:transform .22s cubic-bezier(.2,.8,.2,1),visibility 0s linear .22s}
 .sheet-handle{display:none}
-.brand{display:flex;align-items:flex-start;gap:8px;padding:16px 16px 12px;flex:none}
-.brand-t{flex:1;min-width:0}
-.brand h1{font:600 var(--fs-lg)/1.25 var(--font);letter-spacing:-.005em;margin:0;color:var(--text)}
+
+/* brand row (56): the title on one line, the subtitle on one line with an ellipsis, the collapse chevron */
+.brand{display:flex;align-items:center;gap:8px;height:56px;padding:0 8px 0 16px;flex:none}
+.brand-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.brand h1{font:600 var(--fs-md)/1.25 var(--font);letter-spacing:-.005em;margin:0;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .brand h1 span{color:var(--text-3);font-weight:500;font-variant-numeric:tabular-nums}
-.brand .sub{color:var(--text-3);font-size:var(--fs-xs);line-height:1.35;margin-top:4px;white-space:normal;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;text-wrap:pretty}
-#sideHide{margin:-4px -8px 0 0}
+.brand .sub{color:var(--text-3);font-size:var(--fs-xs);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 /* icon button */
 .icon-btn{width:32px;height:32px;flex:none;display:inline-grid;place-items:center;border:0;border-radius:var(--r);background:none;cursor:pointer;color:var(--text-3);transition:background-color .12s ease,color .12s ease}
@@ -77,15 +95,42 @@ nav#tabs.tabs button:focus-visible,.pl-h:focus-visible,.pl:focus-visible,.pl-mor
 @media (pointer:coarse){ .icon-btn{width:40px;height:40px} }
 .icon-btn svg,.tabs svg,.ctrl svg,.search svg,.lg-h svg,.chev svg,.empty svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6}
 
-/* tabs: four equal columns, full-width underline on the active one */
-nav#tabs.tabs{display:grid;grid-template-columns:repeat(4,1fr);padding:0 8px;border-bottom:1px solid var(--line);flex:none}
-nav#tabs.tabs button{position:relative;min-width:0;height:52px;margin:0;padding:0 4px;border:0;border-radius:0;background:none;cursor:pointer;color:var(--text-3);
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font:600 var(--fs-xs)/1.2 var(--font);letter-spacing:0;transition:color .12s ease}
-nav#tabs.tabs button::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;border-radius:2px 2px 0 0;background:transparent}
-nav#tabs.tabs button:hover{color:var(--text)}
-nav#tabs.tabs button.on{color:var(--accent)}
-nav#tabs.tabs button.on::after{background:var(--accent)}
-nav#tabs.tabs button span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* the search field, always in the panel head on desktop (48 row, 40 field). #plSearchRow (places.js) lives in it */
+.side-search{flex:none;padding:0 12px 8px}
+.side-search .search,.side-search .search[hidden]{display:block!important}
+.side-search .search svg{left:12px;width:18px;height:18px;color:var(--text-3)}
+.side-search .search input{height:40px;padding:0 12px 0 38px;border-radius:var(--r-lg);background:var(--surface-2);font-size:var(--fs-base)}
+.side-search .search input:focus,.side-search .search input:focus-visible{background:var(--surface)}
+
+/* nav: a 3-way segmented control (Places · Stories · History) in a 48 row */
+nav#tabs.tabs{flex:none;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;height:36px;margin:0 12px 12px;padding:2px;
+  background:var(--surface-3);border-radius:var(--r-lg)}
+nav#tabs.tabs button{min-width:0;height:32px;margin:0;padding:0 8px;border:0;border-radius:10px;background:none;cursor:pointer;color:var(--text-2);
+  display:flex;align-items:center;justify-content:center;gap:6px;font:600 var(--fs-sm)/1 var(--font);letter-spacing:0;transition:background-color .12s ease,color .12s ease,box-shadow .12s ease}
+nav#tabs.tabs button svg{width:16px;height:16px;flex:none;color:var(--text-3)}
+nav#tabs.tabs button:hover{background:rgba(16,24,40,.04);color:var(--text)}
+nav#tabs.tabs button.on{background:var(--surface);color:var(--text);box-shadow:var(--sh-1),0 0 0 1px rgba(16,24,40,.05)}
+nav#tabs.tabs button.on svg{color:var(--accent)}
+nav#tabs.tabs button span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.35;padding-block:1px}   /* room for descenders (y, g) under the clip */
+/* the panel's content starts under one hairline */
+#side > .pane,#side > .tour-slot{border-top:1px solid var(--line)}
+
+/* the collapsed panel: a pill at the top left (desktop) */
+.side-show{position:absolute;left:var(--gap);top:var(--gap);z-index:var(--z-panel);display:none;align-items:center;gap:10px;height:44px;max-width:calc(100vw - 140px);
+  padding:0 16px 0 12px;border:1px solid rgba(16,24,40,.08);border-radius:var(--r-lg);background:var(--surface);box-shadow:var(--sh-3);cursor:pointer;
+  font:600 var(--fs-base)/1 var(--font);color:var(--text);white-space:nowrap;transition:background-color .12s ease}
+.side-show svg{width:20px;height:20px;flex:none;fill:none;stroke:var(--accent);stroke-width:1.6}
+.side-show span{overflow:hidden;text-overflow:ellipsis}
+.side-show:hover{background:var(--hover)}
+body.side-off .side-show{display:flex;animation:side-show-in .16s ease .14s both}
+@keyframes side-show-in{from{opacity:0;transform:translateX(-6px)}}
+
+/* ---------------- the timeline dock's frame (spec 2.1, 2.3, 8.5) ----------------
+   Only where the dock sits; its inside is timeline.css. Zero specificity (:where), so timeline.css restates or overrides
+   any of it freely. The drawer and the popover are taken out of the flow here, so they never add to the dock's height. */
+:where(#timeline){position:absolute;left:max(var(--gap), var(--inset-l));right:var(--gap);bottom:var(--gap);z-index:var(--z-dock);
+  transition:left .22s cubic-bezier(.2,.8,.2,1)}
+:where(#timeline > #pane-events, #timeline > #tlPop){position:absolute;bottom:calc(100% + 8px)}
 
 .pane{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line-2) transparent}
 #pane-places{display:flex;flex-direction:column;overflow:hidden}
@@ -250,8 +295,10 @@ select{font:var(--fs-sm) var(--font);height:32px;padding:0 8px;border:1px solid 
 .army-pill i{width:14px;height:4px;border-radius:2px;flex:none}
 
 /* ---------------- info pages ---------------- */
-.info-bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:8px;height:40px;padding:0 10px;background:var(--bg);border-bottom:1px solid var(--line)}
-.info-bar:has(#infoBack[hidden]){display:none}
+/* page bar: sticky, 40; back at the left, × at the right (pages wire both) */
+.info-bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:8px;height:40px;padding:0 6px 0 10px;background:var(--surface);border-bottom:1px solid var(--line)}
+.info-bar:has(#infoBack[hidden]):has(#infoClose[hidden]){display:none}
+#infoClose{width:32px;height:32px}
 .grow{flex:1}
 .link-btn{border:0;background:none;color:var(--accent);cursor:pointer;font:600 var(--fs-sm)/1.3 var(--font);padding:4px 6px;border-radius:var(--r-sm);text-align:left;transition:background-color .12s ease,color .12s ease}
 .link-btn:hover{background:var(--accent-soft);color:var(--accent-hover)}
@@ -337,7 +384,8 @@ select{font:var(--fs-sm) var(--font);height:32px;padding:0 8px;border:1px solid 
 .lswbig .lsw{width:80px;height:20px}
 
 /* ---------------- map ---------------- */
-main{position:relative;overflow:hidden;background:var(--backdrop);cursor:grab;touch-action:none;min-width:0}
+/* the map fills the window and never changes size (perf: animating its box is forbidden); panels float over it (shell) */
+#view{position:absolute;inset:0;overflow:hidden;background:var(--backdrop);cursor:grab;touch-action:none}
 main.drag{cursor:grabbing}
 main.dig{background:var(--backdrop)}
 #world{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
@@ -347,21 +395,19 @@ main.dig #world{background-color:#e7dcc2;background-image:radial-gradient(ellips
 body[data-mode="digital"] #world img{display:none}
 #ov{position:absolute;left:0;top:0;overflow:visible;--k:1;z-index:100}
 
-.ctrl{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;gap:6px;z-index:30}
+.ctrl{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;gap:6px;z-index:var(--z-chrome)}
 .ctrl button{width:36px;height:36px;border-radius:9px;border:1px solid var(--line-2);background:var(--overlay);cursor:pointer;box-shadow:var(--sh-2);display:grid;place-items:center;color:var(--text-2)}
 .ctrl button:hover{background:#fff}
-#sideShow{margin-bottom:6px}
-body:not(.side-off) #sideShow{display:none}
-#hud{position:absolute;left:14px;bottom:12px;color:var(--tip-text);font-size:11.5px;background:var(--tip-bg);padding:3px 9px;border-radius:6px;z-index:25;pointer-events:none;font-variant-numeric:tabular-nums}
+#hud{position:absolute;left:14px;bottom:12px;color:var(--tip-text);font-size:11.5px;background:var(--tip-bg);padding:3px 9px;border-radius:6px;z-index:var(--z-hud);pointer-events:none;font-variant-numeric:tabular-nums}
 #hud .ll{opacity:.8;margin-left:6px}
 main.dig #hud{background:var(--tip-bg)}
-#tip{position:fixed;pointer-events:none;background:var(--tip-bg);color:var(--tip-text);padding:7px 11px;border-radius:9px;font-size:12.5px;max-width:340px;display:none;z-index:60;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+#tip{position:fixed;pointer-events:none;background:var(--tip-bg);color:var(--tip-text);padding:7px 11px;border-radius:9px;font-size:12.5px;max-width:340px;display:none;z-index:var(--z-tip);box-shadow:0 4px 18px rgba(0,0,0,.25)}
 #tip .c{font-size:10.5px;opacity:.7;text-transform:uppercase;letter-spacing:.08em}
 #tip .t{font:600 16px/1.25 var(--font)}
 #tip .n{font-size:12px;opacity:.85;margin-top:2px}
 
 /* small callout pinned above the selected item */
-.callout{position:absolute;z-index:28;display:flex;align-items:stretch;background:var(--surface);border-radius:10px;box-shadow:var(--shadow);border:1px solid var(--line-2);max-width:min(320px,calc(100% - 16px))}
+.callout{position:absolute;z-index:var(--z-callout);display:flex;align-items:stretch;background:var(--surface);border-radius:10px;box-shadow:var(--shadow);border:1px solid var(--line-2);max-width:min(320px,calc(100% - 16px))}
 .callout:after{content:'';position:absolute;left:50%;bottom:-6px;width:12px;height:12px;background:var(--surface);border-right:1px solid var(--line-2);border-bottom:1px solid var(--line-2);transform:translateX(-50%) rotate(45deg)}
 .callout.below:after{bottom:auto;top:-6px;transform:translateX(-50%) rotate(225deg)}
 .co-main{border:0;background:none;padding:6px 6px 6px 12px;cursor:pointer;text-align:left;min-width:0;display:flex;flex-direction:column}
@@ -370,16 +416,6 @@ main.dig #hud{background:var(--tip-bg)}
 .co-main:hover b{color:var(--accent)}
 .co-x{border:0;background:none;width:28px;cursor:pointer;color:var(--muted);font-size:17px;border-left:1px solid var(--line)}
 .co-x:hover{color:var(--accent)}
-
-/* stage chip */
-.stagechip{position:absolute;left:14px;top:60px;z-index:30;display:flex;align-items:stretch;background:var(--overlay);border-radius:12px;box-shadow:var(--shadow);max-width:min(380px,calc(100% - 300px));overflow:hidden}
-.stagechip button{border:0;background:none;cursor:pointer}
-.sc-b{width:30px;font-size:20px;color:var(--accent)}
-.sc-b:hover,.sc-x:hover{background:var(--paper2)}
-.sc-m{padding:6px 4px;text-align:left;min-width:0;display:flex;flex-direction:column}
-.sc-m b{font:600 14px/1.2 var(--font);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sc-m span{font-size:11px;color:var(--muted)}
-.sc-x{width:30px;color:var(--muted);font-size:17px;border-left:1px solid var(--rule)}
 
 /* legend */
 .legend{position:absolute;left:14px;bottom:40px;z-index:26;background:var(--overlay);border:1px solid var(--line-2);border-radius:12px;box-shadow:var(--shadow);width:236px;max-height:calc(100% - 140px);display:flex;flex-direction:column;overflow:hidden}
@@ -514,22 +550,39 @@ main.dig #hud{background:var(--tip-bg)}
 
 /* ---------------- narrow screens: bottom sheet ---------------- */
 @media (max-width:860px){
-  #app{grid-template-columns:1fr}
-  body.side-off #side{visibility:visible}
-  #side{position:fixed;left:0;right:0;bottom:0;height:52vh;border:0;border-radius:var(--r-xl) var(--r-xl) 0 0;box-shadow:var(--sh-sheet);transition:height .18s cubic-bezier(.2,.8,.2,1);z-index:40}
-  #side{height:52dvh;padding-bottom:env(safe-area-inset-bottom)}
+  /* the panel becomes the bottom sheet: peek 112 = handle 20 + brand 44 + nav 48 */
+  #side{position:fixed;left:0;right:0;top:auto;bottom:0;width:auto;height:52vh;height:52dvh;padding-bottom:env(safe-area-inset-bottom);
+    border:0;border-radius:var(--r-xl) var(--r-xl) 0 0;box-shadow:var(--sh-sheet);transform:none;transition:height .18s cubic-bezier(.2,.8,.2,1)}
+  body.side-off #side{transform:none;visibility:visible;transition:height .18s cubic-bezier(.2,.8,.2,1)}
   #side[data-sheet="peek"]{height:calc(112px + env(safe-area-inset-bottom))}
   #side[data-sheet="full"]{height:90vh;height:90dvh}
-  /* peek (112px) = handle 20 + brand 40 + tabs 49 */
-  .sheet-handle{display:block;flex:none;padding:8px 0;cursor:grab;touch-action:none}
+  .sheet-handle{display:block;flex:none;height:20px;padding:8px 0;cursor:grab;touch-action:none}
   .sheet-handle span{display:block;width:36px;height:4px;border-radius:var(--r-pill);background:var(--line-strong);margin:0 auto}
-  .brand{align-items:center;padding:8px 16px 4px}
-  .brand h1{font-size:15px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .brand{height:44px;padding:0 6px 0 16px}
+  .brand h1{font-size:var(--fs-md)}
   .brand .sub{display:none}
-  #sideHide{margin:-6px -10px -6px 0}
   #sideHide svg{transform:rotate(-90deg)}
-  nav#tabs.tabs button{height:48px}
+  nav#tabs.tabs{height:40px;margin:0 12px 8px}
+  nav#tabs.tabs button{height:36px}
+  /* the search opens from #plSearchBtn on phones */
+  .side-search:has(#plSearchRow[hidden]){display:none}
+  .side-search .search[hidden]{display:none!important}
+  .side-show,body.side-off .side-show{display:none}
+  /* page mode: the page bar and the page header come first (the peek shows the title) */
+  #side[data-tab="info"]:has(.info-bar :is(#infoBack,#infoClose):not([hidden])) :is(.brand,.side-search,#tabs){display:none}
+  #side[data-tab="info"]:has(.info-bar :is(#infoBack,#infoClose):not([hidden])) > .pane{border-top:0}
+  /* the peek of a page shows the handle, the page bar and the page's kicker and title (20 + 44 + about 96) */
+  /* the peek always shows the nav: an open Places search waits until the sheet is lifted */
+  #side[data-sheet="peek"] .side-search{display:none!important}
+  #side[data-sheet="peek"][data-tab="info"]:has(.info-bar :is(#infoBack,#infoClose):not([hidden])){height:calc(160px + env(safe-area-inset-bottom))}
   .info-bar{height:44px}
+  /* the timeline dock: a strip riding above the sheet (shell.js keeps --sheet-h live, also during a drag); gone at full */
+  :where(#timeline){position:fixed;left:8px;right:8px;bottom:calc(var(--sheet-h) + 8px);transition:none}
+  body[data-sheet="full"] #timeline{display:none!important}
+  /* the sheet at full covers the map: the top chrome would stick out half-hidden above its edge */
+  body[data-sheet="full"] :is(.ctrl,#zoomctl,#legend,#stagechip){visibility:hidden}
+  /* while the Events drawer is open the top chrome would poke out above its edge: it steps aside, a strip of map stays */
+  body:has(#timeline > #pane-events:not([hidden])) :is(.ctrl,#zoomctl,#legend){visibility:hidden}
   #infoBody{padding:0 16px 32px}
   .ih{padding-top:16px}
   .it{font-size:22px}
@@ -547,9 +600,7 @@ main.dig #hud{background:var(--tip-bg)}
   .pl-h{height:40px}
   .pl-more{padding:8px 6px}
   .backl button.bl{padding:10px 8px}
-  #sideShow{display:grid!important}
   .ctrl{top:62px;right:10px}
-  .stagechip{top:58px;left:10px;max-width:calc(100% - 70px)}
   .legend{bottom:auto;top:110px;left:10px;width:210px;max-height:40vh}
   .legend:not(.min){max-height:38vh}
   #hud{display:none}
@@ -570,23 +621,7 @@ main.dig #hud{background:var(--tip-bg)}
 #ov.dig .t-frame .poly{filter:drop-shadow(0 0 calc(5px * var(--k)) rgba(40,28,16,.35))}
 #ov.dig .t-minor_rivers .line{stroke:#4a82ad;stroke-width:max(2.4px,calc(.85px * var(--k)));stroke-opacity:.85;stroke-linecap:round;stroke-linejoin:round}
 #ov.paper .t-minor_rivers .line{stroke:#2b6cb0}
-.mapbar{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:30;display:flex;align-items:center;background:var(--overlay);border-radius:999px;box-shadow:var(--shadow);padding:3px}
-.mapbar button{border:0;background:none;padding:6px 13px;border-radius:999px;font-size:12.5px;font-weight:600;cursor:pointer;color:var(--text-2);white-space:nowrap}
-.mapbar button:hover{background:rgba(0,0,0,.05)}
-.mapbar button.on{background:var(--text-2);color:#fff}
-@media (max-width:860px){ .mapbar{bottom:auto;top:58px} .mapbar button{padding:5px 9px;font-size:12px} }
 
-/* war switch: both wars / First / Second Balkan War (under the base-map switch) */
-.warbar{position:absolute;left:50%;top:60px;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:2px;background:var(--overlay);border-radius:999px;box-shadow:var(--shadow);padding:3px}
-.warbar button{border:0;background:none;padding:6px 13px;border-radius:999px;font-size:12.5px;font-weight:600;cursor:pointer;color:var(--text-2);white-space:nowrap;display:flex;align-items:baseline;gap:5px}
-.warbar button b{font-family:var(--font);font-size:14px;font-weight:700}
-.warbar button span{font-weight:500;opacity:.7;font-size:11.5px}
-.warbar button:hover{background:rgba(0,0,0,.05)}
-.warbar button.on{background:var(--text-2);color:#fff}
-.warbar button[data-war="1"].on{background:#7a2e22}
-.warbar button[data-war="2"].on{background:#2f4a66}
-@media (max-width:860px){ .warbar{top:50px} .warbar button{padding:5px 9px;font-size:12px} .warbar button span{display:none} .mapbar{top:92px} }
-@media (max-width:520px){ .warbar button{padding:5px 7px;font-size:11.5px} }
 
 /* army routes added from history (not drawn on the print): a touch lighter */
 .adv.added{stroke-opacity:.78}
@@ -598,9 +633,9 @@ ol.via li:last-child:before{background:var(--accent);border-color:var(--accent)}
 ol.via li b{font-weight:500;color:var(--text)}
 ol.via li span{font-size:var(--fs-xs);color:var(--text-3)}
 
-/* ---------- 2026-12-07 layout: Map tools drawer on the right, collapsible war pill ---------- */
+/* ---------- 2026-12-07 layout: Map tools drawer on the right ---------- */
 /* dragging the map never selects (blue-highlights) the lettering */
-#view, #world, #ov, #ov text, .legend, .warbar, .tools-tab{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#view, #world, #ov, #ov text, .legend, #timeline, .tools-tab{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 #ov text::selection, #ov tspan::selection, #ov textPath::selection{background:transparent}
 
 .ctrl{align-items:flex-end}
@@ -608,7 +643,7 @@ ol.via li span{font-size:var(--fs-xs);color:var(--text-3)}
 .tools-tab svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6}
 .tools-tab:hover{background:#fff}
 body.tools-on .tools-tab{background:var(--text-2);color:#fff;border-color:var(--text-2)}
-.tools{position:absolute;right:60px;top:58px;bottom:14px;width:300px;z-index:32;display:flex;flex-direction:column;background:var(--overlay);border-radius:12px;box-shadow:var(--sh-3);overflow:hidden}
+.tools{position:absolute;right:60px;top:58px;bottom:14px;width:300px;z-index:var(--z-pop);display:flex;flex-direction:column;background:var(--overlay);border-radius:12px;box-shadow:var(--sh-3);overflow:hidden}
 .tools[hidden]{display:none}
 .tools-h{display:flex;align-items:center;justify-content:space-between;padding:10px 10px 8px 14px;border-bottom:1px solid var(--rule2)}
 .tools-h b{font-family:var(--font);font-size:15px;color:var(--text)}
@@ -626,18 +661,7 @@ body.tools-on .tools-tab{background:var(--text-2);color:#fff;border-color:var(--
 .mapbar-v button:hover{background:rgba(0,0,0,.05)}
 .mapbar-v button.on{background:var(--text-2);color:#fff}
 
-/* the war switch: a pill at the top that opens to the three choices */
-.warbar{top:14px;padding:3px;gap:0;z-index:34}
-.warbar .wb-cur{display:flex;align-items:center;gap:6px;padding:6px 10px 6px 14px}
-.warbar .wb-cur svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;transition:transform .15s}
-.warbar.open .wb-cur svg{transform:rotate(180deg)}
-.warbar .wb-opts{display:none}
-.warbar.open .wb-opts{display:flex;flex-direction:column;align-items:stretch;gap:2px;position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);background:var(--overlay);border-radius:12px;box-shadow:var(--shadow);padding:4px;min-width:200px}
-.warbar.open .wb-opts button{justify-content:flex-start}
-body[data-war="1"] .warbar .wb-cur{background:#7a2e22;color:#fff}
-body[data-war="2"] .warbar .wb-cur{background:#2f4a66;color:#fff}
 @media (max-width:860px){
-  .warbar{top:10px} .warbar button span{display:inline}
   .ctrl button.tools-tab span{display:none}
   .tools{left:10px;right:56px;top:62px;bottom:auto;max-height:60vh;width:auto}
 }

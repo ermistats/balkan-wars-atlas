@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="ui/css/timeline.css">
 <link rel="stylesheet" href="ui/css/tours.css">
 <link rel="stylesheet" href="ui/css/battles.css">
+<link rel="stylesheet" href="ui/css/pages.css">
+<link rel="stylesheet" href="ui/css/lists.css">
 <link rel="stylesheet" href="ui/css/controls.css">
 </head>
 <body data-mode="digital">
@@ -25,12 +27,19 @@
         <svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6"/></svg>
       </button>
     </header>
+    <!-- SEARCH: always visible on desktop (the Places search, places.js); on phones it opens from #plSearchBtn -->
+    <div class="side-search" id="sideSearch">
+      <div class="search" id="plSearchRow" hidden><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+        <input id="search" type="search" placeholder="Αναζήτηση τόπων, ποταμών, ημερομηνιών…" autocomplete="off"></div>
+    </div>
     <nav class="tabs" id="tabs" role="tablist">
-      <button data-tab="info" role="tab" title="The story of whatever you click on the map"><svg viewBox="0 0 20 20"><path d="M4 3.5h9.5L16 6v10.5H4z"/><path d="M7 8h6M7 11h6M7 14h4"/></svg><span>History</span></button>
       <button data-tab="places" role="tab"><svg viewBox="0 0 20 20"><path d="M10 17.5s-5.5-5.2-5.5-9.2a5.5 5.5 0 0 1 11 0c0 4-5.5 9.2-5.5 9.2z"/><circle cx="10" cy="8.3" r="2"/></svg><span>Places</span></button>
-      <button data-tab="events" role="tab"><svg viewBox="0 0 20 20"><path d="M4 4.5h12M4 8.5h12M4 12.5h8M4 16.5h6"/></svg><span>Events</span></button>
       <button data-tab="tours" role="tab" title="Guided story tours of the wars"><svg viewBox="0 0 20 20"><path d="M4 3.5h5.5a2 2 0 0 1 2 2V17a2 2 0 0 0-2-2H4zM16 3.5h-4.5"/><path d="M11.5 5.5a2 2 0 0 1 2-2H16V15h-2.5a2 2 0 0 0-2 2"/></svg><span>Stories</span></button>
+      <button data-tab="info" role="tab" title="The story of whatever you click on the map"><svg viewBox="0 0 20 20"><path d="M4 3.5h9.5L16 6v10.5H4z"/><path d="M7 8h6M7 11h6M7 14h4"/></svg><span>History</span></button>
     </nav>
+
+    <!-- STORY CARD SLOT: on desktop the running story's card lives here, at the top of the panel (tours.js) -->
+    <div id="tourSlot" class="tour-slot" hidden></div>
 
     <!-- PLACES -->
     <section class="pane" id="pane-places" role="tabpanel">
@@ -42,15 +51,8 @@
           </div>
           <button class="tlx-sbtn" id="plSearchBtn" title="Αναζήτηση ( / )" aria-label="Αναζήτηση"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg></button>
         </div>
-        <div class="search" id="plSearchRow" hidden><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
-          <input id="search" type="search" placeholder="Αναζήτηση τόπων, ποταμών, ημερομηνιών…" autocomplete="off"></div>
       </div>
       <div class="list" id="placeList"></div>
-    </section>
-
-    <!-- EVENTS: every dated fact, one war at a time, phase by phase (stages.js renderTimeline) -->
-    <section class="pane" id="pane-events" role="tabpanel">
-      <div id="tlBody"></div>
     </section>
 
     <!-- STORIES (guided tours) -->
@@ -63,14 +65,17 @@
       <div class="info-bar">
         <button class="link-btn" id="infoBack" hidden>← Back</button>
         <span class="grow"></span>
+        <button class="icon-btn" id="infoClose" title="Κλείσιμο" aria-label="Κλείσιμο" hidden><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
       </div>
       <div id="infoBody"></div>
     </section>
   </aside>
 
+  <!-- the collapsed panel as a pill at the top left (desktop only); a click opens the panel again (shell.js) -->
+  <button id="sideShow" class="side-show" title="Show the sidebar" aria-label="Show the sidebar"><svg viewBox="0 0 20 20"><rect x="2.5" y="3.5" width="15" height="13" rx="2.5"/><path d="M7.5 3.5v13"/><path d="m11.5 8.5 1.8 1.5-1.8 1.5"/></svg><span>Βαλκανικοί Πόλεμοι 1912–1913</span></button>
+
   <main id="view">
     <div id="world"><svg id="ov" xmlns="http://www.w3.org/2000/svg"></svg></div>
-    <div class="warbar" id="warbar" aria-label="Choose a war"></div>
     <aside class="tools" id="tools" aria-label="Map tools" hidden>
       <header class="tools-h"><b>Map tools</b><button class="icon-btn" id="toolsClose" title="Close" aria-label="Close"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button></header>
       <div class="tools-b" id="pane-map">
@@ -119,19 +124,29 @@
     </aside>
     <div class="ctrl">
       <button class="tools-tab" id="toolsTab" title="Map tools: which map, its style, what is drawn" aria-label="Map tools"><svg viewBox="0 0 20 20"><path d="M2.5 5 7.5 3l5 2 5-2v12l-5 2-5-2-5 2zM7.5 3v12M12.5 5v12"/></svg><span>Map tools</span></button>
-      <button id="sideShow" title="Show the sidebar" aria-label="Show the sidebar"><svg viewBox="0 0 20 20"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
     </div>
     <div class="zoomctl" id="zoomctl">
       <button id="zin" title="Zoom in (+)" aria-label="Zoom in"><svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg></button>
       <button id="zout" title="Zoom out (−)" aria-label="Zoom out"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button>
+      <button id="zhome" title="Όλος ο χάρτης (0)" aria-label="Όλος ο χάρτης"><svg viewBox="0 0 20 20"><path d="M3 7V4.5A1.5 1.5 0 0 1 4.5 3H7M13 3h2.5A1.5 1.5 0 0 1 17 4.5V7M17 13v2.5a1.5 1.5 0 0 1-1.5 1.5H13M7 17H4.5A1.5 1.5 0 0 1 3 15.5V13"/><circle cx="10" cy="10" r="2.2"/></svg></button>
       <button id="zfit" title="Full screen (F)" aria-label="Full screen"><svg viewBox="0 0 20 20"><path d="M3 7.5V3h4.5M17 7.5V3h-4.5M3 12.5V17h4.5M17 12.5V17h-4.5"/></svg></button>
     </div>
-    <div id="playbar" class="playbar" hidden></div>
     <div id="legend" class="legend"></div>
     <div id="stagechip" class="stagechip" hidden></div>
     <div id="callout" class="callout" hidden></div>
     <div id="hud"></div>
   </main>
+
+  <!-- TIMELINE DOCK: along the bottom of the map, right of the panel; a compact strip above the sheet on phones.
+       #warbar (war.js) and #playbar (play.js: play controls + the track) are always shown; #tlPop (cluster / phase / filter popovers)
+       and #pane-events > #tlBody (the Events list drawer, stages.js renderTimeline) open upward over the map.
+       Not inside #view: the map's drag/wheel handlers never see it. -->
+  <section id="timeline" class="tl" data-ui aria-label="Χρονολόγιο">
+    <div id="pane-events" class="tl-list" hidden><div id="tlBody"></div></div>
+    <div id="tlPop" class="tl-pop" hidden></div>
+    <div class="warbar" id="warbar" aria-label="Choose a war"></div>
+    <div id="playbar" class="playbar" hidden></div>
+  </section>
 </div>
 <div id="tip"></div>
 
@@ -142,6 +157,9 @@
 <script src="ui/js/war.js"></script>
 <script src="ui/js/stages.js"></script>
 <script src="ui/js/panel.js"></script>
+<script src="ui/js/shell.js"></script>
+<script src="ui/js/places.js"></script>
+<script src="ui/js/tools.js"></script>
 <script src="ui/js/links.js"></script>
 <script src="ui/js/play.js"></script>
 <script src="ui/js/battles.js"></script>

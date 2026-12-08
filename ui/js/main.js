@@ -51,10 +51,15 @@
   Object.keys(AREAS).forEach(k => onArea[k] = true);
 
   initOverlay(); initSheets(); buildBoxes();
-  initPanel(); initMapPane(); initPlaces(); initEvents(); setLang(LANG);
+  initShell(); initPanel(); initMapPane(); initPlaces(); initEvents(); setLang(LANG);
   initTools();
-  setTab(isNarrow() ? 'info' : (localStorage.getItem('bw.tab') || 'info').replace('map', 'info'));
-  if (isNarrow()) $('#side').dataset.sheet = 'peek';
+  // the panel opens on a list: Places on phones (peek), the last list on desktop (Events live in the dock now; History is empty at boot)
+  let tab0 = isNarrow() ? 'places' : localStorage.getItem('bw.tab') || 'places';
+  if (!TAB_NAME[tab0] || tab0 === 'events' || tab0 === 'info') tab0 = 'places';
+  setTab(tab0);
+  if (isNarrow()){ $('#side').dataset.sheet = 'peek'; document.body.dataset.sheet = 'peek'; }
+  SHELL.ready = true;                                            // from now on setTab opens a collapsed panel (shell.js)
+  shellInsets({rebase: true});
   fit(); setMode(MODE); render();
   $$('#tabs [data-tab]').forEach(b => b.addEventListener('click', () => localStorage.setItem('bw.tab', b.dataset.tab)));
   paintInfo();
@@ -65,6 +70,8 @@
   await initLinks();
   await loadStages();
   if (typeof initPlay === 'function') await initPlay();          // play.js: day-by-day war playback
+  shellInsets({rebase: true});                                   // the timeline dock exists now: frame the map above it
+  if (!location.hash){ fit(); render(); settleSoon(); }
   if (typeof initBattleCards === 'function') await initBattleCards();   // battles.js: rich battle cards
   if (typeof initTours === 'function') await initTours();        // tours.js: guided story tours
   renderDataStatus();
@@ -81,6 +88,6 @@ function route(h){
   if (q.get('place') && DOSS[q.get('place')]) return openPlace(q.get('place'));
   if (q.get('person') && typeof KB !== 'undefined' && KB.people[q.get('person')]) return openPerson(q.get('person'));
   if (q.get('stage') && STG.byId[q.get('stage')]){
-    const s = STG.byId[q.get('stage')]; setTab('events'); return showStage(s.area, STG.list[s.area].indexOf(s));
+    const s = STG.byId[q.get('stage')]; return showStage(s.area, STG.list[s.area].indexOf(s));
   }
 }

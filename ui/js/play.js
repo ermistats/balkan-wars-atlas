@@ -1,5 +1,8 @@
-/* play.js: day-by-day playback of the wars.
-   A bar at the bottom of the map (#playbar) with a date slider and Play. As the date moves:
+/* play.js: the timeline dock (#timeline > #playbar) and the day-by-day playback of the wars.
+   The dock is always there along the bottom of the map (a strip above the sheet on phones). Idle it shows the span of
+   the chosen war: the phases as bands, the events as clustered marks, the map snapshots as diamonds, a rail to scrub,
+   the war switch (#warbar, war.js) and the Events list button (the drawer, stages.js renderTimeline). Pressing play or
+   touching the rail starts the playback (PLAYBACK.on: the map shows one day). As the date moves:
    - each army route grows from its start to its head along the line, timed by its via points' dates (via_dates_os)
      or evenly between its start and end dates, with a pulsing marker at the head while the army is on the move;
    - battle, naval and landing symbols appear when they happen and pulse while they are being fought;
@@ -33,21 +36,44 @@ const osOf = n => new Date(Math.floor(n + 1e-6) * DAY).toISOString().slice(0, 10
 const pbT = x => (LANG === 'el' ? x[1] : x[0]);
 
 async function initPlay(){
-  // the launcher sits in the war pill at the top of the map
-  const bar = $('#warbar');
-  if (bar && !$('#pbLaunch')){
-    const b = document.createElement('button');
-    b.id = 'pbLaunch'; b.className = 'pb-launch'; b.title = 'Play the wars day by day'; b.setAttribute('aria-label', 'Play the wars day by day');
-    b.innerHTML = '<svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg><span>Play</span>';
-    b.onclick = e => { e.stopPropagation(); bar.classList.remove('open'); PLAYBACK.on ? playClose() : playOpen({play: true}); };
-    bar.appendChild(b);
-  }
-  document.addEventListener('keydown', e => {
-    if (!PLAYBACK.on || e.target.closest('input, textarea, select, [contenteditable]') || document.body.classList.contains('touring')) return;
-    if (e.code === 'Space'){ e.preventDefault(); playToggle(); }
-    else if (e.key === 'Escape') playClose();
-  });
   PLAYBACK.t = dayN('1912-10-05');
+  const bar = $('#playbar'); if (!bar) return;
+  pbBuild();                       // the dock needs the dated events; the drawing groups stay hidden until a playback starts
+  pbBar();
+  bar.hidden = false;
+  pbWire(bar);
+  // Esc closes the dock's own layers first (popover, war menu, drawer): window capture, registered before tours.js
+  addEventListener('keydown', tlEscCapture, true);
+  document.addEventListener('keydown', e => {
+    if (!PLAYBACK.on || (e.target.closest && e.target.closest('input, textarea, select, [contenteditable]') && !(e.key === 'Escape' && e.target.type === 'range')) || document.body.classList.contains('touring')) return;
+    if (e.code === 'Space'){ e.preventDefault(); playToggle(); }
+    else if (e.key === 'Escape' && !TL.escTools && !TL.escTour){ playClose(); e.preventDefault(); }   // Map tools or a story took this Esc; the panel's Esc waits for the next one
+  });
+  // the track's marks are laid out in pixels: a new width lays them out again (never per frame)
+  if (typeof ResizeObserver === 'function'){
+    let w0 = 0, raf = 0;
+    // the bar and the marks lane: on phones the lane changes width between the idle and playing strip
+    const ro = new ResizeObserver(() => { const m = $('#tlMarks'), w = bar.clientWidth + ':' + (m ? m.clientWidth : 0); if (w === w0) return; w0 = w;
+      cancelAnimationFrame(raf); raf = requestAnimationFrame(() => tlBuildTrack()); });
+    ro.observe(bar); TL.ro = ro; if ($('#tlMarks')) ro.observe($('#tlMarks'));
+  }
+}
+// Esc, capture phase: the topmost layer of the dock closes, and only then is the key used up
+function tlEscCapture(e){
+  if (e.key !== 'Escape') return;
+  TL.escTools = document.body.classList.contains('tools-on'); TL.escTour = document.body.classList.contains('touring');
+  const t = e.target;
+  if (t && t.id === 'evSearch' && t.value) return;            // the search box clears itself first (stages.js)
+  const dd = $('#tlFronts'), wb = $('#warbar');
+  let done = true;
+  if (TL.listOpen && dd && !dd.hidden){ dd.hidden = true; $('#tlFrontBtn').setAttribute('aria-expanded', 'false'); }
+  else if (!$('#tlPop').hidden) tlPopClose();
+  else if (wb && wb.classList.contains('open')) wb.classList.remove('open');
+  else if (TL.listOpen) tlOpenList(false);
+  else done = false;
+  if (!done) return;
+  e.preventDefault(); e.stopImmediatePropagation();
+  const a = document.activeElement; if (a && a.closest && a.closest('#timeline')) a.blur();
 }
 
 /* ---------------- preparing the data ---------------- */
@@ -110,6 +136,7 @@ function pbBuild(){
   PLAYBACK.dateLabels = LABELS.filter(o => (o.c === 'D' || o.c === 'E') && printedDate(o.t)).map(o => dayN(printedDate(o.t))).sort((a, b) => a - b);
   // the drawing group, above the stage overlay and the normal routes, below the symbols
   PLAYBACK.g = svgEl('g', {id: 'g-play'}); ov.insertBefore(PLAYBACK.g, G.sym);
+  PLAYBACK.g.style.display = PLAYBACK.on ? '' : 'none';         // built at boot for the dock: shown only while playing
   PLAYBACK.routes.forEach(r => {
     const st = String(r.p.line_style || ''), cls = st === 'naval' ? ' nav' : st.startsWith('dotted') ? ' dot' : r.fb.l.war === 2 ? ' w2' : '';
     const g = svgEl('g', {class: 'pr' + (st === 'naval' ? ' naval' : '')}, PLAYBACK.g);
@@ -187,7 +214,7 @@ function playOpen(opts = {}){
   pbBuild();
   const sp = pbWantSpan(), respan = sp.key !== PLAYBACK.spanKey;
   if (respan){ PLAYBACK.A = sp.a; PLAYBACK.B = sp.b; PLAYBACK.spanKey = sp.key; if (PLAYBACK.t < sp.a || PLAYBACK.t > sp.b + .999) PLAYBACK.t = sp.a; }
-  if (PLAYBACK.on && respan){ pbBar(); PLAYBACK.nowKey = ''; }
+  const was = PLAYBACK.on;
   if (!PLAYBACK.on){
     if (!opts.date) PLAYBACK.t = pbA();          // a fresh Play starts at the beginning of the war it covers
     PLAYBACK.on = true;
@@ -196,10 +223,12 @@ function playOpen(opts = {}){
     G.army.style.display = 'none';
     PLAYBACK.g.style.display = '';
     PLAYBACK.stageIdx = -1; PLAYBACK.shownDates = -1;
-    pbBar(); PLAYBACK.nowKey = '';
-    // the Events tab lists and highlights the day's facts while playing
-    if (!document.body.classList.contains('touring') && typeof setTab === 'function' && TAB !== 'events') setTab('events');
+    PLAYBACK.nowKey = '';
   }
+  // the dock is the same DOM idle and playing (CSS shows the playing controls): it is rebuilt only for a new span,
+  // so a drag on the rail that starts the playback keeps going
+  if (respan || !$('#pbPlay')){ pbBar(); PLAYBACK.nowKey = ''; }
+  else if (!was) tlDockState();
   if (opts.date) PLAYBACK.t = clamp(dayN(opts.date), pbA(), pbB());
   pbApply(true);
   if (opts.play) playStart(); else pbPaint();
@@ -209,15 +238,14 @@ function playClose(){
   playPause();
   PLAYBACK.on = false;
   document.body.classList.remove('playing');
-  $('#playbar').hidden = true;
   if (PLAYBACK.g) PLAYBACK.g.style.display = 'none';
   G.army.style.display = '';
   PLAYBACK.syms.forEach(x => { x.fb.el.classList.remove('pl-live', 'pl-past'); x.state = ''; });
   if (typeof applyWar === 'function') applyWar();
   if (!PLAYBACK.stageWasOn && typeof stageOff === 'function') stageOff();
   if (typeof layoutLettering === 'function') layoutLettering();
-  const l = $('#pbLaunch'); if (l) l.classList.remove('on');
-  if (TAB === 'events') renderTimeline();
+  pbBar();                                       // the dock stays: idle again, over the span of the war chosen
+  if (TL.listOpen) renderTimeline();
 }
 function playSetDate(os, opts = {}){
   if (!os) return;
@@ -321,60 +349,280 @@ function pbWarOf(os){
   return pbT(['After the wars · the last treaties', 'Μετά τους πολέμους · οι τελευταίες συνθήκες']);
 }
 const pbPos = n => ((clamp(n, pbA(), pbB()) - pbA()) / (pbB() - pbA()) * 100).toFixed(2) + '%';
+const PB_IC = {
+  play: '<svg class="i-play" viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>',
+  pause: '<svg class="i-pause" viewBox="0 0 20 20"><path d="M6 4h3v12H6zM11 4h3v12h-3z"/></svg>',
+  list: '<svg viewBox="0 0 20 20"><path d="M7.5 5.5h9M7.5 10h9M7.5 14.5h9M3.6 5.5h.1M3.6 10h.1M3.6 14.5h.1"/></svg>',
+  find: '<svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>'
+};
+// a span in months: "Σεπ 1912 – Μαΐ 1913"
+function pbMonSpan(a, b){
+  const M = LANG === 'el' ? MON_EL : MON_EN, [y1, m1] = a.split('-'), [y2, m2] = b.split('-');
+  if (y1 !== y2) return `${M[+m1 - 1]} ${y1} – ${M[+m2 - 1]} ${y2}`;
+  return m1 === m2 ? `${M[+m1 - 1]} ${y1}` : `${M[+m1 - 1]} – ${M[+m2 - 1]} ${y2}`;
+}
+// the phases (history/phases.json): which one holds a day, its war, its short and long names
+const tlPhOf = os => PHASES.find(p => (!p.date_os_start || os >= p.date_os_start) && (!p.date_os_end || os <= p.date_os_end)) || null;
+const tlPhWar = p => +p.war === 1 || +p.war === 2 ? +p.war : 0;
+// war 0 (before, between and after the wars): Φ(άση)·7, so no band reads as a bare number
+const tlPhShort = p => (tlPhWar(p) === 1 ? 'Α΄·' : tlPhWar(p) === 2 ? 'Β΄·' : T2('Ph·', 'Φ·')) + (p.order ?? '');
+const tlPhKick = p => (tlPhWar(p) === 1 ? 'Α΄ · ' : tlPhWar(p) === 2 ? 'Β΄ · ' : '') + T2('Phase', 'Φάση') + ' ' + (p.order ?? '');
+
+// The dock's body: built for a span (the war chosen, or a story's span) and the language; idle and playing share it
+// (body.playing shows the playing controls, the knob and the playhead), so starting a playback never rebuilds it.
 function pbBar(){
-  const bar = $('#playbar'); bar.hidden = false;
+  const bar = $('#playbar'); if (!bar) return;
+  bar.hidden = false;
+  if (!PLAYBACK.on){ const sp = pbWantSpan(); PLAYBACK.A = sp.a; PLAYBACK.B = sp.b; PLAYBACK.spanKey = sp.key; }
   const a = pbA(), b = pbB();
   // month ticks; the names of every other month only, outside the wars, where the months are thin on events
   const months = []; for (let y = 1912, m = 2; y < 1914 || m <= 2; m++){ if (m > 12){ m = 1; y++; } const os = `${y}-${String(m).padStart(2, '0')}-01`, n = dayN(os);
     if (n <= a || n >= b) continue; const war = os >= '1912-09-01' && os <= '1913-08-01' || b - a < 400;
     months.push([n, war || m % 2 || m === 1 ? (LANG === 'el' ? MON_EL : MON_EN)[m - 1] + (m === 1 ? ' ' + y : '') : '']); }
-  const band = (x, y, cls, t) => dayN(y) <= a || dayN(x) >= b ? '' : `<span class="pb-band ${cls}" style="left:${pbPos(dayN(x))};width:calc(${pbPos(dayN(y))} - ${pbPos(dayN(x))})" title="${esc(t)}"></span>`;
+  const wb = $('#warbar'); if (wb) wb.remove();                 // kept across the rebuild (war.js wired it)
+  const find = T2('Search events', 'Αναζήτηση γεγονότων');
   bar.innerHTML = `
-    <div class="pb-row">
-      <button class="pb-b pb-play" id="pbPlay" title="Play / pause (Space)" aria-label="Play or pause"></button>
-      <div class="pb-date"><b id="pbDate"></b><span id="pbSub"></span></div>
+    <div class="tl-row">
+      <button class="pb-b pb-play" id="pbPlay" type="button" title="Play / pause (Space)" aria-label="Play or pause">${PB_IC.play}${PB_IC.pause}</button>
+      <div class="pb-date"><b id="pbDate"><span id="pbDay"></span> <i>O.S.</i></b><span id="pbSub"></span></div>
+      <div class="tl-phase" id="tlPhase" hidden><span></span><b></b></div>
+      <div class="pb-now" id="pbNow"></div>
+      <span class="tl-sp"></span>
       <div class="pb-ctl">
-        <button class="pb-b" data-pbj="-1" title="${pbT(['Previous event', 'Προηγούμενο γεγονός'])}" aria-label="Previous event"><svg viewBox="0 0 20 20"><path d="M5 4v12M16 4 8 10l8 6z"/></svg></button>
-        <button class="pb-b" data-pbd="-1" title="${pbT(['One day back', 'Μία μέρα πίσω'])}" aria-label="One day back"><svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
-        <button class="pb-b" data-pbd="1" title="${pbT(['One day forward', 'Μία μέρα μπροστά'])}" aria-label="One day forward"><svg viewBox="0 0 20 20"><path d="m7.5 4 6 6-6 6"/></svg></button>
-        <button class="pb-b" data-pbj="1" title="${pbT(['Next event', 'Επόμενο γεγονός'])}" aria-label="Next event"><svg viewBox="0 0 20 20"><path d="M15 4v12M4 4l8 6-8 6z"/></svg></button>
-        <button class="pb-b pb-speed" id="pbSpeed" title="${pbT(['Speed', 'Ταχύτητα'])}"></button>
-        <button class="pb-b pb-x" id="pbClose" title="${pbT(['Close the playback', 'Κλείσιμο'])}" aria-label="Close the playback"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+        <button class="pb-b" type="button" data-pbj="-1" title="${pbT(['Previous event', 'Προηγούμενο γεγονός'])}" aria-label="Previous event"><svg viewBox="0 0 20 20"><path d="M5 4v12M16 4 8 10l8 6z"/></svg></button>
+        <button class="pb-b" type="button" data-pbd="-1" title="${pbT(['One day back', 'Μία μέρα πίσω'])}" aria-label="One day back"><svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
+        <button class="pb-b" type="button" data-pbd="1" title="${pbT(['One day forward', 'Μία μέρα μπροστά'])}" aria-label="One day forward"><svg viewBox="0 0 20 20"><path d="m7.5 4 6 6-6 6"/></svg></button>
+        <button class="pb-b" type="button" data-pbj="1" title="${pbT(['Next event', 'Επόμενο γεγονός'])}" aria-label="Next event"><svg viewBox="0 0 20 20"><path d="M15 4v12M4 4l8 6-8 6z"/></svg></button>
+        <button class="pb-b pb-speed" type="button" id="pbSpeed" title="${pbT(['Speed', 'Ταχύτητα'])}"></button>
+        <button class="pb-b pb-x" type="button" id="pbClose" title="${pbT(['Close the playback', 'Κλείσιμο'])}" aria-label="Close the playback"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
       </div>
+      <button class="tl-listb" id="tlListBtn" type="button" aria-controls="pane-events" aria-expanded="false">${PB_IC.list}<span>${esc(TAB_NAME.events)}</span><em id="tlListN"></em></button>
+      <button class="pb-b tl-find" id="tlFind" type="button" title="${esc(find)}" aria-label="${esc(find)}">${PB_IC.find}</button>
     </div>
-    <div class="pb-track" id="pbTrack">
-      ${band('1912-09-30', '1912-11-20', 'w1', 'First Balkan War')}${band('1912-11-20', '1913-01-21', 'arm', 'Armistice of Çatalca')}${band('1913-01-21', '1913-05-17', 'w1', 'First Balkan War resumes')}${band('1913-06-16', '1913-07-18', 'w2', 'Second Balkan War')}
-      <div class="pb-ticks">${PLAYBACK.evs.filter(x => x.a >= a && x.a <= b).map(x => `<i class="w${x.e.war}" style="left:${pbPos(x.a)}"></i>`).join('')}</div>
-      <div class="pb-fill" id="pbFill"></div><div class="pb-knob" id="pbKnob"></div>
-      <input type="range" id="pbRange" min="${a}" max="${b}" step="0.05" aria-label="Date">
-    </div>
-    <div class="pb-months">${months.map(([n, t]) => `<span style="left:${pbPos(n)}"${t ? '' : ' class="tk"'}>${t}</span>`).join('')}</div>
-    <div class="pb-now" id="pbNow"></div>`;
-  $('#pbPlay').onclick = playToggle;
-  $('#pbClose').onclick = playClose;
-  $('#pbSpeed').onclick = () => { const i = PB_SPEEDS.indexOf(PLAYBACK.speed); PLAYBACK.speed = PB_SPEEDS[(i + 1) % PB_SPEEDS.length]; pbPaint(); };
-  bar.querySelectorAll('[data-pbd]').forEach(x => x.onclick = () => { playPause(); PLAYBACK.t = Math.floor(PLAYBACK.t) + +x.dataset.pbd + .02; PLAYBACK.t = clamp(PLAYBACK.t, a, b); pbApply(true); });
-  bar.querySelectorAll('[data-pbj]').forEach(x => x.onclick = () => { playPause(); pbJump(+x.dataset.pbj); });
+    <div class="pb-track tl-track" id="pbTrack">
+      <button class="tl-edge" type="button" data-tledge="-1" title="${T2('Earlier', 'Νωρίτερα')}" hidden></button>
+      <button class="tl-edge" type="button" data-tledge="1" title="${T2('Later', 'Αργότερα')}" hidden></button>
+      <div class="tl-in">
+        <div class="tl-lane tl-bands" id="tlBands"></div>
+        <div class="tl-lane tl-marks" id="tlMarks"></div>
+        <div class="tl-scrub">
+          <div class="tl-rail"><div class="pb-fill" id="pbFill"></div></div>
+          <div class="pb-months">${months.map(([n, t]) => `<span style="left:${pbPos(n)}"${t ? '' : ' class="tk"'}>${t}</span>`).join('')}</div>
+          <div class="pb-knob" id="pbKnob"></div>
+          <input type="range" id="pbRange" min="${a}" max="${b}" step="0.05" aria-label="Date">
+        </div>
+        <div class="tl-head" id="tlHead"></div>
+      </div>
+    </div>`;
+  if (wb) $('#tlListBtn').before(wb);
   const rg = $('#pbRange');
-  rg.oninput = () => { if (PLAYBACK.playing) playPause(); PLAYBACK.t = +rg.value; pbApply(); };
-  const l = $('#pbLaunch'); if (l) l.classList.add('on');
+  rg.value = PLAYBACK.on ? PLAYBACK.t : a;
+  // idle, a touch on the rail starts the playback at that day, paused; the same drag then scrubs on
+  rg.oninput = () => {
+    const v = +rg.value;
+    if (!PLAYBACK.on){ playOpen({date: osOf(v)}); PLAYBACK.t = v; pbApply(); return; }
+    if (PLAYBACK.playing) playPause();
+    PLAYBACK.t = v; pbApply();
+  };
+  PLAYBACK.el = {rg, fill: $('#pbFill'), knob: $('#pbKnob'), head: $('#tlHead')};
+  PLAYBACK.nowKey = ''; PLAYBACK.phKey = null; TL.trackKey = '';
+  if (TL.ro) TL.ro.observe($('#tlMarks'));                    // the lane is new after a rebuild
+  tlBuildTrack(true);
+  tlDockState();
 }
+// idle ⇄ playing: only paint (the DOM is the same)
+function tlDockState(){
+  if (PLAYBACK.on) pbPaint(); else pbIdlePaint();
+  tlSyncListBtn();
+}
+// the delegated handlers of the dock (bound once: #playbar is rebuilt inside, never replaced)
+function pbWire(bar){
+  bar.addEventListener('click', e => {
+    // phone: a tap in the marks lane between two marks takes the nearest one (within a bin and a half)
+    const lane = isNarrow() && !e.target.closest('button') && e.target.closest('#tlMarks');
+    if (lane && TL.cl && TL.cl.length){
+      const x = e.clientX - lane.getBoundingClientRect().left, near = Math.max(24, (parseFloat(lane.style.getPropertyValue('--bw')) || 16) * 1.5);
+      let best = -1, bd = Infinity; TL.cl.forEach((c, i) => { const d = Math.abs(c.x - x); if (d < bd){ bd = d; best = i; } });
+      if (best >= 0 && bd <= near){ const c = TL.cl[best]; return c.evs.length === 1 ? tlOpenEvent(c.evs[0]) : tlPopToggle('c', best, c.el); }
+      return;
+    }
+    const t = e.target.closest('button'); if (!t || !bar.contains(t) || t.closest('#warbar')) return;
+    const d = t.dataset;
+    if (t.id === 'pbPlay') return PLAYBACK.on ? playToggle() : playOpen({play: true});
+    if (t.id === 'pbClose') return playClose();
+    if (t.id === 'pbSpeed'){ const i = PB_SPEEDS.indexOf(PLAYBACK.speed); PLAYBACK.speed = PB_SPEEDS[(i + 1) % PB_SPEEDS.length]; return pbPaint(); }
+    if (t.id === 'tlListBtn') return tlOpenList();
+    if (t.id === 'tlFind') return tlFind();
+    if (d.pbd){ playPause(); PLAYBACK.t = clamp(Math.floor(PLAYBACK.t) + +d.pbd + .02, pbA(), pbB()); return pbApply(true); }
+    if (d.pbj){ playPause(); return pbJump(+d.pbj); }
+    if (d.pbev) return tlOpenEvent(evById[d.pbev]);
+    if (d.tlc != null){ const c = (TL.cl || [])[+d.tlc]; if (!c) return; return c.evs.length === 1 ? tlOpenEvent(c.evs[0]) : tlPopToggle('c', +d.tlc, t); }
+    if (d.tledge) return tlPopToggle('e', +d.tledge, t);
+    if (d.tlph) return tlPopToggle('ph', d.tlph, t);
+    if (d.tlstage){ const s = STG.byId[d.tlstage]; if (!s) return; const i = STG.list[s.area].indexOf(s);
+      return STG.on && STG.area === s.area && STG.idx === i ? stageOff() : showStage(s.area, i); }
+  });
+  // mouse only: a cluster previews its events after 150 ms; a band names its phase in the readout (idle)
+  bar.addEventListener('pointerover', e => {
+    if (e.pointerType !== 'mouse') return;
+    const c = e.target.closest('.tl-c, .tl-band, .tl-edge'); if (!c) return;
+    if (c.classList.contains('tl-band')){ if (!PLAYBACK.on) tlPhaseShow(phById[c.dataset.tlph]); return; }
+    clearTimeout(TL.outT);
+    if (TL.pop && TL.pop.pinned) return;
+    clearTimeout(TL.hovT);
+    TL.hovT = setTimeout(() => {
+      if ((TL.pop && TL.pop.pinned) || !c.isConnected || !c.matches(':hover')) return;
+      if (c.dataset.tlc != null) tlPopOpen('c', +c.dataset.tlc, c, false); else tlPopOpen('e', +c.dataset.tledge, c, false);
+    }, 150);
+  });
+  bar.addEventListener('pointerout', e => {
+    if (e.pointerType !== 'mouse') return;
+    const c = e.target.closest('.tl-c, .tl-band, .tl-edge'); if (!c || (e.relatedTarget && c.contains(e.relatedTarget))) return;
+    if (c.classList.contains('tl-band')){ if (!PLAYBACK.on) tlPhaseShow(null); return; }
+    clearTimeout(TL.hovT); tlPopHoverOut();
+  });
+}
+
+/* ---------------- the track: phase bands, map snapshots, event clusters ---------------- */
+// rebuilt for a new span, width, language or filter only (never per frame, never per day)
+function tlBuildTrack(force){
+  const bands = $('#tlBands'), marks = $('#tlMarks'); if (!bands || !marks) return;
+  const W = marks.clientWidth;
+  if (!W){ TL.trackKey = ''; return; }                          // hidden (phone, full sheet): built when it shows again
+  const key = [PLAYBACK.spanKey, Math.round(W), TL.q, TL.army, TL.verd, TL.front, LANG].join('|');
+  if (!force && key === TL.trackKey) return;
+  TL.trackKey = key;
+  const a = pbA(), b = pbB(), span = (b - a) || 1, pct = x => (x * 100).toFixed(3) + '%';
+  // lane A: the phases, coloured by war; their short name when there is room, the title too when there is more
+  bands.innerHTML = PHASES.map(p => {
+    const s = p.date_os_start ? dayN(p.date_os_start) : a, e = p.date_os_end ? dayN(p.date_os_end) + 1 : b + 1;
+    if (e <= a || s >= b) return '';
+    const x0 = (Math.max(s, a) - a) / span, x1 = (Math.min(e, b) - a) / span, px = (x1 - x0) * W, t = stageTxt(p, 'title');
+    const lab = px >= 150 ? `<b>${esc(tlPhShort(p))}</b>${esc(t)}` : px >= 90 ? `<b>${esc(tlPhShort(p))}</b>` : '';
+    return `<button class="tl-band w${tlPhWar(p)}" type="button" data-tlph="${esc(p.id)}" style="left:${pct(x0)};width:${pct(x1 - x0)}" aria-label="${esc(tlPhKick(p) + ' · ' + t)}">${lab ? `<span>${lab}</span>` : ''}</button>`;
+  }).join('') + (STG.list.main || []).map(s => {
+    if (!s.date_os) return ''; const n = dayN(s.date_os); if (n < a || n > b) return '';
+    return `<button class="tl-stg" type="button" data-tlstage="${esc(s.id)}" style="left:${pbPos(n)}" title="${esc(T2('Map snapshot', 'Ο χάρτης') + ' · ' + fmtD(s.date_os, LANG) + ' · ' + stageTxt(s, 'title'))}"></button>`;
+  }).join('');
+  // lane B: the events that pass the drawer's filters, bucketed by pixel; those outside the span go to the end buckets
+  const pre = [], post = [], ins = [];
+  for (const e of EVENTS){
+    if (!e.date_os || !tlPass(e) || (TL.front !== 'all' && tlFront(e) !== TL.front)) continue;
+    const n = dayN(e.date_os);
+    if (n < a) pre.push(e); else if (n > b + .999) post.push(e); else ins.push({e, n, x: (n - a) / span * W});
+  }
+  const byDate = (p, q) => p.date_os.localeCompare(q.date_os) || String(p.date_os_end || '').localeCompare(String(q.date_os_end || ''));
+  ins.sort((p, q) => p.n - q.n || byDate(p.e, q.e)); pre.sort(byDate); post.sort(byDate);
+  // the end buckets ("‹ 11", "55 ›") sit in the track's side padding and reach into the lane: the marks keep clear of them
+  // (a mark at the very edge moves in by a few pixels; measured once per rebuild, never per frame)
+  const hot = tlFiltered();      // a search or a filter: results outside the span stand out at the ends
+  const edge = (d, L) => { const x = $(`#pbTrack [data-tledge="${d}"]`); if (!x) return 0; x.hidden = !L.length; x.textContent = d < 0 ? `‹ ${L.length}` : `${L.length} ›`; x.classList.toggle('hot', hot && !!L.length);
+    if (!L.length || !x.offsetWidth) return 0; const pad = parseFloat(getComputedStyle($('#pbTrack'))[d < 0 ? 'paddingLeft' : 'paddingRight']) || 0;
+    return Math.max(0, x.offsetWidth - pad + 15); };   // + half the widest mark (12) + 3 px of air
+  const lo = edge(-1, pre), hi = W - edge(1, post);
+  if (hi > lo) ins.forEach(it => { it.x = clamp(it.x, lo, hi); });
+  // desktop: pixel buckets (12 px), then neighbours whose marks would overlap are merged. Phone: fixed bins of about
+  // 16 px across the strip, one mark (with its count) per bin that holds events, so each is a fair touch target and a
+  // dense month never swallows its neighbours
+  const narrow = isNarrow(), bucket = 12, wOf = c => c.evs.length < 10 ? 18 : 24;
+  const nb = Math.max(1, Math.floor(W / 16)), bw = W / nb;
+  const CL = []; let c = null;
+  const add = (c, it) => { c.evs.push(it.e); c.xs += it.x; c.b = Math.max(c.b, dayN(it.e.date_os_end || it.e.date_os)); c.w[tlWarOf(it.e)]++; c.x = c.xs / c.evs.length; };
+  if (narrow){
+    const B = [];
+    for (const it of ins){ const i = clamp(Math.floor(it.x / bw), 0, nb - 1); if (!B[i]) B[i] = {x0: it.x, xs: 0, evs: [], a: it.n, b: it.n, w: [0, 0, 0]}; add(B[i], it); }
+    B.forEach((c, i) => { if (c){ c.x = (i + .5) * bw; CL.push(c); } });
+    marks.style.setProperty('--bw', bw.toFixed(2) + 'px');
+  } else for (const it of ins){
+    if (!c || it.x - c.x0 > bucket){ c = {x0: it.x, xs: 0, evs: [], a: it.n, b: it.n, w: [0, 0, 0]}; CL.push(c); }
+    add(c, it);
+  }
+  for (let i = 1; i < CL.length && !narrow; i++){
+    const p = CL[i - 1], q = CL[i];
+    if (q.x - p.x >= (wOf(p) + wOf(q)) / 2 + 2) continue;
+    p.evs.push(...q.evs); p.xs += q.xs; p.b = Math.max(p.b, q.b); p.w = p.w.map((v, j) => v + q.w[j]); p.x = p.xs / p.evs.length;
+    CL.splice(i, 1); i = Math.max(0, i - 2);
+  }
+  CL.forEach(c => { c.war = c.w[2] > c.w[1] ? 2 : 1; c.now = false; c.sel = false; });
+  const rng = ins.filter(it => it.e.date_os_end && it.e.date_os_end > it.e.date_os).map(it => {
+    const x1 = (Math.min(dayN(it.e.date_os_end) + 1, b) - a) / span * W;
+    return `<i class="tl-rng w${tlWarOf(it.e)}" style="left:${pct(it.x / W)};width:${pct(Math.max(2, x1 - it.x) / W)}"></i>`;
+  }).join('');
+  marks.innerHTML = rng + CL.map((c, i) => {
+    const one = c.evs.length === 1, e = c.evs[0], k = one ? tlKind(e) : '';
+    const lab = one ? `${fmtD(e.date_os, LANG)} · ${evTitle(e)}` : `${c.evs.length} ${T2('events', 'γεγονότα')} · ${dateRange(c.evs[0].date_os, c.evs[c.evs.length - 1].date_os, LANG)}`;
+    return `<button class="tl-c w${c.war}${one ? ' k-' + k : ' multi'}" type="button" data-tlc="${i}" style="left:${pct(c.x / W)}" aria-label="${esc(lab)}">${one ? TL_ICON[k] : `<b>${c.evs.length}</b>`}</button>`;
+  }).join('');
+  const els = marks.querySelectorAll('.tl-c'); CL.forEach((c, i) => c.el = els[i]);
+  TL.cl = CL; TL.pre = pre; TL.post = post; TL.dockN = ins.length;
+  if (TL.pop && TL.pop.kind !== 'ph') tlPopClose();            // its cluster is gone
+  tlStageMarks(); tlNowMarks(); tlMarkSel();
+  if (!PLAYBACK.on) pbIdlePaint();
+}
+// the shown day's cluster (class toggles only: pbPaint runs this once per day)
+function tlNowMarks(){
+  const on = PLAYBACK.on, t = Math.floor(PLAYBACK.t);
+  for (const c of TL.cl || []){ const now = on && t >= c.a && t <= c.b; if (now !== c.now){ c.now = now; c.el && c.el.classList.toggle('now', now); } }
+}
+function tlMarkSel(){
+  for (const c of TL.cl || []){ const s = !!TL.sel && c.evs.some(e => e.id === TL.sel); if (s !== c.sel){ c.sel = s; c.el && c.el.classList.toggle('sel', s); } }
+}
+function tlStageMarks(){
+  const cur = STG.on && STG.cur ? STG.cur.s.id : '';
+  $$('#tlBands .tl-stg').forEach(b => b.classList.toggle('on', b.dataset.tlstage === cur));
+}
+// the phase readout: the shown day's phase while playing, the hovered band's when idle
+function tlPhaseShow(p){
+  const el = $('#tlPhase'); if (!el) return;
+  const key = p ? p.id + LANG : '';
+  if (key === PLAYBACK.phKey) return;
+  PLAYBACK.phKey = key; el.hidden = !p;
+  if (!p) return;
+  el.className = 'tl-phase w' + tlPhWar(p);
+  el.children[0].textContent = tlPhKick(p); el.children[1].textContent = stageTxt(p, 'title');
+}
+
 function pbSlider(){
-  const rg = $('#pbRange'); if (!rg) return;
-  if (document.activeElement !== rg) rg.value = PLAYBACK.t;
+  const E = PLAYBACK.el; if (!E || !E.rg.isConnected) return;
+  if (document.activeElement !== E.rg) E.rg.value = PLAYBACK.t;
   const p = pbPos(PLAYBACK.t);
-  $('#pbFill').style.width = p; $('#pbKnob').style.left = p;
+  E.fill.style.width = p; E.knob.style.left = p; E.head.style.left = p;
 }
+// idle: the span of the war and what it holds
+function pbIdlePaint(){
+  if (PLAYBACK.on || !$('#pbPlay')) return;
+  const a = osOf(pbA()), b = osOf(pbB());
+  $('#pbPlay').classList.remove('on');
+  $('#pbDay').textContent = pbMonSpan(a, b);
+  $('#pbDate').removeAttribute('title');
+  pbIdleSub();
+  tlPhaseShow(null); tlNowMarks();
+}
+// idle subline: "123 γεγονότα · 9 φάσεις", the same count as the Events button (the drawer's list); stages.js
+// tlSyncListBtn calls it again whenever the button's count changes (war switch, filters)
+function pbIdleSub(){
+  const el = $('#pbSub'); if (PLAYBACK.on || !el) return;
+  const a = osOf(pbA()), b = osOf(pbB());
+  const m = PHASES.filter(p => (!p.date_os_start || p.date_os_start <= b) && (!p.date_os_end || p.date_os_end >= a)).length;
+  const n = typeof tlListEvents === 'function' && EVENTS.length ? tlListEvents().length : (TL.dockN || 0);
+  // a search looks through both wars (the drawer's head and count line say so too)
+  el.textContent = `${n} ${T2('events', 'γεγονότα')} · ${TL.q ? T2('both wars', 'και οι δύο πόλεμοι') : `${m} ${T2('phases', 'φάσεις')}`}`;
+}
+// once per day while playing: text and class toggles (the day's event chips change only when the events change)
 function pbPaint(){
   if (!PLAYBACK.on || !$('#pbPlay')) return;
   const os = PLAYBACK.date || osOf(PLAYBACK.t);
-  $('#pbPlay').innerHTML = PLAYBACK.playing ? '<svg viewBox="0 0 20 20"><path d="M6 4h3v12H6zM11 4h3v12h-3z"/></svg>' : '<svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>';
   $('#pbPlay').classList.toggle('on', PLAYBACK.playing);
-  $('#pbDate').innerHTML = `${esc(fmtD(os, LANG))} <i>O.S.</i>`;
+  $('#pbDay').textContent = fmtD(os, LANG);
   const moving = PLAYBACK.routes.filter(r => r.state === 'act').length;
-  $('#pbSub').textContent = `${fmtD(gregOf(os), LANG)} · ${pbWarOf(os)}${moving ? ' · ' + moving + ' ' + pbT(moving === 1 ? ['army moving', 'στρατός σε κίνηση'] : ['armies moving', 'στρατοί σε κίνηση']) : ''}`;
+  // the subline: the Gregorian date and the armies on the move (the war switch names the war; the period of the war is
+  // the date's tooltip and the phase readout's kicker)
+  $('#pbSub').textContent = `${fmtD(gregOf(os), LANG)}${moving ? ' · ' + moving + ' ' + pbT(moving === 1 ? ['army moving', 'στρατός σε κίνηση'] : ['armies moving', 'στρατοί σε κίνηση']) : ''}`;
+  const pd = $('#pbDate'); if (pd) pd.title = pbWarOf(os);
   $('#pbSpeed').textContent = PLAYBACK.speed + '×';
   pbSlider();
+  tlPhaseShow(tlPhOf(os));
+  tlNowMarks();
   if (typeof tlSync === 'function') tlSync(os);
   // what is happening today, else what happened last (within a week)
   const t = PLAYBACK.t, now = PLAYBACK.evs.filter(x => t >= x.a && t <= x.b + .02);
@@ -383,7 +631,6 @@ function pbPaint(){
   const key = LANG + (ago ? 'a' : 'n') + list.map(x => x.e.id).join();
   if (key === PLAYBACK.nowKey) return;
   PLAYBACK.nowKey = key;
-  $('#pbNow').innerHTML = list.length ? list.map(x => `<button class="pb-ev w${x.e.war}${ago ? ' ago' : ''}" data-pbev="${esc(x.e.id)}"><i></i><b>${esc(evTitle(x.e))}</b>${(LANG === 'el' ? x.e.result_el : x.e.result) ? `<span>${esc(LANG === 'el' ? x.e.result_el : x.e.result)}</span>` : ''}</button>`).join('')
+  $('#pbNow').innerHTML = list.length ? list.map(x => `<button class="pb-ev w${x.e.war}${ago ? ' ago' : ''}" type="button" data-pbev="${esc(x.e.id)}"><i></i><b>${esc(evTitle(x.e))}</b>${(LANG === 'el' ? x.e.result_el : x.e.result) ? `<span>${esc(LANG === 'el' ? x.e.result_el : x.e.result)}</span>` : ''}</button>`).join('')
     : `<span class="pb-quiet">${pbT(['No major events on this day', 'Κανένα σημαντικό γεγονός αυτή τη μέρα'])}</span>`;
-  $('#pbNow').querySelectorAll('[data-pbev]').forEach(b => b.onclick = () => { playPause(); openEvent(evById[b.dataset.pbev]); });
 }

@@ -1,6 +1,7 @@
 /* tours.js: guided story tours (history/tours.json). The Stories tab lists the tours; a running tour shows a story
-   card over the map, flies the camera to each moment, sets the day-by-day playback to its date (play.js, when present)
-   or shows the nearest map stage, and highlights the step's army routes and places with a soft pulse.
+   card (desktop: at the top of the floating panel, #tourSlot; phone: floating over the map above the timeline strip),
+   flies the camera to each moment inside the free map area (visibleViewRect), sets the day-by-day playback to its date
+   (play.js, when present) or shows the nearest map stage, and highlights the step's army routes and places with a soft pulse.
    Deep link: #tour=<id>&step=<n> (n counts from 1). Keys while a tour runs: ← → step, Esc exits. */
 'use strict';
 
@@ -30,7 +31,6 @@ async function initTours(){
   // language switch in the History tab: repaint the card and the list
   const ls = $('#langSeg'); if (ls) ls.addEventListener('click', () => setTimeout(tourRepaint, 0));
   addEventListener('keydown', tourKey, true);
-  addEventListener('resize', () => { if (TOUR.on) tourLayout(); });
   ['pointerdown', 'wheel'].forEach(ev => $('#view').addEventListener(ev, e => { if (TOUR.on && !(TOUR.card && TOUR.card.contains(e.target))) tourPoke(); }, {passive: true}));
   if (TOUR_TAB_ON()) renderTours();
   const q = new URLSearchParams(location.hash.replace(/^#/, ''));
@@ -55,6 +55,8 @@ function renderTours(){
   const play = '<svg viewBox="0 0 20 20"><path d="M7 4.5 13.5 10 7 15.5z"/></svg>';
   const meta = t => `<b>${t.steps.length}</b> ${esc(tu('steps'))} · ~${t.minutes || Math.max(2, Math.round(t.steps.length * .6))} ${esc(tu('min'))}`;
   const liveTxt = t => `${esc(tu('running'))} · ${TOUR.idx + 1}/${t.steps.length}`;
+  // one tick per step; while this story runs, the steps already seen are filled
+  const ticks = (t, live) => `<div class="tr-steps" aria-hidden="true">${t.steps.map((x, k) => `<i${live && k < TOUR.idx ? ' class="done"' : live && k === TOUR.idx ? ' class="on"' : ''}></i>`).join('')}</div>`;
   let h = `<header class="tr-head"><div><h2>${esc(tu('stories'))}</h2><p>${esc(tu('intro'))}</p></div></header>
     <div class="tr-sech">${esc(tu('mainH'))}</div><div class="tr-list">`;
   for (const t of mains){
@@ -64,6 +66,7 @@ function renderTours(){
       <h3>${esc(tx(t, 'title'))}</h3>
       ${tx(t, 'subtitle') ? `<div class="tr-sub">${esc(tx(t, 'subtitle'))}</div>` : ''}
       <p class="tr-cover">${esc(tx(t, 'cover'))}</p>
+      ${ticks(t, live)}
       <div class="tr-foot"><span class="tr-meta">${meta(t)}</span>
         <button class="tr-go" data-tgo="${esc(t.id)}">${esc(live ? tu('resume') : tu('start'))}${play}</button></div>
     </article>`;
@@ -94,14 +97,20 @@ function startTour(id, idx = 0){
   if (!TOUR.on){
     TOUR.saved = {war: typeof WAR !== 'undefined' ? WAR : 'all',
       playWasOn: typeof PLAYBACK !== 'undefined' && !!PLAYBACK.on,
-      stageWasOn: typeof STG !== 'undefined' && !!STG.on};
+      stageWasOn: typeof STG !== 'undefined' && !!STG.on,
+      sideOff: document.body.classList.contains('side-off')};
     if (typeof openTools === 'function') openTools(false);
     if (typeof clearSelection === 'function') clearSelection();
+    // an old page does not hang under the story card (desktop: the card sits at the top of the panel, which opens;
+    // phones: the card floats over the map and the peeked sheet shows the Stories list, not an unrelated page)
+    if (typeof TAB !== 'undefined' && TAB === 'info' && typeof setTab === 'function') setTab('tours');
+    if (!isNarrow() && TOUR.saved.sideOff && typeof setSide === 'function') setSide(true);
   }
   TOUR.cur = t; TOUR.on = true; TOUR.lastKey = '';
   document.body.classList.add('touring');
   if (isNarrow() && typeof setSheet === 'function') setSheet('peek');
   ensureTourCard();
+  tourMount();
   goStep(idx);
   if (isNarrow() && typeof setSheet === 'function' && $('#side').dataset.sheet !== 'peek') setSheet('peek');
   if (TOUR_TAB_ON()) renderTours();
@@ -116,7 +125,9 @@ function exitTour(){
   if (!sv.stageWasOn && typeof STG !== 'undefined' && STG.on && typeof stageOff === 'function') stageOff();
   if (sv.war && typeof setWar === 'function' && WAR !== sv.war) setWar(sv.war);
   if (TOUR.card){ TOUR.card.remove(); TOUR.card = null; }
+  const slot = $('#tourSlot'); if (slot) slot.hidden = true;
   document.body.classList.remove('touring');
+  if (sv.sideOff && !isNarrow() && typeof setSide === 'function') setSide(false);
   if (/^#tour=/.test(location.hash)) setHash('');
   TOUR.cur = null; TOUR.saved = null; TOUR.lastBottom = null;
   if (TOUR_TAB_ON()) renderTours();
@@ -141,12 +152,7 @@ function goStep(i){
   tourMark(s);
   paintTourCard();
   if (first) tourFly(s);
-  // the History tab follows (desktop only: on a phone it would cover the map)
-  if (!isNarrow()){
-    const e = s.event_id && evById[s.event_id];
-    if (e && typeof infoEvent === 'function') showInfo(() => infoEvent(e), {key: 'e' + e.id});
-    else if (s.place_key && DOSS[s.place_key] && typeof infoPlace === 'function') showInfo(() => infoPlace(s.place_key), {key: 'p' + s.place_key});
-  }
+  // the step's page opens only on request ("Περισσότερα →") or a click on the map: the card is the story
   if (TOUR_TAB_ON()) renderTours();
   if (TOUR.auto){ if (i >= t.steps.length - 1) setAuto(false); else armAuto(); }
 }
@@ -193,24 +199,17 @@ function tourGeo(s){
 }
 
 /* ---------------- camera ---------------- */
-// the part of the view the story card, the war switch and the playback bar leave free, in view pixels
+// the part of the view the panel, the timeline dock (shell's free area, visibleViewRect) and, on a phone, the floating
+// story card leave free, in view pixels
 function tourFreeRect(){
-  const vr = view.getBoundingClientRect(), {w, h} = visibleViewRect();
-  let x0 = 0, y0 = 56, x1 = w, y1 = h;
-  const c = TOUR.card && TOUR.card.getBoundingClientRect();
-  if (c && c.width){
-    if (isNarrow()) y1 = Math.min(y1, c.top - vr.top - 8);
-    else x1 = Math.min(x1, c.left - vr.left - 14);
-  }
-  const pb = $('#playbar');
-  if (pb && !pb.hidden && pb.offsetHeight){ const r = pb.getBoundingClientRect(); if (r.top - vr.top > h * .5) y1 = Math.min(y1, r.top - vr.top - 8); }
-  if (isNarrow()) y0 = 96;
-  else {
-    const lg = $('#legend');
-    if (lg && !lg.hidden && lg.offsetHeight > 120){ const r = lg.getBoundingClientRect(); if ((r.left - vr.left) - x0 > 420) x1 = Math.min(x1, r.left - vr.left - 8); }
+  const vr = visibleViewRect();
+  let x0 = vr.x, y0 = vr.y + 12, x1 = vr.x + vr.w, y1 = vr.y + vr.h;
+  if (isNarrow() && TOUR.card && TOUR.card.parentNode === view){
+    const c = TOUR.card.getBoundingClientRect(), v = view.getBoundingClientRect();
+    if (c.height) y1 = Math.min(y1, c.top - v.top - 8);
   }
   if (y1 - y0 < 120) y0 = Math.max(0, y1 - 120);
-  return {x0, y0, x1: Math.max(x0 + 160, x1), y1, w, h};
+  return {x0, y0, x1: Math.max(x0 + 160, x1), y1, w: view.clientWidth, h: view.clientHeight};
 }
 function tourFly(s){
   const {b} = tourGeo(s); if (!b || !META) return;
@@ -222,11 +221,12 @@ function tourFly(s){
   const fr = tourFreeRect(), fw = fr.x1 - fr.x0, fh = fr.y1 - fr.y0, pad = 1.18;
   const ts = clampS(Math.min(fw / ((x1 - x0) * pad), fh / ((y1 - y0) * pad), f.max_s || .42));
   const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
-  // flyTo centres the box in the visible view: shift it so it lands in the middle of the free part
-  const tcx = cx + (fr.w / 2 - (fr.x0 + fr.x1) / 2) / ts, tcy = cy + (fr.h / 2 - (fr.y0 + fr.y1) / 2) / ts;
+  // flyTo centres the box in the free area (visibleViewRect): shift it so it lands in the middle of the part the card leaves
+  const vr = visibleViewRect(), mx0 = vr.x + vr.w / 2, my0 = vr.y + vr.h / 2;
+  const tcx = cx + (mx0 - (fr.x0 + fr.x1) / 2) / ts, tcy = cy + (my0 - (fr.y0 + fr.y1) / 2) / ts;
   const target = [tcx - 1, tcy - 1, tcx + 1, tcy + 1];
-  // long hops: pull back first so the reader sees where the story moves
-  const vx = (fr.w / 2 - TX) / S, vy = (fr.h / 2 - TY) / S, dist = Math.hypot(tcx - vx, tcy - vy) * Math.min(S, ts);
+  // long hops: pull back first so the reader sees where the story moves (measured from the free area's centre)
+  const vx = (mx0 - TX) / S, vy = (my0 - TY) / S, dist = Math.hypot(tcx - vx, tcy - vy) * Math.min(S, ts);
   if (dist > Math.max(fr.w, fr.h) * 1.1 && S > ts * .7){
     const ms = clampS(Math.min(S, ts) * .55), mx = (vx + tcx) / 2, my = (vy + tcy) / 2;
     flyTo([mx - 1, my - 1, mx + 1, my + 1], {scale: ms, dur: 700});
@@ -278,7 +278,8 @@ function ensureTourCard(){
   if (TOUR.card) return TOUR.card;
   const c = document.createElement('section');
   c.className = 'tour-card'; c.setAttribute('role', 'dialog'); c.setAttribute('aria-live', 'polite');
-  $('#view').appendChild(c);
+  TOUR.card = c;
+  tourMount();
   c.addEventListener('click', e => {
     const b = e.target.closest('[data-tact]'); if (!b) return;
     const a = b.dataset.tact;
@@ -289,20 +290,32 @@ function ensureTourCard(){
     else if (a === 'dot') goStep(+b.dataset.i);
     else if (a === 'lang'){ setLang(b.dataset.l); tourRepaint(); }
     else if (a === 'more'){ const s = TOUR.cur.steps[TOUR.idx]; if (s.event_id && evById[s.event_id]) showInfo(() => infoEvent(evById[s.event_id]), {key: 'e' + s.event_id}); else if (s.place_key) showInfo(() => infoPlace(s.place_key), {key: 'p' + s.place_key}); if (isNarrow()) setSheet('half'); }
-    else if (a === 'fold') c.classList.toggle('folded');
+    else if (a === 'fold'){
+      // the reader's own choice; it also lifts an automatic fold (tourLayout) until the sheet is back at its peek
+      if (c.classList.contains('autofold')){ c.classList.remove('autofold'); TOUR.foldOff = true; }
+      else c.classList.toggle('folded');
+      tourLayout();
+    }
   });
   // the reader is busy with the card: hold the auto-play
   c.addEventListener('pointerenter', () => { TOUR.hold = true; c.classList.add('held'); });
   c.addEventListener('pointerleave', () => { TOUR.hold = false; c.classList.remove('held'); if (TOUR.auto) armAuto(); });
   // links inside the text open their page; keep the card
   c.addEventListener('click', e => { if (e.target.closest('[data-xk]')) tourPoke(); }, true);
-  TOUR.card = c;
-  if (typeof ResizeObserver === 'function'){
-    const ro = new ResizeObserver(() => { if (TOUR.on) tourLayout(); });
-    ro.observe($('#side')); const pb = $('#playbar'); if (pb) ro.observe(pb);
-  }
-  const pb = $('#playbar'); if (pb) new MutationObserver(() => { if (TOUR.on) tourLayout(); }).observe(pb, {attributes: true, attributeFilter: ['hidden', 'class', 'style']});
+  // the free area changed (panel, sheet, dock, window): the card follows; crossing the phone breakpoint moves it
+  if (!TOUR.insetsOn){ TOUR.insetsOn = true; document.addEventListener('insets', () => { if (TOUR.on){ tourMount(); tourLayout(); } }); }
   return c;
+}
+// desktop: the card sits at the top of the panel (#tourSlot); phone: it floats over the map (#view), above the strip
+function tourMount(){
+  const c = TOUR.card; if (!c) return;
+  const slot = $('#tourSlot'), narrow = isNarrow() || !slot, host = narrow ? view : slot;
+  if (c.parentNode !== host){
+    host.appendChild(c);
+    c.style.bottom = c.style.maxHeight = c.style.top = '';
+    TOUR.lastBottom = null;
+  }
+  if (slot) slot.hidden = narrow;
 }
 function paintTourCard(){
   const t = TOUR.cur, c = TOUR.card; if (!t || !c) return;
@@ -311,7 +324,7 @@ function paintTourCard(){
   const date = s.date_os ? dualDate(s.date_os, s.date_greg, s.date_os_end) : '';
   const more = (s.event_id && evById[s.event_id]) || (s.place_key && DOSS[s.place_key]);
   const dots = t.steps.map((x, k) => `<button class="td${k === i ? ' on' : k < i ? ' done' : ''}" data-tact="dot" data-i="${k}" title="${esc(tx(x, 'title'))}" aria-label="${esc(tu('step'))} ${k + 1}"></button>`).join('');
-  c.className = `tour-card w${w}${TOUR.auto ? ' auto' : ''}${c.classList.contains('folded') ? ' folded' : ''}${c.classList.contains('held') ? ' held' : ''}`;
+  c.className = `tour-card w${w}${TOUR.auto ? ' auto' : ''}${['folded', 'autofold', 'tc-side', 'tc-off'].filter(k => c.classList.contains(k)).map(k => ' ' + k).join('')}${c.classList.contains('held') ? ' held' : ''}`;
   c.innerHTML = `
     <header class="tc-h">
       <div class="tc-k"><span class="tc-tour">${esc(tx(t, 'title'))}</span><span class="tc-n">${esc(tu('step'))} ${i + 1} ${esc(tu('of'))} ${n}</span></div>
@@ -324,8 +337,8 @@ function paintTourCard(){
       <div class="tc-date">${date}</div>
       <h2 class="tc-t">${esc(tx(s, 'title'))}</h2>
       <p class="tc-p">${typeof lk === 'function' ? lk(tx(s, 'text')) : esc(tx(s, 'text'))}</p>
-      ${more ? `<button class="tc-more" data-tact="more">${esc(tu('more'))} →</button>` : ''}
     </div>
+    ${more ? `<div class="tc-morerow"><button class="tc-more" data-tact="more">${esc(tu('more'))} →</button></div>` : ''}
     <div class="tc-dots" role="tablist">${dots}</div>
     <footer class="tc-f">
       <button class="tc-b tc-prev" data-tact="prev" ${i === 0 ? 'disabled' : ''}><svg viewBox="0 0 20 20"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg>${esc(tu('back'))}</button>
@@ -339,26 +352,42 @@ function paintTourCard(){
   const on = c.querySelector('.td.on'); if (on && on.scrollIntoView) on.scrollIntoView({block: 'nearest', inline: 'center'});
   tourLayout();
 }
-// keep the card clear of the bottom sheet (phones) and of the playback bar
+// phones: the card floats just above the timeline strip and the sheet (the free area's bottom edge), full width below
+// the right control column (Map tools, zoom). When that leaves too little room (the sheet at half or full) it moves
+// beside the column (.tc-side, up to just below the legend pill) and folds to its header and buttons (.autofold) until
+// the sheet is back at its peek; with no room at all (a full sheet) it steps away (.tc-off). Desktop: it is part of
+// the panel and needs no placing.
 function tourLayout(){
   const c = TOUR.card; if (!c) return;
-  const vr = view.getBoundingClientRect(), pb = $('#playbar');
-  const pr = pb && !pb.hidden && pb.offsetHeight ? pb.getBoundingClientRect() : null;
-  if (isNarrow()){
-    let bottom = 8;
-    const sr = $('#side').getBoundingClientRect();
-    if (sr.height && sr.top < vr.bottom) bottom = Math.max(bottom, vr.bottom - sr.top + 8);
-    if (pr && pr.top > vr.top + vr.height * .4) bottom = Math.max(bottom, vr.bottom - Math.min(pr.top, sr.top || pr.top) + 8);
-    c.style.bottom = bottom + 'px'; c.style.maxHeight = Math.max(160, vr.height - bottom - 104) + 'px'; c.style.top = '';
-    // the sheet or the playback bar moved just after the step began: frame the step again for the new free area
+  if (isNarrow() && c.parentNode === view){
+    const vr = visibleViewRect(), vh = view.clientHeight, vtop = view.getBoundingClientRect().top;
+    const bottom = Math.round(vh - (vr.y + vr.h) + 8), floor = vh - bottom;
+    const zc = $('#zoomctl'), zr = zc && zc.getClientRects().length ? zc.getBoundingClientRect() : null;
+    const colTop = Math.round((zr ? zr.bottom - vtop : 218) + 8);    // below the zoom column (58 + 4 × 40 + 8)
+    const sideTop = 58;                                               // below the legend pill (10 + 40 + 8)
+    const peek = ($('#side') && $('#side').dataset.sheet) === 'peek';
+    if (peek) TOUR.foldOff = false;
+    const roomy = floor - colTop >= 200;
+    const side = !roomy, room = floor - (side ? sideTop : colTop);
+    c.classList.toggle('tc-side', side);
+    c.classList.toggle('autofold', side && !TOUR.foldOff && !c.classList.contains('folded'));
+    c.classList.toggle('tc-off', room < 110);
+    c.style.bottom = bottom + 'px'; c.style.maxHeight = Math.max(110, room) + 'px'; c.style.top = '';
+    // the sheet or the strip moved just after the step began: frame the step again for the new free area
     if (TOUR.lastBottom != null && Math.abs(bottom - TOUR.lastBottom) > 40 && performance.now() - (TOUR.stepT || 0) < 2500 && TOUR.cur){ clearTimeout(TOUR.reflyT); TOUR.reflyT = setTimeout(() => { if (TOUR.on) tourFly(TOUR.cur.steps[TOUR.idx]); }, 320); }
     TOUR.lastBottom = bottom;
-  } else {
-    let maxH = vr.height - 60 - 16;
-    const cr = c.getBoundingClientRect();
-    if (pr && pr.right > cr.left && pr.left < cr.right) maxH = Math.min(maxH, pr.top - vr.top - 60 - 12);
-    c.style.bottom = ''; c.style.maxHeight = Math.max(200, maxH) + 'px';
+  } else { c.style.bottom = c.style.maxHeight = c.style.top = ''; c.classList.remove('tc-side', 'autofold', 'tc-off'); }
+  tourFade();
+}
+// the story text scrolls when the card is short: a fade at the bottom edge shows there is more (never a line cut flat)
+function tourFade(){
+  const b = TOUR.card && TOUR.card.querySelector('.tc-body'); if (!b) return;
+  const f = () => b.classList.toggle('tc-ovf', b.scrollHeight - b.clientHeight - b.scrollTop > 2);
+  if (!b.dataset.fade){
+    b.dataset.fade = '1'; b.addEventListener('scroll', f, {passive: true});
+    if (typeof ResizeObserver === 'function') new ResizeObserver(f).observe(b);   // the page opening under it, a sheet snap
   }
+  requestAnimationFrame(f);
 }
 
 /* ---------------- auto-play ---------------- */
@@ -390,6 +419,10 @@ function tourKey(e){
   if (e.target && e.target.matches && e.target.matches('input,select,textarea') && e.key !== 'Escape') return;
   if (e.key === 'ArrowRight'){ e.preventDefault(); e.stopPropagation(); tourPoke(); tourNext(); }
   else if (e.key === 'ArrowLeft'){ e.preventDefault(); e.stopPropagation(); tourPoke(); tourPrev(); }
-  else if (e.key === 'Escape') exitTour();
+  else if (e.key === 'Escape'){
+    // the timeline's popover, war menu or Events drawer sits over the map: it closes first (its own capture handler)
+    const tlOpen = ($('#tlPop') && !$('#tlPop').hidden) || $('#warbar.open') || (typeof TL !== 'undefined' && TL.listOpen) || ($('#pane-events') && !$('#pane-events').hidden);
+    if (!tlOpen){ exitTour(); e.preventDefault(); }              // the panel's Esc leaves the page alone this time
+  }
   else tourPoke();
 }

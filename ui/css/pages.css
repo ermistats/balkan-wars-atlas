@@ -1,0 +1,173 @@
+/* pages.css: the info pages (place, event, battle, route, person pages: header, stat tiles, page tabs).
+   Tokens only (app.css :root). Loads after app.css and battles.css, so the
+   overrides of the legacy page classes (.isec .ip .krow .evl ...) below win at equal specificity.
+   Never touch the bare .it rule: it also styles the map lettering (text.lt.it). */
+
+/* the page runs edge to edge in the panel; each part keeps its own side padding */
+#infoBody{padding:0 0 32px}
+.pg{position:relative;min-width:0}
+
+/* ---------------- header ---------------- */
+.pg-h{position:relative;padding:20px 20px 16px;background:var(--surface)}
+.pg-h.pg-acc:before{content:'';position:absolute;left:0;top:20px;bottom:16px;width:4px;border-radius:0 2px 2px 0;background:var(--pg-acc)}
+.pg-k{font:600 var(--fs-2xs)/1.35 var(--font);text-transform:uppercase;letter-spacing:.06em;color:var(--text-3)}
+.pg-k .added-tag{margin-left:2px}
+.pg-title{font:600 var(--fs-2xl)/1.2 var(--font-display);letter-spacing:-.012em;margin:6px 0 0;color:var(--text);text-wrap:balance;overflow-wrap:break-word}
+.pg-sub{margin-top:4px;font:400 var(--fs-base)/1.45 var(--font);color:var(--text-3);overflow-wrap:break-word}
+.pg-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:12px;font-size:var(--fs-sm);line-height:1.35;color:var(--text-2)}
+.pg-date{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;font-variant-numeric:tabular-nums}
+.pg-os{font-weight:600;color:var(--text)}
+.pg-greg{color:var(--text-3);cursor:help}
+.pg-pills{display:inline-flex;flex-wrap:wrap;gap:6px}
+.pg-pills .army-pill{height:24px;padding:0 8px 0 6px}
+.pg-act{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px}
+.pg-act .btn{min-height:34px;padding:0 12px;font-size:var(--fs-sm);white-space:nowrap}
+.pg-act .btn svg{width:12px;height:12px;fill:currentColor;stroke:none}
+/* the secondary header action (watch the day / the battle): an outline button, so one row holds both */
+.pg-h .btn.bc-watch{background:var(--surface);border-color:var(--line-2);color:var(--text-2);font-weight:600}
+.pg-h .btn.bc-watch:hover{background:var(--hover);border-color:var(--line-strong);color:var(--text)}
+.pg-h .btn.bc-watch:active{background:var(--press)}
+/* the battle's playback button: play icon + the battle's days, the icon in the accent so it reads as "play", not "show" */
+.pg-h .btn.pg-play{gap:6px;font-weight:600;font-variant-numeric:tabular-nums}
+.pg-h .btn.pg-play svg{fill:var(--accent)}
+/* the event's place: a link on the meta line (not a third button) */
+.pg-where{display:inline-flex;align-items:center;gap:4px;min-width:0;max-width:100%;margin:0;padding:2px 0;border:0;background:none;cursor:pointer;
+  font:600 var(--fs-sm)/1.3 var(--font);color:var(--accent);text-align:left}
+.pg-where svg{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6}
+.pg-where span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pg-where:hover span{text-decoration:underline;text-underline-offset:2px}
+.pg-where:focus-visible{outline:2px solid var(--focus-c);outline-offset:2px;border-radius:var(--r-xs)}
+.pg-act .coord{margin-left:4px}
+.pg-route .lswbig{margin:0 0 10px}
+.pg-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:baseline;flex:none}
+
+/* the battle page: a neutral header under a thin split bar in the two camps' colours (bcStops, data colours inline);
+   the camps side by side below the date, each with its colour dots, A left and B right as on the bar */
+.pg-h.pg-bh{padding-top:26px}
+.pg-split{position:absolute;left:0;right:0;top:0;height:6px}
+.pg-vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:stretch;gap:8px;width:100%;margin-top:2px}
+.pg-camp{display:flex;align-items:center;gap:8px;min-width:0;padding:8px 12px;border-radius:var(--r);background:var(--surface-2);
+  font:600 var(--fs-base)/1.3 var(--font);color:var(--text)}
+.pg-camp b{min-width:0;font-weight:600;overflow-wrap:break-word;text-wrap:balance}
+.pg-camp b i{font-style:normal;font-weight:400;color:var(--text-3)}
+.pg-camp.b{justify-content:flex-end;text-align:right}
+.pg-cdots{display:inline-flex;gap:3px;flex:none}
+.pg-cdots i{width:10px;height:10px;border-radius:50%}
+.pg-vs>em{align-self:center;font:500 var(--fs-xs)/1 var(--font);font-style:normal;color:var(--text-3)}
+
+/* a small header (the place embedded under a stage area) */
+.pg-h.pg-h-sm{padding:16px 20px 12px}
+.pg-h-sm .pg-title{font-size:var(--fs-xl)}
+.pg-embed .pg-body{padding-top:0}
+.pg-embed .pg-act{margin-top:12px}
+.embed-sep{margin:8px 20px 0}
+
+/* other battles at the same map symbol */
+.pg-also{padding:12px 20px 0}
+.pg-also-h{font:600 var(--fs-2xs)/1.35 var(--font);text-transform:uppercase;letter-spacing:.06em;color:var(--text-3);margin:0 0 8px}
+.pg-also .chip{max-width:100%}
+
+/* ---------------- stat tiles ---------------- */
+/* six columns; pgTiles puts 3 tiles in a row (span 2), or 2 (span 3), or 1 (span 6), so every row is full */
+.pg-tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;padding:0 20px 16px}
+.pg-tile.s2{grid-column:span 2}.pg-tile.s3{grid-column:span 3}.pg-tile.s6{grid-column:span 6}
+/* narrow (a tile row under 320 px: the 340-360 px panel of windows up to ~1330 px; and phones): 2 tiles per row, a lone last one across the row
+   (pgTiles writes n3 / n6 beside s2 / s3 / s6), so the uppercase labels are never cut */
+.pg-tiles{container-type:inline-size}
+@container (max-width:320px){
+  .pg-tile.n3{grid-column:span 3}.pg-tile.n6{grid-column:span 6}
+  .pg-tile>span{letter-spacing:.04em}
+}
+@media (max-width:860px){
+  .pg-tile.n3{grid-column:span 3}.pg-tile.n6{grid-column:span 6}
+}
+.pg-also+.pg-tiles{padding-top:16px}
+.pg-tile{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:4px;min-width:0;margin:0;padding:10px 12px;border:0;border-radius:var(--r-lg);
+  background:var(--surface-2);color:var(--text);text-align:left;font:inherit}
+.pg-tile>b{display:flex;align-items:center;flex-wrap:nowrap;min-width:0;font:600 var(--fs-lg)/1.25 var(--font);font-variant-numeric:tabular-nums;color:var(--text);overflow-wrap:anywhere}
+.pg-tile>span{font:600 var(--fs-2xs)/1.25 var(--font);text-transform:uppercase;letter-spacing:.06em;color:var(--text-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pg-tile.txt>b{font-size:var(--fs-base);line-height:1.35;overflow-wrap:break-word}
+.pg-tile .vd,.pg-tile .bc-conf{height:22px;font-size:var(--fs-xs)}
+.pg-tile .pl-imp{height:16px;gap:3px;margin-top:2px}
+.pg-tile .pl-imp b{width:5px}
+.pg-tile .pl-imp b:nth-child(1){height:6px}.pg-tile .pl-imp b:nth-child(2){height:8px}.pg-tile .pl-imp b:nth-child(3){height:11px}.pg-tile .pl-imp b:nth-child(4){height:13px}.pg-tile .pl-imp b:nth-child(5){height:16px}
+.pg-tile .pl-imp b.on{background:var(--text-2)}
+.pg-tile .xl{font-weight:600}
+button.pg-tile{position:relative;padding-right:24px;cursor:pointer;transition:background-color .12s ease}
+button.pg-tile:after{content:'→';position:absolute;right:10px;top:9px;font:600 var(--fs-xs)/1 var(--font);color:var(--text-4);transition:color .12s ease}
+button.pg-tile:hover{background:var(--surface-3)}
+button.pg-tile:hover>span,button.pg-tile:hover:after{color:var(--accent)}
+button.pg-tile:active{background:var(--press)}
+button.pg-tile:focus-visible{outline:2px solid var(--focus-c);outline-offset:1px}
+/* "A / B": the two camps of a battle, each with its colour */
+.pg-ab{display:flex;flex-direction:column;gap:3px;min-width:0;font-size:var(--fs-md)}
+.pg-ab>span{display:flex;align-items:center;gap:8px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pg-ab>span:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}
+
+/* ---------------- page tabs ---------------- */
+.pg-tabs{position:sticky;top:39px;z-index:1;display:flex;gap:4px;padding:0 12px;background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+.pg-tabs::-webkit-scrollbar{display:none}
+.pg-tabs button{position:relative;flex:none;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 8px;border:0;background:none;cursor:pointer;
+  font:600 var(--fs-sm)/1 var(--font);color:var(--text-3);white-space:nowrap;transition:color .12s ease}
+.pg-tabs button:hover{color:var(--text)}
+.pg-tabs button.on{color:var(--text)}
+.pg-tabs button.on:after{content:'';position:absolute;left:8px;right:8px;bottom:-1px;height:2px;border-radius:2px 2px 0 0;background:var(--accent)}
+.pg-tabs button:focus-visible{outline-offset:-3px}
+.pg-tabs em{display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;padding:0 5px;border-radius:var(--r-pill);background:var(--surface-3);
+  color:var(--text-3);font:600 var(--fs-2xs)/1 var(--font);font-style:normal;font-variant-numeric:tabular-nums}
+.pg-tabs button.on em{background:var(--accent-soft);color:var(--accent)}
+
+/* ---------------- body ---------------- */
+.pg-body{padding:16px 20px 32px;min-width:0}
+.pg-tiles+.pg-body,.pg-h+.pg-body{padding-top:4px}
+.pg-body>:first-child{margin-top:0}
+.pg-body>.isec:first-child>.sh{border-top:0;padding-top:0}
+.pg-body>.ip.lead:first-child{margin-top:4px}
+/* the legacy page parts inside a page */
+.pg .isec{margin-top:28px}
+.pg .isec .sh{margin-bottom:12px}
+.pg .krow>span:first-child{width:116px}
+.pg .krow:last-child{border-bottom:0}
+.pg .evl{border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:var(--surface)}
+.pg .evr{padding:10px 12px}
+.pg .vtl li{grid-template-columns:84px 1fr}
+.pg .idate{margin:0 0 4px}
+.pg .iact{margin:20px 0 0}
+.pg .backl,.pg .src-d{margin-top:24px}
+.pg .foot{margin-top:24px}
+/* the first thing in a tab starts right under the bar, whatever it is (after the .pg .isec margin above) */
+.pg .pg-body>:first-child{margin-top:0}
+
+/* ---------------- the empty History page ---------------- */
+.empty-act{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:20px}
+
+/* ---------------- phones ---------------- */
+@media (max-width:860px){
+  .pg-h{padding:16px 16px 14px}
+  .pg-h.pg-bh{padding-top:22px}
+  .pg-h.pg-acc:before{top:16px;bottom:14px}
+  .pg-title{font-size:22px}
+  .pg-tiles{padding:0 16px 14px}
+  .pg-also+.pg-tiles{padding-top:14px}
+  .pg-also{padding:12px 16px 0}
+  .pg-tabs{top:43px;padding:0 8px}
+  .pg-tabs button{height:44px}
+  .pg-body{padding:14px 16px 32px}
+  .pg-act .btn{min-height:36px}
+  .pg-camp{padding:8px 10px}
+  .embed-sep{margin:8px 16px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  .pg-tabs button,button.pg-tile{transition:none}
+}
+
+/* a page with nothing to go back to (desktop and phone): no empty bar above the header; the × floats in the header's top-right
+   corner (the bar stays sticky, so the × stays at hand while the page scrolls) */
+@media all{
+  .info-bar:has(#infoBack[hidden]){height:0;padding:0;border-bottom:0;background:none}
+  .info-bar:has(#infoBack[hidden]) #infoClose{position:absolute;top:12px;right:10px;background:var(--surface);border-radius:var(--r-pill)}
+  .info-bar:has(#infoBack[hidden]) #infoClose:hover{background:var(--hover)}
+  #pane-info:has(#infoBack[hidden]) #infoBody > .pg:first-child > .pg-h{padding-right:52px}
+  #pane-info:has(#infoBack[hidden]) #infoBody > .pg:first-child > .pg-tabs{top:0;padding-right:52px}
+}

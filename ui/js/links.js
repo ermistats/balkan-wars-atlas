@@ -114,7 +114,10 @@ function kbOpen(kind, t){
   if (kind === 'place' && DOSS[t]) return openPlace(t);
   if (kind === 'event' && evById[t]) return openEvent(evById[t]);
   if (kind === 'route'){ const fb = routeFeat(t); if (fb){ if (!fb.l.on){ setLayer(fb.l, true); vshow(); } flyTo(fb.b, {pad: 1.25}); return openFeature(fb); } }
-  if (kind === 'phase' && phById[t]){ EVF.war = 'all'; setTab('events'); }
+  if (kind === 'phase' && phById[t]){
+    if (typeof tlFocusPhase === 'function') tlFocusPhase(t);    // the timeline dock opens its list at the phase
+    else { EVF.war = 'all'; setTab('events'); }
+  }
 }
 function kbClick(e){
   const a = e.target.closest && e.target.closest('[data-xk]');
@@ -165,7 +168,14 @@ function kbBuildBack(){
     (p.event_ids || []).forEach(i => evById[i] && link('route', p.route_id, featTitle(fb), 'event', i)); });
 }
 const KIND_T = {person: 'People', place: 'Places', event: 'Events', route: 'Army routes', phase: 'Phases of the war'};
-function backlinks(kind, key){
+// the number of pages that mention this one (tab and tile counts)
+function backlinksCount(kind, key){
+  if (!KB.ready) return 0;
+  if (!KB.back) kbBuildBack();
+  return (KB.back.get(kind + ':' + key) || []).length;
+}
+// "Linked mentions": folded unless opts.open
+function backlinks(kind, key, opts = {}){
   if (!KB.ready) return '';
   if (!KB.back) kbBuildBack();
   const a = KB.back.get(kind + ':' + key) || [];
@@ -174,7 +184,7 @@ function backlinks(kind, key){
   a.forEach(x => (by[x.kind] = by[x.kind] || []).push(x));
   const body = Object.keys(KIND_T).filter(k => by[k]).map(k => `<div class="bl-g"><div class="bl-gh">${KIND_T[k]} <em>${by[k].length}</em></div>${by[k].slice(0, 40).map(x =>
     `<button class="bl" data-xk="${x.kind}" data-xt="${esc(x.key)}"><b>${esc(x.title)}</b>${x.snip ? `<span>${esc(x.snip.length > 220 ? x.snip.slice(0, 217) + '…' : x.snip)}</span>` : ''}</button>`).join('')}</div>`).join('');
-  return `<details class="isec backl" open><summary class="sh">Linked mentions (${a.length})</summary>${body}</details>`;
+  return `<details class="isec backl"${opts.open ? ' open' : ''}><summary class="sh">Linked mentions (${a.length})</summary>${body}</details>`;
 }
 
 /* ---------- people pages ---------- */
@@ -189,18 +199,32 @@ function infoPerson(key){
   const n = p.names || {}, side = ctrlKey(p.side), col = side && CTRL[side];
   const alt = [LANG === 'el' ? n.en : n.el, n.local, ...(n.other || [])].filter((x, i, a) => x && x !== kbName(p) && a.indexOf(x) === i);
   const life = [p.born, p.died].filter(Boolean).map(String).map(s => s.slice(0, 4)).join('–');
-  let h = ihead(`person${side ? ' · ' + esc(ctrlName(side, LANG)) : ''}${life ? ' · ' + esc(life) : ''}`, kbName(p), esc([tx(p, 'role'), alt.join(' · ')].filter(Boolean).join(' · ')),
-    col ? `<span class="ctrl-bar" style="background:${col}"></span>` : '');
-  h += para(tx(p, 'overview')).replace('class="ip"', 'class="ip lead"');
-  const eras = [['war1', 'First Balkan War'], ['war2', 'Second Balkan War'], ['after', 'Afterwards']].map(([k, t]) => [t, tx(p, k), k]).filter(x => x[1]);
-  if (eras.length) h += isec('In the wars', `<ol class="eras">${eras.map(([t, s, k]) => `<li class="era-${k === 'after' ? 'after_1913' : k}"><b>${t}</b><p>${lk(s)}</p></li>`).join('')}</ol>`);
+  const head = pgHead({kicker: `person${side ? ' · ' + esc(ctrlName(side, LANG)) : ''}${life ? ' · ' + esc(life) : ''}`, title: kbName(p),
+    sub: esc([tx(p, 'role'), alt.slice(0, 2).join(' · ')].filter(Boolean).join(' · ')), accent: col});
   const evs = (p.event_ids || []).map(i => evById[i]).filter(Boolean).sort((a, b) => evDate(a).localeCompare(evDate(b)));
-  if (evs.length) h += isec(`Events (${evs.length})`, `<div class="evl">${evs.map(evRow).join('')}</div>`);
   const rs = (p.route_ids || []).map(routeFeat).filter(Boolean);
-  if (rs.length) h += isec('Army routes', `<div class="chips">${rs.map(fb => `<button class="chip" data-xk="route" data-xt="${esc(fb.f.properties.route_id)}"><i style="background:${fb.l.color}"></i>${esc(featTitle(fb).slice(0, 48))}</button>`).join('')}</div>`);
   const pls = (p.place_keys || []).filter(k => DOSS[k]);
-  if (pls.length) h += isec('Places', `<div class="chips">${pls.map(k => `<button class="chip" data-place="${esc(k)}">${esc(placeTitle(DOSS[k]))}</button>`).join('')}</div>`);
-  h += backlinks('person', key);
-  if ((p.sources || []).length) h += srcSec(p.sources);
-  return h;
+  const nb = backlinksCount('person', key);
+  const tiles = [
+    {v: esc(life), l: P2('Life', 'Ζωή')},
+    {v: side ? `<i class="pg-dot" style="background:${col || 'var(--text-4)'}"></i>${esc(ctrlName(side, LANG))}` : '', l: P2('Side', 'Πλευρά'), cls: 'txt' + (ctrlName(side, LANG).length > 12 ? ' wide' : '')},
+    {v: evs.length, l: P2('Events', 'Γεγονότα'), tab: 'ev'},
+    {v: rs.length, l: P2('Routes', 'Πορείες'), tab: 'ev'},
+    {v: pls.length, l: P2('Places', 'Τόποι'), tab: 'ln'}
+  ];
+  let ov = para(tx(p, 'overview')).replace('class="ip"', 'class="ip lead"');
+  const eras = [['war1', 'First Balkan War'], ['war2', 'Second Balkan War'], ['after', 'Afterwards']].map(([k, t]) => [t, tx(p, k), k]).filter(x => x[1]);
+  if (eras.length) ov += isec('In the wars', `<ol class="eras">${eras.map(([t, s, k]) => `<li class="era-${k === 'after' ? 'after_1913' : k}"><b>${t}</b><p>${lk(s)}</p></li>`).join('')}</ol>`);
+  let ev = '';
+  if (evs.length) ev += isec(`Events (${evs.length})`, `<div class="evl">${evs.map(evRow).join('')}</div>`);
+  if (rs.length) ev += isec('Army routes', `<div class="chips">${rs.map(fb => `<button class="chip" data-xk="route" data-xt="${esc(fb.f.properties.route_id)}"><i style="background:${fb.l.color}"></i>${esc(featTitle(fb).slice(0, 48))}</button>`).join('')}</div>`);
+  let ln = '';
+  if (pls.length) ln += isec('Places', `<div class="chips">${pls.map(k => `<button class="chip" data-place="${esc(k)}">${esc(placeTitle(DOSS[k]))}</button>`).join('')}</div>`);
+  ln += backlinks('person', key);
+  if ((p.sources || []).length) ln += srcSec(p.sources);
+  return pgPage('person', head, tiles, [
+    {id: 'ov', label: pgL('ov'), html: ov},
+    {id: 'ev', label: pgL('ev'), n: evs.length, html: ev},
+    {id: 'ln', label: pgL('ln'), n: pls.length + nb, html: ln}
+  ]);
 }

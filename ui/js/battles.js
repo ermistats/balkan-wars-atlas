@@ -2,7 +2,8 @@
    Data: history/battle_cards.json, an object keyed by event id. A card can also be shown for other events
    (card.event_ids, e.g. the surrender that ended a siege) or, for cards written before their event existed,
    for any event whose title matches card.match (a regular expression).
-   API: initBattleCards(), battleCardHTML(eventId[, opts]), battleCardsHTML(eventIds), battleCardKey(eventId). */
+   API: initBattleCards(), battleCardHTML(eventId[, opts]), battleCardsHTML(eventIds), battleCardKey(eventId),
+   battleCardParts(eventId) (the card in pieces, for the battle page in panel.js). */
 'use strict';
 
 let BCARDS = {}, BCARD_BY = {};
@@ -195,44 +196,68 @@ function bcSources(c){
 }
 
 /* ---------- the card ---------- */
-// opts.title: show the card title (default: only when it differs from the event's own title)
-function battleCardHTML(eventId, opts = {}){
+// a camp's total (strength or losses) for the page tiles: the sum of its known sides; "at least" when a side is unknown
+function bcCampSum(camp, kind){
+  let lo = 0, hi = 0, n = 0, approx = false, partial = false;
+  camp.forEach(s => {
+    const l = kind === 'loss' ? bcLoss(s) : null, x = l ? l.tot : bcNum(s.strength);
+    if (x){ lo += x.lo; hi += x.hi; n++; approx = approx || x.approx; partial = partial || !!(l && l.partial); }
+    else partial = true;
+  });
+  return n ? bcFmt({lo, hi, approx}, partial) : bcT('unknown');
+}
+// the card in pieces (HTML strings), for the battle page (panel.js pgBattle) and for the card itself; null without a card
+function battleCardParts(eventId){
   const key = battleCardKey(eventId), c = key && BCARDS[key];
-  if (!c) return '';
+  if (!c) return null;
   const e = evById[eventId] || evById[key];
   const [A, B] = bcCamps(c, eventId);
   const ps = c.phases || [], d0 = (ps[0] || {}).date_os || (e && e.date_os), d1 = (ps[ps.length - 1] || {}).date_os || (e && e.date_os_end);
   const title = bcTx(c, 'title') || (evById[key] ? evTitle(evById[key]) : '');
-  const showTitle = opts.title || (title && e && title !== evTitle(e));
-  const kind = c.kind || 'battle';
+  const kind = c.kind || 'battle', war = bcWar(c, eventId);
   const campName = camp => camp.map(s => esc(bcSideName(s.side))).join(' <i>&amp;</i> ');
-  const conf = c.confidence ? `<span class="bc-conf ${esc(c.confidence)}" title="${esc(bcT('conf'))}">${esc(bcT('conf'))}: ${esc((bcT('confv') || {})[c.confidence] || c.confidence)}</span>` : '';
-  let h = `<article class="bc bc-${esc(kind)} bc-w${bcWar(c, eventId)}" data-bc="${esc(key)}">
-  <header class="bc-band" style="background:linear-gradient(90deg,${bcStops(A, 0, 50)},${bcStops(B, 50, 100)})">
-    <div class="bc-k"><span>${esc(bcT(kind) || kind)}</span><span>${esc(bcRange(d0, d1))} ${esc(bcT('os'))}</span></div>
-    <div class="bc-vs"><span class="bc-ca">${campName(A)}</span><em>${esc(bcT('vs'))}</em><span class="bc-cb">${campName(B)}</span></div>
+  const campText = camp => camp.map(s => bcSideName(s.side)).join(' & ');
+  const confT = c.confidence ? (bcT('confv') || {})[c.confidence] || c.confidence : '';
+  const conf = c.confidence ? `<span class="bc-conf ${esc(c.confidence)}" title="${esc(bcT('conf'))}">${esc(bcT('conf'))}: ${esc(confT)}</span>` : '';
+  const setting = bcTx(c, 'setting'), out = bcTx(c, 'outcome'), why = bcTx(c, 'why'), aft = bcTx(c, 'aftermath'), nn = bcTx(c, 'numbers_note');
+  const watch = bcCanPlay() && d0 ? `<button class="btn bc-watch" data-bcplay="${esc(d0)}" title="${esc(bcT('watchT'))}">${esc(bcT('watch'))}</button>` : '';
+  const known = (camp, k) => camp.some(s => k === 'str' ? bcNum(s.strength) : bcLoss(s).tot);
+  const full = s => /^\d{4}-\d\d-\d\d$/.test(s || '');
+  const days = full(d0) ? (full(d1) ? Math.round((Date.parse(d1) - Date.parse(d0)) / 864e5) + 1 : 1) : 0;
+  const routes = bcRoutes(c), places = bcPlaces(c);
+  return {key, card: c, event: e, kind, kindLabel: bcT(kind) || kind, war, title, d0, d1, range: bcRange(d0, d1),
+    camps: [A, B], campNames: [campName(A), campName(B)], campText: [campText(A), campText(B)],
+    bandStyle: `background:linear-gradient(90deg,${bcStops(A, 0, 50)},${bcStops(B, 50, 100)})`,
+    vs: `<div class="bc-vs"><span class="bc-ca">${campName(A)}</span><em>${esc(bcT('vs'))}</em><span class="bc-cb">${campName(B)}</span></div>`,
+    chart: bcChart(A, B),
+    sides: `<div class="bc-sides"><div>${A.map(bcSideBlock).join('')}</div><div>${B.map(bcSideBlock).join('')}</div></div>`,
+    hasCommanders: [...A, ...B].some(s => (s.commanders || []).length),
+    setting: setting ? `<div class="bc-sec"><h4>${bcT('setting')}</h4><p class="bc-p">${bcLk(setting)}</p></div>` : '',
+    phases: ps.length ? `<div class="bc-sec"><h4>${bcT('unfold')}</h4>${bcPhases(c)}</div>` : '',
+    outcome: out ? `<div class="bc-out"><h4>${bcT('outcome')}</h4><p>${bcLk(out)}</p></div>` : '',
+    why: why ? `<div class="bc-why"><h4>${bcT('why')}</h4><p>${bcLk(why)}</p></div>` : '',
+    aftermath: aft ? `<div class="bc-sec"><h4>${bcT('after')}</h4><p class="bc-p">${bcLk(aft)}</p></div>` : '',
+    routes, places, nLinks: (c.route_ids || []).length + (c.place_keys || []).filter(k => DOSS[k]).length,
+    watch, conf, foot: `<div class="bc-foot">${watch}${conf}</div>`,
+    note: nn ? `<details class="bc-nn"><summary>${bcT('numbers')}</summary><p>${esc(nn)}</p></details>` : '',
+    sources: bcSources(c),
+    tiles: {
+      strength: known(A, 'str') || known(B, 'str') ? [bcCampSum(A, 'str'), bcCampSum(B, 'str')] : null,
+      losses: known(A, 'loss') || known(B, 'loss') ? [bcCampSum(A, 'loss'), bcCampSum(B, 'loss')] : null,
+      days, conf: confT}
+  };
+}
+// opts.title: show the card title (default: only when it differs from the event's own title)
+function battleCardHTML(eventId, opts = {}){
+  const P = battleCardParts(eventId);
+  if (!P) return '';
+  const showTitle = opts.title || (P.title && P.event && P.title !== evTitle(P.event));
+  return `<article class="bc bc-${esc(P.kind)} bc-w${P.war}" data-bc="${esc(P.key)}">
+  <header class="bc-band" style="${P.bandStyle}">
+    <div class="bc-k"><span>${esc(P.kindLabel)}</span><span>${esc(P.range)} ${esc(bcT('os'))}</span></div>
+    ${P.vs}
   </header>
-  <div class="bc-body">`;
-  if (showTitle) h += `<h3 class="bc-title">${esc(title)}</h3>`;
-  h += bcChart(A, B);
-  h += `<div class="bc-sides"><div>${A.map(bcSideBlock).join('')}</div><div>${B.map(bcSideBlock).join('')}</div></div>`;
-  const setting = bcTx(c, 'setting');
-  if (setting) h += `<div class="bc-sec"><h4>${bcT('setting')}</h4><p class="bc-p">${bcLk(setting)}</p></div>`;
-  if (ps.length) h += `<div class="bc-sec"><h4>${bcT('unfold')}</h4>${bcPhases(c)}</div>`;
-  const out = bcTx(c, 'outcome');
-  if (out) h += `<div class="bc-out"><h4>${bcT('outcome')}</h4><p>${bcLk(out)}</p></div>`;
-  const why = bcTx(c, 'why');
-  if (why) h += `<div class="bc-why"><h4>${bcT('why')}</h4><p>${bcLk(why)}</p></div>`;
-  const aft = bcTx(c, 'aftermath');
-  if (aft) h += `<div class="bc-sec"><h4>${bcT('after')}</h4><p class="bc-p">${bcLk(aft)}</p></div>`;
-  h += bcRoutes(c) + bcPlaces(c);
-  const act = bcCanPlay() && d0 ? `<button class="btn bc-watch" data-bcplay="${esc(d0)}" title="${esc(bcT('watchT'))}">${esc(bcT('watch'))}</button>` : '';
-  const nn = bcTx(c, 'numbers_note');
-  h += `<div class="bc-foot">${act}${conf}</div>`;
-  if (nn) h += `<details class="bc-nn"><summary>${bcT('numbers')}</summary><p>${esc(nn)}</p></details>`;
-  h += bcSources(c);
-  h += `</div></article>`;
-  return h;
+  <div class="bc-body">${showTitle ? `<h3 class="bc-title">${esc(P.title)}</h3>` : ''}${P.chart}${P.sides}${P.setting}${P.phases}${P.outcome}${P.why}${P.aftermath}${P.routes}${P.places}${P.foot}${P.note}${P.sources}</div></article>`;
 }
 // several events (e.g. a battle symbol): one card per distinct card; the first open, the rest folded
 function battleCardsHTML(ids){
@@ -250,6 +275,7 @@ function bcClick(ev){
   if (!b) return;
   ev.preventDefault();
   if (typeof playSetDate !== 'function') return;
+  if (typeof pgWarTo === 'function') pgWarTo(b.dataset.bcplay);     // a 2nd-war day while the switch is on Α΄: switch first
   playSetDate(b.dataset.bcplay);
   if (typeof isNarrow === 'function' && isNarrow() && typeof setSheet === 'function') setSheet('peek');
 }

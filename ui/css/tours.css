@@ -1,4 +1,5 @@
-/* tours.css: guided story tours: the Stories tab (tour covers) and the story card over the map.
+/* tours.css: guided story tours: the shared story-card base (.tr-*; the Events war card reuses it; the Stories list's own
+   layout is lists.css #toursBody) and the running story card (in the panel on desktop, over the map on phones).
    Dec 2026 redesign: neutral surfaces, one sans family, no italics; war identity = 3px top bar + kicker + CTA
   Map pulses and routes further down are cartography: unchanged. */
 :root{--tw1:#7a2e22; --tw2:#2f4a66; --twa:#1a1d23}
@@ -67,13 +68,36 @@
 .tr-rgo:hover,.tr-row:hover .tr-rgo{background:var(--trw);color:var(--text-inv)}
 .tr-rgo svg{width:14px;height:14px;fill:currentColor;stroke:none;margin-left:2px}
 
-/* ---------- the story card (map overlay family) ---------- */
-.tour-card{position:absolute;z-index:120;right:64px;top:60px;width:clamp(288px,42%,384px);display:flex;flex-direction:column;
-  background:var(--overlay);color:var(--text);border-radius:var(--r-lg);border:1px solid rgba(16,24,40,.08);overflow:hidden;
+/* ---------- the story card ----------
+   Desktop: at the top of the floating panel (#tourSlot, tours.js tourMount), part of the panel: a bordered block, no shadow.
+   Phone: floating over the map just above the timeline strip (#view > .tour-card; tourLayout sets bottom and max-height). */
+.tour-card{position:relative;display:flex;flex-direction:column;min-height:0;
+  background:var(--surface);color:var(--text);border-radius:var(--r-lg);border:1px solid rgba(16,24,40,.08);overflow:hidden;
   box-shadow:var(--sh-3);font-family:var(--font);
   animation:tcIn .35s cubic-bezier(.2,.8,.2,1)}
 @keyframes tcIn{from{opacity:0;transform:translateY(8px) scale(.985)}}
-.tour-card:before{content:'';position:absolute;left:0;right:0;top:0;height:3px;background:var(--trw)}
+.tour-card:before{content:'';position:absolute;left:0;right:0;top:0;height:4px;background:var(--trw)}
+/* floating over the map (phones; also the desktop fallback if the panel has no slot) */
+#view > .tour-card{position:absolute;z-index:var(--z-tour);right:64px;top:60px;width:clamp(288px,42%,384px)}
+/* in the panel */
+.tour-slot{flex:none;display:flex;flex-direction:column;min-height:0;padding-top:12px}
+.tour-slot .tour-card{margin:0 12px 12px;box-shadow:none;border:1px solid var(--line);max-height:none;animation:tcSlot .25s cubic-bezier(.2,.8,.2,1)}
+@keyframes tcSlot{from{opacity:0;transform:translateY(-4px)}}
+
+/* ---------- the panel while a story runs (desktop): brand row + the story card; the lists step away ----------
+   Its page ("Περισσότερα →", or a click on the map) opens under the card; the card then gives up room and scrolls. */
+@media (min-width:861px){
+  body.touring #side :is(#sideSearch,#tabs){display:none}
+  body.touring #side .pane:not(#pane-info){display:none}
+  body.touring #side:not([data-tab="info"]){bottom:auto}
+  body.touring #side:not([data-tab="info"]) #pane-info{display:none}
+  body.touring #side[data-tab="info"] .tour-slot{flex:0 1 auto;max-height:60%}   /* most steps whole; a longer text scrolls with a fade */
+  body.touring #side[data-tab="info"] .tour-slot .tour-card{flex:0 1 auto}
+  body.touring #side[data-tab="info"] .tour-slot .tc-body{min-height:72px}
+  body.touring #side[data-tab="info"] .tour-slot :is(.tc-keys){display:none}
+  body.touring #side[data-tab="info"] .tour-slot .tc-f{padding:8px 16px 12px}
+  body.touring #side > .tour-slot{border-top:1px solid var(--line)}
+}
 .tc-h{display:flex;align-items:flex-start;gap:8px;padding:12px 8px 0 16px}
 .tc-k{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;padding-top:6px}
 .tc-tour{font:600 11px/1.3 var(--font);text-transform:uppercase;letter-spacing:.06em;color:var(--trw);overflow:hidden;
@@ -93,7 +117,11 @@
 .tc-date .d-ns{color:var(--text-3)}
 .tc-t{font:600 20px/1.25 var(--font-display);margin:0 0 8px;color:var(--text);letter-spacing:-.01em;text-wrap:balance}
 .tc-p{font:400 15px/1.6 var(--font);color:var(--text-2);margin:0;hyphens:auto;text-wrap:pretty}
-.tc-more{display:inline-flex;align-items:center;border:0;background:none;margin:8px 0 0 -6px;padding:4px 6px;border-radius:var(--r-sm);
+/* the text scrolls inside a short card: a fade at the bottom edge while more is below (tours.js tourFade) */
+.tc-body.tc-ovf{-webkit-mask-image:linear-gradient(#000 calc(100% - 28px),transparent);mask-image:linear-gradient(#000 calc(100% - 28px),transparent)}
+/* "Περισσότερα →" sits under the text, outside the scrolling part: never clipped */
+.tc-morerow{flex:none;padding:4px 16px 0}
+.tc-more{display:inline-flex;align-items:center;border:0;background:none;margin:0 0 0 -6px;padding:4px 6px;border-radius:var(--r-sm);
   color:var(--accent);font:600 13px/1.35 var(--font);cursor:pointer;transition:background .12s ease}
 .tc-more:hover{background:var(--accent-soft)}
 
@@ -135,8 +163,6 @@
 
 /* while a tour runs: no stray callout over the story */
 body.touring #callout{display:none!important}
-/* desktop: the story card sits where the expanded legend is; step the legend away while a tour runs */
-@media (min-width:861px){ body.touring #legend{visibility:hidden} }
 
 /* ---------- on the map: routes and pulsing places ---------- */
 #g-army .adv.tour-hot{animation:tourRoute 2.6s ease-in-out infinite}
@@ -153,13 +179,13 @@ body.touring #callout{display:none!important}
 @keyframes tpWave{0%{r:calc(8px * var(--k,1));opacity:.85}100%{r:calc(44px * var(--k,1));opacity:0}}
 @media (prefers-reduced-motion:reduce){ .tour-card{animation:none} .tp-wave{display:none} #g-army .adv.tour-hot{animation:none} }
 
-/* ---------- phones: a compact sheet above the sidebar sheet ---------- */
+/* ---------- phones: a compact card floating above the timeline strip and the sheet ---------- */
 @media (max-width:860px){
   .tr-rgo{width:40px;height:40px}
   .tr-rgo svg{width:16px;height:16px}
   .tr-row{min-height:48px}
   .tr-go{height:40px}
-  .tour-card{left:8px;right:8px;top:auto;bottom:120px;width:auto;border-radius:var(--r-lg);max-height:46vh}
+  #view > .tour-card{left:8px;right:8px;top:auto;bottom:120px;width:auto;border-radius:var(--r-lg);max-height:46vh}
   .tc-h{padding:4px 4px 0 16px}
   .tc-k{padding-top:8px}
   .tc-x,.tc-fold{width:40px;height:40px}
@@ -167,7 +193,7 @@ body.touring #callout{display:none!important}
   .tc-body{padding:4px 16px 0}
   .tc-t{font-size:17px;line-height:1.25;margin-bottom:4px}
   .tc-p{font-size:14px;line-height:1.5}
-  .tc-more{margin-top:4px}
+  .tc-morerow{padding:2px 16px 0}
   .tc-dots{padding:4px 12px 0}
   .td{flex-basis:32px;height:32px}
   .td.on{flex-basis:36px}
@@ -178,8 +204,12 @@ body.touring #callout{display:none!important}
   .tc-ico{left:20px;width:14px;height:14px}
   .tc-auto span{display:none}
   .tc-keys{display:none}
-  .tour-card.folded .tc-body,.tour-card.folded .tc-dots{display:none}
-  .tour-card.folded .tc-fold svg{transform:rotate(180deg)}
+  .tour-card:is(.folded,.autofold) :is(.tc-body,.tc-dots,.tc-morerow){display:none}
+  .tour-card:is(.folded,.autofold) .tc-fold svg{transform:rotate(180deg)}
+  /* little room above the sheet (tours.js tourLayout): beside the control column instead of over it; none: away */
+  #view > .tour-card.tc-side{right:58px}
+  #view > .tour-card.tc-side .tc-dots{display:none}      /* the room goes to the text; Back and Next stay */
+  #view > .tour-card.tc-off{display:none}
 }
 
 /* a narrow card (small desktop windows): the auto-play label folds away */

@@ -180,19 +180,28 @@ function paintCallout(){
   if (!CALL || !CALL.title){ c.hidden = true; return; }
   c.innerHTML = `<button class="co-main" title="Show the details in the Info tab"><b>${esc(CALL.title)}</b>${CALL.sub ? `<span>${esc(CALL.sub)}</span>` : ''}</button><button class="co-x" title="Clear (Esc)" aria-label="Clear">×</button>`;
   c.hidden = false;
-  c.querySelector('.co-main').onclick = () => { setTab('info'); if (isNarrow()) setSheet('half'); };
+  c.querySelector('.co-main').onclick = () => { setTab('info'); if (isNarrow()) setSheet('half'); };   // setTab also opens a collapsed panel
   c.querySelector('.co-x').onclick = () => closeSelection();
   placeCallout();
 }
 function placeCallout(){
   const c = $('#callout');
   if (!CALL || c.hidden) return;
-  const [x0, y0, x1, y1] = CALL.b, vw = view.clientWidth;
+  const [x0, y0, x1, y1] = CALL.b, R = visibleViewRect();     // kept inside the free area (not under the panel or the dock)
   const cx = (x0 + x1) / 2 * S + TX, top = y0 * S + TY - 12;
   const w = c.offsetWidth, h = c.offsetHeight;          // all reads before the writes: one layout, not three
-  c.style.left = clamp(cx - w / 2, 8, vw - w - 8) + 'px';
-  c.classList.toggle('below', top - h < 8);
-  c.style.top = (top - h < 8 ? y1 * S + TY + 14 : Math.max(8, top - h)) + 'px';
+  const rr = isNarrow() ? 64 : 0;                       // phones: keep clear of the right control column (INSETS.r is 0 there)
+  const lo = R.x + 8, hi = Math.max(lo, R.x + R.w - rr - w - 8), floor = R.y + R.h - h - 8;   // floor: above the dock / the sheet
+  let below = top - h < R.y + 8, t = below ? y1 * S + TY + 14 : top - h;
+  if (below && t > floor){ below = false; t = Math.max(R.y + 8, Math.min(top - h, floor)); }   // no room under it either: above, held in the free area
+  else if (!below && t > floor) t = Math.max(R.y + 8, floor);                                 // the item itself is under the dock
+  let left = clamp(cx - w / 2, lo, hi);
+  // desktop: the callout stays clear of the legend at the bottom right (it would paint over it: z-callout > z-chrome)
+  const lg = !isNarrow() && $('#legend'), lr = lg && !lg.hidden && lg.getClientRects().length ? lg.getBoundingClientRect() : null;
+  if (lr && left + w > lr.left - 8 && t < lr.bottom && t + h > lr.top) left = Math.max(lo, lr.left - 8 - w);
+  c.style.left = left + 'px';
+  c.classList.toggle('below', below);
+  c.style.top = t + 'px';
 }
 
 function selectLabel(o, fly = true, opts = {}){
@@ -227,7 +236,7 @@ function setMode(m){
   ov.classList.toggle('dig', m !== 'paper'); ov.classList.toggle('blend', m === 'blend'); ov.classList.toggle('paper', m === 'paper');
   view.classList.toggle('dig', m !== 'paper');
   world.style.setProperty('--scan', m === 'blend' ? SCAN_OP : 1);
-  $$('[data-mode]').forEach(b => b.classList.toggle('on', b.dataset.mode === m));
+  $$('#modeSeg [data-mode]').forEach(b => b.classList.toggle('on', b.dataset.mode === m));
   $('#optBoxes').checked = m === 'paper';
   if (typeof applyModeLayers === 'function') applyModeLayers();
   const hint = {paper:'The photographed wall map. Turn on vector layers below to draw on top of it.',
@@ -263,38 +272,45 @@ async function initPaper(){
 // the area the whole view shows: the sheet + the drawn extensions, or only the main map's rectangle (sheets.js focus)
 const mainOnly = () => typeof FOCUS !== 'undefined' && FOCUS === 'main';
 function fitBox(){ return mainOnly() ? MAIN_RECT : [0, 0, WORLD_W || META.W, WORLD_H || META.H]; }
+// the whole map, framed inside the free area (shell.js INSETS: not under the panel, the sheet or the timeline dock)
 function fit(){
-  const vw = view.clientWidth, vh = view.clientHeight, [x0, y0, x1, y1] = fitBox(), ww = x1 - x0, wh = y1 - y0;
-  S = Math.min(vw / ww, vh / wh) * .98; TX = (vw - ww * S) / 2 - x0 * S; TY = (vh - wh * S) / 2 - y0 * S;
+  const {x, y, w, h} = visibleViewRect(), [x0, y0, x1, y1] = fitBox(), ww = x1 - x0, wh = y1 - y0;
+  S = Math.min(w / ww, h / wh) * .98; TX = x + (w - ww * S) / 2 - x0 * S; TY = y + (h - wh * S) / 2 - y0 * S;
 }
-// zooming out stops at half the whole map (or, in the Main map view, a little beyond its rectangle)
-function clampS(s){ const [x0, y0, x1, y1] = fitBox(), mn = Math.min(view.clientWidth / (x1 - x0), view.clientHeight / (y1 - y0)) * (mainOnly() ? .9 : .5); return Math.max(mn, Math.min(4, s)); }
+// zooming out stops at half the whole map (or, in the Main map view, a little beyond its rectangle), measured on the
+// free area (at least half the view, so a tall phone sheet does not let the map shrink to a stamp)
+function clampS(s){
+  const [x0, y0, x1, y1] = fitBox(), {w, h} = visibleViewRect(), fw = Math.max(w, view.clientWidth * .5), fh = Math.max(h, view.clientHeight * .5);
+  const mn = Math.min(fw / (x1 - x0), fh / (y1 - y0)) * (mainOnly() ? .9 : .5);
+  return Math.max(mn, Math.min(4, s));
+}
 function zoomAt(px, py, f){
   const ns = clampS(S * f); f = ns / S;
   TX = px - (px - TX) * f; TY = py - (py - TY) * f; S = ns; render();
 }
-function visibleViewRect(){        // part of the view not covered by the bottom sheet
+// the free map area {x, y, w, h} in view px: the part not covered by the panel, the phone sheet or the timeline dock.
+// It reads the insets cached by shell.js (no layout reads of the panels: flights call it).
+function visibleViewRect(){
+  const I = (typeof INSETS !== 'undefined' && INSETS) || {l: 0, t: 0, r: 0, b: 0};
   const vw = view.clientWidth, vh = view.clientHeight;
-  let h = vh;
-  if (isNarrow()){ const sh = $('#side').getBoundingClientRect(); h = Math.max(160, sh.top - view.getBoundingClientRect().top); }
-  return {w: vw, h};
+  return {x: I.l, y: I.t, w: Math.max(160, vw - I.l - I.r), h: Math.max(160, vh - I.t - I.b)};
 }
-let anim = null, FLYING = false;
+let anim = null, FLYING = false, FLY = null;      // FLY: the running flight's target (shell.js shifts it when the free area changes mid-flight)
 function flyTo(b, opts = {}){
   if (!META) return;
   // a place outside the main map brings the whole sheet back
   if (mainOnly() && !opts.keepFocus){ const cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2;
     if (cx < MAIN_RECT[0] || cx > MAIN_RECT[2] || cy < MAIN_RECT[1] || cy > MAIN_RECT[3]) focusMap('all', false); }
-  const [x0, y0, x1, y1] = b, {w: vw, h: vh} = visibleViewRect();
+  const [x0, y0, x1, y1] = b, {x: rx, y: ry, w: vw, h: vh} = visibleViewRect();
   const pad = opts.pad != null ? opts.pad : 4;
   const ts = opts.scale ? clampS(opts.scale) : opts.keepScale ? S : clampS(Math.min(vw / ((x1 - x0) * pad + 1400), vh / ((y1 - y0) * pad + 1100), opts.maxS || .6));
-  const tx = vw / 2 - (x0 + x1) / 2 * ts, ty = vh / 2 - (y0 + y1) / 2 * ts;
-  const s0 = S, x0_ = TX, y0_ = TY, t0 = performance.now(), dur = opts.dur || 650;
+  const tx = rx + vw / 2 - (x0 + x1) / 2 * ts, ty = ry + vh / 2 - (y0 + y1) / 2 * ts;
+  const s0 = S, x0_ = TX, y0_ = TY, t0 = performance.now(), dur = opts.dur || 650, F = FLY = {tx, ty};
   cancelAnimationFrame(anim); FLYING = true;
   const step = now => {
     let k = Math.min(1, (now - t0) / dur); k = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
-    S = s0 + (ts - s0) * k; TX = x0_ + (tx - x0_) * k; TY = y0_ + (ty - y0_) * k; render();
-    if (k < 1) anim = requestAnimationFrame(step); else { FLYING = false; settleSoon(); }
+    S = s0 + (ts - s0) * k; TX = x0_ + (F.tx - x0_) * k; TY = y0_ + (F.ty - y0_) * k; render();
+    if (k < 1) anim = requestAnimationFrame(step); else { FLYING = false; FLY = null; settleSoon(); }
   };
   anim = requestAnimationFrame(step);
 }
@@ -372,7 +388,7 @@ function settle(){
 
 let drag = null, moved = false;
 const pts = new Map();
-const UI_SEL = '.ctrl, .zoomctl, .modebar, .mapbar, .warbar, .tools, .tools-tab, #legend, #callout, #stagechip, #playbar, [data-ui]';
+const UI_SEL = '.ctrl, .zoomctl, .modebar, .mapbar, .warbar, .tools, .tools-tab, #legend, #callout, #stagechip, #playbar, .tour-card, #timeline, [data-ui]';
 view.addEventListener('pointerdown', e => {
   if (e.target.closest(UI_SEL)) return;
   pts.set(e.pointerId, {x: e.clientX, y: e.clientY});
@@ -395,7 +411,7 @@ view.addEventListener('pointermove', e => {
 const up = e => { pts.delete(e.pointerId); if (!pts.size){ drag = null; view.classList.remove('drag'); setTimeout(() => moved = false, 0); } else { const p = [...pts.values()][0]; drag = {x: p.x, y: p.y, tx: TX, ty: TY}; } };
 view.addEventListener('pointerup', up); view.addEventListener('pointercancel', up);
 view.addEventListener('wheel', e => {
-  if (e.target.closest('#legend')) return;
+  if (e.target.closest(UI_SEL)) return;                  // popovers, the legend, the story card scroll themselves
   e.preventDefault(); const r = view.getBoundingClientRect();
   const dy = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaY, x = e.clientX - r.left, y = e.clientY - r.top;
   // a mouse wheel moves in big notches: glide to the new scale. Trackpads and pinches already send small, smooth steps.
@@ -422,7 +438,7 @@ function zoomStep(now){
 }
 function zoomStop(){ if (ZM.raf){ cancelAnimationFrame(ZM.raf); ZM.raf = 0; } }
 view.addEventListener('pointerdown', zoomStop, true);
-addEventListener('resize', () => { render(); placeCallout(); });
+addEventListener('resize', () => { if (typeof shellResize === 'function') shellResize(); render(); placeCallout(); });   // shell.js: keep the centre, refit on a phone ⇄ desktop flip
 
 /* cursor position in degrees (vectors/georef.json), main map only */
 let GEOREF = null, hudBase = '';
@@ -451,9 +467,11 @@ view.addEventListener('scroll', () => { if (view.scrollLeft || view.scrollTop){ 
 
 /* ---------------- zoom buttons and full screen ---------------- */
 function zoomCenter(f){
-  const {w, h} = visibleViewRect();
-  zoomSmooth(w / 2, h / 2, f);
+  const {x, y, w, h} = visibleViewRect();
+  zoomSmooth(x + w / 2, y + h / 2, f);
 }
+// the whole map again (the map chosen in Map tools), framed in the free area
+function zoomHome(){ if (typeof focusMap === 'function') focusMap(typeof FOCUS !== 'undefined' ? FOCUS : 'all', true); else { fit(); render(); settleSoon(); } }
 function toggleFullscreen(){
   const d = document;
   if (d.fullscreenElement || d.webkitFullscreenElement) (d.exitFullscreen || d.webkitExitFullscreen).call(d);
@@ -474,6 +492,7 @@ function syncFsBtn(){
 }
 $('#zin').onclick = () => zoomCenter(1.6);
 $('#zout').onclick = () => zoomCenter(1 / 1.6);
+if ($('#zhome')) $('#zhome').onclick = zoomHome;
 $('#zfit').onclick = toggleFullscreen;
 document.addEventListener('fullscreenchange', () => { syncFsBtn(); setTimeout(() => { render(); if (typeof placeCallout === 'function') placeCallout(); }, 120); });
 document.addEventListener('webkitfullscreenchange', syncFsBtn);
@@ -482,4 +501,5 @@ document.addEventListener('keydown', e => {
   if (e.key === '+' || e.key === '=') zoomCenter(1.6);
   else if (e.key === '-' || e.key === '_') zoomCenter(1 / 1.6);
   else if (e.key === 'f' || e.key === 'F') toggleFullscreen();
+  else if (e.key === '0') zoomHome();
 });

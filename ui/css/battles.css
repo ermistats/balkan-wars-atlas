@@ -1,4 +1,6 @@
-/* battles.css: rich battle cards in the History tab (battles.js). Dec 2026 redesign: design_system.md 2 + 4.5 */
+/* battles.css: rich battle cards in the History tab (battles.js). Dec 2026 redesign: design_system.md 2 + 4.5.
+   The same pieces also fill the tabs of a battle page (panel.js pgBattle, article.pg-battle): there they have no outer
+   card frame and take the page's padding; the page header carries the band as a thin split bar (pages.css .pg-bh .pg-split). */
 .bc{margin:16px 0 8px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surface);overflow:hidden;box-shadow:var(--sh-1);container:bcard / inline-size}
 .bc-more .bc{margin-top:4px}
 
@@ -16,7 +18,7 @@
 /* body */
 .bc-body{padding:16px}
 .bc-title{font:600 var(--fs-lg)/1.25 var(--font);letter-spacing:-.005em;color:var(--text);margin:0 0 8px;text-wrap:balance}
-.bc h4{font:600 var(--fs-2xs)/1.2 var(--font);text-transform:uppercase;letter-spacing:.06em;color:var(--text-3);margin:0 0 8px}
+:is(.bc,.pg-battle) h4{font:600 var(--fs-2xs)/1.2 var(--font);text-transform:uppercase;letter-spacing:.06em;color:var(--text-3);margin:0 0 8px}
 .bc-sec{margin-top:24px}
 .bc-p{font:400 var(--fs-md)/var(--lh-prose) var(--font);color:var(--text-2);margin:0;text-wrap:pretty}
 
@@ -93,8 +95,8 @@
 .bc-out p,.bc-why p{margin:0;font:400 var(--fs-base)/1.55 var(--font);color:var(--text-2);text-wrap:pretty}
 
 /* route and place chips (chip spec 2.3; long labels end in an ellipsis) */
-.bc .bc-chips .chip{display:block;max-width:100%;height:28px;padding:0 10px;line-height:26px;font-size:var(--fs-xs);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bc .bc-chips .chip i{display:inline-block;vertical-align:middle;width:8px;height:8px;margin:-2px 6px 0 0}
+:is(.bc,.pg-battle) .bc-chips .chip{display:block;max-width:100%;height:28px;padding:0 10px;line-height:26px;font-size:var(--fs-xs);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:is(.bc,.pg-battle) .bc-chips .chip i{display:inline-block;vertical-align:middle;width:8px;height:8px;margin:-2px 6px 0 0}
 
 /* footer: action + confidence, then the two disclosures */
 .bc-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-top:24px;padding-top:16px;border-top:1px solid var(--line)}
@@ -130,13 +132,22 @@
 .bc-more>summary:focus-visible{outline:2px solid var(--focus-c);outline-offset:-2px;border-radius:var(--r)}
 .bc-more[open]{padding-bottom:4px}
 
+/* ---------------- the card's pieces inside a battle page ---------------- */
+.pg-battle .pg-body{container:bcard / inline-size}
+.pg-battle .bc-chart{margin-top:20px;padding:4px 14px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surface)}
+.pg-battle .pg-body>.bc-chart:first-child{margin-top:0}
+.pg-battle .bc-sides{margin-top:20px}
+.pg-battle .bc-out{margin-top:20px}
+.pg-battle .bc-nn{margin-top:24px;padding-top:12px;border-top:1px solid var(--line)}
+.pg-battle .bc-sec+.isec,.pg-battle .bc-sec+.bc-nn{margin-top:28px}
+
 @media (max-width:860px){
   .bc-p{font-size:14.5px}
 }
 @media (pointer:coarse){
   .bc-tl{--bc-dh:32px}
   .bc-day{padding:0 12px}
-  .bc .bc-chips .chip{height:32px;line-height:30px}
+  :is(.bc,.pg-battle) .bc-chips .chip{height:32px;line-height:30px}
   .bc-nn>summary,.bc details.bc-src>summary.sh{min-height:40px}
 }
 @media (max-width:380px){

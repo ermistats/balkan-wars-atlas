@@ -1,0 +1,136 @@
+/* lists.css: the Places list and the Stories list inside the floating panel.
+   Tokens only (app.css :root); the kind colours (CATS, inline --kc)
+   and the war colours (--tw1/--tw2/--twa) are data colours, used as they are. Loaded after tours.css and timeline.css. */
+
+/* ==================================== Places (#pane-places) ==================================== */
+
+/* ---------- head: the kind dropdown, full width, with its count on the right ---------- */
+#pane-places .pane-head{flex:none;padding:12px 12px 8px;border-bottom:0;background:var(--surface);gap:0}
+#pane-places .tlx-bar{display:flex;gap:8px;align-items:stretch;margin:0}
+/* the dropdown (copied from the Events filters and scoped here, so a change in timeline.css cannot break it) */
+#pane-places .tlx-dd{position:relative;flex:1;min-width:0}
+#pane-places .tlx-ddb{width:100%;height:40px;display:flex;align-items:center;gap:8px;padding:0 10px 0 12px;border:1px solid var(--line-2);border-radius:var(--r-lg);
+  background:var(--surface);cursor:pointer;font:600 13px/1.2 var(--font);color:var(--text);text-align:left;transition:border-color .12s ease,background-color .12s ease}
+#pane-places .tlx-ddb span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#pane-places .tlx-ddb em{flex:none;display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:var(--r-pill);background:var(--surface-3);
+  font:600 12px/1 var(--font);font-style:normal;color:var(--text-2);font-variant-numeric:tabular-nums}
+#pane-places .tlx-ddb svg{flex:none;width:16px;height:16px;fill:none;stroke:var(--text-3);stroke-width:1.8;transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+#pane-places .tlx-ddb[aria-expanded="true"] svg{transform:rotate(180deg)}
+#pane-places .tlx-ddb:hover{border-color:var(--line-strong);background:var(--hover)}
+#pane-places .tlx-ddb.set{background:var(--accent-soft);border-color:var(--accent-soft-2);color:var(--accent)}
+#pane-places .tlx-ddb.set em{background:var(--surface);color:var(--accent)}
+#pane-places .tlx-ddb.set svg{stroke:var(--accent)}
+#pane-places .tlx-ddm{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:20;padding:4px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);
+  box-shadow:var(--sh-3);max-height:min(400px, 60vh);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line-2) transparent}
+#pane-places .tlx-ddm[hidden]{display:none}
+#pane-places .tlx-ddm button{width:100%;min-height:36px;display:flex;align-items:center;gap:8px;padding:6px 10px;border:0;border-radius:var(--r-sm);background:none;
+  font:500 13px/1.3 var(--font);color:var(--text-2);cursor:pointer;text-align:left}
+#pane-places .tlx-ddm button span{flex:1;min-width:0}
+#pane-places .tlx-ddm button em{font:400 12px/1 var(--font);font-style:normal;color:var(--text-3);font-variant-numeric:tabular-nums}
+#pane-places .tlx-ddm button:hover{background:var(--hover);color:var(--text)}
+#pane-places .tlx-ddm button.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+#pane-places .tlx-ddm button.on em{color:var(--accent)}
+#pane-places .tlx-ddsep{margin:4px 6px;padding:8px 4px 4px;border-top:1px solid var(--line);font:600 11px/1.2 var(--font);text-transform:uppercase;letter-spacing:.06em;color:var(--text-3)}
+#pane-places .tlx-ddm button:focus-visible,#pane-places .tlx-ddb:focus-visible{outline:2px solid var(--focus-c);outline-offset:-2px}
+/* the search button: phones only (on desktop the field is always in the panel head) */
+#pane-places .tlx-sbtn{flex:none;width:40px;height:40px;display:grid;place-items:center;padding:0;border:1px solid var(--line-2);border-radius:var(--r-lg);background:var(--surface);
+  cursor:pointer;color:var(--text-3);transition:border-color .12s ease,background-color .12s ease,color .12s ease}
+#pane-places .tlx-sbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6}
+#pane-places .tlx-sbtn:hover{border-color:var(--line-strong);color:var(--text)}
+#pane-places .tlx-sbtn.on{background:var(--accent-soft);border-color:var(--accent-soft-2);color:var(--accent)}
+@media (min-width:861px){ #pane-places .tlx-bar #plSearchBtn{display:none} }
+
+/* ---------- the list: sticky 40 px section heads, 56 px rows ---------- */
+#placeList{padding:0 0 16px}
+#placeList .pl-g + .pl-g{margin-top:4px}
+#placeList .pl-h{position:sticky;top:0;z-index:2;width:100%;height:40px;display:flex;align-items:center;gap:8px;padding:0 16px 0 12px;
+  border:0;border-bottom:1px solid var(--line);background:var(--surface);cursor:pointer;text-align:left;
+  font:600 13px/1.2 var(--font);letter-spacing:0;text-transform:none;color:var(--text);transition:background-color .12s ease}
+#placeList .pl-h svg{flex:none;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;color:var(--text-3);transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+#placeList .pl-h.folded svg{transform:rotate(-90deg)}
+#placeList .pl-hk{flex:none;width:10px;height:10px;border-radius:3px;background:var(--kc)}
+#placeList .pl-h b{flex:1;min-width:0;font:inherit;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#placeList .pl-h em{flex:none;display:inline-flex;align-items:center;height:20px;padding:0 7px;border-radius:var(--r-pill);background:var(--surface-3);
+  font:600 12px/1 var(--font);font-style:normal;color:var(--text-2);font-variant-numeric:tabular-nums}
+#placeList .pl-h:hover{background:var(--hover)}
+#placeList .pl-h.folded{border-bottom-color:var(--line)}
+
+#placeList .pl{position:relative;display:flex;align-items:center;gap:12px;min-height:56px;margin:2px 8px 0;padding:8px 8px 8px 8px;border:0;border-radius:var(--r);
+  cursor:pointer;transition:background-color .12s ease}
+#placeList .pl-h + .pl{margin-top:6px}
+#placeList .pl:hover{background:var(--hover)}
+#placeList .pl.sel{background:var(--sel-c);box-shadow:inset 3px 0 0 var(--accent)}
+#placeList .pl-k{flex:none;width:32px;height:32px;display:grid;place-items:center;border-radius:var(--r);
+  background:color-mix(in srgb, var(--kc) 14%, var(--surface));box-shadow:inset 0 0 0 1px color-mix(in srgb, var(--kc) 22%, transparent)}
+#placeList .pl-k .pl-dot{width:10px;height:10px;border-radius:50%;background:var(--kc);box-shadow:0 0 0 2px var(--surface)}
+#placeList .pl-m{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+#placeList .pl-m b{font:600 14px/1.3 var(--font);color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#placeList .pl-m > span{font:400 12px/1.35 var(--font);color:var(--text-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#placeList .pl-m > span:empty{display:none}
+#placeList .pl-r{flex:none;display:flex;align-items:center;gap:8px}
+#placeList .pl-r em{font-style:normal;font-size:12px;color:var(--text-3)}
+#placeList .pl-imp{display:inline-flex;gap:2px;align-items:flex-end;height:12px}
+#placeList .pl-imp b{width:3px;background:var(--line-2);border-radius:1px}
+#placeList .pl-imp b.on{background:var(--text-3)}
+/* the events badge: "N γεγ."; rows without one keep their pips in the same column */
+#placeList .nev{min-width:52px;height:22px;display:inline-flex;align-items:center;justify-content:center;padding:0 8px;border-radius:var(--r-pill);
+  background:var(--surface-3);font:600 11.5px/1 var(--font);font-style:normal;color:var(--text-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+#placeList .pl.sel .nev{background:var(--surface)}
+#placeList .pl-r > .pl-imp:last-child{margin-right:60px}
+#placeList .pl-dup{font:600 12px/1 var(--font);font-style:normal;color:var(--text-3);font-variant-numeric:tabular-nums}
+/* show all / show fewer: text buttons aligned with the names */
+#placeList .pl-more{display:block;width:max-content;max-width:calc(100% - 72px);margin:4px 16px 8px 54px;padding:6px;border:0;border-radius:var(--r-sm);background:none;
+  font:600 13px/1.3 var(--font);color:var(--accent);cursor:pointer;text-align:left}
+#placeList .pl-more span{margin-left:4px;font-weight:500;color:var(--text-3);font-variant-numeric:tabular-nums}
+#placeList .pl-more:hover{background:var(--accent-soft);color:var(--accent-hover)}
+#placeList .pl-more.less{color:var(--text-3);font-weight:500}
+#placeList .pl-more.less:hover{background:var(--hover);color:var(--text)}
+#placeList .hint.pad{padding:16px}
+#placeList .pl:focus-visible,#placeList .pl-h:focus-visible,#placeList .pl-more:focus-visible{outline:2px solid var(--focus-c);outline-offset:-2px}
+
+/* ==================================== Stories (#toursBody) ==================================== */
+#toursBody{padding:0 0 24px}
+#toursBody .tr-head{padding:16px 16px 0}
+#toursBody .tr-head h2{margin:0 0 4px;font:600 20px/1.2 var(--font-display);letter-spacing:-.005em;color:var(--text)}
+#toursBody .tr-head p{margin:0;font:400 13px/1.5 var(--font);color:var(--text-3);text-wrap:pretty}
+#toursBody .tr-sech{margin:20px 16px 8px}
+#toursBody .tr-list{gap:12px;padding:0 12px}
+
+/* the main story of each war: a large card under an 8 px war band */
+#toursBody .tr-card{padding:20px 16px 16px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surface);box-shadow:var(--sh-1)}
+#toursBody .tr-card:before{height:8px;background:var(--trw)}
+#toursBody .tr-card:hover{border-color:var(--line-2);box-shadow:var(--sh-2)}
+#toursBody .tr-card.live{border-color:var(--accent-soft-2);background:var(--sel-c)}
+#toursBody .tr-band{margin:0 0 6px}
+#toursBody .tr-card .tr-war{color:var(--trw)}
+#toursBody .tr-card h3,#toursBody .tr-card.tr-main h3{font:600 17px/1.3 var(--font);letter-spacing:-.005em;color:var(--text)}
+#toursBody .tr-sub{margin-top:2px;font:400 12.5px/1.35 var(--font);color:var(--text-3)}
+#toursBody .tr-cover{margin:10px 0 12px;font:400 13.5px/1.5 var(--font);color:var(--text-2);-webkit-line-clamp:2}
+/* one tick per step (filled up to the current step while that story runs) */
+#toursBody .tr-steps{display:flex;gap:3px;margin:0 0 12px}
+#toursBody .tr-steps i{flex:1;height:4px;border-radius:2px;background:var(--surface-3)}
+#toursBody .tr-steps i.done{background:color-mix(in srgb, var(--trw) 55%, var(--surface))}
+#toursBody .tr-steps i.on{background:var(--trw)}
+#toursBody .tr-foot{gap:12px}
+#toursBody .tr-meta{min-width:0}
+#toursBody .tr-go{height:40px;padding:0 14px 0 16px;border-radius:var(--r)}
+
+/* the other stories of each war: rows in one card, under a war heading */
+#toursBody .tr-sech.w1,#toursBody .tr-sech.w2{color:var(--text-2)}
+#toursBody .tr-subs{margin:0 12px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surface);box-shadow:var(--sh-1)}
+#toursBody .tr-row{min-height:64px;gap:12px;padding:10px 12px 10px 16px}
+#toursBody .tr-row:before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:0 2px 2px 0;background:var(--trw);opacity:.85}
+#toursBody .tr-row.live{background:var(--sel-c);box-shadow:none}
+#toursBody .tr-row.live:before{background:var(--accent);opacity:1}
+#toursBody .tr-rt b{font:600 14px/1.3 var(--font)}
+#toursBody .tr-rgo{width:36px;height:36px}
+#toursBody :is(.tr-card,.tr-row):focus-visible,#toursBody :is(.tr-go,.tr-rgo):focus-visible{outline:2px solid var(--focus-c);outline-offset:2px}
+
+/* ---------- phones ---------- */
+@media (max-width:860px){
+  #pane-places .pane-head{padding:8px 12px}
+  #placeList .pl{min-height:56px}
+  #placeList .pl-h{height:44px}
+  #pane-places .tlx-ddm button{min-height:44px}
+  #toursBody .tr-rgo{width:40px;height:40px}
+}

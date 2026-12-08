@@ -1,17 +1,138 @@
-/* timeline.css: the Events tab (stages.js renderTimeline).
-   Dec 2026 redesign: neutral surfaces, one sans family, no italics, tokens only.
-   Data colours (army --c, war --tw1/--tw2) keep their hue. The dropdown/search toggle (.tlx-bar, .tlx-dd, .tlx-ddb, .tlx-ddm, .tlx-sbtn)
-   is shared with the Places tab header (#plDD, #plSearchBtn), so those rules stay generic. */
-#tlBody{padding:12px 16px 32px}
+/* timeline.css: the Events side of the timeline dock (stages.js): the drawer list (renderTimeline), the dock's popover
+   (#tlPop), the war switch (#warbar, war.js) and the Events button in the dock row, the stage chip (#stagechip), and the
+   phone strip. The dock's body (row + track) is play.css. Dec 2026 structure round:
+   New rules are scoped under #timeline or #stagechip. The list's own .tlx-* rules below are the Events list as it was;
+   the dropdown/search toggle (.tlx-bar, .tlx-dd, .tlx-ddb, .tlx-ddm, .tlx-sbtn) stays generic (Places copies its own). */
 
-/* ---------- war segmented control (2.2) ---------- */
-.tlx-seg{display:flex;gap:2px;padding:2px;margin:0 0 12px;border-radius:var(--r);background:var(--surface-3)}
-.tlx-seg button{flex:1;min-width:0;height:28px;display:flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:var(--r-sm);background:none;padding:0 8px;
-  font:500 13px/1 var(--font);color:var(--text-2);cursor:pointer;white-space:nowrap;transition:background .12s ease,color .12s ease}
-.tlx-seg button em{font:500 12px/1 var(--font);font-style:normal;color:var(--text-3);font-variant-numeric:tabular-nums}
-.tlx-seg button:hover{background:rgba(16,24,40,.04)}
-.tlx-seg button.on{background:var(--surface);color:var(--text);font-weight:600;box-shadow:var(--sh-1),0 0 0 1px rgba(16,24,40,.04)}
-.tlx-seg button.on.w1{color:var(--tw1)} .tlx-seg button.on.w2{color:var(--tw2)}
+/* ---------- the Events drawer: opens upward from the dock, over the map (8.5) ---------- */
+#timeline > #pane-events{position:absolute;left:0;bottom:calc(100% + 8px);z-index:1;width:min(420px, 100%);
+  max-height:min(62vh, calc(100vh - var(--inset-b) - 24px));overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);border:1px solid rgba(16,24,40,.08);border-radius:var(--r-lg);box-shadow:var(--sh-3);
+  scrollbar-width:thin;scrollbar-color:var(--line-2) transparent;animation:tlup .16s cubic-bezier(.2,.8,.2,1)}
+@keyframes tlup{from{opacity:0;transform:translateY(6px)}}
+#timeline #tlBody{padding:0 16px 20px}
+/* the drawer's head: Events · count · the war it lists · × (sticky) */
+#timeline .tlx-dh{position:sticky;top:0;z-index:4;display:flex;align-items:center;gap:8px;height:48px;margin:0 -16px 12px;padding:0 8px 0 16px;
+  background:var(--surface);border-bottom:1px solid var(--line)}
+#timeline .tlx-dh > b{font:600 15px/1 var(--font);color:var(--text)}
+#timeline .tlx-dh > em{min-width:22px;height:20px;padding:0 6px;border-radius:var(--r-pill);background:var(--surface-3);font:600 12px/20px var(--font);font-style:normal;
+  color:var(--text-2);text-align:center;font-variant-numeric:tabular-nums}
+#timeline .tlx-dhw{flex:1;min-width:0;font:500 12px/1.2 var(--font);color:var(--text-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#timeline .tlx-dhw.w1{color:var(--tw1)} #timeline .tlx-dhw.w2{color:var(--tw2)}
+#timeline .tlx-dx{flex:none;display:grid;place-items:center;width:32px;height:32px;padding:0;border:0;border-radius:var(--r);background:none;color:var(--text-3);cursor:pointer}
+#timeline .tlx-dx svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+#timeline .tlx-dx:hover{background:var(--hover);color:var(--text)}
+/* the phase headers stick under the drawer's head */
+#timeline #pane-events .tlx-phh{top:48px;background:var(--surface)}
+/* the war card, folded behind one line ("Για τον πόλεμο") */
+#timeline .tlx-about{margin:0 0 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+#timeline .tlx-about > summary{display:flex;align-items:center;gap:8px;min-height:36px;padding:0 12px;list-style:none;cursor:pointer;border-radius:var(--r);
+  font:600 13px/1.2 var(--font);color:var(--text)}
+#timeline .tlx-about > summary::-webkit-details-marker{display:none}
+#timeline .tlx-about > summary em{flex:1;min-width:0;font:400 12px/1.2 var(--font);font-style:normal;color:var(--text-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#timeline .tlx-about > summary::after{content:'';flex:none;width:7px;height:7px;box-sizing:border-box;border-right:1.5px solid var(--text-3);border-bottom:1.5px solid var(--text-3);
+  transform:translateY(-2px) rotate(45deg);transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+#timeline .tlx-about[open] > summary::after{transform:translateY(1px) rotate(-135deg)}
+#timeline .tlx-about > summary:hover{background:var(--hover)}
+#timeline .tlx-about.w1 > summary{box-shadow:inset 3px 0 0 var(--tw1)} #timeline .tlx-about.w2 > summary{box-shadow:inset 3px 0 0 var(--tw2)}
+#timeline .tlx-about[open] > summary{border-radius:var(--r) var(--r) 0 0;border-bottom:1px solid var(--line)}
+#timeline #tlBody .tlx-about .tlx-hero{margin:0;border:0;border-radius:0 0 var(--r) var(--r);box-shadow:none}
+#timeline #tlBody .tlx-about .tlx-hero .tr-band{display:none}
+#timeline #tlBody .tlx-about .tlx-hero .tr-meta{position:static;max-width:none;margin-right:auto}
+
+/* ---------- the popover over the dock: a cluster's events, the earlier/later events, a phase card (8.3) ---------- */
+#timeline > #tlPop{position:absolute;bottom:calc(100% + 8px);left:0;z-index:2;width:360px;max-width:100%;max-height:340px;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);border:1px solid rgba(16,24,40,.08);border-radius:var(--r-lg);box-shadow:var(--sh-3);scrollbar-width:thin;
+  animation:tlup .14s cubic-bezier(.2,.8,.2,1)}
+#timeline .tlp-h{position:sticky;top:0;z-index:1;display:flex;align-items:baseline;gap:8px;padding:10px 12px 8px;background:var(--surface);border-bottom:1px solid var(--line)}
+#timeline .tlp-h b{font:600 13px/1.3 var(--font);color:var(--text)}
+#timeline .tlp-h em{margin-left:auto;font:400 12px/1.3 var(--font);font-style:normal;color:var(--text-3);white-space:nowrap}
+#timeline .tlp-list{padding:4px}
+#timeline .tlp-r{display:grid;grid-template-columns:74px 22px minmax(0,1fr);column-gap:8px;align-items:start;width:100%;padding:6px 8px;border:0;border-radius:var(--r-sm);
+  background:none;text-align:left;cursor:pointer;color:inherit;font:inherit}
+#timeline .tlp-r:hover{background:var(--hover)}
+#timeline .tlp-r.sel{background:var(--sel-c);box-shadow:inset 3px 0 0 var(--accent-c)}
+#timeline .tlp-d{padding-top:3px;font:600 12px/1.3 var(--font);color:var(--text-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+#timeline .tlp-i{--c:var(--tw1);display:grid;place-items:center;width:22px;height:22px;border-radius:50%;border:2px solid var(--c);background:var(--surface);color:var(--c)}
+#timeline .tlp-i.w2{--c:var(--tw2)}
+#timeline .tlp-i svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#timeline .tlp-i:is(.k-battle,.k-siege){background:var(--c);color:var(--text-inv)}
+#timeline .tlp-t{display:flex;flex-direction:column;gap:2px;min-width:0;padding-top:2px}
+#timeline .tlp-t b{font:500 13px/1.3 var(--font);color:var(--text)}
+#timeline .tlp-t i{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font:400 12px/1.3 var(--font);font-style:normal;color:var(--text-3)}
+#timeline .tlp-t i s{flex:none;width:7px;height:7px;border-radius:50%;text-decoration:none}
+/* the phase card */
+#timeline > #tlPop.tlp-phc{width:380px;max-height:none;overflow:visible}
+#timeline .tlp-ph{padding:12px 14px 14px;border-top:3px solid var(--line-strong);border-radius:var(--r-lg) var(--r-lg) 0 0}
+#timeline .tlp-phc.w1 .tlp-ph{border-top-color:var(--tw1)} #timeline .tlp-phc.w2 .tlp-ph{border-top-color:var(--tw2)}
+#timeline .tlp-k{font:600 11px/16px var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--text-3);font-variant-numeric:tabular-nums}
+#timeline .tlp-phc.w1 .tlp-k{color:var(--tw1)} #timeline .tlp-phc.w2 .tlp-k{color:var(--tw2)}
+#timeline .tlp-ph h4{margin:4px 0 0;font:600 16px/1.3 var(--font);color:var(--text);letter-spacing:-.005em;text-wrap:balance}
+/* six lines at most, cut at a line (the whole summary is in the drawer: "Στη λίστα") */
+#timeline .tlp-ph p{margin:8px 0 0;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;font:400 13px/1.55 var(--font);color:var(--text-2);text-wrap:pretty}
+#timeline .tlp-n{margin-top:10px;font:400 12px/1.3 var(--font);color:var(--text-3)}
+#timeline .tlp-n b{font-weight:600;color:var(--text-2)}
+#timeline .tlp-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#timeline .tlp-btn{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface);
+  font:500 13px/1 var(--font);color:var(--text-2);cursor:pointer;white-space:nowrap;transition:background-color .12s ease,border-color .12s ease}
+#timeline .tlp-btn:hover{background:var(--hover);border-color:var(--line-strong)}
+#timeline .tlp-btn.pri{background:var(--accent-c);border-color:var(--accent-c);color:var(--text-inv);font-weight:600}
+#timeline .tlp-btn.pri:hover{background:var(--accent-hover)}
+#timeline .tlp-btn svg{width:12px;height:12px;fill:currentColor}
+#timeline :is(.tlp-r,.tlp-btn,.tlx-dx,.tlx-about > summary):focus-visible{outline:2px solid var(--focus-c);outline-offset:-2px}
+
+/* ---------- the war switch in the dock row; its menu opens upward (8.6) ---------- */
+#timeline #warbar{position:relative;inset:auto;transform:none;flex:none;display:flex;height:36px;padding:0;gap:0;margin:0;background:none;border:0;border-radius:0;box-shadow:none}
+#timeline #warbar .wb-cur{display:flex;align-items:center;gap:6px;height:36px;padding:0 10px 0 14px;border:1px solid var(--line-2);border-radius:var(--r-pill);background:var(--surface);
+  font:600 13px/1 var(--font);color:var(--text);cursor:pointer;white-space:nowrap;transition:background-color .12s ease,filter .12s ease}
+#timeline #warbar .wb-cur:hover{background:var(--hover)}
+#timeline #warbar .wb-cur b{font:inherit;font-weight:700}
+#timeline #warbar .wb-cur svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+#timeline #warbar.open .wb-cur svg{transform:rotate(180deg)}
+body[data-war="1"] #timeline #warbar .wb-cur{background:var(--tw1);border-color:var(--tw1);color:var(--text-inv)}
+body[data-war="2"] #timeline #warbar .wb-cur{background:var(--tw2);border-color:var(--tw2);color:var(--text-inv)}
+body:is([data-war="1"],[data-war="2"]) #timeline #warbar .wb-cur:hover{filter:brightness(1.12)}
+#timeline #warbar .wb-opts{display:none}
+#timeline #warbar.open .wb-opts{position:absolute;top:auto;left:auto;right:0;bottom:calc(100% + 10px);transform:none;z-index:3;display:flex;flex-direction:column;align-items:stretch;gap:2px;
+  min-width:264px;padding:4px;background:var(--surface);border:1px solid rgba(16,24,40,.08);border-radius:var(--r-lg);box-shadow:var(--sh-3);animation:tlup .14s cubic-bezier(.2,.8,.2,1)}
+#timeline #warbar.open .wb-opts button{display:flex;align-items:center;gap:4px;min-height:36px;padding:6px 10px;border:0;border-radius:var(--r-sm);background:none;cursor:pointer;
+  font:500 13px/1.2 var(--font);color:var(--text-2);text-align:left;white-space:nowrap}
+#timeline #warbar.open .wb-opts button b{font-weight:600;color:var(--text)}
+#timeline #warbar.open .wb-opts button span{margin-left:auto;padding-left:12px;font:400 12px/1 var(--font);color:var(--text-3);font-variant-numeric:tabular-nums}
+#timeline #warbar.open .wb-opts button:hover{background:var(--hover);color:var(--text)}
+#timeline #warbar.open .wb-opts button[data-war].on{background:var(--hover);color:var(--text);font-weight:600;box-shadow:inset 3px 0 0 var(--text-3)}
+#timeline #warbar.open .wb-opts button[data-war="1"].on{box-shadow:inset 3px 0 0 var(--tw1)}
+#timeline #warbar.open .wb-opts button[data-war="2"].on{box-shadow:inset 3px 0 0 var(--tw2)}
+#timeline #warbar button:focus-visible{outline:2px solid var(--focus-c);outline-offset:2px}
+
+/* ---------- the Events button (drawer) and the search button ---------- */
+#timeline .tl-listb{position:relative;flex:none;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 10px 0 12px;border:1px solid var(--line-2);border-radius:var(--r-pill);
+  background:var(--surface);font:600 13px/1 var(--font);color:var(--text);cursor:pointer;white-space:nowrap;transition:background-color .12s ease,border-color .12s ease}
+#timeline .tl-listb svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7}
+#timeline .tl-listb em{min-width:22px;height:20px;padding:0 6px;border-radius:var(--r-pill);background:var(--surface-3);font:600 12px/20px var(--font);font-style:normal;
+  color:var(--text-2);text-align:center;font-variant-numeric:tabular-nums}
+#timeline .tl-listb:hover{background:var(--hover);border-color:var(--line-strong)}
+#timeline .tl-listb.on{background:var(--accent-soft);border-color:var(--accent-soft-2);color:var(--accent-c)}
+#timeline .tl-listb.on em{background:var(--surface);color:var(--accent-c)}
+/* a filter is on: a dot on the button */
+#timeline .tl-listb.f::after{content:'';position:absolute;top:-2px;right:-2px;width:10px;height:10px;border-radius:50%;background:var(--accent-c);box-shadow:0 0 0 2px var(--surface)}
+#timeline .tl-listb:focus-visible{outline:2px solid var(--focus-c);outline-offset:2px}
+#timeline .tl-find{width:36px;height:36px;border-radius:50%}
+
+/* ---------- the stage chip: top centre of the free map area (2.1; hidden while playing, play.css) ---------- */
+#stagechip{position:absolute;top:var(--gap);left:calc(var(--inset-l) + (100vw - var(--inset-l) - var(--inset-r)) / 2);right:auto;bottom:auto;transform:translateX(-50%);
+  max-width:min(440px, calc(100vw - var(--inset-l) - var(--inset-r) - 24px));z-index:var(--z-chrome);display:flex;align-items:stretch;height:48px;overflow:hidden;
+  background:var(--surface);border:1px solid rgba(16,24,40,.08);border-radius:var(--r-lg);box-shadow:var(--sh-3);font-family:var(--font);
+  transition:left .22s cubic-bezier(.2,.8,.2,1)}
+#stagechip button{border:0;border-radius:0;background:none;cursor:pointer;color:var(--text-2);font-family:var(--font);transition:background-color .12s ease,color .12s ease}
+#stagechip .sc-b{flex:none;width:36px;padding:0;font:400 20px/1 var(--font);color:var(--text-2)}
+#stagechip .sc-m{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:2px;padding:6px 8px;text-align:left}
+#stagechip .sc-m b{font:600 14px/1.25 var(--font);color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#stagechip .sc-m span{font:400 12px/1.3 var(--font);color:var(--text-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
+#stagechip .sc-m:hover b{color:var(--accent-c)}
+#stagechip .sc-x{flex:none;width:40px;padding:0;border-left:1px solid var(--line);font:400 18px/1 var(--font);color:var(--text-3)}
+#stagechip :is(.sc-b,.sc-x):hover{background:var(--hover);color:var(--text)}
+#stagechip button:focus-visible{outline:2px solid var(--focus-c);outline-offset:-2px}
 
 /* ---------- war hero card (overrides only; the .tr-card base is in tours.css) ---------- */
 #tlBody .tlx-hero{cursor:default;margin:0 0 12px;padding:12px 16px}
@@ -210,4 +331,81 @@
   .tlx-armies,.tlx-armyf{flex-wrap:wrap;overflow:visible}
   #tlBody .tlx-hero .tlx-armies{margin:0 0 12px;padding:0}
   #tlBody .tlx-hero .tlx-armies,.tlx-armyf{-webkit-mask-image:none;mask-image:none}
+}
+
+/* ---------- phone: the dock is a strip riding above the sheet (2.3, 8.7) ----------
+   Idle, one row of 52 px: play · the track (bands + the events binned by ~16 px, with their counts) · war · Events
+   (the war switch names the span; the date shows while playing).
+   Playing, two rows: play · date · steps · speed · close · war · Events, then the track. The control row's children
+   join one grid with the track (.tl-row is display:contents). The drawer and the popover open full width above it. */
+@media (max-width:860px){
+  #timeline{position:fixed;left:8px;right:8px;bottom:calc(var(--sheet-h) + 8px);transition:none;border-radius:var(--r-lg)}
+  #timeline #playbar{display:grid;align-items:center;column-gap:8px;row-gap:6px;padding:7px 8px;
+    grid-template-columns:36px minmax(0,1fr) auto auto;grid-template-areas:"play trk war list"}
+  #timeline .tl-row{display:contents}
+  #timeline #pbPlay{grid-area:play}
+  #timeline .pb-date{grid-area:date;max-width:78px}
+  body:not(.playing) #timeline .pb-date{display:none}
+  #timeline .tl-track{grid-area:trk;margin:0;padding:0;min-width:0}
+  #timeline #warbar{grid-area:war}
+  #timeline #tlListBtn{grid-area:list}
+  #timeline :is(.tl-phase,.pb-now,.tl-sp,.tl-find,.tl-edge,.pb-months,.tl-stg,.tl-rng,.tl-head),#timeline .pb-date > span{display:none}
+  body.playing #timeline .pb-date{max-width:none;min-width:0;overflow:hidden}
+  body.playing #timeline .pb-date b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  body.playing #timeline .pb-date b i{display:none}
+  /* the track: bands 12 px, the event bins 14 px (a count pill per bin, a slim tick for a single event), a thin rail */
+  #timeline .tl-bands{height:12px}
+  #timeline .tl-band{border-radius:3px;overflow:visible}
+  #timeline .tl-band span{display:none}
+  /* touch: a band reaches up into the strip's padding; a bin's target is its whole column (play.js also takes a tap
+     between two marks to the nearest) */
+  #timeline .tl-band::before{content:'';position:absolute;left:0;right:0;top:-7px;bottom:0}
+  #timeline .tl-marks{height:14px;margin-top:2px}
+  #timeline .tl-c{top:0;height:14px;min-width:0;width:6px;padding:0;border:0;border-radius:3px;background:var(--c);opacity:.75}
+  #timeline .tl-c.multi{width:calc(var(--bw, 16px) - 3px);padding:0;opacity:1}
+  #timeline .tl-c.multi b{display:block;font:700 9px/14px var(--font);letter-spacing:-.02em;color:var(--text-inv)}
+  #timeline .tl-c.sel{box-shadow:0 0 0 1.5px var(--surface),0 0 0 3px var(--accent-c)}
+  #timeline .tl-c svg{display:none}
+  #timeline .tl-c::before{content:'';position:absolute;left:50%;top:-2px;bottom:-2px;width:var(--bw, 16px);margin-left:calc(var(--bw, 16px) / -2)}
+  #timeline .tl-c.now{opacity:1;box-shadow:0 0 0 2px var(--accent-soft-2)}
+  /* a search or a filter with results outside the span: its end count shows at the end of the marks lane */
+  #timeline .tl-edge.hot{display:block;top:14px;height:14px;min-width:0;padding:0 4px;border:0;font-size:9.5px;line-height:14px}
+  #timeline .tl-scrub{height:8px;margin-top:2px}
+  #timeline .tl-rail{top:2px}
+  #timeline .pb-knob{top:-3px}
+  #timeline .tl-scrub input{top:-2px;bottom:-7px;height:auto}
+  /* the war switch: the numeral only (A΄, B΄, A΄+B΄) */
+  #timeline #warbar .wb-cur{height:36px;padding:0 6px 0 10px;gap:2px}
+  #timeline #warbar .wb-cur svg{width:14px;height:14px}
+  #timeline #wbCur b + span{display:none}
+  #timeline #wbCur .wb-both{display:inline}
+  #timeline #warbar.open .wb-opts{min-width:250px}
+  #timeline #warbar.open .wb-opts button{min-height:40px}
+  /* the Events button: its icon, the count as a badge on its corner (a filter's dot moves to the lower corner) */
+  #timeline .tl-listb{width:40px;padding:0;gap:0;justify-content:center}
+  #timeline .tl-listb span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  #timeline .tl-listb em{position:absolute;top:-6px;right:-6px;min-width:18px;height:16px;padding:0 4px;font-size:10px;line-height:16px;
+    background:var(--text-2);color:var(--text-inv);box-shadow:0 0 0 2px var(--surface)}
+  #timeline .tl-listb.on em{background:var(--accent-c);color:var(--text-inv)}
+  #timeline .tl-listb.f::after{top:auto;bottom:-2px}
+  /* playing: two rows; the row tightens so the day stays readable (the list button shows its icon only) */
+  body.playing #timeline #playbar{column-gap:4px;grid-template-columns:36px minmax(0,1fr) auto auto auto;grid-template-areas:"play date ctl war list" "trk trk trk trk trk"}
+  body.playing #timeline .pb-ctl{display:flex;grid-area:ctl;gap:0}
+  body.playing #timeline .pb-speed{display:grid}
+  body.playing #timeline .tl-listb{width:36px}
+  body.playing #timeline .tl-listb em{display:none}
+  #timeline :is([data-pbd]){display:none}
+  #timeline .pb-b{width:32px;height:36px}
+  #timeline .pb-speed{min-width:32px;padding:0 4px}
+  /* the drawer and the popover: full width above the strip, a strip of map left above them */
+  #timeline > #pane-events{left:0;right:0;width:auto;max-height:calc(100vh - var(--sheet-h) - var(--tl-h) - 80px)}
+  /* playing: the drawer takes at most 55% of the room above the strip, so the map stays in sight */
+  body.playing #timeline > #pane-events{max-height:calc((100vh - var(--sheet-h) - var(--tl-h) - 24px) * .55)}
+  #timeline > #tlPop,#timeline > #tlPop.tlp-phc{left:0!important;right:0;width:auto;max-height:min(360px, calc(100vh - var(--sheet-h) - var(--tl-h) - 80px));overflow:auto}
+  #timeline .tlx-dh{height:52px}
+  #timeline #pane-events .tlx-phh{top:52px}
+  #timeline .tlp-r{min-height:44px}
+  /* the stage chip: under the legend pill, at the left */
+  #stagechip{top:58px;left:10px;transform:none;max-width:calc(100% - 78px);height:44px}
+  body:has(#timeline > #pane-events:not([hidden])) #stagechip{visibility:hidden}
 }
