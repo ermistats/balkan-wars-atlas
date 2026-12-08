@@ -10,7 +10,7 @@
 #ovt.dig #g-boxes .lbox:not(.sel){display:none}
 #ovt.dig #g-text{display:inline}
 #ovt.blend .lt{stroke-opacity:.95}
-#ovt .veil{fill:#241c14;fill-opacity:.62;pointer-events:none}
+#ovt .veil{fill:var(--veil);fill-opacity:.62;pointer-events:none}
 #ovt text::selection, #ovt tspan::selection, #ovt textPath::selection{background:transparent}
 
 /* the frames' soft shadow: a drop-shadow filter on a path the size of the whole map forced an offscreen surface of the

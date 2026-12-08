@@ -16,67 +16,82 @@
 .sym.pl-past{opacity:.8}
 body.playing #stagechip{display:none !important}
 
-/* the launcher inside the war pill */
-.warbar .pb-launch{display:flex;align-items:center;gap:5px;margin-left:3px;padding:6px 12px 6px 9px;border-left:1px solid var(--rule2, #e0d2b8);border-radius:0 999px 999px 0;color:#6d1a12;font-weight:700}
-.warbar .pb-launch svg{width:13px;height:13px;fill:currentColor}
-.warbar .pb-launch.on{background:#6d1a12;color:#fff}
-/* the Timeline tab's invitation */
-.pb-promo{display:flex;align-items:center;gap:12px;width:100%;margin:0 0 12px;padding:12px 14px;border:1px solid #d9c6a3;border-radius:12px;background:linear-gradient(135deg,#fbf3e2,#f3e3c4);cursor:pointer;text-align:left;color:#3a2614}
-.pb-promo:hover{background:linear-gradient(135deg,#fdf6e8,#f6e7cb)}
-.pb-promo svg{flex:none;width:34px;height:34px;padding:9px;border-radius:50%;background:#6d1a12;fill:#fff}
-.pb-promo span{display:flex;flex-direction:column;gap:2px}
-.pb-promo b{font-family:var(--serif, Georgia, serif);font-size:15px}
-.pb-promo em{font-style:normal;font-size:12px;opacity:.75}
+/* the launcher inside the war pill: styled with the war pill in controls.css (map chrome) */
 
-/* the bar */
-.playbar{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);width:min(760px, calc(100% - 300px));min-width:420px;z-index:31;
-  background:rgba(251,248,240,.97);border:1px solid #e0d2b8;border-radius:14px;box-shadow:0 10px 30px rgba(30,20,10,.25);padding:10px 14px 9px;color:#2f261d;user-select:none;-webkit-user-select:none}
+/* ---------- the bar (2026-12 redesign: an overlay panel of the map-chrome family) ---------- */
+/* wide map: bottom left, clear of the legend (bottom right, 248 px); narrow map: at the top, under the war pill */
+.playbar{position:absolute;left:12px;right:272px;bottom:12px;top:auto;width:auto;max-width:760px;min-width:0;margin:0 auto;transform:none;z-index:31;
+  background:var(--overlay);border:1px solid rgba(16,24,40,.08);border-radius:var(--r-lg);box-shadow:var(--sh-3);
+  padding:8px 12px;color:var(--text);font-family:var(--font);user-select:none;-webkit-user-select:none}
 .playbar[hidden]{display:none}
 .pb-row{display:flex;align-items:center;gap:10px}
-.pb-b{flex:none;display:grid;place-items:center;width:30px;height:30px;border:0;border-radius:8px;background:none;cursor:pointer;color:#4a3b2c}
-.pb-b:hover{background:rgba(0,0,0,.06)}
-.pb-b svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pb-b{flex:none;display:grid;place-items:center;width:32px;height:32px;padding:0;border:0;border-radius:var(--r);background:none;cursor:pointer;color:var(--text-2);
+  transition:background-color .12s ease,color .12s ease}
+.pb-b:hover{background:var(--hover);color:var(--text)}
+.pb-b:active{background:var(--press)}
+.pb-b:focus-visible{outline:2px solid var(--focus-c);outline-offset:2px}
+.pb-b svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .pb-b[data-pbj] svg{fill:currentColor;stroke-width:1.2}
-.pb-play{width:40px;height:40px;border-radius:50%;background:#6d1a12;color:#fff}
-.pb-play:hover{background:#82231a}
-.pb-play svg{width:17px;height:17px;fill:#fff;stroke:none}
-.pb-date{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.15}
-.pb-date b{font-family:var(--serif, Georgia, serif);font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
-.pb-date b i{font-style:normal;font-size:11px;font-weight:600;opacity:.55;letter-spacing:.04em}
-.pb-date span{font-size:11.5px;opacity:.72;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pb-ctl{display:flex;align-items:center;gap:1px}
-.pb-speed{width:auto;padding:0 8px;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+.pb-play{width:40px;height:40px;border-radius:50%;background:var(--text);color:var(--text-inv)}
+.pb-play:hover{background:var(--text-2);color:var(--text-inv)}
+.pb-play:active{background:var(--text)}
+.pb-play svg{width:16px;height:16px;fill:currentColor;stroke:none}
+.pb-date{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.pb-date b{font:600 17px/1.2 var(--font);letter-spacing:-.005em;color:var(--text);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pb-date b i{margin-left:2px;font:600 11px/1 var(--font);font-style:normal;letter-spacing:.04em;color:var(--text-3);opacity:1}
+.pb-date span{font-size:12px;line-height:1.35;color:var(--text-3);opacity:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pb-ctl{display:flex;align-items:center;gap:2px}
+.pb-speed{width:auto;min-width:40px;padding:0 8px;font:600 12px/1 var(--font);font-variant-numeric:tabular-nums}
 .pb-x{margin-left:4px}
-.pb-track{position:relative;height:22px;margin:8px 2px 0}
-.pb-track::before{content:'';position:absolute;left:0;right:0;top:9px;height:4px;border-radius:2px;background:#e6dac3}
-.pb-band{position:absolute;top:7px;height:8px;border-radius:3px;opacity:.35;pointer-events:none}
-.pb-band.w1{background:#7a2e22}.pb-band.w2{background:#2f4a66}.pb-band.arm{background:repeating-linear-gradient(90deg,#7a2e22 0 3px,transparent 3px 6px)}
-.pb-ticks i{position:absolute;top:2px;width:2px;height:6px;margin-left:-1px;border-radius:1px;background:#7a2e22;opacity:.7;pointer-events:none}
-.pb-ticks i.w2{background:#2f4a66}.pb-ticks i.w0{background:#7a6f5c}
-.pb-fill{position:absolute;left:0;top:9px;height:4px;border-radius:2px;background:#6d1a12;pointer-events:none}
-.pb-knob{position:absolute;top:4px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#fff;border:3px solid #6d1a12;box-shadow:0 1px 4px rgba(0,0,0,.3);pointer-events:none}
+/* the track: neutral rail and fill, so the war-coloured event ticks and bands read */
+.pb-track{position:relative;height:22px;margin:8px 4px 0}
+.pb-track::before{content:'';position:absolute;left:0;right:0;top:9px;height:4px;border-radius:var(--r-pill);background:var(--surface-3)}
+.pb-band{position:absolute;top:9px;height:4px;border-radius:var(--r-pill);opacity:.22;pointer-events:none}   /* inside the rail: a hint of the war, not a strip */
+.pb-band.w1{background:var(--tw1)}.pb-band.w2{background:var(--tw2)}.pb-band.arm{background:repeating-linear-gradient(90deg,var(--tw1) 0 3px,transparent 3px 6px)}
+.pb-ticks i{position:absolute;top:2px;width:2px;height:6px;margin-left:-1px;border-radius:1px;background:var(--tw1);opacity:.55;pointer-events:none}
+.pb-ticks i.w2{background:var(--tw2)}.pb-ticks i.w0{background:var(--text-4)}
+.pb-fill{position:absolute;left:0;top:9px;height:4px;border-radius:var(--r-pill);background:var(--text);pointer-events:none}
+.pb-knob{position:absolute;top:4px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--surface);border:2px solid var(--text);box-shadow:var(--sh-1);pointer-events:none}
+.pb-track:has(input:focus-visible) .pb-knob{box-shadow:var(--ring)}
 .pb-track input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.pb-months{position:relative;height:13px;margin:0 2px;font-size:10px;color:#7a6a55}
+.pb-months{position:relative;height:14px;margin:2px 4px 0;font:400 11px/14px var(--font);color:var(--text-3)}
 .pb-months span{position:absolute;transform:translateX(-50%);white-space:nowrap}
-.pb-now{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;min-height:26px}
-.pb-ev{display:flex;align-items:baseline;gap:6px;max-width:100%;padding:4px 10px;border:1px solid #e0d2b8;border-radius:8px;background:#fff;cursor:pointer;font-size:12.5px;text-align:left;color:#2f261d}
-.pb-ev:hover{border-color:#b9a27c}
-.pb-ev i{align-self:center;flex:none;width:8px;height:8px;border-radius:50%;background:#7a2e22}
-.pb-ev.w2 i{background:#2f4a66}.pb-ev.w0 i{background:#7a6f5c}
-.pb-ev b{font-weight:700;white-space:nowrap}
-.pb-ev span{opacity:.72;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.pb-months span.tk{width:1px;height:4px;top:2px;background:var(--line-strong)}
+/* the day's events: chips (2.3) with the war dot. Only while the sidebar is hidden (the Events tab lists them otherwise) */
+.pb-now{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;min-height:28px}
+body:not(.side-off) .pb-now{display:none}
+.pb-ev{display:inline-flex;align-items:center;gap:6px;max-width:100%;height:28px;padding:0 10px;border:1px solid var(--line-2);border-radius:var(--r-pill);background:var(--surface);
+  cursor:pointer;font:500 12px/1 var(--font);text-align:left;color:var(--text-2);transition:background-color .12s ease,border-color .12s ease}
+.pb-ev:hover{background:var(--hover);border-color:var(--line-strong)}
+.pb-ev:focus-visible{outline:2px solid var(--focus-c);outline-offset:2px}
+.pb-ev i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--tw1)}
+.pb-ev.w2 i{background:var(--tw2)}.pb-ev.w0 i{background:var(--text-4)}
+.pb-ev b{font-weight:600;color:var(--text);white-space:nowrap}
+.pb-ev span{min-width:0;color:var(--text-3);opacity:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pb-ev.ago{opacity:.6}
-.pb-quiet{font-size:12px;opacity:.55;padding:5px 2px}
+.pb-quiet{padding:6px 2px;font-size:12px;color:var(--text-3);opacity:1}
 @keyframes pbin{from{opacity:0;transform:translateY(4px)}}
-/* make room: the legend and the label counter move up while the bar is open */
-body.playing #hud{display:none}
-@media (max-width:1100px){ .playbar{min-width:0} }
+/* a narrow map view (sidebar open on a small laptop): the bar goes to the top, under the war pill, left of the control column */
+@container mapview (max-width: 900px){
+  .playbar{left:12px;right:64px;top:60px;bottom:auto;max-width:none}
+  body.tools-on .playbar{right:360px}   /* clear of the Map tools popover (right 60 + 288 + 12) */
+}
+/* phone: the sidebar is a bottom sheet, so the bar sits at the top, under the war pill, left of the control column */
 @media (max-width:860px){
-  .playbar{bottom:auto;top:54px;left:10px;right:56px;width:auto;transform:none;padding:8px 10px 7px}   /* the sidebar is a bottom sheet on phones: the bar goes up under the war switch, clear of the buttons */
-  .pb-months{display:none}
-  .pb-now{max-height:58px;overflow:hidden}
-  .pb-date b{font-size:16px}
+  .playbar,body.tools-on .playbar{left:10px;right:56px;top:58px;bottom:auto;max-width:none;padding:8px 6px 8px 8px}
+  .pb-row{gap:6px}
+  .pb-date b{font-size:15px;letter-spacing:-.01em}
+  .pb-date b i{margin-left:0}
+  .pb-ctl{gap:0}
+  .pb-b{width:34px;height:36px}
+  .pb-speed{min-width:34px;padding:0 4px}
+  .pb-play{width:40px;height:40px}
   .pb-b[data-pbd]{display:none}
+  .pb-x{margin-left:0}
+  .pb-months{display:none}
+  /* no month names: caps mark the two ends of the range */
+  .pb-track::after{content:'';position:absolute;left:0;right:0;top:6px;height:10px;border-left:2px solid var(--line-strong);border-right:2px solid var(--line-strong);pointer-events:none}
+  .pb-now{display:none}
   .pb-ev span{display:none}
 }
 /* every event at its place while it happens (play.js marks; battles keep their own symbol) */

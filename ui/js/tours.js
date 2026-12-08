@@ -12,12 +12,12 @@ const TOUR_UI = {
     start: 'Start', resume: 'Resume', steps: 'steps', min: 'min', next: 'Next', back: 'Back', finish: 'Finish', exit: 'Exit',
     auto: 'Auto-play', step: 'Step', of: 'of', more: 'Read more', w1: 'First Balkan War', w2: 'Second Balkan War', wall: 'Both wars',
     none: 'No tours yet (history/tours.json).', exitT: 'Exit the tour (Esc)', keys: '← → to step · Esc to exit', running: 'Now playing',
-    mainH: 'Start here: the two wars', mainB: 'Main story', more: 'More stories'},
+    mainH: 'Start here: the two wars', mainB: 'Main story', moreSubs: 'More stories'},
   el: {stories: 'Ιστορίες', intro: 'Σύντομες αφηγημένες περιηγήσεις στους πολέμους. Ο χάρτης πετά σε κάθε στιγμή, οι στρατοί κινούνται στη μέρα εκείνη και μια κάρτα αφηγείται την ιστορία.',
     start: 'Έναρξη', resume: 'Συνέχεια', steps: 'βήματα', min: 'λεπτά', next: 'Επόμενο', back: 'Πίσω', finish: 'Τέλος', exit: 'Έξοδος',
     auto: 'Αυτόματα', step: 'Βήμα', of: 'από', more: 'Περισσότερα', w1: 'Α΄ Βαλκανικός Πόλεμος', w2: 'Β΄ Βαλκανικός Πόλεμος', wall: 'Και οι δύο πόλεμοι',
     none: 'Δεν υπάρχουν ακόμη περιηγήσεις.', exitT: 'Έξοδος από την περιήγηση (Esc)', keys: '← → για βήματα · Esc για έξοδο', running: 'Σε εξέλιξη',
-    mainH: 'Ξεκίνα εδώ: οι δύο πόλεμοι', mainB: 'Κύρια ιστορία', more: 'Περισσότερες ιστορίες'}
+    mainH: 'Ξεκίνα εδώ: οι δύο πόλεμοι', mainB: 'Κύρια ιστορία', moreSubs: 'Περισσότερες ιστορίες'}
 };
 const tu = k => (TOUR_UI[LANG] || TOUR_UI.en)[k] || TOUR_UI.en[k] || k;
 const tourWarName = w => String(w) === '1' ? tu('w1') : String(w) === '2' ? tu('w2') : tu('wall');
@@ -72,7 +72,7 @@ function renderTours(){
   for (const w of wars){
     const subs = TOUR.list.filter(t => String(t.war || 'all') === w && !mains.includes(t));
     if (!subs.length) continue;
-    h += `<div class="tr-sech w${esc(w)}"><i></i>${esc(tourWarName(w))} · ${esc(tu('more'))}<em>${subs.length}</em></div><ol class="tr-subs">`;
+    h += `<div class="tr-sech w${esc(w)}"><i></i>${esc(tourWarName(w))} · ${esc(tu('moreSubs'))}<em>${subs.length}</em></div><ol class="tr-subs">`;
     for (const t of subs){
       const live = TOUR.on && TOUR.cur === t;
       h += `<li class="tr-row w${esc(w)}${live ? ' live' : ''}" data-tour="${esc(t.id)}" title="${esc(tx(t, 'cover'))}">

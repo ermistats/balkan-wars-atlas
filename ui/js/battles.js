@@ -120,7 +120,7 @@ function bcSideBlock(s){
   const L = s.losses || {}, lnote = L['note_' + LANG] || L.note_en || L.note_el, snote = bcTx(s, 'strength_note');
   return `<div class="bc-sd" style="--sc:${armyCol(s.side)}">
     <div class="bc-sdn"><i></i>${esc(bcSideName(s.side))}</div>
-    ${(s.commanders || []).length ? `<div class="bc-cmd">${s.commanders.map(bcCommander).join('<br>')}</div>` : ''}
+    ${(s.commanders || []).length ? `<div class="bc-cmd">${s.commanders.map(n => `<div>${bcCommander(n)}</div>`).join('')}</div>` : ''}
     ${units.length ? `<ul class="bc-units">${units.map(u => `<li>${esc(u)}</li>`).join('')}</ul>` : ''}
     ${snote || lnote ? `<div class="bc-sdnote">${snote ? `<span><b>${bcT('strength')}:</b> ${esc(snote)}</span>` : ''}${lnote ? `<span><b>${bcT('losses')}:</b> ${esc(lnote)}</span>` : ''}</div>` : ''}
   </div>`;
@@ -175,11 +175,12 @@ function bcPhases(c){
   return `<ol class="bc-tl">${ps.map(p => `<li><span class="bc-tld">${play && p.date_os ? `<button class="bc-day" data-bcplay="${esc(p.date_os)}" title="${esc(bcT('play'))}">${esc(fmtD(p.date_os, LANG))}</button>` : esc(fmtD(p.date_os, LANG))}</span>
     <b class="bc-tll">${esc(bcTx(p, 'label'))}</b><p>${bcLk(bcTx(p, 'text'))}</p></li>`).join('')}</ol>`;
 }
+function bcClip(t, n){ t = String(t || ''); return t.length > n ? t.slice(0, n - 1).trimEnd() + '…' : t; }
 function bcRoutes(c){
   const rs = (c.route_ids || []).map(id => typeof routeFeat === 'function' ? routeFeat(id) : null).filter(Boolean);
   if (!rs.length) return '';
   return `<div class="bc-sec"><h4>${bcT('routes')}</h4><div class="chips bc-chips">${rs.map(fb =>
-    `<button class="chip" data-xk="route" data-xt="${esc(fb.f.properties.route_id)}" title="${esc(featTitle(fb))}"><i style="background:${fb.l.color}"></i>${esc(featTitle(fb).slice(0, 46))}</button>`).join('')}</div></div>`;
+    `<button class="chip" data-xk="route" data-xt="${esc(fb.f.properties.route_id)}" title="${esc(featTitle(fb))}"><i style="background:${fb.l.color}"></i>${esc(bcClip(featTitle(fb), 46))}</button>`).join('')}</div></div>`;
 }
 function bcPlaces(c){
   const ks = (c.place_keys || []).filter(k => DOSS[k]);
@@ -206,7 +207,7 @@ function battleCardHTML(eventId, opts = {}){
   const kind = c.kind || 'battle';
   const campName = camp => camp.map(s => esc(bcSideName(s.side))).join(' <i>&amp;</i> ');
   const conf = c.confidence ? `<span class="bc-conf ${esc(c.confidence)}" title="${esc(bcT('conf'))}">${esc(bcT('conf'))}: ${esc((bcT('confv') || {})[c.confidence] || c.confidence)}</span>` : '';
-  let h = `<article class="bc bc-${esc(kind)}" data-bc="${esc(key)}">
+  let h = `<article class="bc bc-${esc(kind)} bc-w${bcWar(c, eventId)}" data-bc="${esc(key)}">
   <header class="bc-band" style="background:linear-gradient(90deg,${bcStops(A, 0, 50)},${bcStops(B, 50, 100)})">
     <div class="bc-k"><span>${esc(bcT(kind) || kind)}</span><span>${esc(bcRange(d0, d1))} ${esc(bcT('os'))}</span></div>
     <div class="bc-vs"><span class="bc-ca">${campName(A)}</span><em>${esc(bcT('vs'))}</em><span class="bc-cb">${campName(B)}</span></div>

@@ -245,7 +245,7 @@ function plRow(o){
     : [modernName(o), plPop(o) ? plPop(o) + P2(' people', ' κάτ.') : ''].filter(Boolean).join(' · ');
   const nev = (o.ev || []).length, imp = plImp(o), dup = o._dup || 0;
   return `<div class="pl${o === SELL ? ' sel' : ''}" data-label="${o.id}"><span class="pl-dot" style="background:${CATS[o.c].col}"></span>
-    <span class="pl-m"><b>${esc(labelText(o))}</b>${o.u ? ' <span class="warn" title="partly hidden on the map">⚠</span>' : ''}<span>${esc(meta || '')}</span></span>
+    <span class="pl-m"><b>${esc(labelText(o))}${o.u ? ' <span class="warn" title="partly hidden on the map">⚠</span>' : ''}</b><span>${esc(meta || '')}</span></span>
     <span class="pl-r">${dup > 1 ? `<i class="pl-dup" title="${P2(`printed ${dup} times on the map`, `τυπωμένο ${dup} φορές στον χάρτη`)}">×${dup}</i>` : ''}${imp ? plPips(imp) : ''}${nev ? `<i class="nev" title="${nev} ${P2('linked event(s)', 'συνδεδεμένα γεγονότα')}">${nev}</i>` : ''}${o.a !== 'main' ? `<em>${esc(AREAS[o.a])}</em>` : ''}</span></div>`;
 }
 // one row per place: a river or region printed several times shows once (the selected one, else the biggest lettering)
@@ -444,8 +444,8 @@ const srcSec = a => (a || []).length ? `<details class="isec src-d"><summary cla
 function links(a){
   return (a || []).filter(Boolean).map(u => { let t = u; try { t = decodeURI(u); } catch (_){} return `<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t.replace(/^https?:\/\/(www\.)?/, '').slice(0, 90))}</a></li>`; }).join('');
 }
-const chipL = o => `<button class="chip" data-label="${o.id}" title="${esc(AREA_LONG[o.a])}"><i style="background:${CATS[o.c].col}"></i>${esc(o.t.slice(0, 28))}<em>${esc(AREAS[o.a])}</em></button>`;
-const chipF = fb => `<button class="chip" data-feat="${fb.id}"><i style="background:${fb.l.color}"></i>${esc(featTitle(fb).slice(0, 40))}</button>`;
+const chipL = o => `<button class="chip" data-label="${o.id}" title="${esc(AREA_LONG[o.a])}"><i style="background:${CATS[o.c].col}"></i><span>${esc(o.t.slice(0, 28))}</span><em>${esc(AREAS[o.a])}</em></button>`;
+const chipF = fb => `<button class="chip" data-feat="${fb.id}"><i style="background:${fb.l.color}"></i><span>${esc(featTitle(fb).slice(0, 40))}</span></button>`;
 function placeTitle(d){ const n = d.names || {}; return n.map_el || n.modern_local || n.modern_en || '?'; }
 function placeEvents(key, o){
   const d = DOSS[key] || {}, set = new Set();
@@ -478,7 +478,7 @@ function infoPlace(key, o, opts = {}){
   if (eras.length) h += isec('Through the wars', `<ol class="eras">${eras.map(([t, s, k]) => `<li class="era-${k}"><b>${t}</b><p>${lkx(s)}</p></li>`).join('')}</ol>`);
   if ((d.timeline || []).length) h += isec('Timeline', `<ol class="vtl">${d.timeline.map(t => {
     const e = t.event_id && evById[t.event_id];
-    return `<li${e ? ` data-ev="${esc(e.id)}" class="link"` : ''}><span class="vtl-d">${esc(fmtD(t.date_os))}<i>${esc(fmtD(t.date_greg || gregOf(t.date_os)))}</i></span><span class="vtl-t">${lkx(t['text_' + LANG] || t.text_en || t.text_el || (e ? evTitle(e) : ''))}${e ? ' ' + vbadge(e.verified) : ''}</span></li>`; }).join('')}</ol>`);
+    return `<li${e ? ` data-ev="${esc(e.id)}" class="link"` : ''}><span class="vtl-d">${esc(fmtD(t.date_os))}${(g => g && g !== fmtD(t.date_os) ? `<i>${esc(g)}</i>` : '')(fmtD(t.date_greg || gregOf(t.date_os)))}</span><span class="vtl-t">${lkx(t['text_' + LANG] || t.text_en || t.text_el || (e ? evTitle(e) : ''))}${e ? ' ' + vbadge(e.verified) : ''}</span></li>`; }).join('')}</ol>`);
   const evs = placeEvents(key, o);
   if (evs.length) h += isec(`Events (${evs.length})`, `<div class="evl">${evs.map(evRow).join('')}</div>`);
   if (o) h += labelBits(o);

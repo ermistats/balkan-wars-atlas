@@ -345,7 +345,7 @@ function tlRenderList(){
   G.forEach(g => g.items.sort((a, b) => a.d.localeCompare(b.d) || (a.s ? -1 : 1)));
   L.innerHTML = G.map(g => `
       <section class="tlx-ph">
-        ${g.p ? `<header class="tlx-phh" data-ph="${esc(g.p.id)}"><div class="tlx-phk">${+g.p.war === 2 ? 'Β΄ · ' : +g.p.war === 1 ? 'Α΄ · ' : ''}${T2('Phase', 'Φάση')} ${esc(g.p.order ?? '')} · ${esc(dateRange(g.p.date_os_start, g.p.date_os_end, LANG))}</div><h3>${esc(stageTxt(g.p, 'title'))}</h3>${stageTxt(g.p, 'summary') ? `<details class="tlx-phs"><summary>${T2('About this phase', 'Για τη φάση')}</summary><p>${typeof lk === 'function' ? lk(stageTxt(g.p, 'summary')) : esc(stageTxt(g.p, 'summary'))}</p></details>` : ''}</header>` : ''}
+        ${g.p ? `<header class="tlx-phh" data-ph="${esc(g.p.id)}"><div class="tlx-phk">${+g.p.war === 2 ? 'Β΄ · ' : +g.p.war === 1 ? 'Α΄ · ' : ''}${T2('Phase', 'Φάση')} ${esc(g.p.order ?? '')}${(r => r ? `<span class="tlx-phd"> · ${esc(r)}</span>` : '')(dateRange(g.p.date_os_start, g.p.date_os_end, LANG))}</div><h3>${esc(stageTxt(g.p, 'title'))}</h3>${stageTxt(g.p, 'summary') ? `<details class="tlx-phs"><summary>${T2('About this phase', 'Για τη φάση')}</summary><p>${typeof lk === 'function' ? lk(stageTxt(g.p, 'summary')) : esc(stageTxt(g.p, 'summary'))}</p></details>` : ''}</header>` : ''}
         <ol class="tlx-items">${g.items.map(it => it.s ? tlStageRow(it.s) : tlRow(it.e)).join('')}</ol>
       </section>`).join('') || `<p class="hint pad">${T2('No events match these filters.', 'Κανένα γεγονός με αυτά τα φίλτρα.')}</p>`;
   L.querySelectorAll('.tlx-it[data-tlev]').forEach(li => {
@@ -362,8 +362,8 @@ function tlRow(e){
   const day = s => { const [y, m, dd] = s.split('-'); return +dd + ' ' + (LANG === 'el' ? MON_EL : MON_EN)[+m - 1] + (+y < 1912 ? ' ' + y : ''); };
   return `<li class="tlx-it k-${k}${open ? ' open' : ''}" data-tlev="${esc(e.id)}" data-d="${esc(d)}">
     <button class="tlx-head" aria-expanded="${open}">
-      <span class="tlx-date"><b>${day(d)}${d2 ? '–' + day(d2) : ''}</b><em>${esc(fmtD(g, LANG))}</em></span>
-      <span class="tlx-dot" style="--c:${arm.length ? armyCol(arm[0]) : '#7a6f5c'}">${TL_ICON[k]}</span>
+      <span class="tlx-date"><b><span>${day(d)}${d2 ? '–' : ''}</span>${d2 ? `<span>${day(d2)}</span>` : ''}</b><em>${esc(fmtD(g, LANG))}</em></span>
+      <span class="tlx-dot" style="--c:${arm.length ? armyCol(arm[0]) : '#8a919c'}">${TL_ICON[k]}</span>
       <span class="tlx-txt"><b>${esc(evTitle(e))}</b>${tlRes(e) ? `<em>${esc(tlRes(e))}</em>` : ''}<i>${arm.map(a => `<s style="background:${armyCol(a)}" title="${esc(armyNm(a))}"></s>`).join('')}${esc(T2(...TL_KIND[k]))}${evPlaceText(e) ? ' · ' + esc(evPlaceText(e)) : ''}</i></span>
     </button>
     <div class="tlx-more">${open ? tlMore(e) : ''}</div>

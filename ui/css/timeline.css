@@ -1,141 +1,213 @@
-/* timeline.css: the Timeline tab (stages.js renderTimeline) */
-#tlBody{padding:12px 14px 40px}
-.tlx-wars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:10px}
-.tlx-w{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:9px;align-items:center;padding:9px 11px;border:1px solid #e0d2b8;border-radius:12px;background:#fffdf8;cursor:pointer;text-align:left;color:#3a2f25}
-.tlx-w b{grid-row:span 2;font-family:var(--serif, Georgia, serif);font-size:24px;line-height:1;color:#a8957a}
-.tlx-w span{font-weight:700;font-size:13px;line-height:1.2}
-.tlx-w em{font-style:normal;font-size:11px;opacity:.65}
-.tlx-w:hover{border-color:#c9b48e}
-.tlx-w.on.w1{background:#7a2e22;border-color:#7a2e22;color:#fff}
-.tlx-w.on.w2{background:#2f4a66;border-color:#2f4a66;color:#fff}
-.tlx-w.on b{color:rgba(255,255,255,.75)}
-.tlx-card{position:relative;padding:12px 14px 12px 16px;border-radius:12px;background:#fbf6ea;border:1px solid #eadcc2;margin-bottom:12px}
-.tlx-card::before{content:'';position:absolute;left:0;top:10px;bottom:10px;width:4px;border-radius:0 3px 3px 0;background:#7a2e22}
-.tlx-card.w2::before{background:#2f4a66}
-.tlx-card p{margin:6px 0 8px;font-size:13.5px;line-height:1.5}
-.tlx-dates{font-size:12px;color:#6b5d4a}
-.tlx-armies{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px}
-.tlx-acts{display:flex;flex-wrap:wrap;gap:6px}
-.tlx-play{display:inline-flex;align-items:center;gap:7px;padding:7px 13px 7px 10px;border:0;border-radius:999px;background:#6d1a12;color:#fff;font-weight:700;font-size:12.5px;cursor:pointer}
-.tlx-play:hover{background:#82231a}
-.tlx-play svg{width:13px;height:13px;fill:#fff}
-.tlx-btn{display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border:1px solid #dccaa8;border-radius:999px;background:#fff;color:#4a3b2c;font-size:12px;font-weight:600;cursor:pointer}
-.tlx-btn:hover{border-color:#b9a27c;background:#fffaf0}
-.tlx-btn svg{width:11px;height:11px;fill:currentColor}
-.tlx-btn.pl{color:#6d1a12}
-.tlx-fronts{display:flex;gap:5px;overflow-x:auto;padding:2px 0 10px;margin-bottom:2px;scrollbar-width:thin}
-.tlx-fronts .chip{flex:none}
-.tlx-fronts .chip.on{background:#4a4036;color:#fff;border-color:#4a4036}
-.tlx-fronts .chip em{font-style:normal;opacity:.6;margin-left:4px;font-size:11px}
-/* phases */
-.tlx-ph{margin-top:6px}
-.tlx-phh{position:sticky;top:0;z-index:2;background:var(--paper);padding:10px 0 7px;margin:0 0 4px;border-bottom:1px solid #e6d9c2;box-shadow:0 6px 8px -8px rgba(60,40,20,.35)}
-.tlx-phk{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8a7558}
-.tlx-phh h3{margin:2px 0 0;font-family:var(--serif, Georgia, serif);font-size:16.5px;line-height:1.25;color:#2f261d}
-.tlx-phs summary{font-size:11.5px;color:#7a5a3a;cursor:pointer;margin-top:3px}
-.tlx-phs p{font-size:12.5px;line-height:1.5;margin:4px 0 0;color:#4a3b2c}
-/* the list: date · dot on a rail · text */
-.tlx-items{list-style:none;margin:0;padding:0;position:relative}
-.tlx-items::before{content:'';position:absolute;left:79px;top:6px;bottom:6px;width:2px;background:#e3d5bc}
-.tlx-it{position:relative}
-.tlx-head{display:grid;grid-template-columns:66px 28px 1fr;column-gap:8px;align-items:start;width:100%;padding:7px 6px 7px 0;border:0;background:none;cursor:pointer;text-align:left;color:inherit;border-radius:8px}
-.tlx-head:hover{background:rgba(122,59,20,.05)}
-.tlx-date{display:flex;flex-direction:column;align-items:flex-end;padding-top:3px;line-height:1.15}
-.tlx-date b{font-size:12.5px;font-weight:700;text-align:right;color:#2f261d;font-variant-numeric:tabular-nums}
-.tlx-date em{font-style:normal;font-size:10px;color:#8a7a62;white-space:nowrap}
-.tlx-dot{position:relative;z-index:1;display:grid;place-items:center;width:24px;height:24px;margin-left:2px;border-radius:50%;background:#fbf6ea;border:2px solid var(--c)}
-.tlx-dot svg{width:13px;height:13px;fill:none;stroke:var(--c);stroke-width:2;stroke-linecap:round}
-.tlx-it.k-battle .tlx-dot,.tlx-it.k-siege .tlx-dot{background:var(--c)}
-.tlx-it.k-battle .tlx-dot svg,.tlx-it.k-siege .tlx-dot svg{stroke:#fff}
-.tlx-txt{display:flex;flex-direction:column;gap:1px;min-width:0;padding-top:2px}
-.tlx-txt b{font-size:13.5px;line-height:1.3;color:#2a2119}
-.tlx-txt em{font-style:normal;font-size:12px;line-height:1.35;color:#5e4f3d}
-.tlx-txt i{font-style:normal;font-size:10.5px;color:#8a7a62;display:flex;align-items:center;gap:3px;margin-top:1px}
-.tlx-txt i s{display:inline-block;width:7px;height:7px;border-radius:50%;text-decoration:none}
-.tlx-txt i s:last-of-type{margin-right:3px}
-.tlx-more{margin-left:110px;padding-right:4px}
-.tlx-more:empty{display:none}
-.tlx-it.open .tlx-more{padding:2px 4px 12px 0}
-.tlx-more p{font-size:13px;line-height:1.5;margin:0 0 7px;color:#3a2f25}
-.tlx-why{background:#fbf3e0;border-left:3px solid #c9a15a;padding:6px 9px;border-radius:0 6px 6px 0}
-.tlx-it.open .tlx-head{background:rgba(122,59,20,.06)}
-.tlx-it.now .tlx-head{background:#f6e6c8;box-shadow:inset 3px 0 0 #6d1a12}
-.tlx-it.now .tlx-dot{box-shadow:0 0 0 4px rgba(109,26,18,.18)}
-/* map snapshots in the list */
-.tlx-stage{position:relative;margin:6px 0 6px 72px}
-.tlx-stage button{display:flex;align-items:center;gap:9px;width:100%;padding:7px 10px;border:1px dashed #c9b48e;border-radius:10px;background:#fffdf8;cursor:pointer;text-align:left;color:#4a3b2c}
-.tlx-stage button:hover{border-style:solid}
-.tlx-stage svg{flex:none;width:18px;height:18px;fill:none;stroke:#7a5a3a;stroke-width:1.6;stroke-linejoin:round}
-.tlx-stage span{display:flex;flex-direction:column;min-width:0;flex:1}
-.tlx-stage em{font-style:normal;font-size:10.5px;color:#8a7558;text-transform:uppercase;letter-spacing:.05em}
-.tlx-stage b{font-size:12.5px;line-height:1.3}
-.tlx-stage i{font-style:normal;font-size:11px;color:#7a5a3a;font-weight:700}
-.tlx-stage.on button{background:#f3e7cd;border-style:solid;border-color:#b9a27c}
-@media (max-width:860px){ .tlx-head{grid-template-columns:56px 26px 1fr} .tlx-items::before{left:68px} .tlx-more{margin-left:96px} .tlx-stage{margin-left:60px} }
-/* search and filters (Events tab) */
-.tlx-filt{display:flex;flex-direction:column;gap:6px;margin-bottom:4px}
-.tlx-filt .search{margin:0}
-.tlx-filt .tlx-fronts{padding-bottom:2px}
-.tlx-more-f{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.tlx-armyf{display:flex;gap:4px;flex-wrap:wrap;flex:1;min-width:0}
-.tlx-armyf .chip{padding:3px 8px;font-size:11.5px}
-.tlx-armyf .chip.on{background:#4a4036;color:#fff;border-color:#4a4036}
-.tlx-more-f select{font-size:11.5px;padding:3px 6px;border:1px solid var(--rule2);border-radius:8px;background:#fff;color:var(--ink2);max-width:150px}
-.tlx-count{font-size:12px;color:var(--muted);margin:4px 0 2px;display:flex;gap:8px;align-items:center}
-.tlx-count:empty{display:none}
-.tlx-w.wa b{font-size:18px;font-family:var(--sans);font-weight:800}
-.tlx-w.on.wa{background:#4a4036;border-color:#4a4036;color:#fff}
-.tlx-allbar{display:flex;align-items:center;gap:10px;margin-bottom:12px;padding:10px 12px;border-radius:12px;background:#fbf6ea;border:1px solid #eadcc2}
-.tlx-allbar .tlx-play{flex:none}
-.tlx-allbar span{font-size:12px;line-height:1.4;color:#5e4f3d}
-@media (max-width:420px){ .tlx-w{padding:7px 8px;column-gap:6px} .tlx-w b{font-size:19px} .tlx-w span{font-size:12px} }
-.tlx-w{padding:8px 9px;column-gap:7px}
-.tlx-w b{font-size:20px}
-.tlx-w span{font-size:12.5px;line-height:1.15;overflow-wrap:anywhere}
-.tlx-w em{font-size:10px;line-height:1.2}
+/* timeline.css: the Events tab (stages.js renderTimeline).
+   Dec 2026 redesign: neutral surfaces, one sans family, no italics, tokens only.
+   Data colours (army --c, war --tw1/--tw2) keep their hue. The dropdown/search toggle (.tlx-bar, .tlx-dd, .tlx-ddb, .tlx-ddm, .tlx-sbtn)
+   is shared with the Places tab header (#plDD, #plSearchBtn), so those rules stay generic. */
+#tlBody{padding:12px 16px 32px}
 
-/* ---------- 8 Dec 2026: the Events header in the Stories style ---------- */
-.tlx-seg{display:flex;gap:2px;padding:3px;margin:0 0 12px;border-radius:11px;background:#efe6d4}
-.tlx-seg button{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:8px;background:none;padding:7px 6px;
-  font:600 12.5px/1.1 var(--sans);color:#5e4f3d;cursor:pointer;white-space:nowrap}
-.tlx-seg button em{font-style:normal;font-size:11px;font-weight:700;opacity:.55;font-variant-numeric:tabular-nums}
-.tlx-seg button:hover{background:rgba(255,255,255,.55)}
-.tlx-seg button.on{background:#fffcf4;color:#2b2118;box-shadow:0 1px 3px rgba(60,40,20,.16)}
+/* ---------- war segmented control (2.2) ---------- */
+.tlx-seg{display:flex;gap:2px;padding:2px;margin:0 0 12px;border-radius:var(--r);background:var(--surface-3)}
+.tlx-seg button{flex:1;min-width:0;height:28px;display:flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:var(--r-sm);background:none;padding:0 8px;
+  font:500 13px/1 var(--font);color:var(--text-2);cursor:pointer;white-space:nowrap;transition:background .12s ease,color .12s ease}
+.tlx-seg button em{font:500 12px/1 var(--font);font-style:normal;color:var(--text-3);font-variant-numeric:tabular-nums}
+.tlx-seg button:hover{background:rgba(16,24,40,.04)}
+.tlx-seg button.on{background:var(--surface);color:var(--text);font-weight:600;box-shadow:var(--sh-1),0 0 0 1px rgba(16,24,40,.04)}
 .tlx-seg button.on.w1{color:var(--tw1)} .tlx-seg button.on.w2{color:var(--tw2)}
-.tlx-hero{cursor:default;margin:0 0 14px}
-.tlx-hero:hover{transform:none;border-color:var(--rule);box-shadow:0 1px 2px rgba(60,40,20,.06),0 6px 18px rgba(60,40,20,.07)}
-.tlx-hero .tr-sub{font-style:normal;font-family:var(--sans);font-size:12px}
-.tlx-hero .tr-cover{margin:8px 0 9px}
-.tlx-hero .tlx-armies{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 11px}
-.tlx-hero .army-pill{font-size:11.5px;padding:2px 8px 2px 6px}
-.tlx-hero .tr-foot{flex-wrap:wrap;row-gap:8px}
-.tlx-only{border:1px solid var(--rule2);background:#fff;border-radius:999px;padding:5px 11px;font:600 12px/1 var(--sans);color:#5e4f3d;cursor:pointer;margin-left:auto}
-.tlx-only:hover{border-color:#b9a27c;color:#2b2118}
-.tlx-only + .tr-go{margin-left:0}
 
-.tlx-bar{display:flex;gap:6px;align-items:stretch;margin:0 0 8px}
+/* ---------- war hero card (overrides only; the .tr-card base is in tours.css) ---------- */
+#tlBody .tlx-hero{cursor:default;margin:0 0 12px;padding:12px 16px}
+#tlBody .tlx-hero:hover{border-color:var(--line);box-shadow:var(--sh-1)}
+#tlBody .tlx-hero .tr-band{min-height:16px;margin-bottom:4px;padding-right:148px}
+#tlBody .tlx-hero h3{font:600 17px/1.25 var(--font);color:var(--text);letter-spacing:-.005em;text-wrap:balance}
+#tlBody .tlx-hero .tr-sub{font:400 12px/1.35 var(--font);font-style:normal;color:var(--text-3);margin-top:2px}
+#tlBody .tlx-hero .tr-sub i{font-style:normal;font-size:12px;letter-spacing:0;color:var(--text-3)}
+#tlBody .tlx-hero .tr-sub .d-sep{margin:0 4px;color:var(--text-4)}
+#tlBody .tlx-hero .tr-cover{font:400 13.5px/1.5 var(--font);color:var(--text-2);margin:8px 0 12px;text-wrap:pretty;
+  display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+/* army pills: one row that scrolls sideways (bleeds to the card edge) so the hero stays short */
+.tlx-armies{display:flex;flex-wrap:nowrap;gap:6px;margin:0 0 12px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+#tlBody .tlx-hero .tlx-armies{margin:0 -16px 12px;padding:0 16px}
+.tlx-armies::-webkit-scrollbar{display:none}
+/* both chip rows fade out at the right edge: reads as "scrolls on", not as clipped (mask only, no colour) */
+#tlBody .tlx-hero .tlx-armies,.tlx-armyf{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+#tlBody .tlx-hero .army-pill{flex:none;height:24px;display:inline-flex;align-items:center;gap:6px;padding:0 8px;border:1px solid var(--line-2);border-radius:var(--r-pill);
+  background:var(--surface);font:500 12px/1 var(--font);color:var(--text-2);white-space:nowrap}
+#tlBody .tlx-hero .army-pill i{flex:none;width:12px;height:4px;border-radius:2px}
+/* foot: the counts sit at the right of the kicker row (caption), the two buttons on one row at the right */
+#tlBody .tlx-hero .tr-foot{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:nowrap}
+#tlBody .tlx-hero .tr-meta{position:absolute;top:12px;right:16px;max-width:144px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  font:400 12px/16px var(--font);color:var(--text-3)}
+#tlBody .tlx-hero .tr-meta b{font-weight:600;color:var(--text-2)}
+.tlx-only{flex:none;height:32px;display:inline-flex;align-items:center;padding:0 12px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface);
+  font:500 13px/1 var(--font);color:var(--text-2);cursor:pointer;white-space:nowrap;margin-left:0;transition:background .12s ease,border-color .12s ease}
+.tlx-only:hover{background:var(--hover);border-color:var(--line-strong)}
+.tlx-only:active{background:var(--press)}
+#tlBody .tlx-hero .tr-go{flex:none;margin-left:0;height:32px;padding:0 12px 0 14px;border-radius:var(--r);font:600 13px/1 var(--font)}
+#tlBody .tlx-hero .tr-go svg{width:14px;height:14px}
+
+/* ---------- fronts dropdown + search toggle (2.4 / 2.5; shared with Places) ---------- */
+.tlx-bar{display:flex;gap:8px;align-items:stretch;margin:0 0 8px}
 .tlx-dd{position:relative;flex:1;min-width:0}
-.tlx-ddb{width:100%;display:flex;align-items:center;gap:8px;padding:8px 10px 8px 12px;border:1px solid var(--rule2);border-radius:10px;background:#fffcf4;cursor:pointer;
-  font:600 13px/1.1 var(--sans);color:#3a2f25;text-align:left}
+.tlx-ddb{width:100%;height:36px;display:flex;align-items:center;gap:8px;padding:0 10px 0 12px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface);cursor:pointer;
+  font:600 13px/1.2 var(--font);color:var(--text);text-align:left;transition:border-color .12s ease,background .12s ease}
 .tlx-ddb span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.tlx-ddb em{font-style:normal;font-size:11.5px;font-weight:700;color:#9a8b75;font-variant-numeric:tabular-nums}
-.tlx-ddb svg{flex:none;width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;transition:transform .15s}
+.tlx-ddb em{font:500 12px/1 var(--font);font-style:normal;color:var(--text-3);font-variant-numeric:tabular-nums}
+.tlx-ddb svg{flex:none;width:16px;height:16px;fill:none;stroke:var(--text-3);stroke-width:1.8;transition:transform .18s cubic-bezier(.2,.8,.2,1)}
 .tlx-ddb[aria-expanded="true"] svg{transform:rotate(180deg)}
-.tlx-ddb:hover{border-color:#b9a27c}
-.tlx-ddb.set{border-color:#4a4036;background:#4a4036;color:#fff}.tlx-ddb.set em{color:rgba(255,255,255,.7)}
-.tlx-ddm{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:20;background:#fffcf4;border:1px solid #e0d2b8;border-radius:12px;padding:4px;
-  box-shadow:0 12px 30px rgba(30,20,10,.22);max-height:320px;overflow:auto}
+.tlx-ddb:hover{border-color:var(--line-strong)}
+.tlx-ddb.set{background:var(--accent-soft);border-color:var(--accent-soft-2);color:var(--accent)}
+.tlx-ddb.set em{color:var(--accent);opacity:.8}
+.tlx-ddb.set svg{stroke:var(--accent)}
+.tlx-ddm{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:20;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:4px;
+  box-shadow:var(--sh-3);max-height:320px;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--line-2) transparent}
 .tlx-ddm[hidden]{display:none}
-.tlx-ddm button{width:100%;display:flex;align-items:center;gap:8px;border:0;background:none;border-radius:8px;padding:8px 10px;font:500 13px/1.2 var(--sans);color:#3a2f25;cursor:pointer;text-align:left}
-.tlx-ddm button span{flex:1}
-.tlx-ddm button em{font-style:normal;font-size:11.5px;color:#9a8b75;font-variant-numeric:tabular-nums}
-.tlx-ddm button:hover{background:rgba(0,0,0,.05)}
-.tlx-ddm button.on{background:#efe6d4;font-weight:700}
-.tlx-sbtn{flex:none;width:38px;display:grid;place-items:center;border:1px solid var(--rule2);border-radius:10px;background:#fffcf4;cursor:pointer;color:#5e4f3d}
-.tlx-sbtn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8}
-.tlx-sbtn:hover{border-color:#b9a27c}
-.tlx-sbtn.on{background:#4a4036;border-color:#4a4036;color:#fff}
+.tlx-ddm button{width:100%;min-height:32px;display:flex;align-items:center;gap:8px;border:0;background:none;border-radius:var(--r-sm);padding:6px 10px;
+  font:500 13px/1.3 var(--font);color:var(--text-2);cursor:pointer;text-align:left}
+.tlx-ddm button span{flex:1;min-width:0}
+.tlx-ddm button em{font:400 12px/1 var(--font);font-style:normal;color:var(--text-3);font-variant-numeric:tabular-nums}
+.tlx-ddm button:hover{background:var(--hover)}
+.tlx-ddm button.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.tlx-ddm button.on em{color:var(--accent)}
+.tlx-sbtn{flex:none;width:36px;height:36px;display:grid;place-items:center;padding:0;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface);cursor:pointer;color:var(--text-3);
+  transition:border-color .12s ease,background .12s ease,color .12s ease}
+.tlx-sbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6}
+.tlx-sbtn:hover{border-color:var(--line-strong);color:var(--text)}
+.tlx-sbtn.on{background:var(--accent-soft);border-color:var(--accent-soft-2);color:var(--accent)}
 .tlx-search{margin:0 0 8px}
 .tlx-search[hidden]{display:none}
-.tlx-armyf{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 10px}
-.tlx-where{font-size:12px;font-style:italic;color:#6b5a44;margin:6px 0 0}
+
+/* ---------- army filter chips: one scrolling row of chip.sm (2.3) ---------- */
+.tlx-armyf{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;
+  margin:-3px -16px 5px;padding:3px 16px}
+.tlx-armyf::-webkit-scrollbar{display:none}
+.tlx-armyf .chip{flex:none;height:24px;display:inline-flex;align-items:center;gap:6px;padding:0 10px;border:1px solid var(--line-2);border-radius:var(--r-pill);background:var(--surface);
+  font:500 12px/1 var(--font);color:var(--text-2);white-space:nowrap;cursor:pointer;transition:background .12s ease,border-color .12s ease}
+.tlx-armyf .chip i{flex:none;width:8px;height:8px;border-radius:50%}
+.tlx-armyf .chip:hover{border-color:var(--line-strong);background:var(--hover)}
+.tlx-armyf .chip.on{background:var(--accent-soft);border-color:var(--accent-soft-2);color:var(--accent);font-weight:500}
+
+/* ---------- count / clear line ---------- */
+.tlx-count{display:flex;align-items:center;gap:8px;min-height:28px;margin:0 0 8px;font:400 12px/1.35 var(--font);color:var(--text-3);font-variant-numeric:tabular-nums}
+.tlx-count:empty{display:none}
+.tlx-count .link-btn{margin-left:auto;height:28px;display:inline-flex;align-items:center;padding:0 6px;border:0;border-radius:var(--r-sm);background:none;
+  font:600 13px/1 var(--font);color:var(--accent);cursor:pointer;text-decoration:none}
+.tlx-count .link-btn:hover{background:var(--accent-soft);text-decoration:none}
+
+/* ---------- phases: sticky header (2.7) ---------- */
+.tlx-ph{margin-top:4px}
+.tlx-ph + .tlx-ph{margin-top:12px}
+.tlx-phh{position:sticky;top:0;z-index:2;background:var(--bg);margin:0 -16px 4px;padding:8px 16px;border-bottom:1px solid var(--line)}
+.tlx-phk{padding-right:104px;font:600 11px/16px var(--font);text-transform:uppercase;letter-spacing:.06em;color:var(--text-3);font-variant-numeric:tabular-nums}
+.tlx-phh h3{margin:2px 0 0;font:600 15px/1.3 var(--font);color:var(--text);letter-spacing:-.005em;text-wrap:balance}
+/* "About this phase" sits at the right of the kicker; its text opens below the title */
+.tlx-phs summary{position:absolute;top:4px;right:12px;display:flex;align-items:center;gap:6px;height:24px;padding:0 4px 0 6px;border-radius:var(--r-sm);list-style:none;
+  font:600 12px/1 var(--font);color:var(--accent);cursor:pointer;white-space:nowrap}
+.tlx-phs summary::-webkit-details-marker{display:none}
+.tlx-phs summary::after{content:'';flex:none;width:7px;height:7px;margin:0 2px 0 0;box-sizing:border-box;border-right:1.5px solid var(--text-3);border-bottom:1.5px solid var(--text-3);
+  transform:translateY(-1px) rotate(-45deg);transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+.tlx-phs[open] summary::after{transform:translateY(-2px) rotate(45deg)}
+.tlx-phs summary:hover{background:var(--accent-soft)}
+.tlx-phs p{margin:8px 0 4px;font:400 14px/1.55 var(--font);color:var(--text-2);text-wrap:pretty;max-height:min(30vh,200px);overflow:auto;scrollbar-width:thin}
+/* with its summary open the header stops being sticky, so the text scrolls away with the list instead of freezing half the sheet */
+.tlx-phh:has(.tlx-phs[open]){position:relative}
+
+/* ---------- the list: date · dot on a rail · text (rows bleed to the sidebar edges) ---------- */
+.tlx-items{list-style:none;margin:0 -16px;padding:0;position:relative}
+.tlx-items::before{content:'';position:absolute;left:115px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tlx-it{position:relative}
+.tlx-head{display:grid;grid-template-columns:84px 24px minmax(0,1fr);column-gap:8px;align-items:start;width:100%;min-height:44px;padding:8px 12px;border:0;border-radius:0;
+  background:none;cursor:pointer;text-align:left;color:inherit;font:inherit;transition:background .12s ease}
+.tlx-head:hover{background:var(--hover)}
+.tlx-date{display:flex;flex-direction:column;align-items:flex-end;gap:1px;padding-top:4px;text-align:right}
+.tlx-date b{font:600 12px/1.3 var(--font);letter-spacing:-.01em;color:var(--text);font-variant-numeric:tabular-nums;text-wrap:balance}
+/* each date of a range stays whole: a range breaks only after its dash */
+.tlx-date b span{white-space:nowrap}
+.tlx-date em{font:400 12px/1.3 var(--font);font-style:normal;color:var(--text-3);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tlx-dot{position:relative;z-index:1;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--surface);border:2px solid var(--c)}
+.tlx-dot svg{width:13px;height:13px;fill:none;stroke:var(--c);stroke-width:2;stroke-linecap:round}
+.tlx-it.k-battle .tlx-dot,.tlx-it.k-siege .tlx-dot{background:var(--c)}
+.tlx-it.k-battle .tlx-dot svg,.tlx-it.k-siege .tlx-dot svg{stroke:var(--text-inv)}
+.tlx-txt{display:flex;flex-direction:column;gap:2px;min-width:0;padding-top:3px}
+.tlx-txt b{font:500 14px/1.3 var(--font);color:var(--text)}
+.tlx-txt em{font:400 13px/1.4 var(--font);font-style:normal;color:var(--text-2)}
+.tlx-txt i{display:flex;align-items:center;flex-wrap:wrap;gap:4px;margin-top:2px;font:400 12px/1.35 var(--font);font-style:normal;color:var(--text-3)}
+.tlx-txt i s{display:inline-block;flex:none;width:8px;height:8px;border-radius:50%;text-decoration:none}
+.tlx-txt i s:last-of-type{margin-right:2px}
+/* open and playing-now rows (2.8) */
+.tlx-it.open .tlx-head{background:var(--sel-c);box-shadow:inset 3px 0 0 var(--accent)}
+.tlx-it.now .tlx-head{background:var(--sel-c);box-shadow:inset 3px 0 0 var(--accent)}
+#tlBody:has(.tlx-hero.w1) .tlx-it.now .tlx-head{box-shadow:inset 3px 0 0 var(--tw1)}
+#tlBody:has(.tlx-hero.w2) .tlx-it.now .tlx-head{box-shadow:inset 3px 0 0 var(--tw2)}
+.tlx-it.now .tlx-dot{box-shadow:0 0 0 4px rgba(13,94,175,.16)}
+
+/* ---------- expanded detail: indented to the title column ---------- */
+/* the open row's accent bar runs on down the detail, so head and detail read as one selected block */
+.tlx-more{margin:0;padding:0 12px 0 136px}          /* = row padding 12 + date 84 + gap 8 + dot 24 + gap 8: the title column */
+.tlx-more:empty{display:none}
+.tlx-it.open .tlx-more{padding-top:8px;padding-bottom:16px;box-shadow:inset 3px 0 0 var(--accent)}
+#tlBody:has(.tlx-hero.w1) .tlx-it.now.open .tlx-more{box-shadow:inset 3px 0 0 var(--tw1)}
+#tlBody:has(.tlx-hero.w2) .tlx-it.now.open .tlx-more{box-shadow:inset 3px 0 0 var(--tw2)}
+.tlx-more p{margin:0 0 8px;font:400 14px/1.55 var(--font);color:var(--text-2);text-wrap:pretty}
+.tlx-more p b{font-weight:600;color:var(--text)}
+.tlx-more p.tlx-cm{font:400 12px/1.45 var(--font);color:var(--text-3)}
+.tlx-more p.tlx-cm b{color:var(--text-2)}
+.tlx-more p.tlx-why{margin:12px 0;padding:12px 14px;border-radius:var(--r);background:var(--surface-2);box-shadow:inset 3px 0 0 var(--accent)}
+.tlx-more p.tlx-where{font:400 12px/1.45 var(--font);font-style:normal;color:var(--text-3);margin:0 0 8px}
+.tlx-acts{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px}   /* 6 gap + 8 padding: the two map buttons share one line in the 240 px column */
+.tlx-btn{height:32px;min-height:0;display:inline-flex;align-items:center;gap:6px;padding:0 8px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface);
+  font:500 13px/1 var(--font);color:var(--text-2);white-space:nowrap;cursor:pointer;transition:background .12s ease,border-color .12s ease}
+.tlx-btn:hover{background:var(--hover);border-color:var(--line-strong)}
+.tlx-btn:active{background:var(--press)}
+.tlx-btn svg{flex:none;width:12px;height:12px;fill:currentColor;stroke:none}
+.tlx-acts .tlx-btn.pl{min-height:0;padding:0 8px;border:1px solid var(--line-2);color:var(--accent)}   /* .pl is also the Places row class: reset it */
+.tlx-acts .tlx-btn.pl:hover{border-color:var(--line-strong)}
+/* "Full page →" is a text link at the end of the row; the two map actions come first */
+.tlx-btn[data-tlopen]{order:3;padding:0 6px;border-color:transparent;background:none;border-radius:var(--r-sm);color:var(--accent);font-weight:600}
+.tlx-btn[data-tlopen]:hover{background:var(--accent-soft);border-color:transparent}
+.tlx-btn[data-tlfly]{order:1} .tlx-btn.pl{order:2}
+
+/* ---------- map snapshots in the list ---------- */
+.tlx-stage{position:relative;z-index:1;margin:4px 12px 4px 104px}
+.tlx-stage button{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface-2);
+  cursor:pointer;text-align:left;color:var(--text-2);font:inherit;transition:border-color .12s ease,background .12s ease}
+.tlx-stage button:hover{border-color:var(--line-strong);background:var(--hover)}
+.tlx-stage svg{flex:none;width:18px;height:18px;fill:none;stroke:var(--text-3);stroke-width:1.6;stroke-linejoin:round}
+.tlx-stage span{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.tlx-stage em{font:600 11px/1.2 var(--font);font-style:normal;text-transform:uppercase;letter-spacing:.06em;color:var(--text-3)}
+.tlx-stage b{font:500 13px/1.3 var(--font);color:var(--text)}
+.tlx-stage i{flex:none;font:500 12px/1 var(--font);font-style:normal;color:var(--text-3)}
+.tlx-stage.on button{background:var(--accent-soft);border-color:var(--accent-soft-2)}
+.tlx-stage.on svg{stroke:var(--accent)}
+.tlx-stage.on i{color:var(--accent)}
+
+/* ---------- keyboard focus (1.4) ---------- */
+.tlx-head:focus-visible,.tlx-stage button:focus-visible,.tlx-ddm button:focus-visible{outline:2px solid var(--focus-c);outline-offset:-2px}
+.tlx-seg button:focus-visible,.tlx-ddb:focus-visible,.tlx-sbtn:focus-visible,.tlx-btn:focus-visible,.tlx-only:focus-visible,
+#tlBody .tlx-hero .tr-go:focus-visible,.tlx-count .link-btn:focus-visible,.tlx-phs summary:focus-visible{outline:2px solid var(--focus-c);outline-offset:2px}
+.tlx-armyf .chip:focus-visible{outline:2px solid var(--focus-c);outline-offset:1px}
+
+/* ---------- phone / bottom sheet ---------- */
+@media (max-width:860px){
+  .tlx-seg button{height:32px}
+  .tlx-ddb{height:40px}
+  .tlx-sbtn{width:40px;height:40px}
+  .tlx-ddm button{min-height:40px}
+  .tlx-armyf .chip{height:32px;padding:0 12px}
+  #tlBody .tlx-hero .tr-cover{-webkit-line-clamp:3;margin:6px 0 8px}
+  #tlBody .tlx-hero .tlx-armies{margin-bottom:8px}
+  .tlx-only,#tlBody .tlx-hero .tr-go,.tlx-btn{height:36px}
+  .tlx-count .link-btn{height:32px}
+  .tlx-phh h3{font-size:14px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+  .tlx-phs summary{height:32px;top:0}        /* 32 tall, centre 16 = kicker centre */
+  .tlx-phs p{max-height:22vh}
+  .tlx-head{grid-template-columns:72px 24px minmax(0,1fr);min-height:48px}   /* 72: single dates with a year ("20 Ιουν 1881") stay on one line */
+  .tlx-items::before{left:103px}
+  .tlx-more{position:relative;z-index:1;background:var(--surface);padding:0 16px}
+  .tlx-stage{margin-left:92px}
+}
+
+/* ---------- desktop: both army chip rows wrap (no hidden sideways scroll for mouse users); phone keeps the one-line scroller ---------- */
+@media (min-width:861px){
+  .tlx-armies,.tlx-armyf{flex-wrap:wrap;overflow:visible}
+  #tlBody .tlx-hero .tlx-armies{margin:0 0 12px;padding:0}
+  #tlBody .tlx-hero .tlx-armies,.tlx-armyf{-webkit-mask-image:none;mask-image:none}
+}

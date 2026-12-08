@@ -560,7 +560,7 @@ function symSwatch(id, extra = ''){ return `<svg class="lsw sym" viewBox="-15 -1
 function buildLegend(){
   const el = $('#legend');
   const dig = MODE !== 'paper', rows = [];
-  const sec = (t, items) => { if (items.length) rows.push(`<div class="lg-s"><div class="lg-st">${t}</div>${items.join('')}</div>`); };
+  const sec = (t, items, cls) => { if (items.length) rows.push(`<div class="lg-s${cls ? ' ' + cls : ''}"><div class="lg-st">${t}</div>${items.join('')}</div>`); };
   const it = (sw, t, sub) => `<div class="lg-i">${sw}<span>${esc(t)}${sub ? `<i>${esc(sub)}</i>` : ''}</span></div>`;
   const on = t => VL.some(l => l.on && l.type === t);
   // stage overlay
@@ -573,7 +573,7 @@ function buildLegend(){
       kinds.has('front') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 8H38" stroke="#6d1a12" stroke-width="2.4"/><path d="M6 8l3-5 3 5M18 8l3-5 3 5M30 8l3-5 3 5" fill="#6d1a12"/></svg>`, 'Front line') : '',
       kinds.has('siege') ? it(symSwatch('siege', 'style="--def:#eee;--bes:#6d1a12"'), 'Siege') : '',
       kinds.has('line') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 6H38" stroke="#1d1a17" stroke-width="2.2" stroke-dasharray="8 3 2 3"/></svg>`, 'Treaty line') : ''
-    ].filter(Boolean));
+    ].filter(Boolean), 'stg');
   }
   // armies by war
   for (const w of [1, 2]){

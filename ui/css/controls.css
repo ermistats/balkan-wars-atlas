@@ -1,102 +1,14 @@
-/* controls.css: the map's own controls (8 Dec 2026 redesign)
-   - Map tools: a compact popover under its button, not a full-height drawer
-   - zoom + full screen: a small group in the bottom-right corner
-   - no label counter in the bottom-left corner */
+/* controls.css: the map's own controls, loaded last.
+   Part 1: map rules that belong with the controls (selection glow, focus veil, one-map view). Cartography: do not restyle.
+   Part 2: "2026-12 redesign: map chrome", the one place where every overlay over the map is styled
+   (backdrop, right control column, Map tools popover, legend, war pill + Play launcher, tooltip, callout, stage chip).
+   The playbar's own look and position live in play.css. */
 
 #hud{display:none !important}
-
-/* ---------- zoom group ---------- */
-.zoomctl{position:absolute;right:14px;bottom:14px;z-index:30;display:flex;flex-direction:column;
-  background:rgba(251,248,240,.97);border:1px solid rgba(60,40,20,.15);border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.18);overflow:hidden}
-.zoomctl button{width:34px;height:34px;display:grid;place-items:center;border:0;background:none;cursor:pointer;color:#4a4036}
-.zoomctl button+button{border-top:1px solid rgba(60,40,20,.12)}
-.zoomctl button:hover{background:#fff}
-.zoomctl button:active{background:#efe6d4}
-.zoomctl svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-/* the playbar: bottom, between the legend (left) and the zoom group (right); when the map is too narrow for that,
-   it goes to the top, under the war switch. The legend never moves. */
+/* the playbar's narrow-map rules (play.css) measure the map view, not the window */
 #view{container:mapview / inline-size}
-.playbar{left:278px;right:62px;width:auto;max-width:760px;min-width:0;margin:0 auto;transform:none}
-@container mapview (max-width: 900px){
-  .playbar{left:14px;right:14px;top:58px;bottom:auto;max-width:none}
-  body.tools-on .playbar{right:324px}
-}
 
-/* ---------- Map tools popover ---------- */
-.tools{top:58px;right:14px;bottom:auto;left:auto;width:296px;max-height:min(560px, calc(100% - 196px));border:1px solid #e0d2b8;border-radius:14px;
-  box-shadow:0 12px 32px rgba(30,20,10,.26);transform-origin:top right;animation:toolsIn .14s ease-out}
-@keyframes toolsIn{from{opacity:0;transform:translateY(-4px) scale(.98)}}
-.tools::before{content:'';position:absolute;top:-6px;right:34px;width:10px;height:10px;background:rgba(251,248,240,.985);border-left:1px solid #e0d2b8;border-top:1px solid #e0d2b8;transform:rotate(45deg)}
-.tools-h{padding:9px 8px 7px 14px;border-bottom:0}
-.tools-h b{font-size:14px}
-.tools-h .icon-btn{width:28px;height:28px}
-.tools-b{padding:0 0 6px;overscroll-behavior:contain;scrollbar-width:thin}
-
-/* the always-visible rows: base map, go to */
-.tq{padding:2px 14px 10px}
-.tq-h{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8a7d6a;margin:2px 0 6px}
-.tq .seg{margin:0}
-.tq .seg button{padding:6px 0;font-size:12.5px}
-.tq .slider-row{margin:8px 0 0;font-size:12px}
-.tq .hint:empty{display:none}
-.tq .hint{margin:6px 0 0;font-size:11.5px}
-.tools .mapbar-v{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px}
-.tools .mapbar-v button{flex:none;width:auto;padding:5px 10px;border:1px solid #e0d2b8;border-radius:999px;background:#fff;font-size:12px;font-weight:600;color:#4a4036;cursor:pointer;text-align:center}
-.tools .mapbar-v button:hover{border-color:#b9a27c}
-.tools .mapbar-v button.on{background:#4a4036;border-color:#4a4036;color:#fff}
-
-/* the folding sections: one open at a time */
-.tools .tsec{border-bottom:0;border-top:1px solid var(--rule2, #e7dcc8);padding:0 14px}
-.tools .tsec>summary{padding:10px 0;font-size:11px}
-.tools .tsec[open]{padding-bottom:10px;background:rgba(0,0,0,.015)}
-.tools .tsec .lgrid{grid-template-columns:1fr}
-.tools .lr{font-size:12.5px}
-.tools .chips{gap:5px}
-.tools .opt{font-size:12.5px;line-height:1.35}
-
-@media (max-width:860px){
-  .zoomctl{top:106px;bottom:auto;right:10px}
-  .zoomctl button{width:36px;height:34px}
-  .tools{left:auto;right:56px;top:62px;width:min(296px, calc(100% - 66px));max-height:calc(100% - 140px)}
-  .tools::before{display:none}
-  .playbar,body.tools-on .playbar{left:10px;right:56px;top:54px;bottom:auto}
-}
-
-/* the playbar: just the controls and the track. The day's facts are listed (and highlighted) in the sidebar's
-   Events tab, so the chips under the track only show when the sidebar is hidden */
-body:not(.side-off) .pb-now{display:none}
-@media (max-width:860px){ .pb-now{display:none} }
-
-/* ---------- 8 Dec: Map tools, smaller and quieter ---------- */
-.tools{width:252px;border-radius:12px;max-height:min(520px, calc(100% - 196px))}
-.tools::before{right:30px}
-.tools-h{padding:7px 6px 3px 12px}
-.tools-h b{font:600 13px/1.2 var(--sans);letter-spacing:.01em;color:#4a4036}
-.tools-h .icon-btn{width:24px;height:24px}
-.tools-h .icon-btn svg{width:14px;height:14px}
-.tq{padding:2px 12px 9px}
-.tq-h{font-size:9.5px;letter-spacing:.1em;margin:2px 0 5px;color:#9a8b75}
-.tq .seg{padding:2px;border-radius:8px}
-.tq .seg button{padding:4px 0;font-size:11.5px;border-radius:6px}
-.tq .slider-row{font-size:11px;margin-top:6px}
-.tq .hint{font-size:10.5px;line-height:1.35}
-.tools .mapbar-v{gap:4px}
-.tools .mapbar-v button{padding:3px 8px;font-size:11px;font-weight:600}
-.tools .tsec{padding:0 12px}
-.tools .tsec>summary{padding:8px 0;font:600 12px/1.2 var(--sans);text-transform:none;letter-spacing:0;color:#3a2f25}
-.tools .tsec>summary:before{display:none}
-.tools .tsec>summary:after{content:'';margin-left:auto;width:6px;height:6px;border-right:1.5px solid #9a8b75;border-bottom:1.5px solid #9a8b75;transform:rotate(-45deg);transition:transform .15s}
-.tools .tsec[open]>summary:after{transform:rotate(45deg)}
-.tools .tsec.datastat>summary:after{content:''}
-.tools .tsec[open]{padding-bottom:8px;background:none}
-.tools .tsec .tline{margin:-2px 0 6px;font-size:11px}
-.tools .lr,.tools .opt{font-size:11.5px}
-.tools .lgrp .lg-head{font-size:12px}
-.tools .chips .chip{font-size:11px;padding:3px 8px}
-.tools .hint{font-size:11px}
-.tq #modeHint{display:none}
-
-/* ---------- 8 Dec: selection ---------- */
+/* ---------- map: selection ---------- */
 /* one box around the word: it glows three times, then stays dashed (map.js hlAge keeps the timing across re-fits) */
 .hl-box,.hl-ring{animation:hlglow 1.1s ease-in-out 3 both}
 @keyframes hlglow{0%,100%{stroke-opacity:1}50%{stroke-opacity:.35;filter:drop-shadow(0 0 calc(6px * var(--k)) rgba(194,65,12,.8))}}
@@ -105,27 +17,285 @@ body:not(.side-off) .pb-now{display:none}
 /* a clicked symbol stays lit */
 .sym.picked{filter:drop-shadow(0 0 calc(4px * var(--k)) #fff) drop-shadow(0 0 calc(7px * var(--k)) rgba(194,65,12,.95))}
 
-/* ---------- 8 Dec: one map alone: the rest of the sheet is hidden, the map gets a neat line ---------- */
-body:is([data-focus="main"],[data-focus="inset1878"],[data-focus="inset1913"]) :is(#ov,#ovt) .veil{fill:#2e2a25;fill-opacity:1;stroke:#2a231c;stroke-width:calc(3px * var(--k))}
+/* ---------- map: one map alone (sheets.js). The veil's fill follows the backdrop; opacity, geometry and stroke width unchanged ---------- */
+:is(#ov,#ovt) .veil{fill:var(--veil)}
+body:is([data-focus="main"],[data-focus="inset1878"],[data-focus="inset1913"]) :is(#ov,#ovt) .veil{fill:var(--veil);fill-opacity:1;stroke:var(--veil);stroke-width:calc(3px * var(--k))}
 /* the main map alone: the insets (which sit over its south-west corner on the sheet) and the sheet margin are not drawn */
 body[data-focus="main"] #ov :is(.grp-1878,.grp-1913,.gutter,.t-frame),#ov .off-focus{display:none}
-/* playback: months without a name (the quiet months before and after the wars) are a small tick */
-.pb-months span.tk{width:1px;height:4px;top:1px;background:#b9aa92}
 
-/* ---------- 9 Dec: the legend in the bottom-right corner; zoom and full screen up top, under Map tools ---------- */
-.legend{left:auto;right:14px;top:auto;bottom:14px;width:250px;max-height:calc(100% - 214px)}
-.zoomctl{top:58px;bottom:auto;right:14px}
-.playbar{left:14px;right:278px}
-@container mapview (max-width: 900px){ .playbar{right:62px} }
-/* Map tools: "On the map" switches */
+
+/* =====================================================================================================
+   2026-12 redesign: map chrome
+   One overlay family: bg --overlay, 1px rgba(16,24,40,.08), radius 12 (8 for the 40 px control column,
+   pill for the war pill), --sh-3. Sans only, upright only, tokens only (data colours excepted).
+   ===================================================================================================== */
+
+/* ---------- backdrop: a neutral charcoal behind the sheet (#world itself is the map: untouched) ---------- */
+html,body{background:var(--backdrop)}
+main,main.dig{background:var(--backdrop)}
+
+/* ---------- right control column: Map tools, Show sidebar, zoom group; all 40 px wide ---------- */
+.ctrl{top:12px;right:12px;gap:8px;align-items:flex-end}
+.ctrl button,
+.ctrl button.tools-tab{height:40px;min-width:40px;border:1px solid rgba(16,24,40,.08);border-radius:var(--r);background:var(--overlay);
+  box-shadow:var(--sh-3);color:var(--text-2);cursor:pointer;transition:background-color .12s ease,color .12s ease}
+.ctrl button{width:40px;padding:0;display:grid;place-items:center}
+.ctrl button svg{width:18px;height:18px;stroke-width:1.6}
+.ctrl button:hover,.ctrl button.tools-tab:hover{background:var(--hover);color:var(--text)}
+.ctrl button:active{background:var(--press)}
+#sideShow{margin:0}
+/* desktop: Map tools keeps its label */
+.ctrl button.tools-tab{width:auto;display:flex;align-items:center;gap:8px;padding:0 14px 0 11px;font:500 13px/1 var(--font);letter-spacing:0}
+body.tools-on .ctrl button.tools-tab{background:var(--accent-soft);border-color:var(--accent-soft-2);color:var(--accent)}
+
+.zoomctl{position:absolute;top:60px;right:12px;bottom:auto;left:auto;z-index:30;display:flex;flex-direction:column;width:40px;
+  background:var(--overlay);border:1px solid rgba(16,24,40,.08);border-radius:var(--r);box-shadow:var(--sh-3);overflow:hidden}
+body.side-off .zoomctl{top:108px}        /* under #sideShow, which only shows while the sidebar is hidden */
+.zoomctl button{width:100%;height:40px;padding:0;display:grid;place-items:center;border:0;background:none;cursor:pointer;color:var(--text-2);transition:background-color .12s ease,color .12s ease}
+.zoomctl button+button{border-top:1px solid var(--line)}
+.zoomctl button:hover{background:var(--hover);color:var(--text)}
+.zoomctl button:active{background:var(--press)}
+.zoomctl svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- Map tools popover ---------- */
+.tools{top:60px;right:60px;bottom:auto;left:auto;width:288px;max-height:calc(100% - 72px);z-index:32;
+  background:var(--surface);border:1px solid rgba(16,24,40,.08);border-radius:var(--r-lg);box-shadow:var(--sh-3);
+  overflow:visible;color:var(--text-2);transform-origin:top right;animation:toolsIn .18s cubic-bezier(.2,.8,.2,1)}
+@keyframes toolsIn{from{opacity:0;transform:translateY(-4px) scale(.98)}}
+body.playing .tools{max-height:calc(100% - 196px)}     /* clear of the playbar at the bottom */
+/* opaque (large text panel over busy lettering); it opens beside the control column, so zoom and Show sidebar stay usable.
+   The arrow (right 24 px) points up at the Map tools button, whose labelled width reaches past the popover's right edge */
+.tools::before{content:'';position:absolute;top:-6px;right:24px;width:10px;height:10px;background:var(--surface);
+  border-left:1px solid rgba(16,24,40,.08);border-top:1px solid rgba(16,24,40,.08);border-radius:2px 0 0 0;transform:rotate(45deg)}
+.tools-h{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:6px 6px 2px 12px;border-bottom:0}
+.tools-h b{font:600 13px/1.3 var(--font);letter-spacing:0;color:var(--text)}
+.tools-h .icon-btn{width:32px;height:32px;border:0;border-radius:var(--r);color:var(--text-3)}
+.tools-h .icon-btn:hover{background:var(--hover);color:var(--text)}
+.tools-h .icon-btn svg{width:18px;height:18px}
+.tools-b{padding:0 0 8px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line-2) transparent;border-radius:0 0 var(--r-lg) var(--r-lg)}
+
+/* the always-visible blocks: Show, Map style, On the map */
+.tq{padding:8px 12px 12px}
+.tq-h,.tools .tq-h{margin:0 0 8px;font:600 11px/1.2 var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--text-3)}
+.tools .tq-h.tsub{margin:12px 0 8px}
+.tq .hint:empty,.tq #modeHint{display:none}
+.tools .hint{margin:8px 0 0;font-size:12px;line-height:1.35;color:var(--text-3)}
+
+/* Show: chips (2.3) */
+.tools .mapbar-v{display:flex;flex-direction:row;flex-wrap:wrap;gap:6px}
+.tools .mapbar-v button{flex:none;width:auto;height:28px;display:inline-flex;align-items:center;padding:0 10px;border:1px solid var(--line-2);border-radius:var(--r-pill);
+  background:var(--surface);font:500 12px/1 var(--font);color:var(--text-2);cursor:pointer;text-align:center;white-space:nowrap;transition:background-color .12s ease,border-color .12s ease}
+.tools .mapbar-v button:hover{background:var(--hover);border-color:var(--line-strong)}
+.tools .mapbar-v button.on{background:var(--accent-soft);border-color:var(--accent-soft-2);color:var(--accent);font-weight:600}
+
+/* Map style: segmented control (2.2) */
+.tools .seg{margin:0;padding:2px;gap:2px;border-radius:var(--r);background:var(--surface-3)}
+.tools .seg button{height:28px;padding:0 8px;border:0;border-radius:var(--r-sm);background:none;font:500 13px/1 var(--font);color:var(--text-2);cursor:pointer;transition:background-color .12s ease}
+.tools .seg button:hover{background:rgba(16,24,40,.04)}
+.tools .seg button.on{background:var(--surface);color:var(--text);font-weight:600;box-shadow:var(--sh-1),0 0 0 1px rgba(16,24,40,.04)}
+.tools .slider-row{margin:8px 0 0;gap:10px;font-size:13px;color:var(--text-2)}
+.tools .slider-row input{height:20px;accent-color:var(--accent)}
+.tools .slider-row output{width:36px;font-size:12px;color:var(--text-3);font-variant-numeric:tabular-nums}
+
+/* On the map / Scan: checkbox rows (2.11) */
 .tools .qtog{display:flex;flex-direction:column}
-.tools .qrow{display:flex;align-items:center;gap:8px;padding:3px 0;margin:0;cursor:pointer}
-.tools .qrow input{margin:0;accent-color:#6d1a12}
-.tools .qrow em{font-style:normal;color:#9a8b75;font-size:10.5px;margin-left:4px}
+.tools .opt,.tools .qrow{display:flex;align-items:center;gap:10px;min-height:32px;margin:0;padding:4px 0;cursor:pointer;font-size:13px;line-height:1.35;color:var(--text-2)}
 .tools .qrow[hidden]{display:none}
-.tools .tsub{margin:10px 0 5px}
+.tools .opt input[type=checkbox],.tools .lr input[type=checkbox],.tools .lg-head input[type=checkbox]{width:16px;height:16px;margin:0;flex:none;accent-color:var(--accent)}
+.tools .opt em,.tools .qrow em{display:block;margin-left:0;font-style:normal;font-size:12px;color:var(--text-3);white-space:nowrap}   /* caption on its own line, flush under the label */
+
+/* the folding sections: one open at a time */
+.tools .tsec{border-top:1px solid var(--line);border-bottom:0;padding:0 12px;background:none}
+.tools .tsec>summary{display:flex;align-items:center;gap:8px;min-height:40px;padding:0;list-style:none;cursor:pointer;
+  font:600 13px/1.3 var(--font);letter-spacing:0;text-transform:none;color:var(--text)}
+.tools .tsec>summary::-webkit-details-marker{display:none}
+.tools .tsec>summary:before{display:none}
+.tools .tsec>summary:after,.tools .tsec.datastat>summary:after{content:'';flex:none;margin:0 4px 0 auto;width:7px;height:7px;border-right:1.5px solid var(--text-3);border-bottom:1.5px solid var(--text-3);
+  transform:rotate(-45deg);transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+.tools .tsec[open]>summary:after{transform:rotate(45deg)}
+.tools .tsec>summary em{margin-left:6px;font:500 12px/1 var(--font);font-style:normal;color:var(--text-3)}
+.tools .tsec>summary:hover{color:var(--text)}
+.tools .tsec>summary:hover:after{border-color:var(--text-2)}
+.tools .tsec[open]{padding-bottom:12px;background:none}
+/* all / none: text buttons */
+.tools .tsec .tline{display:flex;gap:4px;margin:-4px 0 8px -6px}
+.tools .tsec .tline button{padding:4px 6px;border:0;border-radius:var(--r-sm);background:none;font:600 12px/1.2 var(--font);letter-spacing:0;text-transform:none;color:var(--accent);cursor:pointer}
+.tools .tsec .tline button:hover{background:var(--accent-soft)}
+
+/* All layers: the groups are flat sections with hairlines, not cards */
+.tools .lgrp,.tools .lgrp.inset{margin:0;border:0;border-top:1px solid var(--line);border-radius:0;background:none}
+.tools .lgrp:first-child{border-top:0}
+.tools .lg-head{display:flex;align-items:center;gap:8px;min-height:40px;padding:0}
+.tools .lg-head label{flex:1;display:flex;align-items:baseline;gap:8px;min-width:0;cursor:pointer}
+.tools .lg-head label input{align-self:center}
+.tools .lg-n{flex:none;font:600 13px/1.3 var(--font);color:var(--text)}
+.tools .lg-el{min-width:0;font:400 12px/1.3 var(--font);font-style:normal;color:var(--text-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tools .cnt{margin-left:auto;font-size:12px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.tools .chev{flex:none;width:28px;height:28px;display:grid;place-items:center;border:0;border-radius:var(--r-sm);background:none;color:var(--text-3);cursor:pointer}
+.tools .chev:hover{background:var(--hover);color:var(--text)}
+.tools .chev svg{width:16px;height:16px;transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+.tools .lg-body{padding:0 0 8px;border-top:0}
+.tools .lsub{margin:8px 0 2px;font:600 11px/1.2 var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--text-3)}
+.tools .lgrid,.tools .tsec .lgrid{grid-template-columns:1fr;gap:0}
+.tools .lr{display:flex;align-items:center;gap:10px;min-height:32px;padding:2px 0;font-size:13px;color:var(--text-2);cursor:pointer;min-width:0}
+.tools .lr .sw{width:40px}
+.tools .lr .cnt{flex:none}
+.tools .lg-insets-note{display:none}
+
+/* Names by kind / Names from: chips (2.3) */
+.tools .chips{display:flex;flex-wrap:wrap;gap:6px}
+.tools .chips.cats{margin-top:0}
+.tools .chips .chip{height:28px;padding:0 10px;gap:6px;border:1px solid var(--line-2);border-radius:var(--r-pill);background:var(--surface);
+  font:500 12px/1 var(--font);color:var(--text-2);opacity:1;transition:background-color .12s ease,border-color .12s ease}
+.tools .chips .chip:hover{background:var(--hover);border-color:var(--line-strong)}
+.tools .chips .chip.on{background:var(--accent-soft);border-color:var(--accent-soft-2);color:var(--accent);font-weight:500}
+.tools .chips .chip i{width:8px;height:8px}
+.tools .chips .chip em{font-style:normal;font-size:12px;color:var(--text-3)}
+
+/* About the data */
+.tools .ds{margin:0;font-size:12px;color:var(--text-2)}
+.tools .ds li{padding:4px 0;gap:8px}
+.tools .ds li i{background:var(--line-strong)}
+.tools .ds li.loaded i{background:var(--ok)}
+.tools .ds li.invalid i{background:var(--danger)}
+.tools .ds li.missing span{color:var(--text-3)}
+.tools .ds code{font-size:11px;color:var(--text-2)}
+
+/* while the popover is open the legend steps aside (desktop and phone) */
+body.tools-on #legend{visibility:hidden}
+
+/* ---------- legend ---------- */
+.legend{left:auto;right:12px;top:auto;bottom:12px;width:248px;max-height:min(520px, calc(100% - 214px));z-index:26;
+  background:var(--overlay);border:1px solid rgba(16,24,40,.08);border-radius:var(--r-lg);box-shadow:var(--sh-3);color:var(--text-2)}
+body.side-off .legend{max-height:min(520px, calc(100% - 262px))}       /* the zoom group sits 48 px lower */
+.lg-h{flex:none;display:flex;align-items:center;gap:8px;height:36px;padding:0 10px 0 12px;border:0;border-bottom:1px solid var(--line);
+  background:none;cursor:pointer;text-align:left;border-radius:var(--r-lg) var(--r-lg) 0 0}
+.lg-h:hover{background:var(--hover)}
+.lg-h b{font:600 13px/1.2 var(--font);letter-spacing:0;color:var(--text)}
+.lg-h span{flex:1;font:400 12px/1.2 var(--font);font-style:normal;color:var(--text-3)}
+.lg-h svg{flex:none;width:16px;height:16px;align-self:center;color:var(--text-3);transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+.legend:not(.min){background:var(--surface)}             /* open: an opaque text panel, like Map tools */
+.legend.min .lg-h{border-bottom:0;border-radius:var(--r-lg)}
+.lg-b{padding:0 12px 12px;scrollbar-width:thin;scrollbar-color:var(--line-2) transparent;
+  -webkit-mask-image:linear-gradient(#000 calc(100% - 16px),transparent);mask-image:linear-gradient(#000 calc(100% - 16px),transparent)}  /* bottom fade: it scrolls */
+.lg-s{margin-top:12px}
+.lg-st{margin:0 0 6px;font:600 11px/1.25 var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--text-3)}
+/* the stage section's title is the stage name: a long sentence, so sentence case and at most two lines */
+.lg-s.stg .lg-st{font:600 12px/1.3 var(--font);letter-spacing:0;text-transform:none;color:var(--text-2);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* rows: swatch column (40 px: the line swatches are drawn 40 px wide, as on the map) + text; the Greek name on its own line */
+.lg-i{display:grid;grid-template-columns:40px 1fr;align-items:center;gap:8px;padding:0}
+.lg-i+.lg-i{margin-top:3px}
+.lg-i span{display:block;min-width:0;font:500 12.5px/1.3 var(--font);color:var(--text-2)}
+.lg-i i{display:block;font:400 11.5px/1.3 var(--font);font-style:normal;color:var(--text-3)}
+
+/* ---------- war pill + Play launcher ---------- */
+.warbar{top:12px;height:40px;padding:2px;gap:2px;align-items:stretch;background:var(--overlay);border:1px solid rgba(16,24,40,.08);
+  border-radius:var(--r-pill);box-shadow:var(--sh-3)}
+.warbar button{display:flex;align-items:center;gap:6px;padding:0 12px;border:0;border-radius:var(--r-pill);background:none;
+  font:600 13px/1 var(--font);letter-spacing:0;color:var(--text-2);cursor:pointer;white-space:nowrap;transition:background-color .12s ease,color .12s ease,filter .12s ease}
+.warbar button b{font:inherit;font-weight:600}
+.warbar button:hover{background:var(--hover);color:var(--text)}
+/* the current choice: war colour fill, white text, no rim */
+.warbar .wb-cur{padding:0 10px 0 14px;color:var(--text)}
+.warbar .wb-cur span{display:inline;font:inherit;opacity:1}
+.warbar .wb-cur svg{width:16px;height:16px;stroke-width:1.8}
+body[data-war="1"] .warbar .wb-cur{background:var(--tw1);color:var(--text-inv)}
+body[data-war="2"] .warbar .wb-cur{background:var(--tw2);color:var(--text-inv)}
+body:is([data-war="1"],[data-war="2"]) .warbar .wb-cur:hover{filter:brightness(1.12)}
+/* the choices: a menu (2.4) */
+.warbar.open .wb-opts{top:calc(100% + 8px);gap:2px;min-width:248px;padding:4px;background:var(--overlay);border:1px solid rgba(16,24,40,.08);
+  border-radius:var(--r-lg);box-shadow:var(--sh-3)}
+.warbar.open .wb-opts button{gap:4px;justify-content:flex-start;min-height:36px;padding:6px 10px;border-radius:var(--r-sm);font-weight:500;color:var(--text-2)}
+.warbar.open .wb-opts button b{color:var(--text)}
+.warbar.open .wb-opts button span{margin-left:auto;padding-left:12px;font:400 12px/1 var(--font);opacity:1;color:var(--text-3);font-variant-numeric:tabular-nums}
+.warbar.open .wb-opts button:hover{background:var(--hover);color:var(--text)}
+.warbar.open .wb-opts button[data-war].on{background:var(--hover);color:var(--text);font-weight:600;box-shadow:inset 3px 0 0 var(--text-3)}
+.warbar.open .wb-opts button[data-war="1"].on{box-shadow:inset 3px 0 0 var(--tw1)}   /* the same colour as the pill segment */
+.warbar.open .wb-opts button[data-war="2"].on{box-shadow:inset 3px 0 0 var(--tw2)}
+.warbar.open .wb-opts button[data-war].on b{color:var(--text)}
+/* Play: a quiet text button; while playing it takes the colour of the war shown */
+.warbar .pb-launch{margin:0;padding:0 14px 0 11px;border:0;border-radius:var(--r-pill);color:var(--text-2);font-weight:600}
+.warbar .pb-launch span{display:inline;font:inherit;opacity:1}
+.warbar .pb-launch svg{width:12px;height:12px;fill:currentColor;stroke:none}
+body:not([data-war="1"]):not([data-war="2"]) .warbar .pb-launch:not(.on){background:linear-gradient(var(--line),var(--line)) left center / 1px 20px no-repeat}
+body:not([data-war="1"]):not([data-war="2"]) .warbar .pb-launch:not(.on):hover{background-color:var(--hover)}
+.warbar .pb-launch.on{margin-left:2px;background:none;box-shadow:inset 0 0 0 1.5px currentColor;color:var(--text)}
+body[data-war="1"] .warbar .pb-launch.on{color:var(--tw1)}
+body[data-war="2"] .warbar .pb-launch.on{color:var(--tw2)}
+.warbar .pb-launch.on:hover{background:var(--hover)}
+
+/* ---------- hover tooltip ---------- */
+#tip{padding:8px 10px;border-radius:var(--r);background:var(--tip-bg);color:var(--tip-text);font:400 13px/1.35 var(--font);max-width:320px;box-shadow:var(--sh-3)}
+#tip .c{font:600 11px/1.25 var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--tip-muted);opacity:1}
+#tip .t{font:600 14px/1.3 var(--font);color:var(--tip-text)}
+#tip .n{margin-top:2px;font-size:12px;color:var(--tip-muted);opacity:1}
+
+/* ---------- callout over a selection ---------- */
+.callout{max-width:min(360px, calc(100% - 16px));background:var(--overlay);border:1px solid rgba(16,24,40,.08);border-radius:var(--r-lg);box-shadow:var(--sh-3)}
+.callout:after{background:var(--overlay);border-right:1px solid rgba(16,24,40,.08);border-bottom:1px solid rgba(16,24,40,.08);border-radius:0 0 2px 0;width:10px;height:10px;bottom:-6px}
+.callout.below:after{bottom:auto;top:-6px}
+.co-main{gap:2px;padding:8px 10px 8px 12px;border-radius:var(--r-lg) 0 0 var(--r-lg)}
+.co-main b{font:600 14px/1.3 var(--font);color:var(--text)}
+.co-main span{font-size:12px;line-height:1.35;color:var(--text-3)}
+.co-main:hover b{color:var(--accent)}
+.co-x{flex:none;width:36px;padding:0;display:grid;place-items:center;border:0;border-left:1px solid var(--line);border-radius:0 var(--r-lg) var(--r-lg) 0;
+  background:none;font:400 18px/1 var(--font);color:var(--text-3);cursor:pointer}
+.co-x:hover{background:var(--hover);color:var(--text)}
+
+/* ---------- stage chip (stages.js) ---------- */
+.stagechip{left:12px;top:60px;background:var(--overlay);border:1px solid rgba(16,24,40,.08);border-radius:var(--r-lg);box-shadow:var(--sh-3)}
+.stagechip button{color:var(--text-2);transition:background-color .12s ease,color .12s ease}
+.sc-b{flex:none;width:32px;padding:0;font:400 20px/1 var(--font);color:var(--text-2)}
+.sc-b:hover,.sc-x:hover{background:var(--hover);color:var(--text)}
+.sc-m{gap:2px;padding:8px 4px}
+.sc-m b{font:600 14px/1.3 var(--font);color:var(--text)}
+.sc-m span{font-size:12px;line-height:1.35;color:var(--text-3);font-variant-numeric:tabular-nums}
+.sc-m:hover b{color:var(--accent)}
+.sc-x{flex:none;width:36px;padding:0;border-left:1px solid var(--line);font:400 18px/1 var(--font);color:var(--text-3)}
+
+/* ---------- keyboard focus ---------- */
+:is(.ctrl button,.warbar button,.tools button,.tools summary,.lg-h,.co-main,.co-x):focus-visible{outline:2px solid var(--focus-c);outline-offset:2px}
+:is(.zoomctl button,.stagechip button,.tools .tsec>summary,.lg-h):focus-visible{outline:2px solid var(--focus-c);outline-offset:-2px}
+
+@media (prefers-reduced-motion:reduce){
+  .tools{animation:none}
+  .tools .tsec>summary:after,.tools .chev svg,.lg-h svg{transition:none}
+}
+
+/* ---------- phone (≤ 860 px): one column on the right, legend pill top left ---------- */
 @media (max-width:860px){
-  .legend{left:auto;right:56px;top:106px;bottom:auto;width:min(230px, calc(100% - 70px));max-height:40vh}
+  .warbar{top:10px}
+  .warbar button{padding:0 10px;font-size:13px}
+  .warbar .wb-cur{padding:0 8px 0 12px}
+  .warbar .pb-launch{padding:0 12px 0 10px}
+  .warbar button span,.warbar .wb-cur span,.warbar .pb-launch span{display:inline}
+  .warbar.open .wb-opts button{min-height:40px}
+  /* right column: Map tools 58, Show sidebar 106, zoom 154 (no overlap) */
+  .ctrl{top:58px;right:10px}
+  .ctrl button.tools-tab{width:40px;padding:0;justify-content:center}
+  .zoomctl,body.side-off .zoomctl{top:154px;right:10px}
+  body.side-off .tools{top:58px}
+  /* the popover opens to the left of the column, above the sheet */
+  .tools{left:auto;right:58px;top:58px;width:min(288px, calc(100% - 68px));max-height:calc(100% - 186px)}
+  body:has(#side[data-sheet="half"]) .tools{max-height:calc(48vh - 74px)}
+  body.playing .tools{max-height:calc(48vh - 74px)}
+  .tools::before{display:none}
+  .tools .opt,.tools .qrow,.tools .lr{min-height:40px}
+  .tools .lg-head{min-height:44px}
+  .tools .chev{width:40px;height:40px}
+  .tools .mapbar-v button,.tools .chips .chip{height:32px}
+  .tools .seg button{height:32px}
+  .tools-h .icon-btn{width:40px;height:40px}
+  /* legend: a compact pill top left; open, it stays clear of the right column */
+  .legend{left:10px;right:auto;top:58px;bottom:auto;width:min(248px, calc(100% - 68px));max-height:40vh}
   .legend:not(.min){max-height:40vh}
-  .zoomctl{top:106px;right:10px}
+  .legend.min{width:auto}
+  .legend.min .lg-h{gap:8px;padding:0 10px 0 12px;height:38px}   /* 38 + 1 px border top and bottom = 40, like the control column */
+  .stagechip{left:10px;top:58px;max-width:calc(100% - 68px)}
+  body:not(.playing):has(#stagechip:not([hidden])) .legend{top:120px}
+  body.playing .legend{top:154px}              /* below the playbar (play.css: top 58, about 88 px tall) */
+  .co-x{width:40px}
+  .sc-b{width:36px}
+  .sc-x{width:40px}
 }
