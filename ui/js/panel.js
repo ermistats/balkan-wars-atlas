@@ -219,6 +219,25 @@ const pgSide = a => typeof bcSideName === 'function' ? bcSideName(a) : ARMY_NAME
 const pgPills = arr => (arr || []).length ? `<span class="pg-pills">${arr.map(a => `<span class="army-pill"><i style="background:${armyCol(a)}"></i>${esc(pgSide(a))}</span>`).join('')}</span>` : '';
 const pgPhase = ph => ph ? `${+ph.war === 2 ? 'Β΄' : +ph.war === 1 ? 'Α΄' : ''}${ph.order != null ? (+ph.war ? '·' : '') + ph.order : ''}` : '';
 const pgClip = (t, n) => { t = String(t || ''); return t.length > n ? t.slice(0, n - 1).trimEnd() + '…' : t; };
+/* short and full: a page opens with the short texts (the *_brief_el fields, written from the long ones; without one,
+   the long text's first sentence). The switch at the end of a tab shows everything: .pg.full shows .pg-f, hides .pg-s */
+function firstSent(t, n = 200){
+  t = String(t || '').trim(); if (t.length <= n + 30) return t;
+  const m = t.match(/^[\s\S]{40,}?[.;·!](?=\s+[«"(Α-ΩΆΈΉΊΌΎΏA-Z])/);   // "26 Οκτ. 1912" is not a sentence end
+  return m && m[0].length <= n + 60 ? m[0] : pgClip(t, n);
+}
+const brief = (o, base, bkey) => tx(o, bkey || base + '_brief') || firstSent(tx(o, base));
+const pgSF = (s, f) => !f ? (s || '') : (!s || s === f) ? f : `<div class="pg-s">${s}</div><div class="pg-f">${f}</div>`;
+const pgF = h => h ? `<div class="pg-f">${h}</div>` : '';
+const PG_FULL = new Set();      // pages switched to "everything" (by page key), so Back keeps the choice
+const pgMore = h => /class="[^"]*\bpg-[sf]\b/.test(h) ? h + `<div class="pg-more"><button type="button" class="pg-full-t" data-pgfull aria-expanded="false"><span class="a">${P2('Show everything', 'Όλο το κείμενο')}</span><span class="b">${P2('Short version', 'Σύντομη μορφή')}</span></button></div>` : h;
+function pgFullToggle(btn){
+  const art = btn.closest('.pg'); if (!art) return;
+  const on = art.classList.toggle('full'), k = pgKey();
+  if (on) PG_FULL.add(k); else PG_FULL.delete(k);
+  art.querySelectorAll('[data-pgfull]').forEach(b => b.setAttribute('aria-expanded', on));
+  if (!on) btn.scrollIntoView({block: 'nearest'});
+}
 // the first figure of a text: "about 2.66 million (1912) …" → "≈2,66 εκ.", "Περίπου 125.000 άνδρες …" → "≈125.000"
 function pgFigure(t){
   t = String(t || ''); if (!t) return '';
@@ -230,7 +249,7 @@ function pgFigure(t){
 
 function pgHead({cls = '', kicker = '', title = '', sub = '', meta = '', actions = '', accent = '', style = '', pre = ''} = {}){
   const st = (accent ? `--pg-acc:${accent};` : '') + style;
-  return `<header class="pg-h${accent ? ' pg-acc' : ''}${cls ? ' ' + cls : ''}"${st ? ` style="${st}"` : ''}>${pre}${kicker ? `<div class="pg-k">${kicker}</div>` : ''}<h2 class="pg-title">${esc(title)}</h2>${sub ? `<div class="pg-sub">${sub}</div>` : ''}${meta ? `<div class="pg-meta">${meta}</div>` : ''}${actions ? `<div class="pg-act">${actions}</div>` : ''}</header>`;
+  return `<header class="pg-h${accent ? ' pg-acc' : ''}${cls ? ' ' + cls : ''}"${st ? ` style="${st}"` : ''}>${pre}${kicker ? `<div class="pg-k">${kicker.replace(/^\p{Ll}/u, c => c.toUpperCase())}</div>` : ''}<h2 class="pg-title">${esc(title)}</h2>${sub ? `<div class="pg-sub">${sub}</div>` : ''}${meta ? `<div class="pg-meta">${meta}</div>` : ''}${actions ? `<div class="pg-act">${actions}</div>` : ''}</header>`;
 }
 // tiles: [{v (html), l (label), t (title), tab (a page tab to open), attrs (extra attributes, e.g. data-phase), cls}];
 // a tile without a value is skipped; a tile that opens something is a button
@@ -255,15 +274,16 @@ const pgUsed = tabs => (tabs || []).filter(t => t && t.html && String(t.html).tr
 function pgTabs(key, tabs){
   const ts = pgUsed(tabs);
   if (!ts.length) return '';
-  if (ts.length === 1) return `<section class="pg-body" data-pgbody="${ts[0].id}">${ts[0].html}</section>`;
+  if (ts.length === 1) return `<section class="pg-body" data-pgbody="${ts[0].id}">${pgMore(ts[0].html)}</section>`;
   const want = PG_TAB.get(key), on = ts.some(t => t.id === want) ? want : ts[0].id;
   return `<nav class="pg-tabs" role="tablist">${ts.map(t => `<button type="button" role="tab" data-pgtab="${t.id}" aria-selected="${t.id === on}"${t.id === on ? ' class="on"' : ''}>${esc(t.label)}${t.n ? `<em>${t.n}</em>` : ''}</button>`).join('')}</nav>`
-    + ts.map(t => `<section class="pg-body" data-pgbody="${t.id}" role="tabpanel"${t.id === on ? '' : ' hidden'}>${t.html}</section>`).join('');
+    + ts.map(t => `<section class="pg-body" data-pgbody="${t.id}" role="tabpanel"${t.id === on ? '' : ' hidden'}>${pgMore(t.html)}</section>`).join('');
 }
 // opts: cls (more article classes), below (html right under the header), key (PG_TAB key; default the open page)
 function pgPage(kind, head, tiles, tabs, opts = {}){
   const ts = pgUsed(tabs), ids = ts.length > 1 ? ts.map(t => t.id) : [];
-  return `<article class="pg pg-${kind}${opts.cls ? ' ' + opts.cls : ''}">${head}${opts.below || ''}${Array.isArray(tiles) ? pgTiles(tiles, ids) : tiles || ''}${pgTabs(opts.key != null ? opts.key : pgKey(), ts)}</article>`;
+  const fk = opts.key != null ? opts.key : pgKey();
+  return `<article class="pg pg-${kind}${opts.cls ? ' ' + opts.cls : ''}${PG_FULL.has(fk) ? ' full' : ''}">${head}${opts.below || ''}${Array.isArray(tiles) ? pgTiles(tiles, ids) : tiles || ''}${pgTabs(opts.key != null ? opts.key : pgKey(), ts)}</article>`;
 }
 function pgApply(art, id){
   art.querySelectorAll(':scope > .pg-tabs [data-pgtab]').forEach(b => { const on = b.dataset.pgtab === id; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
@@ -330,7 +350,8 @@ function infoPlace(key, o, opts = {}){
   const head = pgHead({kicker, title, sub: alt.length ? esc(alt.join(' · ')) : '', accent: col,
     actions: `${pl ? `<button class="btn" data-label="${pl.id}">Show on the map</button>` : ''}${d.lat != null ? `<span class="coord">${(+d.lat).toFixed(2)}°N ${(+d.lon).toFixed(2)}°E</span>` : ''}`});
   // Overview
-  let ov = lead(tx(d, 'overview'));
+  // short: what happened here, then one line per era; full: the general overview, the long eras and the figures
+  let ov = pgSF(lead(tx(d, 'brief') || brief(d, 'war1') || firstSent(tx(d, 'overview'))), lead(tx(d, 'overview')));
   if (isCountry){
     ov += isec('War aims', para(tx(d, 'war_aims')));
     if ((d.commanders || []).length) ov += isec('Commanders', `<ul class="kv">${d.commanders.map(c => `<li><b>${esc(c.name)}</b><span>${esc(c.role || '')}</span></li>`).join('')}</ul>`);
@@ -338,13 +359,17 @@ function infoPlace(key, o, opts = {}){
     ov += isec('Gains &amp; losses', para(tx(d, 'gains_losses')));
   }
   const eras = [['before_1912', 'Before 1912'], ['war1', 'First Balkan War'], ['war2', 'Second Balkan War'], ['after_1913', 'After 1913']].map(([k, t]) => [t, tx(d, k), k]).filter(x => x[1]);
-  if (eras.length) ov += isec('Through the wars', `<ol class="eras">${eras.map(([t, s, k]) => `<li class="era-${k}"><b>${t}</b><p>${lkx(s)}</p></li>`).join('')}</ol>`);
-  if (d.stats && (d.stats.population_1910s || d.stats.notes)) ov += isec('Figures', `<p class="ip small">${d.stats.population_1910s ? 'Population (1910s): <b>' + esc(d.stats.population_1910s) + '</b>. ' : ''}${esc(d.stats.notes || '')}</p>`);
+  const eraB = {before_1912: 'before_brief', after_1913: 'after_brief'};
+  // short: when the place has its short text (which tells the war years), the war eras wait for "everything": before and after stay
+  const hasB = !!tx(d, 'brief'), warEra = k => k === 'war1' || k === 'war2';
+  if (eras.length) ov += isec('Through the wars', `<ol class="eras">${eras.map(([t, s, k]) => `<li class="era-${k}${hasB && warEra(k) ? ' pg-f' : ''}"><b>${t}</b>${pgSF(`<p>${lkx(brief(d, k, eraB[k]))}</p>`, `<p>${lkx(s)}</p>`)}</li>`).join('')}</ol>`);
+  if (d.stats && (d.stats.population_1910s || d.stats.notes)) ov += pgF(isec('Figures', `<p class="ip small">${d.stats.population_1910s ? 'Population (1910s): <b>' + esc(d.stats.population_1910s) + '</b>. ' : ''}${esc(d.stats.notes || '')}</p>`));
   // Timeline: the place's own timeline, then the events no timeline row already links to
   let tlh = '';
+  const inWar = t => /^19(1[2-3])/.test(String(t.date_os || ''));
   if (tl.length) tlh += isec('Timeline', `<ol class="vtl">${tl.map(t => {
     const e = t.event_id && evById[t.event_id];
-    return `<li${e ? ` data-ev="${esc(e.id)}" class="link"` : ''}><span class="vtl-d">${esc(fmtD(t.date_os))}${(g => g && g !== fmtD(t.date_os) ? `<i>${esc(g)}</i>` : '')(fmtD(t.date_greg || gregOf(t.date_os)))}</span><span class="vtl-t">${lkx(t['text_' + LANG] || t.text_en || t.text_el || (e ? evTitle(e) : ''))}${e ? ' ' + vbadge(e.verified) : ''}</span></li>`; }).join('')}</ol>`);
+    return `<li${e ? ` data-ev="${esc(e.id)}"` : ''} class="${[e ? 'link' : '', inWar(t) || !tl.some(inWar) ? '' : 'pg-f'].filter(Boolean).join(' ')}"><span class="vtl-d">${esc(fmtD(t.date_os))}${(g => g && g !== fmtD(t.date_os) ? `<i>${esc(g)}</i>` : '')(fmtD(t.date_greg || gregOf(t.date_os)))}</span><span class="vtl-t">${lkx(t['text_' + LANG] || t.text_en || t.text_el || (e ? evTitle(e) : ''))}${e ? ' ' + vbadge(e.verified) : ''}</span></li>`; }).join('')}</ol>`);
   if (rest.length) tlh += isec(`Events (${rest.length})`, `<div class="evl">${rest.map(evRow).join('')}</div>`);
   // Links
   const ls = (d.label_ids || []).map(i => byId[i]).filter(x => x && x !== o), nb = typeof backlinksCount === 'function' ? backlinksCount('place', key) : 0;
@@ -442,9 +467,9 @@ function pgEvent(e, extra = {}){
   let ov = lead(evText(e));
   if (e.result) ov += `<div class="krow"><span>Result</span><b>${esc(e.result)}</b></div>`;
   ov += isec('Why it mattered', para(tx(e, 'significance')));
-  ov += evCmdSec(e);
-  if (e.forces || e.casualties) ov += isec('Forces &amp; losses', (e.forces ? `<div class="krow"><span>Forces</span><b>${esc(e.forces)}</b></div>` : '') + (e.casualties ? `<div class="krow"><span>Casualties</span><b>${esc(e.casualties)}</b></div>` : ''));
-  ov += evHistRow(e);
+  ov += pgF(evCmdSec(e));
+  if (e.forces || e.casualties) ov += pgF(isec('Forces &amp; losses', (e.forces ? `<div class="krow"><span>Forces</span><b>${esc(e.forces)}</b></div>` : '') + (e.casualties ? `<div class="krow"><span>Casualties</span><b>${esc(e.casualties)}</b></div>` : '')));
+  ov += pgF(evHistRow(e));
   const sym = (extra.labels || []).length ? `<div class="chips">${extra.labels.map(chipL).join('')}</div>` : '';
   let ln = evPhaseSec(ph) + evOnMap(e, w, sym);
   if (rel.length) ln += isec('Related events', `<div class="evl">${rel.map(evRow).join('')}</div>`);
@@ -487,13 +512,13 @@ function pgBattle(e, P, extra = {}){
     {v: T.conf ? `<span class="bc-conf ${esc(P.card.confidence)}">${esc(T.conf)}</span>` : '', l: bcT('conf')}
   ];
   // Overview: the lead, the numbers, the two sides, how it ended and why it mattered
-  let ov = lead(evText(e)) + P.chart + P.sides + P.outcome + P.why;
+  let ov = pgSF(lead(tx(P.card, 'brief') || evText(e)), lead(evText(e))) + pgF(P.chart) + P.outcome + pgSF(P.whyShort, P.why) + pgF(P.sides);
   const sig = tx(e, 'significance');
-  if (sig && sig !== bcTx(P.card, 'why')) ov += isec('Why it mattered', para(sig));
+  if (sig && sig !== bcTx(P.card, 'why')) ov += pgF(isec('Why it mattered', para(sig)));
   if (e.result) ov += `<div class="krow"><span>Result</span><b>${esc(e.result)}</b></div>`;
   ov += evHistRow(e);
   // How it unfolded: the setting, the card's day-by-day phases, the aftermath, the phase of the war, the numbers note
-  const cr = P.setting + P.phases + P.aftermath + evPhaseSec(ph) + P.note;
+  const cr = pgSF(P.settingShort, P.setting) + pgSF(P.phasesShort, P.phases) + pgSF(P.aftermathShort, P.aftermath) + evPhaseSec(ph) + pgF(P.note);
   // Links
   const sym = (extra.labels || []).length ? `<div class="chips">${extra.labels.map(chipL).join('')}</div>` : '';
   let ln = P.routes + P.places;
@@ -616,9 +641,10 @@ function initPanel(){
   $('#infoBack').onclick = infoBack;
   if ($('#infoClose')) $('#infoClose').onclick = () => { closeSelection(); setTab(PREV_TAB); };
   $('#side').addEventListener('click', e => {
-    const a = e.target.closest('[data-pgtab],[data-tabgo],[data-evday],[data-label],[data-ev],[data-place],[data-feat],[data-stage],[data-evmap],[data-phase]');
+    const a = e.target.closest('[data-pgfull],[data-pgtab],[data-tabgo],[data-evday],[data-label],[data-ev],[data-place],[data-feat],[data-stage],[data-evmap],[data-phase]');
     if (!a) return;
     const d = a.dataset;
+    if (a.hasAttribute('data-pgfull')){ pgFullToggle(a); return; }
     if (d.pgtab){ pgSetTab(d.pgtab, a); return; }
     if (d.tabgo){ setTab(d.tabgo); return; }
     if (d.evday){ const ev = evById[d.evday]; if (ev && typeof playSetDate === 'function'){ pgWarTo(ev.date_os); playSetDate(ev.date_os); focusEvent(ev); if (isNarrow()) setSheet('peek'); } return; }

@@ -170,12 +170,16 @@ function bcRange(a, b){
   if (ma !== mb) return `${A.slice(0, 2).join(' ')} – ${fmtD(b, LANG)}`;
   return `${A[0]}–${fmtD(b, LANG)}`;
 }
-function bcPhases(c){
+// short: each phase's one-line version (phases_short_el), else its first sentence
+function bcPhases(c, short){
   const ps = c.phases || []; if (!ps.length) return '';
+  const sh = c['phases_short_' + LANG] || c.phases_short_el || [];
+  const txt = (p, i) => !short ? bcTx(p, 'text') : sh[i] || (typeof firstSent === 'function' ? firstSent(bcTx(p, 'text'), 140) : bcTx(p, 'text'));
   const play = bcCanPlay();
   return `<ol class="bc-tl">${ps.map(p => `<li><span class="bc-tld">${play && p.date_os ? `<button class="bc-day" data-bcplay="${esc(p.date_os)}" title="${esc(bcT('play'))}">${esc(fmtD(p.date_os, LANG))}</button>` : esc(fmtD(p.date_os, LANG))}</span>
-    <b class="bc-tll">${esc(bcTx(p, 'label'))}</b><p>${bcLk(bcTx(p, 'text'))}</p></li>`).join('')}</ol>`;
+    <b class="bc-tll">${esc(bcTx(p, 'label'))}</b><p>${bcLk(txt(p, ps.indexOf(p)))}</p></li>`).join('')}</ol>`;
 }
+const bcShort = (c, k) => bcTx(c, k + '_brief') || (typeof firstSent === 'function' ? firstSent(bcTx(c, k)) : bcTx(c, k));
 function bcClip(t, n){ t = String(t || ''); return t.length > n ? t.slice(0, n - 1).trimEnd() + '…' : t; }
 function bcRoutes(c){
   const rs = (c.route_ids || []).map(id => typeof routeFeat === 'function' ? routeFeat(id) : null).filter(Boolean);
@@ -237,6 +241,11 @@ function battleCardParts(eventId){
     outcome: out ? `<div class="bc-out"><h4>${bcT('outcome')}</h4><p>${bcLk(out)}</p></div>` : '',
     why: why ? `<div class="bc-why"><h4>${bcT('why')}</h4><p>${bcLk(why)}</p></div>` : '',
     aftermath: aft ? `<div class="bc-sec"><h4>${bcT('after')}</h4><p class="bc-p">${bcLk(aft)}</p></div>` : '',
+    // the short versions (pages open short; panel.js pgSF)
+    settingShort: setting ? `<div class="bc-sec"><h4>${bcT('setting')}</h4><p class="bc-p">${bcLk(bcShort(c, 'setting'))}</p></div>` : '',
+    phasesShort: ps.length ? `<div class="bc-sec"><h4>${bcT('unfold')}</h4>${bcPhases(c, true)}</div>` : '',
+    whyShort: why ? `<div class="bc-why"><h4>${bcT('why')}</h4><p>${bcLk(bcShort(c, 'why'))}</p></div>` : '',
+    aftermathShort: aft ? `<div class="bc-sec"><h4>${bcT('after')}</h4><p class="bc-p">${bcLk(bcShort(c, 'aftermath'))}</p></div>` : '',
     routes, places, nLinks: (c.route_ids || []).length + (c.place_keys || []).filter(k => DOSS[k]).length,
     watch, conf, foot: `<div class="bc-foot">${watch}${conf}</div>`,
     note: nn ? `<details class="bc-nn"><summary>${bcT('numbers')}</summary><p>${esc(nn)}</p></details>` : '',

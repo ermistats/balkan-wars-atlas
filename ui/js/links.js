@@ -212,9 +212,11 @@ function infoPerson(key){
     {v: rs.length, l: P2('Routes', 'Πορείες'), tab: 'ev'},
     {v: pls.length, l: P2('Places', 'Τόποι'), tab: 'ln'}
   ];
-  let ov = para(tx(p, 'overview')).replace('class="ip"', 'class="ip lead"');
+  // short: who they were in the wars and one line per era; full: the whole biography (panel.js pgSF)
+  const ovL = para(tx(p, 'overview')).replace('class="ip"', 'class="ip lead"');
+  let ov = pgSF(tx(p, 'brief') ? para(tx(p, 'brief')).replace('class="ip"', 'class="ip lead"') : '', ovL);
   const eras = [['war1', 'First Balkan War'], ['war2', 'Second Balkan War'], ['after', 'Afterwards']].map(([k, t]) => [t, tx(p, k), k]).filter(x => x[1]);
-  if (eras.length) ov += isec('In the wars', `<ol class="eras">${eras.map(([t, s, k]) => `<li class="era-${k === 'after' ? 'after_1913' : k}"><b>${t}</b><p>${lk(s)}</p></li>`).join('')}</ol>`);
+  if (eras.length) ov += isec('In the wars', `<ol class="eras">${eras.map(([t, s, k]) => `<li class="era-${k === 'after' ? 'after_1913' : k}${tx(p, 'brief') && k !== 'after' ? ' pg-f' : ''}"><b>${t}</b>${pgSF(`<p>${lk(brief(p, k))}</p>`, `<p>${lk(s)}</p>`)}</li>`).join('')}</ol>`);
   let ev = '';
   if (evs.length) ev += isec(`Events (${evs.length})`, `<div class="evl">${evs.map(evRow).join('')}</div>`);
   if (rs.length) ev += isec('Army routes', `<div class="chips">${rs.map(fb => `<button class="chip" data-xk="route" data-xt="${esc(fb.f.properties.route_id)}"><i style="background:${fb.l.color}"></i>${esc(featTitle(fb).slice(0, 48))}</button>`).join('')}</div>`);

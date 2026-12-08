@@ -1,0 +1,133 @@
+/* plain.css (3.14): a quieter, plainer look for the panel and the lists.
+   What made it look machine-made: tracked ALL-CAPS overlines everywhere, a grey rounded box behind every number, pills and
+   coloured badges for plain facts, a segmented control, counts in bubbles. Here type, thin rules and one accent do the work.
+   Loads last (after controls.css), so these win over the earlier rules at equal or higher specificity.
+   Also here: the short / full switch of the pages (panel.js pgSF / pgMore). The map is not touched. */
+
+/* ---------------- short / full ---------------- */
+.pg:not(.full) .pg-f{display:none}
+.pg.full .pg-s{display:none}
+.pg-more{margin:28px 0 0;padding-top:14px;border-top:1px solid var(--line)}
+.pg-full-t{display:inline-flex;align-items:center;gap:8px;margin:0;padding:6px 0;border:0;background:none;cursor:pointer;
+  font:600 var(--fs-sm)/1.3 var(--font);color:var(--accent)}
+.pg-full-t:after{content:'';width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg)}
+.pg.full .pg-full-t:after{transform:translateY(1px) rotate(-135deg)}
+.pg-full-t:hover{color:var(--accent-hover)}
+.pg-full-t:hover span{text-decoration:underline;text-underline-offset:3px}
+.pg.full .pg-full-t .a,.pg:not(.full) .pg-full-t .b{display:none}
+.pg-full-t:focus-visible{outline:2px solid var(--focus-c);outline-offset:2px;border-radius:var(--r-xs)}
+
+/* ---------------- labels: sentence case, no letter-spacing ---------------- */
+.bh,.sh,.lsub,.tlx-ddsep,.lh,.evr-d span,.ik,.eras b,.pg-k,.pg-also-h,.pg-tile>span,
+.bc-k,:is(.bc,.pg-battle) h4,.bc-lab,.bc-nn>summary,.bc details.bc-src>summary.sh,.bc-more>summary span,
+.tq-h,.tools .tq-h,.tools .lsub,.lg-st,#pane-places .tlx-ddsep,
+#timeline .tl-phase span,#timeline .tlp-k,.tlx-phk,.tlx-stage em,.tr-sech,.tr-war,.tc-tour,.tsec>summary{
+  text-transform:none;letter-spacing:0}
+.pg-k,.ik{font:500 var(--fs-xs)/1.4 var(--font);color:var(--text-3)}
+.pg-also-h,.tq-h,.tools .tq-h,.lg-st,.tools .lsub,.lsub,.tlx-ddsep,#pane-places .tlx-ddsep{font-size:var(--fs-xs);font-weight:600;color:var(--text-3)}
+/* section heads in a page: a small heading in the text colour, not a grey overline */
+.isec .sh,.pg .isec .sh,details.isec>summary.sh{font:600 var(--fs-md)/1.3 var(--font);color:var(--text)}
+details.isec>summary.sh em{font:400 var(--fs-sm)/1 var(--font);color:var(--text-3)}
+:is(.bc,.pg-battle) h4{font:600 var(--fs-base)/1.3 var(--font);color:var(--text)}
+.bc-why h4{color:var(--text)}
+.eras b{font:600 var(--fs-sm)/1.35 var(--font);color:var(--text)}
+.tr-sech,.tr-war,.tc-tour,.tlx-phk,#timeline .tlp-k{font-weight:600;font-size:var(--fs-xs)}
+
+/* ---------------- the panel head: plain text tabs, a quiet search ---------------- */
+nav#tabs.tabs{display:flex;gap:20px;height:40px;margin:0 16px;padding:0;background:none;border-radius:0;border-bottom:1px solid var(--line)}
+nav#tabs.tabs button{position:relative;flex:none;height:40px;padding:0;border-radius:0;background:none;color:var(--text-3);font:600 var(--fs-sm)/1 var(--font)}
+nav#tabs.tabs button svg{display:none}
+nav#tabs.tabs button:hover{background:none;color:var(--text)}
+nav#tabs.tabs button.on{background:none;box-shadow:none;color:var(--text)}
+nav#tabs.tabs button.on:after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--text)}
+.side-search{padding:0 16px 4px}
+.side-search .search input{height:38px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface)}
+.side-search .search input:hover{border-color:var(--line-strong)}
+
+/* ---------------- page header ---------------- */
+.pg-title{font-weight:650;letter-spacing:-.018em}
+.pg-act .btn{border-radius:var(--r-sm)}
+/* the camps of a battle: names with their colour dots, no boxes */
+.pg-camp{padding:4px 0;background:none;border-radius:0}
+.pg-vs{margin-top:6px}
+/* armies: a dot and the name, not a bordered pill */
+.army-pill,.pg-pills .army-pill{height:auto;padding:0;border:0;border-radius:0;background:none;gap:6px;font-weight:500;color:var(--text-2)}
+.army-pill i{width:8px;height:8px;border-radius:50%}
+.pg-pills{gap:4px 14px}
+
+/* ---------------- facts instead of tiles: hairline rows, label above value, no grey boxes ---------------- */
+.pg-tiles{gap:0 16px;padding:0 20px 18px}
+.pg-tile{padding:10px 0 2px;border-top:1px solid var(--line);border-radius:0;background:none;gap:3px}
+.pg-tile>b{font-size:var(--fs-md);font-weight:600}
+.pg-tile>span{font:400 var(--fs-xs)/1.3 var(--font);color:var(--text-3)}
+button.pg-tile{padding-right:18px}
+button.pg-tile:after{right:2px;top:12px}
+button.pg-tile:hover,button.pg-tile:active{background:none}
+button.pg-tile:hover>b{color:var(--accent)}
+/* verdicts and confidence: coloured text with a dot, not a filled badge */
+.vd,.bc-conf{height:auto;padding:0;border:0;background:none;border-radius:0;font:500 var(--fs-sm)/1.3 var(--font);gap:6px}
+.vd:before,.bc-conf:before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}
+.pg-tile .vd,.pg-tile .bc-conf{height:auto;font-size:var(--fs-base)}
+.vd.unverified{background:none}
+
+/* ---------------- page tabs: counts as plain numbers ---------------- */
+.pg-tabs{gap:18px;padding:0 20px}
+.pg-tabs button{padding:0}
+.pg-tabs button.on:after{left:0;right:0;background:var(--text)}
+.pg-tabs em,.pg-tabs button.on em{min-width:0;height:auto;padding:0;background:none;color:var(--text-4);font-weight:500}
+
+/* ---------------- lists: chips with small corners; the Places rows without badges ---------------- */
+.chip{border-radius:var(--r-sm)}
+.pg .evl{border-radius:var(--r)}
+#placeList .pl-k{width:12px;height:auto;background:none;box-shadow:none}
+#placeList .pl-k .pl-dot{width:8px;height:8px;box-shadow:none}
+#placeList .pl{gap:12px;min-height:52px;margin:0;padding:8px 16px;border-radius:0}
+#placeList .pl-h + .pl{margin-top:0}
+#placeList .pl.sel{box-shadow:inset 2px 0 0 var(--text)}
+#placeList .nev{height:auto;padding:0;background:none;justify-content:flex-end;font:400 var(--fs-xs)/1 var(--font);color:var(--text-3)}
+#placeList .pl.sel .nev{background:none}
+#placeList .pl-h em{height:auto;padding:0;background:none;font-weight:400;color:var(--text-3)}
+#placeList .pl-hk{border-radius:50%;width:8px;height:8px}
+#placeList .pl-more{margin-left:36px}
+
+@media (max-width:860px){
+  nav#tabs.tabs{height:44px;margin:0 16px}
+  nav#tabs.tabs button{height:44px}
+}
+
+/* ---------------- the timeline dock, calmer (3.14) ----------------
+   phases: thin coloured lines, no text (their name shows in the head); events: a thin bar chart of how much happened when
+   (bar height = how many events; colour = the war), no numbers, no icons; no range lines; the end counters only when a
+   search or filter has results outside the span (play.js); no "N events · M phases" subline */
+#timeline #pbSub{display:none}
+#timeline .tl-bands{height:6px}
+#timeline .tl-band{border-radius:3px;box-shadow:inset -3px 0 0 var(--surface);overflow:visible}
+#timeline .tl-band::before{content:'';position:absolute;left:0;right:3px;top:-6px;bottom:-4px}
+#timeline .tl-band span{display:none}
+#timeline .tl-band.w1{background:color-mix(in srgb, var(--tw1) 38%, var(--surface))}
+#timeline .tl-band.w2{background:color-mix(in srgb, var(--tw2) 38%, var(--surface))}
+#timeline .tl-band.w1:hover,#timeline .tl-band.w1.pop{background:var(--tw1)}
+#timeline .tl-band.w2:hover,#timeline .tl-band.w2.pop{background:var(--tw2)}
+#timeline .tl-stg{top:calc(100% + 4px);width:5px;height:5px;margin:-2.5px 0 0 -2.5px;border:0;border-radius:50%;transform:none;background:var(--text-4)}
+#timeline .tl-stg:hover{transform:scale(1.4);background:var(--text-2)}
+#timeline .tl-marks{height:22px;margin-top:8px}
+#timeline .tl-rng{display:none}
+#timeline .tl-c,#timeline .tl-c.multi,#timeline .tl-c:is(.k-battle,.k-siege){top:auto;bottom:0;width:4px;min-width:0;height:6px;padding:0;border:0;border-radius:2px;
+  background:var(--c);opacity:.8;transform:translateX(-50%)}
+#timeline .tl-c>*{display:none}
+#timeline .tl-c::before{content:'';position:absolute;left:-4px;right:-4px;bottom:0;height:22px}
+#timeline .tl-c.n2{height:10px} #timeline .tl-c.n3{height:15px} #timeline .tl-c.n4{height:22px}
+#timeline .tl-c:hover,#timeline .tl-c.pop{opacity:1;box-shadow:none;outline:2px solid color-mix(in srgb, var(--c) 30%, transparent);outline-offset:1px}
+#timeline .tl-c.now{opacity:1;box-shadow:none;outline:2px solid var(--accent-soft-2);outline-offset:1px}
+#timeline .tl-c.sel{opacity:1;box-shadow:none;outline:2px solid var(--accent-c);outline-offset:1px}
+#timeline .tl-edge{top:auto;bottom:0;height:18px;border:0;background:none;color:var(--accent-c);font-weight:600}
+@media (min-width:861px){ #timeline .tl-listb em{min-width:0;height:auto;padding:0;background:none;color:var(--text-3);font-weight:500} }
+@media (max-width:860px){
+  #timeline .tl-marks{height:16px}
+  #timeline .tl-c,#timeline .tl-c.multi{width:5px;border-radius:2px}
+  #timeline .tl-c.n1{height:4px} #timeline .tl-c.n2{height:7px} #timeline .tl-c.n3{height:11px} #timeline .tl-c.n4{height:16px}
+  #timeline .tl-c::before{height:20px;left:-2px;right:-2px}
+}
+#timeline .tl-c.multi b,#timeline .tl-c svg{display:none}
+@media (max-width:860px){ #timeline .tl-bands{height:6px} #timeline .tl-band{border-radius:3px} }
+#pane-places .tlx-ddb em{height:auto;padding:0;background:none;font-weight:400;color:var(--text-3)}

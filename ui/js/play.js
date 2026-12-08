@@ -498,7 +498,7 @@ function tlBuildTrack(force){
     const s = p.date_os_start ? dayN(p.date_os_start) : a, e = p.date_os_end ? dayN(p.date_os_end) + 1 : b + 1;
     if (e <= a || s >= b) return '';
     const x0 = (Math.max(s, a) - a) / span, x1 = (Math.min(e, b) - a) / span, px = (x1 - x0) * W, t = stageTxt(p, 'title');
-    const lab = px >= 150 ? `<b>${esc(tlPhShort(p))}</b>${esc(t)}` : px >= 90 ? `<b>${esc(tlPhShort(p))}</b>` : '';
+    const lab = '';      // 3.14: the bands carry no text (their name shows in the head on hover and while playing)
     return `<button class="tl-band w${tlPhWar(p)}" type="button" data-tlph="${esc(p.id)}" style="left:${pct(x0)};width:${pct(x1 - x0)}" aria-label="${esc(tlPhKick(p) + ' · ' + t)}">${lab ? `<span>${lab}</span>` : ''}</button>`;
   }).join('') + (STG.list.main || []).map(s => {
     if (!s.date_os) return ''; const n = dayN(s.date_os); if (n < a || n > b) return '';
@@ -516,7 +516,7 @@ function tlBuildTrack(force){
   // the end buckets ("‹ 11", "55 ›") sit in the track's side padding and reach into the lane: the marks keep clear of them
   // (a mark at the very edge moves in by a few pixels; measured once per rebuild, never per frame)
   const hot = tlFiltered();      // a search or a filter: results outside the span stand out at the ends
-  const edge = (d, L) => { const x = $(`#pbTrack [data-tledge="${d}"]`); if (!x) return 0; x.hidden = !L.length; x.textContent = d < 0 ? `‹ ${L.length}` : `${L.length} ›`; x.classList.toggle('hot', hot && !!L.length);
+  const edge = (d, L) => { const x = $(`#pbTrack [data-tledge="${d}"]`); if (!x) return 0; x.hidden = !L.length || !hot;      // 3.14: only when a search or filter has results outside the span x.textContent = d < 0 ? `‹ ${L.length}` : `${L.length} ›`; x.classList.toggle('hot', hot && !!L.length);
     if (!L.length || !x.offsetWidth) return 0; const pad = parseFloat(getComputedStyle($('#pbTrack'))[d < 0 ? 'paddingLeft' : 'paddingRight']) || 0;
     return Math.max(0, x.offsetWidth - pad + 15); };   // + half the widest mark (12) + 3 px of air
   const lo = edge(-1, pre), hi = W - edge(1, post);
@@ -524,7 +524,7 @@ function tlBuildTrack(force){
   // desktop: pixel buckets (12 px), then neighbours whose marks would overlap are merged. Phone: fixed bins of about
   // 16 px across the strip, one mark (with its count) per bin that holds events, so each is a fair touch target and a
   // dense month never swallows its neighbours
-  const narrow = isNarrow(), bucket = 12, wOf = c => c.evs.length < 10 ? 18 : 24;
+  const narrow = isNarrow(), bucket = 6, wOf = () => 6;      // 3.14: thin bars (a histogram), not badges
   const nb = Math.max(1, Math.floor(W / 16)), bw = W / nb;
   const CL = []; let c = null;
   const add = (c, it) => { c.evs.push(it.e); c.xs += it.x; c.b = Math.max(c.b, dayN(it.e.date_os_end || it.e.date_os)); c.w[tlWarOf(it.e)]++; c.x = c.xs / c.evs.length; };
@@ -551,7 +551,8 @@ function tlBuildTrack(force){
   marks.innerHTML = rng + CL.map((c, i) => {
     const one = c.evs.length === 1, e = c.evs[0], k = one ? tlKind(e) : '';
     const lab = one ? `${fmtD(e.date_os, LANG)} · ${evTitle(e)}` : `${c.evs.length} ${T2('events', 'γεγονότα')} · ${dateRange(c.evs[0].date_os, c.evs[c.evs.length - 1].date_os, LANG)}`;
-    return `<button class="tl-c w${c.war}${one ? ' k-' + k : ' multi'}" type="button" data-tlc="${i}" style="left:${pct(c.x / W)}" aria-label="${esc(lab)}">${one ? TL_ICON[k] : `<b>${c.evs.length}</b>`}</button>`;
+    const nc = c.evs.length >= 10 ? 4 : c.evs.length >= 4 ? 3 : c.evs.length >= 2 ? 2 : 1;
+    return `<button class="tl-c n${nc} w${c.war}${one ? ' k-' + k : ' multi'}" type="button" data-tlc="${i}" style="left:${pct(c.x / W)}" aria-label="${esc(lab)}">${one ? TL_ICON[k] : `<b>${c.evs.length}</b>`}</button>`;
   }).join('');
   const els = marks.querySelectorAll('.tl-c'); CL.forEach((c, i) => c.el = els[i]);
   TL.cl = CL; TL.pre = pre; TL.post = post; TL.dockN = ins.length;
