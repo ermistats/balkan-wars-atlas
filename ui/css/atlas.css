@@ -1,0 +1,175 @@
+/* atlas.css (3.15): the panel, the dock and the pages dressed as a historic atlas, to sit with the 1912-13 wall map.
+   Paper surfaces taken from the map's own cream, sepia ink, one oxblood accent (the war colour of the dock).
+   Type: GFS Didot (Greek Font Society, the Didot cut of Greek books of the period) for titles, numbers and dates;
+   Literata for reading text; Commissioner (a Greek-designed sans) for the controls. All three have full Greek.
+   Without the network the system serif / sans take over (the stacks below).
+   Components: a facts ledger with ruled cells, a drop cap on the lead, section heads with a rule, the eras as a line
+   with diamond markers, the phases numbered I, II, III, the camps of a battle as flags, the outcome as a ruled note,
+   and the "read everything" switch as a centred line with rules. Loads last. The map drawing is not touched. */
+
+:root{
+  --font:"Commissioner","Segoe UI Variable Text","Segoe UI",-apple-system,BlinkMacSystemFont,system-ui,"Noto Sans",sans-serif;
+  --font-display:"GFS Didot","Didot","Bodoni 72","Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
+  --font-read:"Literata","Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
+
+  --bg:#fbf8f1; --surface:#fbf8f1; --surface-2:#f4efe3; --surface-3:#ece5d5;
+  --hover:#f2ecdf; --press:#e8e0cd; --overlay:rgba(251,248,241,.97);
+  --text:#241d15; --text-2:#45392b; --text-3:#6f6251; --text-4:#9b8f7d;
+  --line:#e6dece; --line-2:#d8cdb6; --line-strong:#b4a68a;
+  --accent-c:#8a2e1e; --accent-hover:#74251a; --accent-press:#621f15; --accent-soft:#f5e7e0; --accent-soft-2:#e9cfc3;
+  --sel-c:#f3e9de; --focus-c:#8a2e1e;
+  --x-place:#2a5578; --x-person:#5a3d78; --x-event:#8a2e1e; --x-route:#3d6b3f;
+  --sh-1:0 1px 2px rgba(60,40,15,.08);
+  --sh-2:0 1px 2px rgba(60,40,15,.08),0 4px 14px rgba(60,40,15,.10);
+  --sh-3:0 2px 6px rgba(60,40,15,.10),0 14px 34px rgba(60,40,15,.18);
+  --sh-sheet:0 -2px 6px rgba(60,40,15,.08),0 -10px 30px rgba(60,40,15,.18);
+  --ring:0 0 0 3px rgba(138,46,30,.22);
+  --tip-bg:rgba(36,29,21,.95);
+  --r-sm:4px; --r:6px; --r-lg:8px;
+}
+
+/* ---------------- the panel ---------------- */
+#side{border:1px solid var(--line-2)}
+.brand h1{font:400 19px/1.15 var(--font-display);letter-spacing:0}
+.brand h1 span{font-weight:400;color:var(--accent)}
+.brand .sub{font:italic 400 var(--fs-xs)/1.3 var(--font-read)}
+nav#tabs.tabs button{font:500 var(--fs-sm)/1 var(--font);font-variant:all-small-caps;letter-spacing:.06em;font-size:15px}
+nav#tabs.tabs button.on:after{background:var(--accent);height:2px}
+.side-search .search input{background:#fffdf8;border-color:var(--line-2)}
+.side-search .search input:focus{border-color:var(--accent);box-shadow:var(--ring)}
+
+/* buttons: the oxblood primary, square-ish corners; secondary on paper */
+.btn{border-radius:var(--r-sm);font-weight:500;letter-spacing:.01em}
+.btn.ghost,.pg-h .btn.bc-watch{background:transparent;border-color:var(--line-strong)}
+.btn:active{transform:translateY(1px)}
+.chip{border-radius:var(--r-sm);background:#fffdf8;border-color:var(--line-2)}
+.chip:hover{border-color:var(--line-strong);background:var(--hover)}
+
+/* ---------------- page header ---------------- */
+.pg-h{padding:22px 20px 18px;background:var(--surface)}
+.pg-k,.ik{font:500 13px/1.3 var(--font);font-variant:all-small-caps;letter-spacing:.07em;color:var(--accent)}
+.pg-title{margin:4px 0 0;font:400 32px/1.08 var(--font-display);letter-spacing:-.005em;color:var(--text)}
+.pg-sub{margin-top:6px;font:italic 400 15px/1.4 var(--font-read);color:var(--text-3)}
+.pg-act{margin-top:16px}
+.pg-act .btn{border-radius:var(--r-sm)}
+.coord{font:400 12px/1 var(--font-display);color:var(--text-4);letter-spacing:.02em}
+.pg-date{font-family:var(--font-display);font-size:15px}
+.pg-os{font-weight:400;color:var(--text)}
+.pg-h.pg-acc:before{display:none}
+
+/* a battle: the camps as flags, "εναντίον" in italic between */
+.pg-vs{align-items:center;margin-top:10px}
+.pg-camp{padding:2px 0;font:400 19px/1.2 var(--font-display);color:var(--text)}
+.pg-camp b{font-weight:400}
+.pg-cdots{gap:2px}
+.pg-cdots i{width:14px;height:10px;border-radius:1px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.pg-vs>em{font:italic 400 14px/1 var(--font-read);color:var(--text-4)}
+.pg-split{height:5px}
+.army-pill i,.pg-pills .army-pill i{width:12px;height:9px;border-radius:1px}
+
+/* ---------------- the facts ledger: ruled cells in a frame ---------------- */
+.pg-tiles{gap:1px;margin:0 20px 20px;padding:0;background:var(--line-2);border:1px solid var(--line-2);border-radius:var(--r);overflow:hidden}
+.pg-also+.pg-tiles{padding-top:0;margin-top:16px}
+.pg-tile,button.pg-tile{padding:10px 12px 11px;border:0;border-radius:0;background:var(--surface-2);gap:2px}
+.pg-tile>b{font:400 22px/1.15 var(--font-display);font-variant-numeric:lining-nums tabular-nums;color:var(--text)}
+.pg-tile.txt>b{font:400 16px/1.3 var(--font-display)}
+.pg-tile>span{font:500 12.5px/1.3 var(--font);font-variant:all-small-caps;letter-spacing:.06em;color:var(--text-3);text-transform:none}
+.pg-tile .pg-ab{font-size:17px}
+.pg-tile .pl-imp b.on{background:var(--accent)}
+button.pg-tile:hover{background:var(--hover)}
+button.pg-tile:hover>b{color:var(--accent)}
+button.pg-tile:after{content:'→';top:10px;right:10px;color:var(--text-4)}
+.pg-tile .vd,.pg-tile .bc-conf{font:500 15px/1.3 var(--font)}
+
+/* ---------------- page tabs ---------------- */
+.pg-tabs{gap:22px;padding:0 20px;background:var(--surface);border-top:0;border-bottom:1px solid var(--line-2)}
+.pg-tabs button{font:500 15px/1 var(--font);font-variant:all-small-caps;letter-spacing:.06em;color:var(--text-3)}
+.pg-tabs button.on{color:var(--text)}
+.pg-tabs button.on:after{left:0;right:0;height:2px;border-radius:0;background:var(--accent)}
+.pg-tabs em,.pg-tabs button.on em{font:400 13px/1 var(--font-display);color:var(--text-4);letter-spacing:0}
+
+/* ---------------- reading text ---------------- */
+.pg .ip,.pg .eras p,.pg .vtl-t,.pg .bc-out p,.pg .bc-why p,.pg .bc-sec p,.pg .bc-tl p,.pg .bc-tl li>div{font-family:var(--font-read)}
+.pg .ip{font-size:15px;line-height:1.65;color:var(--text-2)}
+.pg .ip.lead{font-size:16.5px;line-height:1.68;color:var(--text)}
+/* the drop cap: the first letter of the page's opening paragraph */
+.pg-body[data-pgbody="ov"]>.pg-s:first-child>.ip.lead:first-child::first-letter,
+.pg-body[data-pgbody="ov"]>.ip.lead:first-child::first-letter,
+.pg.full .pg-body[data-pgbody="ov"]>.pg-f:nth-child(2)>.ip.lead:first-child::first-letter{
+  float:left;margin:5px 8px 0 0;font:400 54px/.8 var(--font-display);color:var(--accent)}
+a.xl{text-decoration-color:color-mix(in srgb,currentColor 30%,transparent)}
+
+/* ---------------- section heads: serif, with a rule running out to the right ---------------- */
+.pg .isec .sh,.isec .sh,details.isec>summary.sh,:is(.bc,.pg-battle) h4,.pg .bc-sec h4{
+  display:flex;align-items:center;gap:12px;margin:0 0 12px;padding:0;border:0;
+  font:400 20px/1.2 var(--font-display);font-variant:normal;letter-spacing:0;text-transform:none;color:var(--text)}
+.pg .isec .sh:after,.pg .bc-sec>h4:after{content:'';flex:1;height:1px;background:var(--line-2)}
+.pg .isec{margin-top:30px}
+.pg .bc-sec{margin-top:28px}
+
+/* ---------------- the eras: a line with diamond markers ---------------- */
+.eras{border-left:1px solid var(--line-strong);margin-left:6px}
+.eras li{padding:0 0 18px 20px}
+.eras li:before{left:-6px;top:4px;width:11px;height:11px;border-radius:0;border:1px solid var(--line-strong);background:var(--surface);transform:rotate(45deg)}
+.eras li.era-war1:before{background:var(--tw1);border-color:var(--tw1)}
+.eras li.era-war2:before{background:var(--tw2);border-color:var(--tw2)}
+.eras b{font:500 14px/1.3 var(--font);font-variant:all-small-caps;letter-spacing:.07em;color:var(--text-3)}
+.eras li.era-war1 b{color:var(--tw1)} .eras li.era-war2 b{color:var(--tw2)}
+.eras p{margin-top:4px;font-size:15px;line-height:1.62;color:var(--text-2)}
+
+/* ---------------- the timeline list: dates in the margin, a rule between ---------------- */
+.pg .vtl li{grid-template-columns:76px 1fr;gap:0;padding:9px 0;border-bottom:1px dotted var(--line-2)}
+.vtl-d{padding-right:12px;margin-right:12px;border-right:1px solid var(--line-2);text-align:right;
+  font:400 15px/1.35 var(--font-display);font-variant-numeric:lining-nums;color:var(--accent)}
+.vtl-d i{font:italic 400 12px/1.35 var(--font-read);color:var(--text-4)}
+.vtl-t{font-size:15px;line-height:1.58;color:var(--text-2)}
+
+/* ---------------- a battle's outcome, why it mattered ---------------- */
+.bc-out{padding:12px 0 14px;border-radius:0;background:none;border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong)}
+.bc-out h4,.bc-why h4{display:block;margin:0 0 6px;font:500 14px/1.2 var(--font);font-variant:all-small-caps;letter-spacing:.07em;color:var(--accent)}
+.pg .bc-out h4:after,.pg .bc-why h4:after{display:none}
+.bc-out p{font-size:16px;line-height:1.6;color:var(--text)}
+.bc-why{margin-top:16px;padding:2px 0 2px 16px;border-radius:0;background:none;box-shadow:inset 2px 0 0 var(--accent)}
+.bc-why p{font-style:italic;font-size:15.5px;line-height:1.6}
+
+/* ---------------- the phases of a battle, numbered I, II, III ---------------- */
+.bc-tl{counter-reset:ph;padding-left:40px}
+.bc-tl li{counter-increment:ph}
+.bc-tl li:before{content:counter(ph,upper-roman);left:-40px;top:-2px;width:28px;height:28px;border:1px solid var(--line-strong);border-radius:50%;
+  background:var(--surface);display:flex;align-items:center;justify-content:center;font:400 13px/1 var(--font-display);color:var(--text-2);box-sizing:border-box}
+.bc-tl li:last-child:before{background:var(--accent);border-color:var(--accent);color:#fff}
+.bc-tl li:not(:last-child):after{left:-27px;top:26px;bottom:-2px;width:1px;background:var(--line-2)}
+.bc-tll{font:400 17px/1.3 var(--font-display);color:var(--text)}
+.bc-day{font:400 13px/1 var(--font-display);color:var(--accent);background:none;border:0;padding:0}
+.bc-day:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* ---------------- "read everything": a centred line between rules ---------------- */
+.pg-more{display:flex;align-items:center;gap:14px;margin:34px 0 0;padding:0;border:0}
+.pg-more:before,.pg-more:after{content:'';flex:1;height:1px;background:var(--line-strong)}
+.pg-full-t{padding:8px 14px;border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);
+  font:italic 400 15px/1.2 var(--font-read);color:var(--accent);transition:background-color .15s ease,border-color .15s ease}
+.pg-full-t:hover{background:var(--accent-soft);border-color:var(--accent)}
+.pg-full-t:hover span{text-decoration:none}
+
+/* ---------------- lists ---------------- */
+.pl-h b,#placeList .pl-h b{font:400 17px/1.2 var(--font-display)}
+#placeList .pl-m>b{font:400 16.5px/1.25 var(--font-display)}
+#placeList .pl-imp b.on{background:var(--accent)}
+#placeList .pl.sel{box-shadow:inset 2px 0 0 var(--accent);background:var(--sel-c)}
+.tlx-dd,.tlx-ddb{border-radius:var(--r-sm)}
+
+/* ---------------- the dock: paper, serif months ---------------- */
+#timeline{border:1px solid var(--line-2)}
+#timeline .pb-months span{font-family:var(--font-display);font-size:13px;color:var(--text-3)}
+#timeline .tl-head,#timeline .pb-date b{font-family:var(--font-display);font-weight:400;font-size:17px}
+
+@media (max-width:860px){
+  .pg-h{padding:18px 16px 16px}
+  .pg-title{font-size:28px}
+  .pg-tiles{margin:0 16px 18px}
+  .pg-tabs{padding:0 16px}
+  nav#tabs.tabs button{font-size:16px}
+}
+/* the sticky page tabs stay above the phase numerals and the era markers while the page scrolls */
+.pg-tabs{z-index:4}
+.vd:is(.partial,.match,.unverified,.mismatch,.conflict){background:none}
