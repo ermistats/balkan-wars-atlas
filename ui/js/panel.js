@@ -504,8 +504,12 @@ function pgBattle(e, P, extra = {}){
   const colOf = camp => camp.length ? armyCol(camp[0].side) : 'var(--text-4)';
   const ab = pair => pair ? `<span class="pg-ab"><span style="--c:${colOf(A)}">${esc(pair[0])}</span><span style="--c:${colOf(B)}">${esc(pair[1])}</span></span>` : '';
   const abT = pair => pair ? `${P.campText[0]}: ${pair[0]} · ${P.campText[1]}: ${pair[1]}` : '';
+  // the balance of the two strengths as a split bar (studio.css .pg-bal): the first number of each side
+  const num = v => { const m = String(v || '').match(/\d[\d.,]*/); return m ? +m[0].replace(/[.,]/g, '') : 0; };
+  const bal = pair => { const a = pair && num(pair[0]), b = pair && num(pair[1]);
+    return a && b ? `<i class="pg-bal" aria-hidden="true"><i style="flex:${a};--c:${colOf(A)}"></i><i style="flex:${b};--c:${colOf(B)}"></i></i>` : ''; };
   const tiles = [
-    {v: ab(T.strength), l: bcT('strength'), t: abT(T.strength), cls: 'wide'},
+    {v: ab(T.strength) && ab(T.strength) + bal(T.strength), l: bcT('strength'), t: abT(T.strength), cls: 'wide'},
     {v: ab(T.losses), l: bcT('losses'), t: abT(T.losses), cls: 'wide'},
     {v: esc(pgDaysTxt(T.days)), l: P2('Duration', 'Διάρκεια')},
     {v: vbadge(e.verified), l: P2('Check', 'Έλεγχος'), t: e.verified ? VERD[e.verified] || e.verified : ''},

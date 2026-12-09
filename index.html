@@ -16,8 +16,18 @@
 <link rel="stylesheet" href="ui/css/plain.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400..700&family=GFS+Didot&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap">
-<link rel="stylesheet" href="ui/css/atlas.css">
+<!-- the look: studio (default, 3.16) or atlas (3.15, ?theme=atlas). The web fonts load in the background (never block the
+     page; the system fonts show until they arrive) -->
+<script>(function(){
+  var atlas = /[?&]theme=atlas\b/.test(location.search);
+  var fonts = atlas
+    ? 'family=Commissioner:wght@400..700&family=GFS+Didot&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400'
+    : 'family=Inter:wght@400..700';
+  var f = document.createElement('link');
+  f.rel = 'stylesheet'; f.href = 'https://fonts.googleapis.com/css2?' + fonts + '&display=swap';
+  document.head.appendChild(f);
+  document.write('<link rel="stylesheet" href="ui/css/' + (atlas ? 'atlas' : 'studio') + '.css">');
+})();</script>
 </head>
 <body data-mode="digital">
 <div id="app">
