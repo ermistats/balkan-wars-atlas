@@ -66,6 +66,7 @@
 
   await initPaper();
   await loadVectors(); clipSheets();
+  if (typeof initExt === 'function') await initExt();         // extmap.js: the map beyond the sheet (3.17)
   buildLettering(); buildLayerUI(); applyModeLayers(); initWar(); settle();
   await initLinks();
   await loadStages();

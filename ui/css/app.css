@@ -692,3 +692,36 @@ details.isec>summary.sh::after{content:'';flex:none;margin-left:auto;margin-righ
 details.isec[open]>summary.sh::after{transform:translateY(-2px) rotate(45deg)}
 details.isec>summary.sh em{font-style:normal;font-weight:500;color:var(--text-3);margin-left:6px;letter-spacing:0;font-variant-numeric:tabular-nums}
 .tsec.datastat>summary:after{content:none}
+
+/* ---------------- 3.17: the map beyond the sheet (extmap.js): around the main map, in the digital map's colours ---------------- */
+#ext{position:absolute;overflow:visible;pointer-events:none;z-index:102;will-change:transform}   /* above #ovt (perf.css z 101): the hole keeps the main map in view */
+body:not([data-focus="main"]) #ext{display:none}
+#ext .x-paper{fill:url(#ext-paper) #e7dcc2;pointer-events:fill}
+#ext .x-sea{fill:#b5ced2;fill-opacity:.82}
+#ext .x-rip path{fill:none;stroke:#3f6f86}
+#ext .x-land{fill:url(#ext-paper) #e7dcc2}
+#ext .x-tint{fill:#e6dcc0;fill-opacity:.5}
+#ext .x-lake{fill:#b5ced2;fill-opacity:.9;stroke:#4f7f95;stroke-width:max(2px,calc(.7px * var(--k)))}
+#ext .x-riv{fill:none;stroke:#3f78a6;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:.85}
+#ext .x-riv.r0{stroke-width:max(1.6px,calc(.6px * var(--k)))}
+#ext .x-riv.r1{stroke-width:max(2.4px,calc(.85px * var(--k)))}
+#ext .x-riv.r2{stroke-width:max(3px,calc(1.1px * var(--k)))}
+#ext .x-coast{fill:none;stroke:#3e6a82;stroke-linejoin:round;stroke-width:max(2.2px,calc(1.1px * var(--k)))}
+#ext .x-grat path{fill:none;stroke:#8a7d63;stroke-width:calc(.7px * var(--k));stroke-opacity:.55}
+#ext .x-frame{fill:none;stroke:#2a231c;stroke-opacity:.8;stroke-width:calc(4px * var(--k))}   /* half of it shows: 2 px on screen */
+#ext .x-dot{fill:#2a231c;stroke:#f6efdc;stroke-width:max(1.5px,calc(1px * var(--k)))}
+#ext .x-dot.r1{r:max(5px,calc(2.3px * var(--k)))}
+#ext .x-dot.r2{r:max(6px,calc(2.7px * var(--k)))}
+#ext .x-dot.r3{r:max(7px,calc(3.2px * var(--k)))}
+#ext .x-dot.r4{r:max(9px,calc(3.8px * var(--k)))}
+#ext .x-dot.r5{r:max(11px,calc(4.6px * var(--k)));fill:#f6efdc;stroke:#2a231c;stroke-width:max(3px,calc(1.5px * var(--k)))}
+#ext text{paint-order:stroke fill;stroke:#f4ecd7;stroke-opacity:.88;stroke-linejoin:round;font-family:"Palatino Linotype","Book Antiqua",Palatino,"Sitka Text",Cambria,Georgia,serif;font-kerning:normal}
+#ext .x-t{fill:#211a14}
+#ext .x-t.r5,#ext .x-t.r4{font-weight:600}
+#ext .x-n.kP{font-family:"Sitka Heading","Palatino Linotype","Book Antiqua",Palatino,Cambria,Georgia,serif;fill:#4a2f1f}
+#ext .x-n.kQ{fill:#5a3d2a}
+#ext .x-n.kI{fill:#2b2520}
+#ext .x-n.kS{fill:#2b5c86;font-style:italic;stroke:#dfeaea;stroke-opacity:.55}
+#ext .x-n.kM{fill:#7a4c26;font-style:italic}
+/* the main map alone: the sheet's vignette would darken its edges against the wider map */
+body[data-focus="main"] main.dig #world{background-image:var(--paper-img,none);background-size:var(--paper-size,1024px) var(--paper-size,1024px)}

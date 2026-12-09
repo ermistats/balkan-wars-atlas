@@ -281,7 +281,9 @@ function fit(){
 // free area (at least half the view, so a tall phone sheet does not let the map shrink to a stamp)
 function clampS(s){
   const [x0, y0, x1, y1] = fitBox(), {w, h} = visibleViewRect(), fw = Math.max(w, view.clientWidth * .5), fh = Math.max(h, view.clientHeight * .5);
-  const mn = Math.min(fw / (x1 - x0), fh / (y1 - y0)) * (mainOnly() ? .9 : .5);
+  // the main map alone (3.17): out to the whole wider map around it (extmap.js), Italy to the Caucasus
+  const xr = mainOnly() && typeof EXT !== 'undefined' && EXT.j ? EXT.j.rect : null;
+  const mn = xr ? Math.max(view.clientWidth / (xr[2] - xr[0]), view.clientHeight / (xr[3] - xr[1])) : Math.min(fw / (x1 - x0), fh / (y1 - y0)) * (mainOnly() ? .9 : .5);
   return Math.max(mn, Math.min(4, s));
 }
 function zoomAt(px, py, f){
@@ -324,19 +326,26 @@ function render(){ if (!raf) raf = requestAnimationFrame(() => { raf = 0; draw()
 // --k (1/scale) drives the screen-constant line widths of thousands of SVG nodes: changing it restyles and repaints
 // all of them, so while the view moves it is only refreshed in ~20% steps; settle() sets the exact value.
 let K_ON = 0;
-function setK(k, all){ K_ON = k; const v = k.toFixed(4); ov.style.setProperty('--k', v); if (all && G.ovt) G.ovt.style.setProperty('--k', v); }   // #ovt (lettering: sizes set by placeLabels) follows on settle
+function setK(k, all){ K_ON = k; const v = k.toFixed(4); ov.style.setProperty('--k', v); if (all && G.ovt) G.ovt.style.setProperty('--k', v); if (typeof EXT !== 'undefined' && EXT.svg) EXT.svg.style.setProperty('--k', v); }   // #ovt (lettering: sizes set by placeLabels) follows on settle
 // the lettering layer keeps the raster scale it had when the gesture began (cheap, slightly soft while zooming in);
 // dropping and restoring its layer hint makes the compositor raster it afresh at the settled scale
 let crispT = 0;
 function crispLetters(){
   if (!G.ovt) return;
   cancelAnimationFrame(crispT);
-  G.ovt.style.willChange = 'auto';
-  crispT = requestAnimationFrame(() => { crispT = requestAnimationFrame(() => { G.ovt.style.willChange = ''; }); });
+  const xs = typeof EXT !== 'undefined' && EXT.svg ? EXT.svg : null;     // the map beyond the sheet (extmap.js) too
+  G.ovt.style.willChange = 'auto'; if (xs) xs.style.willChange = 'auto';
+  crispT = requestAnimationFrame(() => { crispT = requestAnimationFrame(() => { G.ovt.style.willChange = ''; if (xs) xs.style.willChange = ''; }); });
 }
 function draw(){
   if (!META) return;
   placeCallout();                            // reads layout before the writes below (no forced restyle)
+  // the main map alone (3.17): the view never leaves the wider map drawn around it (extmap.js)
+  if (mainOnly() && typeof EXT !== 'undefined' && EXT.j){
+    const [a, b, c, d] = EXT.j.rect, vw = view.clientWidth, vh = view.clientHeight;
+    if (vw - c * S <= -a * S) TX = clamp(TX, vw - c * S, -a * S);
+    if (vh - d * S <= -b * S) TY = clamp(TY, vh - d * S, -b * S);
+  }
   world.style.transform = `translate(${TX}px,${TY}px) scale(${S})`;
   const k = 1 / S;
   if (!K_ON || Math.abs(Math.log(k / K_ON)) > .18) setK(k, !K_ON);
@@ -382,6 +391,7 @@ function settle(){
   if (zb !== ZB){ ZB = zb; ov.dataset.z = zb; }
   if (typeof layoutLettering === 'function') layoutLettering();
   if (typeof updateFronts === 'function') updateFronts();
+  if (typeof extLayout === 'function') extLayout();
   fitHighlight();
   if (S !== CRISP_S){ CRISP_S = S; crispLetters(); }
 }

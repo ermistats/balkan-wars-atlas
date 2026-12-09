@@ -81,6 +81,7 @@ function focusMap(k, fly){
   if (typeof FEATS !== 'undefined') focusFeats();
   if (was && was !== k && (SHEETS[was] || SHEETS[k]) && typeof layoutLettering === 'function') layoutLettering();
   $$('#mapbar [data-focus]').forEach(b => b.classList.toggle('on', b.dataset.focus === k));
+  if (k === 'main' && typeof extLayout === 'function') extLayout(true);
   if (G.veil){
     const all = polyD([[-4000, -4000], [META.W + 4000, -4000], [META.W + 4000, META.H + 4000], [-4000, META.H + 4000]]);
     if (k === 'all' || k === 'greece') G.veil.setAttribute('d', '');
