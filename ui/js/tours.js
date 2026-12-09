@@ -13,12 +13,12 @@ const TOUR_UI = {
     start: 'Start', resume: 'Resume', steps: 'steps', min: 'min', next: 'Next', back: 'Back', finish: 'Finish', exit: 'Exit',
     auto: 'Auto-play', step: 'Step', of: 'of', more: 'Read more', w1: 'First Balkan War', w2: 'Second Balkan War', wall: 'Both wars',
     none: 'No tours yet (history/tours.json).', exitT: 'Exit the tour (Esc)', keys: '← → to step · Esc to exit', running: 'Now playing',
-    mainH: 'Start here: the two wars', mainB: 'Main story', moreSubs: 'More stories'},
+    mainH: 'Start here: the two wars', mainB: 'Main story', moreSubs: 'More stories', evs: 'events, day by day', playSub: 'The whole war on the timeline, with every event as it happens'},
   el: {stories: 'Ιστορίες', intro: 'Σύντομες αφηγημένες περιηγήσεις στους πολέμους. Ο χάρτης πετά σε κάθε στιγμή, οι στρατοί κινούνται στη μέρα εκείνη και μια κάρτα αφηγείται την ιστορία.',
     start: 'Έναρξη', resume: 'Συνέχεια', steps: 'βήματα', min: 'λεπτά', next: 'Επόμενο', back: 'Πίσω', finish: 'Τέλος', exit: 'Έξοδος',
     auto: 'Αυτόματα', step: 'Βήμα', of: 'από', more: 'Περισσότερα', w1: 'Α΄ Βαλκανικός Πόλεμος', w2: 'Β΄ Βαλκανικός Πόλεμος', wall: 'Και οι δύο πόλεμοι',
     none: 'Δεν υπάρχουν ακόμη περιηγήσεις.', exitT: 'Έξοδος από την περιήγηση (Esc)', keys: '← → για βήματα · Esc για έξοδο', running: 'Σε εξέλιξη',
-    mainH: 'Ξεκίνα εδώ: οι δύο πόλεμοι', mainB: 'Κύρια ιστορία', moreSubs: 'Περισσότερες ιστορίες'}
+    mainH: 'Ξεκίνα εδώ: οι δύο πόλεμοι', mainB: 'Κύρια ιστορία', moreSubs: 'Περισσότερες ιστορίες', evs: 'γεγονότα, μέρα με τη μέρα', playSub: 'Όλος ο πόλεμος στο χρονολόγιο, κάθε γεγονός τη στιγμή που συμβαίνει'}
 };
 const tu = k => (TOUR_UI[LANG] || TOUR_UI.en)[k] || TOUR_UI.en[k] || k;
 const tourWarName = w => String(w) === '1' ? tu('w1') : String(w) === '2' ? tu('w2') : tu('wall');
@@ -60,7 +60,21 @@ function renderTours(){
   let h = `<header class="tr-head"><div><h2>${esc(tu('stories'))}</h2><p>${esc(tu('intro'))}</p></div></header>
     <div class="tr-sech">${esc(tu('mainH'))}</div><div class="tr-list">`;
   for (const t of mains){
-    const w = String(t.war || 'all'), live = TOUR.on && TOUR.cur === t;
+    const w = String(t.war || 'all');
+    // 3.17: a war's main story plays the war itself, day by day, with its Events list open beside the map (tourPlayWar)
+    if (w === '1' || w === '2'){
+      const live = typeof PLAYBACK !== 'undefined' && PLAYBACK.on && WAR === w, n = typeof EVENTS !== 'undefined' ? EVENTS.filter(e => e.date_os && tlWarOf(e) === +w).length : 0;
+      h += `<article class="tr-card tr-main w${esc(w)}${live ? ' live' : ''}" data-tour="${esc(t.id)}">
+      <div class="tr-band"><span class="tr-war">${esc(tourWarName(w))}</span>${live ? `<span class="tr-live">${esc(tu('running'))}</span>` : `<span class="tr-badge">${esc(tu('mainB'))}</span>`}</div>
+      <h3>${esc(tu('w' + w))}</h3>
+      <div class="tr-sub">${esc(tu('playSub'))}</div>
+      <p class="tr-cover">${esc(tx(t, 'cover'))}</p>
+      <div class="tr-foot"><span class="tr-meta"><b>${n}</b> ${esc(tu('evs'))}</span>
+        <button class="tr-go" data-tplay="${esc(w)}">${esc(live ? tu('resume') : tu('start'))}${play}</button></div>
+    </article>`;
+      continue;
+    }
+    const live = TOUR.on && TOUR.cur === t;
     h += `<article class="tr-card tr-main w${esc(w)}${live ? ' live' : ''}" data-tour="${esc(t.id)}">
       <div class="tr-band"><span class="tr-war">${esc(tourWarName(w))}</span>${live ? `<span class="tr-live">${liveTxt(t)}</span>` : `<span class="tr-badge">${esc(tu('mainB'))}</span>`}</div>
       <h3>${esc(tx(t, 'title'))}</h3>
@@ -86,8 +100,25 @@ function renderTours(){
   }
   el.innerHTML = h;
   el.querySelectorAll('[data-tgo]').forEach(b => b.onclick = e => { e.stopPropagation(); const t = TOUR.byId[b.dataset.tgo]; startTour(t.id, TOUR.on && TOUR.cur === t ? TOUR.idx : 0); });
-  el.querySelectorAll('.tr-card, .tr-row').forEach(c => c.onclick = e => { if (!e.target.closest('button,a')) c.querySelector('[data-tgo]').click(); });
+  el.querySelectorAll('[data-tplay]').forEach(b => b.onclick = e => { e.stopPropagation(); tourPlayWar(b.dataset.tplay); });
+  el.querySelectorAll('.tr-card, .tr-row').forEach(c => c.onclick = e => { if (!e.target.closest('button,a')) c.querySelector('[data-tgo], [data-tplay]').click(); });
   el.querySelectorAll('[data-tlang]').forEach(b => b.onclick = () => { setLang(b.dataset.tlang); tourRepaint(); });
+}
+// a war's main story: the war played day by day from its first day, the panel slides away and the Events list opens
+// in its place, following the day (stages.js tlSync); each event's row opens as it comes (play.js pbHold)
+function tourPlayWar(w){
+  if (typeof playOpen !== 'function') return;
+  if (TOUR.on) exitTour();
+  if (typeof clearSelection === 'function') clearSelection();
+  if (typeof openTools === 'function') openTools(false);
+  const resume = PLAYBACK.on && WAR === String(w);
+  if (typeof WAR !== 'undefined' && WAR !== String(w)) setWar(String(w));
+  if (typeof TL !== 'undefined'){ TL.q = ''; TL.qRaw = ''; TL.army = null; TL.verd = ''; TL.front = 'all'; TL.war = +w; }
+  if (isNarrow()){ if (typeof setSheet === 'function') setSheet('peek'); }
+  else if (typeof setSide === 'function') setSide(false);
+  if (resume) playStart(); else { if (PLAYBACK.on) playClose(); playOpen({play: true}); }
+  tlOpenList(true);
+  if (TOUR_TAB_ON()) renderTours();
 }
 function tourRepaint(){ if (TOUR_TAB_ON()) renderTours(); if (TOUR.on) paintTourCard(); }
 
@@ -98,7 +129,7 @@ function startTour(id, idx = 0){
     TOUR.saved = {war: typeof WAR !== 'undefined' ? WAR : 'all',
       playWasOn: typeof PLAYBACK !== 'undefined' && !!PLAYBACK.on,
       stageWasOn: typeof STG !== 'undefined' && !!STG.on,
-      sideOff: document.body.classList.contains('side-off')};
+      sideOff: document.body.classList.contains('side-off'), tlOff: document.body.classList.contains('tl-off')};
     if (typeof openTools === 'function') openTools(false);
     if (typeof clearSelection === 'function') clearSelection();
     // an old page does not hang under the story card (desktop: the card sits at the top of the panel, which opens;
@@ -124,6 +155,7 @@ function exitTour(){
   if (typeof playClose === 'function' && !sv.playWasOn && typeof PLAYBACK !== 'undefined' && PLAYBACK.on) try { playClose(); } catch (err){ console.error(err); }
   if (!sv.stageWasOn && typeof STG !== 'undefined' && STG.on && typeof stageOff === 'function') stageOff();
   if (sv.war && typeof setWar === 'function' && WAR !== sv.war) setWar(sv.war);
+  if (sv.tlOff && typeof tlDock === 'function') tlDock(false);      // the dock was hidden before the story: hidden again
   if (TOUR.card){ TOUR.card.remove(); TOUR.card = null; }
   const slot = $('#tourSlot'); if (slot) slot.hidden = true;
   document.body.classList.remove('touring');

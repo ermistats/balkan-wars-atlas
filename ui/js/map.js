@@ -493,7 +493,7 @@ function syncFsBtn(){
 $('#zin').onclick = () => zoomCenter(1.6);
 $('#zout').onclick = () => zoomCenter(1 / 1.6);
 if ($('#zhome')) $('#zhome').onclick = zoomHome;
-$('#zfit').onclick = toggleFullscreen;
+if ($('#zfit')) $('#zfit').onclick = toggleFullscreen;     // 3.17: the button is gone (F still works)
 document.addEventListener('fullscreenchange', () => { syncFsBtn(); setTimeout(() => { render(); if (typeof placeCallout === 'function') placeCallout(); }, 120); });
 document.addEventListener('webkitfullscreenchange', syncFsBtn);
 document.addEventListener('keydown', e => {

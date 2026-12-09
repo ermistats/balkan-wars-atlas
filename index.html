@@ -29,7 +29,7 @@
   document.write('<link rel="stylesheet" href="ui/css/' + (atlas ? 'atlas' : 'studio') + '.css">');
 })();</script>
 </head>
-<body data-mode="digital">
+<body data-mode="digital" class="tl-off">
 <div id="app">
   <aside id="side" data-sheet="half" aria-label="Sidebar">
     <div class="sheet-handle" id="sheetHandle" title="Drag or tap to resize"><span></span></div>
@@ -143,9 +143,9 @@
     <div class="zoomctl" id="zoomctl">
       <button id="zin" title="Zoom in (+)" aria-label="Zoom in"><svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg></button>
       <button id="zout" title="Zoom out (−)" aria-label="Zoom out"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button>
-      <button id="zhome" title="Όλος ο χάρτης (0)" aria-label="Όλος ο χάρτης"><svg viewBox="0 0 20 20"><path d="M3 7V4.5A1.5 1.5 0 0 1 4.5 3H7M13 3h2.5A1.5 1.5 0 0 1 17 4.5V7M17 13v2.5a1.5 1.5 0 0 1-1.5 1.5H13M7 17H4.5A1.5 1.5 0 0 1 3 15.5V13"/><circle cx="10" cy="10" r="2.2"/></svg></button>
-      <button id="zfit" title="Full screen (F)" aria-label="Full screen"><svg viewBox="0 0 20 20"><path d="M3 7.5V3h4.5M17 7.5V3h-4.5M3 12.5V17h4.5M17 12.5V17h-4.5"/></svg></button>
     </div>
+    <!-- 3.17: the map opens without the timeline dock; this button brings it up (play.js tlDock) -->
+    <button id="tlShow" class="tl-show" type="button" data-ui title="Το χρονολόγιο των πολέμων, μέρα με τη μέρα" aria-controls="timeline"><i><svg viewBox="0 0 20 20"><path d="M3 10h14"/><path d="M6 6.5v7M10 5v10M14 7.5v5"/></svg></i><span>Χρονολόγιο</span><em>1912–1913</em></button>
     <div id="legend" class="legend"></div>
     <div id="stagechip" class="stagechip" hidden></div>
     <div id="callout" class="callout" hidden></div>

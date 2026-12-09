@@ -423,9 +423,34 @@ function tlSync(date, force){
   // the row whose "Watch this day" was pressed stays the marked one on its day (not the last row of that day)
   if (TL.pin){ const p = items.find(li => li.dataset.tlev === TL.pin); if (p && p.dataset.d === date) cur = p; else TL.pin = null; }
   if (cur === TL.now && !force) return;
-  if (TL.now) TL.now.classList.remove('now');
+  if (TL.now) TL.now.classList.toggle('now', false);
   TL.now = cur;
-  if (cur){ cur.classList.add('now'); tlScrollTo(cur); }
+  // 3.17, while a playback runs: the rows of the events that start on the day shown open with a short description (the
+  // playback pauses on that day, play.js pbTick); on a quiet day the latest event stays open
+  const today = items.filter(li => li.dataset.d === date);
+  if (typeof PLAYBACK !== 'undefined' && PLAYBACK.on) tlAutoOpen(today.length ? today : cur ? [cur] : []);
+  if (cur){ cur.classList.add('now'); tlScrollTo(today[0] || cur); }
+}
+// open these rows with a short description (.tlx-brief) and fold the ones opened before; a row opened by hand stays as it is
+function tlAutoOpen(L){
+  const want = new Set(L);
+  $$('#tlList .tlx-it.auto').forEach(li => { if (want.has(li)) return; li.classList.toggle('auto', false); const b = li.querySelector('.tlx-brief'); if (b) b.outerHTML = ''; });
+  L.forEach(li => {
+    if (li.classList.contains('auto') || li.classList.contains('open')) return;
+    const e = evById[li.dataset.tlev]; if (!e) return;
+    li.classList.add('auto');
+    li.querySelector('.tlx-head').insertAdjacentHTML('afterend', tlBrief(e));
+    const b = li.querySelector('.tlx-brief [data-tlopen]');
+    if (b) b.onclick = () => { if (isNarrow()) tlOpenList(false); TL.sel = e.id; openEvent(e); if (typeof tlMarkSel === 'function') tlMarkSel(); };
+  });
+}
+// the short description: the event's first sentence or two, and what came of it
+function tlBrief(e){
+  // an event whose text only repeats its title is told by why it mattered instead
+  const sn = x => norm(String(x || '')).replace(/[^\p{L}\p{N}]+/gu, '');
+  let src = evText(e); if (!src || sn(src) === sn(evTitle(e))) src = tx(e, 'significance') || src;
+  const t = typeof firstSent === 'function' ? firstSent(src, 240) : src, r = tlRes(e);
+  return `<div class="tlx-brief"><p>${typeof lk === 'function' ? lk(t) : esc(t)}</p>${r ? `<p class="tlx-res">${esc(r)}</p>` : ''}<button class="tlx-btn" data-tlopen="${esc(e.id)}">${T2('Full page', 'Πλήρης σελίδα')} →</button></div>`;
 }
 // bring the day's row into view below the sticky phase header: a short glide, or a jump when it is far away
 function tlScrollTo(li){
@@ -478,6 +503,7 @@ function tlOpenList(open){
   if (open === undefined) open = !TL.listOpen;
   open = !!open;
   const was = TL.listOpen;
+  if (open && typeof tlDock === 'function') tlDock(true);       // the drawer opens from the dock (hidden when the map opens)
   TL.listOpen = open; pe.hidden = !open;
   tlPopClose();
   if (open && !was){

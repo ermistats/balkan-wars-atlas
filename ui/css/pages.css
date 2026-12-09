@@ -171,3 +171,11 @@ button.pg-tile:focus-visible{outline:2px solid var(--focus-c);outline-offset:1px
   #pane-info:has(#infoBack[hidden]) #infoBody > .pg:first-child > .pg-h{padding-right:52px}
   #pane-info:has(#infoBack[hidden]) #infoBody > .pg:first-child > .pg-tabs{top:0;padding-right:52px}
 }
+
+/* 3.17: "Through the wars", short version: each era lists its dated moments, a line or two each (panel.js placePage) */
+.eras .era-evs{display:flex;flex-direction:column;gap:9px;margin-top:6px}
+.eras .era-ev{display:block;border-radius:8px}
+.eras .era-d{display:block;margin:0 0 1px;font:500 11.5px/1.4 var(--num, var(--font));font-variant-numeric:tabular-nums;color:var(--text-3)}
+.eras .era-t{display:block;font:400 14px/1.55 var(--font-read, var(--font));color:var(--text-2);text-wrap:pretty}
+.eras .era-ev.link{cursor:pointer}
+.eras .era-ev.link:hover .era-t{color:var(--text)}

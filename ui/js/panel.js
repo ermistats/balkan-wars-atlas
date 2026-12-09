@@ -227,6 +227,9 @@ function firstSent(t, n = 200){
   return m && m[0].length <= n + 60 ? m[0] : pgClip(t, n);
 }
 const brief = (o, base, bkey) => tx(o, bkey || base + '_brief') || firstSent(tx(o, base));
+// a row of a place's timeline: its text, and the short form (only a long row is cut, to its first sentence)
+const pgTlText = (t, e) => t['text_' + LANG] || t.text_en || t.text_el || (e ? evTitle(e) : '');
+const pgTlShort = (t, e) => { const s = pgTlText(t, e); return s.length > 200 ? firstSent(s, 150) : s; };
 const pgSF = (s, f) => !f ? (s || '') : (!s || s === f) ? f : `<div class="pg-s">${s}</div><div class="pg-f">${f}</div>`;
 const pgF = h => h ? `<div class="pg-f">${h}</div>` : '';
 const PG_FULL = new Set();      // pages switched to "everything" (by page key), so Back keeps the choice
@@ -358,18 +361,28 @@ function infoPlace(key, o, opts = {}){
     if ((d.armies || []).length) ov += isec('Armies', `<ul class="kv">${d.armies.map(a => `<li><b>${esc(a.name)}</b><span>${esc([a.commander, a.theatre].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`);
     ov += isec('Gains &amp; losses', para(tx(d, 'gains_losses')));
   }
-  const eras = [['before_1912', 'Before 1912'], ['war1', 'First Balkan War'], ['war2', 'Second Balkan War'], ['after_1913', 'After 1913']].map(([k, t]) => [t, tx(d, k), k]).filter(x => x[1]);
+  const ERAS = [['before_1912', 'Before 1912'], ['war1', 'First Balkan War'], ['war2', 'Second Balkan War'], ['after_1913', 'After 1913']];
+  const eras = ERAS.map(([k, t]) => [t, tx(d, k), k]).filter(x => x[1]);
   const eraB = {before_1912: 'before_brief', after_1913: 'after_brief'};
-  // short: when the place has its short text (which tells the war years), the war eras wait for "everything": before and after stay
-  const hasB = !!tx(d, 'brief'), warEra = k => k === 'war1' || k === 'war2';
-  if (eras.length) ov += isec('Through the wars', `<ol class="eras">${eras.map(([t, s, k]) => `<li class="era-${k}${hasB && warEra(k) ? ' pg-f' : ''}"><b>${t}</b>${pgSF(`<p>${lkx(brief(d, k, eraB[k]))}</p>`, `<p>${lkx(s)}</p>`)}</li>`).join('')}</ol>`);
+  // 3.17, short: every dated moment of the place's timeline, era by era, each in a line or two (pgTlShort); an era
+  // with no dated moment keeps its short paragraph. Everything: the long paragraph of each era, as before
+  const tlEra = t => { const os = String(t.date_os || ''), w = os && typeof warOfDate === 'function' ? warOfDate(os) : 0;
+    return w === 1 ? 'war1' : w === 2 ? 'war2' : os && os >= '1913-06-01' ? 'after_1913' : 'before_1912'; };
+  const byEra = {}; tl.forEach(t => (byEra[tlEra(t)] = byEra[tlEra(t)] || []).push(t));
+  const eraShort = k => byEra[k] ? `<div class="era-evs">${byEra[k].map(t => { const e = t.event_id && evById[t.event_id];
+      return `<div class="era-ev${e ? ' link' : ''}"${e ? ` data-ev="${esc(e.id)}"` : ''}><span class="era-d">${esc(fmtD(t.date_os))}</span><span class="era-t">${lkx(pgTlShort(t, e))}</span></div>`; }).join('')}</div>`
+    : tx(d, k) ? `<p>${lkx(brief(d, k, eraB[k]))}</p>` : '';
+  const eraK = ERAS.filter(([k]) => byEra[k] || tx(d, k));
+  if (eraK.length) ov += isec('Through the wars', `<ol class="eras">${eraK.map(([k, t]) => {
+    const sh = eraShort(k), fu = tx(d, k) ? `<p>${lkx(tx(d, k))}</p>` : '';
+    return `<li class="era-${k}${sh ? '' : ' pg-f'}"><b>${t}</b>${fu ? pgSF(sh, fu) : sh}</li>`; }).join('')}</ol>`);
   if (d.stats && (d.stats.population_1910s || d.stats.notes)) ov += pgF(isec('Figures', `<p class="ip small">${d.stats.population_1910s ? 'Population (1910s): <b>' + esc(d.stats.population_1910s) + '</b>. ' : ''}${esc(d.stats.notes || '')}</p>`));
   // Timeline: the place's own timeline, then the events no timeline row already links to
   let tlh = '';
-  const inWar = t => /^19(1[2-3])/.test(String(t.date_os || ''));
+  // 3.17: every row in both versions; a long row reads in a line or two in the short one (pgTlShort)
   if (tl.length) tlh += isec('Timeline', `<ol class="vtl">${tl.map(t => {
-    const e = t.event_id && evById[t.event_id];
-    return `<li${e ? ` data-ev="${esc(e.id)}"` : ''} class="${[e ? 'link' : '', inWar(t) || !tl.some(inWar) ? '' : 'pg-f'].filter(Boolean).join(' ')}"><span class="vtl-d">${esc(fmtD(t.date_os))}${(g => g && g !== fmtD(t.date_os) ? `<i>${esc(g)}</i>` : '')(fmtD(t.date_greg || gregOf(t.date_os)))}</span><span class="vtl-t">${lkx(t['text_' + LANG] || t.text_en || t.text_el || (e ? evTitle(e) : ''))}${e ? ' ' + vbadge(e.verified) : ''}</span></li>`; }).join('')}</ol>`);
+    const e = t.event_id && evById[t.event_id], full = pgTlText(t, e), sh = pgTlShort(t, e);
+    return `<li${e ? ` data-ev="${esc(e.id)}" class="link"` : ''}><span class="vtl-d">${esc(fmtD(t.date_os))}${(g => g && g !== fmtD(t.date_os) ? `<i>${esc(g)}</i>` : '')(fmtD(t.date_greg || gregOf(t.date_os)))}</span><span class="vtl-t">${sh === full ? lkx(full) : `<span class="pg-s">${lkx(sh)}</span><span class="pg-f">${lkx(full)}</span>`}${e ? ' ' + vbadge(e.verified) : ''}</span></li>`; }).join('')}</ol>`);
   if (rest.length) tlh += isec(`Events (${rest.length})`, `<div class="evl">${rest.map(evRow).join('')}</div>`);
   // Links
   const ls = (d.label_ids || []).map(i => byId[i]).filter(x => x && x !== o), nb = typeof backlinksCount === 'function' ? backlinksCount('place', key) : 0;

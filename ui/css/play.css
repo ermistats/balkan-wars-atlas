@@ -195,3 +195,35 @@ body:not(.playing) #timeline .tl-scrub:hover .tl-rail{background:var(--line-2)}
 #g-play .pb-evm .ring{fill:var(--ec);fill-opacity:.2;stroke:var(--ec);stroke-width:1.6;transform-box:fill-box;transform-origin:center;animation:plring 1.6s ease-out infinite}
 #g-play .pb-evm.past{opacity:.5}
 #g-play .pb-evm.past .ring{display:none}
+
+/* ---------- 3.17: the dock hidden when the map opens (body.tl-off); the Χρονολόγιο button brings it up ---------- */
+body.tl-off #timeline{display:none!important}
+.tl-show{display:none}
+body.tl-off .tl-show{display:inline-flex;position:absolute;z-index:var(--z-dock);bottom:16px;
+  left:calc(var(--inset-l) + (100% - var(--inset-l) - var(--inset-r)) / 2);transform:translateX(-50%);
+  align-items:center;gap:10px;height:46px;padding:0 18px 0 7px;border:1px solid rgba(17,18,20,.06);border-radius:999px;
+  background:var(--surface);box-shadow:var(--sh-3);font:600 14px/1 var(--font);color:var(--text);cursor:pointer;white-space:nowrap;
+  transition:transform .16s cubic-bezier(.2,.8,.2,1),box-shadow .16s}
+.tl-show i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accent-c);color:#fff}
+.tl-show svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.tl-show em{font-style:normal;font-weight:500;color:var(--text-3);font-variant-numeric:tabular-nums}
+.tl-show:hover{transform:translateX(-50%) translateY(-1px);box-shadow:var(--sh-3),0 0 0 4px var(--accent-soft)}
+.tl-show:active{transform:translateX(-50%) scale(.98)}
+.tl-show:focus-visible{outline:2px solid var(--focus-c);outline-offset:3px}
+#timeline .tl-hide{width:32px;height:36px;color:var(--text-3)}
+#timeline .tl-hide:hover{color:var(--text)}
+@media (min-width:861px){
+  @container tl (max-width: 1260px){
+    body.playing #timeline .tl-row{grid-template-columns:36px minmax(150px,250px) minmax(0,1fr) auto auto auto auto auto;
+      grid-template-areas:"play day now ctl war list find hide" "play ph now ctl war list find hide"}
+    body.playing #timeline #tlHide{grid-area:hide}
+  }
+}
+@media (max-width:860px){
+  body.tl-off .tl-show{bottom:calc(var(--sheet-h) + 12px);height:44px}
+  body[data-sheet="full"] .tl-show{display:none!important}
+  /* the phone strip: idle, the hide chevron takes the last column; playing, × (close the playback) is there instead */
+  body:not(.playing) #timeline #playbar{grid-template-columns:36px minmax(0,1fr) auto auto 28px;grid-template-areas:"play trk war list hide"}
+  #timeline #tlHide{grid-area:hide;width:28px}
+  body.playing #timeline #tlHide{display:none}
+}

@@ -409,3 +409,12 @@ body:is([data-war="1"],[data-war="2"]) #timeline #warbar .wb-cur:hover{filter:br
   #stagechip{top:58px;left:10px;transform:none;max-width:calc(100% - 78px);height:44px}
   body:has(#timeline > #pane-events:not([hidden])) #stagechip{visibility:hidden}
 }
+
+/* ---------- 3.17: playing, the day's events open by themselves with a short description (stages.js tlAutoOpen) ---------- */
+.tlx-brief{margin:0;padding:2px 12px 14px 136px;animation:tlbrief .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes tlbrief{from{opacity:0;transform:translateY(-4px)}}
+.tlx-brief p{margin:0 0 8px;font:400 14px/1.55 var(--font);color:var(--text-2);text-wrap:pretty}
+.tlx-brief p.tlx-res{font-weight:500;color:var(--text)}
+.tlx-brief .tlx-btn{height:30px}
+.tlx-it.auto .tlx-head{background:var(--sel-c)}
+@media (max-width:860px){ .tlx-brief{padding:0 16px 12px} }

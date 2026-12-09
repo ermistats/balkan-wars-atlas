@@ -42,6 +42,7 @@ async function initPlay(){
   pbBar();
   bar.hidden = false;
   pbWire(bar);
+  const sh = $('#tlShow'); if (sh) sh.onclick = () => tlDock(true);
   // Esc closes the dock's own layers first (popover, war menu, drawer): window capture, registered before tours.js
   addEventListener('keydown', tlEscCapture, true);
   document.addEventListener('keydown', e => {
@@ -208,9 +209,25 @@ function pbPartial(r, s){
   return {d, head};
 }
 
+/* ---------------- the dock shown or hidden ---------------- */
+// 3.17: the map opens without the dock (body.tl-off); the Χρονολόγιο button on the map (#tlShow) brings it up, the
+// chevron at the end of its row hides it again (closing a playback and the Events drawer first). A playback, the
+// Events drawer or a story bring it up on their own.
+const tlDockOn = () => !document.body.classList.contains('tl-off');
+function tlDock(open){
+  const on = tlDockOn();
+  if (open === undefined) open = !on;
+  if (!!open === on) return;
+  if (!open){ if (PLAYBACK.on) playClose(); if (TL.listOpen) tlOpenList(false); tlPopClose(); const wb = $('#warbar'); if (wb) wb.classList.remove('open'); }
+  document.body.classList.toggle('tl-off', !open);
+  if (open) requestAnimationFrame(() => { tlBuildTrack(true); if (PLAYBACK.on) pbPaint(); else pbIdlePaint(); });   // the lane had no width while hidden
+  else { const b = $('#tlShow'); if (b && document.activeElement && document.activeElement.closest && document.activeElement.closest('#timeline')) b.focus(); }
+}
+
 /* ---------------- open / close ---------------- */
 function playOpen(opts = {}){
   if (!FEATS.length) return;
+  tlDock(true);
   pbBuild();
   const sp = pbWantSpan(), respan = sp.key !== PLAYBACK.spanKey;
   if (respan){ PLAYBACK.A = sp.a; PLAYBACK.B = sp.b; PLAYBACK.spanKey = sp.key; if (PLAYBACK.t < sp.a || PLAYBACK.t > sp.b + .999) PLAYBACK.t = sp.a; }
@@ -260,12 +277,32 @@ function playStart(){
   cancelAnimationFrame(PLAYBACK.raf); PLAYBACK.raf = requestAnimationFrame(pbTick);
   pbPaint();
 }
-function playPause(){ PLAYBACK.playing = false; cancelAnimationFrame(PLAYBACK.raf); PLAYBACK.raf = 0; if (PLAYBACK.on) pbPaint(); }
+function playPause(){ PLAYBACK.playing = false; PLAYBACK.holdUntil = 0; document.body.classList.toggle('pb-hold', false); cancelAnimationFrame(PLAYBACK.raf); PLAYBACK.raf = 0; if (PLAYBACK.on) pbPaint(); }
+// 3.17: the playback stops for a moment on each day that starts an event (longer for a day with several), so its row
+// in the Events list can open with a short description (stages.js tlSync); the pause is shorter at a higher speed
+const PB_HOLD_MS = 2400, PB_HOLD_MORE = 1100, PB_HOLD_MAX = 6000;
 function pbTick(now){
   if (!PLAYBACK.playing) return;
   const dt = Math.min(.1, (now - PLAYBACK.last) / 1000); PLAYBACK.last = now;
-  const busy = PLAYBACK.routes.some(r => r.state === 'act') || PLAYBACK.evs.some(x => PLAYBACK.t >= x.a - .5 && PLAYBACK.t <= x.b + .5);
-  PLAYBACK.t += dt * PB_DAYS_PER_SEC * PLAYBACK.speed * (busy ? 1 : PB_QUIET);
+  if (PLAYBACK.holdUntil){
+    if (now < PLAYBACK.holdUntil){ PLAYBACK.raf = requestAnimationFrame(pbTick); return; }
+    PLAYBACK.holdUntil = 0; document.body.classList.toggle('pb-hold', false);
+  }
+  // slow while an army moves; an event no longer slows the days it lasts (its first day gets the pause instead)
+  const busy = PLAYBACK.routes.some(r => r.state === 'act');
+  const t0 = PLAYBACK.t, t1 = t0 + dt * PB_DAYS_PER_SEC * PLAYBACK.speed * (busy ? 1 : PB_QUIET);
+  // the first event day reached in this step (not the day just held): stop on it
+  const x = PLAYBACK.evs.find(v => v.a >= t0 - 1e-6 && v.a <= t1 && v.a >= pbA() && v.a <= pbB() && Math.floor(v.a) !== PLAYBACK.holdDay);
+  if (x){
+    const n = PLAYBACK.evs.filter(v => Math.floor(v.a) === Math.floor(x.a)).length;
+    PLAYBACK.t = x.a + .02; PLAYBACK.holdDay = Math.floor(x.a);
+    PLAYBACK.holdUntil = now + Math.min(PB_HOLD_MAX, PB_HOLD_MS + PB_HOLD_MORE * (n - 1)) / PLAYBACK.speed;
+    document.body.classList.toggle('pb-hold', true);
+    pbApply();
+    PLAYBACK.raf = requestAnimationFrame(pbTick);
+    return;
+  }
+  PLAYBACK.t = t1;
   if (PLAYBACK.t >= pbB()){ PLAYBACK.t = pbB(); pbApply(); playPause(); return; }
   pbApply();
   PLAYBACK.raf = requestAnimationFrame(pbTick);
@@ -398,6 +435,7 @@ function pbBar(){
       </div>
       <button class="tl-listb" id="tlListBtn" type="button" aria-controls="pane-events" aria-expanded="false">${PB_IC.list}<span>${esc(TAB_NAME.events)}</span><em id="tlListN"></em></button>
       <button class="pb-b tl-find" id="tlFind" type="button" title="${esc(find)}" aria-label="${esc(find)}">${PB_IC.find}</button>
+      <button class="pb-b tl-hide" id="tlHide" type="button" title="${T2('Hide the timeline', 'Απόκρυψη του χρονολογίου')}" aria-label="${T2('Hide the timeline', 'Απόκρυψη του χρονολογίου')}"><svg viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg></button>
     </div>
     <div class="pb-track tl-track" id="pbTrack">
       <button class="tl-edge" type="button" data-tledge="-1" title="${T2('Earlier', 'Νωρίτερα')}" hidden></button>
@@ -453,6 +491,7 @@ function pbWire(bar){
     if (t.id === 'pbSpeed'){ const i = PB_SPEEDS.indexOf(PLAYBACK.speed); PLAYBACK.speed = PB_SPEEDS[(i + 1) % PB_SPEEDS.length]; return pbPaint(); }
     if (t.id === 'tlListBtn') return tlOpenList();
     if (t.id === 'tlFind') return tlFind();
+    if (t.id === 'tlHide') return tlDock(false);
     if (d.pbd){ playPause(); PLAYBACK.t = clamp(Math.floor(PLAYBACK.t) + +d.pbd + .02, pbA(), pbB()); return pbApply(true); }
     if (d.pbj){ playPause(); return pbJump(+d.pbj); }
     if (d.pbev) return tlOpenEvent(evById[d.pbev]);

@@ -633,26 +633,9 @@ function buildLegend(){
     document.addEventListener('insets', re);
   }
 }
-// the legend's automatic state (true = folded). Phone: folded unless it was left open. Desktop: folded when it was left
-// folded, when the room above the dock is under 280 px, while a story or the playback runs (the camera frames areas
-// anywhere in the free area, and the stage legend is tall), and when the open legend (248 px + 12 px margins at the
-// right) would cover part of the whole map as fit() frames it in the free area. The right inset is taken as the
-// control column only (64): if the shell counts the open legend in INSETS.r, the map is then framed clear of it.
+// the legend's automatic state (true = folded): 3.17, always folded when the map opens; its header opens it
 const lgBooted = () => typeof META !== 'undefined' && !!META && !!$('#playbar') && $('#playbar').childElementCount > 0;
-function lgAuto(){
-  const lgs = localStorage.getItem('bw.legend');
-  if (typeof isNarrow === 'function' && isNarrow()) return lgs !== '';
-  if (lgs === 'min') return true;
-  const I = typeof INSETS !== 'undefined' && INSETS ? INSETS : {l: 0, t: 0, r: 64, b: 12};
-  if (innerHeight - Math.max(12, I.b) - 236 < 280) return true;
-  const bc = document.body.classList;
-  if (bc.contains('touring') || bc.contains('playing')) return true;
-  if (typeof META === 'undefined' || !META || typeof fitBox !== 'function') return false;
-  const vw = view.clientWidth, vh = view.clientHeight, r = Math.min(I.r, 64);
-  const w = Math.max(160, vw - I.l - r), h = Math.max(160, vh - I.t - I.b), [x0, y0, x1, y1] = fitBox();
-  const s = Math.min(w / (x1 - x0), h / (y1 - y0)) * .98, mapRight = I.l + (w + (x1 - x0) * s) / 2;
-  return mapRight > vw - 12 - 248 - 8;
-}
+const lgAuto = () => true;
 
 /* ---------------- islands inside a country polygon ---------------- */
 // Small islands (Kastellorizo, Lesbos, the Cyclades…) are pieces of their country's region polygon. A click on such
