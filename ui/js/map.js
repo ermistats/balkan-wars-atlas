@@ -232,6 +232,7 @@ let PAPER_URL = null;
 function setMode(m){
   if (!['paper', 'digital', 'blend'].includes(m)) m = 'digital';
   MODE = m; sessionStorage.setItem('bw.mode2', m);
+  if (typeof underlayDirty === 'function'){ underlayPlace(); underlayDirty(300); }
   document.body.dataset.mode = m;
   ov.classList.toggle('dig', m !== 'paper'); ov.classList.toggle('blend', m === 'blend'); ov.classList.toggle('paper', m === 'paper');
   view.classList.toggle('dig', m !== 'paper');
@@ -373,6 +374,7 @@ function draw(){
     if (vh - d * S <= -b * S) TY = clamp(TY, vh - d * S, -b * S);
   }
   world.style.transform = `translate(${TX}px,${TY}px) scale(${S})`;
+  if (typeof underlayPlace === 'function') underlayPlace();
   if (TX !== lastTX || TY !== lastTY || S !== lastS){ if (lastS) moveStart(); lastTX = TX; lastTY = TY; }
   const k = 1 / S;
   // line widths (--k) restyle thousands of nodes: while the view moves the promoted layer just scales; settle() sets it

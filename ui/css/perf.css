@@ -30,3 +30,7 @@
 /* where a browser has not painted a piece of the map yet (or dropped it for memory), the view's own background shows:
    in the Main map view that is the sea of the map around it rather than the dark backdrop */
 body[data-focus="main"] #view{background:#c4d6d7}
+/* the low-resolution picture of the whole map behind the live one (underlay.js): a gap the browser has not painted yet
+   while the view moves shows the same map, softer, instead of the background */
+#under{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;pointer-events:none}
+#under canvas{position:absolute;left:0;top:0}

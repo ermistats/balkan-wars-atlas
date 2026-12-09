@@ -81,6 +81,7 @@
   renderDataStatus();
   route(location.hash); performance.mark('bw:ready');
   if (typeof kbBuildBackIdle === 'function') kbBuildBackIdle();    // links.js: "linked mentions", in idle time
+  if (typeof underlayInit === 'function') underlayInit();         // underlay.js: the soft map behind the live one
   addEventListener('hashchange', () => route(location.hash));
 })();
 
