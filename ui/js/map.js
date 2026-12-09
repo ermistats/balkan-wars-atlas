@@ -431,6 +431,7 @@ function settle(){
   if (typeof updateFronts === 'function') updateFronts();
   if (!near && typeof extLayout === 'function') extLayout();
   fitHighlight();
+  zoomOutChip();                             // the dock's "zoom out" goes once the view is back near the whole map
   CRISP_S = S;                               // the sharp repaint now comes with moveEnd (no layer stays promoted)
 }
 
@@ -526,7 +527,14 @@ function viewHomeIfClose(){
   const s = S, x = TX, y = TY; fit(); const fs = S; S = s; TX = x; TY = y;
   if (S > fs * 1.25) zoomHome();
 }
-function zoomHome(){ if (typeof focusMap === 'function') focusMap(typeof FOCUS !== 'undefined' ? FOCUS : 'all', true); else { fit(); render(); settleSoon(); } }
+// 3.19: a day opened from a page keeps the close view; the dock offers the way back (#tlZoomOut, shown while zoomed in)
+function viewIsClose(){ if (typeof META === 'undefined' || !META) return false; const s = S, x = TX, y = TY; fit(); const fs = S; S = s; TX = x; TY = y; return S > fs * 1.25; }
+function zoomOutChip(on){
+  const b = document.getElementById('tlZoomOut'); if (!b) return;
+  if (on === undefined) on = !b.hidden && viewIsClose();
+  b.hidden = !on;
+}
+function zoomHome(){ zoomOutChip(false); if (typeof focusMap === 'function') focusMap(typeof FOCUS !== 'undefined' ? FOCUS : 'all', true); else { fit(); render(); settleSoon(); } }
 function toggleFullscreen(){
   const d = document;
   if (d.fullscreenElement || d.webkitFullscreenElement) (d.exitFullscreen || d.webkitExitFullscreen).call(d);
@@ -548,6 +556,7 @@ function syncFsBtn(){
 $('#zin').onclick = () => zoomCenter(1.6);
 $('#zout').onclick = () => zoomCenter(1 / 1.6);
 if ($('#zhome')) $('#zhome').onclick = zoomHome;
+if ($('#tlZoomOut')) $('#tlZoomOut').onclick = zoomHome;
 if ($('#zfit')) $('#zfit').onclick = toggleFullscreen;     // 3.17: the button is gone (F still works)
 document.addEventListener('fullscreenchange', () => { syncFsBtn(); setTimeout(() => { render(); if (typeof placeCallout === 'function') placeCallout(); }, 120); });
 document.addEventListener('webkitfullscreenchange', syncFsBtn);

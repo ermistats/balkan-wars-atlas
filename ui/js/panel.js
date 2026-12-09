@@ -10,7 +10,7 @@ const tx = (o, base) => o ? (o[base + '_' + LANG] || o[base + '_en'] || o[base +
 const evTitle = e => (LANG === 'el' ? e.title_el || e.title_en : e.title_en || e.title_el) || e.place || e.id;
 const evText = e => (LANG === 'el' ? e.event_el || e.event : e.event || e.event_el) || '';
 const warName = w => w === 1 ? 'First Balkan War' : w === 2 ? 'Second Balkan War' : w === 0 ? 'Treaty / settlement' : '';
-const vbadge = v => v ? `<span class="vd ${esc(v)}" title="${esc(VERD[v] || v)}">${esc(VERD_SHORT[v] || v)}</span>` : '';
+const vbadge = () => '';      // 3.19: the checking marks (verified, confidence) were working notes, not shown to readers
 const armyBars = arr => (arr || []).map(a => `<i class="ab" style="background:${armyCol(a)}" title="${esc(ARMY_NAME[a] || a)}"></i>`).join('');
 
 const P2 = (en, el) => LANG === 'el' ? el : en;
@@ -26,8 +26,8 @@ const tlDayAttr = os => tlDayOk(os) ? ` data-tlday="${esc(os.slice(0, 10))}" tit
 const tlDay = (os, html, cls = '') => tlDayOk(os) ? `<button type="button" class="tl-day ${cls}"${tlDayAttr(os)}>${html}</button>` : html;
 function evRow(e){
   const [y, m, d] = String(e.date_os || '').split('-');
-  return `<div class="evr${SELE === e ? ' sel' : ''}" data-ev="${esc(e.id)}" title="${esc(dateRange(e.date_greg || gregOf(e.date_os), e.date_greg_end))} (modern calendar)">
-    <div class="evr-d${tlDayOk(e.date_os) ? ' tl-day' : ''}"${tlDayAttr(e.date_os)}><b>${d ? +d : ''}</b><span>${m ? MON_EN[+m - 1] : ''} ${y ? y.slice(2) === '12' || y.slice(2) === '13' ? "'" + y.slice(2) : y : ''}</span></div>
+  return `<div class="evr${SELE === e ? ' sel' : ''}" data-ev="${esc(e.id)}" title="${esc(dateRange(e.date_greg || gregOf(e.date_os), e.date_greg_end, 'el'))} (νέο ημερολόγιο)">
+    <div class="evr-d${tlDayOk(e.date_os) ? ' tl-day' : ''}"${tlDayAttr(e.date_os)}><b>${d ? +d : ''}</b><span>${m ? MON_EL[+m - 1] : ''} ${y ? "'" + y.slice(2) : ''}</span></div>
     <div class="evr-m"><div class="evr-t">${esc(evTitle(e))}</div><div class="evr-s">${armyBars(e.armies)}<span>${esc(evPlaceText(e))}</span>${vbadge(e.verified)}</div></div></div>`;
 }
 
@@ -132,13 +132,27 @@ function showInfo(fn, {key} = {}){
 function paintInfo(){
   let h; if (typeof offbClear === 'function') offbClear();
   try { h = INFO.cur ? INFO.cur.fn() : ''; } catch (err){ console.error(err); h = `<p class="hint pad">Could not show this item (${esc(err.message)}).</p>`; }
-  $('#infoBody').innerHTML = h || `<div class="empty"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.5"/><path d="M10 9v5M10 6.2v.1"/></svg>
-    <p>Click anything on the map, a place, a label, an army line, a stage area, or pick an item in the lists. Its story appears here.</p>
-    <div class="empty-act"><button class="btn ghost" data-tabgo="places">${esc(TAB_NAME.places)}</button><button class="btn ghost" data-tabgo="tours">${esc(TAB_NAME.tours)}</button></div></div>`;
+  $('#infoBody').innerHTML = h || infoEmpty();
   // the page's sub-tab survives a repaint (setLang, the calendar option, the battle cards arriving)
   const want = PG_TAB.get(pgKey());
   if (want) $$('#infoBody .pg').forEach(a => { if (a.querySelector(`:scope > .pg-body[data-pgbody="${want}"]`)) pgApply(a, want); });
   paintInfoBack();
+}
+// nothing open: the events of the wars, by war and month, newest last (a row opens the event, its date the timeline)
+function infoEmpty(){
+  const evs = (typeof EVENTS !== 'undefined' ? EVENTS : []).filter(e => e.date_os).slice().sort((a, b) => a.date_os < b.date_os ? -1 : a.date_os > b.date_os ? 1 : 0);
+  if (!evs.length) return `<div class="empty"><p>Πάτησε οτιδήποτε στον χάρτη, έναν τόπο, μια επιγραφή, μια γραμμή στρατού, και η ιστορία του εμφανίζεται εδώ.</p></div>`;
+  const wl = w => w === 1 ? 'Α΄ Βαλκανικός Πόλεμος' : w === 2 ? 'Β΄ Βαλκανικός Πόλεμος' : 'Το ιστορικό πλαίσιο';
+  const ML = ['Ιανουάριος','Φεβρουάριος','Μάρτιος','Απρίλιος','Μάιος','Ιούνιος','Ιούλιος','Αύγουστος','Σεπτέμβριος','Οκτώβριος','Νοέμβριος','Δεκέμβριος'];
+  let h = '', w0 = null, m0 = '';
+  for (const e of evs){
+    // before the first mobilisation (Sep 1912): the background of the wars
+    const w = e.date_os < '1912-09-01' ? 0 : typeof tlWarOf === 'function' ? tlWarOf(e) : (e.war || 0), m = e.date_os.slice(0, 7);
+    if (w !== w0){ if (w0 !== null) h += '</div>'; h += `<h3 class="iev-w">${wl(w)}</h3><div class="iev-l">`; w0 = w; m0 = ''; }
+    if (m !== m0){ h += `<div class="iev-m">${ML[+m.slice(5, 7) - 1]} ${m.slice(0, 4)}</div>`; m0 = m; }
+    h += evRow(e);
+  }
+  return `<div class="iev"><header class="iev-h"><h2>Τα γεγονότα</h2><p>Πάτησε ένα γεγονός για την ιστορία του ή την ημερομηνία του για να το δεις στο χρονολόγιο. Ή πάτησε οτιδήποτε στον χάρτη.</p></header>${h}</div></div>`;
 }
 function paintInfoBack(){
   const b = $('#infoBack'), x = $('#infoClose');
@@ -518,7 +532,7 @@ function evWhere(e){
 const PG_PIN = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s-5.5-5.2-5.5-9.3a5.5 5.5 0 0 1 11 0C15.5 12.8 10 18 10 18z"/><circle cx="10" cy="8.6" r="1.9"/></svg>';
 const evWhereBtn = ({pk, o}) => pk ? `<button type="button" class="pg-where" data-place="${esc(pk)}">${PG_PIN}<span>${esc(placeTitle(DOSS[pk]))} — dossier</span></button>` : o ? `<button type="button" class="pg-where" data-label="${o.id}">${PG_PIN}<span>${esc(o.t)}</span></button>` : '';
 function evOnMap(e, w, extra = ''){
-  return isec('On the map', `${extra}${evMapNote(e) ? `<p class="ip small">${esc(evMapNote(e))}</p>` : ''}${!w.o && w.pks.length > 1 ? `<div class="chips">${w.pks.map(k => `<button class="chip" data-place="${esc(k)}">${esc(placeTitle(DOSS[k]))}</button>`).join('')}</div>` : ''}${e.map_text ? `<div class="krow"><span>Printed</span><b>${esc(e.map_text)}</b></div>` : ''}<div class="krow"><span>Check</span>${vbadge(e.verified)}</div>${e.verification_note ? `<p class="ip small">${esc(e.verification_note)}</p>` : ''}${e.verification_en ? `<details class="more"><summary>English-language sources</summary><p class="ip small">${esc(e.verification_en)}</p></details>` : ''}${e.history_note ? `<p class="ip small">${esc(e.history_note)}</p>` : ''}`);
+  return isec('On the map', `${extra}${evMapNote(e) ? `<p class="ip small">${esc(evMapNote(e))}</p>` : ''}${!w.o && w.pks.length > 1 ? `<div class="chips">${w.pks.map(k => `<button class="chip" data-place="${esc(k)}">${esc(placeTitle(DOSS[k]))}</button>`).join('')}</div>` : ''}${e.map_text ? `<div class="krow"><span>Printed</span><b>${esc(e.map_text)}</b></div>` : ''}${e.history_note ? `<p class="ip small">${esc(e.history_note)}</p>` : ''}`);
 }
 const evPhaseSec = ph => ph ? isec('Phase', `<button class="link-btn" data-phase="${esc(ph.id)}">${esc(tx(ph, 'title'))}</button><p class="ip small">${esc(dateRange(ph.date_os_start, ph.date_os_end))} O.S.</p>`) : '';
 const evHistRow = e => e.history_date_os && e.history_date_os !== e.date_os ? `<div class="krow warnrow"><span>Historians date it</span><b>${dualDate(e.history_date_os, e.history_date_greg)}</b></div>` : '';
@@ -530,6 +544,59 @@ const evKicker = e => [pgWar(e.war) || (e.inset ? 'Treaty / settlement' : ''), p
 const evOther = e => esc(LANG === 'el' ? e.title_en || '' : e.title_el || '');
 // "other battles at this spot" under the header of a battle symbol's page
 const pgAlso = evs => evs.length ? `<div class="pg-also"><div class="pg-also-h">${P2('Battles at this spot', 'Μάχες σε αυτό το σημείο')}</div><div class="chips">${evs.map(chipE).join('')}</div></div>` : '';
+
+/* 3.19: the Connections tab of an event or battle page, one shape for both: before & after (the related events around
+   this one in time, how far apart), the people, the army routes, the places (with how much happened there), where it is
+   on the map, the sources. The "linked mentions" (KB.back) are folded into these groups rather than listed apart. */
+const CX_DAY = 864e5;
+function cxGap(a, b){
+  if (!/^\d{4}-\d\d-\d\d/.test(a || '') || !/^\d{4}-\d\d-\d\d/.test(b || '')) return '';
+  const n = Math.round((Date.parse(b.slice(0, 10)) - Date.parse(a.slice(0, 10))) / CX_DAY), m = Math.abs(n);
+  if (!n) return 'την ίδια μέρα';
+  const t = m < 14 ? `${m} ${m === 1 ? 'μέρα' : 'μέρες'}` : m < 60 ? `${Math.round(m / 7)} εβδομάδες` : m < 700 ? `${Math.round(m / 30.4)} μήνες` : `${Math.round(m / 365)} χρόνια`;
+  return n < 0 ? `${t} πριν` : `${t} μετά`;
+}
+const cxSec = (t, n, body) => body ? `<section class="isec cx"><h3 class="sh">${t}${n ? ` <em>${n}</em>` : ''}</h3>${body}</section>` : '';
+function pgLinks(e, {routeIds = [], placeKeys = [], symLabels = [], sources = []} = {}){
+  const back = typeof KB !== 'undefined' && KB.ready ? (KB.back || (kbBuildBack(), KB.back)).get('event:' + e.id) || [] : [];
+  const bk = k => back.filter(x => x.kind === k).map(x => x.key);
+  // before & after: related events and the events that name this one, in date order, this one marked in place
+  const linked = [...new Set([...evRel(e), ...bk('event').map(i => evById[i])])].filter(x => x && x !== e && x.date_os);
+  // and what happened on the same front within a week either side (nearest first), so a battle shows its surroundings
+  const t0 = /^\d{4}-\d\d-\d\d/.test(e.date_os || '') ? Date.parse(e.date_os.slice(0, 10)) : NaN, fr = evFront(e);
+  const near = isNaN(t0) || !fr ? [] : EVENTS.filter(x => x !== e && !linked.includes(x) && /^\d{4}-\d\d-\d\d/.test(x.date_os || '') && evFront(x) === fr && Math.abs(Date.parse(x.date_os.slice(0, 10)) - t0) <= 7 * CX_DAY)
+    .sort((a, b) => Math.abs(Date.parse(a.date_os.slice(0, 10)) - t0) - Math.abs(Date.parse(b.date_os.slice(0, 10)) - t0));
+  const evs = [...linked, ...near].slice(0, Math.max(8, linked.length));
+  let tl = '';
+  if (evs.length){
+    const all = [...evs, e].sort((a, b) => a.date_os < b.date_os ? -1 : a.date_os > b.date_os ? 1 : 0);
+    tl = `<ol class="cx-tl">${all.map(x => x === e
+      ? `<li class="me"><span class="cx-d">${esc(fmtD(x.date_os, 'el'))}</span><span class="cx-t"><b>${esc(evTitle(x))}</b><em>αυτό το γεγονός</em></span></li>`
+      : `<li><span class="cx-d">${tlDay(x.date_os, esc(fmtD(x.date_os, 'el')))}</span><button type="button" class="cx-t" data-ev="${esc(x.id)}"><b>${esc(evTitle(x))}</b><em>${esc(cxGap(e.date_os, x.date_os))}${x.armies && x.armies.length ? ' · ' + x.armies.map(a => esc(ARMY_NAME[a] || a)).join(', ') : ''}</em></button></li>`).join('')}</ol>`;
+  }
+  // people: those whose pages link this event, else the commanders named on it
+  const ppl = bk('person').map(k => [k, KB.people[k]]).filter(([, p]) => p);
+  let pp = '';
+  if (ppl.length) pp = `<div class="cx-rows">${ppl.map(([k, p]) => { const role = String(tx(p, 'role') || '').split(/[;·(]/)[0].trim();
+    return `<button type="button" class="cx-row" data-xk="person" data-xt="${esc(k)}"><i class="cx-dot" style="background:${p.side && CTRL[ctrlKey(p.side)] || armyCol(p.side) || 'var(--text-4)'}"></i><span><b>${esc(kbName(p))}</b>${role ? `<em>${esc(role.length > 80 ? role.slice(0, 78) + '…' : role)}</em>` : ''}</span></button>`; }).join('')}</div>`;
+  else if ((e.commanders || []).length) pp = `<div class="cx-rows">${e.commanders.map(c => `<div class="cx-row"><i class="cx-dot" style="background:${armyCol(c.side) || 'var(--text-4)'}"></i><span><b>${lkx(c.name)}</b><em>${esc(ARMY_NAME[c.side] || ctrlName(ctrlKey(c.side), LANG) || '')}</em></span></div>`).join('')}</div>`;
+  // army routes: the card's, those that name this event
+  const rs = [...new Set([...routeIds, ...bk('route')])].map(id => typeof routeFeat === 'function' ? routeFeat(id) : null).filter(Boolean);
+  const ro = rs.length ? `<div class="cx-rows">${rs.map(fb => { const pr = fb.f.properties;
+    return `<button type="button" class="cx-row" data-xk="route" data-xt="${esc(pr.route_id)}"><i class="cx-bar" style="background:${fb.l.color}"></i><span><b>${esc(featTitle(fb))}</b><em>${esc([ARMY_NAME[fb.l.army] || '', pr.date_os ? fmtD(pr.date_os, 'el') : ''].filter(Boolean).join(' · '))}</em></span></button>`; }).join('')}</div>` : '';
+  // places, with how many events happened there
+  const pks = [...new Set([...placeKeys, ...eventPlaceKeys(e), ...bk('place')])].filter(k => DOSS[k]);
+  const nAt = k => typeof KB !== 'undefined' && KB.back ? (KB.back.get('place:' + k) || []).filter(x => x.kind === 'event').length : 0;
+  const pl = pks.length ? `<div class="cx-places">${pks.map(k => { const n = nAt(k);
+    return `<button type="button" class="cx-pl" data-place="${esc(k)}"><b>${esc(placeTitle(DOSS[k]))}</b>${n > 1 ? `<em>${n} γεγονότα εδώ</em>` : ''}</button>`; }).join('')}</div>` : '';
+  // on the map: the printed names and dates that belong to it
+  const ls = [...new Set([...symLabels, ...evLabels(e)])];
+  const om = ls.length || evMapNote(e) ? `${evMapNote(e) ? `<p class="ip small">${esc(evMapNote(e))}</p>` : ''}${ls.length ? `<div class="chips">${ls.map(chipL).join('')}</div>` : ''}` : '';
+  const src = [...new Set(sources.filter(Boolean))];
+  const out = cxSec('Πριν και μετά', evs.length, tl) + cxSec('Πρόσωπα', ppl.length || (e.commanders || []).length, pp) + cxSec('Πορείες στρατών', rs.length, ro)
+    + cxSec('Τόποι', pks.length, pl) + cxSec('Στον χάρτη', 0, om) + (src.length ? srcSec(src) : '');
+  return {html: out || `<p class="hint pad">Δεν υπάρχουν ακόμη συνδέσεις για αυτό το γεγονός.</p>`, n: evs.length + ppl.length + rs.length + pks.length};
+}
 
 // extra (from a battle symbol, infoFeature): labels = the symbol's own labels, others = further events at the symbol
 function infoEvent(e, extra = {}){
@@ -546,7 +613,6 @@ function pgEvent(e, extra = {}){
     actions: `<button class="btn" data-evmap="${esc(e.id)}">Show on the map</button>${watch}`});
   const tiles = [
     {v: esc(pgPhase(ph)), l: P2('Phase', 'Φάση'), t: ph ? tx(ph, 'title') : '', attrs: ph ? `data-phase="${esc(ph.id)}"` : ''},
-    {v: vbadge(e.verified), l: P2('Check', 'Έλεγχος'), t: e.verified ? VERD[e.verified] || e.verified : ''},
     {v: rel.length, l: P2('Related', 'Σχετικά')}
   ];
   let ov = lead(evText(e));
@@ -563,17 +629,10 @@ function pgEvent(e, extra = {}){
   ov += pgF(evCmdSec(e));
   if (e.forces || e.casualties) ov += pgF(isec('Forces &amp; losses', (e.forces ? `<div class="krow"><span>Forces</span><b>${esc(e.forces)}</b></div>` : '') + (e.casualties ? `<div class="krow"><span>Casualties</span><b>${esc(e.casualties)}</b></div>` : '')));
   ov += pgF(evHistRow(e));
-  const sym = (extra.labels || []).length ? `<div class="chips">${extra.labels.map(chipL).join('')}</div>` : '';
-  let ln = evPhaseSec(ph) + evOnMap(e, w, sym);
-  if (rel.length) ln += isec('Related events', `<div class="evl">${rel.map(evRow).join('')}</div>`);
-  if (ls.length) ln += isec('Labels', `<div class="chips">${ls.map(chipL).join('')}</div>`);
-  if (typeof backlinks === 'function') ln += backlinks('event', e.id);
-  const src = evSrc(e);
-  if (src.length) ln += srcSec([...new Set(src)]);
-  const nb = typeof backlinksCount === 'function' ? backlinksCount('event', e.id) : 0;
+  const LN = pgLinks(e, {symLabels: extra.labels || [], sources: evSrc(e)});
   return pgPage('event', head, tiles, [
-    {id: 'ov', label: pgL('ov'), html: ov},
-    {id: 'ln', label: pgL('ln'), n: rel.length + ls.length + nb, html: ln}
+    {id: 'ov', label: pgL('ov'), html: ov + pgF(evPhaseSec(ph))},
+    {id: 'ln', label: pgL('ln'), n: LN.n, html: LN.html}
   ], {below: pgAlso(extra.others || [])});
 }
 // the battle's playback button in the page header: a play icon and the battle's days ("▶ 19–21 Ιουν 1913"), so it does
@@ -604,9 +663,7 @@ function pgBattle(e, P, extra = {}){
   const tiles = [
     {v: ab(T.strength) && ab(T.strength) + bal(T.strength), l: bcT('strength'), t: abT(T.strength), cls: 'wide'},
     {v: ab(T.losses), l: bcT('losses'), t: abT(T.losses), cls: 'wide'},
-    {v: esc(pgDaysTxt(T.days)), l: P2('Duration', 'Διάρκεια')},
-    {v: vbadge(e.verified), l: P2('Check', 'Έλεγχος'), t: e.verified ? VERD[e.verified] || e.verified : ''},
-    {v: T.conf ? `<span class="bc-conf ${esc(P.card.confidence)}">${esc(T.conf)}</span>` : '', l: bcT('conf')}
+    {v: esc(pgDaysTxt(T.days)), l: P2('Duration', 'Διάρκεια')}
   ];
   // Overview: the lead, the numbers, the two sides, how it ended and why it mattered
   let ov = pgSF(lead(tx(P.card, 'brief') || evText(e)), lead(evText(e))) + pgF(P.chart) + P.outcome + pgSF(P.whyShort, P.why) + pgF(P.sides);
@@ -617,20 +674,11 @@ function pgBattle(e, P, extra = {}){
   // How it unfolded: the setting, the card's day-by-day phases, the aftermath, the phase of the war, the numbers note
   const cr = pgSF(P.settingShort, P.setting) + pgSF(P.phasesShort, P.phases) + pgSF(P.aftermathShort, P.aftermath) + evPhaseSec(ph) + pgF(P.note);
   // Links
-  const sym = (extra.labels || []).length ? `<div class="chips">${extra.labels.map(chipL).join('')}</div>` : '';
-  let ln = P.routes + P.places;
-  if (!P.hasCommanders) ln += evCmdSec(e);
-  if (rel.length) ln += isec('Related events', `<div class="evl">${rel.map(evRow).join('')}</div>`);
-  if (ls.length) ln += isec('Labels', `<div class="chips">${ls.map(chipL).join('')}</div>`);
-  ln += evOnMap(e, w, sym);
-  if (typeof backlinks === 'function') ln += backlinks('event', e.id);
-  const src = [...new Set([...evSrc(e), ...(P.card.sources || [])].filter(Boolean))];
-  if (src.length) ln += srcSec(src);
-  const nb = typeof backlinksCount === 'function' ? backlinksCount('event', e.id) : 0;
+  const LN = pgLinks(e, {routeIds: P.card.route_ids || [], placeKeys: P.card.place_keys || [], symLabels: extra.labels || [], sources: [...evSrc(e), ...(P.card.sources || [])]});
   return pgPage('battle', head, tiles, [
     {id: 'ov', label: pgL('ov'), html: ov},
     {id: 'cr', label: pgL('cr'), n: (P.card.phases || []).length, html: cr},
-    {id: 'ln', label: pgL('ln'), n: rel.length + ls.length + P.nLinks + nb, html: ln}
+    {id: 'ln', label: pgL('ln'), n: LN.n, html: LN.html}
   ], {cls: `bc-w${P.war}`, below: pgAlso(extra.others || [])});
 }
 
@@ -659,7 +707,6 @@ function infoFeature(fb){
   let ov = '';
   if (own.length && evText(own[0])) ov += lead(evText(own[0]));
   if (p.note && !hasHist) ov += `<p class="ip small">${esc(p.note)}</p>`;
-  if (p.confidence != null && !hasHist) ov += `<div class="krow"><span>Tracing confidence</span><b>${Math.round(p.confidence * 100)}%</b></div>`;
   let ln = '';
   if (ls.length) ln += isec(hasHist ? 'On the map' : 'Labels', `<div class="chips">${ls.map(chipL).join('')}</div>`);
   if (evs.length) ln += isec(`Events (${evs.length})`, `<div class="evl">${evs.map(evRow).join('')}</div>`);
@@ -691,8 +738,7 @@ function pgRoute(fb){
     {v: p.commander ? lkx(p.commander) : '', l: P2('Commander', 'Διοικητής'), cls: 'txt' + (String(p.commander || '').length > 16 ? ' wide' : ''), t: p.commander},
     {v: form ? esc(pgClip(form, 48)) : '', l: P2('Formation', 'Σχηματισμός'), cls: 'txt' + (form.length > 16 ? ' wide' : ''), t: form},
     {v: via.length, l: P2('Stops', 'Σταθμοί'), tab: 'ov'},
-    {v: evs.length, l: P2('Events', 'Γεγονότα'), tab: 'bt'},
-    {v: p.confidence != null ? Math.round(p.confidence * 100) + '%' : '', l: P2('Confidence', 'Βεβαιότητα')}
+    {v: evs.length, l: P2('Events', 'Γεγονότα'), tab: 'bt'}
   ];
   const keyName = k => String(k).replace(/^river_/, 'river ').replace(/_/g, ' ').replace(/(^|\s)\w/g, c => c.toUpperCase());
   let ov = lead(tx(p, 'summary'));
@@ -744,8 +790,9 @@ function initPanel(){
     if (a.hasAttribute('data-pgfull')){ pgFullToggle(a); return; }
     if (d.pgtab){ pgSetTab(d.pgtab, a); return; }
     if (d.tabgo){ setTab(d.tabgo); return; }
-    if (d.tlday){ if (typeof playSetDate === 'function'){ pgWarTo(d.tlday); playSetDate(d.tlday); viewHomeIfClose(); if (isNarrow()) setSheet('peek'); } return; }
-    if (d.evday){ const ev = evById[d.evday]; if (ev && typeof playSetDate === 'function'){ pgWarTo(ev.date_os); playSetDate(ev.date_os); focusEvent(ev); if (isNarrow()) setSheet('peek'); } return; }
+    // 3.19: a day opened from a page keeps the view (the place or battle stays in sight); the dock offers "zoom out"
+    if (d.tlday){ if (typeof playSetDate === 'function'){ pgWarTo(d.tlday); playSetDate(d.tlday); zoomOutChip(viewIsClose()); if (isNarrow()) setSheet('peek'); } return; }
+    if (d.evday){ const ev = evById[d.evday]; if (ev && typeof playSetDate === 'function'){ pgWarTo(ev.date_os); playSetDate(ev.date_os); focusEvent(ev); zoomOutChip(viewIsClose()); if (isNarrow()) setSheet('peek'); } return; }
     if (d.label != null){ const o = byId[d.label]; if (o){ if (TAB === 'info' && (a.classList.contains('btn') || a.classList.contains('pg-where'))) flyTo(o.b); else selectLabel(o, true); } }
     else if (d.evmap){ focusEvent(evById[d.evmap]); if (isNarrow()) setSheet('peek'); }
     else if (d.ev){ openEvent(evById[d.ev]); }

@@ -227,3 +227,11 @@ body.tl-off .tl-show{display:inline-flex;position:absolute;z-index:var(--z-dock)
   #timeline #tlHide{grid-area:hide;width:28px}
   body.playing #timeline #tlHide{display:none}
 }
+/* 3.19: "zoom out" over the dock after a day opened from a place or battle page kept the close view (map.js zoomOutChip) */
+.tl-zo{position:absolute;left:50%;bottom:calc(100% + 10px);transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px 0 12px;
+  border:1px solid rgba(16,24,40,.1);border-radius:999px;background:var(--surface);box-shadow:var(--sh-2, 0 2px 8px rgba(16,24,40,.12));color:var(--text);
+  font:600 var(--fs-sm,13px)/1 var(--font);cursor:pointer;white-space:nowrap;transition:background-color .15s ease,transform .15s ease}
+.tl-zo[hidden]{display:none}
+.tl-zo:hover{background:var(--hover)}
+.tl-zo:active{transform:translateX(-50%) translateY(1px)}
+.tl-zo svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}

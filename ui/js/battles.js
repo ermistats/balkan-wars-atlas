@@ -222,7 +222,7 @@ function battleCardParts(eventId){
   const campName = camp => camp.map(s => esc(bcSideName(s.side))).join(' <i>&amp;</i> ');
   const campText = camp => camp.map(s => bcSideName(s.side)).join(' & ');
   const confT = c.confidence ? (bcT('confv') || {})[c.confidence] || c.confidence : '';
-  const conf = c.confidence ? `<span class="bc-conf ${esc(c.confidence)}" title="${esc(bcT('conf'))}">${esc(bcT('conf'))}: ${esc(confT)}</span>` : '';
+  const conf = '';     // 3.19: the confidence mark was a working note
   const setting = bcTx(c, 'setting'), out = bcTx(c, 'outcome'), why = bcTx(c, 'why'), aft = bcTx(c, 'aftermath'), nn = bcTx(c, 'numbers_note');
   const watch = bcCanPlay() && d0 ? `<button class="btn bc-watch" data-bcplay="${esc(d0)}" title="${esc(bcT('watchT'))}">${esc(bcT('watch'))}</button>` : '';
   const known = (camp, k) => camp.some(s => k === 'str' ? bcNum(s.strength) : bcLoss(s).tot);
@@ -286,5 +286,6 @@ function bcClick(ev){
   if (typeof playSetDate !== 'function') return;
   if (typeof pgWarTo === 'function') pgWarTo(b.dataset.bcplay);     // a 2nd-war day while the switch is on Α΄: switch first
   playSetDate(b.dataset.bcplay);
+  if (typeof zoomOutChip === 'function') zoomOutChip(viewIsClose());
   if (typeof isNarrow === 'function' && isNarrow() && typeof setSheet === 'function') setSheet('peek');
 }

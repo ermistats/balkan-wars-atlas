@@ -42,7 +42,8 @@ async function initPlay(){
   pbBar();
   bar.hidden = false;
   pbWire(bar);
-  const sh = $('#tlShow'); if (sh) sh.onclick = () => tlDock(true);
+  // 3.19: the Χρονολόγιο button opens the timeline as the other ways in do: the panel folds away, the Events list opens
+  const sh = $('#tlShow'); if (sh) sh.onclick = () => { tlDock(true); if (!isNarrow() && typeof setSide === 'function') setSide(false); if (typeof tlOpenList === 'function') tlOpenList(true); };
   // Esc closes the dock's own layers first (popover, war menu, drawer): window capture, registered before tours.js
   addEventListener('keydown', tlEscCapture, true);
   document.addEventListener('keydown', e => {
@@ -251,6 +252,7 @@ function playOpen(opts = {}){
   if (opts.play) playStart(); else pbPaint();
 }
 function playClose(){
+  if (typeof zoomOutChip === "function") zoomOutChip(false);
   if (!PLAYBACK.on) return;
   playPause();
   PLAYBACK.on = false;
@@ -486,7 +488,7 @@ function pbWire(bar){
     }
     const t = e.target.closest('button'); if (!t || !bar.contains(t) || t.closest('#warbar')) return;
     const d = t.dataset;
-    if (t.id === 'pbPlay'){ if (!PLAYBACK.playing && typeof viewHomeIfClose === 'function') viewHomeIfClose(); return PLAYBACK.on ? playToggle() : playOpen({play: true}); }
+    if (t.id === 'pbPlay'){ const keep = !$('#tlZoomOut').hidden; if (!PLAYBACK.playing && !keep && typeof viewHomeIfClose === 'function') viewHomeIfClose(); return PLAYBACK.on ? playToggle() : playOpen({play: true}); }
     if (t.id === 'pbClose') return playClose();
     if (t.id === 'pbSpeed'){ const i = PB_SPEEDS.indexOf(PLAYBACK.speed); PLAYBACK.speed = PB_SPEEDS[(i + 1) % PB_SPEEDS.length]; return pbPaint(); }
     if (t.id === 'tlListBtn') return tlOpenList();

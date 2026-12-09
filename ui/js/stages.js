@@ -457,8 +457,9 @@ function tlScrollTo(li){
   const p = $('#pane-events'); if (!p) return;
   const r = li.getBoundingClientRect(), pr = p.getBoundingClientRect(), dh = p.querySelector('.tlx-dh');
   const hd = li.closest('.tlx-ph')?.querySelector('.tlx-phh'), top = pr.top + (dh ? dh.offsetHeight : 0) + (hd ? hd.offsetHeight : 0) + 8;
-  if (r.top >= top && r.bottom <= pr.bottom - 8) return;
-  const d = r.top - top - Math.min(120, (pr.bottom - top) / 4);
+  // 3.19: the row goes to the top of the visible list (the day's first event first, its later rows below it)
+  const d = r.top - top;
+  if (Math.abs(d) < 4) return;
   p.scrollTo({top: p.scrollTop + d, behavior: Math.abs(d) < p.clientHeight * 1.5 ? 'smooth' : 'auto'});
 }
 
