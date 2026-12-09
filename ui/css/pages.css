@@ -166,7 +166,8 @@ button.pg-tile:focus-visible{outline:2px solid var(--focus-c);outline-offset:1px
    corner (the bar stays sticky, so the × stays at hand while the page scrolls) */
 @media all{
   .info-bar:has(#infoBack[hidden]){height:0;padding:0;border-bottom:0;background:none}
-  .info-bar:has(#infoBack[hidden]) #infoClose{position:absolute;top:12px;right:10px;background:var(--surface);border-radius:var(--r-pill)}
+  .info-bar:has(#infoBack[hidden]) #infoClose{position:absolute;top:14px;right:20px;   /* 10 px in from the card's corner (3.17) */
+    background:var(--surface);border-radius:var(--r-pill)}
   .info-bar:has(#infoBack[hidden]) #infoClose:hover{background:var(--hover)}
   #pane-info:has(#infoBack[hidden]) #infoBody > .pg:first-child > .pg-h{padding-right:52px}
   #pane-info:has(#infoBack[hidden]) #infoBody > .pg:first-child > .pg-tabs{top:0;padding-right:52px}
