@@ -2,7 +2,7 @@
 # Text files (JSON, GeoJSON, JS, CSS, HTML, SVG) go out gzip-compressed when the browser accepts it (3.17): the data
 # is ~13 MB as plain text and ~2–3 MB compressed, which is most of the load time over Wi-Fi. The compressed bytes are
 # kept in memory per file and rebuilt when the file changes; unchanged files still answer 304 to a revalidation.
-import http.server, functools, os, sys, gzip, email.utils, threading
+import http.server, functools, os, sys, gzip, email.utils, threading, json, time
 
 PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 8771
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -57,6 +57,20 @@ class H(http.server.SimpleHTTPRequestHandler):
             import io
             return io.BytesIO(data)
         return super().send_head()
+
+    # ?perf mode (ui/js/perfhud.js): each summary is appended as one line to perf_log.jsonl (not in git)
+    def do_POST(self):
+        if self.path.split('?')[0] != '/perf':
+            self.send_error(404); return
+        n = min(int(self.headers.get('Content-Length') or 0), 200_000)
+        body = self.rfile.read(n)
+        try:
+            line = json.dumps(dict(json.loads(body), ip=self.client_address[0], at=time.strftime('%H:%M:%S')), ensure_ascii=False)
+            with _lock, open(os.path.join(ROOT, 'perf_log.jsonl'), 'a', encoding='utf-8') as f:
+                f.write(line + chr(10))
+        except (ValueError, TypeError):
+            pass
+        self.send_response(204); self.end_headers()
 
     def log_message(self, *a): pass
 

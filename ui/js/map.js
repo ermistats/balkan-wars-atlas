@@ -322,19 +322,25 @@ function inView(b){
 }
 const tiles = new Map();
 let raf = 0, lastS = 0, lastTX = NaN, lastTY = NaN;
-// 3.17: the view is moving (pan, zoom, a flight): #world is promoted while it moves (perf.css #world.moving)
-let MOVING = false, MV_S0 = 0, mvT = 0;
+// 3.17: #world stays one promoted layer (perf.css). RS: the scale it was last rastered at. A pan never repaints; a zoom
+// is shown by scaling that raster, and the layer is rastered afresh at the new scale when the view rests (sharp again),
+// or at once when a zoom-out passes 0.7× of RS (a raster far above the view's scale costs too much memory).
+let MOVING = false, RS = 0, mvT = 0, rrT = 0;
+function reraster(){
+  RS = S; cancelAnimationFrame(rrT);
+  world.style.willChange = 'auto';
+  rrT = requestAnimationFrame(() => { rrT = requestAnimationFrame(() => { world.style.willChange = ''; }); });
+}
 function moveStart(){
-  if (!MOVING){ MOVING = true; MV_S0 = S; world.classList.add('moving'); }
-  else if (S < MV_S0 * .7){                  // zoomed out within one move: raster afresh at the smaller scale (memory)
-    MV_S0 = S; world.classList.remove('moving');
-    requestAnimationFrame(() => { if (MOVING) world.classList.add('moving'); });
-  }
+  MOVING = true;
+  if (!RS) RS = S;
+  else if (S < RS * .7) reraster();
   clearTimeout(mvT); mvT = setTimeout(moveEnd, 260);
 }
 function moveEnd(){
   if (FLYING || (typeof drag !== 'undefined' && drag && pts.size)){ clearTimeout(mvT); mvT = setTimeout(moveEnd, 200); return; }
-  MOVING = false; world.classList.remove('moving');
+  MOVING = false;
+  if (Math.abs(Math.log(S / RS)) > .03) reraster();
   if (K_ON && Math.abs(Math.log(K_ON * S)) > .05) setK(1 / S, true);
   // a pan brought names into view that were left out of the last layout (carto.js placeLabels): lay them out now
   if (typeof LAY_AT !== 'undefined' && LAY_AT && LAY_AT[4] === S && typeof layoutLettering === 'function'){
