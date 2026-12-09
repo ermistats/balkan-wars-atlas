@@ -185,3 +185,4 @@ button.pg-tile:focus-visible{outline:2px solid var(--focus-c);outline-offset:1px
 .ev-terms{margin:2px 0 4px;padding:0;list-style:none;display:grid;gap:8px}
 .ev-terms li{position:relative;padding-left:18px;font-size:14px;line-height:1.55;color:var(--text-2,inherit);text-wrap:pretty}
 .ev-terms li::before{content:"";position:absolute;left:3px;top:.62em;width:6px;height:6px;border-radius:1px;transform:rotate(45deg);background:var(--accent,#8a6a3a);opacity:.75}
+.ev-dnote{font-size:13px;color:var(--text-3,inherit);font-style:italic}
