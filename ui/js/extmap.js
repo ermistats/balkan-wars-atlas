@@ -29,7 +29,6 @@ async function initExt(){
   // the hole where the main map is
   svgEl('path', {d: R + HOLE, 'clip-rule': 'evenodd'}, svgEl('clipPath', {id: 'ext-hole'}, defs));
   // the sea: the rectangle less the land
-  svgEl('path', {d: R + j.land, 'clip-rule': 'evenodd'}, svgEl('clipPath', {id: 'ext-sea'}, defs));
   // the paper of the sheet, tiled from the same origin so it runs on without a seam
   const tile = parseFloat(getComputedStyle(world).getPropertyValue('--paper-size')) || 1024;
   if (typeof PAPER_URL !== 'undefined' && PAPER_URL){
@@ -39,7 +38,9 @@ async function initExt(){
   const top = svgEl('g', {'clip-path': 'url(#ext-hole)'}, svg);
   svgEl('path', {d: R, class: 'x-paper'}, top);
   svgEl('path', {d: R, class: 'x-sea'}, top);
-  const rip = svgEl('g', {class: 'x-rip', 'clip-path': 'url(#ext-sea)'}, top);
+  // the coastal ripples: drawn under the land, whose paper fill is opaque, so only their sea side shows (a clip to the sea
+  // did the same, but a clip of the whole coastline made every tile of the wider map slow to paint)
+  const rip = svgEl('g', {class: 'x-rip'}, top);
   [[90, .07], [54, .09], [26, .13], [9, .2]].forEach(([sw, o]) => svgEl('path', {d: j.land, 'stroke-width': sw, 'stroke-opacity': o}, rip));
   svgEl('path', {d: j.land, class: 'x-land'}, top);
   svgEl('path', {d: j.land, class: 'x-tint'}, top);

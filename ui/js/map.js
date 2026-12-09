@@ -326,7 +326,7 @@ let raf = 0, lastS = 0, lastTX = NaN, lastTY = NaN;
 let MOVING = false, MV_S0 = 0, mvT = 0;
 function moveStart(){
   if (!MOVING){ MOVING = true; MV_S0 = S; world.classList.add('moving'); }
-  else if (S < MV_S0 * .5){                  // zoomed well out within one move: raster afresh at the smaller scale
+  else if (S < MV_S0 * .7){                  // zoomed out within one move: raster afresh at the smaller scale (memory)
     MV_S0 = S; world.classList.remove('moving');
     requestAnimationFrame(() => { if (MOVING) world.classList.add('moving'); });
   }

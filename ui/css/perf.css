@@ -28,3 +28,6 @@
 #ov.dig .frame-halo.h11{stroke-opacity:.03;stroke-width:calc(var(--fw) + 11px * var(--k))}
 #ov.dig .frame-halo.h6{stroke-opacity:.06;stroke-width:calc(var(--fw) + 6px * var(--k))}
 #ov.dig .frame-halo.h3{stroke-opacity:.1;stroke-width:calc(var(--fw) + 3px * var(--k))}
+/* where a browser has not painted a piece of the map yet (or dropped it for memory), the view's own background shows:
+   in the Main map view that is the sea of the map around it rather than the dark backdrop */
+body[data-focus="main"] #view{background:#c4d6d7}
