@@ -242,3 +242,13 @@ a.xl:hover{background:color-mix(in srgb,currentColor 17%,transparent)}
 .tlx-btn[data-tlopen]{box-shadow:none;background:var(--ink);color:#fff}
 .tlx-btn[data-tlopen]:hover{background:var(--ink-hover)}
 .tlx-more p.tlx-why{border-radius:14px;background:var(--surface-2);box-shadow:none;border:0}
+
+/* ---------------- the war colours of the interface (tours.css had oxblood and slate from the atlas days) ----------------
+   blue for the First Balkan War, coral for the Second: the dock's phase lines and event bars, the eras, the war button.
+   The war button itself is a neutral pill with a dot of the war's colour, like the other dock buttons. */
+:root{--tw1:#3567ec; --tw2:#e8623a}
+body[data-war] #timeline #warbar .wb-cur,body:is([data-war="1"],[data-war="2"]) #timeline #warbar .wb-cur{
+  border:0;background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line-2);color:var(--text);filter:none}
+body:is([data-war="1"],[data-war="2"]) #timeline #warbar .wb-cur:hover{background:var(--surface-3);filter:none}
+body:is([data-war="1"],[data-war="2"]) #timeline #warbar .wb-cur::before{content:'';flex:none;width:8px;height:8px;border-radius:50%;background:var(--tw1)}
+body[data-war="2"] #timeline #warbar .wb-cur::before{background:var(--tw2)}
