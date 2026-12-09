@@ -8,15 +8,20 @@
 const KB = {people: {}, idx: null, first: new Map(), stem: new Map(), back: null, self: null, ready: false, noStem: false};
 
 // accent-, case- and final-sigma-insensitive, one char in → one char out (so positions map back to the original)
+const KB_NC = new Map();                    // per-character cache: normalize() per char was most of the scan's time
 function kbNormChar(c){
+  let r = KB_NC.get(c); if (r !== undefined) return r;
   const n = c.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-  return (n.length === 1 ? n : c.toLowerCase()).replace('ς', 'σ');
+  r = (n.length === 1 ? n : c.toLowerCase()).replace('ς', 'σ');
+  KB_NC.set(c, r); return r;
 }
 const kbNorm = s => Array.from(String(s || '')).map(kbNormChar).join('');
 // the same but keeping the accents (Σέρβια the town ≠ Σερβία the country)
-const kbAccChar = c => { const l = c.toLowerCase(); return (l.length === 1 ? l : c).replace('ς', 'σ'); };
+const KB_AC = new Map();
+const kbAccChar = c => { let r = KB_AC.get(c); if (r === undefined){ const l = c.toLowerCase(); r = (l.length === 1 ? l : c).replace('ς', 'σ'); KB_AC.set(c, r); } return r; };
+const KB_WC = new Map();
 const kbAcc = s => Array.from(String(s || '')).map(kbAccChar).join('');
-const isWordCh = c => !!c && /[\p{L}\p{N}]/u.test(c);
+const isWordCh = c => { if (!c) return false; let r = KB_WC.get(c); if (r === undefined){ r = /[\p{L}\p{N}]/u.test(c); KB_WC.set(c, r); } return r; };
 
 async function initLinks(){
   const [people, aliases] = await Promise.all([getJ('history/people.json', {}), getJ('history/aliases.json', [])]);
@@ -54,7 +59,7 @@ async function initLinks(){
     KB.stem.get(k).push({...e, W, WA, P, amb: amb.has(e.na)});
   });
   KB.stem.forEach(a => a.sort((x, y) => y.W.length - x.W.length));
-  KB.ready = true; KB.back = null;
+  KB.ready = true; KB.back = null; KB.building = null;
   document.addEventListener('click', kbClick, true);
 }
 
@@ -196,24 +201,44 @@ function kbDocs(){
   PHASES.forEach(ph => put('phase', ph.id, tx(ph, 'title'), [ph.summary_en]));
   return docs;
 }
+// built in idle time after the boot (kbBuildBackIdle), in slices; a page that needs it sooner finishes it at once
 function kbBuildBack(){
-  KB.back = new Map();
-  for (const d of kbDocs()){
-    const seen = new Set();
+  if (!KB.building) KB.building = {docs: kbDocs(), i: 0, map: new Map()};
+  const B = KB.building;
+  while (B.i < B.docs.length) kbScanDoc(B.map, B.docs[B.i++]);
+  kbFinishBack(B.map);
+}
+function kbBuildBackIdle(){
+  if (KB.back || KB.building) return;
+  KB.building = {docs: kbDocs(), i: 0, map: new Map()};
+  const ric = window.requestIdleCallback || (f => setTimeout(() => f({timeRemaining: () => 8}), 30));
+  const step = dl => {
+    const B = KB.building; if (!B || KB.back) return;
+    while (B.i < B.docs.length && dl.timeRemaining() > 2) kbScanDoc(B.map, B.docs[B.i++]);
+    if (B.i < B.docs.length) ric(step); else kbFinishBack(B.map);
+  };
+  ric(step);
+}
+function kbScanDoc(map, d){
+  {
+    const seen = new Set(); let chars = null;
     for (const m of kbFind(d.text)){
       const k = m.kind + ':' + m.target;
       if (seen.has(k) || (m.kind === d.kind && m.target === d.key)) continue;
       seen.add(k);
       // the sentence around the mention, as a snippet
-      const chars = Array.from(d.text);
+      if (!chars) chars = Array.from(d.text);
       let a = m.i, b = m.j;
       while (a > 0 && !/[.\n]/.test(chars[a - 1]) && m.i - a < 160) a--;
       while (b < chars.length && !/[.\n]/.test(chars[b]) && b - m.j < 160) b++;
       const snip = chars.slice(a, Math.min(chars.length, b + 1)).join('').trim();
-      if (!KB.back.has(k)) KB.back.set(k, []);
-      KB.back.get(k).push({kind: d.kind, key: d.key, title: d.title, snip});
+      if (!map.has(k)) map.set(k, []);
+      map.get(k).push({kind: d.kind, key: d.key, title: d.title, snip});
     }
   }
+}
+function kbFinishBack(map){
+  KB.back = map; KB.building = null;
   // explicit links in the data count too (event place_key, people's event_ids / place_keys / route_ids, route via / event_ids)
   const link = (kind, key, title, tk, tt) => { const k = tk + ':' + tt; if (!KB.back.has(k)) KB.back.set(k, []); const a = KB.back.get(k); if (!a.some(x => x.kind === kind && x.key === key)) a.push({kind, key, title, snip: ''}); };
   EVENTS.forEach(e => [...new Set([e.place_key, ...(e.place_keys || [])])].forEach(k => { if (k && DOSS[k]) link('event', e.id, evTitle(e), 'place', k); }));

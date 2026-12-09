@@ -58,7 +58,7 @@ function initWar(){
       `<button data-war="1" title="Οκτώβριος 1912 – Μάιος 1913: η Βαλκανική Συμμαχία κατά της Οθωμανικής Αυτοκρατορίας"><b>Α΄</b> Βαλκανικός Πόλεμος <span>1912–13</span></button>` +
       `<button data-war="2" title="Ιούνιος – Ιούλιος 1913: η Βουλγαρία κατά Σερβίας, Ελλάδας, Ρουμανίας και Οθωμανών"><b>Β΄</b> Βαλκανικός Πόλεμος <span>1913</span></button></div>`;
     bar.querySelector('.wb-cur').onclick = e => { e.stopPropagation(); if (typeof tlPopClose === 'function') tlPopClose(); bar.classList.toggle('open'); };
-    bar.querySelectorAll('[data-war]').forEach(b => b.onclick = e => { e.stopPropagation(); setWar(b.dataset.war); bar.classList.remove('open'); });
+    bar.querySelectorAll('[data-war]').forEach(b => b.onclick = e => { e.stopPropagation(); setWar(b.dataset.war); if (typeof viewHomeIfClose === 'function') viewHomeIfClose(); bar.classList.remove('open'); });
     document.addEventListener('pointerdown', e => { if (!bar.contains(e.target)) bar.classList.remove('open'); });
   }
   setWar(WAR, true);

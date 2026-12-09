@@ -292,8 +292,8 @@ function renderTimeline(){
     <div class="tlx-list" id="tlList"></div>`;
   el.querySelector('[data-tlclose]').onclick = () => tlOpenList(false);
   el.querySelector('.tlx-about').ontoggle = e => { TL.about = e.target.open; };
-  el.querySelector('[data-tlplay]').onclick = () => { if (typeof playSetDate === 'function'){ if (typeof setWar === 'function') setWar(TL.war ? String(TL.war) : 'all'); playSetDate(W ? W.play : PB_START); playStart(); renderTimeline(); } };
-  const sw = el.querySelector('[data-tlmap]'); if (sw) sw.onclick = () => { if (typeof setWar === 'function') setWar(String(TL.war)); };
+  el.querySelector('[data-tlplay]').onclick = () => { if (typeof playSetDate === 'function'){ if (typeof setWar === 'function') setWar(TL.war ? String(TL.war) : 'all'); playSetDate(W ? W.play : PB_START); playStart(); renderTimeline(); if (typeof viewHomeIfClose === 'function') viewHomeIfClose(); } };
+  const sw = el.querySelector('[data-tlmap]'); if (sw) sw.onclick = () => { if (typeof setWar === 'function') setWar(String(TL.war)); if (typeof viewHomeIfClose === 'function') viewHomeIfClose(); };
   // the search hides behind its button until wanted
   const q = $('#evSearch'), row = $('#tlSearchRow'), sb = $('#tlSearchBtn');
   sb.onclick = () => {

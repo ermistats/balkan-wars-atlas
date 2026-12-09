@@ -9,6 +9,7 @@
     getJ('insets/events.json', []), getJ('insets/places.json', []),
     getJ('history/dossiers.json', {}), getJ('insets/dossiers.json', {}), getJ('history/phases.json', []),
     getJ('vectors/label_layout.json', {}), getJ('vectors/georef.json', null), getJ('vectors/extra_labels.json', [])]);
+  performance.mark('bw:data');                                   // boot timings (performance.getEntriesByType('mark'))
   if (!m || !l){ setHud('Could not load tiles/meta.json or labels.json. Reload the page.'); return; }
   META = m; LABELS = l; GEOREF = georef; LAYOUT = layout && typeof layout === 'object' ? layout : {};
   // lettering added for the parts drawn beyond the printed frame (not on the print)
@@ -50,7 +51,7 @@
   Object.keys(CATS).forEach(k => onCat[k] = !['G', 'Y', 'H'].includes(k));
   Object.keys(AREAS).forEach(k => onArea[k] = true);
 
-  initOverlay(); initSheets(); buildBoxes();
+  performance.mark('bw:index'); initOverlay(); initSheets(); buildBoxes();
   initShell(); initPanel(); initMapPane(); initPlaces(); initEvents(); setLang(LANG);
   initTools();
   // the panel opens on a list: Places on phones (peek), the last list on desktop (Events live in the dock now; History is empty at boot)
@@ -64,19 +65,22 @@
   $$('#tabs [data-tab]').forEach(b => b.addEventListener('click', () => localStorage.setItem('bw.tab', b.dataset.tab)));
   paintInfo();
 
-  await initPaper();
-  await loadVectors(); clipSheets();
+  performance.mark('bw:ui'); await initPaper();
+  await loadVectors(); clipSheets(); performance.mark('bw:vectors');
   if (typeof initExt === 'function') await initExt();         // extmap.js: the map beyond the sheet (3.17)
-  buildLettering(); buildLayerUI(); applyModeLayers(); initWar(); settle();
-  await initLinks();
-  await loadStages();
+  buildLettering(); buildLayerUI(); applyModeLayers(); initWar(); settle(); performance.mark('bw:lettering');
+  await initLinks(); performance.mark('bw:links');
+  await loadStages(); performance.mark('bw:stages');
   if (typeof initPlay === 'function') await initPlay();          // play.js: day-by-day war playback
   shellInsets({rebase: true});                                   // the timeline dock exists now: frame the map above it
   if (!location.hash){ fit(); render(); settleSoon(); }
+  performance.mark('bw:play');
   if (typeof initBattleCards === 'function') await initBattleCards();   // battles.js: rich battle cards
+  performance.mark('bw:cards');
   if (typeof initTours === 'function') await initTours();        // tours.js: guided story tours
   renderDataStatus();
-  route(location.hash);
+  route(location.hash); performance.mark('bw:ready');
+  if (typeof kbBuildBackIdle === 'function') kbBuildBackIdle();    // links.js: "linked mentions", in idle time
   addEventListener('hashchange', () => route(location.hash));
 })();
 

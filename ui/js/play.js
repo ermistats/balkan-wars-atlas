@@ -486,7 +486,7 @@ function pbWire(bar){
     }
     const t = e.target.closest('button'); if (!t || !bar.contains(t) || t.closest('#warbar')) return;
     const d = t.dataset;
-    if (t.id === 'pbPlay') return PLAYBACK.on ? playToggle() : playOpen({play: true});
+    if (t.id === 'pbPlay'){ if (!PLAYBACK.playing && typeof viewHomeIfClose === 'function') viewHomeIfClose(); return PLAYBACK.on ? playToggle() : playOpen({play: true}); }
     if (t.id === 'pbClose') return playClose();
     if (t.id === 'pbSpeed'){ const i = PB_SPEEDS.indexOf(PLAYBACK.speed); PLAYBACK.speed = PB_SPEEDS[(i + 1) % PB_SPEEDS.length]; return pbPaint(); }
     if (t.id === 'tlListBtn') return tlOpenList();

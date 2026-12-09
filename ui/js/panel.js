@@ -20,10 +20,14 @@ const evFront = e => e.front || (e.region ? e.region.replace(/\s*\(.*\)/, '') : 
 const FRONT_NAMES = {macedonia: 'Macedonia', thrace: 'Thrace', epirus: 'Epirus', albania: 'Albania', aegean: 'Aegean', kosovo_sanjak: 'Kosovo & Sanjak', dobruja: 'Dobruja', bulgaria: 'Bulgaria'};
 const frontName = f => FRONT_NAMES[f] || f;
 const evDate = e => e.date_greg || gregOf(e.date_os) || '';
+// 3.17: a day within the wars, in any date of the panel, opens the timeline on that day ([data-tlday], panel click)
+const tlDayOk = os => /^\d{4}-\d{2}-\d{2}/.test(os || '') && typeof PB_START !== 'undefined' && os.slice(0, 10) >= PB_START && os.slice(0, 10) <= PB_END;
+const tlDayAttr = os => tlDayOk(os) ? ` data-tlday="${esc(os.slice(0, 10))}" title="${P2('See this day on the timeline', 'Δες αυτή τη μέρα στο χρονολόγιο')}"` : '';
+const tlDay = (os, html, cls = '') => tlDayOk(os) ? `<button type="button" class="tl-day ${cls}"${tlDayAttr(os)}>${html}</button>` : html;
 function evRow(e){
   const [y, m, d] = String(e.date_os || '').split('-');
   return `<div class="evr${SELE === e ? ' sel' : ''}" data-ev="${esc(e.id)}" title="${esc(dateRange(e.date_greg || gregOf(e.date_os), e.date_greg_end))} (modern calendar)">
-    <div class="evr-d"><b>${d ? +d : ''}</b><span>${m ? MON_EN[+m - 1] : ''} ${y ? y.slice(2) === '12' || y.slice(2) === '13' ? "'" + y.slice(2) : y : ''}</span></div>
+    <div class="evr-d${tlDayOk(e.date_os) ? ' tl-day' : ''}"${tlDayAttr(e.date_os)}><b>${d ? +d : ''}</b><span>${m ? MON_EN[+m - 1] : ''} ${y ? y.slice(2) === '12' || y.slice(2) === '13' ? "'" + y.slice(2) : y : ''}</span></div>
     <div class="evr-m"><div class="evr-t">${esc(evTitle(e))}</div><div class="evr-s">${armyBars(e.armies)}<span>${esc(evPlaceText(e))}</span>${vbadge(e.verified)}</div></div></div>`;
 }
 
@@ -86,7 +90,7 @@ function focusEvent(e, opts = {}){
     fresh();
     const d = DOSS[pks[0]], p = ll2px(d.lon, d.lat), b = [p[0] - 30, p[1] - 30, p[0] + 30, p[1] + 30];
     setHighlight(b, evTitle(e), sub, {point: true}); if (fly) flyTo(b);
-  } else clearSelection();      // nowhere on this map: no highlight at all rather than the last one
+  } else { clearSelection(); if (fly) viewHomeIfClose(); }     // nowhere on this map: no highlight at all rather than the last one
   // the army routes of this event
   const ids = new Set([...(e.label_ids || []), e.date_label_id].filter(x => x != null));
   const armies = (e.armies || []).map(a => a === 'ottoman' ? 'turkish' : a);
@@ -126,7 +130,7 @@ function showInfo(fn, {key} = {}){
   $('#pane-info').scrollTop = 0;
 }
 function paintInfo(){
-  let h;
+  let h; if (typeof offbClear === 'function') offbClear();
   try { h = INFO.cur ? INFO.cur.fn() : ''; } catch (err){ console.error(err); h = `<p class="hint pad">Could not show this item (${esc(err.message)}).</p>`; }
   $('#infoBody').innerHTML = h || `<div class="empty"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.5"/><path d="M10 9v5M10 6.2v.1"/></svg>
     <p>Click anything on the map, a place, a label, an army line, a stage area, or pick an item in the lists. Its story appears here.</p>
@@ -173,6 +177,72 @@ const chipL = o => `<button class="chip" data-label="${o.id}" title="${esc(AREA_
 const chipF = fb => `<button class="chip" data-feat="${fb.id}"><i style="background:${fb.l.color}"></i><span>${esc(featTitle(fb).slice(0, 40))}</span></button>`;
 const chipE = e => `<button class="chip" data-ev="${esc(e.id)}" title="${esc(evTitle(e))}"><i style="background:${(e.armies || []).length ? armyCol(e.armies[0]) : 'var(--text-4)'}"></i><span>${esc(evTitle(e).slice(0, 40))}</span>${e.date_os ? `<em>${esc(pgRange(e.date_os))}</em>` : ''}</button>`;
 function placeTitle(d){ const n = d.names || {}; return n.map_el || n.modern_local || n.modern_en || '?'; }
+/* 3.17: battles the printed map has no symbol for. A place page linked to one, or close to its spot, names it in a row
+   under the header, and the map shows a battle mark there while the page is open (an off-map battle's own page too).
+   The mark goes away with the page (paintInfo clears it). */
+const OFFB_RE = /\b(battle|siege|naval|fighting|assault|clashes|landing|surrender|attacks?)\b/i;
+const OFFB_NOT = /declares war|armistice|resumes|opens the second|naval demonstration/i;
+const OFFB_NEAR = 220, OFFB_SAME = 70;          // canvas px (~8.8 px a km on the main map): "near" ≈ 25 km
+let OFFB_DRAWN = null;
+function offbDrawn(){
+  if (OFFB_DRAWN) return OFFB_DRAWN;
+  const ids = new Set(), pts = [];
+  FEATS.forEach(fb => { if (/^(battles|naval_battles|landings)$/.test(fb.l.type)){ (fb.f.properties.event_ids || []).forEach(i => ids.add(i)); if (fb.f.geometry && fb.f.geometry.type === 'Point') pts.push(fb.f.geometry.coordinates); } });
+  return OFFB_DRAWN = {ids, pts};
+}
+const isBattleEv = e => !!e && !OFFB_NOT.test(e.title_en || '') && !!((typeof BCARD_BY !== 'undefined' && BCARD_BY[e.id]) || OFFB_RE.test(e.title_en || ''));
+// a battle's own spot: its xy, its printed label, its coordinates, else a town/island it is tied to (never a region)
+function offbPoint(e){
+  const mid = o => [(o.b[0] + o.b[2]) / 2, (o.b[1] + o.b[3]) / 2];
+  if (Array.isArray(e.xy) && e.xy.length === 2) return e.xy;
+  const o = eventLabel(e); if (o && o.a === 'main') return mid(o);
+  if (e.lat != null && GEOREF) return ll2px(+e.lon, +e.lat);
+  const d = e.place_key && DOSS[e.place_key];
+  if (d && /^(city|island|cape|mountain|river|lake)$/.test(d.type || '')) return placePoint(e.place_key);
+  return null;
+}
+function placePoint(key){
+  const d = DOSS[key]; if (!d) return null;
+  const o = primaryLabel(d); if (o && o.a === 'main') return [(o.b[0] + o.b[2]) / 2, (o.b[1] + o.b[3]) / 2];
+  return d.lat != null && GEOREF ? ll2px(+d.lon, +d.lat) : null;
+}
+function offMapBattle(e){
+  if (!isBattleEv(e)) return null;
+  const D = offbDrawn(); if (D.ids.has(e.id)) return null;
+  const p = offbPoint(e); if (!p || !onSheet(p)) return null;
+  if (D.pts.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < OFFB_SAME)) return null;   // a printed symbol already there
+  return p;
+}
+function offMapBattles(key){
+  const d = DOSS[key]; if (!d || d.type === 'country' || d.type === 'region' || d.type === 'sea' || CTRL[key]) return [];
+  const P = placePoint(key), linked = new Set(placeEvents(key).map(e => e.id)), out = [];
+  for (const e of EVENTS){
+    const p = offMapBattle(e); if (!p) continue;
+    const dist = P ? Math.hypot(P[0] - p[0], P[1] - p[1]) : Infinity;
+    const tied = e.place_key === key || (e.place_keys || []).includes(key);
+    if (tied || dist < OFFB_NEAR || (linked.has(e.id) && dist < OFFB_NEAR * 4)) out.push({e, p, here: e.place_key === key || dist < OFFB_SAME, near: dist < OFFB_NEAR});
+  }
+  return out.sort((a, b) => b.here - a.here || b.near - a.near || evDate(a.e).localeCompare(evDate(b.e))).slice(0, 4);
+}
+function offbClear(){ if (G.offb) G.offb.textContent = ''; }
+function offbShow(list){
+  if (!G.offb){ G.offb = svgEl('g', {id: 'g-offb'}, G.ovt || ov); }   // above the lettering and the highlight box
+  offbClear();
+  const done = [];
+  list.forEach(({e, p}) => {
+    if (done.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < 12)) return; done.push(p);
+    const g = svgEl('g', {class: 'sym s-battle offb-sym'}, G.offb);
+    g.style.setProperty('--x', p[0] + 'px'); g.style.setProperty('--y', p[1] + 'px');
+    svgEl('use', {href: '#sym-battle'}, g);
+    const t = svgEl('title', null, g); t.textContent = evTitle(e) + ' · ' + P2('not drawn on the printed map', 'δεν σημειώνεται στον έντυπο χάρτη');
+    g.addEventListener('click', ev => { ev.stopPropagation(); if (!moved) openEvent(e); });
+  });
+}
+function offbRow(list){
+  if (!list.length) return '';
+  const ico = `<svg class="offb-i" viewBox="-14 -14 28 28" aria-hidden="true"><use href="#sym-battle"/></svg>`;
+  return `<div class="offb">${list.map(({e, here, near}) => `<div class="offb-r">${ico}<span class="offb-t"><em>${here ? P2('Fought here', 'Εδώ έγινε') : near ? P2('Fought nearby', 'Κοντά εδώ έγινε') : P2('Related battle', 'Σχετική μάχη')}</em> <button type="button" class="offb-ev" data-ev="${esc(e.id)}">${esc(evTitle(e))}</button>${e.date_os ? ` · ${tlDay(e.date_os, esc(pgRange(e.date_os, e.date_os_end)))}` : ''}</span></div>`).join('')}<p class="offb-n">${P2('The printed map has no symbol for it; the mark on the map shows where.', 'Ο έντυπος χάρτης δεν τη σημειώνει· το σύμβολο στον χάρτη δείχνει πού.')}</p></div>`;
+}
 function placeEvents(key, o){
   const d = DOSS[key] || {}, set = new Set();
   EVENTS.forEach(e => { if (e.place_key === key || (e.place_keys || []).includes(key)) set.add(e); });
@@ -208,7 +278,7 @@ function pgRange(a, b){
 function pgDate(os, osEnd, greg, gregEnd){
   if (!os && !greg) return '';
   const g0 = greg || gregOf(os), g1 = gregEnd || (osEnd ? gregOf(osEnd) : '');
-  return `<span class="pg-date">${os ? `<span class="pg-os">${esc(pgRange(os, osEnd))} ${pgOS()}</span>` : ''}${g0 ? `<span class="pg-greg" title="${P2('Modern calendar', 'Σημερινό ημερολόγιο')}">${esc(pgRange(g0, g1))} ${pgNS()}</span>` : ''}</span>`;
+  return `<span class="pg-date">${os ? tlDay(os, `<span class="pg-os">${esc(pgRange(os, osEnd))} ${pgOS()}</span>`) : ''}${g0 ? `<span class="pg-greg" title="${P2('Modern calendar', 'Σημερινό ημερολόγιο')}">${esc(pgRange(g0, g1))} ${pgNS()}</span>` : ''}</span>`;
 }
 const pgDays = (a, b) => pgFull(a) ? (pgFull(b) ? Math.round((Date.parse(b) - Date.parse(a)) / 864e5) + 1 : 1) : 0;
 const pgDaysTxt = n => n > 0 ? (n === 1 ? P2('1 day', '1 ημέρα') : `${n} ${P2('days', 'ημέρες')}`) : '';
@@ -370,7 +440,7 @@ function infoPlace(key, o, opts = {}){
     return w === 1 ? 'war1' : w === 2 ? 'war2' : os && os >= '1913-06-01' ? 'after_1913' : 'before_1912'; };
   const byEra = {}; tl.forEach(t => (byEra[tlEra(t)] = byEra[tlEra(t)] || []).push(t));
   const eraShort = k => byEra[k] ? `<div class="era-evs">${byEra[k].map(t => { const e = t.event_id && evById[t.event_id];
-      return `<div class="era-ev${e ? ' link' : ''}"${e ? ` data-ev="${esc(e.id)}"` : ''}><span class="era-d">${esc(fmtD(t.date_os))}</span><span class="era-t">${lkx(pgTlShort(t, e))}</span></div>`; }).join('')}</div>`
+      return `<div class="era-ev${e ? ' link' : ''}"${e ? ` data-ev="${esc(e.id)}"` : ''}><span class="era-d">${tlDay(t.date_os, esc(fmtD(t.date_os)))}</span><span class="era-t">${lkx(pgTlShort(t, e))}</span></div>`; }).join('')}</div>`
     : tx(d, k) ? `<p>${lkx(brief(d, k, eraB[k]))}</p>` : '';
   const eraK = ERAS.filter(([k]) => byEra[k] || tx(d, k));
   if (eraK.length) ov += isec('Through the wars', `<ol class="eras">${eraK.map(([k, t]) => {
@@ -382,7 +452,7 @@ function infoPlace(key, o, opts = {}){
   // 3.17: every row in both versions; a long row reads in a line or two in the short one (pgTlShort)
   if (tl.length) tlh += isec('Timeline', `<ol class="vtl">${tl.map(t => {
     const e = t.event_id && evById[t.event_id], full = pgTlText(t, e), sh = pgTlShort(t, e);
-    return `<li${e ? ` data-ev="${esc(e.id)}" class="link"` : ''}><span class="vtl-d">${esc(fmtD(t.date_os))}${(g => g && g !== fmtD(t.date_os) ? `<i>${esc(g)}</i>` : '')(fmtD(t.date_greg || gregOf(t.date_os)))}</span><span class="vtl-t">${sh === full ? lkx(full) : `<span class="pg-s">${lkx(sh)}</span><span class="pg-f">${lkx(full)}</span>`}${e ? ' ' + vbadge(e.verified) : ''}</span></li>`; }).join('')}</ol>`);
+    return `<li${e ? ` data-ev="${esc(e.id)}" class="link"` : ''}><span class="vtl-d">${tlDay(t.date_os, esc(fmtD(t.date_os)))}${(g => g && g !== fmtD(t.date_os) ? `<i>${esc(g)}</i>` : '')(fmtD(t.date_greg || gregOf(t.date_os)))}</span><span class="vtl-t">${sh === full ? lkx(full) : `<span class="pg-s">${lkx(sh)}</span><span class="pg-f">${lkx(full)}</span>`}${e ? ' ' + vbadge(e.verified) : ''}</span></li>`; }).join('')}</ol>`);
   if (rest.length) tlh += isec(`Events (${rest.length})`, `<div class="evl">${rest.map(evRow).join('')}</div>`);
   // Links
   const ls = (d.label_ids || []).map(i => byId[i]).filter(x => x && x !== o), nb = typeof backlinksCount === 'function' ? backlinksCount('place', key) : 0;
@@ -390,11 +460,12 @@ function infoPlace(key, o, opts = {}){
   if (ls.length) ln += isec('On the sheet', `<div class="chips">${ls.slice(0, 30).map(chipL).join('')}</div>`);
   if (typeof backlinks === 'function') ln += backlinks('place', key);
   if ((d.sources || []).length) ln += srcSec(d.sources);
+  const offb = offMapBattles(key); if (offb.length) offbShow(offb);
   return pgPage(isCountry ? 'country' : 'place', head, tiles, [
     {id: 'ov', label: pgL('ov'), html: ov},
     {id: 'tl', label: pgL('tl'), n: tl.length + rest.length, html: tlh},
     {id: 'ln', label: pgL('ln'), n: ls.length + (o ? 1 : 0) + nb, html: ln}
-  ]);
+  ], {below: offbRow(offb)});
 }
 // details that belong to the printed label itself
 function labelBits(o){
@@ -464,6 +535,7 @@ const pgAlso = evs => evs.length ? `<div class="pg-also"><div class="pg-also-h">
 function infoEvent(e, extra = {}){
   if (typeof KB !== 'undefined') KB.self = {kind: 'event', target: e.id};
   const P = typeof battleCardParts === 'function' ? battleCardParts(e.id) : null;
+  const ob = offMapBattle(e); if (ob) offbShow([{e, p: ob}]);
   return P ? pgBattle(e, P, extra) : pgEvent(e, extra);
 }
 function pgEvent(e, extra = {}){
@@ -666,12 +738,13 @@ function initPanel(){
   $('#infoBack').onclick = infoBack;
   if ($('#infoClose')) $('#infoClose').onclick = () => { closeSelection(); setTab(PREV_TAB); };
   $('#side').addEventListener('click', e => {
-    const a = e.target.closest('[data-pgfull],[data-pgtab],[data-tabgo],[data-evday],[data-label],[data-ev],[data-place],[data-feat],[data-stage],[data-evmap],[data-phase]');
+    const a = e.target.closest('[data-tlday],[data-pgfull],[data-pgtab],[data-tabgo],[data-evday],[data-label],[data-ev],[data-place],[data-feat],[data-stage],[data-evmap],[data-phase]');
     if (!a) return;
     const d = a.dataset;
     if (a.hasAttribute('data-pgfull')){ pgFullToggle(a); return; }
     if (d.pgtab){ pgSetTab(d.pgtab, a); return; }
     if (d.tabgo){ setTab(d.tabgo); return; }
+    if (d.tlday){ if (typeof playSetDate === 'function'){ pgWarTo(d.tlday); playSetDate(d.tlday); viewHomeIfClose(); if (isNarrow()) setSheet('peek'); } return; }
     if (d.evday){ const ev = evById[d.evday]; if (ev && typeof playSetDate === 'function'){ pgWarTo(ev.date_os); playSetDate(ev.date_os); focusEvent(ev); if (isNarrow()) setSheet('peek'); } return; }
     if (d.label != null){ const o = byId[d.label]; if (o){ if (TAB === 'info' && (a.classList.contains('btn') || a.classList.contains('pg-where'))) flyTo(o.b); else selectLabel(o, true); } }
     else if (d.evmap){ focusEvent(evById[d.evmap]); if (isNarrow()) setSheet('peek'); }
@@ -680,6 +753,7 @@ function initPanel(){
     else if (d.feat != null){ const fb = FEATS[+d.feat]; if (fb){ if (!fb.l.on){ setLayer(fb.l, true); vshow(); syncLayerUI(); } flyTo(fb.b); openFeature(fb); } }
     else if (d.stage){ const s = STG.byId[d.stage]; if (s) showStage(s.area, STG.list[s.area].indexOf(s)); }
     else if (d.phase){
+      viewHomeIfClose();
       if (typeof tlFocusPhase === 'function') tlFocusPhase(d.phase);
       else {                                                       // until the timeline dock provides tlFocusPhase
         const ph = phById[d.phase]; if (ph && typeof TL !== 'undefined'){ TL.war = +ph.war === 2 ? 2 : 1; TL.front = 'all'; }

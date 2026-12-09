@@ -725,3 +725,6 @@ body:not([data-focus="main"]) #ext{display:none}
 #ext .x-n.kM{fill:#7a4c26;font-style:italic}
 /* the main map alone: the sheet's vignette would darken its edges against the wider map */
 body[data-focus="main"] main.dig #world{background-image:var(--paper-img,none);background-size:var(--paper-size,1024px) var(--paper-size,1024px)}
+/* 3.17: the temporary mark of an off-map battle (panel.js offbShow) */
+#g-offb .offb-sym{pointer-events:auto;animation:offbIn .35s ease-out both;filter:drop-shadow(0 0 calc(5px * var(--k)) rgba(163,36,27,.55))}
+@keyframes offbIn{from{opacity:0}to{opacity:1}}

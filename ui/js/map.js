@@ -481,6 +481,13 @@ function zoomCenter(f){
   zoomSmooth(x + w / 2, y + h / 2, f);
 }
 // the whole map again (the map chosen in Map tools), framed in the free area
+// 3.17: a choice that concerns the whole map (a war, a phase, the timeline or the playback, a day, an event with no
+// spot on this map) takes a close view back to the whole map; a view already near the whole map stays as it is
+function viewHomeIfClose(){
+  if (typeof META === 'undefined' || !META || (typeof TOUR !== 'undefined' && TOUR.on)) return;
+  const s = S, x = TX, y = TY; fit(); const fs = S; S = s; TX = x; TY = y;
+  if (S > fs * 1.25) zoomHome();
+}
 function zoomHome(){ if (typeof focusMap === 'function') focusMap(typeof FOCUS !== 'undefined' ? FOCUS : 'all', true); else { fit(); render(); settleSoon(); } }
 function toggleFullscreen(){
   const d = document;
