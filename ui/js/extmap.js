@@ -23,6 +23,7 @@ async function initExt(){
   const svg = EXT.svg = svgEl('svg', {id: 'ext', width: w, height: h, viewBox: `${x0} ${y0} ${w} ${h}`, 'aria-hidden': 'true'});
   svg.style.left = x0 + 'px'; svg.style.top = y0 + 'px';
   world.appendChild(svg);
+  if (typeof WIN !== 'undefined' && WIN) winApply();          // 3.20: drawn only within the window (map.js)
   const defs = svgEl('defs', null, svg);
   const R = `M${x0} ${y0}H${x1}V${y1}H${x0}Z`, HOLE = `M${hx0} ${hy0}H${hx1}V${hy1}H${hx0}Z`;
   // the hole where the main map is

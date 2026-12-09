@@ -43,6 +43,9 @@ function initOverlay(){
   WORLD_W = Math.max(META.W, EXT_BOX[2]); WORLD_H = Math.max(META.H, EXT_BOX[3]);
   ov.setAttribute('width', WORLD_W); ov.setAttribute('height', WORLD_H); ov.setAttribute('viewBox', `0 0 ${WORLD_W} ${WORLD_H}`);
   world.style.width = WORLD_W + 'px'; world.style.height = WORLD_H + 'px';
+  world.style.setProperty('--ww', WORLD_W + 'px'); world.style.setProperty('--wh', WORLD_H + 'px');
+  // 3.20: the paper and its vignette, drawn only within the window (winApply) rather than over the whole world
+  G.bg = document.createElement('div'); G.bg.id = 'wbg'; world.prepend(G.bg);
   G.defs = svgEl('defs', null, ov);
   // 3.18: the filled layers, cut into the grid (carto.js CHUNK_T, chunks.js), in their own SVG under #ov; it mirrors
   // #ov's classes (mode, stage) like #ovt, and carries no --k
@@ -175,7 +178,8 @@ function fitHighlight(){
     hlAge(svgEl('rect', {x: bb.x - p, y: bb.y - p, width: bb.width + 2 * p, height: bb.height + 2 * p, rx: 5 / S, class: 'hl-box', transform: o.dt.getAttribute('transform') || ''}, G.hl));
     if (!m) continue;
     [[bb.x, bb.y], [bb.x + bb.width, bb.y], [bb.x, bb.y + bb.height], [bb.x + bb.width, bb.y + bb.height]].forEach(([x, y]) => {
-      const X = m.a * x + m.c * y + m.e, Y = m.b * x + m.d * y + m.f;
+      // getCTM stops at #ovt, whose viewBox is the drawn window (3.20): add the window's corner back (no scale)
+      const X = m.a * x + m.c * y + m.e + (WIN ? WIN[0] : 0), Y = m.b * x + m.d * y + m.f + (WIN ? WIN[1] : 0);
       ext[0] = Math.min(ext[0], X - p); ext[1] = Math.min(ext[1], Y - p); ext[2] = Math.max(ext[2], X + p); ext[3] = Math.max(ext[3], Y + p);
     });
   }
@@ -329,31 +333,78 @@ function inView(b){
 }
 const tiles = new Map();
 let raf = 0, lastS = 0, lastTX = NaN, lastTY = NaN;
-// 3.17: #world stays one promoted layer (perf.css). RS: the scale it was last rastered at. A pan never repaints; a zoom
-// is shown by scaling that raster, and the layer is rastered afresh at the new scale when the view rests (sharp again),
-// or at once when a zoom-out passes 0.7× of RS (a raster far above the view's scale costs too much memory).
-let MOVING = false, RS = 0, mvT = 0, rrT = 0;
+// 3.20: #world is a promoted layer only while the view moves (pan, zoom, fly): a pan is then compositor work and a
+// zoom scales that raster. At rest the layer is dropped and the map is painted straight into the page at the exact
+// scale: a promoted layer the size of the map lost pieces after a jump (Chrome left them unpainted, the backdrop showed
+// through, tools/perfcheck.mjs callout / long_pan), and a page paint cannot. RS: the scale the moving layer was rastered at.
+let MOVING = false, RS = 0, mvT = 0, rrT = 0, PROMO = false;
 function reraster(){
   RS = S; cancelAnimationFrame(rrT);
+  winApply();                                // the drawn window follows (memory stays bounded)
+  if (!PROMO) return;
   world.style.willChange = 'auto';
-  rrT = requestAnimationFrame(() => { rrT = requestAnimationFrame(() => { world.style.willChange = ''; }); });
+  rrT = requestAnimationFrame(() => { rrT = requestAnimationFrame(() => { if (PROMO) world.style.willChange = 'transform'; }); });
 }
 function moveStart(){
   MOVING = true;
-  if (!RS) RS = S;
+  if (!PROMO){ PROMO = true; RS = S; cancelAnimationFrame(rrT); world.style.willChange = 'transform'; }
   else if (S < RS * .7) reraster();
   clearTimeout(mvT); mvT = setTimeout(moveEnd, 260);
 }
 function moveEnd(){
   if (FLYING || (typeof drag !== 'undefined' && drag && pts.size)){ clearTimeout(mvT); mvT = setTimeout(moveEnd, 200); return; }
   MOVING = false;
-  if (Math.abs(Math.log(S / RS)) > .03) reraster();
+  if (winStale(WIN_M * .5) || Math.abs(Math.log(S / (RS || S))) > .03) winApply();
+  PROMO = false; RS = 0; cancelAnimationFrame(rrT); world.style.willChange = 'auto';   // at rest: painted in the page
   if (K_ON && Math.abs(Math.log(K_ON * S)) > .1) setK(1 / S, true);
   // a pan brought names into view that were left out of the last layout (carto.js placeLabels): lay them out now
   if (typeof LAY_AT !== 'undefined' && LAY_AT && Math.abs(Math.log(S / LAY_AT[4])) < .1 && typeof layoutLettering === 'function'){
     const vw = view.clientWidth / S, vh = view.clientHeight / S, x0 = -TX / S, y0 = -TY / S, [a, b, c, d] = LAY_AT;
     if (x0 < a + vw * .25 || y0 < b + vh * .25 || x0 + vw > c - vw * .25 || y0 + vh > d - vh * .25){ layoutLettering(); fitHighlight(); }
   }
+}
+/* 3.20: the drawn window. Every map SVG (fills #ovf, lines #ov, lettering #ovt, the wider map #ext) covers only the view
+   and half a view on each side, not the whole map: its viewBox is that window and it clips to it. A browser rasters
+   the visible part of the promoted #world at the scale it was promoted at, so after a big zoom-out the whole map,
+   rastered at a close-up scale, could need gigabytes of tiles on a 2x screen; the browser then drew some tiles and left
+   the rest empty (lines missing over part of the map on a MacBook). With the window, what can be visible is never more
+   than about 2x2 views at the raster scale, whatever the zoom history; and a browser paints only the pieces inside
+   the window (the grid cells of chunks.js outside it are skipped). The window moves with the raster (reraster), when the
+   view rests (moveEnd), and at once when a pan or zoom-out reaches its edge (draw). */
+const WIN_M = .5;                            // margin on each side, in views
+let WIN = null, winT = 0, winTrail = 0, VW = 0, VH = 0;
+// the view's size, read once per layout change (draw() must not read layout after writing the transform)
+const viewSize = () => { VW = view.clientWidth; VH = view.clientHeight; };
+if (typeof ResizeObserver !== 'undefined') new ResizeObserver(viewSize).observe(view);
+function winRect(){
+  if (!VW) viewSize();
+  const vw = VW / S, vh = VH / S, x0 = -TX / S, y0 = -TY / S;
+  return [Math.floor(x0 - vw * WIN_M), Math.floor(y0 - vh * WIN_M), Math.ceil(x0 + vw * (1 + WIN_M)), Math.ceil(y0 + vh * (1 + WIN_M))];
+}
+function winSet(svg, a, b, c, d){
+  if (!svg) return;
+  if (c <= a || d <= b){ a = b = 0; c = d = 1; }              // nothing of it in the window
+  const w = c - a, h = d - b;
+  svg.style.left = a + 'px'; svg.style.top = b + 'px';
+  svg.setAttribute('width', w); svg.setAttribute('height', h); svg.setAttribute('viewBox', `${a} ${b} ${w} ${h}`);
+}
+function winApply(){
+  winT = performance.now(); clearTimeout(winTrail);
+  if (!VW) viewSize();
+  if (!META || !S || !VW) return;
+  const r = WIN = winRect();
+  for (const svg of [G.fill, ov, G.ovt]) winSet(svg, ...r);
+  if (G.bg){ const s = G.bg.style; s.left = r[0] + 'px'; s.top = r[1] + 'px'; s.width = (r[2] - r[0]) + 'px'; s.height = (r[3] - r[1]) + 'px';
+    s.backgroundPosition = `${-r[0]}px ${-r[1]}px, ${-r[0]}px ${-r[1]}px`; }
+  if (typeof EXT !== 'undefined' && EXT.svg && EXT.j){ const R = EXT.j.rect;
+    winSet(EXT.svg, Math.max(r[0], R[0]), Math.max(r[1], R[1]), Math.min(r[2], R[2]), Math.min(r[3], R[3])); }
+}
+// the view (in map px) has reached the window's edge (inner: or comes within that share of a view of it)
+function winStale(inner = 0){
+  if (!WIN) return true;
+  if (!VW) viewSize();
+  const vw = VW / S, vh = VH / S, x0 = -TX / S, y0 = -TY / S, mx = vw * inner, my = vh * inner;
+  return x0 - mx < WIN[0] || y0 - my < WIN[1] || x0 + vw + mx > WIN[2] || y0 + vh + my > WIN[3];
 }
 function render(){ if (!raf) raf = requestAnimationFrame(() => { raf = 0; draw(); }); }
 // --k (1/scale) drives the screen-constant line widths of thousands of SVG nodes: changing it restyles and repaints
@@ -380,6 +431,12 @@ function draw(){
     if (vh - d * S <= -b * S) TY = clamp(TY, vh - d * S, -b * S);
   }
   world.style.transform = `translate(${TX}px,${TY}px) scale(${S})`;
+  // the view reached the window's edge: a pan only moves the window (the raster scale still fits); a zoom-out that
+  // left the window re-rasters too. Throttled, with a trailing call so a fast flight never ends on a stale window.
+  if (winStale()){
+    const go = () => { if (!winStale()) return; if (Math.abs(Math.log(S / (RS || S))) > .03) reraster(); else winApply(); };
+    if (performance.now() - winT > 120) go(); else { clearTimeout(winTrail); winTrail = setTimeout(go, 130); }
+  }
   if (TX !== lastTX || TY !== lastTY || S !== lastS){ if (lastS) moveStart(); lastTX = TX; lastTY = TY; }
   const k = 1 / S;
   // line widths (--k) restyle thousands of nodes: while the view moves the promoted layer just scales; settle() sets it

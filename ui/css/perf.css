@@ -8,7 +8,7 @@
    repaint at all; after a zoom the layer is rastered afresh at the new scale once the view rests, and within one zoom-out
    once it passes 0.7× of the raster scale (map.js moveStart/moveEnd/reraster). */
 #ext{will-change:auto}
-#world{will-change:transform}
+#world{will-change:auto}            /* 3.20: promoted only while moving (map.js moveStart/moveEnd) */
 #ovt > g{pointer-events:visiblePainted}
 /* app.css rules written for #ov that concern the groups now in #ovt */
 #ovt.fill .lbox{fill-opacity:.13}
@@ -59,3 +59,14 @@ body[data-focus="main"] #view{background:#c4d6d7}
 #ovf .ribbons{opacity:.34}
 #ovf .ribbon{fill:none;stroke-linecap:round;stroke-linejoin:round}
 body[data-focus="main"] #ovf :is(.grp-1878,.grp-1913),#ovf .off-focus{display:none}
+
+/* 3.20: each map SVG covers only the drawn window around the view (map.js winApply) and clips to it */
+#ov,#ovf,#ovt,#ext{overflow:hidden}
+/* 3.20: the paper and its vignette are drawn by #wbg within the window (map.js winApply), not by #world over the whole
+   world (a promoted layer's background is rastered wherever it is visible, at the raster scale); #world keeps the flat
+   paper colour (drawn as a solid quad, no tiles) and the sheet's shadow */
+body main.dig #world, body[data-focus] main.dig #world{background-image:none}
+#wbg{position:absolute;left:0;top:0;width:0;height:0;pointer-events:none;z-index:-1}
+main.dig #wbg{background-image:radial-gradient(ellipse at 50% 50%,rgba(255,250,235,0) 58%,rgba(120,88,45,.20) 100%),var(--paper-img,none);
+  background-size:var(--ww) var(--wh),var(--paper-size,1024px) var(--paper-size,1024px);background-repeat:no-repeat,repeat}
+body[data-focus="main"] main.dig #wbg{background-image:var(--paper-img,none);background-size:var(--paper-size,1024px) var(--paper-size,1024px);background-repeat:repeat}
