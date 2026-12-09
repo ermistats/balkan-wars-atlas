@@ -3,7 +3,13 @@
 /* layers: #world is no longer one big promoted layer (its stuck raster scale made zooming out raster the whole sheet
    at the old, larger scale); the lettering SVG #ovt (map.js) is promoted instead, so zooming scales its raster */
 #world{will-change:auto}
-#ovt{position:absolute;left:0;top:0;overflow:visible;--k:1;z-index:101;pointer-events:none;will-change:transform}
+#ovt{position:absolute;left:0;top:0;overflow:visible;--k:1;z-index:101;pointer-events:none}
+/* 3.17: no layer is promoted while the map rests (the lettering and the wider map were: layers the size of the whole
+   map, which a browser drops in parts when zoomed in, so the map went blank). While the view moves, the whole #world is
+   one promoted layer, rastered once at the scale the move began: panning and zooming are compositor work; when the
+   view rests it is painted again, sharp, at the exact scale (map.js moveStart/moveEnd). */
+#ext{will-change:auto}
+#world.moving{will-change:transform}
 #ovt > g{pointer-events:visiblePainted}
 /* app.css rules written for #ov that concern the groups now in #ovt */
 #ovt.fill .lbox{fill-opacity:.13}

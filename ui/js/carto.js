@@ -463,10 +463,18 @@ function layoutLettering(){
   if (show) placeLabels();
   updateTowns();
 }
+// 3.17: a new font size makes the browser lay the glyphs out again (~0.2 ms a name, 150–200 ms for the whole map on
+// each zoom). Names well outside the view (more than half a screen beyond it) are left as they are and laid out when the
+// view comes to them (map.js moveEnd), so a close view only lays out the names around it.
+let LAY_AT = null;
 function placeLabels(){
   const s = S, cand = [];
+  const vw = view.clientWidth / s, vh = view.clientHeight / s, vx0 = -TX / s - vw * .5, vy0 = -TY / s - vh * .5, vx1 = vx0 + vw * 2, vy1 = vy0 + vh * 2;
+  LAY_AT = [vx0, vy0, vx1, vy1, s];
   for (const o of LETTER){
     const sp = o.ls;
+    if (o !== SELL && (o.b[2] < vx0 || o.b[0] > vx1 || o.b[3] < vy0 || o.b[1] > vy1)){ o.offView = true; continue; }
+    o.offView = false;
     if (!visible(o)){ o.dt.style.display = 'none'; o.placed = false; continue; }
     let scr = sp.fs * s;
     // every town name gets a readable minimum size; the declutter below then keeps the ones that fit,

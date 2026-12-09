@@ -321,7 +321,27 @@ function inView(b){
   return b[2] > vx0 && b[0] < vx1 && b[3] > vy0 && b[1] < vy1;
 }
 const tiles = new Map();
-let raf = 0, lastS = 0;
+let raf = 0, lastS = 0, lastTX = NaN, lastTY = NaN;
+// 3.17: the view is moving (pan, zoom, a flight): #world is promoted while it moves (perf.css #world.moving)
+let MOVING = false, MV_S0 = 0, mvT = 0;
+function moveStart(){
+  if (!MOVING){ MOVING = true; MV_S0 = S; world.classList.add('moving'); }
+  else if (S < MV_S0 * .5){                  // zoomed well out within one move: raster afresh at the smaller scale
+    MV_S0 = S; world.classList.remove('moving');
+    requestAnimationFrame(() => { if (MOVING) world.classList.add('moving'); });
+  }
+  clearTimeout(mvT); mvT = setTimeout(moveEnd, 260);
+}
+function moveEnd(){
+  if (FLYING || (typeof drag !== 'undefined' && drag && pts.size)){ clearTimeout(mvT); mvT = setTimeout(moveEnd, 200); return; }
+  MOVING = false; world.classList.remove('moving');
+  if (K_ON && Math.abs(Math.log(K_ON * S)) > .05) setK(1 / S, true);
+  // a pan brought names into view that were left out of the last layout (carto.js placeLabels): lay them out now
+  if (typeof LAY_AT !== 'undefined' && LAY_AT && LAY_AT[4] === S && typeof layoutLettering === 'function'){
+    const vw = view.clientWidth / S, vh = view.clientHeight / S, x0 = -TX / S, y0 = -TY / S, [a, b, c, d] = LAY_AT;
+    if (x0 < a + vw * .25 || y0 < b + vh * .25 || x0 + vw > c - vw * .25 || y0 + vh > d - vh * .25){ layoutLettering(); fitHighlight(); }
+  }
+}
 function render(){ if (!raf) raf = requestAnimationFrame(() => { raf = 0; draw(); }); }
 // --k (1/scale) drives the screen-constant line widths of thousands of SVG nodes: changing it restyles and repaints
 // all of them, so while the view moves it is only refreshed in ~20% steps; settle() sets the exact value.
@@ -347,8 +367,10 @@ function draw(){
     if (vh - d * S <= -b * S) TY = clamp(TY, vh - d * S, -b * S);
   }
   world.style.transform = `translate(${TX}px,${TY}px) scale(${S})`;
+  if (TX !== lastTX || TY !== lastTY || S !== lastS){ if (lastS) moveStart(); lastTX = TX; lastTY = TY; }
   const k = 1 / S;
-  if (!K_ON || Math.abs(Math.log(k / K_ON)) > .18) setK(k, !K_ON);
+  // line widths (--k) restyle thousands of nodes: while the view moves the promoted layer just scales; settle() sets it
+  if (!K_ON || (!MOVING && Math.abs(Math.log(k / K_ON)) > .18)) setK(k, !K_ON);
   if (S !== lastS){ lastS = S; settleSoon(); }
   if (MODE === 'digital') return;            // no scan in the digital map
   const top = META.levels.length - 1, T = META.tile;
@@ -385,7 +407,8 @@ function settleSoon(){ clearTimeout(settleT); settleT = setTimeout(settle, 110);
 function settle(){
   if (!META) return;
   if (FLYING){ settleSoon(); return; }       // never re-lay the map in the middle of a flight
-  setK(1 / S, true);
+  // the line widths (--k) restyle ~7 000 nodes (~50 ms): a step under 5% leaves them, no line visibly changes
+  if (!K_ON || Math.abs(Math.log(K_ON * S)) > .05) setK(1 / S, true);
   if (typeof updateLod === 'function') updateLod();
   const zb = S < .1 ? 0 : S < .16 ? 1 : S < .26 ? 2 : S < .45 ? 3 : S < .8 ? 4 : 5;
   if (zb !== ZB){ ZB = zb; ov.dataset.z = zb; }
@@ -393,7 +416,7 @@ function settle(){
   if (typeof updateFronts === 'function') updateFronts();
   if (typeof extLayout === 'function') extLayout();
   fitHighlight();
-  if (S !== CRISP_S){ CRISP_S = S; crispLetters(); }
+  CRISP_S = S;                               // the sharp repaint now comes with moveEnd (no layer stays promoted)
 }
 
 let drag = null, moved = false;
