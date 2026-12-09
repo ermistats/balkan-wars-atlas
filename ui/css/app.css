@@ -700,9 +700,9 @@ body:not([data-focus="main"]) #ext{display:none}
 #ext .x-sea{fill:#b5ced2;fill-opacity:.82}
 #ext .x-rip path{fill:none;stroke:#3f6f86}
 #ext .x-land{fill:url(#ext-paper) #e7dcc2}
-#ext .x-tint{fill:#e6dcc0;fill-opacity:.5}
+#ext .x-tint{fill:#e6dcc0;opacity:.5}
 #ext .x-lake{fill:#b5ced2;fill-opacity:.9;stroke:#4f7f95;stroke-width:max(2px,calc(.7px * var(--k)))}
-#ext .x-riv{fill:none;stroke:#3f78a6;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:.85}
+#ext .x-riv{fill:none;stroke:#3f78a6;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
 #ext .x-riv.r0{stroke-width:max(1.6px,calc(.6px * var(--k)))}
 #ext .x-riv.r1{stroke-width:max(2.4px,calc(.85px * var(--k)))}
 #ext .x-riv.r2{stroke-width:max(3px,calc(1.1px * var(--k)))}

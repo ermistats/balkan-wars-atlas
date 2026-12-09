@@ -23,7 +23,6 @@ async function initExt(){
   const svg = EXT.svg = svgEl('svg', {id: 'ext', width: w, height: h, viewBox: `${x0} ${y0} ${w} ${h}`, 'aria-hidden': 'true'});
   svg.style.left = x0 + 'px'; svg.style.top = y0 + 'px';
   world.appendChild(svg);
-  if (typeof K_ON !== 'undefined' && K_ON) svg.style.setProperty('--k', K_ON.toFixed(4));
   const defs = svgEl('defs', null, svg);
   const R = `M${x0} ${y0}H${x1}V${y1}H${x0}Z`, HOLE = `M${hx0} ${hy0}H${hx1}V${hy1}H${hx0}Z`;
   // the hole where the main map is
@@ -40,19 +39,25 @@ async function initExt(){
   svgEl('path', {d: R, class: 'x-sea'}, top);
   // the coastal ripples: drawn under the land, whose paper fill is opaque, so only their sea side shows (a clip to the sea
   // did the same, but a clip of the whole coastline made every tile of the wider map slow to paint)
+  // 3.18: the land, its tint, the ripples, the coast and the rivers cut into the grid (chunks.js): one outline of 7 000
+  // points was drawn seven times over, whole, for every tile the browser painted
+  const land = [chFeatFromD(j.land, true)];
   const rip = svgEl('g', {class: 'x-rip'}, top);
-  [[90, .07], [54, .09], [26, .13], [9, .2]].forEach(([sw, o]) => svgEl('path', {d: j.land, 'stroke-width': sw, 'stroke-opacity': o}, rip));
-  svgEl('path', {d: j.land, class: 'x-land'}, top);
-  svgEl('path', {d: j.land, class: 'x-tint'}, top);
-  if (j.lakes) svgEl('path', {d: j.lakes, class: 'x-lake'}, top);
-  (j.rivers || []).forEach((d, i) => { if (d) svgEl('path', {d, class: 'x-riv r' + i}, top); });
-  svgEl('path', {d: j.land, class: 'x-coast'}, top);
-  const gg = svgEl('g', {class: 'x-grat'}, top);
+  [[90, .07], [54, .09], [26, .13], [9, .2]].forEach(([sw, o]) => { const g = svgEl('g', {'stroke-width': sw}, rip); g.style.opacity = o; chunkPaths(g, land, 'line'); });
+  chunkPaths(svgEl('g', {class: 'x-land'}, top), land, 'fill', {'fill-rule': 'evenodd'});
+  chunkPaths(svgEl('g', {class: 'x-tint'}, top), land, 'fill', {'fill-rule': 'evenodd'});
+  // --k (line widths at the zoom) only on the groups that use it: a zoom never restyles the land, tint and ripples
+  const kg = EXT.kg = [];
+  if (j.lakes) kg.push(svgEl('path', {d: j.lakes, class: 'x-lake'}, top));
+  (j.rivers || []).forEach((d, i) => { if (d){ const g = svgEl('g', {class: 'x-riv r' + i}, top); kg.push(g); chunkPaths(g, [chFeatFromD(d, false)], 'line'); } });
+  { const g = svgEl('g', {class: 'x-coast'}, top); kg.push(g); chunkPaths(g, land, 'line'); }
+  const gg = svgEl('g', {class: 'x-grat'}, top); kg.push(gg);
   (j.grat || []).forEach(([k, v, d]) => { if (d) svgEl('path', {d}, gg); });
   // the main map's frame, where the sheet meets the wider map
-  svgEl('path', {d: HOLE, class: 'x-frame'}, top);
+  kg.push(svgEl('path', {d: HOLE, class: 'x-frame'}, top));
   // towns and names: built once, laid out (sizes, declutter) whenever the view settles (extLayout)
-  const tg = svgEl('g', {class: 'x-towns'}, top), lg = svgEl('g', {class: 'x-labs'}, top);
+  const tg = svgEl('g', {class: 'x-towns'}, top), lg = svgEl('g', {class: 'x-labs'}, top); kg.push(tg);
+  if (typeof K_ON !== 'undefined' && K_ON) kg.forEach(g => g.style.setProperty('--k', K_ON.toFixed(4)));
   (j.names || []).forEach(([k, t, x, y, a]) => {
     const el = svgEl('text', {class: 'x-n k' + k, 'text-anchor': 'middle'}, lg); el.textContent = t;
     EXT.labs.push({kind: k, t, x, y, a: +a || 0, el, pri: {P: 900, S: 800, I: 700, Q: 650, M: 600}[k] || 500});

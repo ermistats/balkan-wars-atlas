@@ -30,7 +30,32 @@
 /* where a browser has not painted a piece of the map yet (or dropped it for memory), the view's own background shows:
    in the Main map view that is the sea of the map around it rather than the dark backdrop */
 body[data-focus="main"] #view{background:#c4d6d7}
-/* the low-resolution picture of the whole map behind the live one (underlay.js): a gap the browser has not painted yet
-   while the view moves shows the same map, softer, instead of the background */
-#under{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;pointer-events:none}
-#under canvas{position:absolute;left:0;top:0}
+
+/* 3.18: the filled layers (sea, land colours, ripples, colour bands), cut into a grid (chunks.js), in their own SVG #ovf
+   under #ov, shown only in the digital and blend views; the paper view keeps them whole in #ov (outlines over the scan) */
+#ovf{position:absolute;left:0;top:0;overflow:visible;z-index:99;pointer-events:none}
+#ovf:not(.dig){display:none}
+/* a layer drawn cut into the grid keeps its whole form (.raw) for the paper view only; the cut lines (.ck) are digital */
+#ov.dig #g-base > .raw{display:none}
+#ov:not(.dig) .ck{display:none}
+#ov.dig .ck.t-rivers{opacity:.9}
+#ov.dig .ck.t-minor_rivers{opacity:.85}
+#ov.dig .ck :is(.line){stroke-opacity:1}
+#ov{pointer-events:none}
+#ov > g{pointer-events:visiblePainted}
+#ovf .poly{stroke:none;fill-opacity:1}
+#ovf .t-sea .fg{opacity:.82}
+#ovf .t-sea .poly{fill:#b5ced2}
+#ovf.blend .t-sea .fg{opacity:.42}
+#ovf .t-regions .fg{opacity:.74}
+#ovf .t-regions .poly{fill:var(--tint);pointer-events:fill;cursor:pointer}
+#ovf.blend .t-regions .fg{opacity:.38}
+#ovf.stage-main .grp-main.t-regions .fg,#ovf.stage-1878 .grp-1878.t-regions .fg,#ovf.stage-1913 .grp-1913.t-regions .fg{opacity:.6}
+#ovf.stage-main .grp-main.t-regions .poly,#ovf.stage-1878 .grp-1878.t-regions .poly,#ovf.stage-1913 .grp-1913.t-regions .poly{fill:#ece4cf}
+#ovf .ripples,#ovf .ribbons{display:inline}
+#ovf.stage-main .grp-main .ribbons,#ovf.stage-1878 .grp-1878 .ribbons,#ovf.stage-1913 .grp-1913 .ribbons{display:none}
+#ovf .rip{opacity:var(--o);fill:none;stroke:#3f6f86;stroke-linecap:round;stroke-linejoin:round}
+#ovf.blend .rip{opacity:.05}
+#ovf .ribbons{opacity:.34}
+#ovf .ribbon{fill:none;stroke-linecap:round;stroke-linejoin:round}
+body[data-focus="main"] #ovf :is(.grp-1878,.grp-1913),#ovf .off-focus{display:none}

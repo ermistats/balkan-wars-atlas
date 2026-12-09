@@ -44,12 +44,16 @@ function initOverlay(){
   ov.setAttribute('width', WORLD_W); ov.setAttribute('height', WORLD_H); ov.setAttribute('viewBox', `0 0 ${WORLD_W} ${WORLD_H}`);
   world.style.width = WORLD_W + 'px'; world.style.height = WORLD_H + 'px';
   G.defs = svgEl('defs', null, ov);
+  // 3.18: the filled layers, cut into the grid (carto.js CHUNK_T, chunks.js), in their own SVG under #ov; it mirrors
+  // #ov's classes (mode, stage) like #ovt, and carries no --k
+  G.fill = svgEl('svg', {id: 'ovf', width: WORLD_W, height: WORLD_H, viewBox: `0 0 ${WORLD_W} ${WORLD_H}`});
+  ov.before(G.fill); G.fdefs = svgEl('defs', null, G.fill);
   // the lettering, label boxes, sheet veil and highlight live in a second SVG (#ovt) right above #ov, promoted to its
   // own compositor layer (perf.css): while the view zooms, the compositor scales that layer instead of re-rasterising
   // hundreds of haloed glyphs every frame; settle() re-rasterises it once at the final scale. #ovt mirrors #ov's classes.
   G.ovt = svgEl('svg', {id: 'ovt', width: WORLD_W, height: WORLD_H, viewBox: `0 0 ${WORLD_W} ${WORLD_H}`});
   ov.after(G.ovt);
-  const mirror = () => G.ovt.setAttribute('class', ov.getAttribute('class') || '');
+  const mirror = () => { const c = ov.getAttribute('class') || ''; G.ovt.setAttribute('class', c); G.fill.setAttribute('class', c); };
   mirror(); new MutationObserver(mirror).observe(ov, {attributes: true, attributeFilter: ['class']});
   for (const k of ['base', 'stage', 'army', 'sym']) G[k] = svgEl('g', {id: 'g-' + k}, ov);
   for (const k of ['text', 'boxes', 'texts', 'hl']) G[k] = svgEl('g', {id: 'g-' + k}, G.ovt);
@@ -232,7 +236,6 @@ let PAPER_URL = null;
 function setMode(m){
   if (!['paper', 'digital', 'blend'].includes(m)) m = 'digital';
   MODE = m; sessionStorage.setItem('bw.mode2', m);
-  if (typeof underlayDirty === 'function'){ underlayPlace(); underlayDirty(300); }
   document.body.dataset.mode = m;
   ov.classList.toggle('dig', m !== 'paper'); ov.classList.toggle('blend', m === 'blend'); ov.classList.toggle('paper', m === 'paper');
   view.classList.toggle('dig', m !== 'paper');
@@ -240,6 +243,7 @@ function setMode(m){
   $$('#modeSeg [data-mode]').forEach(b => b.classList.toggle('on', b.dataset.mode === m));
   $('#optBoxes').checked = m === 'paper';
   if (typeof applyModeLayers === 'function') applyModeLayers();
+  if (m === 'paper' && typeof lodRaw === 'function') lodRaw();
   const hint = {paper:'The photographed wall map. Turn on vector layers below to draw on top of it.',
     digital:'The map redrawn from the vector layers and the transcribed lettering.',
     blend:'The scan shown faintly under the redrawn map.'}[m];
@@ -342,9 +346,9 @@ function moveEnd(){
   if (FLYING || (typeof drag !== 'undefined' && drag && pts.size)){ clearTimeout(mvT); mvT = setTimeout(moveEnd, 200); return; }
   MOVING = false;
   if (Math.abs(Math.log(S / RS)) > .03) reraster();
-  if (K_ON && Math.abs(Math.log(K_ON * S)) > .05) setK(1 / S, true);
+  if (K_ON && Math.abs(Math.log(K_ON * S)) > .1) setK(1 / S, true);
   // a pan brought names into view that were left out of the last layout (carto.js placeLabels): lay them out now
-  if (typeof LAY_AT !== 'undefined' && LAY_AT && LAY_AT[4] === S && typeof layoutLettering === 'function'){
+  if (typeof LAY_AT !== 'undefined' && LAY_AT && Math.abs(Math.log(S / LAY_AT[4])) < .1 && typeof layoutLettering === 'function'){
     const vw = view.clientWidth / S, vh = view.clientHeight / S, x0 = -TX / S, y0 = -TY / S, [a, b, c, d] = LAY_AT;
     if (x0 < a + vw * .25 || y0 < b + vh * .25 || x0 + vw > c - vw * .25 || y0 + vh > d - vh * .25){ layoutLettering(); fitHighlight(); }
   }
@@ -353,7 +357,7 @@ function render(){ if (!raf) raf = requestAnimationFrame(() => { raf = 0; draw()
 // --k (1/scale) drives the screen-constant line widths of thousands of SVG nodes: changing it restyles and repaints
 // all of them, so while the view moves it is only refreshed in ~20% steps; settle() sets the exact value.
 let K_ON = 0;
-function setK(k, all){ K_ON = k; const v = k.toFixed(4); ov.style.setProperty('--k', v); if (all && G.ovt) G.ovt.style.setProperty('--k', v); if (typeof EXT !== 'undefined' && EXT.svg) EXT.svg.style.setProperty('--k', v); }   // #ovt (lettering: sizes set by placeLabels) follows on settle
+function setK(k, all){ K_ON = k; const v = k.toFixed(4); ov.style.setProperty('--k', v); if (all && G.ovt) G.ovt.style.setProperty('--k', v); if (typeof EXT !== 'undefined' && EXT.kg) for (const g of EXT.kg) g.style.setProperty('--k', v); }   // #ovt (lettering: sizes set by placeLabels) follows on settle
 // the lettering layer keeps the raster scale it had when the gesture began (cheap, slightly soft while zooming in);
 // dropping and restoring its layer hint makes the compositor raster it afresh at the settled scale
 let crispT = 0;
@@ -374,7 +378,6 @@ function draw(){
     if (vh - d * S <= -b * S) TY = clamp(TY, vh - d * S, -b * S);
   }
   world.style.transform = `translate(${TX}px,${TY}px) scale(${S})`;
-  if (typeof underlayPlace === 'function') underlayPlace();
   if (TX !== lastTX || TY !== lastTY || S !== lastS){ if (lastS) moveStart(); lastTX = TX; lastTY = TY; }
   const k = 1 / S;
   // line widths (--k) restyle thousands of nodes: while the view moves the promoted layer just scales; settle() sets it
@@ -416,13 +419,17 @@ function settle(){
   if (!META) return;
   if (FLYING){ settleSoon(); return; }       // never re-lay the map in the middle of a flight
   // the line widths (--k) restyle ~7 000 nodes (~50 ms): a step under 5% leaves them, no line visibly changes
-  if (!K_ON || Math.abs(Math.log(K_ON * S)) > .05) setK(1 / S, true);
+  // 3.18: within ~10% of the last layout the line widths and the names keep their sizes (they grow or shrink a little
+  // with the map); a bigger zoom, or a view beyond the laid-out area, lays them out again
+  if (!K_ON || Math.abs(Math.log(K_ON * S)) > .1) setK(1 / S, true);
   if (typeof updateLod === 'function') updateLod();
   const zb = S < .1 ? 0 : S < .16 ? 1 : S < .26 ? 2 : S < .45 ? 3 : S < .8 ? 4 : 5;
   if (zb !== ZB){ ZB = zb; ov.dataset.z = zb; }
-  if (typeof layoutLettering === 'function') layoutLettering();
+  const la = typeof LAY_AT !== 'undefined' && LAY_AT, vw = view.clientWidth / S, vh = view.clientHeight / S, x0 = -TX / S, y0 = -TY / S;
+  const near = la && Math.abs(Math.log(S / la[4])) < .1 && x0 >= la[0] && y0 >= la[1] && x0 + vw <= la[2] && y0 + vh <= la[3];
+  if (!near && typeof layoutLettering === 'function') layoutLettering();
   if (typeof updateFronts === 'function') updateFronts();
-  if (typeof extLayout === 'function') extLayout();
+  if (!near && typeof extLayout === 'function') extLayout();
   fitHighlight();
   CRISP_S = S;                               // the sharp repaint now comes with moveEnd (no layer stays promoted)
 }

@@ -18,6 +18,13 @@ function themeOf(t){
   return 'other';
 }
 const DRAW_ORDER = {sea: 0, lakes: 2, regions: 1, rivers: 4, coastline: 5, borders: 6, graticule: 7, frame: 8};
+// 3.18: the filled layers drawn cut into the grid (chunks.js) in their own SVG #ovf under #ov, in the digital and blend
+// views; #ov keeps them whole only for the paper view (where they are outlines over the scan). #ovf has no --k: a zoom
+// never restyles its thousands of pieces.
+const CHUNK_T = new Set(['sea', 'regions']);
+const chunked = l => !l.adv && CHUNK_T.has(baseType(l.type));
+// the plain lines (no clicks): cut into the grid as well, in #ov (they need --k), one group per area of the sheet
+const CHUNK_L = new Set(['coastline', 'rivers', 'minor_rivers']);
 const PAPER_ON = new Set(['battles', 'landings', 'naval_battles']);
 const VL = [];                     // vector layers
 let FEATS = [];                    // every drawn feature {id, f, l, el, b, ...}
@@ -92,7 +99,18 @@ function updateLod(){
   const lv = lodLevel(S);
   if (lv === LOD.lv) return;
   LOD.lv = lv;
-  for (const r of LOD.reg) r.el.setAttribute('d', r.fs.map(f => featD(f, lv)).join(''));
+  lodRaw(lv);
+  if (typeof chunksLod === 'function') chunksLod(lv);
+}
+// the whole forms of the cut layers (.raw) show only in the paper view: brought to the level there (setMode), not before
+function lodRaw(lv = LOD.lv){
+  const paper = MODE === 'paper';
+  for (const r of LOD.reg){
+    if (r.raw === undefined) r.raw = !!r.el.closest('.raw');
+    if (r.raw && !paper){ r.stale = true; continue; }
+    if (r.lv === lv) continue;
+    r.lv = lv; r.stale = false; r.el.setAttribute('d', r.fs.map(f => featD(f, lv)).join(''));
+  }
 }
 
 /* ---------------- drawing ---------------- */
@@ -102,7 +120,19 @@ function drawVectors(){
   [...VL].sort((a, b) => rank(a) - rank(b)).forEach(l => {
     const parent = l.adv ? G.army : (l.geom === 'Point' ? G.sym : G.base);
     l.g = svgEl('g', {class: `vl t-${l.type} grp-${l.grp} th-${l.theme}`}, parent);
+    if (chunked(l) && G.fill){ l.gf = svgEl('g', {class: `vl t-${l.type} grp-${l.grp} th-${l.theme}`}, G.fill); l.gff = svgEl('g', {class: 'fg'}, l.gf); l.g.classList.add('raw'); }
     l.feats.forEach(f => drawFeat(l, f));
+    if (!l.adv && CHUNK_L.has(baseType(l.type)) && G.fill && l.feats.length){
+      l.g.classList.add('raw'); l.gls = [];
+      const by = new Map();
+      l.feats.forEach(f => { const a = f.properties.area || 'main'; if (!by.has(a)) by.set(a, []); by.get(a).push(f); });
+      let after = l.g;
+      for (const fs of by.values()){
+        const g = svgEl('g', {class: `vl t-${l.type} grp-${l.grp} th-${l.theme} ck`}); after.after(g); after = g;
+        chunkPaths(g, fs, 'line', {class: 'line'});
+        fs.forEach(f => { if (f._fb) f._fb.ck = g; }); l.gls.push(g);
+      }
+    }
   });
   decorate();
   buildRoutes();
@@ -125,13 +155,19 @@ function drawFeat(l, f){
     const e = svgEl('path', {class: 'poly', 'fill-rule': 'evenodd'}, l.g);
     e.setAttribute('d', lodPath(e, [f]));
     e.style.setProperty('--c', col);
-    if (l.type === 'regions'){
-      const k = fb.ctrl = featCtrl(p);
-      e.style.setProperty('--tint', k ? (k === 'neutral_zone' ? '#e8e1cf' : printTint(k, p)) : mix(col, PAPER, .3));
-      if (k && /^#[0-9a-f]{6}$/i.test(p.color || '') && !PRINT_COL[k]) PRINT_COL[k] = p.color;
-      e.onclick = ev => { if (!moved && MODE !== 'paper') openFeature(fb, ev); };
+    let el = e;
+    if (l.gff){                                 // the digital views: the same shape cut into the grid (chunks.js)
+      el = svgEl('g', {class: 'pc'}, l.gff); el.style.setProperty('--c', col);
+      chunkPaths(el, [f], 'fill', {class: 'poly', 'fill-rule': 'evenodd'});
+      fb.raw = e;
     }
-    fb.el = e;
+    if (baseType(l.type) === 'regions'){
+      const k = fb.ctrl = featCtrl(p), t = k ? (k === 'neutral_zone' ? '#e8e1cf' : printTint(k, p)) : mix(col, PAPER, .3);
+      e.style.setProperty('--tint', t); el.style.setProperty('--tint', t);
+      if (k && /^#[0-9a-f]{6}$/i.test(p.color || '') && !PRINT_COL[k]) PRINT_COL[k] = p.color;
+      el.onclick = ev => { if (!moved && MODE !== 'paper') openFeature(fb, ev); };
+    }
+    fb.el = el;
   } else if (g.type === 'LineString' || g.type === 'MultiLineString'){
     const d = geomD(g);
     if (l.adv){
@@ -194,7 +230,14 @@ function townRank(p){
 function decorate(){
   for (const grp of ['main', '1878', '1913']){
     const sea = VL.find(l => l.grp === grp && l.type === 'sea');
-    if (sea && sea.feats.length){
+    if (sea && sea.feats.length && sea.gf){
+      // ripples: four strokes along the coast, each its own group at its own opacity (pieces opaque inside: no seams)
+      const coast = VL.find(l => l.grp === grp && l.type === 'coastline');
+      const cf = coast && coast.feats.length ? coast.feats : sea.feats;
+      const rg = svgEl('g', {class: 'ripples'}, sea.gf);
+      const ws = [[90, .07], [54, .09], [26, .13], [9, .2]].map(([w, o]) => { const g = svgEl('g', {class: 'rip', 'stroke-width': w}, rg); g.style.setProperty('--o', o); return g; });
+      chunkClipped(G.fdefs, 'csea-' + grp, cf, sea.feats, ws);
+    } else if (sea && sea.feats.length){
       const id = 'clip-sea-' + grp, cp = svgEl('clipPath', {id}, G.defs);
       const ce = svgEl('path', {'clip-rule': 'evenodd'}, cp); ce.setAttribute('d', lodPath(ce, sea.feats));
       const coast = VL.find(l => l.grp === grp && l.type === 'coastline');
@@ -203,7 +246,15 @@ function decorate(){
       [[90, .07], [54, .09], [26, .13], [9, .2]].forEach(([w, o]) => { const e = svgEl('path', {class: 'rip', 'stroke-width': w, 'stroke-opacity': o}, rg); e.setAttribute('d', lodPath(e, cf)); });
     }
     const reg = VL.find(l => l.grp === grp && l.type === 'regions');
-    if (reg){
+    if (reg && reg.gf){
+      const by = {};
+      reg.feats.forEach(f => { const k = f._fb && f._fb.ctrl; if (k && k !== 'neutral_zone') (by[k] = by[k] || []).push(f); });
+      const rg = svgEl('g', {class: 'ribbons'}, reg.gf);
+      Object.entries(by).forEach(([k, fs]) => {
+        const g = svgEl('g', {class: 'ribbon', 'stroke-width': grp === 'main' ? 46 : 22}, rg); g.style.stroke = printEdge(k);
+        chunkClipped(G.fdefs, `crib-${grp}-${k}`, fs, fs, [g]);
+      });
+    } else if (reg){
       const by = {};
       reg.feats.forEach(f => { const k = f._fb && f._fb.ctrl; if (k && k !== 'neutral_zone') (by[k] = by[k] || []).push(f); });
       const rg = svgEl('g', {class: 'ribbons'}, reg.g);
@@ -300,7 +351,7 @@ function flash(fb){ const e = fb.el; if (!e) return; e.classList.remove('flash')
 
 /* ---------------- layer visibility ---------------- */
 const advWarOk = l => !l.adv || typeof WAR === 'undefined' || WAR === 'all' || String(l.war) === WAR;
-function vshow(){ VL.forEach(l => { if (l.g) l.g.style.display = l.on && advWarOk(l) ? '' : 'none'; }); if (typeof buildLegend === 'function') buildLegend(); }
+function vshow(){ VL.forEach(l => { const v = l.on && advWarOk(l) ? '' : 'none'; if (l.g) l.g.style.display = v; if (l.gf) l.gf.style.display = v; (l.gls || []).forEach(g => g.style.display = v); }); if (typeof buildLegend === 'function') buildLegend(); }
 function setLayer(l, v){ l.on = v; l.onBy[modeKey()] = v; }
 function applyModeLayers(){ VL.forEach(l => l.on = l.onBy[modeKey()]); vshow(); if (typeof syncLayerUI === 'function') syncLayerUI(); }
 
@@ -475,14 +526,14 @@ function placeLabels(){
     const sp = o.ls;
     if (o !== SELL && (o.b[2] < vx0 || o.b[0] > vx1 || o.b[3] < vy0 || o.b[1] > vy1)){ o.offView = true; continue; }
     o.offView = false;
-    if (!visible(o)){ o.dt.style.display = 'none'; o.placed = false; continue; }
+    if (!visible(o)){ lwPut(o, false); o.placed = false; continue; }
     let scr = sp.fs * s;
     // every town name gets a readable minimum size; the declutter below then keeps the ones that fit,
     // so towns stay spread evenly at every zoom (Greece's small print no longer vanishes first)
     const boost = (o.c === 'C' ? TOWN_MIN[sp.rank] : o.c === 'I' ? ISLE_MIN[sp.rank] : 0) || MINSCR[sp.rank] || 0;
     if (scr < boost) scr = sp.path ? Math.min(boost, scr * 2.2) : boost;
     scr = Math.min(scr, MAXSCR[sp.rank] || 16, o.c === 'C' || o.c === 'D' ? (o.c === 'C' ? 21 : 13) : 99);
-    if (scr < HIDE_BELOW && o !== SELL){ o.dt.style.display = 'none'; o.placed = false; continue; }
+    if (scr < HIDE_BELOW && o !== SELL){ lwPut(o, false); o.placed = false; continue; }
     cand.push({o, scr, pri: (o === SELL ? 1e6 : 0) + sp.rank * 100 + (o.c === 'I' ? 60 : 0) + Math.min(scr, 40) + sp.imp * 4});
   }
   cand.sort((a, b) => b.pri - a.pri);
@@ -507,11 +558,31 @@ function placeLabels(){
     }
     // zoomed out, a small town on an island shows only if the island's own name made it
     if (!hit && o.c === 'C' && sp.rank <= 3 && s < .25 && o !== SELL){ const isl = isleOf(o); if (isl && !isl.placed) hit = true; }
-    if (hit){ o.dt.style.display = 'none'; o.placed = false; continue; }
+    if (hit){ lwPut(o, false); o.placed = false; continue; }
     ks.forEach(k => { let a = g.get(k); if (!a) g.set(k, a = []); a.push(b); });
-    o.placed = true; o.dt.style.display = '';
-    if (Math.abs(fe - o.dfs) > o.dfs * .015){ o.dfs = fe; o.dt.style.fontSize = fe.toFixed(1) + 'px'; o.dt.style.strokeWidth = (fe * .2).toFixed(1) + 'px'; }
+    o.placed = true; lwPut(o, true, fe);
   }
+  lwStart();
+}
+// 3.18: the names' new sizes reach the page in slices, nearest the middle of the view first (and the selected name at
+// once): a new font size makes the browser lay a name out again, and all of them in one frame was the long pause after
+// each zoom (several hundred ms on a slow laptop). Hidden names cost nothing and go in the first slice.
+const LW = {q: [], raf: 0, n: 110};
+function lwPut(o, on, fe){ LW.q.push([o, on, fe]); }
+function lwApply([o, on, fe]){
+  if (!on){ if (o.dt.style.display !== 'none') o.dt.style.display = 'none'; return; }
+  if (o.dt.style.display) o.dt.style.display = '';
+  if (Math.abs(fe - o.dfs) > o.dfs * .015){ o.dfs = fe; o.dt.style.fontSize = fe.toFixed(1) + 'px'; o.dt.style.strokeWidth = (fe * .2).toFixed(1) + 'px'; }
+}
+function lwStart(){
+  cancelAnimationFrame(LW.raf);
+  const q = LW.q; LW.q = [];
+  const cx = (view.clientWidth / 2 - TX) / S, cy = (view.clientHeight / 2 - TY) / S, d = o => o === SELL ? -1 : Math.hypot((o.b[0] + o.b[2]) / 2 - cx, (o.b[1] + o.b[3]) / 2 - cy);
+  const off = q.filter(w => !w[1]), on = q.filter(w => w[1]).map(w => [d(w[0]), w]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+  off.forEach(lwApply);
+  let i = 0;
+  const step = () => { const e = Math.min(on.length, i + LW.n); for (; i < e; i++) lwApply(on[i]); if (i < on.length) LW.raf = requestAnimationFrame(step); };
+  step();
 }
 // the island a town stands on (its dot inside a small piece of a country polygon), as that island's label; else null
 function isleOf(o){

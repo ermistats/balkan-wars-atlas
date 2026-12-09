@@ -58,14 +58,14 @@ function initSheets(){
 }
 // clip each vector layer to its own map (called after the layers are drawn)
 function clipSheets(){
-  VL.forEach(l => { if (l.g && SHEETS[GRP2AREA[l.grp]]) l.g.setAttribute('clip-path', `url(#clip-sheet-${l.grp})`); });
+  VL.forEach(l => { if (l.g && SHEETS[GRP2AREA[l.grp]]) for (const g of [l.g, l.gf, ...(l.gls || [])]) if (g) g.setAttribute('clip-path', `url(#clip-sheet-${l.grp})`); });
   if (G.army) G.army.setAttribute('clip-path', 'url(#clip-sheet-main)');
   focusFeats();
 }
 // the insets' town dots live in the main towns layer: hidden while the main map is shown alone (they sit over its corner)
 function focusFeats(){
   const off = FOCUS === 'main';
-  FEATS.forEach(fb => { const a = fb.f.properties.area; if (fb.el && fb.l.grp === 'main' && a && a !== 'main') fb.el.classList.toggle('off-focus', off); });
+  FEATS.forEach(fb => { const a = fb.f.properties.area; if (fb.el && fb.l.grp === 'main' && a && a !== 'main'){ fb.el.classList.toggle('off-focus', off); if (fb.raw) fb.raw.classList.toggle('off-focus', off); if (fb.ck) fb.ck.classList.toggle('off-focus', off); } });
 }
 // used by map.js visible(): with one map focused, only that map's names show
 function focusOkLabel(o){
@@ -82,7 +82,6 @@ function focusMap(k, fly){
   if (was && was !== k && (SHEETS[was] || SHEETS[k]) && typeof layoutLettering === 'function') layoutLettering();
   $$('#mapbar [data-focus]').forEach(b => b.classList.toggle('on', b.dataset.focus === k));
   if (k === 'main' && typeof extLayout === 'function') extLayout(true);
-  if (typeof underlayPlace === 'function') underlayPlace();     // the soft picture behind: the wider map only in Main
   if (G.veil){
     const all = polyD([[-4000, -4000], [META.W + 4000, -4000], [META.W + 4000, META.H + 4000], [-4000, META.H + 4000]]);
     if (k === 'all' || k === 'greece') G.veil.setAttribute('d', '');
