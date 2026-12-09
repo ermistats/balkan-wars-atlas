@@ -179,3 +179,8 @@ button.pg-tile:focus-visible{outline:2px solid var(--focus-c);outline-offset:1px
 .eras .era-t{display:block;font:400 14px/1.55 var(--font-read, var(--font));color:var(--text-2);text-wrap:pretty}
 .eras .era-ev.link{cursor:pointer}
 .eras .era-ev.link:hover .era-t{color:var(--text)}
+
+/* 3.17: an event's terms (treaties and settlements without a battle card, panel.js pgEvent) */
+.ev-terms{margin:2px 0 4px;padding:0;list-style:none;display:grid;gap:8px}
+.ev-terms li{position:relative;padding-left:18px;font-size:14px;line-height:1.55;color:var(--text-2,inherit);text-wrap:pretty}
+.ev-terms li::before{content:"";position:absolute;left:3px;top:.62em;width:6px;height:6px;border-radius:1px;transform:rotate(45deg);background:var(--accent,#8a6a3a);opacity:.75}

@@ -479,7 +479,13 @@ function pgEvent(e, extra = {}){
   ];
   let ov = lead(evText(e));
   if (e.result) ov += `<div class="krow"><span>Result</span><b>${esc(e.result)}</b></div>`;
+  // events without a battle card (treaties, armistices, landings...) may carry their own fuller text (3.17):
+  // the setting and what followed in the full version, the terms in both
+  ov += pgF(isec(P2('The setting', 'Το σκηνικό'), para(tx(e, 'background'))));
+  const terms = tx(e, 'terms');
+  if (Array.isArray(terms) && terms.length) ov += isec(P2('The terms', 'Οι όροι'), `<ul class="ev-terms">${terms.map(t => `<li>${typeof lk === 'function' ? lk(t) : esc(t)}</li>`).join('')}</ul>`);
   ov += isec('Why it mattered', para(tx(e, 'significance')));
+  ov += pgF(isec(P2('Aftermath', 'Τι ακολούθησε'), para(tx(e, 'aftermath'))));
   ov += pgF(evCmdSec(e));
   if (e.forces || e.casualties) ov += pgF(isec('Forces &amp; losses', (e.forces ? `<div class="krow"><span>Forces</span><b>${esc(e.forces)}</b></div>` : '') + (e.casualties ? `<div class="krow"><span>Casualties</span><b>${esc(e.casualties)}</b></div>` : '')));
   ov += pgF(evHistRow(e));
