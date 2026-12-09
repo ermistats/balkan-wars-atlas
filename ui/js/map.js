@@ -2,22 +2,22 @@
 'use strict';
 
 const CATS = {
-  C:{n:'Cities & towns', g:'Πόλεις', col:'#c62828'},
-  P:{n:'Countries & regions', g:'Χώρες/περιοχές', col:'#2e7d32'},
-  S:{n:'Seas, gulfs, lakes', g:'Θάλασσες/λίμνες', col:'#00838f'},
-  R:{n:'Rivers', g:'Ποταμοί', col:'#1565c0'},
-  M:{n:'Mountains', g:'Όρη', col:'#795548'},
-  I:{n:'Islands', g:'Νησιά', col:'#00897b'},
-  D:{n:'Dates', g:'Ημερομηνίες', col:'#c2185b'},
-  E:{n:'Naval battles', g:'Ναυμαχίες', col:'#3949ab'},
-  B:{n:'Border-year notes', g:'Σύνορα/έτη', col:'#ef6c00'},
-  L:{n:'Legend & title', g:'Υπόμνημα/τίτλος', col:'#455a64'},
-  G:{n:'Grid degrees', g:'Μοίρες', col:'#757575'},
-  Y:{n:'Symbols', g:'Σύμβολα', col:'#8e24aa'},
-  H:{n:'Handwritten marks', g:'Χειρόγραφα', col:'#f9a825'},
+  C:{n:'Πόλεις και κωμοπόλεις', g:'Πόλεις', col:'#c62828'},
+  P:{n:'Χώρες και περιοχές', g:'Χώρες/περιοχές', col:'#2e7d32'},
+  S:{n:'Θάλασσες, κόλποι, λίμνες', g:'Θάλασσες/λίμνες', col:'#00838f'},
+  R:{n:'Ποταμοί', g:'Ποταμοί', col:'#1565c0'},
+  M:{n:'Όρη', g:'Όρη', col:'#795548'},
+  I:{n:'Νησιά', g:'Νησιά', col:'#00897b'},
+  D:{n:'Ημερομηνίες', g:'Ημερομηνίες', col:'#c2185b'},
+  E:{n:'Ναυμαχίες', g:'Ναυμαχίες', col:'#3949ab'},
+  B:{n:'Σημειώσεις συνόρων και ετών', g:'Σύνορα/έτη', col:'#ef6c00'},
+  L:{n:'Υπόμνημα και τίτλος', g:'Υπόμνημα/τίτλος', col:'#455a64'},
+  G:{n:'Μοίρες καννάβου', g:'Μοίρες', col:'#757575'},
+  Y:{n:'Σύμβολα', g:'Σύμβολα', col:'#8e24aa'},
+  H:{n:'Χειρόγραφα σημάδια', g:'Χειρόγραφα', col:'#f9a825'},
 };
-const AREAS = {main:'Main map', inset1878:'1878 inset', inset1913:'1913 inset', title:'Title'};
-const AREA_LONG = {main:'Main map', inset1878:'Inset · San Stefano treaty (1878)', inset1913:'Inset · borders after the wars (1913)', title:'Title & publisher blocks'};
+const AREAS = {main:'Κύριος χάρτης', inset1878:'Ένθετο 1878', inset1913:'Ένθετο 1913', title:'Τίτλος'};
+const AREA_LONG = {main:'Κύριος χάρτης', inset1878:'Ένθετο · Συνθήκη του Αγίου Στεφάνου (1878)', inset1913:'Ένθετο · τα σύνορα μετά τους πολέμους (1913)', title:'Τίτλος και στοιχεία έκδοσης'};
 // main-map frame and legend box (from vectors/REPORT.md)
 // bottom extended from 8830 (printed neat line) to the 1913 inset's bottom edge, then (south_ext) beyond the sheet to Crete, the Dodecanese and Kastellorizo,
 // and (east_strip, east_strip.py) right of the printed edge x 11895 to 12950, so the main map is a full rectangle
@@ -90,20 +90,20 @@ function refresh(){
       const t = svgEl('text', {x: x0, y: y0 - 8, 'font-size': h, fill: CATS[o.c].col}, G.texts); t.textContent = labelText(o);
     }
   }
-  setHud(`${n} of ${LABELS.length} labels`);
+  setHud(`${n} από ${LABELS.length} επιγραφές`);
   if (typeof renderPlaces === 'function') renderPlaces();
   settleSoon();
 }
 
 /* ---------------- tooltip ---------------- */
-const VERD = {match:'✓ matches history', partial:'≈ partly matches', mismatch:'✗ differs from history', not_on_map:'not printed on the map', unverified:'? date not yet verified'};
-const VERD_SHORT = {match:'✓ match', partial:'≈ partial', mismatch:'✗ differs', not_on_map:'∅ not on map', unverified:'? unverified'};
+const VERD = {match:'✓ συμφωνεί με την ιστορία', partial:'≈ συμφωνεί εν μέρει', mismatch:'✗ διαφέρει από την ιστορία', not_on_map:'δεν τυπώνεται στον χάρτη', unverified:'? η ημερομηνία δεν έχει ελεγχθεί'};
+const VERD_SHORT = {match:'✓ συμφωνεί', partial:'≈ εν μέρει', mismatch:'✗ διαφέρει', not_on_map:'∅ εκτός χάρτη', unverified:'? ανεπαλήθευτο'};
 function showTip(o, e){
   const c = CATS[o.c];
   let h = `<div class="c">${c.n} · ${c.g}</div><div class="t">${esc(labelText(o))}</div>`;
-  if (o.c === 'D'){ if (o.p) h += `<div class="n">at ${esc(o.p)}</div>`; if (o.g) h += `<div class="n">modern calendar: ${esc(fmtD(o.g))}</div>`; }
-  const mn = modernName(o); if (mn) h += `<div class="n">today: ${esc(mn)}</div>`;
-  if (o.ev && o.ev.length) h += `<div class="n">${esc(o.ev[0].title_en || '')}${o.ev.length > 1 ? ` (+${o.ev.length - 1})` : ''}</div>`;
+  if (o.c === 'D'){ if (o.p) h += `<div class="n">τόπος: ${esc(o.p)}</div>`; if (o.g) h += `<div class="n">νέο ημερολόγιο: ${esc(fmtD(o.g))}</div>`; }
+  const mn = modernName(o); if (mn) h += `<div class="n">σήμερα: ${esc(mn)}</div>`;
+  if (o.ev && o.ev.length) h += `<div class="n">${esc(typeof evTitle === 'function' ? evTitle(o.ev[0]) : o.ev[0].title_el || o.ev[0].title_en || '')}${o.ev.length > 1 ? ` (+${o.ev.length - 1})` : ''}</div>`;
   tipHTML(h, e);
 }
 function tipHTML(h, e){ tip.innerHTML = h; tip.style.display = 'block'; moveTip(e); }
@@ -115,10 +115,12 @@ function moveTip(e){
   tip.style.left = x + 'px'; tip.style.top = y + 'px';
 }
 const hideTip = () => { tip.style.display = 'none'; };
+// 3.19: of a modern name given as "English / local", the Greek form when there is one, else the first
+const mnPick = (...xs) => { const ps = xs.filter(Boolean).flatMap(s => String(s).split(' / ')).map(s => s.trim()).filter(Boolean); return ps.find(s => /[Ͱ-Ͽ]/.test(s)) || ps[0] || ''; };
 function modernName(o){
   const d = o.pk && DOSS[o.pk], p = o.place, h = o.hist;
-  if (d && d.names && d.names.modern_en) return d.names.modern_en + (d.names.modern_local && d.names.modern_local !== d.names.modern_en ? ' / ' + d.names.modern_local : '') + (d.country_today ? ', ' + d.country_today : '');
-  if (p && p.modern_name) return p.modern_name + (p.modern_name_local && p.modern_name_local !== p.modern_name ? ' / ' + p.modern_name_local : '') + (p.country_today ? ', ' + p.country_today : '') + (p.identified === false ? ' (uncertain)' : '');
+  if (d && d.names && d.names.modern_en) return mnPick(d.names.modern_en, d.names.modern_local) + (d.country_today ? ', ' + d.country_today : '');
+  if (p && p.modern_name) return mnPick(p.modern_name, p.modern_name_local) + (p.country_today ? ', ' + p.country_today : '') + (p.identified === false ? ' (αβέβαιο)' : '');
   if (h && h.modern_name && !/^n\/a/.test(h.modern_name)) return h.modern_name + (h.country_today && h.country_today !== 'n/a' ? ', ' + h.country_today : '');
   return '';
 }
@@ -182,7 +184,7 @@ function fitHighlight(){
 function paintCallout(){
   const c = $('#callout');
   if (!CALL || !CALL.title){ c.hidden = true; return; }
-  c.innerHTML = `<button class="co-main" title="Show the details in the Info tab"><b>${esc(CALL.title)}</b>${CALL.sub ? `<span>${esc(CALL.sub)}</span>` : ''}</button><button class="co-x" title="Clear (Esc)" aria-label="Clear">×</button>`;
+  c.innerHTML = `<button class="co-main" title="Λεπτομέρειες στην καρτέλα Ιστορικό"><b>${esc(CALL.title)}</b>${CALL.sub ? `<span>${esc(CALL.sub)}</span>` : ''}</button><button class="co-x" title="Καθαρισμός (Esc)" aria-label="Καθαρισμός">×</button>`;
   c.hidden = false;
   c.querySelector('.co-main').onclick = () => { setTab('info'); if (isNarrow()) setSheet('half'); };   // setTab also opens a collapsed panel
   c.querySelector('.co-x').onclick = () => closeSelection();
@@ -244,9 +246,9 @@ function setMode(m){
   $('#optBoxes').checked = m === 'paper';
   if (typeof applyModeLayers === 'function') applyModeLayers();
   if (m === 'paper' && typeof lodRaw === 'function') lodRaw();
-  const hint = {paper:'The photographed wall map. Turn on vector layers below to draw on top of it.',
-    digital:'The map redrawn from the vector layers and the transcribed lettering.',
-    blend:'The scan shown faintly under the redrawn map.'}[m];
+  const hint = {paper:'Ο φωτογραφημένος χάρτης τοίχου. Άναψε διανυσματικά επίπεδα παρακάτω για να σχεδιαστούν από πάνω.',
+    digital:'Ο χάρτης ξανασχεδιασμένος από τα διανυσματικά επίπεδα και τη μεταγραμμένη γραφή.',
+    blend:'Η σάρωση αχνά κάτω από τον ξανασχεδιασμένο χάρτη.'}[m];
   $('#modeHint').textContent = hint;
   $('#scanRow').hidden = m !== 'blend';
   refresh(); render(); settleSoon(true);

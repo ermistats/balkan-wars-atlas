@@ -53,7 +53,7 @@ function initWar(){
   const bar = $('#warbar');
   if (bar){
     // collapsed: one pill with the current choice; open: the three choices
-    bar.innerHTML = `<button class="wb-cur" type="button" title="Choose which war to show" aria-haspopup="menu"><span id="wbCur"></span><svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg></button>` +
+    bar.innerHTML = `<button class="wb-cur" type="button" title="Διάλεξε ποιον πόλεμο θα δεις" aria-haspopup="menu"><span id="wbCur"></span><svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg></button>` +
       `<div class="wb-opts"><button data-war="all" title="Και οι δύο πόλεμοι">Και οι δύο πόλεμοι</button>` +
       `<button data-war="1" title="Οκτώβριος 1912 – Μάιος 1913: η Βαλκανική Συμμαχία κατά της Οθωμανικής Αυτοκρατορίας"><b>Α΄</b> Βαλκανικός Πόλεμος <span>1912–13</span></button>` +
       `<button data-war="2" title="Ιούνιος – Ιούλιος 1913: η Βουλγαρία κατά Σερβίας, Ελλάδας, Ρουμανίας και Οθωμανών"><b>Β΄</b> Βαλκανικός Πόλεμος <span>1913</span></button></div>`;

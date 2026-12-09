@@ -10,7 +10,7 @@
     getJ('history/dossiers.json', {}), getJ('insets/dossiers.json', {}), getJ('history/phases.json', []),
     getJ('vectors/label_layout.json', {}), getJ('vectors/georef.json', null), getJ('vectors/extra_labels.json', [])]);
   performance.mark('bw:data');                                   // boot timings (performance.getEntriesByType('mark'))
-  if (!m || !l){ setHud('Could not load tiles/meta.json or labels.json. Reload the page.'); return; }
+  if (!m || !l){ setHud('Δεν φορτώθηκαν τα tiles/meta.json ή labels.json. Ανανέωσε τη σελίδα.'); return; }
   META = m; LABELS = l; GEOREF = georef; LAYOUT = layout && typeof layout === 'object' ? layout : {};
   // lettering added for the parts drawn beyond the printed frame (not on the print)
   if (Array.isArray(xl)) xl.forEach(x => {

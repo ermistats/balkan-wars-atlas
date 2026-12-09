@@ -56,7 +56,7 @@ async function loadVectors(){
       feats.forEach(f => { const p = f.properties || {}, k = (p.army || 'unknown') + '|' + (p.war || 1); (by[k] = by[k] || []).push(f); });
       Object.entries(by).sort().forEach(([k, fs]) => { const [a, w] = k.split('|');
         VL.push({...base, key: dir + 'adv_' + k, adv: true, army: a, war: +w, color: armyCol(a),
-          title: `${ARMY_NAME[a] || a} army`, title_el: `${ARMY_NAME_EL[a] || a} στρατός`, feats: fs,
+          title: `${ARMY_NAME_EL[a] || a} στρατός`, title_el: `${ARMY_NAME_EL[a] || a} στρατός`, feats: fs,
           onBy: {paper: grp === 'main', digital: true}}); });
     } else {
       VL.push({...base, key: dir + m.layer, feats,
@@ -65,9 +65,11 @@ async function loadVectors(){
   }
   // the main map's neat line (not in the data: from the frame given in vectors/REPORT.md)
   if (VL.some(l => l.grp === 'main'))
-    VL.push({type: 'frame', layer: 'frame', key: 'main_frame', geom: 'Polygon', color: '#2a231c', title: 'Map frame', title_el: 'Πλαίσιο', grp: 'main', theme: 'reference',
+    VL.push({type: 'frame', layer: 'frame', key: 'main_frame', geom: 'Polygon', color: '#2a231c', title: 'Πλαίσιο', title_el: 'Πλαίσιο', grp: 'main', theme: 'reference',
       feats: [{type: 'Feature', properties: {name: 'Main map frame'}, geometry: {type: 'Polygon', coordinates: [[...MAIN_FRAME, MAIN_FRAME[0]]]}}], onBy: {paper: false, digital: true}});
   VL.forEach(l => l.on = l.onBy[modeKey()]);
+  // 3.19: the UI is Greek: every layer shows its Greek title (the English kept as title_en)
+  VL.forEach(l => { if (l.title_el && l.title !== l.title_el){ l.title_en = l.title; l.title = l.title_el; } });
   drawVectors();
 }
 
@@ -310,16 +312,16 @@ function clearRouteHot(){ G.army && G.army.classList.remove('hot'); $$('#g-army 
 /* ---------------- feature hover/click ---------------- */
 function featTitle(fb){
   const p = fb.f.properties, l = fb.l;
-  if (l.adv) return p.name_en || p.name_el ? tx(p, 'name') : `${ARMY_NAME[l.army] || l.army} army · ${l.war === 1 ? 'First' : 'Second'} Balkan War`;
-  if (l.type === 'towns'){ const o = (p.label_ids || []).map(i => byId[i]).find(Boolean); return (o ? o.t : p.name) || 'Town'; }
-  if (l.type === 'regions'){ const k = fb.ctrl; return k ? ctrlName(k) + (p.kind && /1912/.test(p.kind) ? ' (1912)' : '') : (p.name || 'Region'); }
+  if (l.adv) return p.name_en || p.name_el ? tx(p, 'name') : `${ARMY_NAME_EL[l.army] || l.army} στρατός · ${l.war === 1 ? 'Α΄' : 'Β΄'} Βαλκανικός Πόλεμος`;
+  if (l.type === 'towns'){ const o = (p.label_ids || []).map(i => byId[i]).find(Boolean); return (o ? o.t : p.name) || 'Πόλη'; }
+  if (l.type === 'regions'){ const k = fb.ctrl; return k ? ctrlName(k) + (p.kind && /1912/.test(p.kind) ? ' (1912)' : '') : (p.name || 'Περιοχή'); }
   return (p.name ? p.name + ' · ' : '') + l.title;
 }
 function hookFeat(el, fb){
   el.onmouseenter = e => {
     if (fb.l.adv) routeHot(fb, true);
     const p = fb.f.properties, ls = (p.label_ids || []).map(i => byId[i]).filter(Boolean);
-    tipHTML(`<div class="c">${esc(fb.l.title)}${fb.l.adv ? ' · ' + (fb.l.war === 1 ? '1st' : '2nd') + ' war' : ''}</div><div class="t">${esc(featTitle(fb))}</div>`
+    tipHTML(`<div class="c">${esc(fb.l.title)}${fb.l.adv ? ' · ' + (fb.l.war === 1 ? 'Α΄' : 'Β΄') + ' πόλεμος' : ''}</div><div class="t">${esc(featTitle(fb))}</div>`
       + (ls.length && !fb.l.adv ? '' : ls.length ? `<div class="n">${ls.slice(0, 6).map(o => esc(o.t)).join(' · ')}</div>` : ''), e);
   };
   el.onmousemove = moveTip;
@@ -640,48 +642,48 @@ function buildLegend(){
   const el = $('#legend');
   const dig = MODE !== 'paper', rows = [];
   const sec = (t, items, cls) => { if (items.length) rows.push(`<div class="lg-s${cls ? ' ' + cls : ''}"><div class="lg-st">${t}</div>${items.join('')}</div>`); };
-  const it = (sw, t, sub) => `<div class="lg-i">${sw}<span>${esc(t)}${sub ? `<i>${esc(sub)}</i>` : ''}</span></div>`;
+  const it = (sw, t, sub) => `<div class="lg-i">${sw}<span>${esc(t)}${sub && sub !== t ? `<i>${esc(sub)}</i>` : ''}</span></div>`;
   const on = t => VL.some(l => l.on && l.type === t);
   // stage overlay
   if (typeof STG !== 'undefined' && STG.on && STG.cur){
     const fc = STG.cur.fc, kinds = new Set((fc.features || []).map(f => f.properties && f.properties.kind));
     const ctrls = [...new Set((fc.features || []).filter(f => f.properties && f.properties.kind === 'control').map(f => ctrlKey(f.properties.controller)).filter(Boolean))];
-    sec('Stage · ' + esc(STG.cur.s.title_en || ''), [
-      ...ctrls.map(k => it(`<span class="sq" style="background:${tint(CTRL[k], .35)};border-color:${CTRL[k]}"></span>`, ctrlName(k), ctrlName(k, 'el'))),
-      kinds.has('change') ? it(`<span class="sq hatch"></span>`, 'Changed hands', 'since the previous stage') : '',
-      kinds.has('front') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 8H38" stroke="#6d1a12" stroke-width="2.4"/><path d="M6 8l3-5 3 5M18 8l3-5 3 5M30 8l3-5 3 5" fill="#6d1a12"/></svg>`, 'Front line') : '',
-      kinds.has('siege') ? it(symSwatch('siege', 'style="--def:#eee;--bes:#6d1a12"'), 'Siege') : '',
-      kinds.has('line') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 6H38" stroke="#1d1a17" stroke-width="2.2" stroke-dasharray="8 3 2 3"/></svg>`, 'Treaty line') : ''
+    sec('Στιγμιότυπο · ' + esc(STG.cur.s.title_el || STG.cur.s.title_en || ''), [
+      ...ctrls.map(k => it(`<span class="sq" style="background:${tint(CTRL[k], .35)};border-color:${CTRL[k]}"></span>`, ctrlName(k))),
+      kinds.has('change') ? it(`<span class="sq hatch"></span>`, 'Άλλαξε χέρια', 'από το προηγούμενο στιγμιότυπο') : '',
+      kinds.has('front') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 8H38" stroke="#6d1a12" stroke-width="2.4"/><path d="M6 8l3-5 3 5M18 8l3-5 3 5M30 8l3-5 3 5" fill="#6d1a12"/></svg>`, 'Γραμμή μετώπου') : '',
+      kinds.has('siege') ? it(symSwatch('siege', 'style="--def:#eee;--bes:#6d1a12"'), 'Πολιορκία') : '',
+      kinds.has('line') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 6H38" stroke="#1d1a17" stroke-width="2.2" stroke-dasharray="8 3 2 3"/></svg>`, 'Γραμμή συνθήκης') : ''
     ].filter(Boolean), 'stg');
   }
   // armies by war
   for (const w of [1, 2]){
     const ls = VL.filter(l => l.adv && l.on && l.war === w && l.grp === 'main' && advWarOk(l));
-    sec(w === 1 ? 'First Balkan War · Α΄ πόλεμος' : 'Second Balkan War · Β΄ πόλεμος',
+    sec(w === 1 ? 'Α΄ Βαλκανικός Πόλεμος' : 'Β΄ Βαλκανικός Πόλεμος',
       ls.map(l => { const dot = l.feats.some(f => String(f.properties.line_style || '').startsWith('dotted'));
         // a layer with no printed line at all (e.g. Bulgarian moves of the 2nd war, Ottoman moves of the 1st): fainter swatch, flagged
         const added = l.feats.every(f => f.properties.printed === false);
         return it(lineSwatch(l.color, dot ? 'dot' : w === 2 ? 'w2' : '', true, added ? .78 : 1), l.title,
-          added ? `${l.title_el} · not on the print` : l.title_el); }));
+          added ? `${l.title_el} · όχι στο έντυπο` : l.title_el); }));
   }
   const navOn = VL.some(l => l.adv && l.on && l.grp === 'main' && advWarOk(l) && l.feats.some(f => f.properties.line_style === 'naval'));
-  sec('Operations', [
-    navOn ? it(lineSwatch('#3a4660', 'nav'), 'Naval movement (not on the print)', 'Ναυτική κίνηση') : '',
-    on('battles') ? it(symSwatch('battle'), 'Main battle', 'Κυριώτεραι μάχαι') : '',
-    on('naval_battles') ? it(symSwatch('naval'), 'Naval battle', 'Ναυμαχία') : '',
-    on('landings') ? it(symSwatch('landing'), 'Amphibious landing', 'Απόβασις') : ''
+  sec('Επιχειρήσεις', [
+    navOn ? it(lineSwatch('#3a4660', 'nav'), 'Ναυτική κίνηση (όχι στο έντυπο)', 'Ναυτική κίνηση') : '',
+    on('battles') ? it(symSwatch('battle'), 'Κυριότερη μάχη', 'Κυριώτεραι μάχαι') : '',
+    on('naval_battles') ? it(symSwatch('naval'), 'Ναυμαχία', 'Ναυμαχία') : '',
+    on('landings') ? it(symSwatch('landing'), 'Απόβαση', 'Απόβασις') : ''
   ].filter(Boolean));
   if (dig){
     const tw = on('towns') ? [
-      it(`<svg class="lsw" viewBox="-8 -8 16 16" width="16" height="16"><circle r="6" fill="#f6efdc" stroke="#2a231c" stroke-width="1.8"/><circle r="2.4" fill="#2a231c"/></svg>`, 'Capital'),
-      it(`<svg class="lsw" viewBox="-8 -8 16 16" width="16" height="16"><circle r="4.6" fill="#2a231c" stroke="#f6efdc" stroke-width="1.2"/></svg>`, 'City'),
-      it(`<svg class="lsw" viewBox="-8 -8 16 16" width="16" height="16"><circle r="3" fill="#2a231c" stroke="#f6efdc" stroke-width="1"/></svg>`, 'Town')
+      it(`<svg class="lsw" viewBox="-8 -8 16 16" width="16" height="16"><circle r="6" fill="#f6efdc" stroke="#2a231c" stroke-width="1.8"/><circle r="2.4" fill="#2a231c"/></svg>`, 'Πρωτεύουσα'),
+      it(`<svg class="lsw" viewBox="-8 -8 16 16" width="16" height="16"><circle r="4.6" fill="#2a231c" stroke="#f6efdc" stroke-width="1.2"/></svg>`, 'Πόλη'),
+      it(`<svg class="lsw" viewBox="-8 -8 16 16" width="16" height="16"><circle r="3" fill="#2a231c" stroke="#f6efdc" stroke-width="1"/></svg>`, 'Κωμόπολη')
     ] : [];
     const reg = !STG.on && on('regions') ? [...new Set(VL.filter(l => l.type === 'regions' && l.on && l.grp === 'main').flatMap(l => l.feats.map(f => f._fb && f._fb.ctrl)).filter(k => k && k !== 'neutral_zone'))]
       .map(k => it(`<span class="sq" style="background:${printTint(k)};border-color:${printEdge(k)}"></span>`, ctrlName(k) + ' (1912)')) : [];
-    sec('Map', [...tw,
-      on('borders') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 6H38" stroke="#4a3b30" stroke-width="1.8" stroke-dasharray="7 3 1.5 3"/></svg>`, 'Frontier, 1912') : '',
-      on('rivers') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 8C12 2 22 10 38 4" stroke="#3f78a6" stroke-width="1.6" fill="none"/></svg>`, 'River') : '',
+    sec('Χάρτης', [...tw,
+      on('borders') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 6H38" stroke="#4a3b30" stroke-width="1.8" stroke-dasharray="7 3 1.5 3"/></svg>`, 'Σύνορα του 1912') : '',
+      on('rivers') ? it(`<svg class="lsw" viewBox="0 0 40 12" width="40" height="12"><path d="M2 8C12 2 22 10 38 4" stroke="#3f78a6" stroke-width="1.6" fill="none"/></svg>`, 'Ποταμός') : '',
       ...reg].filter(Boolean));
   }
   // bottom right above the timeline dock (desktop), a pill at the top left (phone); its header folds it to one line.
@@ -691,7 +693,7 @@ function buildLegend(){
   // stage, the war) keeps the legend folded or open as it is
   el.classList.toggle('min', el.dataset.user ? el.dataset.user === 'min' : el.dataset.lgFix ? el.classList.contains('min') : lgAuto());
   if (!el.dataset.lgFix && lgBooted()) el.dataset.lgFix = '1';
-  el.innerHTML = `<button class="lg-h" title="Show or hide the legend"><b>Legend</b><span>Υπόμνημα</span><svg viewBox="0 0 20 20"><path d="m5 12.5 5-5 5 5"/></svg></button><div class="lg-b">${rows.join('')}</div>`;
+  el.innerHTML = `<button class="lg-h" title="Εμφάνιση ή απόκρυψη του υπομνήματος"><b>Υπόμνημα</b><svg viewBox="0 0 20 20"><path d="m5 12.5 5-5 5 5"/></svg></button><div class="lg-b">${rows.join('')}</div>`;
   el.querySelector('.lg-h').onclick = () => {
     const m = el.classList.toggle('min'); el.dataset.user = m ? 'min' : 'open'; localStorage.setItem('bw.legend', m ? 'min' : '');
     if (typeof shellInsets === 'function') shellInsets({recenter: true});     // the free area may count the open legend

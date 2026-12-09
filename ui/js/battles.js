@@ -12,7 +12,7 @@ const BC_T = {
     killed: 'killed', wounded: 'wounded', captured: 'captured', other: 'other / unsplit', sides: 'The sides', commanders: 'Commanders', units: 'Main formations',
     setting: 'The setting', unfold: 'How it unfolded', outcome: 'Outcome', why: 'Why it mattered', after: 'Aftermath', routes: 'Army routes in this fight',
     places: 'Places', watch: '▶ Watch it on the map', watchT: 'Open the day-by-day playback on this date', play: 'Show this day in the playback',
-    conf: 'Confidence', confv: {high: 'high', medium: 'medium', low: 'low'}, numbers: 'About the numbers', sources: 'Card sources', os: 'O.S.',
+    conf: 'Confidence', confv: {high: 'high', medium: 'medium', low: 'low'}, numbers: 'About the numbers', sources: 'Card sources', os: 'π.η.',
     more: 'Also here', partial: 'at least', approx: 'c.'},
   el: {battle: 'Μάχη', siege: 'Πολιορκία', naval: 'Ναυμαχία', vs: 'εναντίον', strength: 'Δύναμη', losses: 'Απώλειες', unknown: 'άγνωστο',
     killed: 'νεκροί', wounded: 'τραυματίες', captured: 'αιχμάλωτοι', other: 'άλλες / χωρίς ανάλυση', sides: 'Οι αντίπαλοι', commanders: 'Διοικητές', units: 'Κύριοι σχηματισμοί',

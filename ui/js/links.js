@@ -193,12 +193,14 @@ function kbClick(e){
 /* ---------- backlinks: who mentions this page ---------- */
 function kbDocs(){
   const docs = [];
+  // 3.19: the Greek texts are scanned (the snippets are shown in a Greek UI); the English where a text has no Greek
+  const g = (o, b) => o ? o[b + '_el'] || o[b + '_en'] || '' : '';
   const put = (kind, key, title, texts) => docs.push({kind, key, title, text: texts.filter(Boolean).join('\n')});
-  Object.entries(DOSS).forEach(([k, d]) => put('place', k, placeTitle(d), [d.overview_en, d.before_1912_en, d.war1_en, d.war2_en, d.after_1913_en, d.war_aims_en, d.gains_losses_en, ...(d.timeline || []).map(t => t.text_en)]));
-  Object.entries(KB.people).forEach(([k, p]) => put('person', k, kbName(p), [p.overview_en, p.war1_en, p.war2_en, p.after_en]));
-  EVENTS.forEach(e => put('event', e.id, evTitle(e), [e.event, e.significance_en, e.title_en]));
-  FEATS.filter(fb => fb.l.adv && fb.f.properties.route_id).forEach(fb => { const p = fb.f.properties; put('route', p.route_id, featTitle(fb), [p.summary_en, p.outcome_en, p.name_en]); });
-  PHASES.forEach(ph => put('phase', ph.id, tx(ph, 'title'), [ph.summary_en]));
+  Object.entries(DOSS).forEach(([k, d]) => put('place', k, placeTitle(d), ['overview', 'before_1912', 'war1', 'war2', 'after_1913', 'war_aims', 'gains_losses'].map(b => g(d, b)).concat((d.timeline || []).map(t => g(t, 'text')))));
+  Object.entries(KB.people).forEach(([k, p]) => put('person', k, kbName(p), ['overview', 'war1', 'war2', 'after'].map(b => g(p, b))));
+  EVENTS.forEach(e => put('event', e.id, evTitle(e), [e.event_el || e.event, g(e, 'significance'), e.title_el || e.title_en]));
+  FEATS.filter(fb => fb.l.adv && fb.f.properties.route_id).forEach(fb => { const p = fb.f.properties; put('route', p.route_id, featTitle(fb), [g(p, 'summary'), g(p, 'outcome'), g(p, 'name')]); });
+  PHASES.forEach(ph => put('phase', ph.id, tx(ph, 'title'), [g(ph, 'summary')]));
   return docs;
 }
 // built in idle time after the boot (kbBuildBackIdle), in slices; a page that needs it sooner finishes it at once
@@ -251,7 +253,7 @@ function kbFinishBack(map){
     (p.via || []).forEach(i => DOSS[i] && link('route', p.route_id, featTitle(fb), 'place', i));
     (p.event_ids || []).forEach(i => evById[i] && link('route', p.route_id, featTitle(fb), 'event', i)); });
 }
-const KIND_T = {person: 'People', place: 'Places', event: 'Events', route: 'Army routes', phase: 'Phases of the war'};
+const KIND_T = {person: 'Πρόσωπα', place: 'Τόποι', event: 'Γεγονότα', route: 'Πορείες στρατών', phase: 'Φάσεις του πολέμου'};
 // the number of pages that mention this one (tab and tile counts)
 function backlinksCount(kind, key){
   if (!KB.ready) return 0;
@@ -268,7 +270,7 @@ function backlinks(kind, key, opts = {}){
   a.forEach(x => (by[x.kind] = by[x.kind] || []).push(x));
   const body = Object.keys(KIND_T).filter(k => by[k]).map(k => `<div class="bl-g"><div class="bl-gh">${KIND_T[k]} <em>${by[k].length}</em></div>${by[k].slice(0, 40).map(x =>
     `<button class="bl" data-xk="${x.kind}" data-xt="${esc(x.key)}"><b>${esc(x.title)}</b>${x.snip ? `<span>${esc(x.snip.length > 220 ? x.snip.slice(0, 217) + '…' : x.snip)}</span>` : ''}</button>`).join('')}</div>`).join('');
-  return `<details class="isec backl"${opts.open ? ' open' : ''}><summary class="sh">Linked mentions (${a.length})</summary>${body}</details>`;
+  return `<details class="isec backl"${opts.open ? ' open' : ''}><summary class="sh">Αναφορές σε άλλες σελίδες (${a.length})</summary>${body}</details>`;
 }
 
 /* ---------- people pages ---------- */
@@ -279,11 +281,11 @@ function openPerson(key){
 }
 function infoPerson(key){
   const p = KB.people[key]; if (!p) return '';
-  KB.self = {kind: 'person', target: key};
+  KB.self = {kind: 'πρόσωπο', target: key};
   const n = p.names || {}, side = ctrlKey(p.side), col = side && CTRL[side];
   const alt = [LANG === 'el' ? n.en : n.el, n.local, ...(n.other || [])].filter((x, i, a) => x && x !== kbName(p) && a.indexOf(x) === i);
   const life = [p.born, p.died].filter(Boolean).map(String).map(s => s.slice(0, 4)).join('–');
-  const head = pgHead({kicker: `person${side ? ' · ' + esc(ctrlName(side, LANG)) : ''}${life ? ' · ' + esc(life) : ''}`, title: kbName(p),
+  const head = pgHead({kicker: `πρόσωπο${side ? ' · ' + esc(ctrlName(side, LANG)) : ''}${life ? ' · ' + esc(life) : ''}`, title: kbName(p),
     sub: esc([tx(p, 'role'), alt.slice(0, 2).join(' · ')].filter(Boolean).join(' · ')), accent: col});
   const evs = (p.event_ids || []).map(i => evById[i]).filter(Boolean).sort((a, b) => evDate(a).localeCompare(evDate(b)));
   const rs = (p.route_ids || []).map(routeFeat).filter(Boolean);
@@ -299,13 +301,13 @@ function infoPerson(key){
   // short: who they were in the wars and one line per era; full: the whole biography (panel.js pgSF)
   const ovL = para(tx(p, 'overview')).replace('class="ip"', 'class="ip lead"');
   let ov = pgSF(tx(p, 'brief') ? para(tx(p, 'brief')).replace('class="ip"', 'class="ip lead"') : '', ovL);
-  const eras = [['war1', 'First Balkan War'], ['war2', 'Second Balkan War'], ['after', 'Afterwards']].map(([k, t]) => [t, tx(p, k), k]).filter(x => x[1]);
-  if (eras.length) ov += isec('In the wars', `<ol class="eras">${eras.map(([t, s, k]) => `<li class="era-${k === 'after' ? 'after_1913' : k}${tx(p, 'brief') && k !== 'after' ? ' pg-f' : ''}"><b>${t}</b>${pgSF(`<p>${lk(brief(p, k))}</p>`, `<p>${lk(s)}</p>`)}</li>`).join('')}</ol>`);
+  const eras = [['war1', 'Α΄ Βαλκανικός Πόλεμος'], ['war2', 'Β΄ Βαλκανικός Πόλεμος'], ['after', 'Μετά τους πολέμους']].map(([k, t]) => [t, tx(p, k), k]).filter(x => x[1]);
+  if (eras.length) ov += isec('Στους πολέμους', `<ol class="eras">${eras.map(([t, s, k]) => `<li class="era-${k === 'after' ? 'after_1913' : k}${tx(p, 'brief') && k !== 'after' ? ' pg-f' : ''}"><b>${t}</b>${pgSF(`<p>${lk(brief(p, k))}</p>`, `<p>${lk(s)}</p>`)}</li>`).join('')}</ol>`);
   let ev = '';
-  if (evs.length) ev += isec(`Events (${evs.length})`, `<div class="evl">${evs.map(evRow).join('')}</div>`);
-  if (rs.length) ev += isec('Army routes', `<div class="chips">${rs.map(fb => `<button class="chip" data-xk="route" data-xt="${esc(fb.f.properties.route_id)}"><i style="background:${fb.l.color}"></i>${esc(featTitle(fb).slice(0, 48))}</button>`).join('')}</div>`);
+  if (evs.length) ev += isec(`Γεγονότα (${evs.length})`, `<div class="evl">${evs.map(evRow).join('')}</div>`);
+  if (rs.length) ev += isec('Πορείες στρατών', `<div class="chips">${rs.map(fb => `<button class="chip" data-xk="route" data-xt="${esc(fb.f.properties.route_id)}"><i style="background:${fb.l.color}"></i>${esc(featTitle(fb).slice(0, 48))}</button>`).join('')}</div>`);
   let ln = '';
-  if (pls.length) ln += isec('Places', `<div class="chips">${pls.map(k => `<button class="chip" data-place="${esc(k)}">${esc(placeTitle(DOSS[k]))}</button>`).join('')}</div>`);
+  if (pls.length) ln += isec('Τόποι', `<div class="chips">${pls.map(k => `<button class="chip" data-place="${esc(k)}">${esc(placeTitle(DOSS[k]))}</button>`).join('')}</div>`);
   ln += backlinks('person', key);
   if ((p.sources || []).length) ln += srcSec(p.sources);
   return pgPage('person', head, tiles, [

@@ -123,9 +123,9 @@ function drawStage(){
   updateFronts();
   const arr = STG.list[s.area];
   chip.hidden = false;
-  chip.innerHTML = `<button class="sc-b" data-step="-1" title="Previous stage" aria-label="Previous stage">‹</button>
-    <button class="sc-m" title="Open the Timeline tab"><b>${esc(stageTxt(s, 'title'))}</b><span>${esc(fmtD(s.date_os))} O.S. · ${STG.idx + 1}/${arr.length}</span></button>
-    <button class="sc-b" data-step="1" title="Next stage" aria-label="Next stage">›</button><button class="sc-x" title="Hide the stage overlay" aria-label="Hide the stage overlay">×</button>`;
+  chip.innerHTML = `<button class="sc-b" data-step="-1" title="Προηγούμενο στιγμιότυπο" aria-label="Προηγούμενο στιγμιότυπο">‹</button>
+    <button class="sc-m" title="Άνοιγμα του χρονολογίου"><b>${esc(stageTxt(s, 'title'))}</b><span>${esc(fmtD(s.date_os))} π.η. · ${STG.idx + 1}/${arr.length}</span></button>
+    <button class="sc-b" data-step="1" title="Επόμενο στιγμιότυπο" aria-label="Επόμενο στιγμιότυπο">›</button><button class="sc-x" title="Απόκρυψη του στιγμιότυπου" aria-label="Απόκρυψη του στιγμιότυπου">×</button>`;
   chip.querySelectorAll('[data-step]').forEach(b => b.onclick = () => showStage(STG.area, STG.idx + +b.dataset.step, {fly: false}));
   chip.querySelector('.sc-m').onclick = () => tlOpenList(true);
   chip.querySelector('.sc-x').onclick = stageOff;
@@ -151,11 +151,11 @@ function updateFronts(){
 }
 function stageFeatTitle(f){
   const p = f.properties || {}, k = p.kind;
-  if (k === 'control') return (p['label_' + LANG] || p.label_en || ctrlName(ctrlKey(p.controller), LANG) || 'Controlled area');
+  if (k === 'control') return (p['label_' + LANG] || p.label_en || ctrlName(ctrlKey(p.controller), LANG) || 'Περιοχή υπό έλεγχο');
   if (k === 'change') return `${ctrlName(ctrlKey(p.from), LANG) || p.from || '?'} → ${ctrlName(ctrlKey(p.to), LANG) || p.to || '?'}`;
-  if (k === 'front') return 'Front: ' + (p.sides || []).map(x => ctrlName(ctrlKey(x), LANG) || x).join(' / ');
+  if (k === 'front') return 'Μέτωπο: ' + (p.sides || []).map(x => ctrlName(ctrlKey(x), LANG) || x).join(' / ');
   if (k === 'siege') return 'Siege of ' + placeName(p.place_key);
-  if (k === 'line') return p.name || 'Line';
+  if (k === 'line') return p.name || 'Γραμμή';
   return p['text_' + LANG] || p.text_en || '';
 }
 function placeName(k){ const d = k && DOSS[k]; return d && d.names ? (LANG === 'el' ? d.names.map_el || d.names.modern_en : d.names.modern_en || d.names.map_el) : (k || '').replace(/_/g, ' '); }
@@ -245,7 +245,7 @@ const TL_KIND = {battle: ['Battle', 'Μάχη'], siege: ['Siege', 'Πολιορ�
 function renderTimeline(){
   const el = $('#tlBody'); if (!el) return;
   if (!TL.listOpen){ if (typeof tlSyncListBtn === 'function') tlSyncListBtn(); return; }   // the drawer renders when it opens
-  if (!STG.loaded || !EVENTS.length){ el.innerHTML = '<p class="hint pad">Loading the events…</p>'; return; }
+  if (!STG.loaded || !EVENTS.length){ el.innerHTML = '<p class="hint pad">Φόρτωση των γεγονότων…</p>'; return; }
   if (TL.war == null) TL.war = typeof WAR !== 'undefined' && (WAR === '1' || WAR === '2') ? +WAR : 0;
   const W = TL_WARS[TL.war];
   const dated = EVENTS.filter(e => e.date_os), nWar = w => dated.filter(e => tlWarOf(e) === w).length;

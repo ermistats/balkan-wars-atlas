@@ -76,7 +76,7 @@ function plRow(o){
   const nev = (o.ev || []).length, imp = plImp(o), dup = o._dup || 0;
   // a 32 px square tinted with the kind's colour (CATS, a data colour) holding the kind dot; name, meta; pips and the events badge
   return `<div class="pl${o === SELL ? ' sel' : ''}" data-label="${o.id}"><span class="pl-k" style="--kc:${CATS[o.c].col}" title="${esc(P2(CATS[o.c].n, CATS[o.c].g))}"><span class="pl-dot"></span></span>
-    <span class="pl-m"><b>${esc(labelText(o))}${o.u ? ' <span class="warn" title="partly hidden on the map">⚠</span>' : ''}</b><span>${esc(meta || '')}</span></span>
+    <span class="pl-m"><b>${esc(labelText(o))}${o.u ? ' <span class="warn" title="εν μέρει κρυμμένο στον χάρτη">⚠</span>' : ''}</b><span>${esc(meta || '')}</span></span>
     <span class="pl-r">${dup > 1 ? `<i class="pl-dup" title="${P2(`printed ${dup} times on the map`, `τυπωμένο ${dup} φορές στον χάρτη`)}">×${dup}</i>` : ''}${imp ? plPips(imp) : ''}${nev ? `<i class="nev" title="${P2('Events', 'Γεγονότα')}">${P2(`${nev} ev.`, `${nev} γεγ.`)}</i>` : ''}${o.a !== 'main' ? `<em>${esc(AREAS[o.a])}</em>` : ''}</span></div>`;
 }
 // one row per place: a river or region printed several times shows once (the selected one, else the biggest lettering)

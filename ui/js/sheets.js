@@ -47,11 +47,11 @@ function initSheets(){
   // map bar
   const bar = $('#mapbar');
   if (bar){
-    bar.innerHTML = `<button data-focus="main" title="The main map alone, 1912–1913, as a full rectangle (the insets and the title hidden)">Main map</button>` +
-      `<button data-focus="all" title="The whole sheet: the main map, the two insets and the title">Whole sheet</button>` +
-      `<button data-focus="greece" title="All of today's Greece, including Crete and the Dodecanese drawn beyond the sheet">All Greece</button>` +
-      `<button data-focus="inset1878" title="Inset: San Stefano and Berlin, 1878">Inset 1878</button>` +
-      `<button data-focus="inset1913" title="Inset: the Balkans after the wars, 1913">Inset 1913</button>`;
+    bar.innerHTML = `<button data-focus="main" title="Μόνο ο κύριος χάρτης, 1912–1913, ως πλήρες ορθογώνιο (χωρίς τα ένθετα και τον τίτλο)">Κύριος χάρτης</button>` +
+      `<button data-focus="all" title="Όλο το φύλλο: ο κύριος χάρτης, τα δύο ένθετα και ο τίτλος">Όλο το φύλλο</button>` +
+      `<button data-focus="greece" title="Όλη η σημερινή Ελλάδα, μαζί με την Κρήτη και τα Δωδεκάνησα, που σχεδιάζονται πέρα από το φύλλο">Όλη η Ελλάδα</button>` +
+      `<button data-focus="inset1878" title="Ένθετο: Άγιος Στέφανος και Βερολίνο, 1878">Ένθετο 1878</button>` +
+      `<button data-focus="inset1913" title="Ένθετο: τα Βαλκάνια μετά τους πολέμους, 1913">Ένθετο 1913</button>`;
     bar.querySelectorAll('button').forEach(b => b.onclick = () => focusMap(b.dataset.focus, true));
   }
   focusMap(FOCUS, false);

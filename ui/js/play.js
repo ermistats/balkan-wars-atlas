@@ -129,7 +129,7 @@ function pbBuild(){
       g.style.setProperty('--x', p[0] + 'px'); g.style.setProperty('--y', p[1] + 'px'); g.style.display = 'none';
       svgEl('circle', {r: 14, class: 'ring'}, g); svgEl('circle', {r: 6.5, class: 'dot'}, g);
       g.onclick = () => { if (moved) return; playPause(); openEvent(x.e); };
-      g.onmouseenter = ev => tipHTML(`<div class="c">${esc(dateRange(x.e.date_os, x.e.date_os_end))} O.S.</div><div class="t">${esc(evTitle(x.e))}</div>`, ev);
+      g.onmouseenter = ev => tipHTML(`<div class="c">${esc(dateRange(x.e.date_os, x.e.date_os_end))} π.η.</div><div class="t">${esc(evTitle(x.e))}</div>`, ev);
       g.onmousemove = moveTip; g.onmouseleave = hideTip;
       PLAYBACK.marks.push({x, g, state: ''});
     });
@@ -422,18 +422,18 @@ function pbBar(){
   const find = T2('Search events', 'Αναζήτηση γεγονότων');
   bar.innerHTML = `
     <div class="tl-row">
-      <button class="pb-b pb-play" id="pbPlay" type="button" title="Play / pause (Space)" aria-label="Play or pause">${PB_IC.play}${PB_IC.pause}</button>
-      <div class="pb-date"><b id="pbDate"><span id="pbDay"></span> <i>O.S.</i></b><span id="pbSub"></span></div>
+      <button class="pb-b pb-play" id="pbPlay" type="button" title="Αναπαραγωγή / παύση (Space)" aria-label="Αναπαραγωγή ή παύση">${PB_IC.play}${PB_IC.pause}</button>
+      <div class="pb-date"><b id="pbDate"><span id="pbDay"></span> <i>π.η.</i></b><span id="pbSub"></span></div>
       <div class="tl-phase" id="tlPhase" hidden><span></span><b></b></div>
       <div class="pb-now" id="pbNow"></div>
       <span class="tl-sp"></span>
       <div class="pb-ctl">
-        <button class="pb-b" type="button" data-pbj="-1" title="${pbT(['Previous event', 'Προηγούμενο γεγονός'])}" aria-label="Previous event"><svg viewBox="0 0 20 20"><path d="M5 4v12M16 4 8 10l8 6z"/></svg></button>
-        <button class="pb-b" type="button" data-pbd="-1" title="${pbT(['One day back', 'Μία μέρα πίσω'])}" aria-label="One day back"><svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
-        <button class="pb-b" type="button" data-pbd="1" title="${pbT(['One day forward', 'Μία μέρα μπροστά'])}" aria-label="One day forward"><svg viewBox="0 0 20 20"><path d="m7.5 4 6 6-6 6"/></svg></button>
-        <button class="pb-b" type="button" data-pbj="1" title="${pbT(['Next event', 'Επόμενο γεγονός'])}" aria-label="Next event"><svg viewBox="0 0 20 20"><path d="M15 4v12M4 4l8 6-8 6z"/></svg></button>
+        <button class="pb-b" type="button" data-pbj="-1" title="${pbT(['Προηγούμενο γεγονός', 'Προηγούμενο γεγονός'])}" aria-label="Προηγούμενο γεγονός"><svg viewBox="0 0 20 20"><path d="M5 4v12M16 4 8 10l8 6z"/></svg></button>
+        <button class="pb-b" type="button" data-pbd="-1" title="${pbT(['Μία μέρα πίσω', 'Μία μέρα πίσω'])}" aria-label="Μία μέρα πίσω"><svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
+        <button class="pb-b" type="button" data-pbd="1" title="${pbT(['Μία μέρα μπροστά', 'Μία μέρα μπροστά'])}" aria-label="Μία μέρα μπροστά"><svg viewBox="0 0 20 20"><path d="m7.5 4 6 6-6 6"/></svg></button>
+        <button class="pb-b" type="button" data-pbj="1" title="${pbT(['Επόμενο γεγονός', 'Επόμενο γεγονός'])}" aria-label="Επόμενο γεγονός"><svg viewBox="0 0 20 20"><path d="M15 4v12M4 4l8 6-8 6z"/></svg></button>
         <button class="pb-b pb-speed" type="button" id="pbSpeed" title="${pbT(['Speed', 'Ταχύτητα'])}"></button>
-        <button class="pb-b pb-x" type="button" id="pbClose" title="${pbT(['Close the playback', 'Κλείσιμο'])}" aria-label="Close the playback"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+        <button class="pb-b pb-x" type="button" id="pbClose" title="${pbT(['Κλείσιμο της αναπαραγωγής', 'Κλείσιμο'])}" aria-label="Κλείσιμο της αναπαραγωγής"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
       </div>
       <button class="tl-listb" id="tlListBtn" type="button" aria-controls="pane-events" aria-expanded="false">${PB_IC.list}<span>${esc(TAB_NAME.events)}</span><em id="tlListN"></em></button>
       <button class="pb-b tl-find" id="tlFind" type="button" title="${esc(find)}" aria-label="${esc(find)}">${PB_IC.find}</button>
@@ -449,7 +449,7 @@ function pbBar(){
           <div class="tl-rail"><div class="pb-fill" id="pbFill"></div></div>
           <div class="pb-months">${months.map(([n, t]) => `<span style="left:${pbPos(n)}"${t ? '' : ' class="tk"'}>${t}</span>`).join('')}</div>
           <div class="pb-knob" id="pbKnob"></div>
-          <input type="range" id="pbRange" min="${a}" max="${b}" step="0.05" aria-label="Date">
+          <input type="range" id="pbRange" min="${a}" max="${b}" step="0.05" aria-label="Ημερομηνία">
         </div>
         <div class="tl-head" id="tlHead"></div>
       </div>

@@ -14,7 +14,7 @@ const TOUR_UI = {
     auto: 'Auto-play', step: 'Step', of: 'of', more: 'Read more', w1: 'First Balkan War', w2: 'Second Balkan War', wall: 'Both wars',
     none: 'No tours yet (history/tours.json).', exitT: 'Exit the tour (Esc)', keys: '← → to step · Esc to exit', running: 'Now playing',
     mainH: 'Start here: the two wars', mainB: 'Main story', moreSubs: 'More stories', evs: 'events, day by day', playSub: 'The whole war on the timeline, with every event as it happens'},
-  el: {stories: 'Ιστορίες', intro: 'Σύντομες αφηγημένες περιηγήσεις στους πολέμους. Ο χάρτης πετά σε κάθε στιγμή, οι στρατοί κινούνται στη μέρα εκείνη και μια κάρτα αφηγείται την ιστορία.',
+  el: {stories: 'Αφηγήσεις', intro: 'Σύντομες αφηγημένες περιηγήσεις στους πολέμους. Ο χάρτης πετά σε κάθε στιγμή, οι στρατοί κινούνται στη μέρα εκείνη και μια κάρτα αφηγείται την ιστορία.',
     start: 'Έναρξη', resume: 'Συνέχεια', steps: 'βήματα', min: 'λεπτά', next: 'Επόμενο', back: 'Πίσω', finish: 'Τέλος', exit: 'Έξοδος',
     auto: 'Αυτόματα', step: 'Βήμα', of: 'από', more: 'Περισσότερα', w1: 'Α΄ Βαλκανικός Πόλεμος', w2: 'Β΄ Βαλκανικός Πόλεμος', wall: 'Και οι δύο πόλεμοι',
     none: 'Δεν υπάρχουν ακόμη περιηγήσεις.', exitT: 'Έξοδος από την περιήγηση (Esc)', keys: '← → για βήματα · Esc για έξοδο', running: 'Σε εξέλιξη',
@@ -361,7 +361,7 @@ function paintTourCard(){
     <header class="tc-h">
       <div class="tc-k"><span class="tc-tour">${esc(tx(t, 'title'))}</span><span class="tc-n">${esc(tu('step'))} ${i + 1} ${esc(tu('of'))} ${n}</span></div>
       <div class="tc-tools">
-        <button class="tc-fold" data-tact="fold" title="Fold" aria-label="Fold"><svg viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg></button>
+        <button class="tc-fold" data-tact="fold" title="Σύμπτυξη" aria-label="Σύμπτυξη"><svg viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg></button>
         <button class="tc-x" data-tact="exit" title="${esc(tu('exitT'))}" aria-label="${esc(tu('exit'))}"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
       </div>
     </header>

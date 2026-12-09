@@ -28,7 +28,7 @@ function initTools(){
     if (e.key !== 'Escape' || t.hidden) return;
     openTools(false); e.preventDefault(); e.stopImmediatePropagation();
   }, true);
-  const MODE_T = {digital: 'Digital', paper: 'Paper', blend: 'Blend'}, FOC_T = {all: 'Whole sheet', main: 'Main map', inset1878: 'Inset 1878', inset1913: 'Inset 1913'};
+  const MODE_T = {digital: 'Ψηφιακός', paper: 'Έντυπος', blend: 'Μείξη'}, FOC_T = {all: 'Όλο το φύλλο', main: 'Κύριος χάρτης', greece: 'Όλη η Ελλάδα', inset1878: 'Ένθετο 1878', inset1913: 'Ένθετο 1913'};
   const sync = () => {};
   new MutationObserver(sync).observe(document.body, {attributes: true, attributeFilter: ['data-mode', 'data-focus']});
   sync();
@@ -42,7 +42,7 @@ function initMapPane(){
   $('#catChips').innerHTML = Object.entries(CATS).map(([k, c]) =>
     `<button class="chip${onCat[k] ? ' on' : ''}" data-cat="${k}" title="${esc(c.g)} · ${cnt[k] || 0}"><i style="background:${c.col}"></i>${esc(c.n)}</button>`).join('');
   $('#areaChips').innerHTML = Object.entries(AREAS).map(([k, n]) =>
-    `<button class="chip${onArea[k] ? ' on' : ''}" data-area="${k}" title="${esc(AREA_LONG[k])} · ${acnt[k] || 0} labels">${esc(n)}</button>`).join('');
+    `<button class="chip${onArea[k] ? ' on' : ''}" data-area="${k}" title="${esc(AREA_LONG[k])} · ${acnt[k] || 0} επιγραφές">${esc(n)}</button>`).join('');
   $$('#catChips [data-cat]').forEach(b => b.onclick = () => { onCat[b.dataset.cat] = !onCat[b.dataset.cat]; b.classList.toggle('on'); refresh(); });
   $$('#areaChips [data-area]').forEach(b => b.onclick = () => { onArea[b.dataset.area] = !onArea[b.dataset.area]; b.classList.toggle('on'); refresh(); });
   $$('[data-call]').forEach(b => b.onclick = () => { const v = b.dataset.call === '1'; Object.keys(onCat).forEach(k => onCat[k] = v); $$('#catChips [data-cat]').forEach(x => x.classList.toggle('on', v)); refresh(); });
@@ -80,24 +80,24 @@ function buildLayerUI(){
     let body;
     if (th === 'military'){
       const w1 = ls.filter(l => l.adv && l.war === 1), w2 = ls.filter(l => l.adv && l.war === 2), ops = ls.filter(l => !l.adv);
-      body = (w1.length ? `<div class="lsub">First Balkan War · Α΄</div><div class="lgrid">${w1.map(row).join('')}</div>` : '')
-        + (w2.length ? `<div class="lsub">Second Balkan War · Β΄</div><div class="lgrid">${w2.map(row).join('')}</div>` : '')
-        + (ops.length ? `<div class="lsub">Operations</div><div class="lgrid">${ops.map(row).join('')}</div>` : '');
+      body = (w1.length ? `<div class="lsub">Α΄ Βαλκανικός Πόλεμος</div><div class="lgrid">${w1.map(row).join('')}</div>` : '')
+        + (w2.length ? `<div class="lsub">Β΄ Βαλκανικός Πόλεμος</div><div class="lgrid">${w2.map(row).join('')}</div>` : '')
+        + (ops.length ? `<div class="lsub">Επιχειρήσεις</div><div class="lgrid">${ops.map(row).join('')}</div>` : '');
     } else body = `<div class="lgrid">${ls.map(row).join('')}</div>`;
     groups.push({id: th, n, nel, ls, body, open: th === 'military'});
   }
-  for (const [g, n, nel] of [['1878', '1878 inset · San Stefano', 'Ένθετο 1878'], ['1913', '1913 inset · after the wars', 'Ένθετο 1913']]){
+  for (const [g, n, nel] of [['1878', 'Ένθετο 1878 · Άγιος Στέφανος', 'Ένθετο 1878'], ['1913', 'Ένθετο 1913 · μετά τους πολέμους', 'Ένθετο 1913']]){
     const ls = VL.filter(l => l.grp === g); if (!ls.length) continue;
     groups.push({id: 'ins' + g, n, nel, ls, body: `<div class="lgrid">${ls.map(row).join('')}</div>`, inset: true});
   }
   const closed = JSON.parse(localStorage.getItem('bw.lgclosed') || 'null');
-  $('#layerGroups').innerHTML = !groups.length ? '<p class="hint">No vector data yet.</p>' : (groups.map(g => {
+  $('#layerGroups').innerHTML = !groups.length ? '<p class="hint">Δεν υπάρχουν ακόμη διανυσματικά δεδομένα.</p>' : (groups.map(g => {
     const isOpen = closed ? !closed.includes(g.id) : g.open;
     return `<div class="lgrp${isOpen ? '' : ' shut'}${g.inset ? ' inset' : ''}" data-g="${g.id}">
-      <div class="lg-head"><label><input type="checkbox" data-gall="${g.id}"><span class="lg-n">${esc(g.n)}</span><span class="lg-el">${esc(g.nel)}</span></label>
-      <span class="cnt" data-gcnt="${g.id}"></span><button class="chev" aria-label="Expand ${esc(g.n)}"><svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg></button></div>
+      <div class="lg-head"><label><input type="checkbox" data-gall="${g.id}"><span class="lg-n">${esc(/[A-Za-z]/.test(g.n) ? g.nel : g.n)}</span></label>
+      <span class="cnt" data-gcnt="${g.id}"></span><button class="chev" aria-label="Ανάπτυξη: ${esc(/[A-Za-z]/.test(g.n) ? g.nel : g.n)}"><svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg></button></div>
       <div class="lg-body">${g.body}</div></div>`;
-  }).join('') + '<div class="lg-insets-note hint">Insets group the two small maps on the left of the sheet.</div>');
+  }).join('') + '<div class="lg-insets-note hint">Τα ένθετα είναι οι δύο μικροί χάρτες στα αριστερά του φύλλου.</div>');
   LGROUPS = Object.fromEntries(groups.map(g => [g.id, g.ls]));
   $$('#layerGroups [data-vl]').forEach(e => e.onchange = () => { setLayer(VL[e.dataset.vl], e.checked); vshow(); syncLayerUI(); });
   $$('#layerGroups [data-gall]').forEach(e => e.onchange = () => { LGROUPS[e.dataset.gall].forEach(l => setLayer(l, e.checked)); vshow(); syncLayerUI(); });
@@ -110,10 +110,10 @@ function buildLayerUI(){
 let LGROUPS = {};
 // "On the map": one switch per kind of thing, over the detailed layer list
 const QUICK = [
-  ['armies', 'Army movements', l => l.adv],
-  ['ops', 'Battles, naval actions, landings', l => ['battles', 'naval_battles', 'landings'].includes(baseType(l.type))],
-  ['towns', 'Towns', l => l.grp === 'main' && baseType(l.type) === 'towns'],
-  ['physical', 'Rivers, lakes, coasts', l => l.grp === 'main' && ['rivers', 'minor_rivers', 'lakes', 'coastline'].includes(baseType(l.type))],
+  ['armies', 'Κινήσεις στρατών', l => l.adv],
+  ['ops', 'Μάχες, ναυμαχίες, αποβάσεις', l => ['battles', 'naval_battles', 'landings'].includes(baseType(l.type))],
+  ['towns', 'Πόλεις', l => l.grp === 'main' && baseType(l.type) === 'towns'],
+  ['physical', 'Ποταμοί, λίμνες, ακτές', l => l.grp === 'main' && ['rivers', 'minor_rivers', 'lakes', 'coastline'].includes(baseType(l.type))],
 ];
 // one UI icon per tile (stroke = currentColor; these are not the map's symbols)
 const QUICK_ICON = {
@@ -149,10 +149,10 @@ function syncLayerUI(){
   }
 }
 function renderDataStatus(){
-  const files = [['tiles/meta.json', 'scan tiles'], ['labels.json', 'labels'], ['vectors/manifest.json', 'main-map vectors'], ['vectors/label_layout.json', 'lettering layout'],
-    ['vectors/paper_texture.jpg', 'paper texture'], ['vectors/georef.json', 'georeference'], ['insets/manifest.json', 'inset vectors'],
-    ['history/events.json', 'events'], ['history/phases.json', 'phases'], ['history/dossiers.json', 'place dossiers'], ['insets/dossiers.json', 'inset dossiers'],
-    ['history/label_history.json', 'label notes'], ['stages/stages.json', 'map stages'], ['insets/stages/stages.json', 'inset stages']];
+  const files = [['tiles/meta.json', 'πλακίδια σάρωσης'], ['labels.json', 'επιγραφές'], ['vectors/manifest.json', 'διανύσματα κύριου χάρτη'], ['vectors/label_layout.json', 'διάταξη γραφής'],
+    ['vectors/paper_texture.jpg', 'υφή χαρτιού'], ['vectors/georef.json', 'γεωαναφορά'], ['insets/manifest.json', 'διανύσματα ενθέτων'],
+    ['history/events.json', 'γεγονότα'], ['history/phases.json', 'φάσεις'], ['history/dossiers.json', 'φάκελοι τόπων'], ['insets/dossiers.json', 'φάκελοι ενθέτων'],
+    ['history/label_history.json', 'σημειώσεις επιγραφών'], ['stages/stages.json', 'στιγμιότυπα χάρτη'], ['insets/stages/stages.json', 'στιγμιότυπα ενθέτων']];
   $('#dataStatus').innerHTML = `<ul class="ds">${files.map(([f, n]) => { const s = DATA[f] || 'missing';
-    return `<li class="${s}"><i></i><span>${esc(n)}</span><code>${esc(f)}</code></li>`; }).join('')}</ul><p class="hint">Missing files light up automatically on reload once the data files are there.</p>`;
+    return `<li class="${s}"><i></i><span>${esc(n)}</span><code>${esc(f)}</code></li>`; }).join('')}</ul><p class="hint">Τα αρχεία που λείπουν εμφανίζονται αυτόματα με την επαναφόρτωση, μόλις γραφτούν.</p>`;
 }
