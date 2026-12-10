@@ -1,0 +1,5136 @@
+{
+ "id": "bregalnica",
+ "title_el": "Μπρεγκάλνιτσα: η βουλγαρική επίθεση και η σερβική απάντηση",
+ "subtitle_el": "Μακεδονία του Αξιού · 17–26 Ιουνίου 1913",
+ "cover_el": "Τη νύχτα της 16ης προς 17η Ιουνίου 1913 η βουλγαρική 4η Στρατιά χτύπησε χωρίς κήρυξη πολέμου τους Σέρβους στη Ζλέτοβσκα και στη Μπρεγκάλνιτσα και άνοιξε τον Β΄ Βαλκανικό Πόλεμο. Οι Σέρβοι κράτησαν τη γραμμή τους, πήραν τη ράχη Ράιτσανι και το Κότσανι και, παρά τη βουλγαρική νίκη στο Κριβολάκ, ανάγκασαν την 4η Στρατιά να αφήσει το Ίστιπ και να συμπτυχθεί προς το Τσάρεβο Σέλο. Ήταν η μεγαλύτερη μάχη του πολέμου και κράτησε τη Μακεδονία του Αξιού στη Σερβία.",
+ "war": 2,
+ "event_ids": [
+  "w2_bulgarian_attack",
+  "w2_bregalnica"
+ ],
+ "card_id": "w2_bregalnica",
+ "site": "bregalnica",
+ "sides": [
+  {
+   "key": "bulgarian",
+   "name_el": "4η βουλγαρική Στρατιά",
+   "commander_el": "Στιλιάν Κοβάτσεφ (υπό τον Μιχαήλ Σάββοφ)"
+  },
+  {
+   "key": "serbian",
+   "name_el": "Σερβική 1η και 3η Στρατιά",
+   "commander_el": "Βοεβόδας Ραντομίρ Πούτνικ (διάδοχος Αλέξανδρος, Μποζίνταρ Γιάνκοβιτς)"
+  },
+  {
+   "key": "montenegrin",
+   "name_el": "Μαυροβουνιανή Μεραρχία",
+   "commander_el": "Γιάνκο Βούκοτιτς"
+  }
+ ],
+ "places": [
+  {
+   "id": "stip",
+   "name_el": "Ίστιπ (Στιπ)",
+   "kind": "town",
+   "lon": 22.1936,
+   "lat": 41.7375,
+   "src": "osm"
+  },
+  {
+   "id": "kocani",
+   "name_el": "Κότσανι",
+   "kind": "town",
+   "lon": 22.4114,
+   "lat": 41.9211,
+   "src": "osm"
+  },
+  {
+   "id": "veles",
+   "name_el": "Βελεσσά (Βέλες)",
+   "kind": "town",
+   "lon": 21.7706,
+   "lat": 41.7189,
+   "src": "osm"
+  },
+  {
+   "id": "sveti_nikole",
+   "name_el": "Σβέτι Νικόλε",
+   "kind": "town",
+   "lon": 21.9421,
+   "lat": 41.8647,
+   "src": "osm"
+  },
+  {
+   "id": "kratovo",
+   "name_el": "Κράτοβο",
+   "kind": "town",
+   "lon": 22.1802,
+   "lat": 42.0793,
+   "src": "osm"
+  },
+  {
+   "id": "kriva_palanka",
+   "name_el": "Κρίβα Παλάνκα",
+   "kind": "town",
+   "lon": 22.3337,
+   "lat": 42.2038,
+   "src": "osm"
+  },
+  {
+   "id": "probistip",
+   "name_el": "Πρόμπιστιπ",
+   "kind": "village",
+   "lon": 22.1785,
+   "lat": 41.9998,
+   "src": "osm"
+  },
+  {
+   "id": "radovis",
+   "name_el": "Ράντοβις (Ραδοβίστι)",
+   "kind": "town",
+   "lon": 22.4646,
+   "lat": 41.6398,
+   "src": "osm"
+  },
+  {
+   "id": "gradsko",
+   "name_el": "Γκράτσκο",
+   "kind": "village",
+   "lon": 21.9568,
+   "lat": 41.5729,
+   "src": "osm"
+  },
+  {
+   "id": "udovo",
+   "name_el": "Ούντοβο (σταθμός)",
+   "kind": "rail",
+   "lon": 22.4356,
+   "lat": 41.3471,
+   "src": "osm"
+  },
+  {
+   "id": "delcevo",
+   "name_el": "Τσάρεβο Σέλο (Ντέλτσεβο)",
+   "kind": "town",
+   "lon": 22.7768,
+   "lat": 41.9668,
+   "src": "osm"
+  },
+  {
+   "id": "pehcevo",
+   "name_el": "Πέχτσεβο",
+   "kind": "town",
+   "lon": 22.8873,
+   "lat": 41.7636,
+   "src": "osm"
+  },
+  {
+   "id": "bregalnica",
+   "name_el": "π. Μπρεγκάλνιτσα",
+   "kind": "river",
+   "lon": 22.2036,
+   "lat": 41.7991,
+   "src": "osm"
+  },
+  {
+   "id": "zletovska",
+   "name_el": "π. Ζλέτοβσκα",
+   "kind": "river",
+   "lon": 22.2056,
+   "lat": 41.9432,
+   "src": "osm"
+  },
+  {
+   "id": "zletovska_mouth",
+   "name_el": "Εκβολή της Ζλέτοβσκας",
+   "kind": "river",
+   "lon": 22.2755,
+   "lat": 41.8468,
+   "src": "osm"
+  },
+  {
+   "id": "kriva_lakavica",
+   "name_el": "π. Κρίβα Λακάβιτσα",
+   "kind": "river",
+   "lon": 22.3138,
+   "lat": 41.5892,
+   "src": "osm"
+  },
+  {
+   "id": "krivolak",
+   "name_el": "Κριβολάκ",
+   "kind": "village",
+   "lon": 22.1214,
+   "lat": 41.5273,
+   "src": "osm"
+  },
+  {
+   "id": "pepeliste",
+   "name_el": "Πεπελίστε",
+   "kind": "village",
+   "lon": 22.1284,
+   "lat": 41.5189,
+   "src": "osm"
+  },
+  {
+   "id": "orlo_bair",
+   "name_el": "Όρλο Μπαΐρ",
+   "kind": "hill",
+   "lon": 22.1309,
+   "lat": 41.5705,
+   "src": "osm (Орлово Брдо, 534 μ.· ταύτιση πιθανή)",
+   "approx": true
+  },
+  {
+   "id": "seoba",
+   "name_el": "Ερείπια Σέομπα",
+   "kind": "village",
+   "lon": 22.15,
+   "lat": 41.615,
+   "src": "εκτίμηση: ανάμεσα σε Ντραγκόεβο και Όρλο Μπαΐρ (Vojna enciklopedija, bg.wiki)",
+   "approx": true
+  },
+  {
+   "id": "dragoevo",
+   "name_el": "Ντραγκόεβο",
+   "kind": "village",
+   "lon": 22.1324,
+   "lat": 41.6731,
+   "src": "osm"
+  },
+  {
+   "id": "garvan",
+   "name_el": "Γκάρβαν",
+   "kind": "village",
+   "lon": 22.2899,
+   "lat": 41.5593,
+   "src": "osm"
+  },
+  {
+   "id": "toplik",
+   "name_el": "Τόπλικ",
+   "kind": "village",
+   "lon": 22.0768,
+   "lat": 41.6845,
+   "src": "osm"
+  },
+  {
+   "id": "kocilari",
+   "name_el": "Κοτσιλάρι",
+   "kind": "village",
+   "lon": 21.8635,
+   "lat": 41.6653,
+   "src": "osm"
+  },
+  {
+   "id": "baltalija",
+   "name_el": "Μπαλταλίγια",
+   "kind": "village",
+   "lon": 22.2361,
+   "lat": 41.6519,
+   "src": "osm"
+  },
+  {
+   "id": "sofilari",
+   "name_el": "Σοφιλάρι",
+   "kind": "village",
+   "lon": 22.1376,
+   "lat": 41.7084,
+   "src": "osm"
+  },
+  {
+   "id": "ovce_pole",
+   "name_el": "Όβτσε Πόλε (Αμζαμπέγκοβο)",
+   "kind": "rail",
+   "lon": 22.0094,
+   "lat": 41.8053,
+   "src": "osm (σταθμός Όβτσε Πόλε)"
+  },
+  {
+   "id": "bogoslovec",
+   "name_el": "Μπογκοσλόβετς",
+   "kind": "village",
+   "lon": 22.0212,
+   "lat": 41.773,
+   "src": "osm"
+  },
+  {
+   "id": "vrsakovo",
+   "name_el": "Βρσάκοβο",
+   "kind": "village",
+   "lon": 22.1192,
+   "lat": 41.8173,
+   "src": "osm"
+  },
+  {
+   "id": "sudik",
+   "name_el": "Σούντικ",
+   "kind": "village",
+   "lon": 22.1253,
+   "lat": 41.8651,
+   "src": "osm"
+  },
+  {
+   "id": "testemelci",
+   "name_el": "Τεστεμέλτσι",
+   "kind": "village",
+   "lon": 22.1073,
+   "lat": 41.7355,
+   "src": "osm"
+  },
+  {
+   "id": "susevo",
+   "name_el": "Σούσεβο",
+   "kind": "village",
+   "lon": 22.1301,
+   "lat": 41.7556,
+   "src": "osm"
+  },
+  {
+   "id": "jezevo",
+   "name_el": "Ύψ. Γιέζεβο (492)",
+   "kind": "hill",
+   "lon": 22.155,
+   "lat": 41.795,
+   "src": "εκτίμηση: ανάμεσα σε Σούσεβο και Τρόγκερτσι (Vojna enciklopedija)",
+   "approx": true
+  },
+  {
+   "id": "srednji_rid",
+   "name_el": "Σρέντνι Ριντ",
+   "kind": "hill",
+   "lon": 22.163,
+   "lat": 41.822,
+   "src": "εκτίμηση: ανάμεσα σε Γιέζεβο και Τρόγκερτσι",
+   "approx": true
+  },
+  {
+   "id": "trogerci",
+   "name_el": "Τρόγκερτσι",
+   "kind": "village",
+   "lon": 22.1723,
+   "lat": 41.8387,
+   "src": "osm (Ντόλνο Τρόγκερτσι)"
+  },
+  {
+   "id": "sarenkovac",
+   "name_el": "Σαρένκοβατς",
+   "kind": "hill",
+   "lon": 22.178,
+   "lat": 41.866,
+   "src": "εκτίμηση: βόρεια του Γκόρνο Τρόγκερτσι (Vojna enciklopedija)",
+   "approx": true
+  },
+  {
+   "id": "rujan",
+   "name_el": "Ύψ. Ρούγιεν (701)",
+   "kind": "hill",
+   "lon": 22.183,
+   "lat": 41.888,
+   "src": "εκτίμηση: δυτικά της Ζλέτοβσκας, ανατολικά του Σούντικ",
+   "approx": true
+  },
+  {
+   "id": "cardaklija",
+   "name_el": "Τσαρντακλίγια",
+   "kind": "village",
+   "lon": 22.1834,
+   "lat": 41.7825,
+   "src": "osm"
+  },
+  {
+   "id": "krupiste",
+   "name_el": "Κρούπιστε",
+   "kind": "village",
+   "lon": 22.2505,
+   "lat": 41.8422,
+   "src": "osm"
+  },
+  {
+   "id": "drenak",
+   "name_el": "Ντρένακ",
+   "kind": "village",
+   "lon": 22.1505,
+   "lat": 41.9668,
+   "src": "osm"
+  },
+  {
+   "id": "hill_550",
+   "name_el": "Ύψωμα 550",
+   "kind": "hill",
+   "lon": 22.15,
+   "lat": 41.953,
+   "src": "εκτίμηση: νότια του Ντρένακ (bg.wiki)",
+   "approx": true
+  },
+  {
+   "id": "kala",
+   "name_el": "Ύψ. Κάλα (798)",
+   "kind": "hill",
+   "lon": 22.205,
+   "lat": 42.012,
+   "src": "εκτίμηση: κοντά στο Ντόμπρεβο και το Κάλνιστε",
+   "approx": true
+  },
+  {
+   "id": "dobrevo",
+   "name_el": "Ντόμπρεβο",
+   "kind": "village",
+   "lon": 22.1971,
+   "lat": 42.0242,
+   "src": "osm"
+  },
+  {
+   "id": "gornji_stubol",
+   "name_el": "Γκόρνι Στούμπολ",
+   "kind": "village",
+   "lon": 22.0994,
+   "lat": 42.0119,
+   "src": "osm"
+  },
+  {
+   "id": "asanica",
+   "name_el": "Ύψ. Ασάνιτσα (874)",
+   "kind": "hill",
+   "lon": 22.001,
+   "lat": 42.0198,
+   "src": "osm"
+  },
+  {
+   "id": "blizanci",
+   "name_el": "Μπλιζάντσι",
+   "kind": "village",
+   "lon": 22.2171,
+   "lat": 42.0517,
+   "src": "osm"
+  },
+  {
+   "id": "bunes",
+   "name_el": "Μπούνες",
+   "kind": "village",
+   "lon": 22.2362,
+   "lat": 41.9526,
+   "src": "osm"
+  },
+  {
+   "id": "rajcani_rid",
+   "name_el": "Ράχη Ράιτσανι (Ράιτσανσκι Ριντ)",
+   "kind": "hill",
+   "lon": 22.266,
+   "lat": 41.935,
+   "src": "mk.wiki (Рајчанска Купа: το βόρειο χείλος, 867 μ.)",
+   "approx": true
+  },
+  {
+   "id": "gorica",
+   "name_el": "Ύψ. Γκόριτσα (392)",
+   "kind": "hill",
+   "lon": 22.255,
+   "lat": 41.885,
+   "src": "εκτίμηση: δυτικά των Σοκολάρτσι (Vojna enciklopedija)",
+   "approx": true
+  },
+  {
+   "id": "stalkovica",
+   "name_el": "Στάλκοβιτσα",
+   "kind": "village",
+   "lon": 22.2842,
+   "lat": 41.9961,
+   "src": "osm"
+  },
+  {
+   "id": "spancevo",
+   "name_el": "Σπάντσεβο",
+   "kind": "village",
+   "lon": 22.3105,
+   "lat": 41.9076,
+   "src": "osm"
+  },
+  {
+   "id": "sokolarci",
+   "name_el": "Σοκολάρτσι",
+   "kind": "village",
+   "lon": 22.2794,
+   "lat": 41.8971,
+   "src": "osm"
+  },
+  {
+   "id": "nivicani",
+   "name_el": "Νιβίτσανι",
+   "kind": "village",
+   "lon": 22.3382,
+   "lat": 41.9551,
+   "src": "osm"
+  },
+  {
+   "id": "leski",
+   "name_el": "Λέσκι",
+   "kind": "village",
+   "lon": 22.3771,
+   "lat": 41.9778,
+   "src": "osm"
+  },
+  {
+   "id": "trkanje",
+   "name_el": "Τρκάνιε",
+   "kind": "village",
+   "lon": 22.3616,
+   "lat": 41.9049,
+   "src": "osm"
+  },
+  {
+   "id": "jastrebnik",
+   "name_el": "Γιάστρεμπνικ",
+   "kind": "village",
+   "lon": 22.418,
+   "lat": 42.0046,
+   "src": "osm"
+  },
+  {
+   "id": "orizari",
+   "name_el": "Ορίζαρι",
+   "kind": "village",
+   "lon": 22.4455,
+   "lat": 41.9202,
+   "src": "osm"
+  },
+  {
+   "id": "zrnovci",
+   "name_el": "Ζρνόβτσι",
+   "kind": "village",
+   "lon": 22.4459,
+   "lat": 41.8536,
+   "src": "osm"
+  },
+  {
+   "id": "kalapetrovci",
+   "name_el": "Καλαπέτροβτσι",
+   "kind": "village",
+   "lon": 22.3093,
+   "lat": 41.7047,
+   "src": "osm"
+  },
+  {
+   "id": "sasavarlija",
+   "name_el": "Σασαβαρλίγια",
+   "kind": "village",
+   "lon": 22.2881,
+   "lat": 41.7168,
+   "src": "osm"
+  },
+  {
+   "id": "pasadzikovo",
+   "name_el": "Πασάτζικοβο",
+   "kind": "village",
+   "lon": 22.3586,
+   "lat": 41.9894,
+   "src": "osm"
+  },
+  {
+   "id": "ponikva",
+   "name_el": "Πόνικβα",
+   "kind": "hill",
+   "lon": 22.3558,
+   "lat": 42.0348,
+   "src": "osm"
+  },
+  {
+   "id": "retki_buki",
+   "name_el": "Ρέτκι Μπούκι",
+   "kind": "mountain",
+   "lon": 22.335,
+   "lat": 42.105,
+   "src": "εκτίμηση: στις πηγές της Ζλέτοβσκας και της Κοτσάνσκα (mk.wiki, bg.wiki 1781 μ.)",
+   "approx": true
+  },
+  {
+   "id": "carev_vrh",
+   "name_el": "Σουλτάν Τεπέ (Τσάρεβ Βρχ)",
+   "kind": "mountain",
+   "lon": 22.4521,
+   "lat": 42.1262,
+   "src": "osm"
+  },
+  {
+   "id": "kitka",
+   "name_el": "Κίτκα",
+   "kind": "mountain",
+   "lon": 22.488,
+   "lat": 42.114,
+   "src": "εκτίμηση: 4 χλμ. από το Τσάρεβ Βρχ στο μονοπάτι προς τη Σάσα (1903 μ.)",
+   "approx": true
+  },
+  {
+   "id": "nebojani",
+   "name_el": "Νεμπογιάνι",
+   "kind": "village",
+   "lon": 22.4581,
+   "lat": 42.0602,
+   "src": "osm"
+  },
+  {
+   "id": "preseka",
+   "name_el": "Πρέσεκα",
+   "kind": "village",
+   "lon": 22.501,
+   "lat": 42.0006,
+   "src": "osm"
+  },
+  {
+   "id": "bezikovo",
+   "name_el": "Μπεζίκοβο",
+   "kind": "village",
+   "lon": 22.5282,
+   "lat": 41.9756,
+   "src": "osm"
+  },
+  {
+   "id": "istibanja",
+   "name_el": "Ιστιμπάνια",
+   "kind": "village",
+   "lon": 22.5012,
+   "lat": 41.9303,
+   "src": "osm"
+  },
+  {
+   "id": "dulica",
+   "name_el": "Ντούλιτσα",
+   "kind": "village",
+   "lon": 22.5741,
+   "lat": 41.9823,
+   "src": "osm"
+  },
+  {
+   "id": "todorovci",
+   "name_el": "Τοντόροβτσι",
+   "kind": "village",
+   "lon": 22.6202,
+   "lat": 42.0002,
+   "src": "osm"
+  },
+  {
+   "id": "banja_cuka",
+   "name_el": "Μπάνια Τσούκα",
+   "kind": "hill",
+   "lon": 22.615,
+   "lat": 41.983,
+   "src": "εκτίμηση από την bg.wiki (όπως στην ιστορία του Καλιμάντσι)",
+   "approx": true
+  },
+  {
+   "id": "kalimanci",
+   "name_el": "Καλιμάντσι",
+   "kind": "village",
+   "lon": 22.6298,
+   "lat": 41.9653,
+   "src": "osm"
+  },
+  {
+   "id": "grljani",
+   "name_el": "Γκαρλιάνι",
+   "kind": "village",
+   "lon": 22.6107,
+   "lat": 41.9406,
+   "src": "osm"
+  },
+  {
+   "id": "golak",
+   "name_el": "Γκόλακ",
+   "kind": "mountain",
+   "lon": 22.7461,
+   "lat": 41.9208,
+   "src": "osm"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1913-06-16",
+   "time_el": "βράδυ 16 Ιουνίου",
+   "title_el": "Δύο στρατοί στη Ζλέτοβσκα και στη Μπρεγκάλνιτσα",
+   "text_el": "Η γραμμή ανάμεσα σε Σέρβους και Βουλγάρους ακολουθούσε το Όσογκοβο, τον ποταμό Ζλέτοβσκα και τη Μπρεγκάλνιτσα ως το Ίστιπ. Η βουλγαρική 4η Στρατιά του Στιλιάν Κοβάτσεφ, περίπου 116.000 άνδρες με 210 πυροβόλα και στρατηγείο στο Ράντοβις, είχε από βορρά προς νότο τους Μακεδονοαδριανουπολίτες εθελοντές στη γραμμή Κίτκα–Πασάτζικοβο, την 7η Μεραρχία Ρίλας και μια ταξιαρχία της 4ης στη ράχη Ράιτσανι, την 8η Μεραρχία Τούντζας στο Ίστιπ και τη 2η Θρακική προς την Κρίβα Λακάβιτσα. Απέναντι η σερβική 1η Στρατιά του διαδόχου Αλέξανδρου κρατούσε τα υψώματα δυτικά της Ζλέτοβσκας και το Σουλτάν Τεπέ. Η 3η Στρατιά του Γιάνκοβιτς είχε τη Μεραρχία Δρίνου στη γραμμή Σούσεβο–Γιέζεβο–Ρούγιεν, τη Μοράβα Ι εφεδρεία στο Όβτσε Πόλε και την Τίμοκ ΙΙ στο Κριβολάκ.",
+   "units": [
+    {
+     "id": "bg_hq4",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "radovis",
+     "status": "holding"
+    },
+    {
+     "id": "bg_moo",
+     "side": "bulgarian",
+     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.43,
+     "lat": 42.05,
+     "status": "holding"
+    },
+    {
+     "id": "bg_2_4",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "stalkovica",
+     "status": "holding"
+    },
+    {
+     "id": "bg_7div",
+     "side": "bulgarian",
+     "name_el": "7η Μεραρχία Ρίλας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "rajcani_rid",
+     "status": "holding"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "stip",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1_3",
+     "side": "bulgarian",
+     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "sofilari",
+     "status": "holding"
+    },
+    {
+     "id": "bg_2div",
+     "side": "bulgarian",
+     "name_el": "2η Θρακική Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "garvan",
+     "status": "holding"
+    },
+    {
+     "id": "bg_udovo",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ουντόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.5,
+     "lat": 41.4,
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "carev_vrh",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kriva_palanka",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "blizanci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_sumadija1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "asanica",
+     "status": "holding"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "jezevo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "ovce_pole",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "seoba",
+     "status": "holding"
+    },
+    {
+     "id": "sr_udovo",
+     "side": "serbian",
+     "name_el": "Τάγμα Ουντόβου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "udovo",
+     "status": "holding"
+    }
+   ],
+   "moves": [],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       22.1214,
+       41.5273
+      ],
+      [
+       22.15,
+       41.615
+      ],
+      [
+       22.1324,
+       41.6731
+      ],
+      [
+       22.1073,
+       41.7355
+      ],
+      [
+       22.1301,
+       41.7556
+      ],
+      [
+       22.155,
+       41.795
+      ],
+      [
+       22.163,
+       41.822
+      ],
+      [
+       22.1723,
+       41.8387
+      ],
+      [
+       22.178,
+       41.866
+      ],
+      [
+       22.183,
+       41.888
+      ],
+      [
+       22.192,
+       41.925
+      ],
+      [
+       22.205,
+       41.965
+      ],
+      [
+       22.232,
+       41.998
+      ],
+      [
+       22.262,
+       42.03
+      ],
+      [
+       22.3558,
+       42.0348
+      ],
+      [
+       22.335,
+       42.105
+      ],
+      [
+       22.4521,
+       42.1262
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       22.488,
+       42.114
+      ],
+      [
+       22.3586,
+       41.9894
+      ],
+      [
+       22.2842,
+       41.9961
+      ],
+      [
+       22.245,
+       41.975
+      ],
+      [
+       22.2362,
+       41.9526
+      ],
+      [
+       22.266,
+       41.935
+      ],
+      [
+       22.255,
+       41.885
+      ],
+      [
+       22.2755,
+       41.8468
+      ],
+      [
+       22.2286,
+       41.8247
+      ],
+      [
+       22.2036,
+       41.7991
+      ],
+      [
+       22.196,
+       41.765
+      ],
+      [
+       22.1936,
+       41.7375
+      ],
+      [
+       22.1376,
+       41.7084
+      ],
+      [
+       22.19,
+       41.66
+      ],
+      [
+       22.245,
+       41.6
+      ],
+      [
+       22.2899,
+       41.5593
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "bregalnica",
+    "zletovska"
+   ],
+   "frame": [
+    "krivolak",
+    "stip",
+    "ovce_pole",
+    "drenak",
+    "rajcani_rid",
+    "kocani",
+    "carev_vrh",
+    "radovis",
+    "kriva_lakavica"
+   ],
+   "held": {
+    "serbian": [
+     "asanica",
+     "blizanci",
+     "bogoslovec",
+     "cardaklija",
+     "carev_vrh",
+     "dobrevo",
+     "dragoevo",
+     "drenak",
+     "gornji_stubol",
+     "gradsko",
+     "hill_550",
+     "jezevo",
+     "kala",
+     "kocilari",
+     "kratovo",
+     "kriva_palanka",
+     "krivolak",
+     "orlo_bair",
+     "ovce_pole",
+     "pepeliste",
+     "ponikva",
+     "probistip",
+     "retki_buki",
+     "rujan",
+     "sarenkovac",
+     "seoba",
+     "srednji_rid",
+     "sudik",
+     "susevo",
+     "sveti_nikole",
+     "testemelci",
+     "toplik",
+     "trogerci",
+     "udovo",
+     "veles",
+     "vrsakovo"
+    ],
+    "bulgarian": [
+     "baltalija",
+     "banja_cuka",
+     "bezikovo",
+     "bunes",
+     "delcevo",
+     "dulica",
+     "garvan",
+     "gorica",
+     "grljani",
+     "istibanja",
+     "jastrebnik",
+     "kalapetrovci",
+     "kalimanci",
+     "kitka",
+     "kocani",
+     "krupiste",
+     "leski",
+     "nebojani",
+     "nivicani",
+     "orizari",
+     "pasadzikovo",
+     "preseka",
+     "radovis",
+     "rajcani_rid",
+     "sasavarlija",
+     "sofilari",
+     "sokolarci",
+     "spancevo",
+     "stalkovica",
+     "stip",
+     "todorovci",
+     "trkanje",
+     "zrnovci"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-06-17",
+   "time": "02:00",
+   "title_el": "Νυχτερινό χτύπημα στο Ίστιπ",
+   "text_el": "Γύρω στις 2 τα ξημερώματα της 17ης Ιουνίου, χωρίς κήρυξη πολέμου, η 8η Μεραρχία πέρασε τη Μπρεγκάλνιτσα στο Ίστιπ και χτύπησε τη Μεραρχία Δρίνου στο Σούσεβο και στο ύψωμα Γιέζεβο. Μία ώρα αργότερα τμήματα της 7ης Μεραρχίας πέρασαν τη Ζλέτοβσκα προς το Σαρένκοβατς και το Ρούγιεν. Η σερβική δεξιά υποχώρησε 2,5 χλμ. και το βουλγαρικό 30ό Σύνταγμα πήρε στη Σρέντνι Ριντ έξι πυροβόλα, που ανακτήθηκαν ως τις 7.30. Από τις 10 έφταναν από το Όβτσε Πόλε τα συντάγματα της Μοράβα Ι και η γραμμή κράτησε· το βράδυ οι Βούλγαροι κρατούσαν μόνο το Σαρένκοβατς. Νότια, η 2η Θρακική Μεραρχία προχώρησε από το Γκάρβαν προς το Κριβολάκ και ένα απόσπασμα πήρε τον σταθμό του Ούντοβο, κόβοντας τον σιδηρόδρομο Θεσσαλονίκης–Σκοπίων.",
+   "units": [
+    {
+     "id": "bg_hq4",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "radovis",
+     "status": "holding"
+    },
+    {
+     "id": "bg_moo",
+     "side": "bulgarian",
+     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.43,
+     "lat": 42.05,
+     "status": "holding"
+    },
+    {
+     "id": "bg_2_4",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "stalkovica",
+     "status": "holding"
+    },
+    {
+     "id": "bg_7div",
+     "side": "bulgarian",
+     "name_el": "7η Μεραρχία Ρίλας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "rajcani_rid",
+     "status": "holding"
+    },
+    {
+     "id": "bg_7div_s",
+     "side": "bulgarian",
+     "name_el": "Τμήματα 7ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "sarenkovac",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.17,
+     "lat": 41.785,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_1_3",
+     "side": "bulgarian",
+     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 22.15,
+     "lat": 41.745,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_2div",
+     "side": "bulgarian",
+     "name_el": "2η Θρακική Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.2,
+     "lat": 41.565,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_udovo",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ουντόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "udovo",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "carev_vrh",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kriva_palanka",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "blizanci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_sumadija1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "asanica",
+     "status": "holding"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "jezevo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "vrsakovo",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "sudik",
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "seoba",
+     "status": "holding"
+    },
+    {
+     "id": "sr_udovo",
+     "side": "serbian",
+     "name_el": "Τάγμα Ουντόβου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.3,
+     "lat": 41.42,
+     "status": "routed"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_8div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.1936,
+       41.7375
+      ],
+      [
+       22.188,
+       41.776
+      ],
+      [
+       22.155,
+       41.795
+      ]
+     ]
+    },
+    {
+     "unit": "bg_8div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.196,
+       41.79
+      ],
+      [
+       22.163,
+       41.822
+      ]
+     ]
+    },
+    {
+     "unit": "bg_1_3",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "sofilari",
+      "susevo"
+     ]
+    },
+    {
+     "unit": "bg_7div_s",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.255,
+       41.885
+      ],
+      [
+       22.205,
+       41.878
+      ],
+      [
+       22.178,
+       41.866
+      ]
+     ]
+    },
+    {
+     "unit": "bg_7div_s",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.255,
+       41.885
+      ],
+      [
+       22.21,
+       41.89
+      ],
+      [
+       22.183,
+       41.888
+      ]
+     ]
+    },
+    {
+     "unit": "sr_morava1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "ovce_pole",
+      "bogoslovec",
+      "susevo"
+     ]
+    },
+    {
+     "unit": "sr_morava1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "ovce_pole",
+      "vrsakovo",
+      "jezevo"
+     ]
+    },
+    {
+     "unit": "sr_morava1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "ovce_pole",
+      "sudik",
+      "rujan"
+     ]
+    },
+    {
+     "unit": "bg_2div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.2899,
+       41.5593
+      ],
+      [
+       22.2,
+       41.565
+      ],
+      [
+       22.1284,
+       41.5189
+      ]
+     ]
+    },
+    {
+     "unit": "bg_udovo",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.5,
+       41.4
+      ],
+      [
+       22.4356,
+       41.3471
+      ]
+     ]
+    },
+    {
+     "unit": "sr_udovo",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.4356,
+       41.3471
+      ],
+      [
+       22.3,
+       41.42
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       22.1214,
+       41.5273
+      ],
+      [
+       22.15,
+       41.615
+      ],
+      [
+       22.1324,
+       41.6731
+      ],
+      [
+       22.1073,
+       41.7355
+      ],
+      [
+       22.1301,
+       41.7556
+      ],
+      [
+       22.155,
+       41.795
+      ],
+      [
+       22.163,
+       41.822
+      ],
+      [
+       22.1723,
+       41.8387
+      ],
+      [
+       22.168,
+       41.868
+      ],
+      [
+       22.183,
+       41.888
+      ],
+      [
+       22.192,
+       41.925
+      ],
+      [
+       22.205,
+       41.965
+      ],
+      [
+       22.232,
+       41.998
+      ],
+      [
+       22.262,
+       42.03
+      ],
+      [
+       22.3558,
+       42.0348
+      ],
+      [
+       22.335,
+       42.105
+      ],
+      [
+       22.4521,
+       42.1262
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       22.488,
+       42.114
+      ],
+      [
+       22.3586,
+       41.9894
+      ],
+      [
+       22.2842,
+       41.9961
+      ],
+      [
+       22.245,
+       41.975
+      ],
+      [
+       22.2362,
+       41.9526
+      ],
+      [
+       22.266,
+       41.935
+      ],
+      [
+       22.255,
+       41.885
+      ],
+      [
+       22.205,
+       41.88
+      ],
+      [
+       22.178,
+       41.866
+      ],
+      [
+       22.19,
+       41.86
+      ],
+      [
+       22.2755,
+       41.8468
+      ],
+      [
+       22.2286,
+       41.8247
+      ],
+      [
+       22.18,
+       41.81
+      ],
+      [
+       22.165,
+       41.79
+      ],
+      [
+       22.16,
+       41.765
+      ],
+      [
+       22.1936,
+       41.7375
+      ],
+      [
+       22.1376,
+       41.7084
+      ],
+      [
+       22.19,
+       41.66
+      ],
+      [
+       22.245,
+       41.6
+      ],
+      [
+       22.2899,
+       41.5593
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "jezevo",
+    "srednji_rid",
+    "sarenkovac",
+    "udovo"
+   ],
+   "frame": [
+    "stip",
+    "jezevo",
+    "rujan",
+    "ovce_pole",
+    "krivolak",
+    "garvan",
+    "udovo"
+   ],
+   "held": {
+    "serbian": [
+     "asanica",
+     "blizanci",
+     "bogoslovec",
+     "cardaklija",
+     "carev_vrh",
+     "dobrevo",
+     "dragoevo",
+     "drenak",
+     "gornji_stubol",
+     "gradsko",
+     "hill_550",
+     "jezevo",
+     "kala",
+     "kocilari",
+     "kratovo",
+     "kriva_palanka",
+     "krivolak",
+     "orlo_bair",
+     "ovce_pole",
+     "pepeliste",
+     "ponikva",
+     "probistip",
+     "retki_buki",
+     "rujan",
+     "seoba",
+     "srednji_rid",
+     "sudik",
+     "susevo",
+     "sveti_nikole",
+     "testemelci",
+     "toplik",
+     "trogerci",
+     "veles",
+     "vrsakovo"
+    ],
+    "bulgarian": [
+     "baltalija",
+     "banja_cuka",
+     "bezikovo",
+     "bunes",
+     "delcevo",
+     "dulica",
+     "garvan",
+     "gorica",
+     "grljani",
+     "istibanja",
+     "jastrebnik",
+     "kalapetrovci",
+     "kalimanci",
+     "kitka",
+     "kocani",
+     "krupiste",
+     "leski",
+     "nebojani",
+     "nivicani",
+     "orizari",
+     "pasadzikovo",
+     "preseka",
+     "radovis",
+     "rajcani_rid",
+     "sarenkovac",
+     "sasavarlija",
+     "sofilari",
+     "sokolarci",
+     "spancevo",
+     "stalkovica",
+     "stip",
+     "todorovci",
+     "trkanje",
+     "udovo",
+     "zrnovci"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-06-17",
+   "time_el": "17 Ιουνίου, πρωί ως απόγευμα",
+   "title_el": "Πέρα από τη Ζλέτοβσκα και στο Όσογκοβο",
+   "text_el": "Στον βορρά το 26ο Σύνταγμα της 7ης Μεραρχίας και η 2η Ταξιαρχία της 4ης πέρασαν τη Ζλέτοβσκα, έδιωξαν τις σερβικές προφυλακές και ως το βράδυ έφτασαν στη γραμμή Ντρένακ–Ντόμπρεβο–ύψωμα Κάλα, 5 ως 10 χλμ. δυτικά του ποταμού. Η Μεραρχία Σουμαντίας πιάστηκε γύρω από το Γκόρνι Στούμπολ και η Μοράβα ΙΙ στα Μπλιζάντσι. Στο Όσογκοβο τρία τάγματα των Μακεδονοαδριανουπολιτών πήραν το Ρέτκι Μπούκι, όχι όμως την κορυφή Σουλτάν Τεπέ, που κρατούσε η Μεραρχία Δούναβη Ι. Στις 4 το απόγευμα η σερβική Ανώτατη Διοίκηση του Πούτνικ αποφάσισε να δώσει τη μάχη στην πρώτη γραμμή και όχι πιο πίσω: η 1η Στρατιά θα χτυπούσε προς τη ράχη Ράιτσανι και το Κότσανι, ενώ η Μαυροβουνιανή Μεραρχία ξεκίνησε από τα Σκόπια για το Κουμάνοβο.",
+   "units": [
+    {
+     "id": "bg_hq4",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "radovis",
+     "status": "holding"
+    },
+    {
+     "id": "bg_moo",
+     "side": "bulgarian",
+     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.43,
+     "lat": 42.05,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_2_4",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "kala",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_7div",
+     "side": "bulgarian",
+     "name_el": "7η Μεραρχία Ρίλας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "drenak",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_7div_s",
+     "side": "bulgarian",
+     "name_el": "Τμήματα 7ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "sarenkovac",
+     "status": "holding"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.17,
+     "lat": 41.785,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_1_3",
+     "side": "bulgarian",
+     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 22.15,
+     "lat": 41.745,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_2div",
+     "side": "bulgarian",
+     "name_el": "2η Θρακική Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.2,
+     "lat": 41.565,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_udovo",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ουντόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "udovo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "carev_vrh",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kriva_palanka",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "blizanci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_sumadija1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "gornji_stubol",
+     "status": "holding"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "jezevo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "vrsakovo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "sudik",
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "seoba",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_7div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.266,
+       41.935
+      ],
+      [
+       22.2362,
+       41.9526
+      ],
+      [
+       22.2056,
+       41.9432
+      ],
+      [
+       22.18,
+       41.96
+      ],
+      [
+       22.1505,
+       41.9668
+      ]
+     ]
+    },
+    {
+     "unit": "bg_2_4",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.2842,
+       41.9961
+      ],
+      [
+       22.245,
+       42.0
+      ],
+      [
+       22.1971,
+       42.0242
+      ],
+      [
+       22.205,
+       42.012
+      ]
+     ]
+    },
+    {
+     "unit": "bg_moo",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.3586,
+       41.9894
+      ],
+      [
+       22.37,
+       42.06
+      ],
+      [
+       22.335,
+       42.105
+      ]
+     ]
+    },
+    {
+     "unit": "bg_moo",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.488,
+       42.114
+      ],
+      [
+       22.47,
+       42.12
+      ]
+     ]
+    },
+    {
+     "unit": "sr_sumadija1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "asanica",
+      "gornji_stubol"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       22.183,
+       41.888
+      ],
+      [
+       22.16,
+       41.925
+      ],
+      [
+       22.125,
+       41.955
+      ],
+      [
+       22.115,
+       41.99
+      ],
+      [
+       22.0994,
+       42.0119
+      ],
+      [
+       22.16,
+       42.04
+      ],
+      [
+       22.2171,
+       42.0517
+      ],
+      [
+       22.28,
+       42.075
+      ],
+      [
+       22.31,
+       42.115
+      ],
+      [
+       22.39,
+       42.13
+      ],
+      [
+       22.4521,
+       42.1262
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       22.178,
+       41.866
+      ],
+      [
+       22.19,
+       41.915
+      ],
+      [
+       22.15,
+       41.953
+      ],
+      [
+       22.1505,
+       41.9668
+      ],
+      [
+       22.18,
+       41.995
+      ],
+      [
+       22.205,
+       42.012
+      ],
+      [
+       22.1971,
+       42.0242
+      ],
+      [
+       22.27,
+       42.05
+      ],
+      [
+       22.335,
+       42.105
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "drenak",
+    "kala",
+    "retki_buki"
+   ],
+   "frame": [
+    "gornji_stubol",
+    "drenak",
+    "kala",
+    "blizanci",
+    "retki_buki",
+    "carev_vrh",
+    "kitka",
+    "rajcani_rid",
+    "rujan"
+   ],
+   "held": {
+    "serbian": [
+     "asanica",
+     "blizanci",
+     "bogoslovec",
+     "cardaklija",
+     "carev_vrh",
+     "dragoevo",
+     "gornji_stubol",
+     "gradsko",
+     "jezevo",
+     "kocilari",
+     "kratovo",
+     "kriva_palanka",
+     "krivolak",
+     "orlo_bair",
+     "ovce_pole",
+     "pepeliste",
+     "ponikva",
+     "probistip",
+     "rujan",
+     "seoba",
+     "srednji_rid",
+     "sudik",
+     "susevo",
+     "sveti_nikole",
+     "testemelci",
+     "toplik",
+     "trogerci",
+     "veles",
+     "vrsakovo"
+    ],
+    "bulgarian": [
+     "baltalija",
+     "banja_cuka",
+     "bezikovo",
+     "bunes",
+     "delcevo",
+     "dobrevo",
+     "drenak",
+     "dulica",
+     "garvan",
+     "gorica",
+     "grljani",
+     "hill_550",
+     "istibanja",
+     "jastrebnik",
+     "kala",
+     "kalapetrovci",
+     "kalimanci",
+     "kitka",
+     "kocani",
+     "krupiste",
+     "leski",
+     "nebojani",
+     "nivicani",
+     "orizari",
+     "pasadzikovo",
+     "preseka",
+     "radovis",
+     "rajcani_rid",
+     "retki_buki",
+     "sarenkovac",
+     "sasavarlija",
+     "sofilari",
+     "sokolarci",
+     "spancevo",
+     "stalkovica",
+     "stip",
+     "todorovci",
+     "trkanje",
+     "udovo",
+     "zrnovci"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-06-18",
+   "time_el": "18 Ιουνίου, μεσημέρι ως νύχτα",
+   "title_el": "Η εκεχειρία δεν γίνεται δεκτή: η σερβική αντεπίθεση",
+   "text_el": "Στις 18 Ιουνίου η κυβέρνηση Ντάνεφ διέταξε τα βουλγαρικά στρατεύματα να σταματήσουν το πυρ· κήρυκές τους εμφανίστηκαν μπροστά στη Μεραρχία Δρίνου, αλλά οι Σέρβοι συνέχισαν. Το μεσημέρι το 11ο Σύνταγμα της Σουμαντίας και ιππικό από βορρά και το 2ο Σύνταγμα της Μοράβα Ι από νότο έριξαν τους Βουλγάρους ανατολικά του Ρούγιεν, πιάνοντας 1.200 αιχμαλώτους και μια πυροβολαρχία. Η Μεραρχία Σουμαντίας ξαναπήρε με την τρίτη έφοδο το Ντρένακ και το ύψωμα 550 και διέλυσε το 13ο Σύνταγμα Ρίλας· η 7η Μεραρχία, με 4.600 απώλειες σε δύο μέρες, γύρισε πίσω από τη Ζλέτοβσκα. Η Μοράβα ΙΙ πήρε την Κάλα και στις 21.30 ανακτήθηκε το Ρέτκι Μπούκι. Τη νύχτα η 8η Μεραρχία ξαναπέρασε τη Μπρεγκάλνιτσα. Νότια, οι Βούλγαροι πήραν το Ντραγκόεβο.",
+   "units": [
+    {
+     "id": "bg_hq4",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "radovis",
+     "status": "holding"
+    },
+    {
+     "id": "bg_moo",
+     "side": "bulgarian",
+     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.43,
+     "lat": 42.05,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_2_4",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "stalkovica",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_7div",
+     "side": "bulgarian",
+     "name_el": "7η Μεραρχία Ρίλας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "rajcani_rid",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_7div_s",
+     "side": "bulgarian",
+     "name_el": "Τμήματα 7ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "gorica",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "stip",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_1_3",
+     "side": "bulgarian",
+     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "dragoevo",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_2div",
+     "side": "bulgarian",
+     "name_el": "2η Θρακική Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.2,
+     "lat": 41.565,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_udovo",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ουντόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "udovo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "carev_vrh",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kriva_palanka",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kala",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_sumadija1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "drenak",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "jezevo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "rujan",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 22.17,
+     "lat": 41.905,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "seoba",
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_sumadija1",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       22.0994,
+       42.0119
+      ],
+      [
+       22.12,
+       41.97
+      ],
+      [
+       22.15,
+       41.953
+      ],
+      [
+       22.1505,
+       41.9668
+      ]
+     ]
+    },
+    {
+     "unit": "sr_morava2",
+     "side": "serbian",
+     "kind": "attack",
+     "via": [
+      "blizanci",
+      "kala"
+     ]
+    },
+    {
+     "unit": "sr_danube1",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       22.4521,
+       42.1262
+      ],
+      [
+       22.39,
+       42.12
+      ],
+      [
+       22.335,
+       42.105
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       22.1253,
+       41.8651
+      ],
+      [
+       22.17,
+       41.905
+      ],
+      [
+       22.183,
+       41.888
+      ]
+     ]
+    },
+    {
+     "unit": "sr_morava1",
+     "side": "serbian",
+     "kind": "attack",
+     "via": [
+      "trogerci",
+      "sarenkovac",
+      "rujan"
+     ]
+    },
+    {
+     "unit": "bg_7div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "drenak",
+      "zletovska",
+      "rajcani_rid"
+     ]
+    },
+    {
+     "unit": "bg_7div_s",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.183,
+       41.888
+      ],
+      [
+       22.215,
+       41.885
+      ],
+      [
+       22.255,
+       41.885
+      ]
+     ]
+    },
+    {
+     "unit": "bg_2_4",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.205,
+       42.012
+      ],
+      [
+       22.245,
+       42.0
+      ],
+      [
+       22.2842,
+       41.9961
+      ]
+     ]
+    },
+    {
+     "unit": "bg_moo",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.335,
+       42.105
+      ],
+      [
+       22.37,
+       42.06
+      ],
+      [
+       22.3586,
+       41.9894
+      ]
+     ]
+    },
+    {
+     "unit": "bg_8div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.17,
+       41.785
+      ],
+      [
+       22.196,
+       41.765
+      ],
+      [
+       22.1936,
+       41.7375
+      ]
+     ]
+    },
+    {
+     "unit": "bg_1_3",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "sofilari",
+      "dragoevo"
+     ]
+    },
+    {
+     "unit": "sr_timok2",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "via": [
+      "dragoevo",
+      "seoba"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       22.1214,
+       41.5273
+      ],
+      [
+       22.15,
+       41.615
+      ],
+      [
+       22.12,
+       41.66
+      ],
+      [
+       22.1073,
+       41.7355
+      ],
+      [
+       22.1301,
+       41.7556
+      ],
+      [
+       22.155,
+       41.795
+      ],
+      [
+       22.163,
+       41.822
+      ],
+      [
+       22.1723,
+       41.8387
+      ],
+      [
+       22.178,
+       41.866
+      ],
+      [
+       22.183,
+       41.888
+      ],
+      [
+       22.192,
+       41.925
+      ],
+      [
+       22.205,
+       41.965
+      ],
+      [
+       22.232,
+       41.998
+      ],
+      [
+       22.262,
+       42.03
+      ],
+      [
+       22.3558,
+       42.0348
+      ],
+      [
+       22.335,
+       42.105
+      ],
+      [
+       22.4521,
+       42.1262
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       22.488,
+       42.114
+      ],
+      [
+       22.3586,
+       41.9894
+      ],
+      [
+       22.2842,
+       41.9961
+      ],
+      [
+       22.245,
+       41.975
+      ],
+      [
+       22.2362,
+       41.9526
+      ],
+      [
+       22.266,
+       41.935
+      ],
+      [
+       22.255,
+       41.885
+      ],
+      [
+       22.2755,
+       41.8468
+      ],
+      [
+       22.2286,
+       41.8247
+      ],
+      [
+       22.2036,
+       41.7991
+      ],
+      [
+       22.196,
+       41.765
+      ],
+      [
+       22.1936,
+       41.7375
+      ],
+      [
+       22.1376,
+       41.7084
+      ],
+      [
+       22.1324,
+       41.6731
+      ],
+      [
+       22.19,
+       41.64
+      ],
+      [
+       22.245,
+       41.6
+      ],
+      [
+       22.2899,
+       41.5593
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "rujan",
+    "hill_550",
+    "retki_buki"
+   ],
+   "frame": [
+    "drenak",
+    "kala",
+    "retki_buki",
+    "carev_vrh",
+    "rajcani_rid",
+    "rujan",
+    "jezevo",
+    "stip",
+    "dragoevo"
+   ],
+   "held": {
+    "serbian": [
+     "asanica",
+     "blizanci",
+     "bogoslovec",
+     "cardaklija",
+     "carev_vrh",
+     "dobrevo",
+     "drenak",
+     "gornji_stubol",
+     "gradsko",
+     "hill_550",
+     "jezevo",
+     "kala",
+     "kocilari",
+     "kratovo",
+     "kriva_palanka",
+     "krivolak",
+     "orlo_bair",
+     "ovce_pole",
+     "pepeliste",
+     "ponikva",
+     "probistip",
+     "retki_buki",
+     "rujan",
+     "sarenkovac",
+     "seoba",
+     "srednji_rid",
+     "sudik",
+     "susevo",
+     "sveti_nikole",
+     "testemelci",
+     "toplik",
+     "trogerci",
+     "veles",
+     "vrsakovo"
+    ],
+    "bulgarian": [
+     "baltalija",
+     "banja_cuka",
+     "bezikovo",
+     "bunes",
+     "delcevo",
+     "dragoevo",
+     "dulica",
+     "garvan",
+     "gorica",
+     "grljani",
+     "istibanja",
+     "jastrebnik",
+     "kalapetrovci",
+     "kalimanci",
+     "kitka",
+     "kocani",
+     "krupiste",
+     "leski",
+     "nebojani",
+     "nivicani",
+     "orizari",
+     "pasadzikovo",
+     "preseka",
+     "radovis",
+     "rajcani_rid",
+     "sasavarlija",
+     "sofilari",
+     "sokolarci",
+     "spancevo",
+     "stalkovica",
+     "stip",
+     "todorovci",
+     "trkanje",
+     "udovo",
+     "zrnovci"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-06-19",
+   "date_os_end": "1913-06-21",
+   "time_el": "19–21 Ιουνίου",
+   "title_el": "Κριβολάκ: η βουλγαρική νίκη στον νότο",
+   "text_el": "Στον νότο οι Βούλγαροι ζητούσαν την απόφαση. Το βράδυ της 19ης Ιουνίου το 27ο και το 28ο Σύνταγμα της 2ης Θρακικής Μεραρχίας του συνταγματάρχη Γκέσοφ, με ενισχύσεις από το Ούντοβο, πήραν τα υψώματα ανατολικά του Πεπελίστε· το σερβικό 14ο Σύνταγμα διαλύθηκε και άφησε περίπου 700 αιχμαλώτους. Τέσσερα τάγματα της Ταξιαρχίας Εθελοντών ήρθαν μάταια με τρένο από τα Σκόπια. Στις 20 η Μεραρχία Τίμοκ ΙΙ κράτησε το Όρλο Μπαΐρ και τη Σέομπα. Τη νύχτα προς τις 21 τέσσερα βουλγαρικά τάγματα ανέβηκαν στο Όρλο Μπαΐρ και το πήραν με τη λόγχη ως την αυγή· το μεσημέρι έπεσαν και τα υψώματα του Ντραγκόεβο. Η Τίμοκ, με 3.470 απώλειες, υποχώρησε προς το Γκράτσκο και το Τόπλικ. Οι Βούλγαροι, με 2.100 απώλειες, δεν την καταδίωξαν.",
+   "units": [
+    {
+     "id": "bg_hq4",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "radovis",
+     "status": "holding"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "stip",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1_3",
+     "side": "bulgarian",
+     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "dragoevo",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_2div",
+     "side": "bulgarian",
+     "name_el": "2η Θρακική Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "orlo_bair",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_udovo",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ουντόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "pepeliste",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_7div",
+     "side": "bulgarian",
+     "name_el": "7η Μεραρχία Ρίλας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "rajcani_rid",
+     "status": "holding"
+    },
+    {
+     "id": "bg_2_4",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "stalkovica",
+     "status": "holding"
+    },
+    {
+     "id": "bg_moo",
+     "side": "bulgarian",
+     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.43,
+     "lat": 42.05,
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "toplik",
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_vol",
+     "side": "serbian",
+     "name_el": "Ταξιαρχία Εθελοντών",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "gradsko",
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "bogoslovec",
+     "status": "holding"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "susevo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_mne2",
+     "side": "montenegrin",
+     "name_el": "2η Μαυροβ. Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "sarenkovac",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "rujan",
+     "status": "holding"
+    },
+    {
+     "id": "sr_sumadija1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "drenak",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kala",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "carev_vrh",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kriva_palanka",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_udovo",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.4356,
+       41.3471
+      ],
+      [
+       22.24,
+       41.41
+      ],
+      [
+       22.17,
+       41.49
+      ],
+      [
+       22.1284,
+       41.5189
+      ]
+     ]
+    },
+    {
+     "unit": "bg_2div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.2899,
+       41.5593
+      ],
+      [
+       22.2,
+       41.565
+      ],
+      [
+       22.1309,
+       41.5705
+      ]
+     ]
+    },
+    {
+     "unit": "bg_2div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.2,
+       41.6
+      ],
+      [
+       22.15,
+       41.615
+      ]
+     ]
+    },
+    {
+     "unit": "bg_1_3",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "sofilari",
+      "dragoevo"
+     ]
+    },
+    {
+     "unit": "sr_timok2",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.15,
+       41.615
+      ],
+      [
+       22.1,
+       41.65
+      ],
+      [
+       22.0768,
+       41.6845
+      ]
+     ]
+    },
+    {
+     "unit": "sr_vol",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.1214,
+       41.5273
+      ],
+      [
+       22.04,
+       41.553
+      ],
+      [
+       21.9568,
+       41.5729
+      ]
+     ]
+    },
+    {
+     "unit": "sr_morava1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "rujan",
+      "vrsakovo",
+      "bogoslovec"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.9568,
+       41.5729
+      ],
+      [
+       21.99,
+       41.63
+      ],
+      [
+       22.0768,
+       41.6845
+      ],
+      [
+       22.1073,
+       41.7355
+      ],
+      [
+       22.1301,
+       41.7556
+      ],
+      [
+       22.1834,
+       41.7825
+      ],
+      [
+       22.2036,
+       41.7991
+      ],
+      [
+       22.2286,
+       41.8247
+      ],
+      [
+       22.245,
+       41.852
+      ],
+      [
+       22.235,
+       41.875
+      ],
+      [
+       22.183,
+       41.888
+      ],
+      [
+       22.205,
+       41.93
+      ],
+      [
+       22.22,
+       41.965
+      ],
+      [
+       22.245,
+       41.995
+      ],
+      [
+       22.27,
+       42.03
+      ],
+      [
+       22.3558,
+       42.0348
+      ],
+      [
+       22.335,
+       42.105
+      ],
+      [
+       22.4521,
+       42.1262
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       22.1214,
+       41.5273
+      ],
+      [
+       22.1309,
+       41.5705
+      ],
+      [
+       22.15,
+       41.615
+      ],
+      [
+       22.1324,
+       41.6731
+      ],
+      [
+       22.1376,
+       41.7084
+      ],
+      [
+       22.1936,
+       41.7375
+      ],
+      [
+       22.215,
+       41.795
+      ],
+      [
+       22.2505,
+       41.8422
+      ],
+      [
+       22.2755,
+       41.8468
+      ],
+      [
+       22.255,
+       41.885
+      ],
+      [
+       22.266,
+       41.935
+      ],
+      [
+       22.2362,
+       41.9526
+      ],
+      [
+       22.245,
+       41.975
+      ],
+      [
+       22.2842,
+       41.9961
+      ],
+      [
+       22.3586,
+       41.9894
+      ],
+      [
+       22.488,
+       42.114
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "orlo_bair",
+    "pepeliste",
+    "dragoevo"
+   ],
+   "frame": [
+    "krivolak",
+    "orlo_bair",
+    "dragoevo",
+    "garvan",
+    "gradsko",
+    "toplik",
+    "stip",
+    "bogoslovec"
+   ],
+   "held": {
+    "serbian": [
+     "asanica",
+     "blizanci",
+     "bogoslovec",
+     "cardaklija",
+     "carev_vrh",
+     "dobrevo",
+     "drenak",
+     "gornji_stubol",
+     "gradsko",
+     "hill_550",
+     "jezevo",
+     "kala",
+     "kocilari",
+     "kratovo",
+     "kriva_palanka",
+     "ovce_pole",
+     "ponikva",
+     "probistip",
+     "retki_buki",
+     "rujan",
+     "sarenkovac",
+     "srednji_rid",
+     "sudik",
+     "susevo",
+     "sveti_nikole",
+     "testemelci",
+     "toplik",
+     "trogerci",
+     "veles",
+     "vrsakovo"
+    ],
+    "bulgarian": [
+     "baltalija",
+     "banja_cuka",
+     "bezikovo",
+     "bunes",
+     "delcevo",
+     "dragoevo",
+     "dulica",
+     "garvan",
+     "gorica",
+     "grljani",
+     "istibanja",
+     "jastrebnik",
+     "kalapetrovci",
+     "kalimanci",
+     "kitka",
+     "kocani",
+     "krivolak",
+     "krupiste",
+     "leski",
+     "nebojani",
+     "nivicani",
+     "orizari",
+     "orlo_bair",
+     "pasadzikovo",
+     "pepeliste",
+     "preseka",
+     "radovis",
+     "rajcani_rid",
+     "sasavarlija",
+     "seoba",
+     "sofilari",
+     "sokolarci",
+     "spancevo",
+     "stalkovica",
+     "stip",
+     "todorovci",
+     "trkanje",
+     "zrnovci"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-06-20",
+   "date_os_end": "1913-06-21",
+   "time": "10:00",
+   "time_el": "20–21 Ιουνίου· η ράχη πέφτει στις 10 π.μ. της 21ης",
+   "title_el": "Η ράχη Ράιτσανι",
+   "text_el": "Βόρεια, στις 19 Ιουνίου η σερβική 3η Στρατιά έφτασε στη Μπρεγκάλνιτσα από το Ίστιπ ως το Κρούπιστε, ενώ η 1η Στρατιά καθάριζε την όχθη της Ζλέτοβσκας. Στις 20 η Μεραρχία Σουμαντίας πέρασε τον ποταμό και έφτασε 1.500 μέτρα από τη ράχη Ράιτσανι, και η Μοράβα ΙΙ, σε τρεις φάλαγγες, έπιασε ως το πρωί τη γραμμή Μπούνες–Στάλκοβιτσα. Γύρω στις 10 το πρωί της 21ης η Σουμαντία έσπασε το μέτωπο της 7ης Μεραρχίας Ρίλας και κατέλαβε τη ράχη. Οι Βούλγαροι υποχώρησαν άτακτα και σταμάτησαν 4 χλμ. δυτικά του Κότσανι. Η Μοράβα ΙΙ καταδίωξε ως το Σπάντσεβο και τα Νιβίτσανι, ενώ η Μεραρχία Ιππικού πήρε τη Γκόριτσα και έφτασε στα Σοκολάρτσι. Ο Πούτνικ όμως, ανήσυχος για το Κριβολάκ, έστειλε τη Σουμαντία νότια.",
+   "units": [
+    {
+     "id": "bg_hq4",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "radovis",
+     "status": "holding"
+    },
+    {
+     "id": "bg_moo",
+     "side": "bulgarian",
+     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.43,
+     "lat": 42.05,
+     "status": "holding"
+    },
+    {
+     "id": "bg_2_4",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "leski",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_7div",
+     "side": "bulgarian",
+     "name_el": "7η Μεραρχία Ρίλας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "trkanje",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "stip",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1_3",
+     "side": "bulgarian",
+     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "dragoevo",
+     "status": "holding"
+    },
+    {
+     "id": "bg_2div",
+     "side": "bulgarian",
+     "name_el": "2η Θρακική Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "orlo_bair",
+     "status": "holding"
+    },
+    {
+     "id": "bg_udovo",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ουντόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "krivolak",
+     "status": "holding"
+    },
+    {
+     "id": "sr_sumadija1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "rajcani_rid",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_morava2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "nivicani",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_mne",
+     "side": "montenegrin",
+     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "bunes",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "sokolarci",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "carev_vrh",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kriva_palanka",
+     "status": "holding"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "susevo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_mne2",
+     "side": "montenegrin",
+     "name_el": "2η Μαυροβ. Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "sarenkovac",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "bogoslovec",
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kocilari",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_vol",
+     "side": "serbian",
+     "name_el": "Ταξιαρχία Εθελοντών",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "gradsko",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_sumadija1",
+     "side": "serbian",
+     "kind": "attack",
+     "via": [
+      "drenak",
+      "zletovska",
+      "bunes",
+      "rajcani_rid"
+     ]
+    },
+    {
+     "unit": "sr_morava2",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       22.205,
+       42.012
+      ],
+      [
+       22.25,
+       41.995
+      ],
+      [
+       22.2842,
+       41.9961
+      ],
+      [
+       22.3382,
+       41.9551
+      ]
+     ]
+    },
+    {
+     "unit": "sr_mne",
+     "side": "montenegrin",
+     "kind": "advance",
+     "path": [
+      [
+       22.1505,
+       41.9668
+      ],
+      [
+       22.18,
+       41.945
+      ],
+      [
+       22.2362,
+       41.9526
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.183,
+       41.888
+      ],
+      [
+       22.225,
+       41.885
+      ],
+      [
+       22.255,
+       41.885
+      ],
+      [
+       22.2794,
+       41.8971
+      ]
+     ]
+    },
+    {
+     "unit": "sr_drina1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "jezevo",
+      "bregalnica"
+     ]
+    },
+    {
+     "unit": "bg_7div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "rajcani_rid",
+      "spancevo",
+      "trkanje"
+     ]
+    },
+    {
+     "unit": "bg_2_4",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "stalkovica",
+      "leski"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.9568,
+       41.5729
+      ],
+      [
+       21.99,
+       41.63
+      ],
+      [
+       22.0768,
+       41.6845
+      ],
+      [
+       22.1073,
+       41.7355
+      ],
+      [
+       22.1301,
+       41.7556
+      ],
+      [
+       22.1834,
+       41.7825
+      ],
+      [
+       22.2036,
+       41.7991
+      ],
+      [
+       22.2286,
+       41.8247
+      ],
+      [
+       22.245,
+       41.852
+      ],
+      [
+       22.2794,
+       41.8971
+      ],
+      [
+       22.3105,
+       41.9076
+      ],
+      [
+       22.3382,
+       41.9551
+      ],
+      [
+       22.33,
+       41.99
+      ],
+      [
+       22.3558,
+       42.0348
+      ],
+      [
+       22.335,
+       42.105
+      ],
+      [
+       22.4521,
+       42.1262
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       22.488,
+       42.114
+      ],
+      [
+       22.4,
+       42.03
+      ],
+      [
+       22.3771,
+       41.9778
+      ],
+      [
+       22.3616,
+       41.9049
+      ],
+      [
+       22.345,
+       41.875
+      ],
+      [
+       22.3,
+       41.855
+      ],
+      [
+       22.2755,
+       41.8468
+      ],
+      [
+       22.2505,
+       41.8422
+      ],
+      [
+       22.215,
+       41.795
+      ],
+      [
+       22.1936,
+       41.7375
+      ],
+      [
+       22.1376,
+       41.7084
+      ],
+      [
+       22.1324,
+       41.6731
+      ],
+      [
+       22.15,
+       41.615
+      ],
+      [
+       22.1309,
+       41.5705
+      ],
+      [
+       22.1214,
+       41.5273
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "rajcani_rid"
+   ],
+   "frame": [
+    "drenak",
+    "rajcani_rid",
+    "kocani",
+    "nivicani",
+    "sokolarci",
+    "stalkovica",
+    "krupiste",
+    "pasadzikovo"
+   ],
+   "held": {
+    "serbian": [
+     "asanica",
+     "blizanci",
+     "bogoslovec",
+     "bunes",
+     "cardaklija",
+     "carev_vrh",
+     "dobrevo",
+     "drenak",
+     "gorica",
+     "gornji_stubol",
+     "gradsko",
+     "hill_550",
+     "jezevo",
+     "kala",
+     "kocilari",
+     "kratovo",
+     "kriva_palanka",
+     "nivicani",
+     "ovce_pole",
+     "ponikva",
+     "probistip",
+     "rajcani_rid",
+     "retki_buki",
+     "rujan",
+     "sarenkovac",
+     "sokolarci",
+     "spancevo",
+     "srednji_rid",
+     "stalkovica",
+     "sudik",
+     "susevo",
+     "sveti_nikole",
+     "testemelci",
+     "toplik",
+     "trogerci",
+     "veles",
+     "vrsakovo"
+    ],
+    "bulgarian": [
+     "baltalija",
+     "banja_cuka",
+     "bezikovo",
+     "delcevo",
+     "dragoevo",
+     "dulica",
+     "garvan",
+     "grljani",
+     "istibanja",
+     "jastrebnik",
+     "kalapetrovci",
+     "kalimanci",
+     "kitka",
+     "kocani",
+     "krivolak",
+     "krupiste",
+     "leski",
+     "nebojani",
+     "orizari",
+     "orlo_bair",
+     "pasadzikovo",
+     "pepeliste",
+     "preseka",
+     "radovis",
+     "sasavarlija",
+     "seoba",
+     "sofilari",
+     "stip",
+     "todorovci",
+     "trkanje",
+     "zrnovci"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-06-22",
+   "date_os_end": "1913-06-23",
+   "time_el": "22–23 Ιουνίου",
+   "title_el": "Η Κίτκα και το Κότσανι",
+   "text_el": "Η Μεραρχία Σουμαντίας ξαναπέρασε τη Ζλέτοβσκα και στις 23 Ιουνίου έφτασε στο Όβτσε Πόλε για να ενισχύσει την 3η Στρατιά. Οι άλλες δυνάμεις της 1ης Στρατιάς προχώρησαν: η Μεραρχία Δούναβη Ι κατέλαβε την Κίτκα στο Όσογκοβο, όπου η 1η Ταξιαρχία των Μακεδονοαδριανουπολιτών άργησε να φύγει και έχασε μερικές εκατοντάδες νεκρούς και αιχμαλώτους. Η Μοράβα ΙΙ έφτασε στο Γιάστρεμπνικ και οι Μαυροβούνιοι του Βούκοτιτς πέρασαν από το Πασάτζικοβο. Στις 23 η Μεραρχία Ιππικού μπήκε στο Κότσανι και στα Ορίζαρι, οι Μαυροβούνιοι έφτασαν μέσω Πρέσεκας στο Μπεζίκοβο και ένα απόσπασμα κατέβηκε από την Κίτκα στα Νεμπογιάνι. Η 7η Μεραρχία συμπτύχθηκε ανατολικά του Κότσανι, προς το Καλιμάντσι. Η 2η Θρακική Μεραρχία ξεκίνησε από το Κριβολάκ για το Ίστιπ.",
+   "units": [
+    {
+     "id": "bg_hq4",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "radovis",
+     "status": "holding"
+    },
+    {
+     "id": "bg_moo",
+     "side": "bulgarian",
+     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "todorovci",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_2_4",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "banja_cuka",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_7div",
+     "side": "bulgarian",
+     "name_el": "7η Μεραρχία Ρίλας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kalimanci",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "stip",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1_3",
+     "side": "bulgarian",
+     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "dragoevo",
+     "status": "holding"
+    },
+    {
+     "id": "bg_2div",
+     "side": "bulgarian",
+     "name_el": "2η Θρακική Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.215,
+     "lat": 41.775,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_udovo",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ουντόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "krivolak",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kitka",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kriva_palanka",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "jastrebnik",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_mne",
+     "side": "montenegrin",
+     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "bezikovo",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "kocani",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_sumadija1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "ovce_pole",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "susevo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_mne2",
+     "side": "montenegrin",
+     "name_el": "2η Μαυροβ. Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "sarenkovac",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "bogoslovec",
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kocilari",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_vol",
+     "side": "serbian",
+     "name_el": "Ταξιαρχία Εθελοντών",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "gradsko",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_danube1",
+     "side": "serbian",
+     "kind": "attack",
+     "via": [
+      "carev_vrh",
+      "kitka",
+      "nebojani"
+     ]
+    },
+    {
+     "unit": "sr_morava2",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "nivicani",
+      "leski",
+      "jastrebnik"
+     ]
+    },
+    {
+     "unit": "sr_mne",
+     "side": "montenegrin",
+     "kind": "advance",
+     "via": [
+      "bunes",
+      "pasadzikovo",
+      "preseka",
+      "bezikovo"
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "sokolarci",
+      "trkanje",
+      "kocani",
+      "orizari"
+     ]
+    },
+    {
+     "unit": "sr_sumadija1",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.266,
+       41.935
+      ],
+      [
+       22.2362,
+       41.9526
+      ],
+      [
+       22.15,
+       41.88
+      ],
+      [
+       22.0094,
+       41.8053
+      ]
+     ]
+    },
+    {
+     "unit": "bg_moo",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.488,
+       42.114
+      ],
+      [
+       22.56,
+       42.05
+      ],
+      [
+       22.6202,
+       42.0002
+      ]
+     ]
+    },
+    {
+     "unit": "bg_7div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "trkanje",
+      "kocani",
+      "istibanja",
+      "kalimanci"
+     ]
+    },
+    {
+     "unit": "bg_2_4",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.3771,
+       41.9778
+      ],
+      [
+       22.5,
+       41.985
+      ],
+      [
+       22.615,
+       41.983
+      ]
+     ]
+    },
+    {
+     "unit": "bg_2div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       22.1309,
+       41.5705
+      ],
+      [
+       22.1324,
+       41.6731
+      ],
+      [
+       22.1936,
+       41.7375
+      ],
+      [
+       22.215,
+       41.775
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.9568,
+       41.5729
+      ],
+      [
+       21.99,
+       41.63
+      ],
+      [
+       22.0768,
+       41.6845
+      ],
+      [
+       22.1073,
+       41.7355
+      ],
+      [
+       22.1301,
+       41.7556
+      ],
+      [
+       22.1834,
+       41.7825
+      ],
+      [
+       22.2036,
+       41.7991
+      ],
+      [
+       22.2286,
+       41.8247
+      ],
+      [
+       22.245,
+       41.852
+      ],
+      [
+       22.2794,
+       41.8971
+      ],
+      [
+       22.3616,
+       41.9049
+      ],
+      [
+       22.4114,
+       41.9211
+      ],
+      [
+       22.4455,
+       41.9202
+      ],
+      [
+       22.5282,
+       41.9756
+      ],
+      [
+       22.501,
+       42.0006
+      ],
+      [
+       22.4581,
+       42.0602
+      ],
+      [
+       22.488,
+       42.114
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "todorovci",
+      "banja_cuka",
+      "kalimanci",
+      "grljani"
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       22.2755,
+       41.8468
+      ],
+      [
+       22.2505,
+       41.8422
+      ],
+      [
+       22.215,
+       41.795
+      ],
+      [
+       22.1936,
+       41.7375
+      ],
+      [
+       22.1376,
+       41.7084
+      ],
+      [
+       22.1324,
+       41.6731
+      ],
+      [
+       22.15,
+       41.615
+      ],
+      [
+       22.1309,
+       41.5705
+      ],
+      [
+       22.1214,
+       41.5273
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "kitka",
+    "kocani"
+   ],
+   "frame": [
+    "ovce_pole",
+    "stip",
+    "kitka",
+    "kocani",
+    "bezikovo",
+    "kalimanci",
+    "rajcani_rid"
+   ],
+   "held": {
+    "serbian": [
+     "asanica",
+     "blizanci",
+     "bogoslovec",
+     "bunes",
+     "cardaklija",
+     "carev_vrh",
+     "dobrevo",
+     "drenak",
+     "gorica",
+     "gornji_stubol",
+     "gradsko",
+     "hill_550",
+     "jastrebnik",
+     "jezevo",
+     "kala",
+     "kitka",
+     "kocani",
+     "kocilari",
+     "kratovo",
+     "kriva_palanka",
+     "leski",
+     "nebojani",
+     "nivicani",
+     "orizari",
+     "ovce_pole",
+     "pasadzikovo",
+     "ponikva",
+     "probistip",
+     "rajcani_rid",
+     "retki_buki",
+     "rujan",
+     "sarenkovac",
+     "sokolarci",
+     "spancevo",
+     "srednji_rid",
+     "stalkovica",
+     "sudik",
+     "susevo",
+     "sveti_nikole",
+     "testemelci",
+     "toplik",
+     "trkanje",
+     "trogerci",
+     "veles",
+     "vrsakovo"
+    ],
+    "bulgarian": [
+     "baltalija",
+     "banja_cuka",
+     "delcevo",
+     "dragoevo",
+     "dulica",
+     "garvan",
+     "grljani",
+     "istibanja",
+     "kalapetrovci",
+     "kalimanci",
+     "krivolak",
+     "krupiste",
+     "orlo_bair",
+     "pepeliste",
+     "radovis",
+     "sasavarlija",
+     "seoba",
+     "sofilari",
+     "stip",
+     "todorovci",
+     "zrnovci"
+    ],
+    "montenegrin": [
+     "bezikovo",
+     "preseka"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-06-24",
+   "date_os_end": "1913-06-25",
+   "time_el": "24 Ιουνίου ως 25 Ιουνίου",
+   "title_el": "Η διαταγή υποχώρησης και η εγκατάλειψη του Ίστιπ",
+   "text_el": "Ο Κοβάτσεφ ετοίμαζε αντεπίθεση προς το Κότσανι, με την 7η Μεραρχία από ανατολικά και τη 2η, που έφτασε στις 24 Ιουνίου βόρεια του Ίστιπ. Την ίδια μέρα την ακύρωσε και διέταξε γενική υποχώρηση στο οροπέδιο του Καλιμάντσι: μετά τη νίκη των Ελλήνων στη Δοϊράνη στις 23 Ιουνίου, οι ελληνικές μεραρχίες προχωρούσαν προς τη Στρώμνιτσα, στα νώτα της 4ης Στρατιάς. Ζήτησε και διπλωματική παρέμβαση, γράφοντας ότι ο στρατός του βρισκόταν μπροστά σε καταστροφή. Την ίδια μέρα η Ταξιαρχία Εθελοντών ξαναπήρε το Κριβολάκ. Τη νύχτα προς τις 25 η 8η Μεραρχία άφησε το Ίστιπ ανενόχλητη. Στις 25 η σερβική 3η Στρατιά χτύπησε άδειες θέσεις: η Σουμαντία έφτασε στα Καλαπέτροβτσι, η Μοράβα ΙΙ στα Ζρνόβτσι και η Μοράβα Ι στην Κρίβα Λακάβιτσα.",
+   "units": [
+    {
+     "id": "bg_hq4",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "radovis",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.4,
+     "lat": 41.7,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_2div",
+     "side": "bulgarian",
+     "name_el": "2η Θρακική Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "radovis",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_1_3",
+     "side": "bulgarian",
+     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 22.36,
+     "lat": 41.66,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_7div",
+     "side": "bulgarian",
+     "name_el": "7η Μεραρχία Ρίλας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kalimanci",
+     "status": "holding"
+    },
+    {
+     "id": "bg_2_4",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "banja_cuka",
+     "status": "holding"
+    },
+    {
+     "id": "bg_moo",
+     "side": "bulgarian",
+     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "todorovci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "baltalija",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.265,
+     "lat": 41.69,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_sumadija1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kalapetrovci",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_mne2",
+     "side": "montenegrin",
+     "name_el": "2η Μαυροβ. Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "sasavarlija",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_morava2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "zrnovci",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "sokolarci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_mne",
+     "side": "montenegrin",
+     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "bezikovo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "nebojani",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kriva_palanka",
+     "status": "holding"
+    },
+    {
+     "id": "sr_vol",
+     "side": "serbian",
+     "name_el": "Ταξιαρχία Εθελοντών",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "krivolak",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kocilari",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_8div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.1936,
+       41.7375
+      ],
+      [
+       22.2881,
+       41.7168
+      ],
+      [
+       22.4,
+       41.7
+      ]
+     ]
+    },
+    {
+     "unit": "bg_2div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.215,
+       41.775
+      ],
+      [
+       22.27,
+       41.75
+      ],
+      [
+       22.3093,
+       41.7047
+      ],
+      [
+       22.4646,
+       41.6398
+      ]
+     ]
+    },
+    {
+     "unit": "bg_1_3",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.1324,
+       41.6731
+      ],
+      [
+       22.2361,
+       41.6519
+      ],
+      [
+       22.36,
+       41.66
+      ]
+     ]
+    },
+    {
+     "unit": "sr_morava1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "bogoslovec",
+      "toplik",
+      "dragoevo",
+      "baltalija"
+     ]
+    },
+    {
+     "unit": "sr_drina1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.1301,
+       41.7556
+      ],
+      [
+       22.1936,
+       41.7375
+      ],
+      [
+       22.265,
+       41.69
+      ]
+     ]
+    },
+    {
+     "unit": "sr_sumadija1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "ovce_pole",
+      "cardaklija",
+      "kalapetrovci"
+     ]
+    },
+    {
+     "unit": "sr_morava2",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "jastrebnik",
+      "kocani",
+      "zrnovci"
+     ]
+    },
+    {
+     "unit": "sr_vol",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.9568,
+       41.5729
+      ],
+      [
+       22.04,
+       41.553
+      ],
+      [
+       22.1214,
+       41.5273
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       22.2361,
+       41.6519
+      ],
+      [
+       22.265,
+       41.69
+      ],
+      [
+       22.3093,
+       41.7047
+      ],
+      [
+       22.4459,
+       41.8536
+      ],
+      [
+       22.5012,
+       41.9303
+      ],
+      [
+       22.5282,
+       41.9756
+      ],
+      [
+       22.5741,
+       41.9823
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "todorovci",
+      "banja_cuka",
+      "kalimanci",
+      "grljani"
+     ]
+    }
+   ],
+   "hot": [
+    "stip"
+   ],
+   "frame": [
+    "krivolak",
+    "stip",
+    "ovce_pole",
+    "kocani",
+    "radovis",
+    "kalimanci",
+    "zrnovci",
+    "kriva_lakavica"
+   ],
+   "held": {
+    "serbian": [
+     "asanica",
+     "baltalija",
+     "blizanci",
+     "bogoslovec",
+     "bunes",
+     "cardaklija",
+     "carev_vrh",
+     "dobrevo",
+     "dragoevo",
+     "drenak",
+     "gorica",
+     "gornji_stubol",
+     "gradsko",
+     "hill_550",
+     "jastrebnik",
+     "jezevo",
+     "kala",
+     "kalapetrovci",
+     "kitka",
+     "kocani",
+     "kocilari",
+     "kratovo",
+     "kriva_palanka",
+     "krivolak",
+     "krupiste",
+     "leski",
+     "nebojani",
+     "nivicani",
+     "orizari",
+     "orlo_bair",
+     "ovce_pole",
+     "pasadzikovo",
+     "pepeliste",
+     "ponikva",
+     "probistip",
+     "rajcani_rid",
+     "retki_buki",
+     "rujan",
+     "sarenkovac",
+     "sasavarlija",
+     "seoba",
+     "sofilari",
+     "sokolarci",
+     "spancevo",
+     "srednji_rid",
+     "stalkovica",
+     "stip",
+     "sudik",
+     "susevo",
+     "sveti_nikole",
+     "testemelci",
+     "toplik",
+     "trkanje",
+     "trogerci",
+     "veles",
+     "vrsakovo",
+     "zrnovci"
+    ],
+    "bulgarian": [
+     "banja_cuka",
+     "delcevo",
+     "grljani",
+     "kalimanci",
+     "radovis",
+     "todorovci"
+    ],
+    "montenegrin": [
+     "bezikovo",
+     "dulica",
+     "istibanja",
+     "preseka"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-06-26",
+   "time_el": "26 Ιουνίου",
+   "title_el": "Το αποτέλεσμα: η 4η Στρατιά στο Καλιμάντσι",
+   "text_el": "Στις 26 Ιουνίου οι Σέρβοι μπήκαν στο Ράντοβις. Ο Πούτνικ δεν καταδίωξε: επειδή η βουλγαρική 1η και 3η Στρατιά επιτίθεντο στο Κνιάζεβατς και στο Πιρότ, έστειλε από τη νύχτα της 25ης τη Μεραρχία Δρίνου στη Βελεσσά και τη Σουμαντία προς το Κουμάνοβο. Η 4η Στρατιά συγκεντρώθηκε στη γραμμή του Καλιμάντσι μπροστά στο Τσάρεβο Σέλο και προς το Πέχτσεβο, ενώ η δεξιά της πτέρυγα πέρασε την Καμένιτσα και έδιωξε τους Μαυροβούνιους από τα υψώματα της Ντούλιτσας. Οι Σέρβοι μέτρησαν περίπου 16.600 νεκρούς και τραυματίες, ανάμεσά τους περίπου 3.000 νεκρούς· οι Βούλγαροι πάνω από 20.000. Η μεγαλύτερη μάχη του πολέμου κράτησε τη Μακεδονία του Αξιού στα χέρια της Σερβίας. Στις 28 Ιουνίου ο Κοβάτσεφ αντικαταστάθηκε από τον Βίτσο Ντίκοφ.",
+   "units": [
+    {
+     "id": "bg_7div",
+     "side": "bulgarian",
+     "name_el": "7η Μεραρχία Ρίλας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kalimanci",
+     "status": "holding"
+    },
+    {
+     "id": "bg_2_4",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "banja_cuka",
+     "status": "holding"
+    },
+    {
+     "id": "bg_moo",
+     "side": "bulgarian",
+     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "dulica",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.66,
+     "lat": 41.74,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_2div",
+     "side": "bulgarian",
+     "name_el": "2η Θρακική Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.62,
+     "lat": 41.7,
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "radovis",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "veles",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_sumadija1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sveti_nikole",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_mne2",
+     "side": "montenegrin",
+     "name_el": "2η Μαυροβ. Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "sasavarlija",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "zrnovci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "sokolarci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_mne",
+     "side": "montenegrin",
+     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "bezikovo",
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "nebojani",
+     "status": "holding"
+    },
+    {
+     "id": "sr_vol",
+     "side": "serbian",
+     "name_el": "Ταξιαρχία Εθελοντών",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "krivolak",
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kocilari",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_morava1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.2361,
+       41.6519
+      ],
+      [
+       22.36,
+       41.66
+      ],
+      [
+       22.4646,
+       41.6398
+      ]
+     ]
+    },
+    {
+     "unit": "sr_drina1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.265,
+       41.69
+      ],
+      [
+       22.1936,
+       41.7375
+      ],
+      [
+       22.0094,
+       41.8053
+      ],
+      [
+       21.7706,
+       41.7189
+      ]
+     ]
+    },
+    {
+     "unit": "sr_sumadija1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.3093,
+       41.7047
+      ],
+      [
+       22.1936,
+       41.7375
+      ],
+      [
+       21.9421,
+       41.8647
+      ],
+      [
+       21.8,
+       42.05
+      ]
+     ]
+    },
+    {
+     "unit": "bg_8div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.4,
+       41.7
+      ],
+      [
+       22.4646,
+       41.6398
+      ],
+      [
+       22.66,
+       41.74
+      ],
+      [
+       22.8873,
+       41.7636
+      ]
+     ]
+    },
+    {
+     "unit": "bg_2div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.4646,
+       41.6398
+      ],
+      [
+       22.62,
+       41.7
+      ],
+      [
+       22.78,
+       41.72
+      ]
+     ]
+    },
+    {
+     "unit": "bg_moo",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "todorovci",
+      "dulica"
+     ]
+    },
+    {
+     "unit": "sr_mne",
+     "side": "montenegrin",
+     "kind": "withdrawal",
+     "via": [
+      "dulica",
+      "bezikovo"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "via": [
+      "radovis",
+      "zrnovci",
+      "istibanja",
+      "bezikovo",
+      "nebojani"
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "todorovci",
+      "dulica",
+      "banja_cuka",
+      "kalimanci",
+      "grljani",
+      "golak",
+      "pehcevo"
+     ]
+    }
+   ],
+   "hot": [
+    "kalimanci",
+    "radovis"
+   ],
+   "frame": [
+    "stip",
+    "radovis",
+    "kocani",
+    "kalimanci",
+    "delcevo",
+    "pehcevo",
+    "bezikovo"
+   ],
+   "held": {
+    "serbian": [
+     "asanica",
+     "baltalija",
+     "blizanci",
+     "bogoslovec",
+     "bunes",
+     "cardaklija",
+     "carev_vrh",
+     "dobrevo",
+     "dragoevo",
+     "drenak",
+     "gorica",
+     "gornji_stubol",
+     "gradsko",
+     "hill_550",
+     "jastrebnik",
+     "jezevo",
+     "kala",
+     "kalapetrovci",
+     "kitka",
+     "kocani",
+     "kocilari",
+     "kratovo",
+     "kriva_palanka",
+     "krivolak",
+     "krupiste",
+     "leski",
+     "nebojani",
+     "nivicani",
+     "orizari",
+     "orlo_bair",
+     "ovce_pole",
+     "pasadzikovo",
+     "pepeliste",
+     "ponikva",
+     "probistip",
+     "radovis",
+     "rajcani_rid",
+     "retki_buki",
+     "rujan",
+     "sarenkovac",
+     "sasavarlija",
+     "seoba",
+     "sofilari",
+     "sokolarci",
+     "spancevo",
+     "srednji_rid",
+     "stalkovica",
+     "stip",
+     "sudik",
+     "susevo",
+     "sveti_nikole",
+     "testemelci",
+     "toplik",
+     "trkanje",
+     "trogerci",
+     "veles",
+     "vrsakovo",
+     "zrnovci"
+    ],
+    "bulgarian": [
+     "banja_cuka",
+     "delcevo",
+     "dulica",
+     "golak",
+     "grljani",
+     "kalimanci",
+     "pehcevo",
+     "todorovci"
+    ],
+    "montenegrin": [
+     "bezikovo",
+     "istibanja",
+     "preseka"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  {
+   "title": "Vojna enciklopedija, 2η έκδ., Βελιγράδι 1970: «Брегалничка битка – 30. VI–9. VII 1913» (αναδημοσίευση ΣΥΜΠΟΡ)",
+   "url": "https://www.subnor.org.rs/bregalnicka-bitka-30-vi-9-vii-1913"
+  },
+  {
+   "title": "bg.wikipedia: Брегалнишка битка",
+   "url": "https://bg.wikipedia.org/wiki/Брегалнишка_битка"
+  },
+  {
+   "title": "bg.wikipedia: Битка при Криволак (1913), κατά Филипов 1941",
+   "url": "https://bg.wikipedia.org/wiki/Битка_при_Криволак_(1913)"
+  },
+  {
+   "title": "sr.wikipedia: Брегалничка битка",
+   "url": "https://sr.wikipedia.org/wiki/Брегалничка_битка"
+  },
+  {
+   "title": "sr.wikipedia: Радомир Путник (κατά Σκόκο 1985)",
+   "url": "https://sr.wikipedia.org/wiki/Радомир_Путник"
+  },
+  {
+   "title": "mk.wikipedia: Битка кај Брегалница",
+   "url": "https://mk.wikipedia.org/wiki/Битка_кај_Брегалница"
+  },
+  {
+   "title": "ru.wikipedia: Брегальницкое сражение",
+   "url": "https://ru.wikipedia.org/wiki/Брегальницкое_сражение"
+  },
+  {
+   "title": "en.wikipedia: Battle of Bregalnica",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bregalnica"
+  },
+  {
+   "title": "bg.wikipedia: Четвърта армия (Царство България)",
+   "url": "https://bg.wikipedia.org/wiki/Четвърта_армия"
+  },
+  {
+   "title": "bg.wikipedia: Битка при Калиманци",
+   "url": "https://bg.wikipedia.org/wiki/Битка_при_Калиманци"
+  },
+  {
+   "title": "bg.wikipedia: Осма пехотна тунджанска дивизия",
+   "url": "https://bg.wikipedia.org/wiki/Осма_пехотна_тунджанска_дивизия"
+  },
+  {
+   "title": "bg.wikipedia: Султан тепе",
+   "url": "https://bg.wikipedia.org/wiki/Султан_тепе"
+  },
+  {
+   "title": "bg.wikipedia: Редки буки",
+   "url": "https://bg.wikipedia.org/wiki/Редки_буки"
+  },
+  {
+   "title": "mk.wikipedia: Рајчанска Купа",
+   "url": "https://mk.wikipedia.org/wiki/Рајчанска_Купа"
+  },
+  {
+   "title": "turnimedakinisam.mk: διαδρομή Σάσα–Κίτκα–Τσάρεβ Βρχ",
+   "url": "https://turnimedakinisam.mk/?p=10616"
+  },
+  {
+   "title": "OpenStreetMap (Nominatim, Overpass): χωριά, κορυφές και ποτάμια",
+   "url": "https://www.openstreetmap.org"
+  }
+ ],
+ "date_notes": "Το events.json δίνει για το w2_bregalnica 17–25 Ιουνίου π.η. Η βουλγαρική Wikipedia, η Vojna enciklopedija (30 Ιουνίου–9 Ιουλίου ν.η.) και η ρωσική Wikipedia κλείνουν τη μάχη στις 26 Ιουνίου π.η. (9 Ιουλίου ν.η.), όταν οι Σέρβοι μπήκαν στο Ράντοβις χωρίς επαφή με τους Βουλγάρους· η αγγλική Wikipedia σταματά στις 8 Ιουλίου ν.η. (25 Ιουνίου π.η.), την ημέρα που η σερβική 3η Στρατιά μπήκε στις άδειες θέσεις του Ίστιπ. Η ιστορία ακολουθεί τις 17–26 Ιουνίου· το events.json δεν αλλάχτηκε. Η επίθεση άρχισε γύρω στις 2 τα ξημερώματα της 17ης (Vojna enciklopedija· η σερβική Wikipedia: πέρασμα του ποταμού στη 1 και χτύπημα στις 2.10), δηλαδή τη νύχτα της 16ης προς 17η, σε συμφωνία με το w2_bulgarian_attack (16 Ιουνίου). Ο Σάββοφ αντικαταστάθηκε από τον Ράντκο Δημητρίεφ στις 19 Ιουνίου π.η. κατά τη Vojna enciklopedija (2 Ιουλίου ν.η.) και στις 20 Ιουνίου κατά τη βουλγαρική Wikipedia. Η Κίτκα πέφτει στις 22 Ιουνίου κατά τη Vojna enciklopedija (5 Ιουλίου ν.η.)· η βουλγαρική Wikipedia γράφει «22 και 23 Ιουνίου». Το Ίστιπ: η Vojna enciklopedija λέει ότι οι Βούλγαροι άρχισαν να το αφήνουν το μεσημέρι της 24ης· η βουλγαρική Wikipedia ότι η 8η Μεραρχία έφυγε τη νύχτα 24 προς 25 Ιουνίου. Η ρωσική Wikipedia έχει λάθη (π.χ. «η Δρίνου και η Σουμαντία κατέλαβαν το Πιρότ») και δεν χρησιμοποιήθηκε για γεγονότα.",
+ "notes": "Βασική πηγή για τις θέσεις των μεραρχιών μέρα με τη μέρα είναι το λήμμα της γιουγκοσλαβικής Vojna enciklopedija (1970), με ημερομηνίες νέου ημερολογίου που εδώ έγιναν π.η. (ν.η. − 13). Για τη βουλγαρική πλευρά χρησιμοποιήθηκαν η βουλγαρική Wikipedia (Брегалнишка битка) και το λήμμα για το Κριβολάκ, που στηρίζεται στην επίσημη ιστορία του Φιλίποφ (1941). Κατά προσέγγιση (approx) είναι τα υψώματα χωρίς καταχώριση σε χάρτες: Γιέζεβο (492), Σρέντνι Ριντ, Σαρένκοβατς, Ρούγιεν (701), ύψωμα 550, Κάλα (798), Γκόριτσα (392), ερείπια Σέομπα, Ρέτκι Μπούκι, Κίτκα και Μπάνια Τσούκα· τοποθετήθηκαν από τις σχετικές θέσεις που δίνουν οι πηγές ανάμεσα σε πραγματικά χωριά. Η ράχη Ράιτσανι μπήκε στο βόρειο χείλος της Ράιτσανσκα Κούπα (mk.wiki). Το Όρλο Μπαΐρ ταυτίστηκε με το ύψωμα Όρλοβο Μπρντο (534 μ.) του OSM, βορειοανατολικά του Κριβολάκ. Η Κίτκα του Οσόγκοβο δεν υπάρχει στο OSM: μπήκε στην κορυφογραμμή νοτιοανατολικά του Τσάρεβ Βρχ (Σουλτάν Τεπέ), 4 χλμ. από αυτό, όπως τη δίνει ορειβατικός οδηγός (Σάσα–Κίτκα–Τσάρεβ Βρχ)· άλλες κορυφές με το ίδιο όνομα (Κοζιάκ, Κρίβα Παλάνκα, Σκόπια) δεν σχετίζονται. Οι Μακεδονοαδριανουπολίτες σχεδιάζονται στη μέση της γραμμής Κίτκα–Πασάτζικοβο. Σχηματικά είναι: οι μέτωπα (χαράχτηκαν από τα χωριά και τα υψώματα που ονομάζει η Vojna enciklopedija), οι θέσεις σε lon/lat (8η Μεραρχία στο προγεφύρωμα, 2η Θρακική πριν από το Κριβολάκ και βόρεια του Ίστιπ στο «Τσερβίλοβο» της bg.wiki, που δεν εντοπίστηκε, Δρίνου στον δρόμο Ίστιπ–Ράντοβις, απόσπασμα Ουντόβου), οι διαδρομές υποχώρησης της 8ης και της 2ης Μεραρχίας μετά το Ίστιπ (ο Σκόκο γράφει μόνο «προς το Πέχτσεβο και τη Στρώμνιτσα») και η μονάδα που μπήκε στο Ράντοβις (οι πηγές δεν τη λένε· σχεδιάζεται η Μοράβα Ι, που ήταν νοτιότερα). Η «Τμήματα 7ης Μεραρχίας» είναι η νότια πτέρυγα της μεραρχίας που χτύπησε Σαρένκοβατς και Ρούγιεν, ενώ το κύριο σώμα (13ο και 26ο Σύνταγμα) ήταν στο Ντρένακ. Η σύνθεση της δύναμης που πήρε το Ούντοβο διαφέρει: «δύο ταξιαρχίες» (Vojna enciklopedija), η 3η Ταξιαρχία της 7ης Μεραρχίας (bg.wiki, Брегалнишка битка) ή η 2η Ταξιαρχία της 2ης Μεραρχίας με το 11ο Σύνταγμα (bg.wiki, Криволак)· γι' αυτό σχεδιάζεται ως «Απόσπ. Ουντόβου». Η Vojna enciklopedija γράφει ότι η ίδια δύναμη πήρε και τη Γευγελή, που την κατέλαβε η 3η Ταξιαρχία της 3ης Μεραρχίας της 2ης Στρατιάς (βλ. ιστορία Κιλκίς–Λαχανά). Η Μεραρχία Ιππικού στις 17 Ιουνίου ήταν στο «Μπάρμπαρεβο», που δεν εντοπίστηκε· σχεδιάζεται στο Σούντικ, όπου βοηθούσε την αριστερή πτέρυγα της Δρίνου. Το Πόνικβα (κ. 1298) της Vojna enciklopedija ταυτίστηκε με την τοποθεσία Πόνικβα του OSM. Οι αριθμοί: 1.200 αιχμάλωτοι στο Ρούγιεν, 4.600 απώλειες της 7ης Μεραρχίας, 209 νεκροί και 1.018 τραυματίες της Σουμαντίας στο Ντρένακ, 483 απώλειες των Μακεδονοαδριανουπολιτών (Vojna enciklopedija, bg.wiki)· στο Κριβολάκ 3.470 στρατιώτες και 40 αξιωματικοί της Τίμοκ, περίπου 2.900 αιχμάλωτοι και 18 πυροβόλα κατά τους Βουλγάρους, 2.100 βουλγαρικές απώλειες. Τα σύνολα: σερβικά 16.620 με περίπου 3.000 νεκρούς (Hall, μέσω Wikipedia) ή 16.200 νεκροί και τραυματίες, από τους οποίους 11.350 στην 3η Στρατιά (Vojna enciklopedija)· βουλγαρικά πάνω από 20.000 (Hall) ή περίπου 25.000 (Vojna enciklopedija). Η δύναμη της 4ης Στρατιάς: 116.000 με 210 πυροβόλα (bg.wiki). Σχετικές κάρτες και ιστορίες: w2_bregalnica, kalimantsi (που αρχίζει στις 3 Ιουλίου με τις ίδιες ταυτότητες μονάδων για τις κοινές μεραρχίες)."
+}

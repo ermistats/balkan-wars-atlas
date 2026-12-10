@@ -1,0 +1,3556 @@
+{
+ "id": "kirk_kilisse",
+ "title_el": "Σαράντα Εκκλησιές: η κατάρρευση της Ανατολικής Στρατιάς",
+ "subtitle_el": "Ανατολική Θράκη · 9–11 Οκτωβρίου 1912",
+ "cover_el": "Στις 9–11 Οκτωβρίου 1912 η 1η και η 3η βουλγαρική Στρατιά συγκρούστηκαν με την οθωμανική Ανατολική Στρατιά, που είχε διαταχθεί να επιτεθεί βόρεια από τη γραμμή Αδριανούπολης–Σαράντα Εκκλησιών. Σε δύο μέρες μάχης μέσα στη βροχή οι οθωμανικές μεραρχίες, γεμάτες ανεκπαίδευτους εφέδρους, λύγισαν στο Σελιολού και στην Πέτρα και τη νύχτα έφυγαν πανικόβλητες. Η πόλη πέρασε αμαχητί στους Βουλγάρους, η Αδριανούπολη έμεινε αποκομμένη και ο δρόμος προς την Κωνσταντινούπολη άνοιξε.",
+ "war": 1,
+ "event_ids": [
+  "w1_kirk_kilisse"
+ ],
+ "card_id": "w1_kirk_kilisse",
+ "site": "kirk_kilisse",
+ "sides": [
+  {
+   "key": "bulgarian",
+   "name_el": "1η και 3η βουλγαρική Στρατιά",
+   "commander_el": "Ράντκο Δημητρίεφ (3η) · Βασίλ Κουτιντσέφ (1η)"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Οθωμανική Ανατολική Στρατιά",
+   "commander_el": "Αμπντουλάχ πασάς"
+  }
+ ],
+ "places": [
+  {
+   "id": "kirk_kilisse",
+   "name_el": "Σαράντα Εκκλησιές",
+   "kind": "town",
+   "lon": 27.2253,
+   "lat": 41.7347,
+   "src": "tr.wiki"
+  },
+  {
+   "id": "fort_raklitsa",
+   "name_el": "Οχυρό Ρακλίτσας",
+   "kind": "fort",
+   "lon": 27.195,
+   "lat": 41.744,
+   "src": "εκτίμηση από την περιγραφή του bulgarianartillery.it (περίπου 1 χλμ. νότια της Ρακλίτσας, 1,5–2 χλμ. από την πόλη)",
+   "approx": true
+  },
+  {
+   "id": "fort_skopos",
+   "name_el": "Οχυρό Σκοπού",
+   "kind": "fort",
+   "lon": 27.232,
+   "lat": 41.751,
+   "src": "εκτίμηση από την περιγραφή του bulgarianartillery.it (δεξιά όχθη του Μπουγιούκ Ντερέ, ΒΑ της πόλης, 2,5–3 χλμ. από το οχυρό Ρακλίτσας)",
+   "approx": true
+  },
+  {
+   "id": "raklitsa",
+   "name_el": "Ρακλίτσα",
+   "kind": "village",
+   "lon": 27.1821,
+   "lat": 41.7498,
+   "src": "osm"
+  },
+  {
+   "id": "petra",
+   "name_el": "Πέτρα",
+   "kind": "village",
+   "lon": 27.0985,
+   "lat": 41.7791,
+   "src": "osm"
+  },
+  {
+   "id": "eskipolos",
+   "name_el": "Εσκίπολος",
+   "kind": "village",
+   "lon": 27.0685,
+   "lat": 41.8312,
+   "src": "osm"
+  },
+  {
+   "id": "karahamza",
+   "name_el": "Καραχαμζά",
+   "kind": "village",
+   "lon": 27.0142,
+   "lat": 41.8709,
+   "src": "osm"
+  },
+  {
+   "id": "erikler",
+   "name_el": "Ερικλέρ",
+   "kind": "village",
+   "lon": 27.131,
+   "lat": 41.8783,
+   "src": "osm"
+  },
+  {
+   "id": "kadikoy",
+   "name_el": "Καντίκιοϊ",
+   "kind": "village",
+   "lon": 27.2077,
+   "lat": 41.8547,
+   "src": "osm"
+  },
+  {
+   "id": "karakoc",
+   "name_el": "Καρακότς",
+   "kind": "village",
+   "lon": 27.2259,
+   "lat": 41.7756,
+   "src": "osm"
+  },
+  {
+   "id": "kofcaz",
+   "name_el": "Κοφτσάζ",
+   "kind": "town",
+   "lon": 27.1579,
+   "lat": 41.945,
+   "src": "osm"
+  },
+  {
+   "id": "terzidere",
+   "name_el": "Τερζηδερέ",
+   "kind": "village",
+   "lon": 27.1307,
+   "lat": 41.9959,
+   "src": "osm"
+  },
+  {
+   "id": "omeroba",
+   "name_el": "Ομέρ Αμπάς",
+   "kind": "village",
+   "lon": 26.9291,
+   "lat": 41.9234,
+   "src": "osm"
+  },
+  {
+   "id": "kaibilar",
+   "name_el": "Καϊμπιλάρ",
+   "kind": "village",
+   "lon": 27.0039,
+   "lat": 42.063,
+   "src": "osm"
+  },
+  {
+   "id": "cesmekoy",
+   "name_el": "Τσεσμέκιοϊ",
+   "kind": "village",
+   "lon": 26.9928,
+   "lat": 41.8708,
+   "src": "osm"
+  },
+  {
+   "id": "tatarlar",
+   "name_el": "Ταταρλάρ",
+   "kind": "village",
+   "lon": 26.886,
+   "lat": 41.8359,
+   "src": "osm"
+  },
+  {
+   "id": "saridanisment",
+   "name_el": "Σαρή Ντανισμέντ",
+   "kind": "village",
+   "lon": 26.8288,
+   "lat": 41.866,
+   "src": "osm"
+  },
+  {
+   "id": "buyunlu",
+   "name_el": "Μπουγιουνλού",
+   "kind": "village",
+   "lon": 26.7333,
+   "lat": 41.8918,
+   "src": "osm"
+  },
+  {
+   "id": "suloglu",
+   "name_el": "Σελιολού",
+   "kind": "town",
+   "lon": 26.908,
+   "lat": 41.7657,
+   "src": "osm"
+  },
+  {
+   "id": "geckinli",
+   "name_el": "Γκετσκινλί",
+   "kind": "village",
+   "lon": 26.8491,
+   "lat": 41.731,
+   "src": "osm"
+  },
+  {
+   "id": "kukuler",
+   "name_el": "Κιουκιουλέρ",
+   "kind": "village",
+   "lon": 26.8956,
+   "lat": 41.7159,
+   "src": "osm"
+  },
+  {
+   "id": "gerdeli",
+   "name_el": "Γκερντελί",
+   "kind": "village",
+   "lon": 26.9511,
+   "lat": 41.7355,
+   "src": "osm"
+  },
+  {
+   "id": "keramettin",
+   "name_el": "Κιρεμιτλί",
+   "kind": "village",
+   "lon": 26.9762,
+   "lat": 41.7873,
+   "src": "osm"
+  },
+  {
+   "id": "kayapa",
+   "name_el": "Καγιαπά",
+   "kind": "village",
+   "lon": 26.6886,
+   "lat": 41.7749,
+   "src": "osm"
+  },
+  {
+   "id": "muratcali",
+   "name_el": "Μουρατσαλί",
+   "kind": "village",
+   "lon": 26.6163,
+   "lat": 41.8046,
+   "src": "osm"
+  },
+  {
+   "id": "sofular",
+   "name_el": "Σοφουλάρ",
+   "kind": "village",
+   "lon": 26.6406,
+   "lat": 41.7632,
+   "src": "osm"
+  },
+  {
+   "id": "inece",
+   "name_el": "Γενιτζέ",
+   "kind": "village",
+   "lon": 27.0685,
+   "lat": 41.6745,
+   "src": "osm"
+  },
+  {
+   "id": "kavakli",
+   "name_el": "Καβακλί",
+   "kind": "village",
+   "lon": 27.1719,
+   "lat": 41.6556,
+   "src": "osm"
+  },
+  {
+   "id": "dolhan",
+   "name_el": "Ντολχάν",
+   "kind": "village",
+   "lon": 27.0247,
+   "lat": 41.7502,
+   "src": "osm"
+  },
+  {
+   "id": "koyunbaba",
+   "name_el": "Κογιούν Μπαμπά",
+   "kind": "village",
+   "lon": 27.0996,
+   "lat": 41.7223,
+   "src": "osm"
+  },
+  {
+   "id": "kizilcikdere",
+   "name_el": "Κιζιλτζίκ Ντερέ",
+   "kind": "village",
+   "lon": 27.311,
+   "lat": 41.6917,
+   "src": "osm"
+  },
+  {
+   "id": "uskup",
+   "name_el": "Σκοπός",
+   "kind": "village",
+   "lon": 27.4041,
+   "lat": 41.7355,
+   "src": "osm"
+  },
+  {
+   "id": "kavakdere",
+   "name_el": "Καβάκ Ντερέ",
+   "kind": "village",
+   "lon": 27.268,
+   "lat": 41.602,
+   "src": "osm"
+  },
+  {
+   "id": "edirne",
+   "name_el": "Αδριανούπολη",
+   "kind": "town",
+   "lon": 26.5556,
+   "lat": 41.6769,
+   "src": "tr.wiki"
+  },
+  {
+   "id": "havsa",
+   "name_el": "Χάφσα",
+   "kind": "town",
+   "lon": 26.82,
+   "lat": 41.55,
+   "src": "tr.wiki"
+  },
+  {
+   "id": "babaeski",
+   "name_el": "Μπαμπαεσκί",
+   "kind": "town",
+   "lon": 27.0931,
+   "lat": 41.4325,
+   "src": "tr.wiki"
+  },
+  {
+   "id": "pinarhisar",
+   "name_el": "Μπουναρχισάρ",
+   "kind": "town",
+   "lon": 27.5181,
+   "lat": 41.6242,
+   "src": "tr.wiki"
+  },
+  {
+   "id": "vize",
+   "name_el": "Βιζύη",
+   "kind": "town",
+   "lon": 27.7653,
+   "lat": 41.5736,
+   "src": "en.wiki"
+  },
+  {
+   "id": "luleburgaz",
+   "name_el": "Λουλεμπουργάς",
+   "kind": "town",
+   "lon": 27.3569,
+   "lat": 41.4056,
+   "src": "tr.wiki"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-10-08",
+   "time_el": "βράδυ 8 Οκτωβρίου",
+   "title_el": "Οι δύο στρατοί πριν από τη σύγκρουση",
+   "text_el": "Το βράδυ της 8ης Οκτωβρίου η 3η βουλγαρική Στρατιά του Ράντκο Δημητρίεφ κατέβαινε από τους πρόποδες της Στράντζας σε τρεις φάλαγγες: η 4η Μεραρχία στα δυτικά, στο Ομέρ Αμπάς, η 5η στα ανατολικά, στο Τερζηδερέ, και η 6η μία μέρα πίσω, στο Καϊμπιλάρ. Δυτικότερα η 1η Στρατιά του Βασίλ Κουτιντσέφ είχε την 1η Μεραρχία στο Σαρή Ντανισμέντ, τη 10η πίσω της, την 3η προς το Μουρατσαλί και τη Μεραρχία Ιππικού στο Ταταρλάρ. Απέναντι, το Γ΄ Σώμα του Μαχμούτ Μουχτάρ πασά βρισκόταν στις Σαράντα Εκκλησιές, το Α΄ στη Γενιτζέ, το Β΄ στο Καβακλί και το Δ΄ στη Χάφσα. Ο Αμπντουλάχ πασάς είχε διαταγή να επιτεθεί βόρεια, χωρίς να ξέρει πού βρισκόταν η 3η Στρατιά.",
+   "units": [
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "omeroba",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "terzidere",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kaibilar",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "saridanisment",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "buyunlu",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "muratcali",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "tatarlar",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ανατ. Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "kirk_kilisse",
+     "status": "holding"
+    },
+    {
+     "id": "tr_7div",
+     "side": "turkish",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kirk_kilisse",
+     "status": "holding"
+    },
+    {
+     "id": "tr_8div",
+     "side": "turkish",
+     "name_el": "8η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kirk_kilisse",
+     "status": "holding"
+    },
+    {
+     "id": "tr_9div",
+     "side": "turkish",
+     "name_el": "9η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "raklitsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_afyon",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "raklitsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fort_r",
+     "side": "turkish",
+     "name_el": "Οχυρό Ρακλίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "fort_raklitsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fort_s",
+     "side": "turkish",
+     "name_el": "Οχυρό Σκοπού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "fort_skopos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "inece",
+     "status": "holding"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "kavakli",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "havsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_edirne",
+     "side": "turkish",
+     "name_el": "Φρουρά Αδριανούπολης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "edirne",
+     "status": "holding"
+    }
+   ],
+   "moves": [],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "fort_raklitsa",
+      "fort_skopos"
+     ]
+    }
+   ],
+   "hot": [
+    "kirk_kilisse"
+   ],
+   "frame": [
+    "kaibilar",
+    "terzidere",
+    "omeroba",
+    "muratcali",
+    "edirne",
+    "havsa",
+    "kavakli",
+    "kirk_kilisse"
+   ],
+   "held": {
+    "bulgarian": [
+     "omeroba",
+     "terzidere",
+     "kaibilar",
+     "saridanisment",
+     "buyunlu",
+     "tatarlar",
+     "muratcali"
+    ],
+    "turkish": [
+     "kirk_kilisse",
+     "fort_raklitsa",
+     "fort_skopos",
+     "raklitsa",
+     "petra",
+     "inece",
+     "kavakli",
+     "suloglu",
+     "edirne",
+     "havsa",
+     "babaeski",
+     "pinarhisar",
+     "luleburgaz",
+     "vize"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-09",
+   "time": "01:30",
+   "time_el": "νύχτα ως μεσημέρι 9 Οκτωβρίου",
+   "title_el": "Η οθωμανική προέλαση προς βορρά",
+   "text_el": "Από τις 01:30 της 9ης Οκτωβρίου, μέσα σε βροχή και λάσπη, το Γ΄ Σώμα κινήθηκε βόρεια. Η 9η Μεραρχία και η εφεδρική Μεραρχία Αφιόν Καραχισάρ πέρασαν τη Ρακλίτσα με κατεύθυνση την Πέτρα και τον δρόμο του Εσκίπολου, ενώ η 7η Μεραρχία τράβηξε για το Ερικλέρ και η 8η την ακολούθησε. Οι διαταγές έφτασαν αργά και οι φάλαγγες καθυστέρησαν δύο με τρεις ώρες· γύρω στις 11:30 η Μεραρχία Αφιόν έφτασε στα υψώματα της Πέτρας. Δυτικά, το Α΄ Σώμα ανέβηκε από τη Γενιτζέ στο Σελιολού, τμήματα του Δ΄ στο Γκετσκινλί, και στις 07:00 η φρουρά της Αδριανούπολης βγήκε προς το Σοφουλάρ. Οι βουλγαρικές φάλαγγες κατέβαιναν νότια, προς το Καραχαμζά και το Κοφτσάζ.",
+   "units": [
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "karahamza",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kofcaz",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.06,
+     "lat": 41.95,
+     "status": "reserve"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tatarlar",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "buyunlu",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kayapa",
+     "status": "holding"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "tatarlar",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ανατ. Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "kirk_kilisse",
+     "status": "holding"
+    },
+    {
+     "id": "tr_3hq",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα (Μαχμούτ Μουχτάρ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "petra",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_7div",
+     "side": "turkish",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kadikoy",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_8div",
+     "side": "turkish",
+     "name_el": "8η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.215,
+     "lat": 41.8,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_9div",
+     "side": "turkish",
+     "name_el": "9η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.09,
+     "lat": 41.808,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_afyon",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "petra",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_fort_r",
+     "side": "turkish",
+     "name_el": "Οχυρό Ρακλίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "fort_raklitsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fort_s",
+     "side": "turkish",
+     "name_el": "Οχυρό Σκοπού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "fort_skopos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "suloglu",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "koyunbaba",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "geckinli",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_edirne",
+     "side": "turkish",
+     "name_el": "Φρουρά Αδριανούπολης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "sofular",
+     "status": "attacking"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_afyon",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "raklitsa",
+      "petra"
+     ]
+    },
+    {
+     "unit": "tr_9div",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       27.1821,
+       41.7498
+      ],
+      [
+       27.12,
+       41.79
+      ],
+      [
+       27.09,
+       41.808
+      ]
+     ]
+    },
+    {
+     "unit": "tr_7div",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "kirk_kilisse",
+      "karakoc",
+      "kadikoy"
+     ]
+    },
+    {
+     "unit": "tr_1corps",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "inece",
+      "suloglu"
+     ]
+    },
+    {
+     "unit": "tr_4corps",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "havsa",
+      "geckinli"
+     ]
+    },
+    {
+     "unit": "tr_2corps",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "kavakli",
+      "koyunbaba"
+     ]
+    },
+    {
+     "unit": "tr_edirne",
+     "side": "turkish",
+     "kind": "sortie",
+     "via": [
+      "edirne",
+      "sofular"
+     ]
+    },
+    {
+     "unit": "bg_4div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "omeroba",
+      "karahamza"
+     ]
+    },
+    {
+     "unit": "bg_5div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "terzidere",
+      "kofcaz"
+     ]
+    },
+    {
+     "unit": "bg_6div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.0039,
+       42.063
+      ],
+      [
+       27.06,
+       41.95
+      ]
+     ]
+    },
+    {
+     "unit": "bg_1div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "saridanisment",
+      "tatarlar"
+     ]
+    },
+    {
+     "unit": "bg_3div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "muratcali",
+      "kayapa"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "fort_raklitsa",
+      "fort_skopos"
+     ]
+    }
+   ],
+   "hot": [
+    "petra"
+   ],
+   "frame": [
+    "sofular",
+    "tatarlar",
+    "karahamza",
+    "kofcaz",
+    "kirk_kilisse",
+    "inece"
+   ],
+   "held": {
+    "bulgarian": [
+     "omeroba",
+     "terzidere",
+     "kaibilar",
+     "saridanisment",
+     "buyunlu",
+     "tatarlar",
+     "muratcali",
+     "karahamza",
+     "kofcaz",
+     "kayapa"
+    ],
+    "turkish": [
+     "kirk_kilisse",
+     "fort_raklitsa",
+     "fort_skopos",
+     "raklitsa",
+     "petra",
+     "eskipolos",
+     "kadikoy",
+     "karakoc",
+     "inece",
+     "kavakli",
+     "koyunbaba",
+     "suloglu",
+     "geckinli",
+     "kukuler",
+     "sofular",
+     "edirne",
+     "havsa",
+     "babaeski",
+     "pinarhisar",
+     "luleburgaz",
+     "vize"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-09",
+   "time": "12:40",
+   "time_el": "απόγευμα και βράδυ 9 Οκτωβρίου",
+   "title_el": "Εσκίπολος και Ερικλέρ: η πρώτη σύγκρουση",
+   "text_el": "Το μεσημέρι οι δύο πλευρές έπεσαν η μία πάνω στην άλλη. Στις 12:40 ο Μαχμούτ Μουχτάρ έδωσε διαταγή επίθεσης· ακολούθησε μονομαχία πυροβολικού ως τις 15:40 και μετά πυρά πεζικού. Τα 23 οθωμανικά τάγματα, όπου μόνο ένας στους πέντε άνδρες ήταν μόνιμος στρατιώτης, βρήκαν απέναντί τους 48 τάγματα της 4ης και της 5ης βουλγαρικής Μεραρχίας. Η 4η Μεραρχία χτύπησε από το Καραχαμζά προς τον Εσκίπολο, που έμεινε όμως οθωμανικός ως το βράδυ. Η 5η Μεραρχία σταμάτησε την 7η και την 8η οθωμανική και ως το σούρουπο κατέλαβε το Ερικλέρ. Ο Μαχμούτ Μουχτάρ ανέστειλε την επίθεση και πέρασε σε άμυνα μπροστά από την Πέτρα, όπου διανυκτέρευσε· το στρατηγείο του Δημητρίεφ έμεινε στο Καραχαμζά.",
+   "units": [
+    {
+     "id": "bg_hq3",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "karahamza",
+     "status": "holding"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.04,
+     "lat": 41.852,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "erikler",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_5div_3br",
+     "side": "bulgarian",
+     "name_el": "3η Ταξ. 5ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "kofcaz",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.07,
+     "lat": 41.9,
+     "status": "reserve"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tatarlar",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "buyunlu",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kayapa",
+     "status": "holding"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "tatarlar",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ανατ. Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "kirk_kilisse",
+     "status": "holding"
+    },
+    {
+     "id": "tr_3hq",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα (Μαχμούτ Μουχτάρ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "petra",
+     "status": "holding"
+    },
+    {
+     "id": "tr_7div",
+     "side": "turkish",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.15,
+     "lat": 41.857,
+     "status": "holding"
+    },
+    {
+     "id": "tr_8div",
+     "side": "turkish",
+     "name_el": "8η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kadikoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_9div",
+     "side": "turkish",
+     "name_el": "9η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "eskipolos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_afyon",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "petra",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fort_r",
+     "side": "turkish",
+     "name_el": "Οχυρό Ρακλίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "fort_raklitsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fort_s",
+     "side": "turkish",
+     "name_el": "Οχυρό Σκοπού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "fort_skopos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "suloglu",
+     "status": "holding"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "koyunbaba",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "geckinli",
+     "status": "holding"
+    },
+    {
+     "id": "tr_edirne",
+     "side": "turkish",
+     "name_el": "Φρουρά Αδριανούπολης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "sofular",
+     "status": "attacking"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_4div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "karahamza",
+      "eskipolos"
+     ]
+    },
+    {
+     "unit": "bg_5div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "kofcaz",
+      "erikler"
+     ]
+    },
+    {
+     "unit": "tr_7div",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "kadikoy",
+      "erikler"
+     ]
+    },
+    {
+     "unit": "tr_9div",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       27.09,
+       41.808
+      ],
+      [
+       27.0685,
+       41.8312
+      ],
+      [
+       27.045,
+       41.85
+      ]
+     ]
+    },
+    {
+     "unit": "tr_8div",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       27.215,
+       41.8
+      ],
+      [
+       27.2077,
+       41.8547
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       27.0685,
+       41.8312
+      ],
+      [
+       27.11,
+       41.848
+      ],
+      [
+       27.2077,
+       41.8547
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.02,
+       41.862
+      ],
+      [
+       27.08,
+       41.87
+      ],
+      [
+       27.131,
+       41.8783
+      ],
+      [
+       27.17,
+       41.89
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "fort_raklitsa",
+      "fort_skopos"
+     ]
+    }
+   ],
+   "hot": [
+    "eskipolos",
+    "erikler"
+   ],
+   "frame": [
+    "karahamza",
+    "eskipolos",
+    "erikler",
+    "kofcaz",
+    "petra",
+    "kadikoy",
+    "kirk_kilisse"
+   ],
+   "held": {
+    "bulgarian": [
+     "omeroba",
+     "terzidere",
+     "kaibilar",
+     "saridanisment",
+     "buyunlu",
+     "tatarlar",
+     "muratcali",
+     "karahamza",
+     "kofcaz",
+     "kayapa",
+     "erikler"
+    ],
+    "turkish": [
+     "kirk_kilisse",
+     "fort_raklitsa",
+     "fort_skopos",
+     "raklitsa",
+     "petra",
+     "eskipolos",
+     "kadikoy",
+     "karakoc",
+     "inece",
+     "kavakli",
+     "koyunbaba",
+     "suloglu",
+     "geckinli",
+     "kukuler",
+     "sofular",
+     "edirne",
+     "havsa",
+     "babaeski",
+     "pinarhisar",
+     "luleburgaz",
+     "vize"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-09",
+   "time_el": "απόγευμα και νύχτα 9 Οκτωβρίου",
+   "title_el": "Σελιολού και Γκετσκινλί",
+   "text_el": "Δυτικότερα, το βουλγαρικό ιππικό βρήκε μεγάλα οθωμανικά στρατόπεδα στο Κιουκιουλέρ, μπροστά στην 1η Στρατιά. Το Α΄ Σώμα, με τμήματα του Δ΄, είχε το δεξί του στους λόφους ανατολικά του Σελιολού και το αριστερό στο Γκετσκινλί. Ο Στέφαν Τόσεφ έριξε ένα σύνταγμα στο κέντρο και τρία για να κυκλώσουν το αριστερό, ενώ η 2η Ταξιαρχία της 4ης Μεραρχίας ήρθε από τα βόρεια πάνω στο δεξί πλευρό. Οι Βούλγαροι συνέχισαν τις εφόδους με τη λόγχη και μετά το σκοτάδι· μόνο το 1ο Σύνταγμα Σόφιας έχασε πάνω από 250 νεκρούς. Το ιππικό στάθηκε στο Κιρεμιτλί, για να καλύψει το κενό ανάμεσα στις δύο στρατιές. Στα δυτικά η 3η Μεραρχία ανέκοψε την έξοδο της φρουράς της Αδριανούπολης μπροστά στο Καγιαπά.",
+   "units": [
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.895,
+     "lat": 41.79,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_4div_2br",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "keramettin",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "keramettin",
+     "status": "holding"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kayapa",
+     "status": "holding"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "buyunlu",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_hq3",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "karahamza",
+     "status": "holding"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.04,
+     "lat": 41.852,
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "erikler",
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div_3br",
+     "side": "bulgarian",
+     "name_el": "3η Ταξ. 5ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "kofcaz",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.07,
+     "lat": 41.9,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "suloglu",
+     "status": "holding"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "geckinli",
+     "status": "holding"
+    },
+    {
+     "id": "tr_edirne",
+     "side": "turkish",
+     "name_el": "Φρουρά Αδριανούπολης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "sofular",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "koyunbaba",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ανατ. Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "kirk_kilisse",
+     "status": "holding"
+    },
+    {
+     "id": "tr_3hq",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα (Μαχμούτ Μουχτάρ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "petra",
+     "status": "holding"
+    },
+    {
+     "id": "tr_7div",
+     "side": "turkish",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.15,
+     "lat": 41.857,
+     "status": "holding"
+    },
+    {
+     "id": "tr_8div",
+     "side": "turkish",
+     "name_el": "8η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kadikoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_9div",
+     "side": "turkish",
+     "name_el": "9η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "eskipolos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_afyon",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "petra",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fort_r",
+     "side": "turkish",
+     "name_el": "Οχυρό Ρακλίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "fort_raklitsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fort_s",
+     "side": "turkish",
+     "name_el": "Οχυρό Σκοπού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "fort_skopos",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_1div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "tatarlar",
+      "suloglu"
+     ]
+    },
+    {
+     "unit": "bg_1div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       26.87,
+       41.8
+      ],
+      [
+       26.835,
+       41.765
+      ],
+      [
+       26.8491,
+       41.731
+      ]
+     ]
+    },
+    {
+     "unit": "bg_4div_2br",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       26.9928,
+       41.8708
+      ],
+      [
+       26.9762,
+       41.7873
+      ],
+      [
+       26.935,
+       41.772
+      ]
+     ]
+    },
+    {
+     "unit": "bg_cav",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "tatarlar",
+      "keramettin"
+     ]
+    },
+    {
+     "unit": "tr_edirne",
+     "side": "turkish",
+     "kind": "sortie",
+     "via": [
+      "sofular",
+      "kayapa"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       26.95,
+       41.775
+      ],
+      [
+       26.908,
+       41.7657
+      ],
+      [
+       26.8491,
+       41.731
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "muratcali",
+      "kayapa"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       27.0685,
+       41.8312
+      ],
+      [
+       27.11,
+       41.848
+      ],
+      [
+       27.2077,
+       41.8547
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.02,
+       41.862
+      ],
+      [
+       27.08,
+       41.87
+      ],
+      [
+       27.131,
+       41.8783
+      ],
+      [
+       27.17,
+       41.89
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "suloglu",
+    "geckinli"
+   ],
+   "frame": [
+    "tatarlar",
+    "suloglu",
+    "geckinli",
+    "kukuler",
+    "keramettin",
+    "kayapa",
+    "cesmekoy"
+   ],
+   "held": {
+    "bulgarian": [
+     "omeroba",
+     "terzidere",
+     "kaibilar",
+     "saridanisment",
+     "buyunlu",
+     "tatarlar",
+     "muratcali",
+     "karahamza",
+     "kofcaz",
+     "kayapa",
+     "erikler",
+     "keramettin",
+     "cesmekoy"
+    ],
+    "turkish": [
+     "kirk_kilisse",
+     "fort_raklitsa",
+     "fort_skopos",
+     "raklitsa",
+     "petra",
+     "eskipolos",
+     "kadikoy",
+     "karakoc",
+     "inece",
+     "kavakli",
+     "koyunbaba",
+     "suloglu",
+     "geckinli",
+     "kukuler",
+     "gerdeli",
+     "sofular",
+     "edirne",
+     "havsa",
+     "babaeski",
+     "pinarhisar",
+     "luleburgaz",
+     "vize"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-10",
+   "time_el": "πρωί 10 Οκτωβρίου",
+   "title_el": "Το οθωμανικό αριστερό καταρρέει",
+   "text_el": "Το πρωί της 10ης Οκτωβρίου οι Οθωμανοί του Σελιολού υποχωρούσαν προς νότο, νοτιοανατολικά και νοτιοδυτικά. Η βουλγαρική Μεραρχία Ιππικού όρμησε νότια και πήρε τη Γενιτζέ με τα οχυρωμένα υψώματά της, κατέκοψε περίπου 600 Οθωμανούς που αντιστάθηκαν και σταμάτησε μόνο όταν βρήκε νέα οθωμανικά τμήματα. Το Β΄ Σώμα προσπάθησε να χωθεί στο κενό ανάμεσα στις δύο βουλγαρικές στρατιές, προς το Γκερντελί και το Κιρεμιτλί. Το σταμάτησαν η ταξιαρχία της Σόφιας και η 2η Ταξιαρχία της 4ης Μεραρχίας· στο Γκερντελί ο ίδιος ο Δημητρίεφ οδήγησε τμήματα του 15ου Συντάγματος του Λομ στη μάχη σώμα με σώμα. Στα δυτικά η φρουρά της Αδριανούπολης, πιεσμένη από την 3η και τη 10η Μεραρχία, γύρισε στα οχυρά.",
+   "units": [
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "suloglu",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_4div_2br",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "keramettin",
+     "status": "holding"
+    },
+    {
+     "id": "bg_15reg",
+     "side": "bulgarian",
+     "name_el": "15ο Σύνταγμα (Λομ)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "gerdeli",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_hq3",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "gerdeli",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "inece",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sofular",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "muratcali",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.04,
+     "lat": 41.852,
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "erikler",
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div_3br",
+     "side": "bulgarian",
+     "name_el": "3η Ταξ. 5ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "kofcaz",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.07,
+     "lat": 41.9,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 26.99,
+     "lat": 41.62,
+     "status": "routed"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "havsa",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "dolhan",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_edirne",
+     "side": "turkish",
+     "name_el": "Φρουρά Αδριανούπολης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "edirne",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ανατ. Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "kirk_kilisse",
+     "status": "holding"
+    },
+    {
+     "id": "tr_3hq",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα (Μαχμούτ Μουχτάρ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "petra",
+     "status": "holding"
+    },
+    {
+     "id": "tr_7div",
+     "side": "turkish",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.15,
+     "lat": 41.857,
+     "status": "holding"
+    },
+    {
+     "id": "tr_8div",
+     "side": "turkish",
+     "name_el": "8η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kadikoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_9div",
+     "side": "turkish",
+     "name_el": "9η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "eskipolos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_afyon",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "petra",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fort_r",
+     "side": "turkish",
+     "name_el": "Οχυρό Ρακλίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "fort_raklitsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fort_s",
+     "side": "turkish",
+     "name_el": "Οχυρό Σκοπού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "fort_skopos",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_1corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       26.908,
+       41.7657
+      ],
+      [
+       26.8956,
+       41.7159
+      ],
+      [
+       26.99,
+       41.62
+      ]
+     ]
+    },
+    {
+     "unit": "tr_4corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "geckinli",
+      "havsa"
+     ]
+    },
+    {
+     "unit": "bg_cav",
+     "side": "bulgarian",
+     "kind": "pursuit",
+     "via": [
+      "keramettin",
+      "inece"
+     ]
+    },
+    {
+     "unit": "tr_2corps",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "koyunbaba",
+      "dolhan",
+      "gerdeli"
+     ]
+    },
+    {
+     "unit": "bg_15reg",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       26.975,
+       41.8
+      ],
+      [
+       26.9511,
+       41.7355
+      ]
+     ]
+    },
+    {
+     "unit": "tr_edirne",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "sofular",
+      "edirne"
+     ]
+    },
+    {
+     "unit": "bg_3div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "kayapa",
+      "sofular"
+     ]
+    },
+    {
+     "unit": "bg_10div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "buyunlu",
+      "muratcali"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "kukuler",
+      "gerdeli",
+      "keramettin"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       27.0685,
+       41.8312
+      ],
+      [
+       27.11,
+       41.848
+      ],
+      [
+       27.2077,
+       41.8547
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.02,
+       41.862
+      ],
+      [
+       27.08,
+       41.87
+      ],
+      [
+       27.131,
+       41.8783
+      ],
+      [
+       27.17,
+       41.89
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "fort_raklitsa",
+      "fort_skopos"
+     ]
+    }
+   ],
+   "hot": [
+    "gerdeli",
+    "inece"
+   ],
+   "frame": [
+    "suloglu",
+    "gerdeli",
+    "inece",
+    "dolhan",
+    "keramettin",
+    "kukuler",
+    "kavakli"
+   ],
+   "held": {
+    "bulgarian": [
+     "omeroba",
+     "terzidere",
+     "kaibilar",
+     "saridanisment",
+     "buyunlu",
+     "tatarlar",
+     "muratcali",
+     "karahamza",
+     "kofcaz",
+     "kayapa",
+     "sofular",
+     "erikler",
+     "keramettin",
+     "cesmekoy",
+     "suloglu",
+     "geckinli",
+     "kukuler",
+     "gerdeli",
+     "inece"
+    ],
+    "turkish": [
+     "kirk_kilisse",
+     "fort_raklitsa",
+     "fort_skopos",
+     "raklitsa",
+     "petra",
+     "eskipolos",
+     "kadikoy",
+     "karakoc",
+     "kavakli",
+     "koyunbaba",
+     "dolhan",
+     "edirne",
+     "havsa",
+     "babaeski",
+     "pinarhisar",
+     "luleburgaz",
+     "vize"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-10",
+   "time": "05:30",
+   "time_el": "05:30–17:00, 10 Οκτωβρίου",
+   "title_el": "Η Πέτρα πέφτει",
+   "text_el": "Στο κέντρο οι Βούλγαροι χτύπησαν από τα χαράματα. Η εφεδρική Μεραρχία Αφιόν λύγισε μετά τις 05:30 και στις 07:30 έφεδροι έτρεχαν προς τα πίσω, ενώ ο Μαχμούτ Μουχτάρ προσπαθούσε να τους σταματήσει με το σπαθί. Η 4η Μεραρχία πήρε το ύψωμα και το χωριό Εσκίπολος και στις 14:00 το Γ΄ Σώμα διέταξε σύμπτυξη. Γύρω στις 14:30 η 7η οθωμανική Μεραρχία αντεπιτέθηκε βόρεια από τα οχυρά και ανέκοψε για λίγο την προέλαση, αλλά οι βουλγαρικές εφεδρείες, η 3η Ταξιαρχία της 5ης και η 2η της 6ης Μεραρχίας, έσπασαν την αντίσταση. Η 5η Μεραρχία πήρε τα υψώματα του Καρακότς. Γύρω στις 17:00 ξέσπασε πανικός. Η Πέτρα έπεσε μαζί με τις αποσκευές του Γ΄ Σώματος και εκεί διανυκτέρευσε ο Δημητρίεφ.",
+   "units": [
+    {
+     "id": "bg_hq3",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "petra",
+     "status": "holding"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "petra",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "karakoc",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_5div_3br",
+     "side": "bulgarian",
+     "name_el": "3η Ταξ. 5ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "kadikoy",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.1,
+     "lat": 41.85,
+     "status": "reserve"
+    },
+    {
+     "id": "bg_6div_2br",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 6ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 27.16,
+     "lat": 41.795,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "suloglu",
+     "status": "holding"
+    },
+    {
+     "id": "bg_4div_2br",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "keramettin",
+     "status": "holding"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "inece",
+     "status": "holding"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sofular",
+     "status": "holding"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "muratcali",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ανατ. Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "kirk_kilisse",
+     "status": "holding"
+    },
+    {
+     "id": "tr_3hq",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα (Μαχμούτ Μουχτάρ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "fort_raklitsa",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_7div",
+     "side": "turkish",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "raklitsa",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_8div",
+     "side": "turkish",
+     "name_el": "8η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kirk_kilisse",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_9div",
+     "side": "turkish",
+     "name_el": "9η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "fort_raklitsa",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_afyon",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "koyunbaba",
+     "status": "routed"
+    },
+    {
+     "id": "tr_fort_r",
+     "side": "turkish",
+     "name_el": "Οχυρό Ρακλίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "fort_raklitsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fort_s",
+     "side": "turkish",
+     "name_el": "Οχυρό Σκοπού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "fort_skopos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "dolhan",
+     "status": "holding"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 26.99,
+     "lat": 41.62,
+     "status": "routed"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "havsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_edirne",
+     "side": "turkish",
+     "name_el": "Φρουρά Αδριανούπολης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "edirne",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_4div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "eskipolos",
+      "petra"
+     ]
+    },
+    {
+     "unit": "bg_5div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "erikler",
+      "kadikoy",
+      "karakoc"
+     ]
+    },
+    {
+     "unit": "bg_5div_3br",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "kofcaz",
+      "kadikoy"
+     ]
+    },
+    {
+     "unit": "bg_6div_2br",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       27.1,
+       41.85
+      ],
+      [
+       27.16,
+       41.795
+      ]
+     ]
+    },
+    {
+     "unit": "tr_7div",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       27.19,
+       41.765
+      ],
+      [
+       27.16,
+       41.805
+      ]
+     ]
+    },
+    {
+     "unit": "tr_9div",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.0685,
+       41.8312
+      ],
+      [
+       27.13,
+       41.775
+      ],
+      [
+       27.195,
+       41.744
+      ]
+     ]
+    },
+    {
+     "unit": "tr_afyon",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "petra",
+      "koyunbaba"
+     ]
+    },
+    {
+     "unit": "tr_8div",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "kadikoy",
+      "kirk_kilisse"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.0985,
+       41.7791
+      ],
+      [
+       27.16,
+       41.795
+      ],
+      [
+       27.2259,
+       41.7756
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "raklitsa",
+      "fort_raklitsa",
+      "fort_skopos"
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "kukuler",
+      "gerdeli",
+      "keramettin"
+     ]
+    }
+   ],
+   "hot": [
+    "petra",
+    "karakoc"
+   ],
+   "frame": [
+    "eskipolos",
+    "petra",
+    "erikler",
+    "karakoc",
+    "kirk_kilisse",
+    "koyunbaba",
+    "kadikoy"
+   ],
+   "held": {
+    "bulgarian": [
+     "omeroba",
+     "terzidere",
+     "kaibilar",
+     "saridanisment",
+     "buyunlu",
+     "tatarlar",
+     "muratcali",
+     "karahamza",
+     "kofcaz",
+     "kayapa",
+     "sofular",
+     "erikler",
+     "keramettin",
+     "cesmekoy",
+     "suloglu",
+     "geckinli",
+     "kukuler",
+     "gerdeli",
+     "inece",
+     "eskipolos",
+     "petra",
+     "kadikoy",
+     "karakoc"
+    ],
+    "turkish": [
+     "kirk_kilisse",
+     "fort_raklitsa",
+     "fort_skopos",
+     "raklitsa",
+     "kavakli",
+     "koyunbaba",
+     "dolhan",
+     "edirne",
+     "havsa",
+     "babaeski",
+     "pinarhisar",
+     "luleburgaz",
+     "vize"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-10",
+   "time_el": "νύχτα 10 προς 11 Οκτωβρίου",
+   "title_el": "Πανικός και φυγή μέσα στη νύχτα",
+   "text_el": "Το βράδυ η σύμπτυξη έγινε φυγή. Στους δρόμους των Σαράντα Εκκλησιών πυροβόλα και κάρα έκλεισαν το πέρασμα, στρατιώτες κατέλαβαν με τη βία τα τρένα του σταθμού και οι φάλαγγες χύθηκαν νότια μέσα στη βροχή: άλλες από το Καβακλί προς το Μπαμπαεσκί, άλλες προς το Μπουναρχισάρ. Ο δρόμος γέμισε εγκαταλειμμένα πυροβόλα, άμαξες και κιβώτια πυρομαχικών· μόνο το Γ΄ Σώμα έχασε 55 πυροβόλα. Την αιτία του πανικού κανείς δεν την έμαθε: ένας βουλγαρικός λόχος στις παρυφές της πόλης, οι φυγάδες από το Σελιολού, ο φόβος για το ιππικό στη Γενιτζέ. Έλληνες κάτοικοι διηγήθηκαν ότι στους δρόμους ακουγόταν συχνά «Γρήγορα, έρχεται το ιππικό!». Οι Βούλγαροι, σταματημένοι τρία με πέντε χιλιόμετρα έξω από την πόλη, δεν κατάλαβαν τίποτα.",
+   "units": [
+    {
+     "id": "bg_hq3",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "petra",
+     "status": "holding"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "petra",
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "karakoc",
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div_3br",
+     "side": "bulgarian",
+     "name_el": "3η Ταξ. 5ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "kadikoy",
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.1,
+     "lat": 41.85,
+     "status": "reserve"
+    },
+    {
+     "id": "bg_6div_2br",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 6ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 27.16,
+     "lat": 41.795,
+     "status": "holding"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "suloglu",
+     "status": "holding"
+    },
+    {
+     "id": "bg_4div_2br",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "keramettin",
+     "status": "holding"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "inece",
+     "status": "holding"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sofular",
+     "status": "holding"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "muratcali",
+     "status": "holding"
+    },
+    {
+     "id": "tr_7div",
+     "side": "turkish",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kizilcikdere",
+     "status": "routed"
+    },
+    {
+     "id": "tr_8div",
+     "side": "turkish",
+     "name_el": "8η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.37,
+     "lat": 41.665,
+     "status": "routed"
+    },
+    {
+     "id": "tr_9div",
+     "side": "turkish",
+     "name_el": "9η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kavakli",
+     "status": "routed"
+    },
+    {
+     "id": "tr_afyon",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.13,
+     "lat": 41.55,
+     "status": "routed"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "kavakli",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "babaeski",
+     "status": "routed"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "havsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_edirne",
+     "side": "turkish",
+     "name_el": "Φρουρά Αδριανούπολης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "edirne",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_7div",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "kirk_kilisse",
+      "kizilcikdere",
+      "pinarhisar"
+     ]
+    },
+    {
+     "unit": "tr_9div",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "kirk_kilisse",
+      "kavakli",
+      "babaeski"
+     ]
+    },
+    {
+     "unit": "tr_2corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "dolhan",
+      "koyunbaba",
+      "kavakli"
+     ]
+    },
+    {
+     "unit": "tr_afyon",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.0996,
+       41.7223
+      ],
+      [
+       27.13,
+       41.55
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.0985,
+       41.7791
+      ],
+      [
+       27.16,
+       41.795
+      ],
+      [
+       27.2259,
+       41.7756
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "raklitsa",
+      "fort_raklitsa",
+      "fort_skopos"
+     ]
+    }
+   ],
+   "hot": [
+    "kirk_kilisse"
+   ],
+   "frame": [
+    "petra",
+    "karakoc",
+    "kirk_kilisse",
+    "kavakli",
+    "kizilcikdere",
+    "pinarhisar",
+    "babaeski"
+   ],
+   "held": {
+    "bulgarian": [
+     "omeroba",
+     "terzidere",
+     "kaibilar",
+     "saridanisment",
+     "buyunlu",
+     "tatarlar",
+     "muratcali",
+     "karahamza",
+     "kofcaz",
+     "kayapa",
+     "sofular",
+     "erikler",
+     "keramettin",
+     "cesmekoy",
+     "suloglu",
+     "geckinli",
+     "kukuler",
+     "gerdeli",
+     "inece",
+     "eskipolos",
+     "petra",
+     "kadikoy",
+     "karakoc"
+    ],
+    "turkish": [
+     "kirk_kilisse",
+     "fort_raklitsa",
+     "fort_skopos",
+     "raklitsa",
+     "kavakli",
+     "kizilcikdere",
+     "edirne",
+     "havsa",
+     "babaeski",
+     "pinarhisar",
+     "luleburgaz",
+     "vize"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-11",
+   "time": "11:30",
+   "time_el": "πρωί ως μεσημέρι 11 Οκτωβρίου",
+   "title_el": "Οι Βούλγαροι μπαίνουν στις Σαράντα Εκκλησιές",
+   "text_el": "Το πρωί της 11ης Οκτωβρίου τα βουλγαρικά πυροβόλα άνοιξαν πυρ και δεν πήραν σχεδόν καμία απάντηση. Περίπολοι βρήκαν τα οχυρά και την πόλη άδεια. Γύρω στις 11:30 η 6η Μεραρχία μπήκε στις Σαράντα Εκκλησιές με επικεφαλής τον Δημητρίεφ, ενώ χτυπούσαν οι καμπάνες. Η 4η και η 5η Μεραρχία πέρασαν δυτικά και ανατολικά της πόλης και το μεσημέρι συνάντησαν οθωμανικές οπισθοφυλακές στη γραμμή Καβακλί–Σκοπού, όπου η 3η Στρατιά σταμάτησε. Η 1η Στρατιά έμεινε γύρω από το Σελιολού. Τα δύο οχυρά της πόλης, της Ρακλίτσας και του Σκοπού, πέρασαν αμαχητί στους Βουλγάρους και αργότερα μετονομάστηκαν «Φερδινάνδος» και «Βουλγαρία».",
+   "units": [
+    {
+     "id": "bg_hq3",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "kirk_kilisse",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kirk_kilisse",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.17,
+     "lat": 41.685,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "uskup",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "suloglu",
+     "status": "holding"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "geckinli",
+     "status": "holding"
+    },
+    {
+     "id": "bg_4div_2br",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "keramettin",
+     "status": "holding"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "inece",
+     "status": "holding"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sofular",
+     "status": "holding"
+    },
+    {
+     "id": "tr_rear",
+     "side": "turkish",
+     "name_el": "Οθωμ. οπισθοφυλακές",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kavakli",
+     "status": "holding"
+    },
+    {
+     "id": "tr_7div",
+     "side": "turkish",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pinarhisar",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_8div",
+     "side": "turkish",
+     "name_el": "8η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pinarhisar",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_9div",
+     "side": "turkish",
+     "name_el": "9η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "babaeski",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_afyon",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "babaeski",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.12,
+     "lat": 41.55,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "babaeski",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "havsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_edirne",
+     "side": "turkish",
+     "name_el": "Φρουρά Αδριανούπολης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "edirne",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_6div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.1,
+       41.85
+      ],
+      [
+       27.2259,
+       41.7756
+      ],
+      [
+       27.2253,
+       41.7347
+      ]
+     ]
+    },
+    {
+     "unit": "bg_4div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.0985,
+       41.7791
+      ],
+      [
+       27.0996,
+       41.7223
+      ],
+      [
+       27.17,
+       41.685
+      ]
+     ]
+    },
+    {
+     "unit": "bg_5div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.2259,
+       41.7756
+      ],
+      [
+       27.3,
+       41.755
+      ],
+      [
+       27.4041,
+       41.7355
+      ]
+     ]
+    },
+    {
+     "unit": "bg_10div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "muratcali",
+      "geckinli"
+     ]
+    },
+    {
+     "unit": "tr_2corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.1719,
+       41.6556
+      ],
+      [
+       27.12,
+       41.55
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.1,
+       41.7
+      ],
+      [
+       27.17,
+       41.685
+      ],
+      [
+       27.28,
+       41.705
+      ],
+      [
+       27.4041,
+       41.7355
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "kirk_kilisse"
+   ],
+   "frame": [
+    "kirk_kilisse",
+    "petra",
+    "kavakli",
+    "uskup",
+    "karakoc",
+    "koyunbaba"
+   ],
+   "held": {
+    "bulgarian": [
+     "omeroba",
+     "terzidere",
+     "kaibilar",
+     "saridanisment",
+     "buyunlu",
+     "tatarlar",
+     "muratcali",
+     "karahamza",
+     "kofcaz",
+     "kayapa",
+     "sofular",
+     "erikler",
+     "keramettin",
+     "cesmekoy",
+     "suloglu",
+     "geckinli",
+     "kukuler",
+     "gerdeli",
+     "inece",
+     "eskipolos",
+     "petra",
+     "kadikoy",
+     "karakoc",
+     "kirk_kilisse",
+     "fort_raklitsa",
+     "fort_skopos",
+     "raklitsa",
+     "dolhan",
+     "koyunbaba",
+     "uskup"
+    ],
+    "turkish": [
+     "edirne",
+     "havsa",
+     "babaeski",
+     "pinarhisar",
+     "luleburgaz",
+     "vize"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-12",
+   "time_el": "12–13 Οκτωβρίου",
+   "title_el": "Ο απολογισμός",
+   "text_el": "Οι Βούλγαροι είχαν πάρει 50 έως 58 πυροβόλα, δύο αεροπλάνα, μεγάλες αποθήκες και περίπου 2.000 αιχμαλώτους. Οι Οθωμανοί έχασαν ακόμη 1.000 με 1.500 άνδρες νεκρούς και τραυματίες. Οι βουλγαρικές απώλειες δίνονται από 532 νεκρούς και 1.420 τραυματίες μόνο για την 3η Στρατιά ως 887 νεκρούς, 4.034 τραυματίες και 824 αγνοούμενους συνολικά. Στις 12 Οκτωβρίου ο Αμπντουλάχ πασάς έγραψε ότι ο στρατός δεν μπορούσε να συνεχίσει τον πόλεμο σε αυτή την κατάσταση και πρότεινε διπλωματική λύση. Οι κουρασμένοι Βούλγαροι, με τους δρόμους λάσπη και τον ανεφοδιασμό πίσω, έμειναν τρεις μέρες στη γραμμή Καβακλί–Σκοπού. Οι Οθωμανοί ανασυντάχθηκαν, το Γ΄ Σώμα δυτικά της Βιζύης, το Β΄ και το Δ΄ στο Μπαμπαεσκί, σε νέα γραμμή Λουλεμπουργάς–Μπουναρχισάρ. Η Αδριανούπολη είχε αποκοπεί.",
+   "units": [
+    {
+     "id": "bg_hq3",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "kirk_kilisse",
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kirk_kilisse",
+     "status": "holding"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kavakli",
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "uskup",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "suloglu",
+     "status": "holding"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "geckinli",
+     "status": "holding"
+    },
+    {
+     "id": "bg_4div_2br",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 4ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "keramettin",
+     "status": "holding"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "inece",
+     "status": "holding"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sofular",
+     "status": "holding"
+    },
+    {
+     "id": "tr_7div",
+     "side": "turkish",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.66,
+     "lat": 41.585,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_8div",
+     "side": "turkish",
+     "name_el": "8η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.66,
+     "lat": 41.585,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_9div",
+     "side": "turkish",
+     "name_el": "9η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.66,
+     "lat": 41.585,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_afyon",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.66,
+     "lat": 41.585,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "kavakdere",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "babaeski",
+     "status": "holding"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "babaeski",
+     "status": "holding"
+    },
+    {
+     "id": "tr_edirne",
+     "side": "turkish",
+     "name_el": "Φρουρά Αδριανούπολης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "edirne",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_7div",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.5181,
+       41.6242
+      ],
+      [
+       27.66,
+       41.585
+      ]
+     ]
+    },
+    {
+     "unit": "tr_9div",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.0931,
+       41.4325
+      ],
+      [
+       27.66,
+       41.585
+      ]
+     ]
+    },
+    {
+     "unit": "tr_4corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "havsa",
+      "babaeski"
+     ]
+    },
+    {
+     "unit": "tr_1corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "babaeski",
+      "kavakdere"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.1,
+       41.68
+      ],
+      [
+       27.1719,
+       41.6556
+      ],
+      [
+       27.28,
+       41.69
+      ],
+      [
+       27.4041,
+       41.7355
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "luleburgaz",
+      "pinarhisar"
+     ]
+    }
+   ],
+   "hot": [
+    "kirk_kilisse"
+   ],
+   "frame": [
+    "edirne",
+    "suloglu",
+    "kirk_kilisse",
+    "uskup",
+    "vize",
+    "luleburgaz",
+    "babaeski"
+   ],
+   "held": {
+    "bulgarian": [
+     "omeroba",
+     "terzidere",
+     "kaibilar",
+     "saridanisment",
+     "buyunlu",
+     "tatarlar",
+     "muratcali",
+     "karahamza",
+     "kofcaz",
+     "kayapa",
+     "sofular",
+     "erikler",
+     "keramettin",
+     "cesmekoy",
+     "suloglu",
+     "geckinli",
+     "kukuler",
+     "gerdeli",
+     "inece",
+     "eskipolos",
+     "petra",
+     "kadikoy",
+     "karakoc",
+     "kirk_kilisse",
+     "fort_raklitsa",
+     "fort_skopos",
+     "raklitsa",
+     "dolhan",
+     "koyunbaba",
+     "uskup",
+     "kavakli"
+    ],
+    "turkish": [
+     "edirne",
+     "havsa",
+     "babaeski",
+     "pinarhisar",
+     "luleburgaz",
+     "vize",
+     "kavakdere"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  {
+   "title": "Philip Howell, The Campaign in Thrace 1912 (1913), διαλέξεις στο Camberley: πορεία της 3ης Στρατιάς, μάχες 22–24 Οκτ. ν.η. (archive.org, πλήρες κείμενο)",
+   "url": "https://archive.org/details/the-campaign-in-thrace-1912"
+  },
+  {
+   "title": "G. von Hochwächter, Au feu avec les Turcs: journal d'opérations (1913, μτφρ. Minart), ημερολόγιο του επιτελείου του Μαχμούτ Μουχτάρ πασά (archive.org, πλήρες κείμενο)",
+   "url": "https://archive.org/details/aufeuaveclesturc00hoch"
+  },
+  {
+   "title": "Wikipedia: Battle of Kirk Kilisse (κυρίως κατά Markov 2012)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kirk_Kilisse"
+  },
+  {
+   "title": "Уикипедия: Лозенградска операция",
+   "url": "https://bg.wikipedia.org/wiki/Лозенградска_операция"
+  },
+  {
+   "title": "Vikipedi: Kırkkilise Muharebesi",
+   "url": "https://tr.wikipedia.org/wiki/Kırkkilise_Muharebesi"
+  },
+  {
+   "title": "Википедия: Лозенградская операция",
+   "url": "https://ru.wikipedia.org/wiki/Лозенградская_операция"
+  },
+  {
+   "title": "Wikipedia: Third Army (Bulgaria), 23 έναντι 48 ταγμάτων (κατά Erickson 2003)",
+   "url": "https://en.wikipedia.org/wiki/Third_Army_(Bulgaria)"
+  },
+  {
+   "title": "Wikipedia: Bulgarian Front of First Balkan War",
+   "url": "https://en.wikipedia.org/wiki/Bulgarian_Front_of_First_Balkan_War"
+  },
+  {
+   "title": "Wikipedia: Eastern Army (Ottoman Empire)",
+   "url": "https://en.wikipedia.org/wiki/Eastern_Army_(Ottoman_Empire)"
+  },
+  {
+   "title": "Уикипедия: Балканска война (διάταξη των στρατιών)",
+   "url": "https://bg.wikipedia.org/wiki/Балканска_война"
+  },
+  {
+   "title": "Уикипедия: Първа пехотна софийска дивизия",
+   "url": "https://bg.wikipedia.org/wiki/Първа_пехотна_софийска_дивизия"
+  },
+  {
+   "title": "Уикипедия: Четвърта пехотна преславска дивизия",
+   "url": "https://bg.wikipedia.org/wiki/Четвърта_пехотна_преславска_дивизия"
+  },
+  {
+   "title": "Уикипедия: Пета пехотна дунавска дивизия",
+   "url": "https://bg.wikipedia.org/wiki/Пета_пехотна_дунавска_дивизия"
+  },
+  {
+   "title": "Уикипедия: Шеста пехотна бдинска дивизия",
+   "url": "https://bg.wikipedia.org/wiki/Шеста_пехотна_бдинска_дивизия"
+  },
+  {
+   "title": "Уикипедия: Първи пехотен софийски полк (Σελιολού–Γκετσκινλί, απώλειες)",
+   "url": "https://bg.wikipedia.org/wiki/Първи_пехотен_софийски_полк"
+  },
+  {
+   "title": "Уикипедия: Лозенград (околия), Селиолу (околия), Кофчаз (околия): παλιά και σημερινά ονόματα χωριών",
+   "url": "https://bg.wikipedia.org/wiki/Лозенград_(околия)"
+  },
+  {
+   "title": "Bulgarian Artillery: The forts of Lozengrad",
+   "url": "https://bulgarianartillery.it/Bulgarian Artillery 1/Testi/T_Lozengrad.htm"
+  },
+  {
+   "title": "Bulgarian Artillery: Turkish guns (55 πυροβόλα του Γ΄ Σώματος)",
+   "url": "https://bulgarianartillery.it/Bulgarian Artillery 1/Testi/T_Turkish guns.htm"
+  },
+  {
+   "title": "OpenStreetMap (μέσω Photon) για τις συντεταγμένες των χωριών",
+   "url": "https://www.openstreetmap.org"
+  }
+ ],
+ "date_notes": "Όλες οι πηγές δίνουν τη μάχη 9–11 Οκτωβρίου π.η. (22–24 Οκτωβρίου ν.η.). Το events.json έχει το w1_kirk_kilisse μόνο στις 10 Οκτωβρίου π.η. (23 ν.η.) χωρίς ημερομηνία λήξης· η μάχη άρχισε στις 9 και η πόλη καταλήφθηκε στις 11 Οκτωβρίου π.η. γύρω στις 11:30 (αγγλική και βουλγαρική Βικιπαίδεια, Howell· η αγγλική σελίδα της 3ης βουλγαρικής Στρατιάς, κατά Erickson, γράφει επίσης «11 Οκτωβρίου» με παλιό ημερολόγιο). Το ημερολόγιο του Hochwächter χρονολογεί με το νέο ημερολόγιο (Τρίτη 22 Οκτωβρίου = 9 π.η.). Η πτώση της Πέτρας: Howell, Hochwächter και αγγλική Βικιπαίδεια (κατά Markov) την τοποθετούν το βράδυ της 10ης π.η., με το στρατηγείο της 3ης Στρατιάς να διανυκτερεύει εκεί· η τουρκική Βικιπαίδεια γράφει ότι οι Βούλγαροι πήραν «τους βράχους και τον οικισμό της Πέτρας» γύρω στις 11:00 της 24ης ν.η. (11 π.η.), πιθανώς οπισθοφυλακή στα βράχια· ακολουθήθηκε η πρώτη εκδοχή. Η κατάληψη του Εσκίπολου: η βουλγαρική Βικιπαίδεια γράφει ότι η 4η Μεραρχία απώθησε τους Οθωμανούς από τον Εσκίπολο προς την Πέτρα ήδη στις 9· ο Howell ότι ο Εσκίπολος έμεινε οθωμανικός τη νύχτα και πάρθηκε το πρωί της 10ης, όπως και η τουρκική (σύμπτυξη από τον Εσκίπολο στις 14:00 της 10ης)· ακολουθήθηκε ο Howell. Ο Ashmead-Bartlett βάζει την κατάληψη της πόλης τη νύχτα 22/23 Οκτωβρίου ν.η.· δεν ακολουθήθηκε. Η επιστολή του Αμπντουλάχ πασά στον Μαχμούτ Μουχτάρ είναι της 25ης Οκτωβρίου ν.η. = 12 π.η. Κανένα γεγονός δεν άλλαξε.",
+ "notes": "Η διάταξη και η πορεία βασίζονται κυρίως στον Howell (βρετανός αξιωματικός που μελέτησε την εκστρατεία το 1913) για τη βουλγαρική πλευρά και στο ημερολόγιο του Hochwächter (γερμανός αξιωματικός στο επιτελείο του Μαχμούτ Μουχτάρ) και στην τουρκική Βικιπαίδεια (με ώρες και διοικητές, προφανώς από την ιστορία του τουρκικού ΓΕΣ) για την οθωμανική. Οι πηγές διαφωνούν για τις οθωμανικές μεραρχίες στην Πέτρα: η τουρκική Βικιπαίδεια στέλνει την εφεδρική Μεραρχία Αφιόν (συνταγματάρχης Σουκρί) στην Πέτρα, την 9η (Χασάν Ιζέτ πασάς) στον δρόμο του Εσκίπολου και την 8η (Φουάτ Ζιγιά πασάς) πίσω από την 7η (Μουσταφά Χιλμί πασάς) στο Ερικλέρ· ο Hochwächter στέλνει την 8η από το οχυρό στην Πέτρα και τον Εσκίπολο και την 9η νοτιότερα. Ακολουθήθηκε η τουρκική εκδοχή. Ταυτίσεις ονομάτων (βουλγαρική Βικιπαίδεια, κατάλογοι οικισμών): Πέτρα = Kayalı, Εσκίπολος = Yoğuntaş, Ρακλίτσα = Eriklice, Σκοπός = Üsküp, Γενιτζέ (Yenidje) = İnece, Γκερντελί = Büyük Gerdelli, Κιρεμιτλί (Keremitlia/Kiremitli) = Keramettin, Σελιολού = Süloğlu, Καϊμπιλάρ = χωριό Στράντζα (Βουλγαρία). Το «Omar Abbas» του Howell ταυτίστηκε με το Ömeroba (Lalapaşa), το «Sari Talisman» με το Sarıdanişment και το «Buyunli» με το Büyünlü· είναι πιθανές, όχι βέβαιες, ταυτίσεις. Τα «υψώματα Καρακόλ» της αγγλικής Βικιπαίδειας τοποθετήθηκαν στο Καρακότς (Karakoç), 4,5 χλμ. βόρεια της πόλης, όπου ο Howell φέρνει τους πρώτους Βουλγάρους στις 10 Οκτωβρίου. Σχηματικές θέσεις (με lon/lat): η 6η βουλγαρική Μεραρχία στις 9–10 Οκτωβρίου (ο Howell λέει μόνο «ανάμεσα στην 4η και την 5η, μία μέρα πίσω»), η 2η Ταξιαρχία της 6ης, η θέση επίθεσης της 4ης Μεραρχίας βόρεια του Εσκίπολου, η 7η οθωμανική Μεραρχία νότια του Ερικλέρ και η αντεπίθεσή της «βόρεια από τα οχυρά», η 8η στον δρόμο, το Α΄ Σώμα μετά την ήττα, οι φάλαγγες της φυγής και ο χώρος ανασυγκρότησης του Γ΄ Σώματος «δυτικά της Βιζύης». Το Β΄ Σώμα: ο Howell το βάζει στο Καβακλί, η τουρκική Βικιπαίδεια το στέλνει στο κενό προς Γκερντελί και Κιρεμιτλί· οι ενδιάμεσες θέσεις στο Κογιούν Μπαμπά και στο Ντολχάν είναι σχηματικές. Η διαδρομή του 15ου Συντάγματος ως το Γκερντελί δεν δίνεται (το επεισόδιο είναι από τον Markov μέσω της αγγλικής Βικιπαίδειας). Τα δύο οχυρά της πόλης τοποθετήθηκαν από την περιγραφή του bulgarianartillery.it, που δίνει αντιφατικές αποστάσεις (1 χλμ. νότια της Ρακλίτσας και 1,5–2 χλμ. από την πόλη). Δεν σχεδιάστηκαν χωριστά η οθωμανική Μεραρχία Ιππικού και η εφεδρική Μεραρχία Ισμίτ (η βουλγαρική Βικιπαίδεια τις βάζει στο Σελιολού–Γκετσκινλί, ο Howell γράφει ότι το οθωμανικό ιππικό δεν πήρε σχεδόν μέρος) ούτε η 2η βουλγαρική Στρατιά γύρω από την Αδριανούπολη, που ανήκει στην ιστορία της πολιορκίας. Η έξοδος της φρουράς της Αδριανούπολης (προς Σοφουλάρ και Ταβσάν Κορουτζού κατά την τουρκική Βικιπαίδεια, προς το Καγιαπά κατά Howell και βουλγαρική Βικιπαίδεια) δείχνεται σχηματικά. Οι δυνάμεις δίνονται διαφορετικά: 174.254 Βούλγαροι έναντι 92.000 Οθωμανών (αγγλική), 150.000 έναντι 125.000 (βουλγαρική), 153.745 έναντι 98.326 (τουρκική). Τα αιχμάλωτα πυροβόλα: περίπου 50 (Howell), 58 (αγγλική)· οι αιχμάλωτοι: περίπου 2.000 (Howell), 1.500 (βουλγαρική), 2.000–3.000 (αγγλική). Τα 600 νεκρά του ιππικού στη Γενιτζέ και οι 250 και πλέον νεκροί του 1ου Συντάγματος είναι του Howell· η βουλγαρική Βικιπαίδεια δίνει για το σύνταγμα 27 αξιωματικούς και 866 οπλίτες εκτός μάχης."
+}
