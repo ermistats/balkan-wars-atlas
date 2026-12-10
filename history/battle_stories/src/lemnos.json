@@ -1,0 +1,1686 @@
+{
+ "id": "lemnos",
+ "title_el": "Λήμνος: η τελευταία έξοδος του οθωμανικού στόλου",
+ "subtitle_el": "Βόρειο Αιγαίο · 5 Ιανουαρίου 1913",
+ "cover_el": "Στις 5 Ιανουαρίου 1913 ο οθωμανικός στόλος βγήκε για δεύτερη και τελευταία φορά από τα Δαρδανέλλια, με στόχο τον ελληνικό στόλο στον Μούδρο της Λήμνου. Ο Κουντουριώτης τον συνάντησε νοτιοανατολικά της Λήμνου: μέσα σε είκοσι λεπτά τα οθωμανικά θωρηκτά γύρισαν πίσω χτυπημένα και το «Αβέρωφ» τα καταδίωξε ως την είσοδο των Στενών. Ο οθωμανικός στόλος δεν ξαναβγήκε ως το τέλος του πολέμου και η ελληνική κυριαρχία στο Αιγαίο εξασφαλίστηκε.",
+ "war": 1,
+ "event_ids": [
+  "w1_lemnos_naval"
+ ],
+ "card_id": "w1_lemnos_naval",
+ "site": "battle",
+ "sides": [
+  {
+   "key": "greek",
+   "name_el": "Ελληνικός Στόλος",
+   "commander_el": "Υποναύαρχος Παύλος Κουντουριώτης"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Οθωμανικός Στόλος",
+   "commander_el": "Πλοίαρχος Ραμίζ μπέης"
+  }
+ ],
+ "places": [
+  {
+   "id": "moudros",
+   "name_el": "Μούδρος",
+   "kind": "town",
+   "lon": 25.2667,
+   "lat": 39.8667,
+   "src": "en.wiki"
+  },
+  {
+   "id": "moudros_harbour",
+   "name_el": "Λιμάνι του Μούδρου",
+   "kind": "sea",
+   "lon": 25.247,
+   "lat": 39.877,
+   "src": "geonames (Limáni Moúdrou)"
+  },
+  {
+   "id": "moudros_bay",
+   "name_el": "Κόλπος του Μούδρου",
+   "kind": "sea",
+   "lon": 25.241,
+   "lat": 39.826,
+   "src": "geonames (Órmos Moúdhrou)"
+  },
+  {
+   "id": "lemnos",
+   "name_el": "Λήμνος",
+   "kind": "village",
+   "lon": 25.25,
+   "lat": 39.9167,
+   "src": "en.wiki"
+  },
+  {
+   "id": "imbros",
+   "name_el": "Ίμβρος",
+   "kind": "village",
+   "lon": 25.8444,
+   "lat": 40.1608,
+   "src": "en.wiki"
+  },
+  {
+   "id": "tenedos",
+   "name_el": "Τένεδος",
+   "kind": "village",
+   "lon": 26.0289,
+   "lat": 39.8219,
+   "src": "en.wiki"
+  },
+  {
+   "id": "cape_helles",
+   "name_el": "Ακρωτήριο Έλλη",
+   "kind": "hill",
+   "lon": 26.1753,
+   "lat": 40.0431,
+   "src": "en.wiki (Cape Helles)"
+  },
+  {
+   "id": "kumkale",
+   "name_el": "Κουμ Καλέ",
+   "kind": "village",
+   "lon": 26.2347,
+   "lat": 39.9808,
+   "src": "en.wiki (Kumkale)"
+  },
+  {
+   "id": "straits_mouth",
+   "name_el": "Είσοδος των Στενών",
+   "kind": "sea",
+   "lon": 26.195,
+   "lat": 40.02,
+   "src": "estimate: mid-channel between Cape Helles (en.wiki) and the Asian shore at Kum Kale",
+   "approx": true
+  },
+  {
+   "id": "canakkale",
+   "name_el": "Δαρδανέλλια (Τσανάκ Καλέ)",
+   "kind": "town",
+   "lon": 26.4056,
+   "lat": 40.1519,
+   "src": "en.wiki (Çanakkale)"
+  },
+  {
+   "id": "nagara",
+   "name_el": "Ναγαρά",
+   "kind": "hill",
+   "lon": 26.4014,
+   "lat": 40.1964,
+   "src": "geonames (Nara Burnu)"
+  },
+  {
+   "id": "patrol",
+   "name_el": "Θέση περιπολίας",
+   "kind": "sea",
+   "lon": 26.05,
+   "lat": 40.02,
+   "src": "estimate: Greek destroyer watch off the mouth of the Straits, between Imbros and Tenedos (navalhistory.gr)",
+   "approx": true
+  },
+  {
+   "id": "contact",
+   "name_el": "Σημείο επαφής",
+   "kind": "sea",
+   "lon": 25.62,
+   "lat": 39.88,
+   "src": "estimate: ~28 nm from the Straits at 11 kn (L&G via en.wiki), ~15 nm from the Greek fleet (el.wiki), ~20 nm W–NW of Tenedos (Cassavetti)",
+   "approx": true
+  },
+  {
+   "id": "battle",
+   "name_el": "Ναυμαχία της Λήμνου",
+   "kind": "sea",
+   "lon": 25.56,
+   "lat": 39.7,
+   "src": "estimate: 'about 12 miles south-east of Lemnos' (en/de/tr.wiki), measured from the island's south-east coast at Poliochni (39.854 N, 25.344 E, en.wiki)",
+   "approx": true
+  },
+  {
+   "id": "chase",
+   "name_el": "Πορεία της καταδίωξης",
+   "kind": "sea",
+   "lon": 25.92,
+   "lat": 39.9,
+   "src": "estimate: on the course from the battle to the Straits, between Imbros and Tenedos",
+   "approx": true
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1913-01-05",
+   "time_el": "πρωί, πριν από τις 08:15",
+   "title_el": "Ο ελληνικός στόλος περιμένει στον Μούδρο",
+   "text_el": "Μετά την ήττα στην Έλλη, το οθωμανικό ναυτικό σχεδίασε να χτυπήσει τον ελληνικό στόλο μέσα στη βάση του, τον κόλπο του Μούδρου στη Λήμνο. Πρώτα έστειλε το γρήγορο καταδρομικό «Χαμιδιέ» να ξεφύγει από τον αποκλεισμό, με την ελπίδα ότι το «Αβέρωφ» θα έτρεχε να το κυνηγήσει· στις 2 Ιανουαρίου το «Χαμιδιέ» βομβάρδισε τη Σύρο. Ο Κουντουριώτης υποψιάστηκε παγίδα: έστειλε τέσσερα τορπιλοβόλα ανάμεσα στη Λέσβο και τη Χίο και κράτησε το «Αβέρωφ» με τον στόλο. Το πρωί της 5ης Ιανουαρίου ο στόλος βρισκόταν στον Μούδρο, ενώ τα αντιτορπιλικά «Λέων» και «Ασπίς» φρουρούσαν έξω από τα Στενά. Στα Δαρδανέλλια ο Ραμίζ μπέης ετοίμαζε τρία θωρηκτά, ένα καταδρομικό και αντιτορπιλικά.",
+   "units": [
+    {
+     "id": "gr_averof",
+     "side": "greek",
+     "name_el": "«Αβέρωφ» (Κουντουριώτης)",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "moudros_harbour",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_spetsai",
+     "side": "greek",
+     "name_el": "«Σπέτσαι»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "moudros_harbour",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_hydra",
+     "side": "greek",
+     "name_el": "«Ύδρα»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "moudros_harbour",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_psara",
+     "side": "greek",
+     "name_el": "«Ψαρά»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "moudros_harbour",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_dd",
+     "side": "greek",
+     "name_el": "Αντιτορπιλικά (3)",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "moudros_harbour",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_scouts",
+     "side": "greek",
+     "name_el": "«Αετός», «Ιέραξ»",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "moudros_harbour",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_patrol",
+     "side": "greek",
+     "name_el": "«Λέων», «Ασπίς»",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "patrol",
+     "status": "holding"
+    },
+    {
+     "id": "tr_barbaros",
+     "side": "turkish",
+     "name_el": "«Μπαρμπαρός Χαϊρεντίν» (Ραμίζ)",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_turgut",
+     "side": "turkish",
+     "name_el": "«Τουργκούτ Ρέις»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_mesudiye",
+     "side": "turkish",
+     "name_el": "«Μεσουντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_mecidiye",
+     "side": "turkish",
+     "name_el": "«Μετζιντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_dd",
+     "side": "turkish",
+     "name_el": "Αντιτορπιλικά",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "canakkale",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_asar",
+     "side": "turkish",
+     "name_el": "«Ασάρ-ι Τεφίκ»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "reserve"
+    }
+   ],
+   "moves": [],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "cape_helles",
+      "straits_mouth",
+      "kumkale"
+     ]
+    }
+   ],
+   "hot": [
+    "moudros_harbour",
+    "canakkale"
+   ],
+   "frame": [
+    "moudros",
+    "lemnos",
+    "imbros",
+    "tenedos",
+    "canakkale"
+   ]
+  },
+  {
+   "date_os": "1913-01-05",
+   "time": "08:15",
+   "title_el": "Ο «Λέων» σημαίνει: ο εχθρός βγαίνει",
+   "text_el": "Στις 08:15 το αντιτορπιλικό «Λέων» μετέδωσε ότι ο οθωμανικός στόλος έβγαινε από τα Στενά. Στις 08:20 τα οθωμανικά πλοία πέρασαν την είσοδο, ανάμεσα στο ακρωτήριο Έλλη και το Κουμ Καλέ, και πήραν πορεία προς τη Λήμνο με 11 κόμβους. Μπροστά έπλεε το καταδρομικό «Μετζιντιγιέ». Ακολουθούσε η γραμμή των θωρηκτών με επικεφαλής τη ναυαρχίδα «Μπαρμπαρός Χαϊρεντίν», πίσω της το «Τουργκούτ Ρέις» και το παλιό «Μεσουντιγιέ», με αντιτορπιλικά και στα δύο πλευρά. Το θωρηκτό «Ασάρ-ι Τεφίκ» έμεινε πίσω στα Δαρδανέλλια. Ο «Λέων» και η «Ασπίς» υποχώρησαν μπροστά στον εχθρικό στόλο, προς τη Λήμνο.",
+   "units": [
+    {
+     "id": "gr_averof",
+     "side": "greek",
+     "name_el": "«Αβέρωφ» (Κουντουριώτης)",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "moudros_harbour",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_spetsai",
+     "side": "greek",
+     "name_el": "«Σπέτσαι»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "moudros_harbour",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_hydra",
+     "side": "greek",
+     "name_el": "«Ύδρα»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "moudros_harbour",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_psara",
+     "side": "greek",
+     "name_el": "«Ψαρά»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "moudros_harbour",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_dd",
+     "side": "greek",
+     "name_el": "Αντιτορπιλικά (3)",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "moudros_harbour",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_scouts",
+     "side": "greek",
+     "name_el": "«Αετός», «Ιέραξ»",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "moudros_harbour",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_patrol",
+     "side": "greek",
+     "name_el": "«Λέων», «Ασπίς»",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.95,
+     "lat": 39.99,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_barbaros",
+     "side": "turkish",
+     "name_el": "«Μπαρμπαρός Χαϊρεντίν» (Ραμίζ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.135,
+     "lat": 40.024,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_turgut",
+     "side": "turkish",
+     "name_el": "«Τουργκούτ Ρέις»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.1633,
+     "lat": 40.0299,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_mesudiye",
+     "side": "turkish",
+     "name_el": "«Μεσουντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.1917,
+     "lat": 40.0357,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_mecidiye",
+     "side": "turkish",
+     "name_el": "«Μετζιντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.0897,
+     "lat": 40.0146,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_dd",
+     "side": "turkish",
+     "name_el": "Αντιτορπιλικά",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 26.12,
+     "lat": 40.008,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_asar",
+     "side": "turkish",
+     "name_el": "«Ασάρ-ι Τεφίκ»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_barbaros",
+     "side": "turkish",
+     "kind": "sortie",
+     "path": [
+      [
+       26.4,
+       40.15
+      ],
+      [
+       26.31,
+       40.09
+      ],
+      [
+       26.195,
+       40.02
+      ],
+      [
+       26.135,
+       40.024
+      ]
+     ]
+    },
+    {
+     "unit": "gr_patrol",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       26.05,
+       40.02
+      ],
+      [
+       25.95,
+       39.99
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "cape_helles",
+      "straits_mouth",
+      "kumkale"
+     ]
+    }
+   ],
+   "hot": [
+    "straits_mouth"
+   ],
+   "frame": [
+    "moudros",
+    "lemnos",
+    "imbros",
+    "tenedos",
+    "canakkale"
+   ]
+  },
+  {
+   "date_os": "1913-01-05",
+   "time_el": "09:00–09:45",
+   "title_el": "Ο ελληνικός στόλος βγαίνει από τον Μούδρο",
+   "text_el": "Ο Κουντουριώτης διέταξε έξοδο. Λίγο μετά τις 09:00 (κατ' άλλους στις 09:45) ο ελληνικός στόλος βγήκε από τον κόλπο του Μούδρου και πήρε νοτιοανατολική πορεία σε τρεις φάλαγγες. Στη μέση έπλεαν τα τέσσερα μεγάλα πλοία: η ναυαρχίδα «Γεώργιος Αβέρωφ» και τα παλιά θωρηκτά «Σπέτσαι», «Ύδρα» και «Ψαρά». Αριστερά ήταν τα αντιτορπιλικά «Σφενδόνη», «Ναυκρατούσα» και «Νίκη» και δεξιά τα ανιχνευτικά «Αετός» και «Ιέραξ». Στις 09:28 ο ναύαρχος έστειλε με σήμα ευχές στα πληρώματα. Την ίδια ώρα ο οθωμανικός στόλος περνούσε νότια της Ίμβρου, με κατεύθυνση τον Μούδρο.",
+   "units": [
+    {
+     "id": "gr_averof",
+     "side": "greek",
+     "name_el": "«Αβέρωφ» (Κουντουριώτης)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.303,
+     "lat": 39.778,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_spetsai",
+     "side": "greek",
+     "name_el": "«Σπέτσαι»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.2823,
+     "lat": 39.794,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_hydra",
+     "side": "greek",
+     "name_el": "«Ύδρα»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.2617,
+     "lat": 39.81,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_psara",
+     "side": "greek",
+     "name_el": "«Ψαρά»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.241,
+     "lat": 39.826,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_dd",
+     "side": "greek",
+     "name_el": "Αντιτορπιλικά (3)",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.2968,
+     "lat": 39.8212,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_scouts",
+     "side": "greek",
+     "name_el": "«Αετός», «Ιέραξ»",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.2472,
+     "lat": 39.7828,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_patrol",
+     "side": "greek",
+     "name_el": "«Λέων», «Ασπίς»",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.66,
+     "lat": 39.93,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_barbaros",
+     "side": "turkish",
+     "name_el": "«Μπαρμπαρός Χαϊρεντίν» (Ραμίζ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.86,
+     "lat": 39.94,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_turgut",
+     "side": "turkish",
+     "name_el": "«Τουργκούτ Ρέις»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.8879,
+     "lat": 39.947,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_mesudiye",
+     "side": "turkish",
+     "name_el": "«Μεσουντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.9157,
+     "lat": 39.954,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_mecidiye",
+     "side": "turkish",
+     "name_el": "«Μετζιντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.8154,
+     "lat": 39.9288,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_dd",
+     "side": "turkish",
+     "name_el": "Αντιτορπιλικά",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.897,
+     "lat": 39.9255,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_asar",
+     "side": "turkish",
+     "name_el": "«Ασάρ-ι Τεφίκ»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_averof",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       25.247,
+       39.877
+      ],
+      [
+       25.241,
+       39.826
+      ],
+      [
+       25.303,
+       39.778
+      ]
+     ]
+    },
+    {
+     "unit": "tr_barbaros",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       26.135,
+       40.024
+      ],
+      [
+       25.86,
+       39.94
+      ]
+     ]
+    },
+    {
+     "unit": "gr_patrol",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       25.95,
+       39.99
+      ],
+      [
+       25.66,
+       39.93
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "moudros_bay"
+   ],
+   "frame": [
+    "moudros",
+    "lemnos",
+    "imbros",
+    "tenedos",
+    "straits_mouth"
+   ]
+  },
+  {
+   "date_os": "1913-01-05",
+   "time_el": "λίγο πριν από τις 11:00",
+   "title_el": "Το «Μετζιντιγιέ» βλέπει το «Αβέρωφ»",
+   "text_el": "Λίγο πριν από τις 11:00 το καταδρομικό «Μετζιντιγιέ», που προπορευόταν, διέκρινε την ελληνική ναυαρχίδα. Ο ελληνικός στόλος βρισκόταν περίπου 15 μίλια μακριά, νοτιοδυτικά των Οθωμανών. Το «Μετζιντιγιέ» έκανε αμέσως στροφή 180 μοιρών ολοταχώς και γύρισε στην κύρια δύναμη. Μόλις πήρε το σήμα του, το «Μπαρμπαρός Χαϊρεντίν» έστριψε νότια και τα άλλα πλοία το ακολούθησαν. Οι δύο στόλοι έπλεαν πλέον σε συγκλίνουσες πορείες ανατολικά και νοτιοανατολικά της Λήμνου, ο καθένας με τη ναυαρχίδα του στην κεφαλή. Τα παλιά ελληνικά θωρηκτά ήταν αργά, όμως τα οθωμανικά είχαν απέναντί τους το γρήγορο και σύγχρονο «Αβέρωφ».",
+   "units": [
+    {
+     "id": "gr_averof",
+     "side": "greek",
+     "name_el": "«Αβέρωφ» (Κουντουριώτης)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.4,
+     "lat": 39.71,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_spetsai",
+     "side": "greek",
+     "name_el": "«Σπέτσαι»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.3835,
+     "lat": 39.7228,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_hydra",
+     "side": "greek",
+     "name_el": "«Ύδρα»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.367,
+     "lat": 39.7356,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_psara",
+     "side": "greek",
+     "name_el": "«Ψαρά»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.3505,
+     "lat": 39.7484,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_dd",
+     "side": "greek",
+     "name_el": "Αντιτορπιλικά (3)",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.3959,
+     "lat": 39.7452,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_scouts",
+     "side": "greek",
+     "name_el": "«Αετός», «Ιέραξ»",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.3546,
+     "lat": 39.7132,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_barbaros",
+     "side": "turkish",
+     "name_el": "«Μπαρμπαρός Χαϊρεντίν» (Ραμίζ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.625,
+     "lat": 39.876,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_turgut",
+     "side": "turkish",
+     "name_el": "«Τουργκούτ Ρέις»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.6495,
+     "lat": 39.8821,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_mesudiye",
+     "side": "turkish",
+     "name_el": "«Μεσουντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.674,
+     "lat": 39.8883,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_mecidiye",
+     "side": "turkish",
+     "name_el": "«Μετζιντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.5961,
+     "lat": 39.8687,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_dd",
+     "side": "turkish",
+     "name_el": "Αντιτορπιλικά",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.6582,
+     "lat": 39.8615,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_asar",
+     "side": "turkish",
+     "name_el": "«Ασάρ-ι Τεφίκ»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_averof",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       25.303,
+       39.778
+      ],
+      [
+       25.4,
+       39.71
+      ]
+     ]
+    },
+    {
+     "unit": "tr_mecidiye",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       25.5471,
+       39.8564
+      ],
+      [
+       25.5961,
+       39.8687
+      ]
+     ]
+    },
+    {
+     "unit": "tr_barbaros",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       25.625,
+       39.876
+      ],
+      [
+       25.6,
+       39.8
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "contact"
+   ],
+   "frame": [
+    "moudros",
+    "moudros_bay",
+    "contact",
+    "battle"
+   ]
+  },
+  {
+   "date_os": "1913-01-05",
+   "time": "11:34",
+   "title_el": "Ανοίγει το πυρ",
+   "text_el": "Στις 11:33 οι Οθωμανοί ύψωσαν στη ναυαρχίδα τη σημαία του Χαϊρεντίν Βαρβαρόσσα, του ναυάρχου του 16ου αιώνα, και στις 11:34, περίπου 12 μίλια νοτιοανατολικά της Λήμνου, άνοιξαν πυρ από 8.400 μέτρα. Σημάδευαν κυρίως το «Αβέρωφ», που για λίγο χάθηκε μέσα στους πίδακες του νερού. Οι Έλληνες απάντησαν σε ένα λεπτό και η γραμμή τους έστριψε αριστερά για να μικρύνει την απόσταση. Το «Αβέρωφ» και οι «Σπέτσαι» έβαλλαν κατά των δύο πρώτων θωρηκτών, η «Ύδρα» και τα «Ψαρά» κατά του «Μεσουντιγιέ». Το «Μετζιντιγιέ» και τα αντιτορπιλικά στράφηκαν βορειοανατολικά, προς τα Στενά. Στις 11:50 το «Μεσουντιγιέ», με κατεστραμμένη την κεντρική του πυροβολαρχία και 68 άνδρες εκτός μάχης, βγήκε από τη γραμμή.",
+   "units": [
+    {
+     "id": "gr_averof",
+     "side": "greek",
+     "name_el": "«Αβέρωφ» (Κουντουριώτης)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.53,
+     "lat": 39.672,
+     "status": "firing"
+    },
+    {
+     "id": "gr_spetsai",
+     "side": "greek",
+     "name_el": "«Σπέτσαι»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.5125,
+     "lat": 39.6671,
+     "status": "firing"
+    },
+    {
+     "id": "gr_hydra",
+     "side": "greek",
+     "name_el": "«Ύδρα»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.4949,
+     "lat": 39.6621,
+     "status": "firing"
+    },
+    {
+     "id": "gr_psara",
+     "side": "greek",
+     "name_el": "«Ψαρά»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.4774,
+     "lat": 39.6572,
+     "status": "firing"
+    },
+    {
+     "id": "gr_dd",
+     "side": "greek",
+     "name_el": "Αντιτορπιλικά (3)",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.5069,
+     "lat": 39.6366,
+     "status": "holding"
+    },
+    {
+     "id": "gr_scouts",
+     "side": "greek",
+     "name_el": "«Αετός», «Ιέραξ»",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.4654,
+     "lat": 39.6317,
+     "status": "holding"
+    },
+    {
+     "id": "tr_barbaros",
+     "side": "turkish",
+     "name_el": "«Μπαρμπαρός Χαϊρεντίν» (Ραμίζ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.588,
+     "lat": 39.728,
+     "status": "firing"
+    },
+    {
+     "id": "tr_turgut",
+     "side": "turkish",
+     "name_el": "«Τουργκούτ Ρέις»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.5864,
+     "lat": 39.7424,
+     "status": "firing"
+    },
+    {
+     "id": "tr_mesudiye",
+     "side": "turkish",
+     "name_el": "«Μεσουντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.6,
+     "lat": 39.755,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_mecidiye",
+     "side": "turkish",
+     "name_el": "«Μετζιντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.63,
+     "lat": 39.785,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_dd",
+     "side": "turkish",
+     "name_el": "Αντιτορπιλικά",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.6523,
+     "lat": 39.7751,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_asar",
+     "side": "turkish",
+     "name_el": "«Ασάρ-ι Τεφίκ»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_averof",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       25.44,
+       39.695
+      ],
+      [
+       25.482,
+       39.664
+      ],
+      [
+       25.53,
+       39.672
+      ]
+     ]
+    },
+    {
+     "unit": "tr_barbaros",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       25.6,
+       39.8
+      ],
+      [
+       25.588,
+       39.728
+      ]
+     ]
+    },
+    {
+     "unit": "tr_mesudiye",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       25.588,
+       39.744
+      ],
+      [
+       25.6,
+       39.755
+      ]
+     ]
+    },
+    {
+     "unit": "tr_mecidiye",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       25.595,
+       39.765
+      ],
+      [
+       25.63,
+       39.785
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "battle"
+   ],
+   "frame": [
+    "battle",
+    "contact",
+    "moudros_bay"
+   ]
+  },
+  {
+   "date_os": "1913-01-05",
+   "time_el": "11:54–12:05",
+   "title_el": "Το «Αβέρωφ» χτυπά την οθωμανική ναυαρχίδα",
+   "text_el": "Στις 11:54 μια ομοβροντία του «Αβέρωφ» βρήκε το «Μπαρμπαρός Χαϊρεντίν» και κατέστρεψε τον μεσαίο πυργίσκο του μαζί με όλο το πλήρωμα των πυροβόλων· ένα ακόμη βλήμα έριξε τη σημαία από τον ιστό. Φλεγόμενη, με τον καπνό να μπαίνει στα λεβητοστάσια και την ταχύτητα να πέφτει, η οθωμανική ναυαρχίδα έστριψε βόρεια και ύστερα προς τα Στενά. Την ακολούθησε το «Τουργκούτ Ρέις», που πήρε την κεφαλή της γραμμής. Η μάχη από κοντά είχε κρατήσει περίπου είκοσι λεπτά. Στις 12:05 το «Αβέρωφ» άφησε τη γραμμή και, με 20 κόμβους, άρχισε να καταδιώκει μόνο του τους Οθωμανούς· τα αργά θωρηκτά ακολουθούσαν όσο μπορούσαν.",
+   "units": [
+    {
+     "id": "gr_averof",
+     "side": "greek",
+     "name_el": "«Αβέρωφ» (Κουντουριώτης)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.565,
+     "lat": 39.69,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_spetsai",
+     "side": "greek",
+     "name_el": "«Σπέτσαι»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.5488,
+     "lat": 39.6828,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_hydra",
+     "side": "greek",
+     "name_el": "«Ύδρα»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.5326,
+     "lat": 39.6755,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_psara",
+     "side": "greek",
+     "name_el": "«Ψαρά»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.5165,
+     "lat": 39.6683,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_dd",
+     "side": "greek",
+     "name_el": "Αντιτορπιλικά (3)",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.5446,
+     "lat": 39.65,
+     "status": "holding"
+    },
+    {
+     "id": "gr_scouts",
+     "side": "greek",
+     "name_el": "«Αετός», «Ιέραξ»",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.5045,
+     "lat": 39.6428,
+     "status": "holding"
+    },
+    {
+     "id": "tr_barbaros",
+     "side": "turkish",
+     "name_el": "«Μπαρμπαρός Χαϊρεντίν» (Ραμίζ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.605,
+     "lat": 39.745,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_turgut",
+     "side": "turkish",
+     "name_el": "«Τουργκούτ Ρέις»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.62,
+     "lat": 39.757,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_mesudiye",
+     "side": "turkish",
+     "name_el": "«Μεσουντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.65,
+     "lat": 39.79,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_mecidiye",
+     "side": "turkish",
+     "name_el": "«Μετζιντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.695,
+     "lat": 39.822,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_dd",
+     "side": "turkish",
+     "name_el": "Αντιτορπιλικά",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.7173,
+     "lat": 39.8121,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_asar",
+     "side": "turkish",
+     "name_el": "«Ασάρ-ι Τεφίκ»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_barbaros",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       25.588,
+       39.728
+      ],
+      [
+       25.592,
+       39.738
+      ],
+      [
+       25.605,
+       39.745
+      ],
+      [
+       25.635,
+       39.768
+      ]
+     ]
+    },
+    {
+     "unit": "tr_turgut",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       25.5864,
+       39.7424
+      ],
+      [
+       25.603,
+       39.752
+      ],
+      [
+       25.62,
+       39.757
+      ],
+      [
+       25.652,
+       39.78
+      ]
+     ]
+    },
+    {
+     "unit": "gr_averof",
+     "side": "greek",
+     "kind": "pursuit",
+     "path": [
+      [
+       25.53,
+       39.672
+      ],
+      [
+       25.565,
+       39.69
+      ],
+      [
+       25.605,
+       39.717
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "battle"
+   ],
+   "frame": [
+    "battle",
+    "contact",
+    "moudros_bay"
+   ]
+  },
+  {
+   "date_os": "1913-01-05",
+   "time_el": "12:05–14:42",
+   "title_el": "Η καταδίωξη ως τα Στενά",
+   "text_el": "Το «Αβέρωφ» προσπάθησε πρώτα να μπει ανάμεσα στους Οθωμανούς και την είσοδο των Στενών, για να τους κόψει τον δρόμο. Καθώς είχε μείνει πίσω, συνέχισε την καταδίωξη από την πρύμνη, στη θάλασσα ανάμεσα στην Ίμβρο και την Τένεδο, στρέφοντας εναλλάξ και τις δύο πλευρές του κατά του εχθρού και κλείνοντας την απόσταση ως τα 7.500 μέτρα. Το «Μπαρμπαρός Χαϊρεντίν» δέχτηκε πάνω από 20 βλήματα και το «Τουργκούτ Ρέις» 17. Τα δύο θωρηκτά έριξαν περίπου 800 βλήματα, αλλά το «Αβέρωφ» χτυπήθηκε μόνο δύο φορές. Στις 14:42 ο οθωμανικός στόλος μπήκε στα Στενά, κάτω από τα πυροβόλα των φρουρίων. Το «Αβέρωφ» έμεινε έξω από την είσοδο ώσπου ο εχθρός χάθηκε στα Δαρδανέλλια.",
+   "units": [
+    {
+     "id": "gr_averof",
+     "side": "greek",
+     "name_el": "«Αβέρωφ» (Κουντουριώτης)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.07,
+     "lat": 39.985,
+     "status": "firing"
+    },
+    {
+     "id": "gr_spetsai",
+     "side": "greek",
+     "name_el": "«Σπέτσαι»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.84,
+     "lat": 39.845,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_hydra",
+     "side": "greek",
+     "name_el": "«Ύδρα»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.8208,
+     "lat": 39.8346,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_psara",
+     "side": "greek",
+     "name_el": "«Ψαρά»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 25.8017,
+     "lat": 39.8243,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_dd",
+     "side": "greek",
+     "name_el": "Αντιτορπιλικά (3)",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.815,
+     "lat": 39.812,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_scouts",
+     "side": "greek",
+     "name_el": "«Αετός», «Ιέραξ»",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 25.79,
+     "lat": 39.83,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_barbaros",
+     "side": "turkish",
+     "name_el": "«Μπαρμπαρός Χαϊρεντίν» (Ραμίζ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.19,
+     "lat": 40.024,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_turgut",
+     "side": "turkish",
+     "name_el": "«Τουργκούτ Ρέις»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.217,
+     "lat": 40.04,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_mesudiye",
+     "side": "turkish",
+     "name_el": "«Μεσουντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.258,
+     "lat": 40.063,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_mecidiye",
+     "side": "turkish",
+     "name_el": "«Μετζιντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.3,
+     "lat": 40.088,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_dd",
+     "side": "turkish",
+     "name_el": "Αντιτορπιλικά",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 26.28,
+     "lat": 40.072,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_asar",
+     "side": "turkish",
+     "name_el": "«Ασάρ-ι Τεφίκ»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_barbaros",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       25.605,
+       39.745
+      ],
+      [
+       25.78,
+       39.84
+      ],
+      [
+       25.92,
+       39.9
+      ],
+      [
+       26.19,
+       40.024
+      ]
+     ]
+    },
+    {
+     "unit": "gr_averof",
+     "side": "greek",
+     "kind": "pursuit",
+     "path": [
+      [
+       25.565,
+       39.69
+      ],
+      [
+       25.78,
+       39.79
+      ],
+      [
+       25.98,
+       39.905
+      ],
+      [
+       26.07,
+       39.985
+      ]
+     ]
+    },
+    {
+     "unit": "gr_spetsai",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       25.5488,
+       39.6828
+      ],
+      [
+       25.84,
+       39.845
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "cape_helles",
+      "straits_mouth",
+      "kumkale"
+     ]
+    }
+   ],
+   "hot": [
+    "straits_mouth"
+   ],
+   "frame": [
+    "battle",
+    "chase",
+    "tenedos",
+    "imbros",
+    "straits_mouth"
+   ]
+  },
+  {
+   "date_os": "1913-01-05",
+   "time": "19:05",
+   "title_el": "Ο οθωμανικός στόλος κλείνεται στα Στενά",
+   "text_el": "Στις 19:05 ο Κουντουριώτης ανέφερε στον υπουργό των Ναυτικών ότι η ναυμαχία κράτησε τρεις ώρες, ότι το «Αβέρωφ» είχε ελάχιστες ζημιές και ότι τραυματίστηκε μόνο ένας δίοπος. Κατά τα οθωμανικά στοιχεία οι Οθωμανοί είχαν 41 νεκρούς και 104 τραυματίες, και τρία μεγάλα πλοία τους είχαν βαριές ζημιές. Ήταν η τελευταία ναυμαχία του Α΄ Βαλκανικού Πολέμου: ο οθωμανικός στόλος δεν ξαναβγήκε από τα Δαρδανέλλια ως το τέλος του πολέμου και ο ελληνικός στόλος συνέχισε τον αποκλεισμό από τον Μούδρο. Στις 24 Ιανουαρίου ο υπολοχαγός Μιχαήλ Μουτούσης και ο σημαιοφόρος Αριστείδης Μωραϊτίνης πέταξαν με υδροπλάνο πάνω από τα Ναγαρά, βρήκαν εκεί τον οθωμανικό στόλο και έριξαν τέσσερις βόμβες.",
+   "units": [
+    {
+     "id": "gr_averof",
+     "side": "greek",
+     "name_el": "«Αβέρωφ» (Κουντουριώτης)",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "moudros_harbour",
+     "status": "holding"
+    },
+    {
+     "id": "gr_spetsai",
+     "side": "greek",
+     "name_el": "«Σπέτσαι»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "moudros_harbour",
+     "status": "holding"
+    },
+    {
+     "id": "gr_hydra",
+     "side": "greek",
+     "name_el": "«Ύδρα»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "moudros_harbour",
+     "status": "holding"
+    },
+    {
+     "id": "gr_psara",
+     "side": "greek",
+     "name_el": "«Ψαρά»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "moudros_harbour",
+     "status": "holding"
+    },
+    {
+     "id": "gr_dd",
+     "side": "greek",
+     "name_el": "Αντιτορπιλικά (3)",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "moudros_harbour",
+     "status": "holding"
+    },
+    {
+     "id": "gr_scouts",
+     "side": "greek",
+     "name_el": "«Αετός», «Ιέραξ»",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "moudros_harbour",
+     "status": "holding"
+    },
+    {
+     "id": "tr_barbaros",
+     "side": "turkish",
+     "name_el": "«Μπαρμπαρός Χαϊρεντίν» (Ραμίζ)",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "holding"
+    },
+    {
+     "id": "tr_turgut",
+     "side": "turkish",
+     "name_el": "«Τουργκούτ Ρέις»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mesudiye",
+     "side": "turkish",
+     "name_el": "«Μεσουντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mecidiye",
+     "side": "turkish",
+     "name_el": "«Μετζιντιγιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "holding"
+    },
+    {
+     "id": "tr_dd",
+     "side": "turkish",
+     "name_el": "Αντιτορπιλικά",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "canakkale",
+     "status": "holding"
+    },
+    {
+     "id": "tr_asar",
+     "side": "turkish",
+     "name_el": "«Ασάρ-ι Τεφίκ»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "canakkale",
+     "status": "reserve"
+    }
+   ],
+   "moves": [],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "cape_helles",
+      "straits_mouth",
+      "kumkale"
+     ]
+    }
+   ],
+   "hot": [
+    "straits_mouth"
+   ],
+   "frame": [
+    "moudros",
+    "lemnos",
+    "imbros",
+    "tenedos",
+    "nagara"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Lemnos (1913) (en.wikipedia; after Langensiepen & Güleryüz 1995, Fotakis 2005)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Lemnos_(1913)"
+  },
+  {
+   "title": "Ναυμαχία της Λήμνου (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/Ναυμαχία_της_Λήμνου"
+  },
+  {
+   "title": "Mondros Deniz Muharebesi (tr.wikipedia)",
+   "url": "https://tr.wikipedia.org/wiki/Mondros_Deniz_Muharebesi"
+  },
+  {
+   "title": "Seeschlacht von Limnos (de.wikipedia)",
+   "url": "https://de.wikipedia.org/wiki/Seeschlacht_von_Limnos"
+  },
+  {
+   "title": "Η ναυμαχία της Λήμνου (Πολεμικό Ναυτικό, Θωρηκτό «Γ. Αβέρωφ»)",
+   "url": "https://averof.hellenicnavy.gr/th-k-averof/istoria/i-navmachia-tis-limnou/"
+  },
+  {
+   "title": "The Naval Battle of Lemnos (Hellenic Navy, Battleship G. Averof)",
+   "url": "https://averof.hellenicnavy.gr/en/battleship-g-averof/history/the-naval-battle-of-lemnos/"
+  },
+  {
+   "title": "Χ. Αμπατζής, «Η ναυμαχία της Λήμνου (5-1-1913)», navalhistory.gr (with Kountouriotis's report)",
+   "url": "https://www.navalhistory.gr/?p=26127"
+  },
+  {
+   "title": "Ottoman battleship Barbaros Hayreddin (en.wikipedia; Ottoman times after Langensiepen & Güleryüz)",
+   "url": "https://en.wikipedia.org/wiki/Ottoman_battleship_Barbaros_Hayreddin"
+  },
+  {
+   "title": "Ottoman battleship Turgut Reis (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ottoman_battleship_Turgut_Reis"
+  },
+  {
+   "title": "Ottoman ironclad Mesudiye (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ottoman_ironclad_Mesudiye"
+  },
+  {
+   "title": "D. J. Cassavetti, Hellas and the Balkan Wars (1914), ch. IV–V (archive.org full text)",
+   "url": "https://archive.org/stream/cu31924028258824/cu31924028258824_djvu.txt"
+  },
+  {
+   "title": "H. Bayur, «Balkan Savaşında Türk Filosunun Durumu», Belleten 42/165 (1978)",
+   "url": "https://belleten.gov.tr/tam-metin/1497/tur"
+  },
+  {
+   "title": "Michael Moutoussis (en.wikipedia; date of the Nagara flight)",
+   "url": "https://en.wikipedia.org/wiki/Michael_Moutoussis"
+  }
+ ],
+ "date_notes": "No conflict with events.json w1_lemnos_naval (5 Jan 1913 OS = 18 Jan NS): en/el/de/tr.wiki, the Hellenic Navy Averof pages and Cassavetti (NS, 18 Jan) all agree. Clock times differ between the Greek and the Ottoman accounts; the steps follow the Greek ones. Greek side: Leon's signal 08:15 (Hellenic Navy; en/de/tr.wiki: 'Greek patrols signalled' at 08:20); the Greek fleet left Moudros 'shortly after 09:00' (Hellenic Navy) or at 09:45 (en/de/tr.wiki, el.wiki 'about 09:45'), so step 3 is given as 09:00–09:45; fire opened 11:34 (Hellenic Navy, en/tr/de.wiki; el.wiki 11:35); Mesudiye out of the line 11:50 (en/tr/de.wiki; el.wiki and navalhistory.gr put the Psara hit and the fires on Barbaros at 11:55); Averof's salvo on Barbaros Hayreddin 11:54 (tr/de.wiki; en.wiki prints '10:25', which cannot be right after an 11:34 opening); pursuit from 12:05 (Hellenic Navy, navalhistory.gr); the Ottoman fleet entered the Straits at 14:42 (Hellenic Navy, navalhistory.gr) or the chase ended 'about 14:30' (en/de/tr.wiki); Kountouriotis's report 19:05 (Hellenic Navy). Ottoman side (Langensiepen & Güleryüz, via the en.wiki articles on Barbaros Hayreddin, Turgut Reis and Mesudiye): out of the Dardanelles 08:20 at 11 knots; Mecidiye sighted the Greeks 10:55; fire opened about 11:55 at 8,000 m and Averof replied 12:00; the Greeks tried to cross the T at 12:50 and Barbaros turned north; Mesudiye seriously hit 12:50–12:55; the fleet under the forts by 14:00. The Ottoman opening time is about 21 minutes after the Greek one; Constantinople and Athens mean time were about 22 minutes apart, which may explain it (no source says so). The 12:50/12:55 times are about an hour after the Greek sequence and were not followed. Step 4 is given as 'shortly before 11:00', which covers the Ottoman 10:55. The Hamidiye's escape: night of 13/14 Jan NS (= 31 Dec/1 Jan OS) in en/de/tr.wiki; night of 1/2 Jan OS in the Hellenic Navy page and navalhistory.gr; events.json r_w1_hamidiye_syros says 'night of 1/14 January' and south_syros_hamidiye_jan1913 dates the Syros attack 2/15 Jan; the battle card says 'night of 31 December'. The step text gives only the Syros attack on 2 January, as events.json does. The seaplane flight over Nagara was on 24 Jan OS = 5 Feb NS (en.wiki Michael Moutoussis); the en/el/de.wiki battle articles give '24 January 1913', the OS date.",
+ "notes": "All positions at sea are reconstructions; no source gives a track chart or coordinates. Fixed points used: the Ottoman fleet left the Dardanelles at 08:20 at 11 knots for Lemnos (L&G via en.wiki ship articles) and, 'leaving Imbros to the north', steamed for the Greek fleet at Lemnos (Cassavetti); the Greek fleet left Moudros heading south-east in three columns, the four big ships in the middle, the destroyers on the left, the scouts on the right (Hellenic Navy); the Mecidiye, ahead, sighted Averof (10:55 Ottoman time), turned 180 degrees and Barbaros turned south (Hellenic Navy, L&G); the Ottomans were about 15 miles from the Greek fleet (el.wiki) and some twenty miles north-west of Tenedos (Cassavetti) when Averof appeared, about 12 miles from Lemnos (L&G); the fleets met in converging columns and fire opened at 8,400 m about 12 miles south-east of Lemnos (en/de/tr.wiki). 'Σημείο επαφής' (approx) is placed about 13 nm east of Lemnos' east coast at Poliochni and about 35 km west of Tenedos (Cassavetti's 'north-west of Tenedos' is only roughly met; events.json puts the event at 39.95 N 25.60 E, 8 km north of it). 'Ναυμαχία της Λήμνου' (the site, approx) is about 13 nm south-east of Poliochni; in step 5 Averof and Barbaros Hayreddin are drawn 7.9 km apart. Greek course and speed between Moudros and the fight are schematic (Greek departure 09:00–09:45, contact about 10:30 Greek time). The Ottoman anchorage before the sortie is not given: the fleet is drawn at Çanakkale, its base (Barbaros was back at Çanakkale on 22 Dec OS after the Tenedos attempt, L&G; the fleet was found at Nagara on 24 Jan), and its course down the Straits is a schematic arrow. Leon and Aspis: their patrol station off the mouth is approximate (navalhistory.gr says the destroyers patrolled the Straits and sheltered behind Imbros and Tenedos in bad weather); they are not drawn after step 3 because their positions in the battle are not given. The Greek destroyers (Sfendoni, Nafkratousa, Niki) and scouts (Aetos, Ierax) in steps 5–7 are drawn on the side away from the enemy; no source places them. Ship intervals are drawn at 1.6–2.5 km, wider than the real few hundred metres, so the symbols can be told apart. The turns in steps 5–6 follow the sequence in the sources (Greek line turned left to close; Mecidiye and the destroyers, then Mesudiye, turned north-east; Barbaros turned north and then for the Straits, with Turgut Reis following) but their geometry is schematic. The chase (step 7) is drawn with Averof on the south-east side of the Ottoman track, converging astern of it, after Cassavetti (Averof first tried to steam to a point between the Turks and the entrance, then took up a stern chase); the course between Imbros and Tenedos follows from the geography. Averof's position at the end is approximate: Kountouriotis's report (quoted on navalhistory.gr) says she reached 'ὕψος Μαυριῶν' and stayed there until the enemy disappeared into the Dardanelles; that name could not be identified, and she is drawn about 11 km south-west of the entrance. The Hydra-class ships are drawn lagging behind (they were too slow to keep up, en.wiki Hydra; Cassavetti: the other Greek ships did not come into action in the chase). Step 8 draws the Greek fleet back at Moudros (the base of the blockade); its return that evening is not stated in the sources. 'Είσοδος των Στενών' is mid-channel between Cape Helles and Kum Kale; the fortified line across the mouth stands for the entrance forts (Seddülbahir, Kum Kale) under whose guns the chase ended; Kumkale is the village (en.wiki), about 3 km inland of the old fort. On the printed map the Straits mouth is drawn about 6 km north-east of its true position and Lemnos smaller than it is, so the arrows near the mouth end in printed open sea. Forces: Ottoman commander Ramiz (Numan) Bey (en/tr.wiki, L&G, as the card); el.wiki says Tahir Bey directed the fleet from Barbaros; Cassavetti says Turgut Reis was the flagship. Ottoman destroyers 5 (en/tr/de.wiki) or 8 (Hellenic Navy, navalhistory.gr), drawn as one unnamed group; tr.wiki lists the torpedo cruiser Berk-i Satvet among the ships that fired. Greek destroyers: Hellenic Navy names scouts Aetos and Ierax and destroyers Sfendoni, Nafkratousa, Niki; with Leon (the signal) and Aspis (navalhistory.gr) that makes the seven of en.wiki. Asar-i Tevfik stayed in the Dardanelles (en/tr/de.wiki; Cassavetti blames insubordination). Whether the Ottomans believed Averof was away chasing Hamidiye (Hellenic Navy, navalhistory.gr, Cassavetti) or knew she was still with the fleet and attacked anyway (L&G via en.wiki) is disputed; the texts do not take a side. Numbers: Ottoman casualties 41 killed and 104 wounded (L&G, tr.wiki; used in the text, 'by Ottoman figures'), 190 (el.wiki infobox), at least 282 (Hellenic Navy), more than 300 (Cassavetti); Bayur (Belleten 1978) gives 6 officers and 28 men killed on Barbaros, 2 officers and 9 men on Turgut, 49 wounded. Hits: Barbaros over 20 (en.wiki) / about 25 (tr.wiki) / 30 (Bayur); Turgut Reis 17 / about 15 / 10. Rounds: about 800 by the two battleships (en.wiki), 1,138 by all Ottoman ships (tr.wiki). Averof closed to 7,500 m (Hellenic Navy, navalhistory.gr) or 4,600 m (L&G); the text uses 7,500. Mesudiye: a 270 mm shell destroyed the central 150 mm battery, 68 casualties (en.wiki; navalhistory.gr credits Psara). The Hamidiye is in step 1's text only (all accounts tie her escape to this sortie: she was sent to draw Averof away from Moudros); her track is not drawn. Spelling follows events.json and el_terms: «Χαμιδιέ» (the card writes «Χαμιντιέ»)."
+}

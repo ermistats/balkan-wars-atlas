@@ -255,7 +255,12 @@ function bsStep(t, i){
   const root = bsRoot(); if (!root) return;
   document.body.classList.add('bstory');
   const s = t.steps[i], fresh = BS.story !== t;
-  if (fresh){ BS.units.forEach(e => e.remove()); BS.units.clear(); }
+  if (fresh){
+    BS.units.forEach(e => e.remove()); BS.units.clear();
+    // the other steps' ground, worked out in idle moments (a few ms to ~60 ms each), so a step change does not wait for it
+    const idle = window.requestIdleCallback || (f => setTimeout(f, 120));
+    t.steps.forEach((q, k) => { if (k !== i && q._z === undefined) idle(() => { if (q._z === undefined){ try { q._z = bsZones(q); } catch (e){ q._z = null; } } }); });
+  }
   BS.story = t; BS.idx = i;
   // places: all the story's names, those this step uses stronger
   const used = new Set([...(s.hot || [])]);
@@ -366,8 +371,9 @@ function bsZones(s){
   }
   for (const h of s.held || []) add(h.xy, h.side);
   // an attack or advance leaves from ground its side holds (its start and the first stretch); a withdrawal ends on it
+  const ut = new Map((s.units || []).map(u => [u.id, u.type || '']));
   for (const m of s.moves || []){
-    const p = m.pts; if (!p || p.length < 2 || !m.side) continue;
+    const p = m.pts; if (!p || p.length < 2 || !m.side || /^(ship|fleet)$/.test(ut.get(m.unit) || '')) continue;   // a fleet holds no ground
     if (/^(attack|advance|pursuit|sortie)$/.test(m.kind || 'advance')){
       const a = p[0], b = p[1]; add(a, m.side); add([a[0] + (b[0] - a[0]) * .2, a[1] + (b[1] - a[1]) * .2], m.side);
     } else if (m.kind === 'withdrawal') add(p[p.length - 1], m.side);
