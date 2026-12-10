@@ -389,7 +389,9 @@ function paintTourCard(){
       <button class="tc-b tc-next" data-tact="next">${esc(last ? tu('finish') : tu('next'))}<svg viewBox="0 0 20 20"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg></button>
     </footer>
     <div class="tc-keys">${esc(tu('keys'))}</div>`;
-  const on = c.querySelector('.td.on'); if (on && on.scrollIntoView) on.scrollIntoView({block: 'nearest', inline: 'center'});
+  // centre the current dot inside its own row only (scrollIntoView would also scroll the page when the card runs long)
+  const on = c.querySelector('.td.on'), dr = c.querySelector('.tc-dots');
+  if (on && dr && dr.scrollWidth > dr.clientWidth) dr.scrollLeft = on.offsetLeft - dr.offsetLeft - (dr.clientWidth - on.offsetWidth) / 2;
   tourLayout();
 }
 // phones: the card floats just above the timeline strip and the sheet (the free area's bottom edge), full width below

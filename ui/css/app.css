@@ -55,7 +55,7 @@
   --shadow:var(--sh-3);
 }
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;font:var(--fs-sm)/1.4 var(--font);color:var(--text);background:var(--backdrop);overflow:hidden}
+html,body{margin:0;height:100%;font:var(--fs-sm)/1.4 var(--font);color:var(--text);background:var(--backdrop);overflow:hidden;overflow:clip}   /* clip: the page itself can never be scrolled, not even by code */
 button{font:inherit;color:inherit}
 svg{stroke-linecap:round;stroke-linejoin:round}
 [hidden]{display:none!important}

@@ -62,9 +62,11 @@ function bsListHTML(list, liveTxt, meta){
 // the card: the two sides, with their colours and commanders
 function bsSidesHTML(t, i){
   const sd = (t.sides || []).filter(s => s && s.key);
-  const sides = sd.length ? `<div class="bs-sides">${sd.map(s => `<span class="bs-side" style="--c:${armyCol(s.key)}"><i></i><b>${esc(s.name_el || ARMY_NAME[s.key] || s.key)}</b>${s.commander_el ? `<em>${esc(s.commander_el)}</em>` : ''}</span>`).join('')}</div>` : '';
+  // three or more sides: names only (the commanders stay in the tooltip), so the step's own text keeps its room
+  const many = sd.length >= 3;
+  const sides = sd.length ? `<div class="bs-sides${many ? ' bs-many' : ''}">${sd.map(s => `<span class="bs-side" style="--c:${armyCol(s.key)}"${s.commander_el ? ` title="${esc(s.commander_el)}"` : ''}><i></i><b>${esc(s.name_el || ARMY_NAME[s.key] || s.key)}</b>${s.commander_el ? `<em>${esc(s.commander_el)}</em>` : ''}</span>`).join('')}</div>` : '';
   const loc = i != null && t.steps[i] ? bsLocHTML(t, t.steps[i]) : '';
-  return loc ? `<div class="bs-top">${sides}${loc}</div>` : sides;
+  return loc ? `<div class="bs-top">${loc}${sides}</div>` : sides;   // the locator floats right; the sides flow beside and under it
 }
 
 /* ---------------- drawing ---------------- */

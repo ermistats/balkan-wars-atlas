@@ -1,0 +1,4515 @@
+{
+ "id": "scutari",
+ "title_el": "Σκόδρα: η εξάμηνη πολιορκία",
+ "subtitle_el": "Βόρεια Αλβανία · Οκτώβριος 1912 – 10 Απριλίου 1913",
+ "cover_el": "Η Σκόδρα ήταν ο μεγάλος στόχος του βασιλιά Νικολάου. Έξι μήνες εφόδων στο Ταραμπός, στο Μπαρντάνιολτ και στη Μπρντίτσα κόστισαν στο Μαυροβούνιο σχεδόν 9.500 νεκρούς και τραυματίες· η πόλη παραδόθηκε από πείνα τη νύχτα της 9ης προς 10η Απριλίου 1913, ενώ ο στόλος των Μεγάλων Δυνάμεων απέκλειε ήδη τις ακτές. Τρεις εβδομάδες αργότερα το Μαυροβούνιο την παρέδωσε στις Δυνάμεις και η Σκόδρα έγινε αλβανική.",
+ "war": 1,
+ "event_ids": [
+  "w1_scutari_siege_start",
+  "w1_scutari_february",
+  "r_w1_hamidiye_medua",
+  "w1_scutari_naval_demonstration",
+  "w1_scutari",
+  "w1_scutari_handover"
+ ],
+ "card_id": "w1_scutari_siege_start",
+ "site": "shkoder",
+ "sides": [
+  {
+   "key": "montenegrin",
+   "name_el": "Μαυροβουνιανός στρατός",
+   "commander_el": "Βασιλιάς Νικόλαος· διάδοχος Δανίλος (Ζέτα), Μίταρ Μαρτίνοβιτς (Παράλια), Γιάνκο Βούκοτιτς"
+  },
+  {
+   "key": "serbian",
+   "name_el": "Σερβικές δυνάμεις Παραλίων",
+   "commander_el": "Ντάμιαν Πόποβιτς, από τον Φεβρουάριο Πέταρ Μπόγιοβιτς"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Οθωμανική φρουρά της Σκόδρας",
+   "commander_el": "Χασάν Ριζά πασάς, από τις 17 Ιανουαρίου Εσάτ πασάς Τοπτάνι"
+  },
+  {
+   "key": "powers",
+   "name_el": "Μοίρα των Μεγάλων Δυνάμεων",
+   "commander_el": "αντιναύαρχος Σέσιλ Μπέρνεϊ"
+  }
+ ],
+ "places": [
+  {
+   "id": "shkoder",
+   "name_el": "Σκόδρα",
+   "kind": "town",
+   "lon": 19.5121,
+   "lat": 42.0681,
+   "src": "osm (Photon)"
+  },
+  {
+   "id": "rozafa",
+   "name_el": "Κάστρο Ροζάφα",
+   "kind": "fort",
+   "lon": 19.4939,
+   "lat": 42.0465,
+   "src": "osm (Kalaja e Rozafës)"
+  },
+  {
+   "id": "tepe",
+   "name_el": "Τεπέ",
+   "kind": "hill",
+   "lon": 19.5147,
+   "lat": 42.0516,
+   "src": "osm (συνοικία Tepe)",
+   "approx": true
+  },
+  {
+   "id": "bojana_bridge",
+   "name_el": "Γέφυρα του Μπογιάνα",
+   "kind": "bridge",
+   "lon": 19.4912,
+   "lat": 42.0508,
+   "src": "osm (Ura e Bunës)"
+  },
+  {
+   "id": "bahcallek",
+   "name_el": "Γέφυρα Μπαχτσαλέκ",
+   "kind": "bridge",
+   "lon": 19.4925,
+   "lat": 42.042,
+   "src": "osm (Ura e Bahçallekut)"
+  },
+  {
+   "id": "lake",
+   "name_el": "Λίμνη της Σκόδρας",
+   "kind": "lake",
+   "lon": 19.435,
+   "lat": 42.095,
+   "src": "osm",
+   "approx": true
+  },
+  {
+   "id": "bojana",
+   "name_el": "π. Μπογιάνας",
+   "kind": "river",
+   "lon": 19.4779,
+   "lat": 42.0329,
+   "src": "osm (Buna)"
+  },
+  {
+   "id": "drin",
+   "name_el": "π. Δρίνος",
+   "kind": "river",
+   "lon": 19.5343,
+   "lat": 42.0225,
+   "src": "osm (Drini)"
+  },
+  {
+   "id": "kiri",
+   "name_el": "π. Κίρι",
+   "kind": "river",
+   "lon": 19.5381,
+   "lat": 42.085,
+   "src": "osm (Kir)"
+  },
+  {
+   "id": "tarabosh",
+   "name_el": "Μεγάλο Ταραμπός (593 μ.)",
+   "kind": "hill",
+   "lon": 19.4498,
+   "lat": 42.0465,
+   "src": "osm (Maja Taraboshit)"
+  },
+  {
+   "id": "golish",
+   "name_el": "Δυτική κορυφή Ταραμπός (651 μ.)",
+   "kind": "hill",
+   "lon": 19.4225,
+   "lat": 42.0556,
+   "src": "osm (Maja Golishit)"
+  },
+  {
+   "id": "shiroka",
+   "name_el": "Σιρόκα",
+   "kind": "village",
+   "lon": 19.4575,
+   "lat": 42.059,
+   "src": "osm (Shirokë)"
+  },
+  {
+   "id": "zogaj",
+   "name_el": "Ζόγκαϊ",
+   "kind": "village",
+   "lon": 19.4001,
+   "lat": 42.071,
+   "src": "osm (Zogaj)"
+  },
+  {
+   "id": "oblika_s",
+   "name_el": "Άνω Όμπλικα",
+   "kind": "village",
+   "lon": 19.4307,
+   "lat": 42.0442,
+   "src": "osm (Oblikë e Sipërme)"
+  },
+  {
+   "id": "oblika",
+   "name_el": "Όμπλικα",
+   "kind": "village",
+   "lon": 19.4417,
+   "lat": 42.0164,
+   "src": "osm (Oblikë)"
+  },
+  {
+   "id": "muriqan",
+   "name_el": "Μουρίκαν",
+   "kind": "village",
+   "lon": 19.4003,
+   "lat": 42.0157,
+   "src": "osm (Muriqan)"
+  },
+  {
+   "id": "brdica",
+   "name_el": "Μπρντίτσα (166 μ.)",
+   "kind": "hill",
+   "lon": 19.4969,
+   "lat": 42.0156,
+   "src": "osm (Maja Kalasë Bërdicës)"
+  },
+  {
+   "id": "beltoja",
+   "name_el": "Μπελτόγια",
+   "kind": "village",
+   "lon": 19.5146,
+   "lat": 42.0135,
+   "src": "osm (Beltojë)"
+  },
+  {
+   "id": "vukatane",
+   "name_el": "Βουκατάνε",
+   "kind": "village",
+   "lon": 19.548,
+   "lat": 42.0279,
+   "src": "osm (Vukatanë)"
+  },
+  {
+   "id": "ashte",
+   "name_el": "Άστε",
+   "kind": "village",
+   "lon": 19.5334,
+   "lat": 42.0111,
+   "src": "osm (Ashtë)"
+  },
+  {
+   "id": "melgushe",
+   "name_el": "Μελγκούσε",
+   "kind": "village",
+   "lon": 19.5186,
+   "lat": 41.9799,
+   "src": "osm (Melgushë)"
+  },
+  {
+   "id": "bushat",
+   "name_el": "Μπούσατ",
+   "kind": "village",
+   "lon": 19.5346,
+   "lat": 41.9596,
+   "src": "osm (Bushat)"
+  },
+  {
+   "id": "barbullush",
+   "name_el": "Μπαρμπαλούσι (πεδίο αεροπλάνων)",
+   "kind": "camp",
+   "lon": 19.5509,
+   "lat": 41.9265,
+   "src": "osm (χωριό Barbullush· θέση του πεδίου εκτίμηση)",
+   "approx": true
+  },
+  {
+   "id": "renc",
+   "name_el": "Ρεντς",
+   "kind": "village",
+   "lon": 19.5545,
+   "lat": 42.058,
+   "src": "osm (Renc)"
+  },
+  {
+   "id": "bardanjolt_m",
+   "name_el": "Μικρό Μπαρντάνιολτ",
+   "kind": "hill",
+   "lon": 19.5535,
+   "lat": 42.0767,
+   "src": "osm (ύψωμα 91 μ. νότια του Bardhaj· ταύτιση εκτίμηση)",
+   "approx": true
+  },
+  {
+   "id": "bardanjolt_v",
+   "name_el": "Μεγάλο Μπαρντάνιολτ",
+   "kind": "hill",
+   "lon": 19.5731,
+   "lat": 42.0871,
+   "src": "osm (ύψωμα 158 μ. ανατολικά του Bardhaj· ταύτιση εκτίμηση)",
+   "approx": true
+  },
+  {
+   "id": "muselim",
+   "name_el": "Μουσελίμ",
+   "kind": "village",
+   "lon": 19.5628,
+   "lat": 42.1005,
+   "src": "osm (Myselim)"
+  },
+  {
+   "id": "mes_bridge",
+   "name_el": "Γέφυρα του Μες",
+   "kind": "bridge",
+   "lon": 19.5751,
+   "lat": 42.1145,
+   "src": "osm (Ura e Mesit)"
+  },
+  {
+   "id": "boks",
+   "name_el": "Μποκς",
+   "kind": "village",
+   "lon": 19.5733,
+   "lat": 42.1202,
+   "src": "osm (Boks)"
+  },
+  {
+   "id": "golem",
+   "name_el": "Γκόλεμ",
+   "kind": "village",
+   "lon": 19.5247,
+   "lat": 42.092,
+   "src": "osm (Golem)"
+  },
+  {
+   "id": "shtoj",
+   "name_el": "Στόι",
+   "kind": "village",
+   "lon": 19.507,
+   "lat": 42.1046,
+   "src": "osm (Shtoj i Ri)"
+  },
+  {
+   "id": "vrake",
+   "name_el": "Βράκα",
+   "kind": "village",
+   "lon": 19.4897,
+   "lat": 42.133,
+   "src": "osm (Vrakë, εκκλησία)"
+  },
+  {
+   "id": "gruemire",
+   "name_el": "Γκρουεμίρ",
+   "kind": "village",
+   "lon": 19.5178,
+   "lat": 42.1592,
+   "src": "osm (Gruemirë)"
+  },
+  {
+   "id": "koplik",
+   "name_el": "Κόπλικ",
+   "kind": "town",
+   "lon": 19.4372,
+   "lat": 42.2113,
+   "src": "osm (Koplik)"
+  },
+  {
+   "id": "tuzi",
+   "name_el": "Τούζι",
+   "kind": "town",
+   "lon": 19.3301,
+   "lat": 42.3662,
+   "src": "osm (Tuzi)"
+  },
+  {
+   "id": "shengjin",
+   "name_el": "Μεντούα (Σενγκγίν)",
+   "kind": "town",
+   "lon": 19.599,
+   "lat": 41.8098,
+   "src": "osm (Shëngjin)"
+  },
+  {
+   "id": "lezhe",
+   "name_el": "Λέζε (Αλέσιο)",
+   "kind": "town",
+   "lon": 19.6434,
+   "lat": 41.7817,
+   "src": "osm (Lezhë)"
+  },
+  {
+   "id": "bar",
+   "name_el": "Αντίβαρι (Μπαρ)",
+   "kind": "town",
+   "lon": 19.0955,
+   "lat": 42.098,
+   "src": "osm (Bar)"
+  },
+  {
+   "id": "sea_bar",
+   "name_el": "Αδριατική, ανοιχτά του Αντίβαρι",
+   "kind": "sea",
+   "lon": 19.03,
+   "lat": 42.03,
+   "src": "εκτίμηση",
+   "approx": true
+  },
+  {
+   "id": "sea_drin",
+   "name_el": "Κόλπος του Δρίνου",
+   "kind": "sea",
+   "lon": 19.5,
+   "lat": 41.79,
+   "src": "εκτίμηση",
+   "approx": true
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-10-02",
+   "time_el": "25 Σεπτεμβρίου – 2 Οκτωβρίου 1912",
+   "title_el": "Η οχυρωμένη Σκόδρα και η κάθοδος των Μαυροβουνίων",
+   "text_el": "Η Σκόδρα, στη νοτιοανατολική άκρη της λίμνης, φυλαγόταν από οχυρωμένα υψώματα: το Ταραμπός (593 μ.) πέρα από τον Μπογιάνα, τη Μπρντίτσα νότια του Δρίνου, τη γραμμή Στόι–Γκόλεμ στα βόρεια και, πιο μέσα, τον Τεπέ και το Μικρό Μπαρντάνιολτ. Ο Χασάν Ριζά πασάς είχε το Σώμα της Σκόδρας, περίπου 13.600 άνδρες και 96 πυροβόλα, και ο Εσάτ πασάς έφερε ενισχύσεις. Το Μαυροβούνιο κήρυξε τον πόλεμο στις 25 Σεπτεμβρίου. Η Μεραρχία Ζέτα (περίπου 15.000 άνδρες, 40 πυροβόλα) πήρε τα υψώματα του Ντέτσιτς και την 1η–2 Οκτωβρίου αιχμαλώτισε τη φρουρά του Τούζι, περίπου 5.000 άνδρες. Δυτικά της λίμνης η Παράλια Μεραρχία του Μαρτίνοβιτς (8.000 άνδρες, 34 πυροβόλα) προχώρησε προς το Ταραμπός και έπαθε βαριές απώλειες σε νυχτερινή ενέδρα στο Ζόγκαϊ.",
+   "units": [
+    {
+     "id": "me_zeta",
+     "side": "montenegrin",
+     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tuzi",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_tuzi",
+     "side": "turkish",
+     "name_el": "Φρουρά Τούζι",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "tuzi",
+     "status": "surrendered"
+    },
+    {
+     "id": "me_coastal",
+     "side": "montenegrin",
+     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "muriqan",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Χασάν Ριζά πασάς",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "shkoder",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tarabosh",
+     "side": "turkish",
+     "name_el": "Οχυρό Ταραμπός",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tarabosh",
+     "status": "holding"
+    },
+    {
+     "id": "tr_brdica",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπρντίτσα",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "brdica",
+     "status": "holding"
+    },
+    {
+     "id": "tr_shtoj",
+     "side": "turkish",
+     "name_el": "Γραμμή Στόι",
+     "type": "fort",
+     "echelon": "group",
+     "at": "shtoj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_golem",
+     "side": "turkish",
+     "name_el": "Οχυρό Γκόλεμ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "golem",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tepe",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mbard",
+     "side": "turkish",
+     "name_el": "Μικρό Μπαρντάνιολτ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bardanjolt_m",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "me_zeta",
+     "side": "montenegrin",
+     "kind": "advance",
+     "via": [
+      "tuzi",
+      "koplik"
+     ]
+    },
+    {
+     "unit": "me_coastal",
+     "side": "montenegrin",
+     "kind": "advance",
+     "path": [
+      [
+       19.365,
+       42.02
+      ],
+      [
+       19.4003,
+       42.0157
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.452,
+       42.061
+      ],
+      [
+       19.447,
+       42.053
+      ],
+      [
+       19.4498,
+       42.0465
+      ],
+      [
+       19.455,
+       42.037
+      ],
+      [
+       19.465,
+       42.025
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.47,
+       42.022
+      ],
+      [
+       19.4969,
+       42.0156
+      ],
+      [
+       19.5146,
+       42.0135
+      ],
+      [
+       19.53,
+       42.018
+      ],
+      [
+       19.548,
+       42.0279
+      ],
+      [
+       19.56,
+       42.04
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.484,
+       42.099
+      ],
+      [
+       19.507,
+       42.1046
+      ],
+      [
+       19.5247,
+       42.092
+      ],
+      [
+       19.537,
+       42.092
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.5147,
+       42.0516
+      ],
+      [
+       19.5545,
+       42.058
+      ],
+      [
+       19.5535,
+       42.0767
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "tuzi"
+    ],
+    "turkish": [
+     "shkoder",
+     "rozafa",
+     "tepe",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "beltoja",
+     "vukatane",
+     "shtoj",
+     "golem",
+     "bardanjolt_m",
+     "bardanjolt_v",
+     "renc"
+    ]
+   },
+   "hot": [
+    "tuzi",
+    "zogaj"
+   ],
+   "frame": [
+    "tuzi",
+    "koplik",
+    "shkoder",
+    "tarabosh",
+    "brdica",
+    "muriqan",
+    "zogaj",
+    "bardanjolt_v"
+   ]
+  },
+  {
+   "date_os": "1912-10-15",
+   "time_el": "14–16 Οκτωβρίου 1912",
+   "title_el": "Η πρώτη έφοδος: Γκόλεμ και Μπαρντάνιολτ",
+   "text_el": "Από το Κόπλικ η Μεραρχία Ζέτα κατέβηκε στο Γκρουεμίρ και έστησε πυροβολαρχία στη Βράκα· μαζί της πολεμούσαν Μαλσόροι της Γκρούντα με αρχηγό τον Σοκόλ Μπάτσι. Στις 15 Οκτωβρίου, ενώ τα πυροβόλα χτυπούσαν το Γκόλεμ με τα αντιβομβικά του καταφύγια, η Ταξιαρχία Βούτσεντολ πέρασε τον Κίρι και κατέλαβε το Μεγάλο Μπαρντάνιολτ, αλλά οι οθωμανικές αντεπιθέσεις την έδιωξαν. Στις 16 Οκτωβρίου δέκα τάγματα επιτέθηκαν στο Γκόλεμ και αποκρούστηκαν με βαριές απώλειες· το τάγμα του Νίκσιτς σχεδόν διαλύθηκε. Δυτικά της λίμνης, τα πυροβόλα του Μαρτίνοβιτς στο Μουρίκαν βομβάρδιζαν το Ταραμπός.",
+   "units": [
+    {
+     "id": "me_zeta",
+     "side": "montenegrin",
+     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 19.512,
+     "lat": 42.128,
+     "status": "attacking"
+    },
+    {
+     "id": "me_art_n",
+     "side": "montenegrin",
+     "name_el": "Πυροβολαρχία Βράκας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vrake",
+     "status": "firing"
+    },
+    {
+     "id": "me_vucedol",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βούτσεντολ",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "boks",
+     "status": "attacking"
+    },
+    {
+     "id": "me_malsor",
+     "side": "montenegrin",
+     "name_el": "Μαλσόροι (Γκρούντα)",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 19.548,
+     "lat": 42.132,
+     "status": "advancing"
+    },
+    {
+     "id": "me_coastal",
+     "side": "montenegrin",
+     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "zogaj",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_w",
+     "side": "montenegrin",
+     "name_el": "Πυροβολικό Παράλιας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "muriqan",
+     "status": "firing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Χασάν Ριζά πασάς",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "shkoder",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tarabosh",
+     "side": "turkish",
+     "name_el": "Οχυρό Ταραμπός",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tarabosh",
+     "status": "holding"
+    },
+    {
+     "id": "tr_shiroka",
+     "side": "turkish",
+     "name_el": "Θέση Σιρόκα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "shiroka",
+     "status": "holding"
+    },
+    {
+     "id": "tr_brdica",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπρντίτσα",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "brdica",
+     "status": "holding"
+    },
+    {
+     "id": "tr_shtoj",
+     "side": "turkish",
+     "name_el": "Γραμμή Στόι",
+     "type": "fort",
+     "echelon": "group",
+     "at": "shtoj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_golem",
+     "side": "turkish",
+     "name_el": "Οχυρό Γκόλεμ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "golem",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tepe",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mbard",
+     "side": "turkish",
+     "name_el": "Μικρό Μπαρντάνιολτ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bardanjolt_m",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bard",
+     "side": "turkish",
+     "name_el": "Φυλάκιο Μπαρντάνιολτ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "bardanjolt_v",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "me_vucedol",
+     "side": "montenegrin",
+     "kind": "attack",
+     "via": [
+      "boks",
+      "mes_bridge",
+      "bardanjolt_v"
+     ]
+    },
+    {
+     "unit": "tr_bard",
+     "side": "turkish",
+     "kind": "sortie",
+     "via": [
+      "bardanjolt_m",
+      "bardanjolt_v"
+     ]
+    },
+    {
+     "unit": "me_zeta",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.512,
+       42.128
+      ],
+      [
+       19.518,
+       42.11
+      ],
+      [
+       19.5247,
+       42.092
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.452,
+       42.061
+      ],
+      [
+       19.447,
+       42.053
+      ],
+      [
+       19.4498,
+       42.0465
+      ],
+      [
+       19.455,
+       42.037
+      ],
+      [
+       19.465,
+       42.025
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.47,
+       42.022
+      ],
+      [
+       19.4969,
+       42.0156
+      ],
+      [
+       19.5146,
+       42.0135
+      ],
+      [
+       19.53,
+       42.018
+      ],
+      [
+       19.548,
+       42.0279
+      ],
+      [
+       19.56,
+       42.04
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.484,
+       42.099
+      ],
+      [
+       19.507,
+       42.1046
+      ],
+      [
+       19.5247,
+       42.092
+      ],
+      [
+       19.537,
+       42.092
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.5147,
+       42.0516
+      ],
+      [
+       19.5545,
+       42.058
+      ],
+      [
+       19.5535,
+       42.0767
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "front",
+     "path": [
+      [
+       19.483,
+       42.126
+      ],
+      [
+       19.512,
+       42.128
+      ],
+      [
+       19.545,
+       42.124
+      ],
+      [
+       19.5751,
+       42.1145
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "front",
+     "path": [
+      [
+       19.4001,
+       42.071
+      ],
+      [
+       19.415,
+       42.057
+      ],
+      [
+       19.4307,
+       42.0442
+      ],
+      [
+       19.437,
+       42.03
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "koplik",
+     "gruemire",
+     "vrake",
+     "boks",
+     "mes_bridge",
+     "zogaj",
+     "muriqan"
+    ],
+    "turkish": [
+     "shkoder",
+     "rozafa",
+     "tepe",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "beltoja",
+     "shtoj",
+     "golem",
+     "bardanjolt_m",
+     "renc",
+     "vukatane",
+     "bardanjolt_v"
+    ]
+   },
+   "hot": [
+    "bardanjolt_v",
+    "golem"
+   ],
+   "frame": [
+    "gruemire",
+    "vrake",
+    "boks",
+    "bardanjolt_v",
+    "golem",
+    "shkoder",
+    "tarabosh",
+    "zogaj",
+    "muriqan",
+    "brdica"
+   ]
+  },
+  {
+   "date_os": "1912-10-17",
+   "time_el": "17 Οκτωβρίου – αρχές Νοεμβρίου 1912",
+   "title_el": "Η αντεπίθεση και οι βροχές",
+   "text_el": "Στις 17 Οκτωβρίου οι Μαυροβούνιοι ξαναχτύπησαν το Μπαρντάνιολτ, που δεν είχε ακόμη οχυρωθεί, και απέτυχαν. Το απόγευμα οι Οθωμανοί αντεπιτέθηκαν πέρα από τον Κίρι· τη νύχτα το επιτελείο και οι Μαλσόροι εγκατέλειψαν το Μποκς και πέρασαν από τα βουνά στο Γκρουεμίρ. Οι Οθωμανοί δεν τους καταδίωξαν. Τις επόμενες μέρες οι Μαυροβούνιοι ξαναπήραν το έδαφος και πάτησαν πάλι στο Μπαρντάνιολτ, αλλά με τις φθινοπωρινές βροχές το άφησαν. Ο Χασάν Ριζά το ξανακατέλαβε και το έκανε ισχυρό οχυρό. Ο βασιλιάς Νικόλαος απαγόρευσε νέες εφόδους ως την άφιξη ενισχύσεων· ο Κίρι, ο Δρίνος και ο Μπογιάνας πλημμύρισαν και ο στρατός χαρακώθηκε μέσα στη λάσπη.",
+   "units": [
+    {
+     "id": "me_zeta",
+     "side": "montenegrin",
+     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 19.512,
+     "lat": 42.135,
+     "status": "withdrawing"
+    },
+    {
+     "id": "me_art_n",
+     "side": "montenegrin",
+     "name_el": "Πυροβολαρχία Βράκας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vrake",
+     "status": "firing"
+    },
+    {
+     "id": "me_vucedol",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βούτσεντολ",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "boks",
+     "status": "withdrawing"
+    },
+    {
+     "id": "me_malsor",
+     "side": "montenegrin",
+     "name_el": "Μαλσόροι (Γκρούντα)",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "gruemire",
+     "status": "withdrawing"
+    },
+    {
+     "id": "me_coastal",
+     "side": "montenegrin",
+     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "oblika_s",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_w",
+     "side": "montenegrin",
+     "name_el": "Πυροβολικό Παράλιας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "muriqan",
+     "status": "firing"
+    },
+    {
+     "id": "tr_counter",
+     "side": "turkish",
+     "name_el": "Αντεπίθεση της φρουράς",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "muselim",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Χασάν Ριζά πασάς",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "shkoder",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tarabosh",
+     "side": "turkish",
+     "name_el": "Οχυρό Ταραμπός",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tarabosh",
+     "status": "holding"
+    },
+    {
+     "id": "tr_shiroka",
+     "side": "turkish",
+     "name_el": "Θέση Σιρόκα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "shiroka",
+     "status": "holding"
+    },
+    {
+     "id": "tr_brdica",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπρντίτσα",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "brdica",
+     "status": "holding"
+    },
+    {
+     "id": "tr_shtoj",
+     "side": "turkish",
+     "name_el": "Γραμμή Στόι",
+     "type": "fort",
+     "echelon": "group",
+     "at": "shtoj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_golem",
+     "side": "turkish",
+     "name_el": "Οχυρό Γκόλεμ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "golem",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tepe",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mbard",
+     "side": "turkish",
+     "name_el": "Μικρό Μπαρντάνιολτ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bardanjolt_m",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bard",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπαρντάνιολτ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bardanjolt_v",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_counter",
+     "side": "turkish",
+     "kind": "sortie",
+     "via": [
+      "bardanjolt_m",
+      "bardanjolt_v",
+      "muselim",
+      "mes_bridge"
+     ]
+    },
+    {
+     "unit": "me_vucedol",
+     "side": "montenegrin",
+     "kind": "withdrawal",
+     "via": [
+      "bardanjolt_v",
+      "mes_bridge",
+      "boks"
+     ]
+    },
+    {
+     "unit": "me_malsor",
+     "side": "montenegrin",
+     "kind": "withdrawal",
+     "path": [
+      [
+       19.5733,
+       42.1202
+      ],
+      [
+       19.548,
+       42.145
+      ],
+      [
+       19.5178,
+       42.1592
+      ]
+     ]
+    },
+    {
+     "unit": "me_zeta",
+     "side": "montenegrin",
+     "kind": "withdrawal",
+     "path": [
+      [
+       19.518,
+       42.112
+      ],
+      [
+       19.512,
+       42.135
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.452,
+       42.061
+      ],
+      [
+       19.447,
+       42.053
+      ],
+      [
+       19.4498,
+       42.0465
+      ],
+      [
+       19.455,
+       42.037
+      ],
+      [
+       19.465,
+       42.025
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.47,
+       42.022
+      ],
+      [
+       19.4969,
+       42.0156
+      ],
+      [
+       19.5146,
+       42.0135
+      ],
+      [
+       19.53,
+       42.018
+      ],
+      [
+       19.548,
+       42.0279
+      ],
+      [
+       19.56,
+       42.04
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.484,
+       42.099
+      ],
+      [
+       19.507,
+       42.1046
+      ],
+      [
+       19.5247,
+       42.092
+      ],
+      [
+       19.537,
+       42.092
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.5147,
+       42.0516
+      ],
+      [
+       19.5545,
+       42.058
+      ],
+      [
+       19.5535,
+       42.0767
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.548,
+       42.096
+      ],
+      [
+       19.556,
+       42.104
+      ],
+      [
+       19.5628,
+       42.1005
+      ],
+      [
+       19.5731,
+       42.0871
+      ],
+      [
+       19.578,
+       42.073
+      ],
+      [
+       19.566,
+       42.057
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "front",
+     "path": [
+      [
+       19.483,
+       42.126
+      ],
+      [
+       19.512,
+       42.128
+      ],
+      [
+       19.545,
+       42.124
+      ],
+      [
+       19.5751,
+       42.1145
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "front",
+     "path": [
+      [
+       19.4001,
+       42.071
+      ],
+      [
+       19.415,
+       42.057
+      ],
+      [
+       19.4307,
+       42.0442
+      ],
+      [
+       19.437,
+       42.03
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "koplik",
+     "gruemire",
+     "vrake",
+     "zogaj",
+     "muriqan",
+     "oblika_s"
+    ],
+    "turkish": [
+     "shkoder",
+     "rozafa",
+     "tepe",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "beltoja",
+     "shtoj",
+     "golem",
+     "bardanjolt_m",
+     "renc",
+     "vukatane",
+     "bardanjolt_v",
+     "muselim"
+    ]
+   },
+   "hot": [
+    "bardanjolt_v"
+   ],
+   "frame": [
+    "gruemire",
+    "boks",
+    "mes_bridge",
+    "bardanjolt_v",
+    "golem",
+    "shkoder",
+    "vrake",
+    "tarabosh"
+   ]
+  },
+  {
+   "date_os": "1912-11-20",
+   "time_el": "Νοέμβριος – Δεκέμβριος 1912",
+   "title_el": "Ο χειμερινός κλοιός",
+   "text_el": "Τον Οκτώβριο η πόλη δεν είχε κυκλωθεί: στα νότια, πέρα από τον Δρίνο και τον Μπογιάνα, ο δρόμος προς το Δυρράχιο έμενε ανοιχτός. Στις 4 Νοεμβρίου τμήματα του Μαρτίνοβιτς μπήκαν στη Μεντούα και, μαζί με σερβικές φάλαγγες της 3ης Στρατιάς που είχαν διασχίσει τα βουνά της Μιρδίτας, πήραν τον Λέζε, πάνω στον δρόμο αυτό. Ο Γιάνκο Βούκοτιτς έφερε περίπου 10.000 άνδρες από το ανατολικό μέτωπο, και μια δεύτερη μαυροβουνιανή ομάδα κράτησε θέσεις πέρα από τον Κίρι, απέναντι στο Μπαρντάνιολτ. Με την ανακωχή της 20ής Νοεμβρίου οι έφοδοι σταμάτησαν, αλλά οι σύμμαχοι κράτησαν τον αποκλεισμό και μέσα στην πόλη άρχισε η πείνα.",
+   "units": [
+    {
+     "id": "me_zeta",
+     "side": "montenegrin",
+     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 19.505,
+     "lat": 42.124,
+     "status": "holding"
+    },
+    {
+     "id": "me_east",
+     "side": "montenegrin",
+     "name_el": "Ανατολική ομάδα (Βούκοτιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 19.59,
+     "lat": 42.097,
+     "status": "holding"
+    },
+    {
+     "id": "me_coastal",
+     "side": "montenegrin",
+     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "oblika_s",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_w",
+     "side": "montenegrin",
+     "name_el": "Πυροβολικό Παράλιας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "muriqan",
+     "status": "firing"
+    },
+    {
+     "id": "me_medua",
+     "side": "montenegrin",
+     "name_el": "Απόσπασμα Μεντούας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "shengjin",
+     "status": "advancing"
+    },
+    {
+     "id": "rs_det3",
+     "side": "serbian",
+     "name_el": "Σερβική φάλαγγα (3η Στρατιά)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lezhe",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Χασάν Ριζά πασάς",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "shkoder",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_tarabosh",
+     "side": "turkish",
+     "name_el": "Οχυρό Ταραμπός",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tarabosh",
+     "status": "holding"
+    },
+    {
+     "id": "tr_brdica",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπρντίτσα",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "brdica",
+     "status": "holding"
+    },
+    {
+     "id": "tr_shtoj",
+     "side": "turkish",
+     "name_el": "Γραμμή Στόι",
+     "type": "fort",
+     "echelon": "group",
+     "at": "shtoj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_golem",
+     "side": "turkish",
+     "name_el": "Οχυρό Γκόλεμ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "golem",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tepe",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mbard",
+     "side": "turkish",
+     "name_el": "Μικρό Μπαρντάνιολτ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bardanjolt_m",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bard",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπαρντάνιολτ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bardanjolt_v",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "me_medua",
+     "side": "montenegrin",
+     "kind": "advance",
+     "path": [
+      [
+       19.4417,
+       42.0164
+      ],
+      [
+       19.47,
+       41.95
+      ],
+      [
+       19.53,
+       41.87
+      ],
+      [
+       19.599,
+       41.8098
+      ]
+     ]
+    },
+    {
+     "unit": "rs_det3",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       19.8,
+       41.83
+      ],
+      [
+       19.72,
+       41.8
+      ],
+      [
+       19.6434,
+       41.7817
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.452,
+       42.061
+      ],
+      [
+       19.447,
+       42.053
+      ],
+      [
+       19.4498,
+       42.0465
+      ],
+      [
+       19.455,
+       42.037
+      ],
+      [
+       19.465,
+       42.025
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.47,
+       42.022
+      ],
+      [
+       19.4969,
+       42.0156
+      ],
+      [
+       19.5146,
+       42.0135
+      ],
+      [
+       19.53,
+       42.018
+      ],
+      [
+       19.548,
+       42.0279
+      ],
+      [
+       19.56,
+       42.04
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.484,
+       42.099
+      ],
+      [
+       19.507,
+       42.1046
+      ],
+      [
+       19.5247,
+       42.092
+      ],
+      [
+       19.537,
+       42.092
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.5147,
+       42.0516
+      ],
+      [
+       19.5545,
+       42.058
+      ],
+      [
+       19.5535,
+       42.0767
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.548,
+       42.096
+      ],
+      [
+       19.556,
+       42.104
+      ],
+      [
+       19.5628,
+       42.1005
+      ],
+      [
+       19.5731,
+       42.0871
+      ],
+      [
+       19.578,
+       42.073
+      ],
+      [
+       19.566,
+       42.057
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.4001,
+       42.071
+      ],
+      [
+       19.415,
+       42.057
+      ],
+      [
+       19.4307,
+       42.0442
+      ],
+      [
+       19.437,
+       42.03
+      ],
+      [
+       19.4417,
+       42.0164
+      ],
+      [
+       19.458,
+       42.009
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.481,
+       42.118
+      ],
+      [
+       19.505,
+       42.12
+      ],
+      [
+       19.535,
+       42.115
+      ],
+      [
+       19.5751,
+       42.1145
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.5751,
+       42.1145
+      ],
+      [
+       19.588,
+       42.105
+      ],
+      [
+       19.596,
+       42.085
+      ],
+      [
+       19.592,
+       42.064
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "gruemire",
+     "vrake",
+     "boks",
+     "mes_bridge",
+     "zogaj",
+     "oblika_s",
+     "oblika",
+     "muriqan",
+     "shengjin"
+    ],
+    "serbian": [
+     "lezhe"
+    ],
+    "turkish": [
+     "shkoder",
+     "rozafa",
+     "tepe",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "beltoja",
+     "shtoj",
+     "golem",
+     "bardanjolt_m",
+     "renc",
+     "vukatane",
+     "bardanjolt_v",
+     "muselim"
+    ]
+   },
+   "hot": [
+    "shengjin",
+    "lezhe"
+   ],
+   "frame": [
+    "vrake",
+    "mes_bridge",
+    "bardanjolt_v",
+    "zogaj",
+    "muriqan",
+    "brdica",
+    "shengjin",
+    "lezhe"
+   ]
+  },
+  {
+   "date_os": "1913-01-17",
+   "time_el": "Ιανουάριος 1913",
+   "title_el": "Δολοφονία στη φρουρά, Σέρβοι στο Μπούσατ",
+   "text_el": "Τον Ιανουάριο η Σερβία έστειλε στη Σκόδρα το Παράλιο Απόσπασμα του συνταγματάρχη Ντάμιαν Πόποβιτς. Πρώτος στόχος του ήταν το Μπούσατ, ένα νησί μέσα στους βάλτους, έδρα των παλιών πασάδων Μπουσάτι· το πήρε μαζί με το μαυροβουνιανό απόσπασμα του Λούκα Γκόινιτς, και ο κλοιός άρχισε να κλείνει και από τα νότια. Μέσα στην πόλη, στις 17 Ιανουαρίου, ο Χασάν Ριζά πασάς σκοτώθηκε καθώς έβγαινε μετά το δείπνο από το σπίτι του Εσάτ πασά· τον χτύπησαν δύο υπηρέτες του Εσάτ. Τη διοίκηση της φρουράς ανέλαβε ο ίδιος ο Εσάτ πασάς Τοπτάνι.",
+   "units": [
+    {
+     "id": "me_zeta",
+     "side": "montenegrin",
+     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 19.505,
+     "lat": 42.124,
+     "status": "holding"
+    },
+    {
+     "id": "me_east",
+     "side": "montenegrin",
+     "name_el": "Ανατολική ομάδα (Βούκοτιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 19.59,
+     "lat": 42.097,
+     "status": "holding"
+    },
+    {
+     "id": "me_coastal",
+     "side": "montenegrin",
+     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "oblika_s",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_w",
+     "side": "montenegrin",
+     "name_el": "Πυροβολικό Παράλιας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "muriqan",
+     "status": "firing"
+    },
+    {
+     "id": "rs_coastal",
+     "side": "serbian",
+     "name_el": "Παράλιο Απόσπασμα (Πόποβιτς)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "bushat",
+     "status": "advancing"
+    },
+    {
+     "id": "me_gojnic",
+     "side": "montenegrin",
+     "name_el": "Απόσπασμα Γκόινιτς",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 19.553,
+     "lat": 41.966,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "shkoder",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_tarabosh",
+     "side": "turkish",
+     "name_el": "Οχυρό Ταραμπός",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tarabosh",
+     "status": "holding"
+    },
+    {
+     "id": "tr_brdica",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπρντίτσα",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "brdica",
+     "status": "holding"
+    },
+    {
+     "id": "tr_shtoj",
+     "side": "turkish",
+     "name_el": "Γραμμή Στόι",
+     "type": "fort",
+     "echelon": "group",
+     "at": "shtoj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_golem",
+     "side": "turkish",
+     "name_el": "Οχυρό Γκόλεμ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "golem",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tepe",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mbard",
+     "side": "turkish",
+     "name_el": "Μικρό Μπαρντάνιολτ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bardanjolt_m",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bard",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπαρντάνιολτ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bardanjolt_v",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "rs_coastal",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       19.6434,
+       41.7817
+      ],
+      [
+       19.61,
+       41.87
+      ],
+      [
+       19.5346,
+       41.9596
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.452,
+       42.061
+      ],
+      [
+       19.447,
+       42.053
+      ],
+      [
+       19.4498,
+       42.0465
+      ],
+      [
+       19.455,
+       42.037
+      ],
+      [
+       19.465,
+       42.025
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.47,
+       42.022
+      ],
+      [
+       19.4969,
+       42.0156
+      ],
+      [
+       19.5146,
+       42.0135
+      ],
+      [
+       19.53,
+       42.018
+      ],
+      [
+       19.548,
+       42.0279
+      ],
+      [
+       19.56,
+       42.04
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.484,
+       42.099
+      ],
+      [
+       19.507,
+       42.1046
+      ],
+      [
+       19.5247,
+       42.092
+      ],
+      [
+       19.537,
+       42.092
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.5147,
+       42.0516
+      ],
+      [
+       19.5545,
+       42.058
+      ],
+      [
+       19.5535,
+       42.0767
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.548,
+       42.096
+      ],
+      [
+       19.556,
+       42.104
+      ],
+      [
+       19.5628,
+       42.1005
+      ],
+      [
+       19.5731,
+       42.0871
+      ],
+      [
+       19.578,
+       42.073
+      ],
+      [
+       19.566,
+       42.057
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.4001,
+       42.071
+      ],
+      [
+       19.415,
+       42.057
+      ],
+      [
+       19.4307,
+       42.0442
+      ],
+      [
+       19.437,
+       42.03
+      ],
+      [
+       19.4417,
+       42.0164
+      ],
+      [
+       19.458,
+       42.009
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.481,
+       42.118
+      ],
+      [
+       19.505,
+       42.12
+      ],
+      [
+       19.535,
+       42.115
+      ],
+      [
+       19.5751,
+       42.1145
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.5751,
+       42.1145
+      ],
+      [
+       19.588,
+       42.105
+      ],
+      [
+       19.596,
+       42.085
+      ],
+      [
+       19.592,
+       42.064
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       19.468,
+       41.978
+      ],
+      [
+       19.5186,
+       41.9799
+      ],
+      [
+       19.548,
+       41.99
+      ],
+      [
+       19.566,
+       42.004
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "gruemire",
+     "vrake",
+     "boks",
+     "mes_bridge",
+     "zogaj",
+     "oblika_s",
+     "oblika",
+     "muriqan"
+    ],
+    "serbian": [
+     "lezhe",
+     "bushat",
+     "melgushe"
+    ],
+    "turkish": [
+     "shkoder",
+     "rozafa",
+     "tepe",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "beltoja",
+     "shtoj",
+     "golem",
+     "bardanjolt_m",
+     "renc",
+     "vukatane",
+     "bardanjolt_v",
+     "muselim"
+    ]
+   },
+   "hot": [
+    "shkoder",
+    "bushat"
+   ],
+   "frame": [
+    "shkoder",
+    "tarabosh",
+    "brdica",
+    "bushat",
+    "lezhe",
+    "mes_bridge",
+    "vrake",
+    "zogaj"
+   ]
+  },
+  {
+   "date_os": "1913-01-25",
+   "time_el": "24–26 Ιανουαρίου 1913",
+   "title_el": "Η μεγάλη έφοδος: Μπαρντάνιολτ και Μπρντίτσα",
+   "text_el": "Στις 7 το βράδυ της 24ης Ιανουαρίου το σερβικό πυροβολικό άρχισε να σφυροκοπά το Μπαρντάνιολτ. Την αυγή τρεις φάλαγγες της Ζέτας, του Μιλούτιν Βούτσινιτς, του Ραντόμιρ Βέσοβιτς με την Ταξιαρχία Βασόγεβιτς και του Τζούρο Πέτροβιτς, όρμησαν στο Μεγάλο Μπαρντάνιολτ, και το τάγμα των Πίπερι πήρε τον λόφο του Μουσελίμ. Τρία τάγματα όρμησαν πρόωρα μέσα στα σερβικά πυρά και αποδεκατίστηκαν· χρειάστηκαν δύο ακόμη βομβαρδισμοί για να πέσει το ύψωμα, με περίπου 3.000 μαυροβουνιανές απώλειες. Νότια, τη νύχτα της 25ης προς 26η, το 4ο Τάγμα του σερβικού 11ου Συντάγματος «Καραγιώργης» επιτέθηκε στη Μπρντίτσα μέσα στη λάσπη· η διαταγή αναβολής δεν το έφτασε, και από πάνω από 1.000 άνδρες γύρισαν περίπου 150. Ο αντιπερισπασμός στο Ταραμπός απέτυχε επίσης.",
+   "units": [
+    {
+     "id": "me_zeta",
+     "side": "montenegrin",
+     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 19.505,
+     "lat": 42.124,
+     "status": "holding"
+    },
+    {
+     "id": "me_vucinic",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βούτσινιτς",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.582,
+     "lat": 42.103,
+     "status": "attacking"
+    },
+    {
+     "id": "me_vesovic",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βασόγεβιτς (Βέσοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.597,
+     "lat": 42.09,
+     "status": "attacking"
+    },
+    {
+     "id": "me_petrovic",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Τζ. Πέτροβιτς",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.594,
+     "lat": 42.073,
+     "status": "attacking"
+    },
+    {
+     "id": "me_piper",
+     "side": "montenegrin",
+     "name_el": "Τάγμα Πίπερι",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 19.574,
+     "lat": 42.109,
+     "status": "attacking"
+    },
+    {
+     "id": "rs_art",
+     "side": "serbian",
+     "name_el": "Σερβικό πυροβολικό",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 19.606,
+     "lat": 42.096,
+     "status": "firing"
+    },
+    {
+     "id": "me_coastal",
+     "side": "montenegrin",
+     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "oblika_s",
+     "status": "attacking"
+    },
+    {
+     "id": "me_art_w",
+     "side": "montenegrin",
+     "name_el": "Πυροβολικό Παράλιας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "muriqan",
+     "status": "firing"
+    },
+    {
+     "id": "rs_coastal",
+     "side": "serbian",
+     "name_el": "Παράλιο Απόσπασμα (Πόποβιτς)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 19.522,
+     "lat": 41.995,
+     "status": "holding"
+    },
+    {
+     "id": "rs_11",
+     "side": "serbian",
+     "name_el": "4ο Τάγμα 11ου Συντ.",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 19.5,
+     "lat": 41.999,
+     "status": "routed"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "shkoder",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_tarabosh",
+     "side": "turkish",
+     "name_el": "Οχυρό Ταραμπός",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tarabosh",
+     "status": "holding"
+    },
+    {
+     "id": "tr_brdica",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπρντίτσα",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "brdica",
+     "status": "holding"
+    },
+    {
+     "id": "tr_shtoj",
+     "side": "turkish",
+     "name_el": "Γραμμή Στόι",
+     "type": "fort",
+     "echelon": "group",
+     "at": "shtoj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_golem",
+     "side": "turkish",
+     "name_el": "Οχυρό Γκόλεμ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "golem",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tepe",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mbard",
+     "side": "turkish",
+     "name_el": "Μικρό Μπαρντάνιολτ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bardanjolt_m",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bard",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπαρντάνιολτ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bardanjolt_v",
+     "status": "routed"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "me_vucinic",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.582,
+       42.103
+      ],
+      [
+       19.5731,
+       42.0871
+      ]
+     ]
+    },
+    {
+     "unit": "me_vesovic",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.597,
+       42.09
+      ],
+      [
+       19.5731,
+       42.0871
+      ]
+     ]
+    },
+    {
+     "unit": "me_petrovic",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.594,
+       42.073
+      ],
+      [
+       19.5731,
+       42.0871
+      ]
+     ]
+    },
+    {
+     "unit": "me_piper",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.574,
+       42.109
+      ],
+      [
+       19.5628,
+       42.1005
+      ]
+     ]
+    },
+    {
+     "unit": "rs_11",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       19.5,
+       41.999
+      ],
+      [
+       19.4969,
+       42.0156
+      ]
+     ]
+    },
+    {
+     "unit": "me_coastal",
+     "side": "montenegrin",
+     "kind": "feint",
+     "via": [
+      "oblika_s",
+      "tarabosh"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.452,
+       42.061
+      ],
+      [
+       19.447,
+       42.053
+      ],
+      [
+       19.4498,
+       42.0465
+      ],
+      [
+       19.455,
+       42.037
+      ],
+      [
+       19.465,
+       42.025
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.47,
+       42.022
+      ],
+      [
+       19.4969,
+       42.0156
+      ],
+      [
+       19.5146,
+       42.0135
+      ],
+      [
+       19.53,
+       42.018
+      ],
+      [
+       19.548,
+       42.0279
+      ],
+      [
+       19.56,
+       42.04
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.484,
+       42.099
+      ],
+      [
+       19.507,
+       42.1046
+      ],
+      [
+       19.5247,
+       42.092
+      ],
+      [
+       19.537,
+       42.092
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.5147,
+       42.0516
+      ],
+      [
+       19.5545,
+       42.058
+      ],
+      [
+       19.5535,
+       42.0767
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.545,
+       42.094
+      ],
+      [
+       19.5535,
+       42.0767
+      ],
+      [
+       19.5545,
+       42.058
+      ],
+      [
+       19.548,
+       42.045
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.4001,
+       42.071
+      ],
+      [
+       19.415,
+       42.057
+      ],
+      [
+       19.4307,
+       42.0442
+      ],
+      [
+       19.437,
+       42.03
+      ],
+      [
+       19.4417,
+       42.0164
+      ],
+      [
+       19.458,
+       42.009
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.481,
+       42.118
+      ],
+      [
+       19.505,
+       42.12
+      ],
+      [
+       19.535,
+       42.115
+      ],
+      [
+       19.5751,
+       42.1145
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.5751,
+       42.1145
+      ],
+      [
+       19.568,
+       42.106
+      ],
+      [
+       19.5628,
+       42.1005
+      ],
+      [
+       19.5731,
+       42.0871
+      ],
+      [
+       19.585,
+       42.072
+      ],
+      [
+       19.59,
+       42.06
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       19.462,
+       42.002
+      ],
+      [
+       19.49,
+       41.998
+      ],
+      [
+       19.515,
+       41.997
+      ],
+      [
+       19.5334,
+       42.0111
+      ],
+      [
+       19.552,
+       42.01
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "gruemire",
+     "vrake",
+     "boks",
+     "mes_bridge",
+     "muselim",
+     "bardanjolt_v",
+     "zogaj",
+     "oblika_s",
+     "oblika",
+     "muriqan"
+    ],
+    "serbian": [
+     "bushat",
+     "melgushe",
+     "ashte"
+    ],
+    "turkish": [
+     "shkoder",
+     "rozafa",
+     "tepe",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "beltoja",
+     "shtoj",
+     "golem",
+     "bardanjolt_m",
+     "renc",
+     "vukatane"
+    ]
+   },
+   "hot": [
+    "bardanjolt_v",
+    "brdica"
+   ],
+   "frame": [
+    "bardanjolt_v",
+    "muselim",
+    "mes_bridge",
+    "brdica",
+    "ashte",
+    "tarabosh",
+    "oblika_s",
+    "shkoder"
+   ]
+  },
+  {
+   "date_os": "1913-02-27",
+   "time_el": "Φεβρουάριος – Μάρτιος 1913",
+   "title_el": "Το Παράλιο Σώμα και ο δρόμος της θάλασσας",
+   "text_el": "Μετά την αποτυχία η Σερβία συγκρότησε το Παράλιο Σώμα του στρατηγού Πέταρ Μπόγιοβιτς, με σχεδιαζόμενη δύναμη πάνω από 30.000 άνδρες, 41 πυροβόλα, 20 πολυβόλα και 4 αεροπλάνα. Οι ενισχύσεις έρχονταν από τη Θεσσαλονίκη με ελληνικά πλοία και αποβιβάζονταν στη Μεντούα. Στις 27 Φεβρουαρίου το οθωμανικό καταδρομικό «Χαμιδιέ» χτύπησε τα μεταγωγικά στο αγκυροβόλιο και σκοτώθηκαν πολλοί Σέρβοι στρατιώτες, αλλά οι αποβιβάσεις συνεχίστηκαν. Οι Σέρβοι άνοιξαν δρόμους, γέφυρες και τηλέγραφο και έστησαν πεδίο αεροπλάνων στο Μπαρμπαλούσι· από τις 22 Φεβρουαρίου σερβικά αεροπλάνα πετούσαν πάνω από τη Σκόδρα. Ως τις αρχές Απριλίου γύρω από την πόλη είχαν συγκεντρωθεί περίπου 28.000 Μαυροβούνιοι και 17.000 Σέρβοι.",
+   "units": [
+    {
+     "id": "rs_coastal",
+     "side": "serbian",
+     "name_el": "Παράλιο Σώμα (Μπόγιοβιτς)",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "bushat",
+     "status": "holding"
+    },
+    {
+     "id": "rs_land",
+     "side": "serbian",
+     "name_el": "Ενισχύσεις από τη Θεσσαλονίκη",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "shengjin",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "Καταδρομικό «Χαμιδιέ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 19.54,
+     "lat": 41.8,
+     "status": "attacking"
+    },
+    {
+     "id": "rs_art",
+     "side": "serbian",
+     "name_el": "Σερβικό πυροβολικό",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 19.606,
+     "lat": 42.096,
+     "status": "firing"
+    },
+    {
+     "id": "me_vesovic",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βασόγεβιτς (Βέσοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "bardanjolt_v",
+     "status": "holding"
+    },
+    {
+     "id": "me_zeta",
+     "side": "montenegrin",
+     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 19.505,
+     "lat": 42.124,
+     "status": "holding"
+    },
+    {
+     "id": "me_coastal",
+     "side": "montenegrin",
+     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "oblika_s",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "shkoder",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_tarabosh",
+     "side": "turkish",
+     "name_el": "Οχυρό Ταραμπός",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tarabosh",
+     "status": "holding"
+    },
+    {
+     "id": "tr_brdica",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπρντίτσα",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "brdica",
+     "status": "holding"
+    },
+    {
+     "id": "tr_shtoj",
+     "side": "turkish",
+     "name_el": "Γραμμή Στόι",
+     "type": "fort",
+     "echelon": "group",
+     "at": "shtoj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_golem",
+     "side": "turkish",
+     "name_el": "Οχυρό Γκόλεμ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "golem",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tepe",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mbard",
+     "side": "turkish",
+     "name_el": "Μικρό Μπαρντάνιολτ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bardanjolt_m",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "rs_land",
+     "side": "serbian",
+     "kind": "landing",
+     "path": [
+      [
+       19.47,
+       41.77
+      ],
+      [
+       19.599,
+       41.8098
+      ]
+     ]
+    },
+    {
+     "unit": "tr_hamidiye",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       19.42,
+       41.73
+      ],
+      [
+       19.54,
+       41.8
+      ]
+     ]
+    },
+    {
+     "unit": "rs_land",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       19.599,
+       41.8098
+      ],
+      [
+       19.61,
+       41.88
+      ],
+      [
+       19.5346,
+       41.9596
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.452,
+       42.061
+      ],
+      [
+       19.447,
+       42.053
+      ],
+      [
+       19.4498,
+       42.0465
+      ],
+      [
+       19.455,
+       42.037
+      ],
+      [
+       19.465,
+       42.025
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.47,
+       42.022
+      ],
+      [
+       19.4969,
+       42.0156
+      ],
+      [
+       19.5146,
+       42.0135
+      ],
+      [
+       19.53,
+       42.018
+      ],
+      [
+       19.548,
+       42.0279
+      ],
+      [
+       19.56,
+       42.04
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.484,
+       42.099
+      ],
+      [
+       19.507,
+       42.1046
+      ],
+      [
+       19.5247,
+       42.092
+      ],
+      [
+       19.537,
+       42.092
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.5147,
+       42.0516
+      ],
+      [
+       19.5545,
+       42.058
+      ],
+      [
+       19.5535,
+       42.0767
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.545,
+       42.094
+      ],
+      [
+       19.5535,
+       42.0767
+      ],
+      [
+       19.5545,
+       42.058
+      ],
+      [
+       19.548,
+       42.045
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.4001,
+       42.071
+      ],
+      [
+       19.415,
+       42.057
+      ],
+      [
+       19.4307,
+       42.0442
+      ],
+      [
+       19.437,
+       42.03
+      ],
+      [
+       19.4417,
+       42.0164
+      ],
+      [
+       19.458,
+       42.009
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.481,
+       42.118
+      ],
+      [
+       19.505,
+       42.12
+      ],
+      [
+       19.535,
+       42.115
+      ],
+      [
+       19.5751,
+       42.1145
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.5751,
+       42.1145
+      ],
+      [
+       19.568,
+       42.106
+      ],
+      [
+       19.5628,
+       42.1005
+      ],
+      [
+       19.5731,
+       42.0871
+      ],
+      [
+       19.585,
+       42.072
+      ],
+      [
+       19.59,
+       42.06
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       19.462,
+       42.002
+      ],
+      [
+       19.49,
+       41.998
+      ],
+      [
+       19.515,
+       41.997
+      ],
+      [
+       19.5334,
+       42.0111
+      ],
+      [
+       19.552,
+       42.01
+      ],
+      [
+       19.572,
+       42.022
+      ],
+      [
+       19.59,
+       42.045
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "gruemire",
+     "vrake",
+     "boks",
+     "mes_bridge",
+     "muselim",
+     "bardanjolt_v",
+     "zogaj",
+     "oblika_s",
+     "oblika",
+     "muriqan"
+    ],
+    "serbian": [
+     "lezhe",
+     "bushat",
+     "barbullush",
+     "melgushe",
+     "ashte"
+    ],
+    "turkish": [
+     "shkoder",
+     "rozafa",
+     "tepe",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "beltoja",
+     "shtoj",
+     "golem",
+     "bardanjolt_m",
+     "renc",
+     "vukatane"
+    ]
+   },
+   "hot": [
+    "shengjin",
+    "barbullush"
+   ],
+   "frame": [
+    "shengjin",
+    "lezhe",
+    "bushat",
+    "barbullush",
+    "shkoder",
+    "brdica",
+    "tarabosh",
+    "bardanjolt_v"
+   ]
+  },
+  {
+   "date_os": "1913-03-18",
+   "time_el": "18 Μαρτίου 1913",
+   "title_el": "Το «Τάγμα του Θανάτου» στο Ταραμπός",
+   "text_el": "Στις 18 Μαρτίου ο Μαρτίνοβιτς επιτέθηκε στο Μεγάλο Ταραμπός με την υποστήριξη μαυροβουνιανών και σερβικών πυροβόλων. Μπροστά πήγε το «Τάγμα του Θανάτου», 600 επίλεκτοι άνδρες που είχε προτείνει ο επιτελάρχης του, Πάβλε Πλάμενατς. Πέρασαν δύο ζώνες συρματοπλεγμάτων και κατέλαβαν δύο χαρακώματα και δύο πολυβόλα, αλλά σταμάτησαν στην τρίτη ζώνη, πλάτους 12 μέτρων. Ο Πλάμενατς τραυματίστηκε θανάσιμα και τα χαρακώματα ξαναχάθηκαν, με 400–500 νεκρούς και τραυματίες. Οι επίσημες ανακοινώσεις μιλούσαν για κατάληψη «πέντε από τα οκτώ οχυρά» του Ταραμπός· τόσα οχυρά δεν υπήρχαν. Το βουνό, το κλειδί της Σκόδρας, έμεινε οθωμανικό ως το τέλος.",
+   "units": [
+    {
+     "id": "me_plamenac",
+     "side": "montenegrin",
+     "name_el": "Τάγμα του Θανάτου (Πλάμενατς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 19.434,
+     "lat": 42.051,
+     "status": "attacking"
+    },
+    {
+     "id": "me_coastal",
+     "side": "montenegrin",
+     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "oblika_s",
+     "status": "attacking"
+    },
+    {
+     "id": "me_art_w",
+     "side": "montenegrin",
+     "name_el": "Πυροβολικό Παράλιας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "muriqan",
+     "status": "firing"
+    },
+    {
+     "id": "me_zeta",
+     "side": "montenegrin",
+     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 19.505,
+     "lat": 42.124,
+     "status": "holding"
+    },
+    {
+     "id": "me_vesovic",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βασόγεβιτς (Βέσοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "bardanjolt_v",
+     "status": "holding"
+    },
+    {
+     "id": "rs_coastal",
+     "side": "serbian",
+     "name_el": "Παράλιο Σώμα (Μπόγιοβιτς)",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "bushat",
+     "status": "holding"
+    },
+    {
+     "id": "rs_art",
+     "side": "serbian",
+     "name_el": "Σερβικό πυροβολικό",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 19.606,
+     "lat": 42.096,
+     "status": "firing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "shkoder",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_tarabosh",
+     "side": "turkish",
+     "name_el": "Οχυρό Ταραμπός",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tarabosh",
+     "status": "holding"
+    },
+    {
+     "id": "tr_shiroka",
+     "side": "turkish",
+     "name_el": "Θέση Σιρόκα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "shiroka",
+     "status": "holding"
+    },
+    {
+     "id": "tr_brdica",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπρντίτσα",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "brdica",
+     "status": "holding"
+    },
+    {
+     "id": "tr_shtoj",
+     "side": "turkish",
+     "name_el": "Γραμμή Στόι",
+     "type": "fort",
+     "echelon": "group",
+     "at": "shtoj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_golem",
+     "side": "turkish",
+     "name_el": "Οχυρό Γκόλεμ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "golem",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tepe",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mbard",
+     "side": "turkish",
+     "name_el": "Μικρό Μπαρντάνιολτ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bardanjolt_m",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "me_plamenac",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.434,
+       42.051
+      ],
+      [
+       19.4415,
+       42.049
+      ],
+      [
+       19.4498,
+       42.0465
+      ]
+     ]
+    },
+    {
+     "unit": "me_coastal",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.4307,
+       42.0442
+      ],
+      [
+       19.442,
+       42.042
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.452,
+       42.061
+      ],
+      [
+       19.447,
+       42.053
+      ],
+      [
+       19.4498,
+       42.0465
+      ],
+      [
+       19.455,
+       42.037
+      ],
+      [
+       19.465,
+       42.025
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       19.4405,
+       42.056
+      ],
+      [
+       19.44,
+       42.047
+      ],
+      [
+       19.4425,
+       42.0395
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       19.4435,
+       42.0558
+      ],
+      [
+       19.443,
+       42.047
+      ],
+      [
+       19.4452,
+       42.0398
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       19.4462,
+       42.0555
+      ],
+      [
+       19.446,
+       42.0472
+      ],
+      [
+       19.448,
+       42.0402
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.47,
+       42.022
+      ],
+      [
+       19.4969,
+       42.0156
+      ],
+      [
+       19.5146,
+       42.0135
+      ],
+      [
+       19.53,
+       42.018
+      ],
+      [
+       19.548,
+       42.0279
+      ],
+      [
+       19.56,
+       42.04
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.484,
+       42.099
+      ],
+      [
+       19.507,
+       42.1046
+      ],
+      [
+       19.5247,
+       42.092
+      ],
+      [
+       19.537,
+       42.092
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.5147,
+       42.0516
+      ],
+      [
+       19.5545,
+       42.058
+      ],
+      [
+       19.5535,
+       42.0767
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.545,
+       42.094
+      ],
+      [
+       19.5535,
+       42.0767
+      ],
+      [
+       19.5545,
+       42.058
+      ],
+      [
+       19.548,
+       42.045
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.4001,
+       42.071
+      ],
+      [
+       19.415,
+       42.057
+      ],
+      [
+       19.4307,
+       42.0442
+      ],
+      [
+       19.437,
+       42.03
+      ],
+      [
+       19.4417,
+       42.0164
+      ],
+      [
+       19.458,
+       42.009
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.481,
+       42.118
+      ],
+      [
+       19.505,
+       42.12
+      ],
+      [
+       19.535,
+       42.115
+      ],
+      [
+       19.5751,
+       42.1145
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.5751,
+       42.1145
+      ],
+      [
+       19.568,
+       42.106
+      ],
+      [
+       19.5628,
+       42.1005
+      ],
+      [
+       19.5731,
+       42.0871
+      ],
+      [
+       19.585,
+       42.072
+      ],
+      [
+       19.59,
+       42.06
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       19.462,
+       42.002
+      ],
+      [
+       19.49,
+       41.998
+      ],
+      [
+       19.515,
+       41.997
+      ],
+      [
+       19.5334,
+       42.0111
+      ],
+      [
+       19.552,
+       42.01
+      ],
+      [
+       19.572,
+       42.022
+      ],
+      [
+       19.59,
+       42.045
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "zogaj",
+     "oblika_s",
+     "oblika",
+     "muriqan",
+     "vrake",
+     "mes_bridge",
+     "muselim",
+     "bardanjolt_v"
+    ],
+    "serbian": [
+     "bushat",
+     "barbullush",
+     "melgushe",
+     "ashte"
+    ],
+    "turkish": [
+     "shkoder",
+     "rozafa",
+     "tepe",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "beltoja",
+     "shtoj",
+     "golem",
+     "bardanjolt_m",
+     "renc",
+     "vukatane"
+    ]
+   },
+   "hot": [
+    "tarabosh"
+   ],
+   "frame": [
+    "tarabosh",
+    "golish",
+    "oblika_s",
+    "zogaj",
+    "shiroka",
+    "muriqan",
+    "oblika",
+    "rozafa",
+    "shkoder"
+   ]
+  },
+  {
+   "date_os": "1913-04-01",
+   "time_el": "23 Μαρτίου – 4 Απριλίου 1913",
+   "title_el": "Ο αποκλεισμός και ο τελευταίος βομβαρδισμός",
+   "text_el": "Οι Μεγάλες Δυνάμεις είχαν δώσει τη Σκόδρα στην Αλβανία. Στις 20 Μαρτίου το Μαυροβούνιο απέρριψε την απαίτησή τους να αποσυρθεί και στις 23 Μαρτίου πολεμικά πλοία της Αυστροουγγαρίας, της Βρετανίας, της Γαλλίας, της Γερμανίας και της Ιταλίας εμφανίστηκαν έξω από το Αντίβαρι. Στις 28 Μαρτίου ο αντιναύαρχος Σέσιλ Μπέρνεϊ κήρυξε αποκλεισμό της ακτής από το Αντίβαρι ως τις εκβολές του Δρίνου, που έκοψε τις σερβικές ενισχύσεις. Η Σερβία διέταξε τα στρατεύματά της να αποσυρθούν, αφήνοντας όμως τα βαριά πυροβόλα. Το Μαυροβούνιο απάντησε με γενικό βομβαρδισμό της πόλης από την 1η ως τις 4 Απριλίου. Μέσα στη Σκόδρα πέθαιναν 30–40 άνθρωποι τη μέρα και οι στρατιώτες ζούσαν με ένα παξιμάδι.",
+   "units": [
+    {
+     "id": "pw_fleet",
+     "side": "powers",
+     "name_el": "Διεθνής μοίρα (Μπέρνεϊ)",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "sea_bar",
+     "status": "holding"
+    },
+    {
+     "id": "pw_drin",
+     "side": "powers",
+     "name_el": "Πλοία αποκλεισμού",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "sea_drin",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_w",
+     "side": "montenegrin",
+     "name_el": "Πυροβολικό Παράλιας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "muriqan",
+     "status": "firing"
+    },
+    {
+     "id": "me_art_n",
+     "side": "montenegrin",
+     "name_el": "Πυροβολαρχία Βράκας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vrake",
+     "status": "firing"
+    },
+    {
+     "id": "rs_art",
+     "side": "serbian",
+     "name_el": "Σερβικό πυροβολικό",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 19.606,
+     "lat": 42.096,
+     "status": "firing"
+    },
+    {
+     "id": "me_zeta",
+     "side": "montenegrin",
+     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 19.505,
+     "lat": 42.124,
+     "status": "holding"
+    },
+    {
+     "id": "me_vesovic",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βασόγεβιτς (Βέσοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "bardanjolt_v",
+     "status": "holding"
+    },
+    {
+     "id": "me_coastal",
+     "side": "montenegrin",
+     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "oblika_s",
+     "status": "holding"
+    },
+    {
+     "id": "rs_coastal",
+     "side": "serbian",
+     "name_el": "Παράλιο Σώμα (Μπόγιοβιτς)",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "bushat",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "shkoder",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_tarabosh",
+     "side": "turkish",
+     "name_el": "Οχυρό Ταραμπός",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tarabosh",
+     "status": "holding"
+    },
+    {
+     "id": "tr_brdica",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπρντίτσα",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "brdica",
+     "status": "holding"
+    },
+    {
+     "id": "tr_shtoj",
+     "side": "turkish",
+     "name_el": "Γραμμή Στόι",
+     "type": "fort",
+     "echelon": "group",
+     "at": "shtoj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_golem",
+     "side": "turkish",
+     "name_el": "Οχυρό Γκόλεμ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "golem",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tepe",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mbard",
+     "side": "turkish",
+     "name_el": "Μικρό Μπαρντάνιολτ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bardanjolt_m",
+     "status": "holding"
+    }
+   ],
+   "moves": [],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.452,
+       42.061
+      ],
+      [
+       19.447,
+       42.053
+      ],
+      [
+       19.4498,
+       42.0465
+      ],
+      [
+       19.455,
+       42.037
+      ],
+      [
+       19.465,
+       42.025
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.47,
+       42.022
+      ],
+      [
+       19.4969,
+       42.0156
+      ],
+      [
+       19.5146,
+       42.0135
+      ],
+      [
+       19.527,
+       42.026
+      ],
+      [
+       19.54,
+       42.036
+      ],
+      [
+       19.556,
+       42.045
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.484,
+       42.099
+      ],
+      [
+       19.507,
+       42.1046
+      ],
+      [
+       19.5247,
+       42.092
+      ],
+      [
+       19.537,
+       42.092
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.5147,
+       42.0516
+      ],
+      [
+       19.5545,
+       42.058
+      ],
+      [
+       19.5535,
+       42.0767
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.545,
+       42.094
+      ],
+      [
+       19.5535,
+       42.0767
+      ],
+      [
+       19.5545,
+       42.058
+      ],
+      [
+       19.548,
+       42.045
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.4001,
+       42.071
+      ],
+      [
+       19.415,
+       42.057
+      ],
+      [
+       19.4307,
+       42.0442
+      ],
+      [
+       19.437,
+       42.03
+      ],
+      [
+       19.4417,
+       42.0164
+      ],
+      [
+       19.458,
+       42.009
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.481,
+       42.118
+      ],
+      [
+       19.505,
+       42.12
+      ],
+      [
+       19.535,
+       42.115
+      ],
+      [
+       19.5751,
+       42.1145
+      ]
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "path": [
+      [
+       19.5751,
+       42.1145
+      ],
+      [
+       19.568,
+       42.106
+      ],
+      [
+       19.5628,
+       42.1005
+      ],
+      [
+       19.5731,
+       42.0871
+      ],
+      [
+       19.585,
+       42.072
+      ],
+      [
+       19.59,
+       42.06
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       19.462,
+       42.002
+      ],
+      [
+       19.49,
+       41.998
+      ],
+      [
+       19.515,
+       41.997
+      ],
+      [
+       19.5334,
+       42.0111
+      ],
+      [
+       19.548,
+       42.014
+      ],
+      [
+       19.548,
+       42.0279
+      ],
+      [
+       19.568,
+       42.045
+      ],
+      [
+       19.585,
+       42.058
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "zogaj",
+     "golish",
+     "oblika_s",
+     "oblika",
+     "muriqan",
+     "vrake",
+     "mes_bridge",
+     "muselim",
+     "bardanjolt_v"
+    ],
+    "serbian": [
+     "bushat",
+     "barbullush",
+     "melgushe",
+     "ashte",
+     "vukatane"
+    ],
+    "turkish": [
+     "shkoder",
+     "rozafa",
+     "tepe",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "beltoja",
+     "shtoj",
+     "golem",
+     "bardanjolt_m",
+     "renc"
+    ]
+   },
+   "hot": [
+    "shkoder"
+   ],
+   "frame": [
+    "bar",
+    "sea_bar",
+    "sea_drin",
+    "shkoder",
+    "tarabosh",
+    "bardanjolt_v",
+    "vrake",
+    "bushat"
+   ]
+  },
+  {
+   "date_os": "1913-04-10",
+   "time_el": "8–11 Απριλίου 1913",
+   "title_el": "Η παράδοση",
+   "text_el": "Με τα πυρομαχικά των πυροβόλων σχεδόν τελειωμένα και τάγματα να ζητούν παράδοση, ο Εσάτ πασάς έστειλε στις 8 Απριλίου τους όρους του στον στρατηγό Βούκοτιτς. Η συνθηκολόγηση συμφωνήθηκε τη νύχτα της 9ης προς 10η Απριλίου και υπογράφηκε στη λίμνη στις 10 Απριλίου. Η φρουρά έφυγε για τα Τίρανα με στρατιωτικές τιμές και όλο τον οπλισμό της εκτός από τα βαριά πυροβόλα. Στις 11 Απριλίου ο διάδοχος Δανίλος μπήκε στο κάστρο και ύψωσε τη μαυροβουνιανή σημαία. Η πολιορκία είχε κοστίσει στο Μαυροβούνιο 2.836 νεκρούς και 6.602 τραυματίες. Υπό την πίεση των Δυνάμεων, την 1η Μαΐου η πόλη παραδόθηκε σε διεθνή δύναμη και πέρασε στο αλβανικό κράτος.",
+   "units": [
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς και η φρουρά",
+     "type": "hq",
+     "echelon": "corps",
+     "lon": 19.505,
+     "lat": 42.0,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_tarabosh",
+     "side": "turkish",
+     "name_el": "Οχυρό Ταραμπός",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tarabosh",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_brdica",
+     "side": "turkish",
+     "name_el": "Οχυρό Μπρντίτσα",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "brdica",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_golem",
+     "side": "turkish",
+     "name_el": "Οχυρό Γκόλεμ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "golem",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_tepe",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tepe",
+     "status": "surrendered"
+    },
+    {
+     "id": "me_zeta",
+     "side": "montenegrin",
+     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "shkoder",
+     "status": "advancing"
+    },
+    {
+     "id": "me_vesovic",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βασόγεβιτς (Βέσοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "bardanjolt_v",
+     "status": "holding"
+    },
+    {
+     "id": "me_coastal",
+     "side": "montenegrin",
+     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "shiroka",
+     "status": "advancing"
+    },
+    {
+     "id": "rs_coastal",
+     "side": "serbian",
+     "name_el": "Παράλιο Σώμα (Μπόγιοβιτς)",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "bushat",
+     "status": "holding"
+    },
+    {
+     "id": "rs_art",
+     "side": "serbian",
+     "name_el": "Σερβικό πυροβολικό",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 19.606,
+     "lat": 42.096,
+     "status": "holding"
+    },
+    {
+     "id": "pw_fleet",
+     "side": "powers",
+     "name_el": "Διεθνής μοίρα (Μπέρνεϊ)",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "sea_bar",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_hq",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       19.5121,
+       42.0681
+      ],
+      [
+       19.4925,
+       42.042
+      ],
+      [
+       19.505,
+       42.0
+      ],
+      [
+       19.53,
+       41.93
+      ]
+     ]
+    },
+    {
+     "unit": "me_zeta",
+     "side": "montenegrin",
+     "kind": "advance",
+     "path": [
+      [
+       19.505,
+       42.124
+      ],
+      [
+       19.5247,
+       42.092
+      ],
+      [
+       19.5121,
+       42.0681
+      ],
+      [
+       19.4939,
+       42.0465
+      ]
+     ]
+    },
+    {
+     "unit": "me_coastal",
+     "side": "montenegrin",
+     "kind": "advance",
+     "path": [
+      [
+       19.4307,
+       42.0442
+      ],
+      [
+       19.4498,
+       42.0465
+      ],
+      [
+       19.4575,
+       42.059
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "montenegrin": [
+     "shkoder",
+     "rozafa",
+     "tepe",
+     "tarabosh",
+     "golish",
+     "shiroka",
+     "golem",
+     "shtoj",
+     "bardanjolt_v",
+     "bardanjolt_m",
+     "muselim",
+     "renc",
+     "zogaj",
+     "oblika_s",
+     "oblika",
+     "muriqan",
+     "vrake",
+     "mes_bridge"
+    ],
+    "serbian": [
+     "vukatane",
+     "ashte",
+     "melgushe",
+     "bushat",
+     "barbullush"
+    ]
+   },
+   "hot": [
+    "shkoder",
+    "rozafa"
+   ],
+   "frame": [
+    "shkoder",
+    "tarabosh",
+    "brdica",
+    "bardanjolt_v",
+    "golem",
+    "bushat",
+    "vrake"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Опсада Скадра (1912—1913), sr.wikipedia (γραμμές άμυνας, ταξιαρχίες και φάλαγγες, Μπρντίτσα, Τάγμα του Θανάτου, Παράλιο Σώμα, ημερομηνίες ν.η.)",
+   "url": "https://sr.wikipedia.org/wiki/Опсада_Скадра_(1912—1913)"
+  },
+  {
+   "title": "M. E. Durham, The Struggle for Scutari (1914), archive.org (ημερολόγιο αυτόπτη μάρτυρα, ημερομηνίες ν.η.: Τούζι, Γκόλεμ, Μπαρντάνιολτ, Φεβρουάριος, παράδοση)",
+   "url": "https://archive.org/stream/struggleforscuta00durhuoft/struggleforscuta00durhuoft_djvu.txt"
+  },
+  {
+   "title": "Siege of Scutari (1912–1913), en.wikipedia (δυνάμεις, απώλειες, όροι παράδοσης)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Scutari_(1912–1913)"
+  },
+  {
+   "title": "Осада Шкодера (1912—1913), ru.wikipedia (Στόι και Μπαρντάνιολτ τον Οκτώβριο, απώλειες Φεβρουαρίου και Ταραμπός)",
+   "url": "https://ru.wikipedia.org/wiki/Осада_Шкодера_(1912—1913)"
+  },
+  {
+   "title": "Rrethimi i Shkodrës (1912-13), sq.wikipedia (ζώνες άμυνας, Ζόγκαϊ, Μουρίκαν, Βράκα, Κίρι)",
+   "url": "https://sq.wikipedia.org/wiki/Rrethimi_i_Shkodrës_(1912-13)"
+  },
+  {
+   "title": "İşkodra Kuşatması, tr.wikipedia (οθωμανικές και αλβανικές δυνάμεις)",
+   "url": "https://tr.wikipedia.org/wiki/İşkodra_Kuşatması"
+  },
+  {
+   "title": "Scutari Corps, en.wikipedia (οθωμανική διάταξη μάχης, 19 Οκτ. 1912)",
+   "url": "https://en.wikipedia.org/wiki/Scutari_Corps"
+  },
+  {
+   "title": "Blockade of Montenegro, en.wikipedia (πλοία, έκταση και διάρκεια του αποκλεισμού)",
+   "url": "https://en.wikipedia.org/wiki/Blockade_of_Montenegro"
+  },
+  {
+   "title": "Serbia in the Balkan Wars, en.wikipedia (αποχώρηση των Σέρβων, το βαρύ πυροβολικό μένει)",
+   "url": "https://en.wikipedia.org/wiki/Serbia_in_the_Balkan_Wars"
+  },
+  {
+   "title": "Ali Hasani, άρθρο για την άμυνα της Σκόδρας, balkanweb.com (πέντε τομείς, δύο γραμμές: Ταραμπός–Μπρντίτσα–Βουκατάνε και Τεπέ–Μπάρνταϊ–Κίρι–Γκόλεμ)",
+   "url": "https://www.balkanweb.com/?p=2989214"
+  },
+  {
+   "title": "E. Varfi, The Siege of Shkodër (1912–1913), κατά τον G. Berri, L'assedio di Scutari (θέσεις των τριών πλευρών κατά την παράδοση)",
+   "url": "https://varfielton.blogspot.com/2025/03/the-siege-of-shkoder-1912-1913.html"
+  },
+  {
+   "title": "OpenStreetMap (Photon, Overpass): χωριά, υψώματα, γέφυρες και κοίτες του Κίρι, του Δρίνου και του Μπογιάνα",
+   "url": "https://www.openstreetmap.org/#map=12/42.05/19.50"
+  }
+ ],
+ "date_notes": "Ημερομηνίες βημάτων π.η. Αρχή της πολιορκίας (w1_scutari_siege_start, 15 Οκτ. π.η.): η sr.wiki δίνει την κατάληψη του Μεγάλου Μπαρντάνιολτ από την Ταξιαρχία Βούτσεντολ στις 15 Οκτ. π.η./28 Οκτ. ν.η., όπως και η κάρτα· τα infobox της sr/bg.wiki αρχίζουν την πολιορκία από 9 Οκτ. ν.η. (26 Σεπτ. π.η., διάβαση των συνόρων), της en/ru/tr/sq.wiki από 28 Οκτ. ν.η. Η Durham (ν.η.) γράφει ότι τα πυροβόλα άνοιξαν πυρ στο Γκόλεμ στις 28 Οκτ. ν.η. (15 π.η.), ότι δέκα τάγματα απέτυχαν στο Γκόλεμ στις 29 Οκτ. ν.η. (16 π.η.) και ότι η μεγάλη μάχη για το Μπαρντάνιολτ έγινε στις 30 Οκτ. ν.η. (17 π.η.), με νυχτερινή υποχώρηση στις 31 Οκτ. ν.η.· τα βήματα 2–3 συνδυάζουν τις δύο εκδοχές (κατάληψη και απώλεια στις 15, Γκόλεμ στις 16, αποτυχία και αντεπίθεση στις 17 Οκτ. π.η.). Η ru.wiki δίνει κατάληψη στις 28 Οκτ. ν.η. και ανακατάληψη την επομένη. Τούζι: η Durham δίνει παράδοση στις 14 Οκτ. ν.η. (1 Οκτ. π.η.)· το people.json 1–2/14–15 Οκτ. Μεντούα: 17 Νοε. ν.η. = 4 Νοε. π.η. (Durham). Δολοφονία του Χασάν Ριζά: 30 Ιαν. ν.η. = 17 Ιαν. π.η. (en.wiki, people.json)· η ru.wiki γράφει «13 Ιανουαρίου». Έφοδος Φεβρουαρίου (w1_scutari_february, 25–27 Ιαν. π.η.): ο βομβαρδισμός άρχισε στις 19:00 της 6 Φεβ. ν.η. = 24 Ιαν. π.η. (Erickson κατά την κάρτα), μία μέρα πριν από το date_os του events.json· η sr.wiki δίνει την έφοδο στο Μπαρντάνιολτ στις 7 Φεβ. ν.η. (25 Ιαν. π.η.) και τη νυχτερινή επίθεση στη Μπρντίτσα «τη νύχτα 25–26 Ιανουαρίου» (π.η.), με σάλπισμα στις 4:00· τα νέα της κατάληψης έφτασαν το βράδυ της 8 Φεβ. ν.η. (26 Ιαν. π.η.). Χαμιδιέ (r_w1_hamidiye_medua, 27 Φεβ. π.η.): η sr.wiki γράφει ότι βομβάρδισε το Δυρράχιο στις 11 Μαρτ. ν.η. (26 Φεβ. π.η.) και τις αποβιβάσεις στη Μεντούα· κρατήθηκε η ημερομηνία του events.json. Πρώτες πτήσεις: 7 Μαρτ. ν.η. = 22 Φεβ. π.η. (sr.wiki). Ταραμπός: 31 Μαρτ. ν.η. = 18 Μαρτ. π.η. (sr.wiki, ru.wiki, κάρτα). Αποκλεισμός (w1_scutari_naval_demonstration, 28 Μαρτ. π.η.): κατά τη Durham τα πλοία έφτασαν έξω από το Αντίβαρι στις 5 Απρ. ν.η. (23 Μαρτ. π.η.) και ο αποκλεισμός ανακοινώθηκε «στις 11» (Απρ. ν.η. = 29 Μαρτ. π.η.)· η en.wiki και το events.json δίνουν 10 Απρ. ν.η. (28 Μαρτ. π.η.). Γενικός βομβαρδισμός: διατάχθηκε 14 Απρ. ν.η. και κράτησε τέσσερις μέρες (sr.wiki) = 1–4 Απρ. π.η. Παράδοση (w1_scutari, 9 Απρ. π.η.): όροι του Εσάτ 21 Απρ. ν.η. = 8 Απρ. π.η. (sr/en.wiki)· συμφωνία τη νύχτα 22/23 Απρ. ν.η. = 9/10 Απρ. π.η. (η Durham άκουσε τους χαιρετιστήριους κανονιοβολισμούς στο Κετίγνιο στις 2:15)· υπογραφή στη λίμνη 23 Απρ. ν.η. = 10 Απρ. π.η.· είσοδος του Δανίλου 24 Απρ. ν.η. = 11 Απρ. π.η. Το βήμα 10 χρονολογείται 10 Απρ. π.η., μία μέρα μετά το date_os του events.json (που ταιριάζει με τη νύχτα της συνθηκολόγησης). Παράδοση στη διεθνή δύναμη (w1_scutari_handover, 1 Μαΐου π.η.): η sr.wiki δίνει αρχή της διεθνούς διοίκησης 5 Μαΐου ν.η. (22 Απρ. π.η.) και αποχώρηση των Μαυροβουνίων 14 Μαΐου ν.η. (1 Μαΐου π.η.).",
+ "notes": "Συντεταγμένες χωριών, υψωμάτων και γεφυρών από το OpenStreetMap (Photon, Overpass). Το Μεγάλο Ταραμπός είναι η Maja Taraboshit (593 μ.)· η δυτική κορυφή (651 μ.) είναι η Maja Golishit, κατά προσέγγιση τα «υψώματα 661 και 570» που κατά την περιγραφή θέσεων της παράδοσης (Berri, μέσω Varfi) κρατούσαν οι Μαυροβούνιοι. Η Μπρντίτσα είναι η Maja Kalasë Bërdicës (166 μ.), νότια του Δρίνου. Το Μεγάλο και το Μικρό Μπαρντάνιολτ δεν έχουν λήμμα σε γαζετέερ: τοποθετήθηκαν σε υψώματα ανατολικά και νότια του χωριού Bardhaj (Bardhanjor), πέρα από τον Κίρι, κατά προσέγγιση· το Μουσελίμ είναι το χωριό Myselim, ανάμεσα στη γέφυρα του Μες και στο Bardhaj. Ο Τεπέ τοποθετήθηκε στη συνοικία Tepe ανατολικά του κάστρου. Οι οθωμανικές οχυρωμένες γραμμές ακολουθούν τους ορισμούς των πηγών (α΄ γραμμή Ταραμπός–Μπρντίτσα–Μπαρντάνιολτ–Στόι, β΄ γραμμή Τεπέ–Μικρό Μπαρντάνιολτ· «Γκόλεμ με μακρύ χαράκωμα ως τη λίμνη»· Βουκατάνε στην α΄ γραμμή) και είναι σχηματικές, όπως και οι τρεις ζώνες συρματοπλεγμάτων στη δυτική πλαγιά του Ταραμπός (βήμα 8). Οι μαυροβουνιανές και σερβικές γραμμές κλοιού χαράχτηκαν από τα χωριά που αναφέρουν οι πηγές (Ζόγκαϊ, Όμπλικα, Μουρίκαν, Βράκα, Μες· σερβικές θέσεις κατά την παράδοση: Βουκατάνε, Άστε, Κουτς, Μπούσατ, Μελγκούσε), όχι από χάρτη. Θέσεις μονάδων: η Μεραρχία Ζέτα στον βόρειο τομέα και η «Ανατολική ομάδα» πέρα από τον Κίρι (η sq.wiki λέει ότι μια δεύτερη μαυροβουνιανή μεραρχία βρισκόταν πέρα από τον Κίρι τον Νοέμβριο· η απόδοσή της στον Βούκοτιτς, που έφερε 10.000 άνδρες κατά τη Durham, είναι υπόθεση)· οι τρεις φάλαγγες της 25ης Ιανουαρίου και το τάγμα των Πίπερι σχεδιάστηκαν σχηματικά γύρω από το Μεγάλο Μπαρντάνιολτ, γιατί οι πηγές δεν λένε από πού επιτέθηκε η καθεμία. Η θέση του σερβικού πυροβολικού που βομβάρδισε το Μπαρντάνιολτ δεν βρέθηκε· σχεδιάστηκε ανατολικά του Κίρι. Η ημερομηνία κατάληψης του Μπούσατ δεν δίνεται (sr.wiki)· τοποθετήθηκε τον Ιανουάριο. Τα βέλη προς τη Μεντούα και τον Λέζε (βήμα 4), την πορεία των σερβικών ενισχύσεων (βήμα 7), την είσοδο του Δανίλου και την αποχώρηση του Εσάτ προς τα Τίρανα (βήμα 10) είναι σχηματικά. Τα πλοία του αποκλεισμού δίνονται ως «Μοίρα των Μεγάλων Δυνάμεων» (κλειδί powers, χωρίς δικό του χρώμα στον χάρτη). Δεν λύθηκαν: η ημερομηνία κατάληψης του Ζόγκαϊ (η Durham την τοποθετεί πριν από την πτώση του Τούζι, η sq.wiki στις 26 Οκτ., πιθανώς ν.η.)· ποιος κράτησε τη Μπρντίτσα αμέσως μετά την παράδοση (έμεινε έξω από το held του βήματος 10)· η δύναμη της φρουράς (περίπου 13.600 άνδρες του Σώματος της Σκόδρας, 20.000–26.000 μαζί με τους εθελοντές)· οι σερβικές απώλειες στη Μπρντίτσα (1.000 κατά τη Durham, 1.592 κατά τη ru.wiki, 1.800 κατά τον Hall)· η σύνθεση των σερβικών δυνάμεων σε μεραρχίες (ένα αλβανικό άρθρο αναφέρει τις μεραρχίες Σουμαδίας και Δρίνου ΙΙ από τον Νοέμβριο). Η σειρά με την οποία τα σερβικά χωριά νότια της πόλης μπαίνουν στο held (Μπούσατ, Μελγκούσε από το βήμα 5, Άστε από το 6, Βουκατάνε από το 9) βγαίνει από τις θέσεις κατά την παράδοση και από τον τόπο της επίθεσης στη Μπρντίτσα· οι ακριβείς ημερομηνίες δεν βρέθηκαν. Το ίδιο ισχύει για το Μουσελίμ, που δίνεται οθωμανικό από το βήμα 3 ως το 5 και μαυροβουνιανό από το βήμα 6."
+}

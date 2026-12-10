@@ -89,7 +89,10 @@
 @media (min-width:861px){
   body.touring #side :is(#sideSearch,#tabs){display:none}
   body.touring #side .pane:not(#pane-info){display:none}
-  body.touring #side:not([data-tab="info"]){bottom:auto}
+  body.touring #side:not([data-tab="info"]){bottom:auto;max-height:calc(100% - 2 * var(--gap))}
+  /* a long card (four sides, a long step) stays inside the window: its text scrolls, the buttons stay in view */
+  body.touring #side:not([data-tab="info"]) .tour-slot{flex:0 1 auto;min-height:0}
+  body.touring #side:not([data-tab="info"]) .tour-slot .tour-card{flex:0 1 auto;min-height:0}
   body.touring #side:not([data-tab="info"]) #pane-info{display:none}
   body.touring #side[data-tab="info"] .tour-slot{flex:0 1 auto;max-height:60%}   /* most steps whole; a longer text scrolls with a fade */
   body.touring #side[data-tab="info"] .tour-slot .tour-card{flex:0 1 auto}

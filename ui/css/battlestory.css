@@ -121,12 +121,14 @@ body.bstory #g-text{opacity:.55;transition:opacity .5s}
 .bs-t{animation:bsFade .5s ease both}
 
 /* where it happens: the printed map around the battlefield, in the card beside the two sides */
-.bs-top{display:flex;align-items:flex-start;gap:10px;margin:6px 0 8px}
-.bs-top .bs-sides{flex:1;min-width:0;margin:0;flex-direction:column;flex-wrap:nowrap;gap:3px}
-.bs-top .bs-side{display:grid;grid-template-columns:10px 1fr;column-gap:6px;align-items:baseline}
+.bs-top{display:flow-root;margin:6px 0 8px}
+.bs-top .bs-sides{display:block;margin:0}
+.bs-top .bs-side{display:grid;grid-template-columns:10px 1fr;column-gap:6px;align-items:baseline;margin-bottom:3px}
 .bs-top .bs-side b{grid-column:2}
 .bs-top .bs-side em{grid-column:2;font-size:12px}
-.bs-loc{flex:none;width:116px;margin:0}
+.bs-sides.bs-many .bs-side em{display:none}
+.bs-loc{width:116px;margin:0}
+.bs-top .bs-loc{float:right;margin:0 0 4px 10px}
 .bs-loc .bl-map{position:relative;width:116px;height:80px;overflow:hidden;border-radius:6px;background:#efe6cf;box-shadow:inset 0 0 0 1px rgba(60,45,20,.18)}
 .bs-loc .bl-tiles{position:absolute;left:0;top:0;transform-origin:0 0}
 .bs-loc .bl-tiles img{position:absolute;display:block;max-width:none}
