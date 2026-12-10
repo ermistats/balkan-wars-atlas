@@ -433,7 +433,6 @@ function crispLetters(){
 // shows it: land untinted, no names, for the period's colours to go over with the names live on top)
 // and for each, the close-in levels (scale 1 and 2) of the main map: tiles_dig_deep, tiles_dig_plain_deep (bake_deep.mjs)
 let BK = null, BKP = null, BKD = null, BKPD = null, BAKED = false, BKPLAIN = false, bkPL = '';
-const bkTiles = new Map();
 // where the close-in squares are used: the main map (with the whole sheet shown, not where the 1913 inset overlaps it)
 const BKD_USE = {main: [3095, 1015, 12950, 11800], all: [3708, 1015, 12950, 11800]};
 for (const [dir, set] of [['tiles_dig', m => BK = m], ['tiles_dig_plain', m => BKP = m], ['tiles_dig_deep', m => BKD = m], ['tiles_dig_plain_deep', m => BKPD = m]])
@@ -464,58 +463,90 @@ function bkSet(on, plain = false){
   if (typeof layoutLettering === 'function' && typeof LETTER !== 'undefined' && LETTER.length) layoutLettering();   // baked names off / live names on
   if (typeof fitHighlight === 'function') fitHighlight();
 }
+// 3.23: the squares are painted onto one canvas the size of the view (#bkcv, under #world) each time the view moves,
+// the way web maps draw their tiles. As images inside the moving map layer they depended on Chrome rastering that layer
+// in time, and a fast drag or zoom showed bare background for a moment (tools/blankcheck.mjs: up to 30% of the view).
+// The canvas shows on every frame whatever squares are decoded, over the coarser levels already there.
+const BKC = {cv: null, cx: null, cache: new Map(), raf: 0, tick: 0, cap: 220, drawn: false};
+const bkDecode = b => typeof createImageBitmap === 'function' ? createImageBitmap(b) : new Promise((res, rej) => {
+  const im = new Image(), u = URL.createObjectURL(b); im.onload = () => { URL.revokeObjectURL(u); res(im); }; im.onerror = rej; im.src = u; });
+// a square: decoded (returned), loading, or asked for now
+function bkGet(key, url){
+  const t = BKC.cache.get(key);
+  if (t){ t.used = BKC.tick; return t.bmp; }
+  const n = {bmp: null, used: BKC.tick, ac: typeof AbortController === 'function' ? new AbortController() : null, bad: false};
+  BKC.cache.set(key, n);
+  fetch(url, n.ac ? {signal: n.ac.signal} : {}).then(r => r.ok ? r.blob() : Promise.reject(new Error(r.status))).then(bkDecode)
+    .then(bmp => { if (BKC.cache.get(key) !== n){ if (bmp.close) bmp.close(); return; } n.bmp = bmp; n.ac = null; bkPaintSoon(); })
+    .catch(() => { n.ac = null; if (BKC.cache.get(key) === n) n.bad = true; });       // a missing square is not asked again
+  return null;
+}
+const bkHas = key => { const t = BKC.cache.get(key); if (t && t.bmp){ t.used = BKC.tick; return t.bmp; } return null; };
+function bkPaintSoon(){ if (!BKC.raf) BKC.raf = requestAnimationFrame(() => { BKC.raf = 0; bkDraw(); }); }
 function bkDraw(){
   // the map is never drawn live where squares exist, at any zoom (live drawing was more than some machines could paint
   // in time): closer than the finest level the close-in squares, or beyond them the finest level enlarged
   const w = bkWant();
   bkSet(!!w, !!w && w.plain);
-  if (!w){ if (bkTiles.size){ for (const im of bkTiles.values()) im.remove(); bkTiles.clear(); } return; }
-  const {m, f, dir} = w;
-  if (!G.bt){ G.bt = document.createElement('div'); G.bt.id = 'btiles'; world.insertBefore(G.bt, G.bg ? G.bg.nextSibling : world.firstChild);
-    G.btd = document.createElement('div'); G.btd.id = 'btdeep'; G.bt.after(G.btd); }
-  const levels = m.levels, T = m.tile, fk = typeof FOCUS !== 'undefined' ? FOCUS : 'all';
-  // the squares are cut to the region they were made for (beyond it: the view's own background, as before)
-  const [ra, rb, rc, rd] = f.rect;
-  if (G.bt.dataset.f !== dir + fk){ G.bt.dataset.f = dir + fk; for (const im of bkTiles.values()) im.remove(); bkTiles.clear();
-    Object.assign(G.bt.style, {left: ra + 'px', top: rb + 'px', width: (rc - ra) + 'px', height: (rd - rb) + 'px'}); }
+  if (!BKC.cv){ const c = BKC.cv = document.createElement('canvas'); c.id = 'bkcv'; c.setAttribute('aria-hidden', 'true');
+    view.insertBefore(c, world); BKC.cx = c.getContext('2d'); }
+  const cv = BKC.cv, cx = BKC.cx;
+  BKC.tick++;
+  if (!w){
+    if (BKC.drawn){ cx.clearRect(0, 0, cv.width, cv.height); BKC.drawn = false; }
+    for (const [k, t] of BKC.cache) if (!t.bmp && t.ac){ t.ac.abort(); BKC.cache.delete(k); }
+    return;
+  }
+  const dpr = Math.min(devicePixelRatio || 1, 2), vwp = view.clientWidth, vhp = view.clientHeight;
+  const cw = Math.max(1, Math.round(vwp * dpr)), ch = Math.max(1, Math.round(vhp * dpr));
+  if (cv.width !== cw || cv.height !== ch){ cv.width = cw; cv.height = ch; } else cx.clearRect(0, 0, cw, ch);
+  BKC.drawn = true;
+  const {m, f, dir} = w, levels = m.levels, T = m.tile, fk = typeof FOCUS !== 'undefined' ? FOCUS : 'all', top = levels[levels.length - 1];
   // the level whose scale is nearest the view's (squares shown between 0.71x and 1.41x their size)
-  let L = Math.round(Math.log2(1 / S)); L = Math.max(levels[0], Math.min(levels[levels.length - 1], L));
-  const need = new Set(), vw = view.clientWidth / S, vh = view.clientHeight / S, x0 = -TX / S, y0 = -TY / S;
-  const want = (L, all) => {
-    const span = T * 2 ** L, [r0, r1, r2, r3] = f.rect;
-    let i0 = Math.floor(r0 / span), i1 = Math.ceil(r2 / span) - 1, j0 = Math.floor(r1 / span), j1 = Math.ceil(r3 / span) - 1;
-    if (!all){ i0 = Math.max(i0, Math.floor((x0 - vw * .25) / span)); i1 = Math.min(i1, Math.floor((x0 + vw * 1.25) / span));
-               j0 = Math.max(j0, Math.floor((y0 - vh * .25) / span)); j1 = Math.min(j1, Math.floor((y0 + vh * 1.25) / span)); }
-    for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++){
-      const key = `${fk}/${L}/${i}_${j}`; need.add(key);
-      if (!bkTiles.has(key)){
-        const im = new Image(); im.decoding = 'async'; im.alt = ''; im.draggable = false;
-        im.style.left = (i * span - ra) + 'px'; im.style.top = (j * span - rb) + 'px'; im.style.width = im.style.height = span + 'px';
-        im.style.zIndex = 10 - L;
-        im.src = `${dir}/${key}.${m.ext || 'webp'}`; bkTiles.set(key, im); G.bt.appendChild(im);
-      }
+  const Lr = Math.round(Math.log2(1 / S)), L = Math.max(levels[0], Math.min(top, Lr));
+  const vw = vwp / S, vh = vhp / S, x0 = -TX / S, y0 = -TY / S, k = S * dpr, ox = TX * dpr, oy = TY * dpr;
+  // device pixels, rounded: neighbouring squares meet exactly, with no seam
+  const sx = v => Math.round(ox + v * k), sy = v => Math.round(oy + v * k);
+  const cxm = x0 + vw / 2, cym = y0 + vh / 2;
+  // one level over a region: ask for its squares (the whole region, or the view and a quarter of a view around it,
+  // nearest the centre first) and paint the ones in view that are decoded
+  const level = (lev, rect, keyOf, urlOf, ask, all) => {
+    const span = T * 2 ** lev, [r0, r1, r2, r3] = rect;
+    const i0 = Math.floor(r0 / span), i1 = Math.ceil(r2 / span) - 1, j0 = Math.floor(r1 / span), j1 = Math.ceil(r3 / span) - 1;
+    if (ask){
+      let a = i0, b = i1, c = j0, d = j1;
+      if (!all){ a = Math.max(i0, Math.floor((x0 - vw * .25) / span)); b = Math.min(i1, Math.floor((x0 + vw * 1.25) / span));
+                 c = Math.max(j0, Math.floor((y0 - vh * .25) / span)); d = Math.min(j1, Math.floor((y0 + vh * 1.25) / span)); }
+      const list = [];
+      for (let j = c; j <= d; j++) for (let i = a; i <= b; i++) list.push([i, j, ((i + .5) * span - cxm) ** 2 + ((j + .5) * span - cym) ** 2]);
+      list.sort((p, q) => p[2] - q[2]);
+      for (const [i, j] of list) bkGet(keyOf(lev, i, j), urlOf(lev, i, j));
+    }
+    const pi0 = Math.max(i0, Math.floor(x0 / span)), pi1 = Math.min(i1, Math.floor((x0 + vw) / span));
+    const pj0 = Math.max(j0, Math.floor(y0 / span)), pj1 = Math.min(j1, Math.floor((y0 + vh) / span));
+    for (let j = pj0; j <= pj1; j++) for (let i = pi0; i <= pi1; i++){
+      const bmp = bkHas(keyOf(lev, i, j)); if (!bmp) continue;
+      const X = sx(i * span), Y = sy(j * span);
+      cx.drawImage(bmp, X, Y, sx((i + 1) * span) - X, sy((j + 1) * span) - Y);
     }
   };
+  const clipTo = r => { cx.save(); cx.beginPath(); cx.rect(sx(r[0]), sy(r[1]), sx(r[2]) - sx(r[0]), sy(r[3]) - sy(r[1])); cx.clip(); };
+  // the squares are cut to the region they were made for (beyond it: the view's own background, as before)
+  const ext = m.ext || 'webp', kN = (l, i, j) => `${dir}/${fk}/${l}/${i}_${j}`, uN = (l, i, j) => `${dir}/${fk}/${l}/${i}_${j}.${ext}`;
+  clipTo(f.rect);
+  // coarse to fine: the coarsest level is always asked for whole (never a blank while the sharp squares load), the
+  // levels between it and the view's are painted where they are still decoded
+  for (let l = top; l >= L; l--) level(l, f.rect, kN, uN, l === top || l === L, l === top);
+  cx.restore();
   // closer than the finest level: the close-in squares, inside the main map
-  const Lr = Math.round(Math.log2(1 / S)), d = w.d, use = d && BKD_USE[fk];
-  const LD = d && Lr < levels[0] ? Math.max(Math.min(...d.levels), Math.min(Math.max(...d.levels), Lr)) : null;
-  const ddir = dir + '_deep';
-  if (LD !== null && G.btd.dataset.f !== ddir + fk){ G.btd.dataset.f = ddir + fk;
-    Object.assign(G.btd.style, {left: use[0] + 'px', top: use[1] + 'px', width: (use[2] - use[0]) + 'px', height: (use[3] - use[1]) + 'px'}); }
-  const wantD = Ld => {
-    const span = T * 2 ** Ld, [r0, r1, r2, r3] = use;
-    const i0 = Math.max(Math.floor(r0 / span), Math.floor((x0 - vw * .25) / span)), i1 = Math.min(Math.ceil(r2 / span) - 1, Math.floor((x0 + vw * 1.25) / span));
-    const j0 = Math.max(Math.floor(r1 / span), Math.floor((y0 - vh * .25) / span)), j1 = Math.min(Math.ceil(r3 / span) - 1, Math.floor((y0 + vh * 1.25) / span));
-    for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++){
-      const key = `d/${ddir}/${Ld}/${i}_${j}`; need.add(key);
-      if (!bkTiles.has(key)){
-        const im = new Image(); im.decoding = 'async'; im.alt = ''; im.draggable = false;
-        im.style.left = (i * span - use[0]) + 'px'; im.style.top = (j * span - use[1]) + 'px'; im.style.width = im.style.height = span + 'px';
-        im.style.zIndex = 10 - Ld;
-        im.src = `${ddir}/${Ld}/${i}_${j}.${d.ext || 'webp'}`; bkTiles.set(key, im); G.btd.appendChild(im);
-      }
-    }
-  };
+  const d = w.d, use = d && BKD_USE[fk];
+  const LD = d && use && Lr < levels[0] ? Math.max(Math.min(...d.levels), Math.min(Math.max(...d.levels), Lr)) : null;
+  if (LD !== null){
+    const ddir = dir + '_deep', dext = d.ext || 'webp', kD = (l, i, j) => `${ddir}/${l}/${i}_${j}`, uD = (l, i, j) => `${ddir}/${l}/${i}_${j}.${dext}`;
+    clipTo(use);
+    for (let l = Math.max(...d.levels); l >= LD; l--) level(l, use, kD, uD, l === LD, false);
+    cx.restore();
+  }
   // which names this level's squares show: their towns' dots go with them (carto.js updateTowns)
   const PL = LD !== null ? 'd' + LD : fk + L;
   if (BAKED && !BKPLAIN && bkPL !== PL && typeof LETTER !== 'undefined' && LETTER.length){
@@ -523,11 +554,13 @@ function bkDraw(){
     for (const o of LETTER) o.bkPlaced = set.has(o.id);
     if (typeof updateTowns === 'function') updateTowns();
   }
-  const top = levels[levels.length - 1];
-  want(top, true);                         // the coarsest level, whole: never a blank while the sharp squares load
-  if (L !== top) want(L, false);
-  if (LD !== null) wantD(LD);
-  for (const [k, im] of bkTiles) if (!need.has(k)){ im.remove(); bkTiles.delete(k); }
+  // squares no longer near the view: a load still running is dropped; decoded ones are kept, the most recently used
+  // first, up to the cap
+  for (const [key, t] of BKC.cache) if (t.used !== BKC.tick && !t.bmp && t.ac){ t.ac.abort(); BKC.cache.delete(key); }
+  if (BKC.cache.size > BKC.cap){
+    const old = [...BKC.cache].filter(([, t]) => t.used !== BKC.tick).sort((a, b) => a[1].used - b[1].used);
+    for (let n = BKC.cache.size - BKC.cap, q = 0; n > 0 && q < old.length; n--, q++){ const [key, t] = old[q]; if (t.bmp && t.bmp.close) t.bmp.close(); BKC.cache.delete(key); }
+  }
 }
 function draw(){
   if (!META) return;

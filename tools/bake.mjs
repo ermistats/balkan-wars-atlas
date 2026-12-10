@@ -49,7 +49,7 @@ st.textContent = \`
   .warbar, .ctrl, [data-ui], #tip, .tip, .tour-card, .side-show, #toast, .toast { display:none !important }
   #view { position:fixed !important; left:0 !important; top:0 !important; right:auto !important; bottom:auto !important;
           width:${VIEW}px !important; height:${VIEW}px !important; margin:0 !important; border-radius:0 !important }
-  #g-stage, #g-army, #g-sym, #g-play, #g-hl, #g-boxes, #g-texts, #g-offb, #veil, .veil, .hl-box, .hl-ring, #btiles { display:none !important }
+  #g-stage, #g-army, #g-sym, #g-play, #g-hl, #g-boxes, #g-texts, #g-offb, #veil, .veil, .hl-box, .hl-ring, #btiles, #bkcv { display:none !important }
   #world { will-change:auto !important }
 \`;
 document.head.appendChild(st);

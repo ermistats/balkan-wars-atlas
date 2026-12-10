@@ -26,7 +26,11 @@ def gz(path, st):
 class H(http.server.SimpleHTTPRequestHandler):
     def end_headers(self):
         p = self.path.split('?')[0]
-        if not p.startswith('/tiles/') or p.endswith('.json'):   # map tiles never change; everything else may
+        if p.startswith('/tiles_dig') and not p.endswith('.json'):
+            # 3.23 the baked squares: served from the browser's cache at once, checked again in the background (a
+            # patched square shows from the next load on), so moving the map never waits on a round trip per square
+            self.send_header('Cache-Control', 'max-age=3600, stale-while-revalidate=604800')
+        elif not p.startswith('/tiles/') or p.endswith('.json'):   # map tiles never change; everything else may
             self.send_header('Cache-Control', 'no-cache, must-revalidate')
         super().end_headers()
 
@@ -75,5 +79,15 @@ class H(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 
 
-http.server.ThreadingHTTPServer.allow_reuse_address = True
-http.server.ThreadingHTTPServer(('0.0.0.0', PORT), functools.partial(H, directory=ROOT)).serve_forever()
+class Server(http.server.ThreadingHTTPServer):
+    allow_reuse_address = True
+    daemon_threads = True
+
+    # 3.23: the map drops the squares it no longer needs mid-download (a fast pan or zoom): no traceback for those
+    def handle_error(self, request, client_address):
+        if isinstance(sys.exc_info()[1], (ConnectionAbortedError, ConnectionResetError, BrokenPipeError)):
+            return
+        super().handle_error(request, client_address)
+
+
+Server(('0.0.0.0', PORT), functools.partial(H, directory=ROOT)).serve_forever()
