@@ -165,6 +165,14 @@ def build(src):
             if len(q) >= 2:
                 lines.append({k: li[k] for k in ('side', 'kind') if li.get(k)} | {'pts': q})
         hot = [k for k in s.get('hot', []) if k in P]
+        # 3.24: what each side holds at the end of the step (with the units and the fronts, it decides the shaded ground)
+        held = []
+        for side, ids in (s.get('held') or {}).items():
+            for k in ids or []:
+                if k in P:
+                    held.append({'side': side, 'xy': P[k]})
+                else:
+                    probs.append(f'step {n + 1} held: unknown place {k}')
         # the frame: the step's own list, else everything drawn in the step
         # (an authored frame grows to take in the units and arrows near it: at most 1.6 times its size, so a far
         # arrow's start, e.g. a column coming from Veroia, does not pull the battlefield out of sight)
@@ -183,23 +191,38 @@ def build(src):
             frame = None
         step = {k: s[k] for k in ('date_os', 'date_os_end', 'time', 'time_el', 'title_el', 'text_el') if s.get(k)}
         step.update(units=units, moves=moves, lines=lines, hot=hot, frame=frame)
+        if held:
+            step['held'] = held
         steps.append(step)
     # the places shown as small names: those the story uses
     used = set()
     for s in d.get('steps', []):
         used |= {u.get('at') for u in s.get('units', [])} | {k for m in s.get('moves', []) for k in m.get('via') or []}
         used |= {k for li in s.get('lines', []) for k in li.get('via') or []} | set(s.get('hot', [])) | set(s.get('frame', []))
+        used |= {k for ids in (s.get('held') or {}).values() for k in ids or []}
     places = [{'id': p['id'], 'name_el': p['name_el'], 'kind': p.get('kind', ''), 'xy': P[p['id']]} | ({'approx': True} if p.get('approx') else {}) | ({'town': True} if p['id'] in TOWN else {})
               for p in d.get('places', []) if p['id'] in P and p['id'] in used]
     out = {k: d[k] for k in ('title_el', 'subtitle_el', 'cover_el', 'war', 'event_ids', 'card_id', 'sides', 'sources') if d.get(k) is not None}
     out.update(id='bs_' + sid, kind='battle', places=places, steps=steps)
+    # 3.24: where the map's battle symbol goes: the story's own site, else the place most often marked hot, else the
+    # middle of the first step's frame
+    hots = [k for s in d.get('steps', []) for k in s.get('hot', []) if k in P]
+    site = d.get('site') if d.get('site') in P else max(set(hots), key=hots.count) if hots else None
+    if site:
+        out['site'] = P[site]
+    elif steps and steps[0].get('frame'):
+        f = steps[0]['frame']
+        out['site'] = [round((f[0] + f[2]) / 2, 1), round((f[1] + f[3]) / 2, 1)]
     return out, probs, snapped
 
 
 def main():
     src = sys.argv[1] if len(sys.argv) > 1 else J('history', 'battle_stories', 'src')
     files = sorted(glob.glob(os.path.join(src, '*.json')))
-    order = ['sarantaporo', 'giannitsa', 'bizani', 'adrianople', 'gallipoli', 'kaliakra', 'kilkis_lachanas', 'knjazevac', 'kalimantsi', 'kresna']
+    # by date, first war then second
+    order = ['sarantaporo', 'kumanovo', 'kirk_kilisse', 'giannitsa', 'lule_burgas', 'sorovich', 'monastir', 'catalca', 'kaliakra',
+             'elli', 'scutari', 'lemnos', 'bizani', 'gallipoli', 'adrianople', 'bregalnica', 'kilkis_lachanas', 'doiran', 'knjazevac',
+             'kalimantsi', 'kresna']
     files.sort(key=lambda f: order.index(os.path.basename(f)[:-5]) if os.path.basename(f)[:-5] in order else 99)
     stories, bad = [], 0
     for f in files:
@@ -216,6 +239,26 @@ def main():
     with open(J('history', 'battle_stories.json'), 'w', encoding='utf-8') as fo:
         json.dump({'version': 1, 'note': 'Battle stories (tools/battle_build.py from history/battle_stories/src). Dates are Old Style; map pixels.', 'stories': stories}, fo, ensure_ascii=False, separators=(',', ':'))
     print(f'{len(stories)} stories written')
+    # 3.24: a battle symbol on the map for each story whose battle the printed map does not mark (carto.js adds these to
+    # the battles layer, as features not on the print)
+    printed = set()
+    for fn in ('battles', 'naval_battles'):
+        for f in load(J('vectors', fn + '.geojson'))['features']:
+            printed |= set(f['properties'].get('event_ids') or [])
+    feats = []
+    for st in stories:
+        ids = [i for i in [st.get('card_id')] + list(st.get('event_ids') or []) if i]
+        if not st.get('site') or printed & set(ids):
+            continue
+        naval = all(u.get('type') in ('ship', 'fleet') for s in st['steps'] for u in s['units'])
+        feats.append({'type': 'Feature', 'geometry': {'type': 'Point', 'coordinates': st['site']},
+                      'properties': {'layer': 'naval_battles' if naval else 'battles', 'name': st['title_el'].split(':')[0].strip(),
+                                     'kind': 'added: not on the print (battle story)', 'printed': False, 'war': st.get('war'),
+                                     'event_ids': list(dict.fromkeys(ids))}})
+    with open(J('history', 'battle_sites.geojson'), 'w', encoding='utf-8') as fo:
+        json.dump({'type': 'FeatureCollection', 'note': 'Battle symbols not on the print, for the battle stories (tools/battle_build.py). Map pixels.',
+                   'features': feats}, fo, ensure_ascii=False, separators=(',', ':'))
+    print(f'{len(feats)} added battle symbols: {", ".join(f["properties"]["name"] for f in feats) or "none"}')
     return 1 if bad else 0
 
 

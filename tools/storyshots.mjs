@@ -32,6 +32,23 @@ const ev = async (expr, timeout = 60000) => {
   await send('Page.navigate', {url: URL0});
   await ev(`for (let i = 0; i < 1500; i++){ if (performance.getEntriesByName('bw:ready').length && TOUR.list.some(t => t.kind === 'battle')) return; await new Promise(r => setTimeout(r, 100)); } throw new Error('no stories: ' + JSON.stringify({T: typeof TOUR, L: typeof TOUR !== 'undefined' && TOUR.list && TOUR.list.length, M: typeof META, bs: typeof bsLoad, href: location.href}));`, 170000);
   await sleep(2500);
+  // --sym: the battle symbols added for the stories (not on the print): each one's page, and its story button
+  if (A.sym){
+    const syms = await ev(`return FEATS.filter(fb => fb.f.properties && fb.f.properties.printed === false && /battles/.test(fb.l.type)).map(fb => fb.id);`);
+    const symrep = [];
+    for (const fid of syms){
+      const r0 = await ev(`const fb = FEATS[${fid}]; const [x, y] = fb.f.geometry.coordinates; flyTo([x - 300, y - 220, x + 300, y + 220]); return 1;`);
+      await sleep(1800);
+      await ev(`openFeature(FEATS[${fid}]); return 1;`);
+      await sleep(1800);
+      const info = await ev(`const fb = FEATS[${fid}], b = document.querySelector('#side [data-bsgo]'); return {name: fb.f.properties.name, btn: b ? b.textContent.trim() : null, shown: getComputedStyle(fb.el).display !== 'none' && fb.el.getBoundingClientRect().width > 0};`);
+      const r = await send('Page.captureScreenshot', {format: 'png'});
+      writeFileSync(join(OUT, `sym_${fid}.png`), Buffer.from(r.data, 'base64'));
+      symrep.push(info);
+    }
+    console.log(JSON.stringify({symrep, errors}));
+    if (!A.only){ ws.close(); proc.kill(); process.exit(0); }
+  }
   const only = A.only ? String(A.only).split(',') : null;
   const list = await ev(`return TOUR.list.filter(t => t.kind === 'battle').map(t => [t.id, t.steps.length]);`);
   const rep = {};

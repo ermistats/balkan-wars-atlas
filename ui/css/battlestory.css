@@ -100,3 +100,36 @@ body.bstory :is(#g-army, #g-play, #g-sym, #g-stage, #g-tour){opacity:.16;transit
 .btn.bs-go{background:#8f2f0b;border-color:#8f2f0b;color:#fff}
 .btn.bs-go:hover{background:#a3360c;border-color:#a3360c}
 .btn.bs-go svg, .bs-sech svg, .bs-ico svg{fill:none !important;stroke:currentColor !important;stroke-width:1.9 !important;width:16px !important;height:16px !important}
+
+/* 3.24: while a battle is told the map steps back to a quiet, pale paper (its names and colours softer), so the
+   battlefield, the towns and each side's ground read first */
+body.bstory #ovf{filter:saturate(.42) brightness(1.04) contrast(.92)}
+body.bstory #world > img{filter:saturate(.5) brightness(1.03)}
+body.bstory #g-text{opacity:.55;transition:opacity .5s}
+#g-text .lt.bs-hide{visibility:hidden}
+
+/* the ground each side holds */
+#g-bsz{pointer-events:none}
+.bs-zone{animation:bsFade .8s ease both}
+.bs-zone.out{opacity:0;transition:opacity .8s ease}
+
+/* the towns: a dark dot and an upright name, plain to find */
+.bs-tm{fill:#1d1a16;stroke:#fffdf6;stroke-width:1.9}
+.bs-tc{fill:#fffdf6}
+.bs-tl{font:700 13px/1 "Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;fill:#1d1a16;paint-order:stroke;stroke:#fffdf6;stroke-width:3.6px;stroke-linejoin:round}
+.bs-t:is(.r4,.r5) .bs-tl{font-size:14.5px}
+.bs-t{animation:bsFade .5s ease both}
+
+/* where it happens: the printed map around the battlefield, in the card beside the two sides */
+.bs-top{display:flex;align-items:flex-start;gap:10px;margin:6px 0 8px}
+.bs-top .bs-sides{flex:1;min-width:0;margin:0;flex-direction:column;flex-wrap:nowrap;gap:3px}
+.bs-top .bs-side{display:grid;grid-template-columns:10px 1fr;column-gap:6px;align-items:baseline}
+.bs-top .bs-side b{grid-column:2}
+.bs-top .bs-side em{grid-column:2;font-size:12px}
+.bs-loc{flex:none;width:116px;margin:0}
+.bs-loc .bl-map{position:relative;width:116px;height:80px;overflow:hidden;border-radius:6px;background:#efe6cf;box-shadow:inset 0 0 0 1px rgba(60,45,20,.18)}
+.bs-loc .bl-tiles{position:absolute;left:0;top:0;transform-origin:0 0}
+.bs-loc .bl-tiles img{position:absolute;display:block;max-width:none}
+.bs-loc .bl-box{position:absolute;border:2px solid #b91c1c;border-radius:2px;background:rgba(185,28,28,.14);box-shadow:0 0 0 1px #fffdf7}
+.bs-loc figcaption{margin-top:3px;font:700 12px/1.2 "Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;color:#3a2e1c;text-align:center}
+

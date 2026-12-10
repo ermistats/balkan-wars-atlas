@@ -448,12 +448,15 @@ function bakeKey(){
 function bkWant(){
   if (MODE !== 'digital' || query) return null;
   // a timeline period (stages.js) of the main map: the plain squares; of an inset: live
+  // 3.24: a battle story (battlestory.js) shows the plain squares too: land untinted for each side's ground, names live
+  const bst = document.body.classList.contains('bstory');
   const stg = typeof STG !== 'undefined' && STG.on && STG.cur;
-  if (stg && !ov.classList.contains('stage-main')) return null;
-  const m = stg ? BKP : BK, f = m && m.focus[typeof FOCUS !== 'undefined' ? FOCUS : 'all'], key = bakeKey();
+  if (stg && !bst && !ov.classList.contains('stage-main')) return null;
+  const plain = !!stg || bst;
+  const m = plain ? BKP : BK, f = m && m.focus[typeof FOCUS !== 'undefined' ? FOCUS : 'all'], key = bakeKey();
   if (!f || f.key !== key) return null;
-  const d = stg ? BKPD : BKD, dok = d && d.key === key.split('|').slice(1).join('|');
-  return {m, f, dir: stg ? 'tiles_dig_plain' : 'tiles_dig', plain: !!stg, d: dok ? d : null};
+  const d = plain ? BKPD : BKD, dok = d && d.key === key.split('|').slice(1).join('|');
+  return {m, f, dir: plain ? 'tiles_dig_plain' : 'tiles_dig', plain, d: dok ? d : null};
 }
 function bkSet(on, plain = false){
   if (on === BAKED && plain === BKPLAIN) return;

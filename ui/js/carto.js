@@ -40,7 +40,14 @@ async function loadVectors(){
     const lodUrl = LOD_SKIP.test(baseType(m.layer)) || !/\.geojson$/.test(m.file) ? null : (dir === 'vectors/' ? 'vectors/lod/' : 'vectors/lod/insets/') + m.file;
     jobs.push(Promise.all([getJ(dir + m.file, null), lodUrl ? getJ(lodUrl, null) : null]).then(([gj, lod]) => ({dir, m, gj, lod})));
   }
+  // 3.24: battle symbols the print lacks, for the battle stories (tools/battle_build.py), drawn in the battles layers
+  const added = getJ('history/battle_sites.geojson', null);
   const res = await Promise.all(jobs);
+  const xb = await added;
+  if (xb && Array.isArray(xb.features)) for (const f of xb.features){
+    const r = res.find(q => q.dir === 'vectors/' && baseType(q.m.layer) === (f.properties && f.properties.layer) && q.gj && Array.isArray(q.gj.features));
+    if (r && f.geometry){ r.gj.features.push(f); if (r.lod && Array.isArray(r.lod.f)) r.lod.f.push(null); }
+  }
   LOD.lv = lodLevel(S);
   for (const {dir, m, gj, lod} of res){
     if (!gj || !Array.isArray(gj.features)) continue;
@@ -204,7 +211,7 @@ function drawFeat(l, f){
       (p.label_ids || []).forEach(i => { const o = byId[i]; if (o && !o.town) o.town = fb; });
     } else {
       const sym = l.type === 'battles' ? 'battle' : l.type === 'naval_battles' ? 'naval' : l.type === 'landings' ? 'landing' : 'generic';
-      const e = svgEl('g', {class: 'sym s-' + sym}, l.g);
+      const e = svgEl('g', {class: 'sym s-' + sym + (p.printed === false ? ' added' : '')}, l.g);
       e.style.setProperty('--x', x + 'px'); e.style.setProperty('--y', y + 'px');
       svgEl('use', {href: '#sym-' + sym}, e);
       fb.el = e; hookFeat(e, fb);

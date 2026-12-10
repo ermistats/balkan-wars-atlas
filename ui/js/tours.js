@@ -374,7 +374,7 @@ function paintTourCard(){
     </header>
     <div class="tc-body">
       <div class="tc-date">${date}${t.kind === 'battle' && (s.time || s.time_el) ? `<span class="tc-time">${esc(s.time || s.time_el)}</span>` : ''}</div>
-      ${t.kind === 'battle' && typeof bsSidesHTML === 'function' ? bsSidesHTML(t) : ''}
+      ${t.kind === 'battle' && typeof bsSidesHTML === 'function' ? bsSidesHTML(t, i) : ''}
       <h2 class="tc-t">${esc(tx(s, 'title'))}</h2>
       <p class="tc-p">${typeof lk === 'function' ? lk(tx(s, 'text')) : esc(tx(s, 'text'))}</p>
     </div>
