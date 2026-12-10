@@ -72,10 +72,12 @@ function ensureHatch(k){
 function drawStage(){
   G.stage.textContent = ''; STG.fronts = [];
   ov.classList.remove('stage-main', 'stage-1878', 'stage-1913');
+  if (typeof bkDraw === 'function') bkDraw();            // baked squares off while a period shows, back on after
   const chip = $('#stagechip');
   if (!STG.on || !STG.cur){ chip.hidden = true; if (typeof tlStageMarks === 'function') tlStageMarks(); return; }
   const {s, fc} = STG.cur;
   ov.classList.add('stage-' + grpOfArea(s.area));
+  if (typeof bkDraw === 'function') bkDraw();            // the plain squares under a period of the main map
   const L = {};
   for (const k of ['control', 'change', 'line', 'front', 'label', 'siege']) L[k] = svgEl('g', {class: 'st-' + k + 's'}, G.stage);
   for (const f of fc.features || []){

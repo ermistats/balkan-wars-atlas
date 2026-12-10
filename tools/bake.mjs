@@ -13,7 +13,15 @@ const A = Object.fromEntries(process.argv.slice(2).reduce((a, x, i, arr) => (x.s
 const URL0 = A.url || 'http://localhost:8771/';
 const FOCI = (A.focus || 'main,all').split(','), LEVELS = (A.levels || '1,2,3,4,5').split(',').map(Number);
 const TILE = 256, PER = 3, VIEW = TILE * PER, DPR = 2;   // a 768 css px shot: headless Chrome draws its layers only inside a window of that size at 2x
-const ROOT = process.cwd(), SHOTS = join(ROOT, 'tiles_dig_shots');
+// --plain: the squares for the timeline's periods (tiles_dig_plain): the land untinted as a period shows it, no names
+const PLAIN = !!A.plain;
+// --rect a,b,c,d: only that region (the close-in levels cover the main map only); --part k/n: every n-th shot from the
+// k-th, so n Chromes share one level; --shots <dir>: where the shots go; --noslice: leave the cutting to tools/bake_deep.mjs
+const RECT = A.rect ? String(A.rect).split(',').map(Number) : null;
+const [PK, PN] = A.part ? String(A.part).split('/').map(Number) : [0, 1];
+// --only <suspects.json>: re-shoot only the shots holding these squares ([L, i, j], from tools/bake_check.py)
+const ONLY = A.only ? JSON.parse(readFileSync(A.only, 'utf8')).map(t => t.slice(0, 3)) : null;
+const ROOT = process.cwd(), SHOTS = join(ROOT, A.shots || (PLAIN ? 'tiles_dig_shots_plain' : 'tiles_dig_shots'));
 // --keep: add to the shots of an earlier run (one view per run keeps each Chrome short-lived); otherwise start afresh
 let PREV = null;
 if (A.keep && existsSync(join(SHOTS, 'shots.json'))) PREV = JSON.parse(readFileSync(join(SHOTS, 'shots.json'), 'utf8'));
@@ -45,7 +53,7 @@ st.textContent = \`
   #world { will-change:auto !important }
 \`;
 document.head.appendChild(st);
-BK = null; bkSet(false); BAKING = true; LW.n = 1e7;
+BK = BKP = null; bkSet(false); BAKING = true; BAKE_NONAMES = ${PLAIN}; LW.n = 1e7;
 if (typeof closeSelection === 'function') try { closeSelection(); } catch (_){}
 window.__w = ms => new Promise(r => setTimeout(r, ms));
 window.__f = n => new Promise(r => { let k = 0; const f = () => ++k >= n ? r() : requestAnimationFrame(f); requestAnimationFrame(f); });
@@ -69,12 +77,14 @@ return 1;`;
   for (const F of FOCI){
     const info = await ev(`focusMap(${JSON.stringify(F)}, false); await __w(1200); FLYING = false;
       if (typeof closeSelection === 'function') try { closeSelection(); } catch (_){}
-      const rect = FOCUS === 'main' && EXT.j ? EXT.j.rect.slice() : [0, 0, WORLD_W, WORLD_H];
+      if (${PLAIN}) ov.classList.add('stage-main');
+      const rect = ${JSON.stringify(RECT)} || (FOCUS === 'main' && EXT.j ? EXT.j.rect.slice() : [0, 0, WORLD_W, WORLD_H]);
       return {focus: FOCUS, rect, key: bakeKey()};`);
     if (info.focus !== F){ console.error('focus', F, 'not available, got', info.focus); continue; }
     meta.focus[F] = {rect: info.rect, key: info.key};
     console.log(`focus ${F}: rect ${info.rect.join(',')}  key ${info.key}`);
     for (const L of LEVELS){
+      if (ONLY && !ONLY.some(t => t[0] === L)) continue;
       const s = 2 ** -L, span = TILE / s, [r0, r1, r2, r3] = info.rect;
       const i0 = Math.floor(r0 / span), i1 = Math.ceil(r2 / span) - 1, j0 = Math.floor(r1 / span), j1 = Math.ceil(r3 / span) - 1;
       // lay out everything at this scale over the whole region (names agree across shots)
@@ -83,8 +93,11 @@ return 1;`;
         return LETTER.filter(o => o.placed && !labLive(o)).map(o => o.id);`);
       // the names placed at this level: the app shows a town's dot only with its name (carto.js updateTowns)
       (meta.focus[F].placed = meta.focus[F].placed || {})[L] = placed;
-      let n = 0;
+      await ev(`await __w(1500); await __f(4); return 1;`);   // let the layout's paint finish before the first shot
+      let n = 0, k = -1;
       for (let j = j0; j <= j1; j += PER) for (let i = i0; i <= i1; i += PER){
+        if (++k % PN !== PK) continue;
+        if (ONLY && !ONLY.some(([l, a, b]) => l === L && a >= i && a < i + PER && b >= j && b < j + PER)) continue;
         await ev(`TX = ${-i * span * s}; TY = ${-j * span * s}; draw(); viewSize(); winApply(); await __w(300); clearTimeout(mvT); moveEnd(); await __f(2);
           // a full repaint of every map surface: Chrome keeps a part's old paint area after a move and leaves what lies
           // beyond it unpainted; touching each surface's style makes it paint afresh over the whole view
@@ -97,6 +110,23 @@ return 1;`;
         let r = {data: await cap()}, tries = 0;
         for (; tries < 25; tries++){ await sleep(500); const d = await cap(); if (d === r.data) break; r.data = d; }
         if (tries >= 25) console.log('    not steady:', F, L, i, j);
+        // a shot of bare paper (taken while Chrome was still busy, e.g. the first after a level's name layout, so two
+        // empty frames agreed): measured in the page, shot again after a fresh paint and a longer wait
+        for (let again = 0; again < 4; again++){
+          const sd = await ev(`const im = new Image(); im.src = 'data:image/png;base64,${r.data}'; await im.decode();
+            const c = document.createElement('canvas'); c.width = c.height = 96; const x = c.getContext('2d'); x.drawImage(im, 0, 0, 96, 96);
+            const d = x.getImageData(0, 0, 96, 96).data; let a = 0, b = 0, n = 0;
+            for (let k = 0; k < d.length; k += 4){ const v = d[k] * .3 + d[k + 1] * .59 + d[k + 2] * .11; a += v; b += v * v; n++; }
+            return Math.sqrt(Math.max(0, b / n - (a / n) ** 2));`);
+          if (sd > 2.5) break;
+          if (again === 3){ console.log('    flat, kept:', F, L, i, j); break; }
+          await ev(`draw(); viewSize(); winApply(); await __w(1500 * ${again + 1}); clearTimeout(mvT); moveEnd(); await __f(3);
+            const els = [G.bg, G.fill, ov, G.ovt, EXT.svg].filter(Boolean);
+            els.forEach(e => e.style.setProperty('outline', '1px solid transparent')); await __f(2);
+            els.forEach(e => e.style.removeProperty('outline')); await __f(4); await __w(400); return 1;`);
+          r.data = await cap();
+          for (tries = 0; tries < 25; tries++){ await sleep(600); const d = await cap(); if (d === r.data) break; r.data = d; }
+        }
         const name = `${F}_${L}_${i}_${j}.png`;
         writeFileSync(join(SHOTS, name), Buffer.from(r.data, 'base64'));
         meta.shots.push({file: name, focus: F, L, i, j, ni: Math.min(PER, i1 - i + 1), nj: Math.min(PER, j1 - j + 1)});
@@ -107,6 +137,7 @@ return 1;`;
   }
   writeFileSync(join(SHOTS, 'shots.json'), JSON.stringify(meta, null, 1));
   ws.close(); proc.kill();
-  const py = spawnSync('python', [join(ROOT, 'tools', 'bake_slice.py'), SHOTS, join(ROOT, 'tiles_dig')], {stdio: 'inherit'});
+  if (A.noslice) process.exit(0);
+  const py = spawnSync('python', [join(ROOT, 'tools', 'bake_slice.py'), SHOTS, join(ROOT, A.out || (PLAIN ? 'tiles_dig_plain' : 'tiles_dig'))], {stdio: 'inherit'});
   process.exit(py.status || 0);
 })().catch(e => { console.error(e); try { proc.kill(); } catch {} process.exit(1); });

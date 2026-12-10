@@ -73,11 +73,16 @@ body[data-focus="main"] main.dig #wbg{background-image:var(--paper-img,none);bac
 
 /* 3.21 the baked map (map.js BK): the squares stand in for the static map; its live drawing stays in the page, unseen
    (no paint), so the names' boxes, the routes and the symbols on top keep hover and click */
-#btiles{position:absolute;left:0;top:0;width:0;height:0;overflow:hidden;pointer-events:none}
-body[data-mode] #world #btiles img{position:absolute;display:block;opacity:1;max-width:none;user-select:none;-webkit-user-drag:none}
-#view.baked #wbg, #view.baked #ovf, #view.baked #g-base, #view.baked #ext, #view.baked .veil{visibility:hidden}   /* the veil: under the wider map, in the squares */
+#btiles,#btdeep{position:absolute;left:0;top:0;width:0;height:0;overflow:hidden;pointer-events:none}
+body[data-mode] #world :is(#btiles,#btdeep) img{position:absolute;display:block;opacity:1;max-width:none;user-select:none;-webkit-user-drag:none}
+#view.baked #wbg, #view.baked #ext, #view.baked .veil{visibility:hidden}   /* the veil: under the wider map, in the squares */
+/* the colours and lines are in the squares, but stay in place unseen (opacity 0 is not painted) so a click on a
+   country, a river or a border still opens it */
+#view.baked #ovf, #view.baked #g-base{opacity:0}
 #view.baked #world{background:none}
 #ovt .lt.bk-ghost{visibility:hidden}
 /* the names are in the squares: their boxes take hover and click (unseen; a faint tint on hover, as on the scan) */
 #view.baked #ovt.dig #g-boxes .lbox:not(.sel){display:inline;fill-opacity:0;stroke-opacity:0}
 #view.baked #ovt.dig #g-boxes .lbox:not(.sel):hover{fill-opacity:.14}
+/* close in at rest the live map is drawn over the squares: the squares stay loaded for the next move, unseen */
+#view:not(.baked) :is(#btiles,#btdeep){visibility:hidden}

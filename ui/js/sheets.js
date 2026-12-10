@@ -37,6 +37,9 @@ function initSheets(){
   for (const [k, s] of Object.entries(SHEETS)){
     const cp = svgEl('clipPath', {id: 'clip-sheet-' + s.grp}, G.defs);
     svgEl('path', {d: polyD(s.poly)}, cp);
+    // the colour layer (#ovf) gets its own copy: a clip taken from another <svg> is not always refreshed by Chrome,
+    // which left the land colours cut off at straight lines (seen in the baked squares)
+    if (G.fdefs) svgEl('path', {d: polyD(s.poly)}, svgEl('clipPath', {id: 'clip-sheetf-' + s.grp}, G.fdefs));
   }
   // the margin of the sheet around the three maps, tinted in the digital view
   const ww = WORLD_W || META.W, wh = WORLD_H || META.H;      // the sheet + the drawn southern extension (map.js EXT_BOX)
@@ -58,7 +61,7 @@ function initSheets(){
 }
 // clip each vector layer to its own map (called after the layers are drawn)
 function clipSheets(){
-  VL.forEach(l => { if (l.g && SHEETS[GRP2AREA[l.grp]]) for (const g of [l.g, l.gf, ...(l.gls || [])]) if (g) g.setAttribute('clip-path', `url(#clip-sheet-${l.grp})`); });
+  VL.forEach(l => { if (l.g && SHEETS[GRP2AREA[l.grp]]) for (const g of [l.g, l.gf, ...(l.gls || [])]) if (g) g.setAttribute('clip-path', `url(#clip-sheet${g === l.gf && G.fdefs ? 'f' : ''}-${l.grp})`); });
   if (G.army) G.army.setAttribute('clip-path', 'url(#clip-sheet-main)');
   focusFeats();
 }
@@ -77,7 +80,7 @@ function focusMap(k, fly){
   const was = document.body.dataset.focus;
   document.body.dataset.focus = k;
   // the main map's clip: its printed outline, or the full rectangle when it is shown alone
-  const cp = document.querySelector('#clip-sheet-main path'); if (cp) cp.setAttribute('d', polyD(k === 'main' ? boxPoly(MAIN_RECT) : MAIN_FRAME));
+  for (const cp of document.querySelectorAll('#clip-sheet-main path, #clip-sheetf-main path')) cp.setAttribute('d', polyD(k === 'main' ? boxPoly(MAIN_RECT) : MAIN_FRAME));
   if (typeof FEATS !== 'undefined') focusFeats();
   if (was && was !== k && (SHEETS[was] || SHEETS[k]) && typeof layoutLettering === 'function') layoutLettering();
   $$('#mapbar [data-focus]').forEach(b => b.classList.toggle('on', b.dataset.focus === k));

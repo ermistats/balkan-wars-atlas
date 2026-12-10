@@ -423,14 +423,21 @@ function crispLetters(){
 }
 /* ---------------- 3.21: the baked digital map ----------------
    The static map (paper ground, land and sea, borders, rivers, coasts, frames, graticule, the names, the wider map
-   around the sheet) is drawn once ahead of time into image squares at five zoom levels (tools/bake.mjs, 512 css px
-   squares at 2x pixels), the way web maps are served: the browser only places the squares in view. Live on top: the
-   army routes, fronts, symbols, the playback, the highlight, the names that change with date or war (carto.js
-   labLive), and the names' boxes (hover and click). Close in (S > BK_MAXS) or in any state the squares were not made
-   for (a layer switched off, a search, a filtered category, an inset view), the whole map is drawn live as before. */
-let BK = null, BAKED = false, bkPL = '';
-const BK_MAXS = .75, bkTiles = new Map();
-fetch('tiles_dig/meta.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).then(m => { if (m && m.levels){ BK = m; if (typeof render === 'function' && META) render(); } }).catch(() => {});
+   around the sheet) is drawn once ahead of time into image squares at five zoom levels (tools/bake.mjs, 256 css px
+   squares at 2x pixels), plus two close-in levels of the main map (tools/bake_deep.mjs), the way web maps are served:
+   the browser only places the squares in view. Live on top: the army routes, fronts, symbols, the playback, the
+   highlight, the names that change with date or war (carto.js labLive), and the names' boxes (hover and click). The
+   live drawing underneath stays in place unseen (opacity 0: not painted, still clickable). In a state the squares were
+   not made for (a layer switched off, a search, a filtered category, an inset view) the map is drawn live as before. */
+// two sets of squares: tiles_dig (the map as printed, with the names) and tiles_dig_plain (the map as a timeline period
+// shows it: land untinted, no names, for the period's colours to go over with the names live on top)
+// and for each, the close-in levels (scale 1 and 2) of the main map: tiles_dig_deep, tiles_dig_plain_deep (bake_deep.mjs)
+let BK = null, BKP = null, BKD = null, BKPD = null, BAKED = false, BKPLAIN = false, bkPL = '';
+const bkTiles = new Map();
+// where the close-in squares are used: the main map (with the whole sheet shown, not where the 1913 inset overlaps it)
+const BKD_USE = {main: [3095, 1015, 12950, 11800], all: [3708, 1015, 12950, 11800]};
+for (const [dir, set] of [['tiles_dig', m => BK = m], ['tiles_dig_plain', m => BKP = m], ['tiles_dig_deep', m => BKD = m], ['tiles_dig_plain_deep', m => BKPD = m]])
+  fetch(dir + '/meta.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).then(m => { if (m && m.levels){ set(m); if (typeof render === 'function' && META) render(); } }).catch(() => {});
 function bakeKey(){
   const f = typeof FOCUS !== 'undefined' ? FOCUS : 'all';
   const ls = typeof VL !== 'undefined' ? VL.filter(l => !l.adv && l.g && l.g.parentNode && l.g.parentNode.id === 'g-base').map(l => l.on ? 1 : 0).join('') : '';
@@ -438,30 +445,38 @@ function bakeKey(){
   const cats = Object.keys(onCat).sort().map(k => onCat[k] ? 1 : 0).join(''), areas = Object.keys(onArea).sort().map(k => onArea[k] ? 1 : 0).join('');
   return [f, ls, lt, cats, areas].join('|');
 }
+// the squares that fit what the map shows now, or null (drawn live)
 function bkWant(){
-  if (!BK || MODE !== 'digital' || query) return null;
-  const f = BK.focus[typeof FOCUS !== 'undefined' ? FOCUS : 'all'];
-  return f && f.key === bakeKey() ? f : null;
+  if (MODE !== 'digital' || query) return null;
+  // a timeline period (stages.js) of the main map: the plain squares; of an inset: live
+  const stg = typeof STG !== 'undefined' && STG.on && STG.cur;
+  if (stg && !ov.classList.contains('stage-main')) return null;
+  const m = stg ? BKP : BK, f = m && m.focus[typeof FOCUS !== 'undefined' ? FOCUS : 'all'], key = bakeKey();
+  if (!f || f.key !== key) return null;
+  const d = stg ? BKPD : BKD, dok = d && d.key === key.split('|').slice(1).join('|');
+  return {m, f, dir: stg ? 'tiles_dig_plain' : 'tiles_dig', plain: !!stg, d: dok ? d : null};
 }
-function bkSet(on){
-  if (on === BAKED) return;
-  BAKED = on;
+function bkSet(on, plain = false){
+  if (on === BAKED && plain === BKPLAIN) return;
+  BAKED = on; BKPLAIN = on && plain;
   view.classList.toggle('baked', on);
-  if (!on) bkPL = '';
+  bkPL = '';
   if (typeof layoutLettering === 'function' && typeof LETTER !== 'undefined' && LETTER.length) layoutLettering();   // baked names off / live names on
   if (typeof fitHighlight === 'function') fitHighlight();
 }
 function bkDraw(){
-  // closer than the finest squares (S > BK_MAXS) the map is drawn live, with the finest squares kept under it: a part
-  // the browser has not painted yet while moving shows the map a little soft, never a hole
-  const f = bkWant();
-  bkSet(!!f && S <= BK_MAXS);
-  if (!f){ if (bkTiles.size){ for (const im of bkTiles.values()) im.remove(); bkTiles.clear(); } return; }
-  if (!G.bt){ G.bt = document.createElement('div'); G.bt.id = 'btiles'; world.insertBefore(G.bt, G.bg ? G.bg.nextSibling : world.firstChild); }
-  const levels = BK.levels, T = BK.tile, fk = typeof FOCUS !== 'undefined' ? FOCUS : 'all';
+  // the map is never drawn live where squares exist, at any zoom (live drawing was more than some machines could paint
+  // in time): closer than the finest level the close-in squares, or beyond them the finest level enlarged
+  const w = bkWant();
+  bkSet(!!w, !!w && w.plain);
+  if (!w){ if (bkTiles.size){ for (const im of bkTiles.values()) im.remove(); bkTiles.clear(); } return; }
+  const {m, f, dir} = w;
+  if (!G.bt){ G.bt = document.createElement('div'); G.bt.id = 'btiles'; world.insertBefore(G.bt, G.bg ? G.bg.nextSibling : world.firstChild);
+    G.btd = document.createElement('div'); G.btd.id = 'btdeep'; G.bt.after(G.btd); }
+  const levels = m.levels, T = m.tile, fk = typeof FOCUS !== 'undefined' ? FOCUS : 'all';
   // the squares are cut to the region they were made for (beyond it: the view's own background, as before)
   const [ra, rb, rc, rd] = f.rect;
-  if (G.bt.dataset.f !== fk){ G.bt.dataset.f = fk; for (const im of bkTiles.values()) im.remove(); bkTiles.clear();
+  if (G.bt.dataset.f !== dir + fk){ G.bt.dataset.f = dir + fk; for (const im of bkTiles.values()) im.remove(); bkTiles.clear();
     Object.assign(G.bt.style, {left: ra + 'px', top: rb + 'px', width: (rc - ra) + 'px', height: (rd - rb) + 'px'}); }
   // the level whose scale is nearest the view's (squares shown between 0.71x and 1.41x their size)
   let L = Math.round(Math.log2(1 / S)); L = Math.max(levels[0], Math.min(levels[levels.length - 1], L));
@@ -477,19 +492,41 @@ function bkDraw(){
         const im = new Image(); im.decoding = 'async'; im.alt = ''; im.draggable = false;
         im.style.left = (i * span - ra) + 'px'; im.style.top = (j * span - rb) + 'px'; im.style.width = im.style.height = span + 'px';
         im.style.zIndex = 10 - L;
-        im.src = `tiles_dig/${key}.${BK.ext || 'webp'}`; bkTiles.set(key, im); G.bt.appendChild(im);
+        im.src = `${dir}/${key}.${m.ext || 'webp'}`; bkTiles.set(key, im); G.bt.appendChild(im);
+      }
+    }
+  };
+  // closer than the finest level: the close-in squares, inside the main map
+  const Lr = Math.round(Math.log2(1 / S)), d = w.d, use = d && BKD_USE[fk];
+  const LD = d && Lr < levels[0] ? Math.max(Math.min(...d.levels), Math.min(Math.max(...d.levels), Lr)) : null;
+  const ddir = dir + '_deep';
+  if (LD !== null && G.btd.dataset.f !== ddir + fk){ G.btd.dataset.f = ddir + fk;
+    Object.assign(G.btd.style, {left: use[0] + 'px', top: use[1] + 'px', width: (use[2] - use[0]) + 'px', height: (use[3] - use[1]) + 'px'}); }
+  const wantD = Ld => {
+    const span = T * 2 ** Ld, [r0, r1, r2, r3] = use;
+    const i0 = Math.max(Math.floor(r0 / span), Math.floor((x0 - vw * .25) / span)), i1 = Math.min(Math.ceil(r2 / span) - 1, Math.floor((x0 + vw * 1.25) / span));
+    const j0 = Math.max(Math.floor(r1 / span), Math.floor((y0 - vh * .25) / span)), j1 = Math.min(Math.ceil(r3 / span) - 1, Math.floor((y0 + vh * 1.25) / span));
+    for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++){
+      const key = `d/${ddir}/${Ld}/${i}_${j}`; need.add(key);
+      if (!bkTiles.has(key)){
+        const im = new Image(); im.decoding = 'async'; im.alt = ''; im.draggable = false;
+        im.style.left = (i * span - use[0]) + 'px'; im.style.top = (j * span - use[1]) + 'px'; im.style.width = im.style.height = span + 'px';
+        im.style.zIndex = 10 - Ld;
+        im.src = `${ddir}/${Ld}/${i}_${j}.${d.ext || 'webp'}`; bkTiles.set(key, im); G.btd.appendChild(im);
       }
     }
   };
   // which names this level's squares show: their towns' dots go with them (carto.js updateTowns)
-  if (BAKED && bkPL !== fk + L && typeof LETTER !== 'undefined' && LETTER.length){
-    bkPL = fk + L; const set = new Set((f.placed && f.placed[L]) || []);
+  const PL = LD !== null ? 'd' + LD : fk + L;
+  if (BAKED && !BKPLAIN && bkPL !== PL && typeof LETTER !== 'undefined' && LETTER.length){
+    bkPL = PL; const set = new Set((LD !== null ? d.placed[LD] : f.placed && f.placed[L]) || []);
     for (const o of LETTER) o.bkPlaced = set.has(o.id);
     if (typeof updateTowns === 'function') updateTowns();
   }
   const top = levels[levels.length - 1];
   want(top, true);                         // the coarsest level, whole: never a blank while the sharp squares load
   if (L !== top) want(L, false);
+  if (LD !== null) wantD(LD);
   for (const [k, im] of bkTiles) if (!need.has(k)){ im.remove(); bkTiles.delete(k); }
 }
 function draw(){

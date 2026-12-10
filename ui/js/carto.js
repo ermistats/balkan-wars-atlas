@@ -524,13 +524,13 @@ let LAY_AT = null;
 // 3.21 baked map (map.js BK): names whose showing depends on the date or the war (printed dates, events, war-tagged
 // names) are drawn live over the baked squares; every other name is in the squares. BAKE_RECT: the bake lays the
 // names out over a whole region at once (tools/bake.mjs), so squares shot separately agree at their edges.
-let BAKE_RECT = null, BAKING = false;
+let BAKE_RECT = null, BAKING = false, BAKE_NONAMES = false;
 function labLive(o){
   if (o._live === undefined){ const w = typeof labelWar === 'function' ? labelWar(o) : null; o._live = o.c === 'D' || o.c === 'E' || (w != null && w !== 0); }
   return o._live;
 }
 function placeLabels(){
-  const s = S, cand = [], bk = typeof BAKED !== 'undefined' && BAKED;
+  const s = S, cand = [], bk = typeof BAKED !== 'undefined' && BAKED && !BKPLAIN;   // the plain squares carry no names
   const vw = view.clientWidth / s, vh = view.clientHeight / s;
   let vx0 = -TX / s - vw * .5, vy0 = -TY / s - vh * .5, vx1 = vx0 + vw * 2, vy1 = vy0 + vh * 2;
   if (BAKE_RECT) [vx0, vy0, vx1, vy1] = BAKE_RECT;
@@ -538,7 +538,7 @@ function placeLabels(){
   const hl = typeof HLL !== 'undefined' && HLL ? HLL : [];
   for (const o of LETTER){
     const sp = o.ls;
-    if (BAKING && labLive(o)){ lwPut(o, false); o.placed = false; continue; }
+    if (BAKING && (BAKE_NONAMES || labLive(o))){ lwPut(o, false); o.placed = false; continue; }
     // baked view: a baked name is drawn only when selected or highlighted, and then unseen (its box is measured for
     // the highlight; the squares show the name itself)
     const ghost = bk && !labLive(o);
