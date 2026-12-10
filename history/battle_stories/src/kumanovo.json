@@ -1,0 +1,4324 @@
+{
+ "id": "kumanovo",
+ "title_el": "Κουμάνοβο: η μεγάλη σερβική νίκη",
+ "subtitle_el": "Περιοχή Κουμάνοβου–Σκοπίων · 10–11 Οκτωβρίου 1912",
+ "cover_el": "Στις 10–11 Οκτωβρίου 1912 η σερβική 1η Στρατιά και η οθωμανική Στρατιά του Βαρδάρη, προελαύνοντας η μία προς την άλλη, συγκρούστηκαν στους λόφους βόρεια και ανατολικά του Κουμάνοβου. Ο Ζεκί πασάς αιφνιδίασε τους Σέρβους την πρώτη μέρα, αλλά τη δεύτερη το κέντρο του έσπασε στο Ζέμπρνιακ. Η νίκη άνοιξε στους Σέρβους τον δρόμο για τα Σκόπια και έκρινε την τύχη της βόρειας Μακεδονίας.",
+ "war": 1,
+ "event_ids": [
+  "w1_kumanovo",
+  "w1_skopje"
+ ],
+ "card_id": "w1_kumanovo",
+ "site": "zebrnjak",
+ "sides": [
+  {
+   "key": "serbian",
+   "name_el": "Σερβική 1η Στρατιά",
+   "commander_el": "Διάδοχος Αλέξανδρος (επιτελάρχης Πέταρ Μπόγιοβιτς)"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Οθωμανική Στρατιά του Βαρδάρη",
+   "commander_el": "Ζεκί πασάς"
+  }
+ ],
+ "places": [
+  {
+   "id": "vranje",
+   "name_el": "Βράνιε",
+   "kind": "town",
+   "lon": 21.8979,
+   "lat": 42.5544,
+   "src": "osm"
+  },
+  {
+   "id": "bujanovac",
+   "name_el": "Μπουγιάνοβατς",
+   "kind": "town",
+   "lon": 21.7671,
+   "lat": 42.4598,
+   "src": "osm"
+  },
+  {
+   "id": "presevo",
+   "name_el": "Πρέσεβο",
+   "kind": "town",
+   "lon": 21.6474,
+   "lat": 42.3101,
+   "src": "osm"
+  },
+  {
+   "id": "biljaca",
+   "name_el": "Μπίλιατσα",
+   "kind": "village",
+   "lon": 21.7506,
+   "lat": 42.3554,
+   "src": "osm"
+  },
+  {
+   "id": "samoljica",
+   "name_el": "Σαμόλιτσα",
+   "kind": "village",
+   "lon": 21.7354,
+   "lat": 42.3864,
+   "src": "osm"
+  },
+  {
+   "id": "lukarce",
+   "name_el": "Λούκαρτσε",
+   "kind": "village",
+   "lon": 21.8181,
+   "lat": 42.3723,
+   "src": "osm"
+  },
+  {
+   "id": "algunja",
+   "name_el": "Άλγκουνια",
+   "kind": "village",
+   "lon": 21.8166,
+   "lat": 42.2607,
+   "src": "osm"
+  },
+  {
+   "id": "mamin_brdo",
+   "name_el": "Ύψ. 576 (Μάμιντσε)",
+   "kind": "hill",
+   "lon": 21.7237,
+   "lat": 42.2656,
+   "src": "osm (Маминско брдо, 576 μ.)",
+   "approx": true
+  },
+  {
+   "id": "karabicane",
+   "name_el": "Καραμπίτσανε",
+   "kind": "village",
+   "lon": 21.7418,
+   "lat": 42.2289,
+   "src": "osm"
+  },
+  {
+   "id": "vaksince",
+   "name_el": "Βάξιντσε",
+   "kind": "village",
+   "lon": 21.663,
+   "lat": 42.2061,
+   "src": "osm"
+  },
+  {
+   "id": "tabanovce",
+   "name_el": "Ταμπάνοβτσε",
+   "kind": "village",
+   "lon": 21.7081,
+   "lat": 42.2143,
+   "src": "osm"
+  },
+  {
+   "id": "cetirce",
+   "name_el": "Τσέτιρτσε",
+   "kind": "village",
+   "lon": 21.7614,
+   "lat": 42.2156,
+   "src": "osm"
+  },
+  {
+   "id": "susevo",
+   "name_el": "Σούσεβο",
+   "kind": "village",
+   "lon": 21.7655,
+   "lat": 42.2469,
+   "src": "osm"
+  },
+  {
+   "id": "nikuljane",
+   "name_el": "Νικούλιανε",
+   "kind": "village",
+   "lon": 21.7964,
+   "lat": 42.2168,
+   "src": "osm"
+  },
+  {
+   "id": "celopek",
+   "name_el": "Τσέλοπεκ",
+   "kind": "village",
+   "lon": 21.8259,
+   "lat": 42.2281,
+   "src": "osm"
+  },
+  {
+   "id": "staro_nagoricane",
+   "name_el": "Στάρο Ναγκόριτσανε",
+   "kind": "village",
+   "lon": 21.8294,
+   "lat": 42.199,
+   "src": "osm"
+  },
+  {
+   "id": "mlado_nagoricane",
+   "name_el": "Μλάντο Ναγκόριτσανε",
+   "kind": "village",
+   "lon": 21.8275,
+   "lat": 42.1612,
+   "src": "osm"
+  },
+  {
+   "id": "popovac",
+   "name_el": "Ύψ. Πόποβατς (519)",
+   "kind": "hill",
+   "lon": 21.806,
+   "lat": 42.176,
+   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "approx": true
+  },
+  {
+   "id": "h343",
+   "name_el": "Ύψ. 343 (Τζάμπινα Μαχαλά)",
+   "kind": "hill",
+   "lon": 21.788,
+   "lat": 42.166,
+   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "approx": true
+  },
+  {
+   "id": "prkin_rid",
+   "name_el": "Ύψ. Πρκιν Ριντ (465)",
+   "kind": "hill",
+   "lon": 21.835,
+   "lat": 42.15,
+   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "approx": true
+  },
+  {
+   "id": "srtevica",
+   "name_el": "Σρτέβιτσα",
+   "kind": "hill",
+   "lon": 21.85,
+   "lat": 42.141,
+   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "approx": true
+  },
+  {
+   "id": "golubica",
+   "name_el": "Ύψ. Γκολούμπιτσα (375)",
+   "kind": "hill",
+   "lon": 21.836,
+   "lat": 42.126,
+   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "approx": true
+  },
+  {
+   "id": "zebrnjak",
+   "name_el": "Ζέμπρνιακ",
+   "kind": "hill",
+   "lon": 21.7853,
+   "lat": 42.1491,
+   "src": "osm (μνημείο στην κορυφή)"
+  },
+  {
+   "id": "pcinja",
+   "name_el": "π. Πτσίνια",
+   "kind": "river",
+   "lon": 21.8636,
+   "lat": 42.144,
+   "src": "osm"
+  },
+  {
+   "id": "vojnik",
+   "name_el": "Βόινικ",
+   "kind": "village",
+   "lon": 21.8718,
+   "lat": 42.1589,
+   "src": "osm"
+  },
+  {
+   "id": "strezovce",
+   "name_el": "Στρέζοβτσε",
+   "kind": "village",
+   "lon": 21.873,
+   "lat": 42.1498,
+   "src": "osm"
+  },
+  {
+   "id": "dovezence",
+   "name_el": "Ντοβέζεντσε",
+   "kind": "village",
+   "lon": 21.8997,
+   "lat": 42.121,
+   "src": "osm"
+  },
+  {
+   "id": "kriva_reka",
+   "name_el": "π. Κρίβα Ρέκα",
+   "kind": "river",
+   "lon": 21.909,
+   "lat": 42.12,
+   "src": "osm"
+  },
+  {
+   "id": "klecevce",
+   "name_el": "Κλέτσεβτσε",
+   "kind": "village",
+   "lon": 21.8561,
+   "lat": 42.1163,
+   "src": "osm"
+  },
+  {
+   "id": "kumanovo",
+   "name_el": "Κουμάνοβο",
+   "kind": "town",
+   "lon": 21.7185,
+   "lat": 42.1359,
+   "src": "osm"
+  },
+  {
+   "id": "slupcane",
+   "name_el": "Σλούπτσανε",
+   "kind": "village",
+   "lon": 21.6278,
+   "lat": 42.1733,
+   "src": "osm"
+  },
+  {
+   "id": "recica",
+   "name_el": "Ρέτσιτσα",
+   "kind": "village",
+   "lon": 21.695,
+   "lat": 42.1743,
+   "src": "osm"
+  },
+  {
+   "id": "belo_brdo",
+   "name_el": "Μπέλο Μπρντο",
+   "kind": "hill",
+   "lon": 21.7,
+   "lat": 42.166,
+   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "approx": true
+  },
+  {
+   "id": "gorno_konjare",
+   "name_el": "Γκόρνο Κόνιαρε",
+   "kind": "village",
+   "lon": 21.7273,
+   "lat": 42.1812,
+   "src": "osm"
+  },
+  {
+   "id": "mala_korija",
+   "name_el": "Μάλα Κόρια",
+   "kind": "hill",
+   "lon": 21.728,
+   "lat": 42.196,
+   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "approx": true
+  },
+  {
+   "id": "konjarska",
+   "name_el": "π. Κοΐναρσκα (Κόνιαρσκα)",
+   "kind": "river",
+   "lon": 21.714,
+   "lat": 42.165,
+   "src": "osm"
+  },
+  {
+   "id": "rezanovce",
+   "name_el": "Ρεζάνοβτσε",
+   "kind": "village",
+   "lon": 21.6753,
+   "lat": 42.1574,
+   "src": "osm"
+  },
+  {
+   "id": "opae",
+   "name_el": "Όπαε",
+   "kind": "village",
+   "lon": 21.6548,
+   "lat": 42.1606,
+   "src": "osm"
+  },
+  {
+   "id": "lopate",
+   "name_el": "Λόπατε",
+   "kind": "village",
+   "lon": 21.6642,
+   "lat": 42.1496,
+   "src": "osm"
+  },
+  {
+   "id": "tromedja",
+   "name_el": "Τρόμετζα",
+   "kind": "village",
+   "lon": 21.764,
+   "lat": 42.1348,
+   "src": "osm"
+  },
+  {
+   "id": "biljanovce",
+   "name_el": "Μπιλιάνοβτσε",
+   "kind": "village",
+   "lon": 21.7332,
+   "lat": 42.1101,
+   "src": "osm"
+  },
+  {
+   "id": "supli_kamen",
+   "name_el": "Σούπλι Κάμεν",
+   "kind": "village",
+   "lon": 21.8051,
+   "lat": 42.1038,
+   "src": "osm"
+  },
+  {
+   "id": "orasac",
+   "name_el": "Όρασατς",
+   "kind": "village",
+   "lon": 21.7996,
+   "lat": 42.0627,
+   "src": "osm"
+  },
+  {
+   "id": "novoseljane",
+   "name_el": "Νοβοσέλιανε",
+   "kind": "village",
+   "lon": 21.8539,
+   "lat": 42.0643,
+   "src": "osm"
+  },
+  {
+   "id": "murgas",
+   "name_el": "Μούργκας",
+   "kind": "village",
+   "lon": 21.901,
+   "lat": 42.0693,
+   "src": "osm"
+  },
+  {
+   "id": "kutlibeg",
+   "name_el": "Κουτλίμπεγκ",
+   "kind": "village",
+   "lon": 21.9083,
+   "lat": 42.0505,
+   "src": "osm"
+  },
+  {
+   "id": "gradiste",
+   "name_el": "Γκράντιστε",
+   "kind": "village",
+   "lon": 21.8875,
+   "lat": 42.024,
+   "src": "osm"
+  },
+  {
+   "id": "pezovo",
+   "name_el": "Πέζοβο",
+   "kind": "village",
+   "lon": 21.9272,
+   "lat": 42.044,
+   "src": "osm"
+  },
+  {
+   "id": "pavlesenci",
+   "name_el": "Παβλέσεντσι",
+   "kind": "village",
+   "lon": 21.9015,
+   "lat": 41.9991,
+   "src": "osm"
+  },
+  {
+   "id": "zivinje",
+   "name_el": "Ζίβινιε",
+   "kind": "village",
+   "lon": 21.8091,
+   "lat": 41.9795,
+   "src": "osm"
+  },
+  {
+   "id": "agino_selo",
+   "name_el": "Άγκινο Σέλο",
+   "kind": "village",
+   "lon": 21.681,
+   "lat": 42.048,
+   "src": "osm"
+  },
+  {
+   "id": "studena_bara",
+   "name_el": "Στουντένα Μπάρα",
+   "kind": "village",
+   "lon": 21.7263,
+   "lat": 42.0235,
+   "src": "osm"
+  },
+  {
+   "id": "novo_selo",
+   "name_el": "Νόβο Σέλο",
+   "kind": "village",
+   "lon": 21.6323,
+   "lat": 42.0957,
+   "src": "osm"
+  },
+  {
+   "id": "nikustak",
+   "name_el": "Νίκουστακ",
+   "kind": "village",
+   "lon": 21.5924,
+   "lat": 42.0818,
+   "src": "osm"
+  },
+  {
+   "id": "aracinovo",
+   "name_el": "Αράτσινοβο",
+   "kind": "village",
+   "lon": 21.5578,
+   "lat": 42.0253,
+   "src": "osm"
+  },
+  {
+   "id": "stracin",
+   "name_el": "Στράτσιν",
+   "kind": "village",
+   "lon": 22.0322,
+   "lat": 42.1511,
+   "src": "osm"
+  },
+  {
+   "id": "skopje",
+   "name_el": "Σκόπια",
+   "kind": "town",
+   "lon": 21.4317,
+   "lat": 41.9961,
+   "src": "osm"
+  },
+  {
+   "id": "katlanovo",
+   "name_el": "Κατλάνοβο",
+   "kind": "village",
+   "lon": 21.6809,
+   "lat": 41.8921,
+   "src": "osm"
+  },
+  {
+   "id": "sveti_nikole",
+   "name_el": "Σβέτι Νίκολε",
+   "kind": "town",
+   "lon": 21.9421,
+   "lat": 41.8647,
+   "src": "osm"
+  },
+  {
+   "id": "veles",
+   "name_el": "Βελεσά",
+   "kind": "town",
+   "lon": 21.7706,
+   "lat": 41.7189,
+   "src": "osm"
+  },
+  {
+   "id": "stip",
+   "name_el": "Ιστίπ",
+   "kind": "town",
+   "lon": 22.1936,
+   "lat": 41.7375,
+   "src": "osm"
+  },
+  {
+   "id": "tetovo",
+   "name_el": "Τέτοβο",
+   "kind": "town",
+   "lon": 20.967,
+   "lat": 42.0,
+   "src": "en.wiki"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-10-08",
+   "time_el": "7–9 Οκτωβρίου",
+   "title_el": "Δύο στρατοί σε πορεία σύγκρουσης",
+   "text_el": "Ο Πούτνικ περίμενε τη Στρατιά του Βαρδάρη στο Όβτσε Πόλε και έστειλε την 1η Στρατιά του διαδόχου Αλεξάνδρου νότια από το Βράνιε. Στις 7 Οκτωβρίου η στρατιά πέρασε τα σύνορα σε τρεις φάλαγγες: η Μεραρχία Μοράβα Ι προς το Ταμπάνοβτσε, η Δρίνου Ι προς το Νικούλιανε και η Δούναβη Ι μέσω Άλγκουνιας προς το Τσέλοπεκ· πίσω ακολουθούσαν η Τίμοκ ΙΙ, η Δούναβη ΙΙ και η Μεραρχία Ιππικού. Ο Ζεκί πασάς όμως δεν περίμενε. Στις 8 Οκτωβρίου το Ε΄ και το ΣΤ΄ Σώμα ξεκίνησαν από την περιοχή Ιστίπ–Βελεσών προς βορρά, μέσα από το Όβτσε Πόλε, για να χτυπήσουν το σερβικό αριστερό, ενώ το Ζ΄ Σώμα του Φετχί πασά κρατούσε το Κουμάνοβο. Ανατολικά η σερβική 2η Στρατιά έπιασε το Στράτσιν.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "biljaca",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tabanovce",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "susevo",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "celopek",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "samoljica",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "lukarce",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 21.8,
+     "lat": 42.29,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_timok1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ Ι (2η Στρατιά)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "stracin",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "sveti_nikole",
+     "status": "holding"
+    },
+    {
+     "id": "tr_skopje",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.725,
+     "lat": 42.152,
+     "status": "holding"
+    },
+    {
+     "id": "tr_19",
+     "side": "turkish",
+     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "rezanovce",
+     "status": "holding"
+    },
+    {
+     "id": "tr_13",
+     "side": "turkish",
+     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "gradiste",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_stip",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pavlesenci",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_17",
+     "side": "turkish",
+     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "zivinje",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_bitola",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.86,
+     "lat": 41.93,
+     "status": "advancing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_morava1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.7671,
+       42.4598
+      ],
+      [
+       21.7254,
+       42.4356
+      ],
+      [
+       21.7,
+       42.3
+      ],
+      [
+       21.7081,
+       42.2143
+      ]
+     ]
+    },
+    {
+     "unit": "sr_drina1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.8181,
+       42.3723
+      ],
+      [
+       21.79,
+       42.3
+      ],
+      [
+       21.7655,
+       42.2469
+      ]
+     ]
+    },
+    {
+     "unit": "sr_danube1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.8956,
+       42.3798
+      ],
+      [
+       21.8166,
+       42.2607
+      ],
+      [
+       21.8259,
+       42.2281
+      ]
+     ]
+    },
+    {
+     "unit": "sr_timok2",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "vranje",
+      "bujanovac",
+      "samoljica"
+     ]
+    },
+    {
+     "unit": "sr_danube2",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.8775,
+       42.4872
+      ],
+      [
+       21.8181,
+       42.3723
+      ]
+     ]
+    },
+    {
+     "unit": "sr_timok1",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       22.33,
+       42.2
+      ],
+      [
+       22.0322,
+       42.1511
+      ]
+     ]
+    },
+    {
+     "unit": "tr_13",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "stip",
+      "pavlesenci",
+      "gradiste"
+     ]
+    },
+    {
+     "unit": "tr_17",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       22.15,
+       41.76
+      ],
+      [
+       21.95,
+       41.88
+      ],
+      [
+       21.8091,
+       41.9795
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "kumanovo"
+   ],
+   "frame": [
+    "vranje",
+    "bujanovac",
+    "kumanovo",
+    "stracin",
+    "sveti_nikole",
+    "stip",
+    "veles",
+    "skopje"
+   ],
+   "held": {
+    "serbian": [
+     "vranje",
+     "bujanovac",
+     "presevo",
+     "biljaca",
+     "samoljica",
+     "lukarce",
+     "algunja",
+     "stracin",
+     "tabanovce",
+     "cetirce",
+     "susevo",
+     "nikuljane",
+     "celopek"
+    ],
+    "turkish": [
+     "mlado_nagoricane",
+     "kumanovo",
+     "slupcane",
+     "rezanovce",
+     "zebrnjak",
+     "orasac",
+     "gradiste",
+     "zivinje",
+     "pavlesenci",
+     "skopje",
+     "sveti_nikole",
+     "veles",
+     "stip"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-09",
+   "time_el": "βράδυ 9 Οκτωβρίου",
+   "title_el": "Η παραμονή: οι δύο διατάξεις",
+   "text_el": "Το βράδυ της 9ης Οκτωβρίου η σερβική πρώτη γραμμή απλωνόταν σε 20 χιλιόμετρα: η Μοράβα Ι από το Βάξιντσε ως το Ταμπάνοβτσε και το Τσέτιρτσε, η Δρίνου Ι πιο πίσω, στα υψώματα του Νικούλιανε, και η Δούναβη Ι μπροστά, στο Μλάντο Ναγκόριτσανε, με προφυλακές από το Πόποβατς ως το Πρκιν Ριντ. Τη Σρτέβιτσα, πάνω από την Πτσίνια, την κρατούσαν μόνο τσέτνικ. Τη νύχτα το ΣΤ΄ Σώμα πέρασε την Πτσίνια στο Σούπλι Κάμεν για να πιάσει τη γραμμή Ζέμπρνιακ–Γκολούμπιτσα, το Ε΄ στάθηκε στο Νοβοσέλιανε και ο Ζεκί πασάς στρατοπέδευσε στο Όρασατς. Περίπου 110.000 Σέρβοι με 148 πυροβόλα αντίκριζαν 50–58.000 Οθωμανούς με 164 πυροβόλα.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "biljaca",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tabanovce",
+     "status": "holding"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "nikuljane",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "mlado_nagoricane",
+     "status": "holding"
+    },
+    {
+     "id": "sr_chetniks",
+     "side": "serbian",
+     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "srtevica",
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "mamin_brdo",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.8,
+     "lat": 42.29,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "vojnik",
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ Ι (2η Στρατιά)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "stracin",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "orasac",
+     "status": "holding"
+    },
+    {
+     "id": "tr_albanians",
+     "side": "turkish",
+     "name_el": "Αλβανοί άτακτοι",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "slupcane",
+     "status": "holding"
+    },
+    {
+     "id": "tr_19",
+     "side": "turkish",
+     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "rezanovce",
+     "status": "holding"
+    },
+    {
+     "id": "tr_skopje",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.725,
+     "lat": 42.152,
+     "status": "holding"
+    },
+    {
+     "id": "tr_17",
+     "side": "turkish",
+     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "supli_kamen",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_bitola",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.79,
+     "lat": 42.097,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_13",
+     "side": "turkish",
+     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "novoseljane",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_stip",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kutlibeg",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_danube1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "celopek",
+      "staro_nagoricane",
+      "mlado_nagoricane"
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.8,
+       42.29
+      ],
+      [
+       21.8294,
+       42.199
+      ],
+      [
+       21.8718,
+       42.1589
+      ]
+     ]
+    },
+    {
+     "unit": "sr_timok2",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "samoljica",
+      "mamin_brdo"
+     ]
+    },
+    {
+     "unit": "tr_17",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "zivinje",
+      "supli_kamen"
+     ]
+    },
+    {
+     "unit": "tr_bitola",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       21.86,
+       41.93
+      ],
+      [
+       21.79,
+       42.097
+      ]
+     ]
+    },
+    {
+     "unit": "tr_13",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "gradiste",
+      "novoseljane",
+      "golubica"
+     ]
+    },
+    {
+     "unit": "tr_stip",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "pavlesenci",
+      "kutlibeg"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.663,
+       42.2061
+      ],
+      [
+       21.7081,
+       42.2143
+      ],
+      [
+       21.7614,
+       42.2156
+      ],
+      [
+       21.775,
+       42.205
+      ],
+      [
+       21.7964,
+       42.2168
+      ],
+      [
+       21.806,
+       42.176
+      ],
+      [
+       21.835,
+       42.15
+      ],
+      [
+       21.85,
+       42.141
+      ],
+      [
+       21.866,
+       42.147
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.6278,
+       42.1733
+      ],
+      [
+       21.6753,
+       42.1574
+      ],
+      [
+       21.725,
+       42.152
+      ],
+      [
+       21.758,
+       42.15
+      ],
+      [
+       21.7853,
+       42.1491
+      ],
+      [
+       21.812,
+       42.134
+      ],
+      [
+       21.836,
+       42.126
+      ],
+      [
+       21.858,
+       42.124
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "supli_kamen",
+    "srtevica"
+   ],
+   "frame": [
+    "vaksince",
+    "susevo",
+    "celopek",
+    "vojnik",
+    "kutlibeg",
+    "orasac",
+    "kumanovo",
+    "slupcane"
+   ],
+   "held": {
+    "serbian": [
+     "vranje",
+     "bujanovac",
+     "presevo",
+     "biljaca",
+     "samoljica",
+     "lukarce",
+     "algunja",
+     "mamin_brdo",
+     "stracin",
+     "karabicane",
+     "vaksince",
+     "tabanovce",
+     "cetirce",
+     "susevo",
+     "nikuljane",
+     "celopek",
+     "staro_nagoricane",
+     "mlado_nagoricane",
+     "popovac",
+     "prkin_rid",
+     "srtevica",
+     "vojnik",
+     "strezovce"
+    ],
+    "turkish": [
+     "kumanovo",
+     "slupcane",
+     "recica",
+     "gorno_konjare",
+     "rezanovce",
+     "opae",
+     "lopate",
+     "h343",
+     "zebrnjak",
+     "tromedja",
+     "biljanovce",
+     "golubica",
+     "supli_kamen",
+     "klecevce",
+     "dovezence",
+     "orasac",
+     "novoseljane",
+     "murgas",
+     "kutlibeg",
+     "gradiste",
+     "zivinje",
+     "pavlesenci",
+     "skopje",
+     "sveti_nikole",
+     "veles",
+     "stip"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-10",
+   "time": "11:00",
+   "time_el": "06:00–14:00, 10 Οκτωβρίου",
+   "title_el": "Επίθεση μέσα στην ομίχλη",
+   "text_el": "Το πρωί της 10ης Οκτωβρίου πυκνή ομίχλη σκέπαζε τους λόφους και οι Σέρβοι ανιχνευτές πήραν τις οθωμανικές φάλαγγες για τμήματα που υποχωρούσαν. Η Εφεδρική Μεραρχία Μοναστηρίου πέρασε δυτικά του Ζέμπρνιακ και έφτασε ως το Πόποβατς, μπροστά στο 9ο Σύνταγμα. Η 17η Μεραρχία ανέβηκε από το Σούπλι Κάμεν στην κοιλάδα της Κουμάνιτσας και διέλυσε ένα τάγμα του 18ου Συντάγματος· ο διοικητής του, ταγματάρχης Βελιμίροβιτς, σκοτώθηκε. Στις 10:30 ο Ζεκί πασάς διέταξε γενική επίθεση και στις 11:00 άνοιξαν πυρ οι πυροβολαρχίες του. Η 13η Μεραρχία από τη Γκολούμπιτσα χτύπησε χωρίς επιτυχία το Πρκιν Ριντ, οι τσέτνικ όμως εγκατέλειψαν τη Σρτέβιτσα και το σερβικό ιππικό γύρισε στο Στάρο Ναγκόριτσανε. Η Δρίνου Ι, στο Νικούλιανε, άκουγε τα κανόνια και δεν κινήθηκε.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "biljaca",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tabanovce",
+     "status": "holding"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "nikuljane",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "mlado_nagoricane",
+     "status": "holding"
+    },
+    {
+     "id": "sr_9reg",
+     "side": "serbian",
+     "name_el": "9ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "popovac",
+     "status": "holding"
+    },
+    {
+     "id": "sr_18reg",
+     "side": "serbian",
+     "name_el": "18ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prkin_rid",
+     "status": "holding"
+    },
+    {
+     "id": "sr_chetniks",
+     "side": "serbian",
+     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 21.846,
+     "lat": 42.152,
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "staro_nagoricane",
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "mamin_brdo",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.8,
+     "lat": 42.29,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "orasac",
+     "status": "holding"
+    },
+    {
+     "id": "tr_albanians",
+     "side": "turkish",
+     "name_el": "Αλβανοί άτακτοι",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "slupcane",
+     "status": "holding"
+    },
+    {
+     "id": "tr_19",
+     "side": "turkish",
+     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "rezanovce",
+     "status": "holding"
+    },
+    {
+     "id": "tr_skopje",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.725,
+     "lat": 42.152,
+     "status": "holding"
+    },
+    {
+     "id": "tr_bitola",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.795,
+     "lat": 42.167,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_17",
+     "side": "turkish",
+     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.816,
+     "lat": 42.142,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_13",
+     "side": "turkish",
+     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "golubica",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_stip",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "klecevce",
+     "status": "advancing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_bitola",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       21.79,
+       42.097
+      ],
+      [
+       21.772,
+       42.14
+      ],
+      [
+       21.795,
+       42.167
+      ]
+     ]
+    },
+    {
+     "unit": "tr_17",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       21.8051,
+       42.1038
+      ],
+      [
+       21.812,
+       42.125
+      ],
+      [
+       21.816,
+       42.142
+      ]
+     ]
+    },
+    {
+     "unit": "tr_13",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "golubica",
+      "prkin_rid"
+     ]
+    },
+    {
+     "unit": "tr_stip",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "kutlibeg",
+      "novoseljane",
+      "klecevce"
+     ]
+    },
+    {
+     "unit": "sr_chetniks",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.85,
+       42.141
+      ],
+      [
+       21.846,
+       42.152
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.835,
+       42.16
+      ],
+      [
+       21.8294,
+       42.199
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.663,
+       42.2061
+      ],
+      [
+       21.7081,
+       42.2143
+      ],
+      [
+       21.7614,
+       42.2156
+      ],
+      [
+       21.775,
+       42.205
+      ],
+      [
+       21.7964,
+       42.2168
+      ],
+      [
+       21.806,
+       42.176
+      ],
+      [
+       21.835,
+       42.15
+      ],
+      [
+       21.846,
+       42.152
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.6278,
+       42.1733
+      ],
+      [
+       21.6753,
+       42.1574
+      ],
+      [
+       21.725,
+       42.152
+      ],
+      [
+       21.758,
+       42.15
+      ],
+      [
+       21.795,
+       42.167
+      ],
+      [
+       21.816,
+       42.142
+      ],
+      [
+       21.85,
+       42.141
+      ],
+      [
+       21.858,
+       42.124
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "prkin_rid",
+    "srtevica"
+   ],
+   "frame": [
+    "nikuljane",
+    "staro_nagoricane",
+    "vojnik",
+    "klecevce",
+    "supli_kamen",
+    "zebrnjak",
+    "popovac"
+   ],
+   "held": {
+    "serbian": [
+     "vranje",
+     "bujanovac",
+     "presevo",
+     "biljaca",
+     "samoljica",
+     "lukarce",
+     "algunja",
+     "mamin_brdo",
+     "stracin",
+     "karabicane",
+     "vaksince",
+     "tabanovce",
+     "cetirce",
+     "susevo",
+     "nikuljane",
+     "celopek",
+     "staro_nagoricane",
+     "mlado_nagoricane",
+     "popovac",
+     "prkin_rid",
+     "vojnik",
+     "strezovce"
+    ],
+    "turkish": [
+     "srtevica",
+     "kumanovo",
+     "slupcane",
+     "recica",
+     "gorno_konjare",
+     "rezanovce",
+     "opae",
+     "lopate",
+     "h343",
+     "zebrnjak",
+     "tromedja",
+     "biljanovce",
+     "golubica",
+     "supli_kamen",
+     "klecevce",
+     "dovezence",
+     "orasac",
+     "novoseljane",
+     "murgas",
+     "kutlibeg",
+     "gradiste",
+     "skopje",
+     "sveti_nikole",
+     "veles"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-10",
+   "time": "16:00",
+   "time_el": "12:00–18:00, 10 Οκτωβρίου",
+   "title_el": "Το Ζ΄ Σώμα χτυπά βόρεια του Κουμάνοβου",
+   "text_el": "Στο σερβικό δεξιό το Ζ΄ Σώμα του Φετχί πασά κινήθηκε γύρω στις 12:00. Αλβανοί άτακτοι έδιωξαν το σερβικό ιππικό από το Σλούπτσανε προς το Βάξιντσε. Ως τις 14:00 η Εφεδρική Μεραρχία Σκοπίων και το 55ο Σύνταγμα έφτασαν στη γραμμή Μπέλο Μπρντο–Τσρνο Πόλε, το 56ο στάθηκε στη Ρέτσιτσα, και το 55ο προχώρησε ως το Γκόρνο Κόνιαρε. Στις 15:00 το πυροβολικό της Μοράβα Ι φρέναρε την επίθεση. Στις 16:00 ο ταγματάρχης Μαρίνκοβιτς οδήγησε με δική του πρωτοβουλία το τάγμα του από το 1ο Σύνταγμα σε αντεπίθεση στη Μάλα Κόρια· σκοτώθηκε, αλλά οι Οθωμανοί γύρισαν στις αφετηρίες τους, πίσω από την Κοΐναρσκα. Το βράδυ ενισχύσεις της Δρίνου Ι και της Τίμοκ ΙΙ έφτασαν στο Τσέτιρτσε· η Δούναβη ΙΙ δεν κινήθηκε.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "biljaca",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tabanovce",
+     "status": "holding"
+    },
+    {
+     "id": "sr_1reg",
+     "side": "serbian",
+     "name_el": "1ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mala_korija",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "nikuljane",
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "cetirce",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "mlado_nagoricane",
+     "status": "holding"
+    },
+    {
+     "id": "sr_9reg",
+     "side": "serbian",
+     "name_el": "9ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "popovac",
+     "status": "holding"
+    },
+    {
+     "id": "sr_18reg",
+     "side": "serbian",
+     "name_el": "18ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prkin_rid",
+     "status": "holding"
+    },
+    {
+     "id": "sr_chetniks",
+     "side": "serbian",
+     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 21.846,
+     "lat": 42.152,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "staro_nagoricane",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.8,
+     "lat": 42.29,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "orasac",
+     "status": "holding"
+    },
+    {
+     "id": "tr_albanians",
+     "side": "turkish",
+     "name_el": "Αλβανοί άτακτοι",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 21.645,
+     "lat": 42.19,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_19",
+     "side": "turkish",
+     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "recica",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_skopje",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.716,
+     "lat": 42.176,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_bitola",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.795,
+     "lat": 42.167,
+     "status": "holding"
+    },
+    {
+     "id": "tr_17",
+     "side": "turkish",
+     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.816,
+     "lat": 42.142,
+     "status": "holding"
+    },
+    {
+     "id": "tr_13",
+     "side": "turkish",
+     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "golubica",
+     "status": "holding"
+    },
+    {
+     "id": "tr_stip",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "klecevce",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_albanians",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       21.6278,
+       42.1733
+      ],
+      [
+       21.645,
+       42.19
+      ],
+      [
+       21.663,
+       42.2061
+      ]
+     ]
+    },
+    {
+     "unit": "tr_19",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "rezanovce",
+      "recica"
+     ]
+    },
+    {
+     "unit": "tr_skopje",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       21.725,
+       42.152
+      ],
+      [
+       21.716,
+       42.176
+      ],
+      [
+       21.7273,
+       42.1812
+      ],
+      [
+       21.728,
+       42.196
+      ]
+     ]
+    },
+    {
+     "unit": "sr_1reg",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.722,
+       42.207
+      ],
+      [
+       21.728,
+       42.196
+      ],
+      [
+       21.7273,
+       42.1812
+      ]
+     ]
+    },
+    {
+     "unit": "tr_skopje",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.728,
+       42.196
+      ],
+      [
+       21.7273,
+       42.1812
+      ],
+      [
+       21.722,
+       42.16
+      ]
+     ]
+    },
+    {
+     "unit": "sr_drina1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "nikuljane",
+      "cetirce"
+     ]
+    },
+    {
+     "unit": "sr_timok2",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "mamin_brdo",
+      "cetirce"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.663,
+       42.2061
+      ],
+      [
+       21.7081,
+       42.2143
+      ],
+      [
+       21.728,
+       42.196
+      ],
+      [
+       21.7614,
+       42.2156
+      ],
+      [
+       21.775,
+       42.205
+      ],
+      [
+       21.7964,
+       42.2168
+      ],
+      [
+       21.806,
+       42.176
+      ],
+      [
+       21.835,
+       42.15
+      ],
+      [
+       21.85,
+       42.141
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.6278,
+       42.1733
+      ],
+      [
+       21.695,
+       42.1743
+      ],
+      [
+       21.7,
+       42.166
+      ],
+      [
+       21.716,
+       42.176
+      ],
+      [
+       21.738,
+       42.17
+      ],
+      [
+       21.758,
+       42.15
+      ],
+      [
+       21.795,
+       42.167
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "mala_korija",
+    "gorno_konjare"
+   ],
+   "frame": [
+    "slupcane",
+    "vaksince",
+    "tabanovce",
+    "karabicane",
+    "cetirce",
+    "nikuljane",
+    "kumanovo",
+    "recica",
+    "konjarska"
+   ],
+   "held": {
+    "serbian": [
+     "vranje",
+     "bujanovac",
+     "presevo",
+     "biljaca",
+     "samoljica",
+     "lukarce",
+     "algunja",
+     "mamin_brdo",
+     "stracin",
+     "karabicane",
+     "vaksince",
+     "tabanovce",
+     "cetirce",
+     "susevo",
+     "nikuljane",
+     "celopek",
+     "staro_nagoricane",
+     "mlado_nagoricane",
+     "popovac",
+     "prkin_rid",
+     "srtevica",
+     "vojnik",
+     "strezovce",
+     "mala_korija"
+    ],
+    "turkish": [
+     "kumanovo",
+     "slupcane",
+     "recica",
+     "belo_brdo",
+     "gorno_konjare",
+     "rezanovce",
+     "opae",
+     "lopate",
+     "h343",
+     "zebrnjak",
+     "tromedja",
+     "biljanovce",
+     "golubica",
+     "supli_kamen",
+     "klecevce",
+     "dovezence",
+     "orasac",
+     "novoseljane",
+     "murgas",
+     "kutlibeg",
+     "gradiste",
+     "skopje",
+     "sveti_nikole",
+     "veles"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-10",
+   "time": "17:00",
+   "time_el": "14:00–22:00, 10 Οκτωβρίου",
+   "title_el": "Σρτέβιτσα: η κρίση του σερβικού αριστερού",
+   "text_el": "Γύρω στις 14:00 ο Ζεκί πασάς έριξε μέρος της εφεδρείας του, επτά τάγματα του 5ου Συντάγματος Τυφεκιοφόρων και της Εφεδρικής Μεραρχίας Ιστίπ, μέσω της Σρτέβιτσας προς τον δρόμο Κουμάνοβου–Κρίβα Παλάνκα, για να στραφούν δυτικά και να πάρουν το Μλάντο Ναγκόριτσανε. Το 7ο Σύνταγμα του αντισυνταγματάρχη Γκλίσιτς έφτασε πρώτο: ένα τάγμα πήρε θέση στο Πρκιν Ριντ και δύο ανέβηκαν στη Σρτέβιτσα. Η οθωμανική φάλαγγα προχωρούσε αργά. Στις 17:00 οι Οθωμανοί ύψωσαν λευκές σημαίες και αξιωματικοί τους πλησίασαν· ακολούθησε συμπλοκή, όπου σκοτώθηκε ο Γκλίσιτς, αλλά οι επιτιθέμενοι απωθήθηκαν άτακτα προς την Πτσίνια. Τη νύχτα η Δούναβη Ι κρατούσε ακόμη Πρκιν Ριντ, Σρτέβιτσα και Μλάντο Ναγκόριτσανε.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "biljaca",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tabanovce",
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "cetirce",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "mlado_nagoricane",
+     "status": "holding"
+    },
+    {
+     "id": "sr_9reg",
+     "side": "serbian",
+     "name_el": "9ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "popovac",
+     "status": "holding"
+    },
+    {
+     "id": "sr_18reg",
+     "side": "serbian",
+     "name_el": "18ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prkin_rid",
+     "status": "holding"
+    },
+    {
+     "id": "sr_7reg",
+     "side": "serbian",
+     "name_el": "7ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "srtevica",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_chetniks",
+     "side": "serbian",
+     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 21.846,
+     "lat": 42.152,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "staro_nagoricane",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "nikuljane",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.8,
+     "lat": 42.29,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "orasac",
+     "status": "holding"
+    },
+    {
+     "id": "tr_albanians",
+     "side": "turkish",
+     "name_el": "Αλβανοί άτακτοι",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "slupcane",
+     "status": "holding"
+    },
+    {
+     "id": "tr_19",
+     "side": "turkish",
+     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "rezanovce",
+     "status": "holding"
+    },
+    {
+     "id": "tr_skopje",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.725,
+     "lat": 42.152,
+     "status": "holding"
+    },
+    {
+     "id": "tr_bitola",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.795,
+     "lat": 42.167,
+     "status": "holding"
+    },
+    {
+     "id": "tr_17",
+     "side": "turkish",
+     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.816,
+     "lat": 42.142,
+     "status": "holding"
+    },
+    {
+     "id": "tr_13",
+     "side": "turkish",
+     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "golubica",
+     "status": "firing"
+    },
+    {
+     "id": "tr_stip",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.856,
+     "lat": 42.133,
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_7reg",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.8275,
+       42.1612
+      ],
+      [
+       21.842,
+       42.152
+      ],
+      [
+       21.85,
+       42.141
+      ]
+     ]
+    },
+    {
+     "unit": "tr_stip",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       21.8561,
+       42.1163
+      ],
+      [
+       21.856,
+       42.13
+      ],
+      [
+       21.85,
+       42.141
+      ]
+     ]
+    },
+    {
+     "unit": "tr_stip",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.85,
+       42.141
+      ],
+      [
+       21.862,
+       42.13
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.7964,
+       42.2168
+      ],
+      [
+       21.806,
+       42.176
+      ],
+      [
+       21.835,
+       42.15
+      ],
+      [
+       21.85,
+       42.141
+      ],
+      [
+       21.866,
+       42.147
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.758,
+       42.15
+      ],
+      [
+       21.795,
+       42.167
+      ],
+      [
+       21.816,
+       42.142
+      ],
+      [
+       21.836,
+       42.134
+      ],
+      [
+       21.836,
+       42.126
+      ],
+      [
+       21.858,
+       42.124
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "srtevica"
+   ],
+   "frame": [
+    "nikuljane",
+    "staro_nagoricane",
+    "vojnik",
+    "klecevce",
+    "golubica",
+    "zebrnjak",
+    "popovac"
+   ],
+   "held": {
+    "serbian": [
+     "vranje",
+     "bujanovac",
+     "presevo",
+     "biljaca",
+     "samoljica",
+     "lukarce",
+     "algunja",
+     "mamin_brdo",
+     "stracin",
+     "karabicane",
+     "vaksince",
+     "tabanovce",
+     "cetirce",
+     "susevo",
+     "nikuljane",
+     "celopek",
+     "staro_nagoricane",
+     "mlado_nagoricane",
+     "popovac",
+     "prkin_rid",
+     "srtevica",
+     "vojnik",
+     "strezovce",
+     "mala_korija"
+    ],
+    "turkish": [
+     "kumanovo",
+     "slupcane",
+     "recica",
+     "belo_brdo",
+     "gorno_konjare",
+     "rezanovce",
+     "opae",
+     "lopate",
+     "h343",
+     "zebrnjak",
+     "tromedja",
+     "biljanovce",
+     "golubica",
+     "supli_kamen",
+     "klecevce",
+     "dovezence",
+     "orasac",
+     "novoseljane",
+     "murgas",
+     "kutlibeg",
+     "gradiste",
+     "skopje",
+     "sveti_nikole",
+     "veles"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-11",
+   "time": "10:00",
+   "time_el": "05:30–12:00, 11 Οκτωβρίου",
+   "title_el": "Δεύτερη μέρα: το αριστερό αντέχει",
+   "text_el": "Τη νύχτα οι περισσότεροι έφεδροι της Μεραρχίας Σκοπίων λιποτάκτησαν, μαθαίνοντας ότι η σερβική 3η Στρατιά είχε πάρει την Πρίστινα. Ο Ζεκί πασάς πάντως επέμεινε. Στις 05:30 οι πυροβολαρχίες του ξανάνοιξαν πυρ και στις 10:00 η 13η Μεραρχία και η Εφεδρική Ιστίπ χτύπησαν τη Σρτέβιτσα από νότο και νοτιοδυτικά, ενώ μια φάλαγγα ανέβαινε την αριστερή όχθη της Πτσίνιας προς το Ντοβέζεντσε και το Βόινικ. Η κρίση κορυφώθηκε γύρω στις 11:00. Η Δούναβη ΙΙ όμως είχε ξεκινήσει στις 5 το πρωί· η εμπροσθοφυλακή της έφτασε στις 08:20 στο Στάρο Ναγκόριτσανε και ως το μεσημέρι το 8ο Σύνταγμά της στερέωσε τη Σρτέβιτσα. Η Μεραρχία Ιππικού πέρασε την Πτσίνια και σταμάτησε τη φάλαγγα του Ιστίπ.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "biljaca",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tabanovce",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "vaksince",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "mlado_nagoricane",
+     "status": "holding"
+    },
+    {
+     "id": "sr_9reg",
+     "side": "serbian",
+     "name_el": "9ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "popovac",
+     "status": "holding"
+    },
+    {
+     "id": "sr_18reg",
+     "side": "serbian",
+     "name_el": "18ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prkin_rid",
+     "status": "holding"
+    },
+    {
+     "id": "sr_7reg",
+     "side": "serbian",
+     "name_el": "7ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "srtevica",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.842,
+     "lat": 42.15,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 21.886,
+     "lat": 42.142,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "nikuljane",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "orasac",
+     "status": "holding"
+    },
+    {
+     "id": "tr_albanians",
+     "side": "turkish",
+     "name_el": "Αλβανοί άτακτοι",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "slupcane",
+     "status": "holding"
+    },
+    {
+     "id": "tr_19",
+     "side": "turkish",
+     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "rezanovce",
+     "status": "firing"
+    },
+    {
+     "id": "tr_skopje",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.725,
+     "lat": 42.152,
+     "status": "routed"
+    },
+    {
+     "id": "tr_bitola",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.795,
+     "lat": 42.167,
+     "status": "firing"
+    },
+    {
+     "id": "tr_17",
+     "side": "turkish",
+     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.816,
+     "lat": 42.142,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_13",
+     "side": "turkish",
+     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "golubica",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_stip",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "dovezence",
+     "status": "attacking"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_danube2",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.8,
+       42.29
+      ],
+      [
+       21.8294,
+       42.199
+      ],
+      [
+       21.842,
+       42.15
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.8294,
+       42.199
+      ],
+      [
+       21.8718,
+       42.1589
+      ],
+      [
+       21.886,
+       42.142
+      ]
+     ]
+    },
+    {
+     "unit": "tr_13",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "golubica",
+      "srtevica"
+     ]
+    },
+    {
+     "unit": "tr_17",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       21.816,
+       42.142
+      ],
+      [
+       21.835,
+       42.15
+      ]
+     ]
+    },
+    {
+     "unit": "tr_stip",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       21.8561,
+       42.1163
+      ],
+      [
+       21.8997,
+       42.121
+      ],
+      [
+       21.886,
+       42.142
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.7964,
+       42.2168
+      ],
+      [
+       21.806,
+       42.176
+      ],
+      [
+       21.835,
+       42.15
+      ],
+      [
+       21.85,
+       42.141
+      ],
+      [
+       21.866,
+       42.147
+      ],
+      [
+       21.8718,
+       42.1589
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.758,
+       42.15
+      ],
+      [
+       21.795,
+       42.167
+      ],
+      [
+       21.816,
+       42.142
+      ],
+      [
+       21.836,
+       42.134
+      ],
+      [
+       21.836,
+       42.126
+      ],
+      [
+       21.858,
+       42.124
+      ],
+      [
+       21.8997,
+       42.121
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "srtevica",
+    "vojnik"
+   ],
+   "frame": [
+    "nikuljane",
+    "staro_nagoricane",
+    "vojnik",
+    "dovezence",
+    "kriva_reka",
+    "klecevce",
+    "golubica",
+    "zebrnjak"
+   ],
+   "held": {
+    "serbian": [
+     "vranje",
+     "bujanovac",
+     "presevo",
+     "biljaca",
+     "samoljica",
+     "lukarce",
+     "algunja",
+     "mamin_brdo",
+     "stracin",
+     "karabicane",
+     "vaksince",
+     "tabanovce",
+     "cetirce",
+     "susevo",
+     "nikuljane",
+     "celopek",
+     "staro_nagoricane",
+     "mlado_nagoricane",
+     "popovac",
+     "prkin_rid",
+     "srtevica",
+     "vojnik",
+     "strezovce",
+     "mala_korija"
+    ],
+    "turkish": [
+     "kumanovo",
+     "slupcane",
+     "recica",
+     "belo_brdo",
+     "gorno_konjare",
+     "rezanovce",
+     "opae",
+     "lopate",
+     "h343",
+     "zebrnjak",
+     "tromedja",
+     "biljanovce",
+     "golubica",
+     "supli_kamen",
+     "klecevce",
+     "dovezence",
+     "orasac",
+     "novoseljane",
+     "murgas",
+     "kutlibeg",
+     "gradiste",
+     "skopje",
+     "sveti_nikole",
+     "veles"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-11",
+   "time": "10:30",
+   "time_el": "06:00–11:00, 11 Οκτωβρίου",
+   "title_el": "Η σερβική αντεπίθεση στο κέντρο και δεξιά",
+   "text_el": "Στις 6 το πρωί η Μοράβα Ι και η Τίμοκ ΙΙ πέρασαν στην επίθεση βόρεια του Κουμάνοβου. Το 2ο Σύνταγμα πήρε το Σλούπτσανε, με το 14ο της Τίμοκ ΙΙ να ακολουθεί, και οι Αλβανοί άτακτοι υποχώρησαν δυτικά. Το 13ο Σύνταγμα κατέλαβε στις 07:20 ένα ύψωμα πάνω από το Γκόρνο Κόνιαρε και στις 10:00 το Μπέλο Μπρντο, ενώ το 1ο έφτασε στο Τσρνο Πόλε· γύρω στις 09:30 η 19η Μεραρχία και ό,τι είχε μείνει από την Εφεδρική Σκοπίων σύρθηκαν προς το Κουμάνοβο. Στο κέντρο η Δρίνου Ι κατέβηκε από το Νικούλιανε προς το ύψωμα 343 και το Ζέμπρνιακ. Γύρω στις 10:00–10:30 η Εφεδρική Μεραρχία Μοναστηρίου κατέρρευσε και άρχισε να υποχωρεί προς την Τρόμετζα. Το οθωμανικό μέτωπο είχε σπάσει.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "biljaca",
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "slupcane",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.716,
+     "lat": 42.176,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "h343",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "mlado_nagoricane",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.842,
+     "lat": 42.15,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 21.886,
+     "lat": 42.142,
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "orasac",
+     "status": "holding"
+    },
+    {
+     "id": "tr_albanians",
+     "side": "turkish",
+     "name_el": "Αλβανοί άτακτοι",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 21.6,
+     "lat": 42.16,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_19",
+     "side": "turkish",
+     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.7,
+     "lat": 42.148,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_skopje",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.725,
+     "lat": 42.145,
+     "status": "routed"
+    },
+    {
+     "id": "tr_bitola",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.775,
+     "lat": 42.145,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_17",
+     "side": "turkish",
+     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "zebrnjak",
+     "status": "holding"
+    },
+    {
+     "id": "tr_13",
+     "side": "turkish",
+     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "golubica",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_stip",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "dovezence",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_timok2",
+     "side": "serbian",
+     "kind": "attack",
+     "via": [
+      "vaksince",
+      "slupcane"
+     ]
+    },
+    {
+     "unit": "sr_morava1",
+     "side": "serbian",
+     "kind": "attack",
+     "via": [
+      "tabanovce",
+      "gorno_konjare",
+      "belo_brdo"
+     ]
+    },
+    {
+     "unit": "sr_morava1",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.735,
+       42.205
+      ],
+      [
+       21.716,
+       42.176
+      ]
+     ]
+    },
+    {
+     "unit": "sr_drina1",
+     "side": "serbian",
+     "kind": "attack",
+     "via": [
+      "nikuljane",
+      "popovac",
+      "h343"
+     ]
+    },
+    {
+     "unit": "tr_albanians",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.6278,
+       42.1733
+      ],
+      [
+       21.6,
+       42.16
+      ]
+     ]
+    },
+    {
+     "unit": "tr_19",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.695,
+       42.1743
+      ],
+      [
+       21.7,
+       42.148
+      ]
+     ]
+    },
+    {
+     "unit": "tr_bitola",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.795,
+       42.167
+      ],
+      [
+       21.775,
+       42.145
+      ],
+      [
+       21.764,
+       42.1348
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.6278,
+       42.1733
+      ],
+      [
+       21.7,
+       42.166
+      ],
+      [
+       21.716,
+       42.176
+      ],
+      [
+       21.738,
+       42.17
+      ],
+      [
+       21.788,
+       42.166
+      ],
+      [
+       21.806,
+       42.176
+      ],
+      [
+       21.835,
+       42.15
+      ],
+      [
+       21.85,
+       42.141
+      ],
+      [
+       21.866,
+       42.147
+      ],
+      [
+       21.8718,
+       42.1589
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.6548,
+       42.1606
+      ],
+      [
+       21.6642,
+       42.1496
+      ],
+      [
+       21.7,
+       42.148
+      ],
+      [
+       21.725,
+       42.148
+      ],
+      [
+       21.758,
+       42.15
+      ],
+      [
+       21.7853,
+       42.1491
+      ],
+      [
+       21.816,
+       42.142
+      ],
+      [
+       21.836,
+       42.126
+      ],
+      [
+       21.858,
+       42.124
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "h343",
+    "belo_brdo"
+   ],
+   "frame": [
+    "slupcane",
+    "tabanovce",
+    "nikuljane",
+    "mlado_nagoricane",
+    "zebrnjak",
+    "kumanovo",
+    "lopate"
+   ],
+   "held": {
+    "serbian": [
+     "vranje",
+     "bujanovac",
+     "presevo",
+     "biljaca",
+     "samoljica",
+     "lukarce",
+     "algunja",
+     "mamin_brdo",
+     "stracin",
+     "karabicane",
+     "vaksince",
+     "tabanovce",
+     "cetirce",
+     "susevo",
+     "nikuljane",
+     "celopek",
+     "staro_nagoricane",
+     "mlado_nagoricane",
+     "popovac",
+     "prkin_rid",
+     "srtevica",
+     "vojnik",
+     "strezovce",
+     "mala_korija",
+     "slupcane",
+     "recica",
+     "belo_brdo",
+     "gorno_konjare",
+     "h343"
+    ],
+    "turkish": [
+     "kumanovo",
+     "rezanovce",
+     "opae",
+     "lopate",
+     "zebrnjak",
+     "tromedja",
+     "biljanovce",
+     "golubica",
+     "supli_kamen",
+     "klecevce",
+     "dovezence",
+     "orasac",
+     "novoseljane",
+     "murgas",
+     "kutlibeg",
+     "gradiste",
+     "skopje",
+     "sveti_nikole",
+     "veles"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-11",
+   "time": "15:00",
+   "time_el": "11:00–16:00, 11 Οκτωβρίου",
+   "title_el": "Το Ζέμπρνιακ πέφτει, οι Σέρβοι στο Κουμάνοβο",
+   "text_el": "Με το κέντρο σπασμένο, το 4ο Σύνταγμα της Δρίνου Ι πήρε το οχύρωμα του υψώματος 343 και προχώρησε στη ράχη του Ζέμπρνιακ· ως τις 14:00 το ύψωμα, κλειδί της οθωμανικής θέσης, ήταν σερβικό. Στις 13:30 η 17η Μεραρχία άρχισε να υποχωρεί προς το Σούπλι Κάμεν και μισή ώρα αργότερα η 13η· το Ε΄ Σώμα πέρασε την Πτσίνια προς την Κρίβα Ρέκα. Γύρω στις 15:00 ένα τάγμα του 16ου Συντάγματος της Μοράβα Ι μπήκε στο Κουμάνοβο και λίγο αργότερα ένα του 6ου της Δρίνου Ι. Στις 16:15 η ομάδα της Τίμοκ ΙΙ πήρε το Όπαε και το Λόπατε. Τα υπολείμματα του Ζ΄ Σώματος και της Εφεδρικής Μοναστηρίου έφυγαν νοτιοδυτικά προς τα Σκόπια, αφήνοντας πίσω πυροβόλα και εφόδια.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "biljaca",
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "lopate",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kumanovo",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "zebrnjak",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "golubica",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "srtevica",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "vojnik",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "orasac",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_19",
+     "side": "turkish",
+     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.65,
+     "lat": 42.115,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_skopje",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.69,
+     "lat": 42.12,
+     "status": "routed"
+    },
+    {
+     "id": "tr_bitola",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.765,
+     "lat": 42.115,
+     "status": "routed"
+    },
+    {
+     "id": "tr_17",
+     "side": "turkish",
+     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "supli_kamen",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_13",
+     "side": "turkish",
+     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.85,
+     "lat": 42.1,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_stip",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "klecevce",
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_drina1",
+     "side": "serbian",
+     "kind": "attack",
+     "via": [
+      "h343",
+      "zebrnjak"
+     ]
+    },
+    {
+     "unit": "sr_drina1",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.788,
+       42.166
+      ],
+      [
+       21.745,
+       42.145
+      ],
+      [
+       21.7185,
+       42.1359
+      ]
+     ]
+    },
+    {
+     "unit": "sr_morava1",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.716,
+       42.176
+      ],
+      [
+       21.7185,
+       42.1359
+      ]
+     ]
+    },
+    {
+     "unit": "sr_timok2",
+     "side": "serbian",
+     "kind": "attack",
+     "via": [
+      "slupcane",
+      "opae",
+      "lopate"
+     ]
+    },
+    {
+     "unit": "sr_danube1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "mlado_nagoricane",
+      "prkin_rid",
+      "golubica"
+     ]
+    },
+    {
+     "unit": "tr_19",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.7185,
+       42.1359
+      ],
+      [
+       21.65,
+       42.115
+      ]
+     ]
+    },
+    {
+     "unit": "tr_bitola",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.764,
+       42.1348
+      ],
+      [
+       21.765,
+       42.115
+      ]
+     ]
+    },
+    {
+     "unit": "tr_17",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "zebrnjak",
+      "supli_kamen"
+     ]
+    },
+    {
+     "unit": "tr_13",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.836,
+       42.126
+      ],
+      [
+       21.845,
+       42.112
+      ],
+      [
+       21.85,
+       42.1
+      ]
+     ]
+    },
+    {
+     "unit": "tr_stip",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "kriva_reka",
+      "dovezence",
+      "klecevce"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "via": [
+      "lopate",
+      "kumanovo",
+      "biljanovce",
+      "tromedja",
+      "zebrnjak",
+      "golubica",
+      "pcinja",
+      "vojnik"
+     ]
+    }
+   ],
+   "hot": [
+    "zebrnjak",
+    "kumanovo"
+   ],
+   "frame": [
+    "lopate",
+    "kumanovo",
+    "nikuljane",
+    "mlado_nagoricane",
+    "vojnik",
+    "kriva_reka",
+    "klecevce",
+    "supli_kamen",
+    "biljanovce"
+   ],
+   "held": {
+    "serbian": [
+     "vranje",
+     "bujanovac",
+     "presevo",
+     "biljaca",
+     "samoljica",
+     "lukarce",
+     "algunja",
+     "mamin_brdo",
+     "stracin",
+     "karabicane",
+     "vaksince",
+     "tabanovce",
+     "cetirce",
+     "susevo",
+     "nikuljane",
+     "celopek",
+     "staro_nagoricane",
+     "mlado_nagoricane",
+     "popovac",
+     "prkin_rid",
+     "srtevica",
+     "vojnik",
+     "strezovce",
+     "mala_korija",
+     "kumanovo",
+     "slupcane",
+     "recica",
+     "belo_brdo",
+     "gorno_konjare",
+     "rezanovce",
+     "opae",
+     "lopate",
+     "h343",
+     "zebrnjak",
+     "tromedja",
+     "biljanovce",
+     "golubica"
+    ],
+    "turkish": [
+     "supli_kamen",
+     "klecevce",
+     "dovezence",
+     "orasac",
+     "novoseljane",
+     "murgas",
+     "kutlibeg",
+     "gradiste",
+     "skopje",
+     "sveti_nikole",
+     "veles"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-12",
+   "time_el": "12 Οκτωβρίου",
+   "title_el": "Η Στρατιά του Βαρδάρη διασπάται",
+   "text_el": "Η οθωμανική στρατιά χωρίστηκε στα δύο. Το Ζ΄ Σώμα και μέρος του ΣΤ΄ έφτασαν άτακτα στα Σκόπια, όπου οι έφεδροι σκόρπισαν, και το βράδυ μαζεύτηκαν στο Τέτοβο. Το Ε΄ Σώμα και η 17η Μεραρχία τράβηξαν μέσω Σβέτι Νίκολε και Κατλάνοβου προς τα Βελεσά· κοντά στο Γκράντιστε δύο οθωμανικές φάλαγγες πυροβόλησαν η μία την άλλη, νομίζοντας ότι ήταν Σέρβοι. Οι Σέρβοι προχώρησαν αργά, γιατί το επιτελείο πίστευε ακόμη ότι η κύρια οθωμανική δύναμη βρισκόταν στο Όβτσε Πόλε. Η Μοράβα Ι έφτασε κοντά στο Νίκουστακ, η Δρίνου Ι στο Άγκινο Σέλο, βρίσκοντας στον δρόμο περίπου 40 εγκαταλελειμμένα πυροβόλα, η Δούναβη Ι πέρασε την Πτσίνια ως το Γκράντιστε και το ιππικό, με βουβάλια να σέρνουν τα κανόνια στη λάσπη, ως το Πέζοβο.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "biljaca",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "nikustak",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "novo_selo",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "agino_selo",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.845,
+     "lat": 42.045,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.815,
+     "lat": 42.085,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "pezovo",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "veles",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_19",
+     "side": "turkish",
+     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "skopje",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_skopje",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "skopje",
+     "status": "routed"
+    },
+    {
+     "id": "tr_bitola",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "skopje",
+     "status": "routed"
+    },
+    {
+     "id": "tr_17",
+     "side": "turkish",
+     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "katlanovo",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_13",
+     "side": "turkish",
+     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sveti_nikole",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_stip",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sveti_nikole",
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_19",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.65,
+       42.115
+      ],
+      [
+       21.6323,
+       42.0957
+      ],
+      [
+       21.4317,
+       41.9961
+      ]
+     ]
+    },
+    {
+     "unit": "tr_17",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "supli_kamen",
+      "orasac",
+      "katlanovo",
+      "veles"
+     ]
+    },
+    {
+     "unit": "tr_13",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.85,
+       42.1
+      ],
+      [
+       21.8539,
+       42.0643
+      ],
+      [
+       21.8875,
+       42.024
+      ],
+      [
+       21.9421,
+       41.8647
+      ],
+      [
+       21.7706,
+       41.7189
+      ]
+     ]
+    },
+    {
+     "unit": "tr_hq",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "orasac",
+      "sveti_nikole",
+      "veles"
+     ]
+    },
+    {
+     "unit": "sr_morava1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "kumanovo",
+      "novo_selo",
+      "nikustak"
+     ]
+    },
+    {
+     "unit": "sr_drina1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "zebrnjak",
+      "biljanovce",
+      "agino_selo"
+     ]
+    },
+    {
+     "unit": "sr_danube1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.836,
+       42.126
+      ],
+      [
+       21.8051,
+       42.1038
+      ],
+      [
+       21.845,
+       42.045
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "vojnik",
+      "dovezence",
+      "pezovo"
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "gradiste",
+    "skopje"
+   ],
+   "frame": [
+    "kumanovo",
+    "nikustak",
+    "skopje",
+    "katlanovo",
+    "veles",
+    "sveti_nikole",
+    "pezovo",
+    "vojnik"
+   ],
+   "held": {
+    "serbian": [
+     "vranje",
+     "bujanovac",
+     "presevo",
+     "biljaca",
+     "samoljica",
+     "lukarce",
+     "algunja",
+     "mamin_brdo",
+     "stracin",
+     "karabicane",
+     "vaksince",
+     "tabanovce",
+     "cetirce",
+     "susevo",
+     "nikuljane",
+     "celopek",
+     "staro_nagoricane",
+     "mlado_nagoricane",
+     "popovac",
+     "prkin_rid",
+     "srtevica",
+     "vojnik",
+     "strezovce",
+     "mala_korija",
+     "kumanovo",
+     "slupcane",
+     "recica",
+     "belo_brdo",
+     "gorno_konjare",
+     "rezanovce",
+     "opae",
+     "lopate",
+     "h343",
+     "zebrnjak",
+     "tromedja",
+     "biljanovce",
+     "golubica",
+     "supli_kamen",
+     "klecevce",
+     "dovezence",
+     "orasac",
+     "novoseljane",
+     "murgas",
+     "kutlibeg",
+     "gradiste",
+     "agino_selo",
+     "novo_selo",
+     "nikustak",
+     "pezovo"
+    ],
+    "turkish": [
+     "sveti_nikole",
+     "veles",
+     "stip",
+     "katlanovo",
+     "tetovo"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-13",
+   "time": "17:00",
+   "time_el": "13 Οκτωβρίου",
+   "title_el": "Οι Σέρβοι στα Σκόπια",
+   "text_el": "Στις 13 Οκτωβρίου, γύρω στις 11:30, περίπολοι ιππικού της Μοράβα Ι μπήκαν στα Σκόπια, που οι Οθωμανοί είχαν εγκαταλείψει τη νύχτα της 11ης προς 12η. Οι πρόξενοι της Ρωσίας, της Βρετανίας, της Γαλλίας και της Αυστροουγγαρίας ζήτησαν να μπει γρήγορα ο στρατός, για να σταματήσουν οι λεηλασίες. Το 16ο Σύνταγμα ανέλαβε την πόλη και γύρω στις 17:00 μπήκε ο διάδοχος Αλέξανδρος. Σερβικό ιππικό έφτασε στο Σβέτι Νίκολε. Η μάχη κόστισε στην 1η Στρατιά 687 νεκρούς, 3.208 τραυματίες και 597 αγνοούμενους, σχεδόν τους μισούς στη Μεραρχία Δούναβη Ι. Οι Οθωμανοί έχασαν 98 πυροβόλα και χιλιάδες άνδρες, νεκρούς, τραυματίες και λιποτάκτες. Η Στρατιά του Βαρδάρη, μοιρασμένη ανάμεσα στο Τέτοβο και τα Βελεσά, δεν μπόρεσε να κρατήσει τη γραμμή του Αξιού.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "skopje",
+     "status": "holding"
+    },
+    {
+     "id": "sr_morava1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Μοράβα Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "skopje",
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "aracinovo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_drina1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δρίνου Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "studena_bara",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube1",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη Ι",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pezovo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube2",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "biljanovce",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "sveti_nikole",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "tr_13",
+     "side": "turkish",
+     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "tr_stip",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "tr_17",
+     "side": "turkish",
+     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "tr_19",
+     "side": "turkish",
+     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tetovo",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_skopje",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tetovo",
+     "status": "routed"
+    },
+    {
+     "id": "tr_bitola",
+     "side": "turkish",
+     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tetovo",
+     "status": "routed"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_morava1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "nikustak",
+      "skopje"
+     ]
+    },
+    {
+     "unit": "sr_hq",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "biljaca",
+      "kumanovo",
+      "skopje"
+     ]
+    },
+    {
+     "unit": "sr_timok2",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "novo_selo",
+      "aracinovo"
+     ]
+    },
+    {
+     "unit": "sr_drina1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "agino_selo",
+      "studena_bara"
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "pezovo",
+      "pavlesenci",
+      "sveti_nikole"
+     ]
+    },
+    {
+     "unit": "tr_19",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "skopje",
+      "tetovo"
+     ]
+    },
+    {
+     "unit": "tr_17",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "katlanovo",
+      "veles"
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "skopje"
+   ],
+   "frame": [
+    "tetovo",
+    "skopje",
+    "kumanovo",
+    "pezovo",
+    "sveti_nikole",
+    "veles"
+   ],
+   "held": {
+    "serbian": [
+     "vranje",
+     "bujanovac",
+     "presevo",
+     "biljaca",
+     "samoljica",
+     "lukarce",
+     "algunja",
+     "mamin_brdo",
+     "stracin",
+     "karabicane",
+     "vaksince",
+     "tabanovce",
+     "cetirce",
+     "susevo",
+     "nikuljane",
+     "celopek",
+     "staro_nagoricane",
+     "mlado_nagoricane",
+     "popovac",
+     "prkin_rid",
+     "srtevica",
+     "vojnik",
+     "strezovce",
+     "mala_korija",
+     "kumanovo",
+     "slupcane",
+     "recica",
+     "belo_brdo",
+     "gorno_konjare",
+     "rezanovce",
+     "opae",
+     "lopate",
+     "h343",
+     "zebrnjak",
+     "tromedja",
+     "biljanovce",
+     "golubica",
+     "supli_kamen",
+     "klecevce",
+     "dovezence",
+     "orasac",
+     "novoseljane",
+     "murgas",
+     "kutlibeg",
+     "gradiste",
+     "pavlesenci",
+     "agino_selo",
+     "novo_selo",
+     "nikustak",
+     "pezovo",
+     "aracinovo",
+     "studena_bara",
+     "skopje",
+     "sveti_nikole"
+    ],
+    "turkish": [
+     "veles",
+     "tetovo"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  {
+   "title": "Историјски институт ЈНА, Први балкански рат 1912–1913, књ. 1 (1959): Кумановска операција, прва етапа (velikirat.rs)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-prva-etapa/"
+  },
+  {
+   "title": "Ibid.: Други дан марша Прве армије (22. 10. ν.η.)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-prva-etapa/drugi-dan-marsa-prve-armije/"
+  },
+  {
+   "title": "Ibid.: Борбе бугарске 7 Рилске дивизије и марш-маневар Турака",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-prva-etapa/borbe-bugarske-7-rilske-divizije-i-mars-manevar-turaka/"
+  },
+  {
+   "title": "Ibid.: Обострана ситуација уочи Кумановске битке (διατάξεις, δυνάμεις)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/obostrana-situacija-uoci-kumanovske-bitke/"
+  },
+  {
+   "title": "Ibid.: Развој догађаја на левом крилу Прве српске армије",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/razvoj-dogadaja-na-levom-krilu-prve-srpske-armije/"
+  },
+  {
+   "title": "Ibid.: Расветљивање ситуације пред фронтом Дунавске дивизије I и прелаз турских снага у напад",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/rasvetljivanje-situacije-pred-frontom-dunavske-divizije-i-i-prelaz-turskih-snaga-u-napad/"
+  },
+  {
+   "title": "Ibid.: Увођење резерви (Σρτέβιτσα, 23. 10. ν.η.)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/uvodjenje-rezervi/"
+  },
+  {
+   "title": "Ibid.: Борбе на десном крилу Прве армије",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/borbe-na-desnom-krilu-prve-armije/"
+  },
+  {
+   "title": "Ibid.: Рад Дринске дивизије I и Другог армиског ешелона",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/rad-drinske-divizije-i-drugog-armiskog-esalona/"
+  },
+  {
+   "title": "Ibid.: Обострана процена ситуације и намере другог дана Кумановске битке",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/obostrana-procena-situacije-i-namere-drugog-dana-kumanovske-bitke/"
+  },
+  {
+   "title": "Ibid.: Дејства на левом крилу Прве армије 24 октобра пре подне",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/dejstva-na-levom-krilu-prve-armije-24-oktobra-pre-podne/"
+  },
+  {
+   "title": "Ibid.: Сламање турског отпора на центру и десном крилу Прве армије",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/slamanje-turskog-otpora-na-centru-i-desnom-krilu-prve-armije/"
+  },
+  {
+   "title": "Ibid.: Наступање Прве српске армије 24 октобра после подне",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/nastupanje-prve-srpske-armije-24-oktobra-posle-podne/"
+  },
+  {
+   "title": "Ibid.: Закључак о другом дану битке и преглед губитака Прве армије",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/zakljucak-o-drugom-danu-bitke-i-pregled-gubitaka-prve-armije-u-kumanovskoj-bici/"
+  },
+  {
+   "title": "Ibid.: Наступање Прве армије 25. октобра",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/nastupanje-prve-armije-25-oktobra/"
+  },
+  {
+   "title": "Ibid.: Избијање Прве армије на линију Скопље – Св. Никола",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/izbijanje-prve-armije-na-liniju-skoplje-sv-nikola/"
+  },
+  {
+   "title": "Кумановска битка (sr.wikipedia)",
+   "url": "https://sr.wikipedia.org/wiki/Кумановска_битка"
+  },
+  {
+   "title": "Battle of Kumanovo (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kumanovo"
+  },
+  {
+   "title": "Kumanova Muharebesi (tr.wikipedia)",
+   "url": "https://tr.wikipedia.org/wiki/Kumanova_Muharebesi"
+  },
+  {
+   "title": "Битка при Куманово (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/Битка_при_Куманово"
+  },
+  {
+   "title": "Кумановска битка (mk.wikipedia)",
+   "url": "https://mk.wikipedia.org/wiki/Кумановска_битка"
+  },
+  {
+   "title": "Price, The Balkan Cockpit (1914), archive.org",
+   "url": "https://archive.org/stream/balkancockpitpol00pricuoft/balkancockpitpol00pricuoft_djvu.txt"
+  },
+  {
+   "title": "OpenStreetMap (συντεταγμένες χωριών, Πτσίνια, μνημείο Ζέμπρνιακ)",
+   "url": "https://www.openstreetmap.org/"
+  }
+ ],
+ "date_notes": "Όλες οι ώρες και οι κινήσεις προέρχονται από τη σερβική επίσημη ιστορία (Ιστορικό Ινστιτούτο JNA, 1959), που χρησιμοποιεί το νέο ημερολόγιο· εδώ μετατράπηκαν σε π.η. (−13 ημέρες): 20 Οκτ. ν.η. = 7 Οκτ. π.η. (διάβαση συνόρων), 22 = 9 (παραμονή), 23–24 = 10–11 (μάχη), 25 = 12, 26 = 13 (Σκόπια). (1) Το events.json δίνει για το w1_kumanovo λήξη 12 Οκτωβρίου· όλες οι πηγές (JNA, sr/en/bg/tr.wiki) δίνουν μάχη 10–11 Οκτωβρίου π.η. και είσοδο στο Κουμάνοβο στις 11 Οκτωβρίου γύρω στις 15:00· στις 12 Οκτωβρίου έγινε μόνο η αργή προέλαση χωρίς μάχη. Ο γερμανικός χάρτης του 1913 (Die Schlacht bei Kumanowo, «9.–10. Oktober a. St.») δίνει μία μέρα νωρίτερα· μάλλον μετρά από τις πρώτες επαφές περιπόλων της 9ης. (2) Η κάρτα της μάχης λέει ότι οι στρατοί «συναντήθηκαν» το απόγευμα της 9ης· κατά το JNA η 9η είχε μόνο επαφές περιπόλων, και η μάχη άρχισε το πρωί της 10ης (γενική επίθεση 10:30–11:00). (3) Το w1_skopje (13 Οκτωβρίου) συμφωνεί με το JNA (26 Οκτ. ν.η.)· η δεύτερη ημερομηνία του χάρτη (15 Οκτ.) ίσως αντιστοιχεί στη συγκέντρωση της 3ης Στρατιάς γύρω από τα Σκόπια ως τις 28 Οκτ. ν.η. και στην άφιξη της Μεραρχίας Μοράβα ΙΙ δύο μέρες μετά την είσοδο. (4) Ώρα πτώσης του Ζέμπρνιακ: en/bg.wiki και η κάρτα δίνουν 13:00 (κατά την κάρτα από το 6ο Σύνταγμα)· το JNA γράφει ότι το 4ο Σύνταγμα της Δρίνου Ι βρήκε τη θέση εγκαταλελειμμένη και ότι ως τις 14:00 η αριστερή πτέρυγα της μεραρχίας κρατούσε το Ζέμπρνιακ, ενώ το 6ο Σύνταγμα στράφηκε προς το Κουμάνοβο· η mk.wiki βάζει (χωρίς πηγή) την κατάληψη στις 12:30 της πρώτης μέρας. (5) Είσοδος στο Κουμάνοβο: κάρτα και wiki 15:00 (Μοράβα Ι)· JNA: τάγμα του 16ου (Μοράβα Ι) γύρω στις 15:00 και τάγμα του 6ου (Δρίνου Ι) πριν από τις 15:30.",
+ "notes": "Προσεγγιστικές θέσεις (approx): τα υψώματα Πόποβατς (519), 343, Πρκιν Ριντ (465), Σρτέβιτσα, Γκολούμπιτσα (375), Μπέλο Μπρντο και Μάλα Κόρια δεν υπάρχουν σε τοπωνυμικά ευρετήρια· τοποθετήθηκαν από την περιγραφή του JNA (γραμμή προφυλακών Πόποβατς–Ζεγκλίγκοβσκι Κάμεν–Πρκιν Ριντ–Σρτέβιτσα ως την Πτσίνια, νότια και νοτιοανατολικά του Μλάντο Ναγκόριτσανε· Γκολούμπιτσα «πάνω στην Πτσίνια» στο άκρο της γραμμής Ζέμπρνιακ–Σλάτινα· Μπέλο Μπρντο κοντά στη Ρέτσιτσα, Μάλα Κόρια βόρεια του Γκόρνο Κόνιαρε). Το Ύψ. 576 ταυτίζεται με το «Τσερ (κ. 576)» του JNA επειδή το OSM δίνει εκεί το Маминско брдо με το ίδιο υψόμετρο. Με σκέτες συντεταγμένες (σχηματικά): το Μπουγκάρινιε (θέση Δούναβη ΙΙ και ιππικού στις 8–10 Οκτ.), που δεν βρέθηκε σε ευρετήρια, μπήκε περίπου 15 χλμ. βόρεια του Μλάντο Ναγκόριτσανε σύμφωνα με τις αποστάσεις πορείας του JNA· η κοιλάδα της Κουμάνιτσας, το Τσρνο Πόλε, το Ποτσίβαλοφ Ριντ, το Κίτκα (534), το Ορλόβατς και ο χείμαρρος Πετράσνιτσα· η Εφεδρική Μεραρχία Μοναστηρίου στις 8–9 Οκτ.· η Δούναβη Ι και ΙΙ στο Βέλικι Ριντ στις 12 Οκτ. Τα βέλη των πορειών προσέγγισης (βήμα 1) και των οθωμανικών υποχωρήσεων ακολουθούν τα χωριά που ονομάζει το JNA, όχι πραγματικούς δρόμους. Οι μονάδες των ταγμάτων/συνταγμάτων εμφανίζονται μόνο όπου η πηγή δίνει τη δράση τους. Η σερβική 3η Στρατιά (Πρίστινα) και η 7η βουλγαρική Μεραρχία δεν απεικονίζονται. Δυνάμεις: το JNA δίνει για την 1η Στρατιά στη μάχη 110.130 άνδρες, 148 πυροβόλα, και για τη Στρατιά του Βαρδάρη 49.550–58.400 άνδρες, 164 πυροβόλα· οι Ράτκοβιτς κ.ά. (1972) και η κάρτα δίνουν 132.000 έναντι 65.000. Απώλειες: πίνακας JNA 687 νεκροί, 3.208 τραυματίες, 597 αγνοούμενοι (Δούναβη Ι μόνη 2.143)· οθωμανικές απώλειες αβέβαιες (4.500 κατά Ράτκοβιτς, ~12.000 κατά σερβικούς ισχυρισμούς), 98 πυροβόλα ως τα Σκόπια. Το JNA αναφέρει ότι το Ζ΄ Σώμα και μέρος του ΣΤ΄ συγκεντρώθηκαν στο Τέτοβο το βράδυ της 12ης (π.η.)· οι πρόξενοι στα Σκόπια ζήτησαν να γίνει γρήγορα η είσοδος (το JNA δεν αναφέρει τυπική παράδοση· ο Price γράφει ότι πήγαν στο σερβικό στρατόπεδο για να την παραδώσουν)."
+}
