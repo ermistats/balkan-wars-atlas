@@ -1,0 +1,11 @@
+# Only the viewer goes to Vercel (vercel.json copies its folders into dist/); working files stay here.
+tools/
+serve.py
+README.md
+perf_log.jsonl
+index_next.html
+tiles_dig_shots*/
+tiles_dig_check/
+__pycache__/
+*.pyc
+dist/
