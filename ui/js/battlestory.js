@@ -386,6 +386,8 @@ function bsZones(s){
   const a = document.createElement('canvas'); a.width = nx; a.height = ny;
   const ax = a.getContext('2d'), im = ax.createImageData(nx, ny), D = im.data, ns = X.length, S2 = sides.length;
   const best = new Float64Array(S2), rgb = sides.map(bsRGB);
+  // the Ottoman brown is close to the paper's own colour: a little stronger, so its ground reads as plainly as the others'
+  const boost = sides.map(k => /^(turkish|ottoman)$/.test(k) ? 1.4 : 1);
   for (let j = 0; j < ny; j++){
     const y = y0 + (j + .5) * c;
     for (let i = 0; i < nx; i++){
@@ -395,7 +397,7 @@ function bsZones(s){
       let k = 0; for (let q = 1; q < S2; q++) if (best[q] < best[k]) k = q;
       if (best[k] >= R2) continue;
       const d = Math.sqrt(best[k]), al = Math.min(1, (R - d) / (R * .45)), o = (j * nx + i) * 4;
-      D[o] = rgb[k][0]; D[o + 1] = rgb[k][1]; D[o + 2] = rgb[k][2]; D[o + 3] = Math.round(A * al);
+      D[o] = rgb[k][0]; D[o + 1] = rgb[k][1]; D[o + 2] = rgb[k][2]; D[o + 3] = Math.round(A * boost[k] * al);
     }
   }
   ax.putImageData(im, 0, 0);

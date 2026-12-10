@@ -1,0 +1,3394 @@
+{
+ "id": "lule_burgas",
+ "title_el": "Λουλέ Μπουργκάς–Μπουνάρ Χισάρ: η μεγάλη μάχη της Θράκης",
+ "subtitle_el": "Ανατολική Θράκη · 15–20 Οκτωβρίου 1912",
+ "cover_el": "Μία εβδομάδα μετά τις Σαράντα Εκκλησιές, περίπου 108.000 Βούλγαροι της 1ης και της 3ης Στρατιάς χτύπησαν περίπου 130.000 Οθωμανούς σε μέτωπο σχεδόν 50 χλμ., από το Λουλέ Μπουργκάς ως το Μπουνάρ Χισάρ και το Σογουτζάκ. Ενώ στον βορρά η 2η Ανατολική Στρατιά πίεζε το βουλγαρικό αριστερό, στον νότο η 1η κατέρρευσε. Στην πιο αιματηρή μάχη του Α΄ Βαλκανικού Πολέμου ο οθωμανικός στρατός έχασε όλη την Ανατολική Θράκη εκτός από την Αδριανούπολη και κατέφυγε στις γραμμές της Τσατάλτζας.",
+ "war": 1,
+ "event_ids": [
+  "w1_lule_burgas"
+ ],
+ "card_id": "w1_lule_burgas",
+ "site": "luleburgaz",
+ "sides": [
+  {
+   "key": "bulgarian",
+   "name_el": "1η και 3η βουλγαρική Στρατιά",
+   "commander_el": "Στρατηγός Ράντκο Δημητρίεφ (και Βασίλ Κουτίντσεφ)"
+  },
+  {
+   "key": "turkish",
+   "name_el": "1η και 2η οθωμανική Ανατολική Στρατιά",
+   "commander_el": "Αμπντουλάχ πασάς"
+  }
+ ],
+ "places": [
+  {
+   "id": "kirklareli",
+   "name_el": "Σαράντα Εκκλησιές (Κιρκ Κιλισέ)",
+   "kind": "town",
+   "lon": 27.2236,
+   "lat": 41.737,
+   "src": "osm"
+  },
+  {
+   "id": "babaeski",
+   "name_el": "Μπαμπαέσκι",
+   "kind": "town",
+   "lon": 27.0918,
+   "lat": 41.4303,
+   "src": "osm"
+  },
+  {
+   "id": "luleburgaz",
+   "name_el": "Λουλέ Μπουργκάς",
+   "kind": "town",
+   "lon": 27.3555,
+   "lat": 41.4041,
+   "src": "osm"
+  },
+  {
+   "id": "lb_station",
+   "name_el": "Σταθμός Λουλέ Μπουργκάς",
+   "kind": "rail",
+   "lon": 27.3325,
+   "lat": 41.3554,
+   "src": "osm"
+  },
+  {
+   "id": "ergene",
+   "name_el": "π. Εργίνης",
+   "kind": "river",
+   "lon": 27.3709,
+   "lat": 41.3582,
+   "src": "osm"
+  },
+  {
+   "id": "lb_heights",
+   "name_el": "Υψώματα ανατολικά του Λουλέ Μπουργκάς",
+   "kind": "hill",
+   "lon": 27.4,
+   "lat": 41.385,
+   "src": "εκτίμηση από Ashmead-Bartlett (θέσεις του Δ΄ Σώματος)",
+   "approx": true
+  },
+  {
+   "id": "celaliye",
+   "name_el": "Τζελαλιγιέ",
+   "kind": "village",
+   "lon": 27.366,
+   "lat": 41.5282,
+   "src": "osm"
+  },
+  {
+   "id": "ceylankoy",
+   "name_el": "Τζεϊλάνκιοϊ",
+   "kind": "village",
+   "lon": 27.4323,
+   "lat": 41.552,
+   "src": "osm"
+  },
+  {
+   "id": "turgutbey",
+   "name_el": "Τουρκμπέη (Τουργκούτμπεϊ)",
+   "kind": "village",
+   "lon": 27.3888,
+   "lat": 41.4591,
+   "src": "osm"
+  },
+  {
+   "id": "umurca",
+   "name_el": "Ούμουρτζα",
+   "kind": "village",
+   "lon": 27.4348,
+   "lat": 41.4287,
+   "src": "osm"
+  },
+  {
+   "id": "karaagac",
+   "name_el": "Καραγάτς",
+   "kind": "village",
+   "lon": 27.4768,
+   "lat": 41.5121,
+   "src": "osm"
+  },
+  {
+   "id": "karaagac_heights",
+   "name_el": "Υψώματα ανατολικά του Καραγάτς",
+   "kind": "hill",
+   "lon": 27.5133,
+   "lat": 41.5174,
+   "src": "osm (Göldere Sırtı)· ταύτιση κατά προσέγγιση",
+   "approx": true
+  },
+  {
+   "id": "sakizkoy",
+   "name_el": "Σατίκιοϊ (Σακίζκιοϊ)",
+   "kind": "village",
+   "lon": 27.472,
+   "lat": 41.4383,
+   "src": "osm"
+  },
+  {
+   "id": "ahmetbey",
+   "name_el": "Αχμέτμπεϊ",
+   "kind": "village",
+   "lon": 27.5855,
+   "lat": 41.4406,
+   "src": "osm"
+  },
+  {
+   "id": "evrensekiz",
+   "name_el": "Εβρένσεκιζ",
+   "kind": "village",
+   "lon": 27.4925,
+   "lat": 41.3734,
+   "src": "osm"
+  },
+  {
+   "id": "pasakoy",
+   "name_el": "Πασάκιοϊ",
+   "kind": "village",
+   "lon": 27.6164,
+   "lat": 41.3896,
+   "src": "osm"
+  },
+  {
+   "id": "buyukkaristiran",
+   "name_el": "Καριστιράν",
+   "kind": "town",
+   "lon": 27.543,
+   "lat": 41.3003,
+   "src": "osm"
+  },
+  {
+   "id": "pinarhisar",
+   "name_el": "Μπουνάρ Χισάρ",
+   "kind": "town",
+   "lon": 27.5158,
+   "lat": 41.6255,
+   "src": "osm"
+  },
+  {
+   "id": "erenler",
+   "name_el": "Ερενλέρ",
+   "kind": "village",
+   "lon": 27.5699,
+   "lat": 41.6282,
+   "src": "osm"
+  },
+  {
+   "id": "poyrali",
+   "name_el": "Ποϊραλί",
+   "kind": "village",
+   "lon": 27.5962,
+   "lat": 41.626,
+   "src": "osm"
+  },
+  {
+   "id": "sogucak",
+   "name_el": "Σογουτζάκ",
+   "kind": "village",
+   "lon": 27.6565,
+   "lat": 41.6409,
+   "src": "osm"
+  },
+  {
+   "id": "evrencik",
+   "name_el": "Εβρεντζίκ",
+   "kind": "village",
+   "lon": 27.7127,
+   "lat": 41.6505,
+   "src": "osm"
+  },
+  {
+   "id": "cevizkoy",
+   "name_el": "Τσονγκαρά (Τζεβίζκιοϊ)",
+   "kind": "village",
+   "lon": 27.5936,
+   "lat": 41.5473,
+   "src": "osm"
+  },
+  {
+   "id": "topcukoy",
+   "name_el": "Τοπτσούκιοϊ",
+   "kind": "village",
+   "lon": 27.6868,
+   "lat": 41.5146,
+   "src": "osm"
+  },
+  {
+   "id": "musellim",
+   "name_el": "Μουσελίμ",
+   "kind": "village",
+   "lon": 27.7536,
+   "lat": 41.4877,
+   "src": "osm"
+  },
+  {
+   "id": "vize",
+   "name_el": "Βιζύη",
+   "kind": "town",
+   "lon": 27.767,
+   "lat": 41.5729,
+   "src": "osm"
+  },
+  {
+   "id": "sinanli",
+   "name_el": "Σινανλί",
+   "kind": "village",
+   "lon": 27.7696,
+   "lat": 41.3902,
+   "src": "osm"
+  },
+  {
+   "id": "karamehmet",
+   "name_el": "Καραμεχμέτ",
+   "kind": "village",
+   "lon": 27.7877,
+   "lat": 41.3051,
+   "src": "osm"
+  },
+  {
+   "id": "saray",
+   "name_el": "Σαράι",
+   "kind": "town",
+   "lon": 27.9214,
+   "lat": 41.4427,
+   "src": "osm"
+  },
+  {
+   "id": "corlu",
+   "name_el": "Τσορλού",
+   "kind": "town",
+   "lon": 27.8041,
+   "lat": 41.1591,
+   "src": "osm"
+  },
+  {
+   "id": "catalca",
+   "name_el": "Τσατάλτζα",
+   "kind": "town",
+   "lon": 28.4605,
+   "lat": 41.1437,
+   "src": "osm"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-10-14",
+   "time_el": "13–14 Οκτωβρίου",
+   "title_el": "Ο δρόμος προς το Λουλέ Μπουργκάς",
+   "text_el": "Μετά τη νίκη στις Σαράντα Εκκλησιές οι Βούλγαροι στάθηκαν δύο-τρεις μέρες και έχασαν την επαφή με τον εχθρό. Το βράδυ της 13ης Οκτωβρίου η Οδηγία αρ. 5 έστειλε την 1η Στρατιά του Κουτίντσεφ στη γραμμή Μπαμπαέσκι–Λουλέ Μπουργκάς και την 3η του Δημητρίεφ να υπερφαλαγγίσει το οθωμανικό δεξιό. Από τις 14 οι μεραρχίες κατέβηκαν νότια μέσα στη λάσπη· το βουλγαρικό ιππικό κρατούσε ήδη το Μπαμπαέσκι από τις 12. Απέναντι ο Ναζίμ πασάς αποφάσισε να δώσει μάχη εδώ αντί να υποχωρήσει πίσω από τον Εργίνη: η 1η Ανατολική Στρατιά (Α΄, Β΄ και Δ΄ Σώμα) πιάστηκε στη γραμμή Λουλέ Μπουργκάς–Τουρκμπέη–Καραγάτς, ενώ η 2η του Χαμντί πασά (Γ΄, ΙΖ΄ και ΙΗ΄ Σώμα) μαζευόταν γύρω από τη Βιζύη.",
+   "units": [
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.42,
+     "lat": 41.665,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.36,
+     "lat": 41.615,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.3,
+     "lat": 41.585,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "babaeski",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.13,
+     "lat": 41.47,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 27.2,
+     "lat": 41.4,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "corlu",
+     "status": "holding"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "luleburgaz",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cav",
+     "side": "turkish",
+     "name_el": "Ιππικό Σαλίχ πασά",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "lb_station",
+     "status": "holding"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "turgutbey",
+     "status": "holding"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "karaagac_heights",
+     "status": "holding"
+    },
+    {
+     "id": "tr_3corps",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "vize",
+     "status": "holding"
+    },
+    {
+     "id": "tr_17corps",
+     "side": "turkish",
+     "name_el": "ΙΖ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.8,
+     "lat": 41.43,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_18corps",
+     "side": "turkish",
+     "name_el": "ΙΗ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.86,
+     "lat": 41.5,
+     "status": "advancing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_5div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.2236,
+       41.737
+      ],
+      [
+       27.42,
+       41.665
+      ],
+      [
+       27.5158,
+       41.6255
+      ]
+     ]
+    },
+    {
+     "unit": "bg_4div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.25,
+       41.7
+      ],
+      [
+       27.36,
+       41.615
+      ],
+      [
+       27.4323,
+       41.552
+      ]
+     ]
+    },
+    {
+     "unit": "bg_6div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.21,
+       41.67
+      ],
+      [
+       27.3,
+       41.585
+      ],
+      [
+       27.366,
+       41.5282
+      ]
+     ]
+    },
+    {
+     "unit": "bg_1div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.0918,
+       41.4303
+      ],
+      [
+       27.25,
+       41.42
+      ]
+     ]
+    },
+    {
+     "unit": "bg_cav",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       27.2,
+       41.4
+      ],
+      [
+       27.3,
+       41.39
+      ]
+     ]
+    },
+    {
+     "unit": "tr_17corps",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       27.85,
+       41.38
+      ],
+      [
+       27.8,
+       41.43
+      ],
+      [
+       27.73,
+       41.48
+      ]
+     ]
+    },
+    {
+     "unit": "tr_18corps",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       27.9214,
+       41.4427
+      ],
+      [
+       27.86,
+       41.5
+      ],
+      [
+       27.767,
+       41.5729
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "lb_station",
+      "luleburgaz",
+      "turgutbey",
+      "karaagac_heights"
+     ]
+    }
+   ],
+   "hot": [
+    "luleburgaz"
+   ],
+   "frame": [
+    "kirklareli",
+    "babaeski",
+    "luleburgaz",
+    "pinarhisar",
+    "vize",
+    "sakizkoy"
+   ],
+   "held": {
+    "bulgarian": [
+     "kirklareli",
+     "babaeski"
+    ],
+    "turkish": [
+     "luleburgaz",
+     "lb_station",
+     "lb_heights",
+     "turgutbey",
+     "karaagac",
+     "karaagac_heights",
+     "sakizkoy",
+     "umurca",
+     "ahmetbey",
+     "cevizkoy",
+     "topcukoy",
+     "musellim",
+     "vize",
+     "pasakoy",
+     "evrensekiz",
+     "saray",
+     "corlu"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-15",
+   "time_el": "15 Οκτωβρίου",
+   "title_el": "Οι δύο στρατοί αντιμέτωποι",
+   "text_el": "Στις 15 Οκτωβρίου το βουλγαρικό πεζικό έφτασε μπροστά στην οθωμανική γραμμή, ύστερα από πορεία δύο-τριών ημερών στη λάσπη. Η 3η Στρατιά παρατάχθηκε με την 5η Μεραρχία (Δούναβη) αριστερά στο Μπουνάρ Χισάρ, την 4η (Πρεσλάβου) στο κέντρο απέναντι από το Καραγάτς και την 6η (Βιδινίου) δεξιά, απέναντι από το Τουρκμπέη και το Λουλέ Μπουργκάς· η 1η Στρατιά ερχόταν από το Μπαμπαέσκι. Η 1η Ανατολική Στρατιά, περίπου 65.000 άνδρες, είχε το Δ΄ Σώμα του Αμπούκ πασά στο Λουλέ Μπουργκάς, το Α΄ στο Τουρκμπέη και το Β΄ στον λόφο ανατολικά του Καραγάτς, όπου έγιναν οι πρώτες αψιμαχίες. Ο Αμπντουλάχ πασάς έφυγε βιαστικά για το Σατίκιοϊ, χωρίς καν τις αποσκευές του.",
+   "units": [
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pinarhisar",
+     "status": "holding"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "ceylankoy",
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "celaliye",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.24,
+     "lat": 41.42,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.22,
+     "lat": 41.38,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 27.26,
+     "lat": 41.36,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "sakizkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "luleburgaz",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cav",
+     "side": "turkish",
+     "name_el": "Ιππικό Σαλίχ πασά",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "lb_station",
+     "status": "holding"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "turgutbey",
+     "status": "holding"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "karaagac_heights",
+     "status": "holding"
+    },
+    {
+     "id": "tr_3corps",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "vize",
+     "status": "holding"
+    },
+    {
+     "id": "tr_17corps",
+     "side": "turkish",
+     "name_el": "ΙΖ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.73,
+     "lat": 41.48,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_18corps",
+     "side": "turkish",
+     "name_el": "ΙΗ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.81,
+     "lat": 41.55,
+     "status": "advancing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_1div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.0918,
+       41.4303
+      ],
+      [
+       27.24,
+       41.42
+      ]
+     ]
+    },
+    {
+     "unit": "bg_10div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.13,
+       41.47
+      ],
+      [
+       27.22,
+       41.38
+      ]
+     ]
+    },
+    {
+     "unit": "tr_hq",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       27.8041,
+       41.1591
+      ],
+      [
+       27.66,
+       41.3
+      ],
+      [
+       27.472,
+       41.4383
+      ]
+     ]
+    },
+    {
+     "unit": "bg_4div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "ceylankoy",
+      "karaagac"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "lb_station",
+      "luleburgaz",
+      "turgutbey",
+      "karaagac_heights"
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "celaliye",
+      "ceylankoy",
+      "pinarhisar"
+     ]
+    }
+   ],
+   "hot": [
+    "karaagac"
+   ],
+   "frame": [
+    "babaeski",
+    "celaliye",
+    "pinarhisar",
+    "luleburgaz",
+    "lb_station",
+    "vize",
+    "sakizkoy"
+   ],
+   "held": {
+    "bulgarian": [
+     "kirklareli",
+     "babaeski",
+     "pinarhisar",
+     "celaliye",
+     "ceylankoy"
+    ],
+    "turkish": [
+     "luleburgaz",
+     "lb_station",
+     "lb_heights",
+     "turgutbey",
+     "karaagac",
+     "karaagac_heights",
+     "sakizkoy",
+     "umurca",
+     "ahmetbey",
+     "cevizkoy",
+     "topcukoy",
+     "musellim",
+     "vize",
+     "pasakoy",
+     "evrensekiz"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-16",
+   "time": "14:00",
+   "title_el": "Η λόγχη στο Καραγάτς, η σημαία στο Λουλέ Μπουργκάς",
+   "text_el": "Το πρωί της 16ης Οκτωβρίου, μέσα στη βροχή, το βουλγαρικό πυροβολικό άνοιξε πυρ σε όλο το μέτωπο και η 3η Στρατιά επιτέθηκε. Η 4η Μεραρχία πέρασε τις απότομες όχθες του ρέματος του Καραγάτς και κατέλαβε με τη λόγχη τις πυροβολαρχίες στα υψώματα γύρω από το χωριό: πήρε 36 πυροβόλα, με βαριές απώλειες, αλλά το Β΄ Σώμα κράτησε ανατολικότερα. Δεξιά, η 1η Ταξιαρχία της 6ης Μεραρχίας κατέβηκε από τους λόφους βόρεια του Λουλέ Μπουργκάς· γύρω στις 2 το μεσημέρι η οθωμανική οπισθοφυλακή έμεινε χωρίς φυσίγγια και οι Βούλγαροι ύψωσαν σημαία στο τζαμί. Το ιππικό του Σαλίχ πασά, περίπου 800 άνδρες, έχασε 150 υπερασπίζοντας τον σταθμό. Στο νοτιοδυτικό άκρο έφτασε η 10η Μεραρχία της 1ης Στρατιάς.",
+   "units": [
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.585,
+     "lat": 41.62,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "karaagac",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.385,
+     "lat": 41.48,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_6_1",
+     "side": "bulgarian",
+     "name_el": "1η Ταξ. 6ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "luleburgaz",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.25,
+     "lat": 41.41,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.29,
+     "lat": 41.37,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 27.3,
+     "lat": 41.35,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "sakizkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "lb_heights",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cav",
+     "side": "turkish",
+     "name_el": "Ιππικό Σαλίχ πασά",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "lb_station",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "turgutbey",
+     "status": "holding"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "karaagac_heights",
+     "status": "holding"
+    },
+    {
+     "id": "tr_3corps",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.7,
+     "lat": 41.605,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_17corps",
+     "side": "turkish",
+     "name_el": "ΙΖ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.71,
+     "lat": 41.5,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_18corps",
+     "side": "turkish",
+     "name_el": "ΙΗ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.77,
+     "lat": 41.565,
+     "status": "advancing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_4div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "ceylankoy",
+      "karaagac"
+     ]
+    },
+    {
+     "unit": "bg_6_1",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       27.385,
+       41.445
+      ],
+      [
+       27.3555,
+       41.4041
+      ]
+     ]
+    },
+    {
+     "unit": "bg_6div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       27.366,
+       41.5282
+      ],
+      [
+       27.385,
+       41.48
+      ]
+     ]
+    },
+    {
+     "unit": "bg_10div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.22,
+       41.38
+      ],
+      [
+       27.29,
+       41.37
+      ]
+     ]
+    },
+    {
+     "unit": "bg_5div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.5158,
+       41.6255
+      ],
+      [
+       27.585,
+       41.62
+      ]
+     ]
+    },
+    {
+     "unit": "tr_3corps",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       27.767,
+       41.5729
+      ],
+      [
+       27.7,
+       41.605
+      ]
+     ]
+    },
+    {
+     "unit": "tr_cav",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.3325,
+       41.3554
+      ],
+      [
+       27.37,
+       41.34
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "lb_station",
+      "lb_heights",
+      "turgutbey",
+      "karaagac_heights"
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.3555,
+       41.4041
+      ],
+      [
+       27.37,
+       41.475
+      ],
+      [
+       27.45,
+       41.505
+      ],
+      [
+       27.4768,
+       41.5121
+      ],
+      [
+       27.53,
+       41.585
+      ],
+      [
+       27.5158,
+       41.6255
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "karaagac",
+    "luleburgaz"
+   ],
+   "frame": [
+    "luleburgaz",
+    "lb_station",
+    "celaliye",
+    "karaagac",
+    "pinarhisar",
+    "sakizkoy"
+   ],
+   "held": {
+    "bulgarian": [
+     "kirklareli",
+     "babaeski",
+     "pinarhisar",
+     "erenler",
+     "celaliye",
+     "ceylankoy",
+     "karaagac",
+     "luleburgaz"
+    ],
+    "turkish": [
+     "lb_heights",
+     "turgutbey",
+     "karaagac_heights",
+     "sakizkoy",
+     "umurca",
+     "ahmetbey",
+     "topcukoy",
+     "musellim",
+     "vize",
+     "pasakoy",
+     "evrensekiz"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-16",
+   "time": "15:00",
+   "title_el": "Σογουτζάκ: ο Μαχμούτ Μουχτάρ μπαίνει στη μάχη",
+   "text_el": "Αριστερά, η 5η Μεραρχία προχώρησε από το Μπουνάρ Χισάρ προς το Σογουτζάκ και το Εβρεντζίκ· τμήματά της έφτασαν ως την Τσονγκαρά, μέσα από το κενό ανάμεσα στις δύο οθωμανικές στρατιές. Όμως από τις 5.30 το πρωί το Γ΄ Σώμα του Μαχμούτ Μουχτάρ πασά είχε βγει από τη Βιζύη στον δρόμο του Μπουνάρ Χισάρ. Στις 3 το απόγευμα τέσσερα βουλγαρικά τάγματα χτύπησαν στο ρέμα του Σογουτζάκ και αποκρούστηκαν. Το ΙΖ΄ Σώμα συγκεντρώθηκε στα υψώματα δυτικά του Τοπτσούκιοϊ και το ΙΗ΄ έκλεισε από τις 4.30 το κενό. Νότια, πριν νυχτώσει, η 12η Μεραρχία του Δ΄ Σώματος αντεπιτέθηκε στο Λουλέ Μπουργκάς· οι Βούλγαροι κράτησαν μόνο τη μισή πόλη. Το Β΄ Σώμα προχώρησε ως το σούρουπο και ύστερα απωθήθηκε.",
+   "units": [
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.615,
+     "lat": 41.628,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "karaagac",
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.385,
+     "lat": 41.48,
+     "status": "holding"
+    },
+    {
+     "id": "bg_6_1",
+     "side": "bulgarian",
+     "name_el": "1η Ταξ. 6ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "luleburgaz",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.27,
+     "lat": 41.41,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.3,
+     "lat": 41.365,
+     "status": "holding"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 27.3,
+     "lat": 41.35,
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "sakizkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "lb_heights",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "turgutbey",
+     "status": "holding"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "karaagac_heights",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_3corps",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "sogucak",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_17corps",
+     "side": "turkish",
+     "name_el": "ΙΖ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.651,
+     "lat": 41.515,
+     "status": "holding"
+    },
+    {
+     "id": "tr_18corps",
+     "side": "turkish",
+     "name_el": "ΙΗ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.66,
+     "lat": 41.575,
+     "status": "advancing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_5div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       27.585,
+       41.62
+      ],
+      [
+       27.615,
+       41.628
+      ],
+      [
+       27.645,
+       41.636
+      ]
+     ]
+    },
+    {
+     "unit": "bg_5div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.5158,
+       41.6255
+      ],
+      [
+       27.56,
+       41.58
+      ],
+      [
+       27.5936,
+       41.5473
+      ]
+     ]
+    },
+    {
+     "unit": "tr_3corps",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       27.7,
+       41.605
+      ],
+      [
+       27.6565,
+       41.6409
+      ],
+      [
+       27.635,
+       41.633
+      ]
+     ]
+    },
+    {
+     "unit": "tr_17corps",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       27.71,
+       41.5
+      ],
+      [
+       27.651,
+       41.515
+      ]
+     ]
+    },
+    {
+     "unit": "tr_18corps",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       27.77,
+       41.565
+      ],
+      [
+       27.66,
+       41.575
+      ]
+     ]
+    },
+    {
+     "unit": "tr_4corps",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "lb_heights",
+      "luleburgaz"
+     ]
+    },
+    {
+     "unit": "tr_2corps",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       27.5133,
+       41.5174
+      ],
+      [
+       27.488,
+       41.522
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "lb_station",
+      "lb_heights",
+      "turgutbey",
+      "karaagac_heights"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       27.665,
+       41.66
+      ],
+      [
+       27.6565,
+       41.6409
+      ],
+      [
+       27.655,
+       41.58
+      ],
+      [
+       27.651,
+       41.515
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.37,
+       41.475
+      ],
+      [
+       27.45,
+       41.505
+      ],
+      [
+       27.4768,
+       41.5121
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.62,
+       41.65
+      ],
+      [
+       27.612,
+       41.605
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "sogucak",
+    "luleburgaz"
+   ],
+   "frame": [
+    "luleburgaz",
+    "karaagac",
+    "pinarhisar",
+    "sogucak",
+    "vize",
+    "topcukoy"
+   ],
+   "held": {
+    "bulgarian": [
+     "kirklareli",
+     "babaeski",
+     "pinarhisar",
+     "erenler",
+     "celaliye",
+     "ceylankoy",
+     "karaagac"
+    ],
+    "turkish": [
+     "lb_heights",
+     "turgutbey",
+     "karaagac_heights",
+     "sakizkoy",
+     "umurca",
+     "ahmetbey",
+     "topcukoy",
+     "musellim",
+     "vize",
+     "evrencik",
+     "pasakoy",
+     "evrensekiz"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-17",
+   "time_el": "17 Οκτωβρίου, πρωί–μεσημέρι",
+   "title_el": "Η οθωμανική αντεπίθεση στο Μπουνάρ Χισάρ",
+   "text_el": "Ο Ναζίμ πασάς ήθελε να συντρίψει το βουλγαρικό αριστερό με τη 2η Ανατολική Στρατιά. Στις 17 Οκτωβρίου περίπου 50.000 άνδρες του Γ΄, του ΙΖ΄ και του ΙΗ΄ Σώματος έπεσαν πάνω στην 5η Μεραρχία· ανάμεσα στην Τσονγκαρά και το Σογουτζάκ 101 οθωμανικά τάγματα με 132 πυροβόλα αντιμετώπιζαν 30 βουλγαρικά με 30 πυροβόλα. Τα υψώματα ανάμεσα στα ρέματα Σογουτζάκ και Καραγάτς άλλαξαν χέρια πολλές φορές. Χωρίς πυρομαχικά και με πολλούς αξιωματικούς νεκρούς, οι Βούλγαροι υποχώρησαν 6–7 χλμ. και οχυρώθηκαν στους λόφους ανατολικά του Μπουνάρ Χισάρ. Το ΙΖ΄ Σώμα πήρε τα υψώματα νότια της Τσονγκαράς, ενώ στο Καραγάτς μια πρωινή επίθεση του Β΄ Σώματος απέτυχε. Την ίδια μέρα ο Δημητρίεφ ανέλαβε και τις δύο βουλγαρικές στρατιές.",
+   "units": [
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "erenler",
+     "status": "holding"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "karaagac",
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.385,
+     "lat": 41.48,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_6_1",
+     "side": "bulgarian",
+     "name_el": "1η Ταξ. 6ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "luleburgaz",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.3,
+     "lat": 41.4,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.3,
+     "lat": 41.365,
+     "status": "holding"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 27.3,
+     "lat": 41.35,
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "sakizkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "lb_heights",
+     "status": "holding"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "turgutbey",
+     "status": "holding"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "karaagac_heights",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_3corps",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.615,
+     "lat": 41.622,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_18corps",
+     "side": "turkish",
+     "name_el": "ΙΗ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.625,
+     "lat": 41.585,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_17corps",
+     "side": "turkish",
+     "name_el": "ΙΖ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.59,
+     "lat": 41.535,
+     "status": "attacking"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_3corps",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       27.6565,
+       41.6409
+      ],
+      [
+       27.615,
+       41.622
+      ],
+      [
+       27.585,
+       41.628
+      ]
+     ]
+    },
+    {
+     "unit": "tr_18corps",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       27.66,
+       41.575
+      ],
+      [
+       27.625,
+       41.585
+      ],
+      [
+       27.595,
+       41.598
+      ]
+     ]
+    },
+    {
+     "unit": "tr_17corps",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       27.651,
+       41.515
+      ],
+      [
+       27.59,
+       41.535
+      ],
+      [
+       27.565,
+       41.585
+      ]
+     ]
+    },
+    {
+     "unit": "bg_5div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.615,
+       41.628
+      ],
+      [
+       27.5962,
+       41.626
+      ],
+      [
+       27.5699,
+       41.6282
+      ]
+     ]
+    },
+    {
+     "unit": "tr_2corps",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       27.5133,
+       41.5174
+      ],
+      [
+       27.488,
+       41.515
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "lb_station",
+      "lb_heights",
+      "turgutbey",
+      "karaagac_heights"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       27.635,
+       41.655
+      ],
+      [
+       27.605,
+       41.625
+      ],
+      [
+       27.605,
+       41.59
+      ],
+      [
+       27.59,
+       41.535
+      ],
+      [
+       27.5133,
+       41.5174
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.56,
+       41.65
+      ],
+      [
+       27.5699,
+       41.6282
+      ],
+      [
+       27.56,
+       41.59
+      ],
+      [
+       27.52,
+       41.545
+      ],
+      [
+       27.4768,
+       41.5121
+      ],
+      [
+       27.45,
+       41.505
+      ],
+      [
+       27.37,
+       41.475
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "poyrali",
+    "erenler"
+   ],
+   "frame": [
+    "pinarhisar",
+    "sogucak",
+    "vize",
+    "cevizkoy",
+    "topcukoy",
+    "karaagac"
+   ],
+   "held": {
+    "bulgarian": [
+     "kirklareli",
+     "babaeski",
+     "pinarhisar",
+     "erenler",
+     "celaliye",
+     "ceylankoy",
+     "karaagac"
+    ],
+    "turkish": [
+     "poyrali",
+     "sogucak",
+     "evrencik",
+     "cevizkoy",
+     "topcukoy",
+     "musellim",
+     "vize",
+     "karaagac_heights",
+     "turgutbey",
+     "umurca",
+     "lb_heights",
+     "sakizkoy",
+     "ahmetbey",
+     "pasakoy",
+     "evrensekiz"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-17",
+   "time": "15:40",
+   "time_el": "απόγευμα και νύχτα 17 Οκτωβρίου",
+   "title_el": "Το οθωμανικό αριστερό λυγίζει",
+   "text_el": "Στον νότο η μάχη γύρισε αλλιώς. Η 1η Μεραρχία (Σόφιας) του στρατηγού Τόσεφ απέκρουσε μια εφεδρική οθωμανική μεραρχία και ξαναπήρε το Λουλέ Μπουργκάς σε μάχη σώμα με σώμα. Βουλγαρικά τμήματα έπιασαν τον σιδηροδρομικό σταθμό και πλευροκόπησαν το Δ΄ Σώμα. Βόρεια της πόλης ο ίδιος ο στρατηγός Τένεφ οδήγησε τη 2η Ταξιαρχία της 6ης Μεραρχίας στις θέσεις του Τουρκμπέη, και η εφεδρική Μεραρχία Ουσάκ του Α΄ Σώματος τράπηκε σε φυγή. Γύρω στις 3.40 το Δ΄ Σώμα άρχισε να υποχωρεί. Στις 11 τη νύχτα ο Αμπντουλάχ πασάς διέταξε το Α΄, το Β΄ και το Δ΄ Σώμα να συμπτυχθούν πίσω από το ρέμα της Τσονγκαράς, στη γραμμή Τοπτσούκιοϊ–Τατάρλι–Πασάκιοϊ, και τα μεσάνυχτα μετέφερε το στρατηγείο του στο Αχμέτμπεϊ.",
+   "units": [
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "luleburgaz",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "lb_station",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "turgutbey",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "karaagac",
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "erenler",
+     "status": "holding"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 27.4,
+     "lat": 41.355,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "ahmetbey",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.45,
+     "lat": 41.375,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "umurca",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "karaagac_heights",
+     "status": "holding"
+    },
+    {
+     "id": "tr_3corps",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.615,
+     "lat": 41.622,
+     "status": "holding"
+    },
+    {
+     "id": "tr_18corps",
+     "side": "turkish",
+     "name_el": "ΙΗ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.625,
+     "lat": 41.585,
+     "status": "holding"
+    },
+    {
+     "id": "tr_17corps",
+     "side": "turkish",
+     "name_el": "ΙΖ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.59,
+     "lat": 41.535,
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_1div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       27.3,
+       41.4
+      ],
+      [
+       27.3555,
+       41.4041
+      ]
+     ]
+    },
+    {
+     "unit": "bg_10div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       27.3,
+       41.365
+      ],
+      [
+       27.3325,
+       41.3554
+      ]
+     ]
+    },
+    {
+     "unit": "bg_6div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       27.385,
+       41.48
+      ],
+      [
+       27.3888,
+       41.4591
+      ]
+     ]
+    },
+    {
+     "unit": "bg_cav",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.3,
+       41.35
+      ],
+      [
+       27.3709,
+       41.3582
+      ],
+      [
+       27.4,
+       41.355
+      ]
+     ]
+    },
+    {
+     "unit": "tr_4corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.4,
+       41.385
+      ],
+      [
+       27.45,
+       41.375
+      ]
+     ]
+    },
+    {
+     "unit": "tr_1corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "turgutbey",
+      "umurca"
+     ]
+    },
+    {
+     "unit": "tr_hq",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "sakizkoy",
+      "ahmetbey"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.3325,
+       41.3554
+      ],
+      [
+       27.385,
+       41.4
+      ],
+      [
+       27.3888,
+       41.4591
+      ],
+      [
+       27.45,
+       41.505
+      ],
+      [
+       27.4768,
+       41.5121
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       27.43,
+       41.36
+      ],
+      [
+       27.415,
+       41.4
+      ],
+      [
+       27.4348,
+       41.4287
+      ],
+      [
+       27.5133,
+       41.5174
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       27.635,
+       41.655
+      ],
+      [
+       27.605,
+       41.625
+      ],
+      [
+       27.605,
+       41.59
+      ],
+      [
+       27.59,
+       41.535
+      ],
+      [
+       27.5133,
+       41.5174
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.56,
+       41.65
+      ],
+      [
+       27.5699,
+       41.6282
+      ],
+      [
+       27.56,
+       41.59
+      ],
+      [
+       27.52,
+       41.545
+      ],
+      [
+       27.4768,
+       41.5121
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "luleburgaz",
+    "turgutbey"
+   ],
+   "frame": [
+    "lb_station",
+    "luleburgaz",
+    "turgutbey",
+    "karaagac",
+    "sakizkoy",
+    "ahmetbey",
+    "pasakoy"
+   ],
+   "held": {
+    "bulgarian": [
+     "kirklareli",
+     "babaeski",
+     "luleburgaz",
+     "lb_station",
+     "turgutbey",
+     "celaliye",
+     "ceylankoy",
+     "karaagac",
+     "pinarhisar",
+     "erenler"
+    ],
+    "turkish": [
+     "umurca",
+     "sakizkoy",
+     "karaagac_heights",
+     "ahmetbey",
+     "poyrali",
+     "sogucak",
+     "evrencik",
+     "cevizkoy",
+     "topcukoy",
+     "musellim",
+     "vize",
+     "pasakoy",
+     "evrensekiz"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-18",
+   "time": "08:30",
+   "title_el": "Διάσπαση μέσα στην ομίχλη",
+   "text_el": "Η νυχτερινή σύμπτυξη ξεκίνησε μέσα στο σκοτάδι και τον πανικό των εφέδρων. Τα ξημερώματα της 18ης Οκτωβρίου, μέσα σε πυκνή ομίχλη, η 1η Στρατιά του Κουτίντσεφ χτύπησε το οθωμανικό αριστερό στην κατεύθυνση Λουλέ Μπουργκάς–Σατίκιοϊ. Στις 8.30 η 6η Μεραρχία έπεσε πάνω στο Α΄ Σώμα την ώρα που αποχωρούσε, και η 4η διέσπασε τη γραμμή στο Καραγάτς. Το Α΄ Σώμα απωθήθηκε στο Τατάρλι και από εκεί προς το Σινανλί, το Β΄ στο Τοπτσούκιοϊ, ενώ το Δ΄, με το βουλγαρικό ιππικό στα νώτα του, διαλύθηκε στον δρόμο προς το Τσορλού. Η 6η Μεραρχία έφτασε ως το Σατίκιοϊ, το χθεσινό στρατηγείο του Αμπντουλάχ. Όμως το πυροβολικό καθυστερούσε στη λάσπη και ο Φίτσεφ διέταξε στάση για ανασυγκρότηση: καταδίωξη δεν έγινε.",
+   "units": [
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sakizkoy",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.46,
+     "lat": 41.4,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "evrensekiz",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 27.5,
+     "lat": 41.33,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.545,
+     "lat": 41.545,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "erenler",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "corlu",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "sinanli",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "topcukoy",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "pasakoy",
+     "status": "routed"
+    },
+    {
+     "id": "tr_3corps",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.615,
+     "lat": 41.622,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_18corps",
+     "side": "turkish",
+     "name_el": "ΙΗ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.625,
+     "lat": 41.585,
+     "status": "holding"
+    },
+    {
+     "id": "tr_17corps",
+     "side": "turkish",
+     "name_el": "ΙΖ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.59,
+     "lat": 41.535,
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_6div",
+     "side": "bulgarian",
+     "kind": "pursuit",
+     "via": [
+      "turgutbey",
+      "umurca",
+      "sakizkoy"
+     ]
+    },
+    {
+     "unit": "bg_1div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.3555,
+       41.4041
+      ],
+      [
+       27.46,
+       41.4
+      ]
+     ]
+    },
+    {
+     "unit": "bg_10div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "lb_station",
+      "evrensekiz"
+     ]
+    },
+    {
+     "unit": "bg_cav",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.4,
+       41.355
+      ],
+      [
+       27.5,
+       41.33
+      ]
+     ]
+    },
+    {
+     "unit": "bg_4div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       27.4768,
+       41.5121
+      ],
+      [
+       27.5133,
+       41.5174
+      ],
+      [
+       27.545,
+       41.545
+      ]
+     ]
+    },
+    {
+     "unit": "tr_1corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.4348,
+       41.4287
+      ],
+      [
+       27.645,
+       41.45
+      ],
+      [
+       27.7696,
+       41.3902
+      ]
+     ]
+    },
+    {
+     "unit": "tr_2corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "karaagac_heights",
+      "topcukoy"
+     ]
+    },
+    {
+     "unit": "tr_4corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.45,
+       41.375
+      ],
+      [
+       27.6164,
+       41.3896
+      ]
+     ]
+    },
+    {
+     "unit": "tr_4corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.45,
+       41.375
+      ],
+      [
+       27.543,
+       41.3003
+      ]
+     ]
+    },
+    {
+     "unit": "tr_hq",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.5855,
+       41.4406
+      ],
+      [
+       27.7,
+       41.3
+      ],
+      [
+       27.8041,
+       41.1591
+      ]
+     ]
+    },
+    {
+     "unit": "tr_3corps",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       27.615,
+       41.622
+      ],
+      [
+       27.592,
+       41.627
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       27.615,
+       41.655
+      ],
+      [
+       27.605,
+       41.625
+      ],
+      [
+       27.6,
+       41.585
+      ],
+      [
+       27.5936,
+       41.5473
+      ],
+      [
+       27.6868,
+       41.5146
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.56,
+       41.648
+      ],
+      [
+       27.5699,
+       41.6282
+      ],
+      [
+       27.565,
+       41.59
+      ],
+      [
+       27.545,
+       41.545
+      ],
+      [
+       27.52,
+       41.48
+      ],
+      [
+       27.472,
+       41.4383
+      ],
+      [
+       27.46,
+       41.4
+      ],
+      [
+       27.4925,
+       41.3734
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "sakizkoy",
+    "karaagac_heights"
+   ],
+   "frame": [
+    "luleburgaz",
+    "karaagac",
+    "pinarhisar",
+    "sogucak",
+    "topcukoy",
+    "sinanli",
+    "buyukkaristiran"
+   ],
+   "held": {
+    "bulgarian": [
+     "kirklareli",
+     "babaeski",
+     "luleburgaz",
+     "lb_station",
+     "lb_heights",
+     "turgutbey",
+     "umurca",
+     "sakizkoy",
+     "celaliye",
+     "ceylankoy",
+     "karaagac",
+     "karaagac_heights",
+     "pinarhisar",
+     "erenler"
+    ],
+    "turkish": [
+     "poyrali",
+     "sogucak",
+     "evrencik",
+     "cevizkoy",
+     "topcukoy",
+     "musellim",
+     "vize"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-19",
+   "time": "17:00",
+   "title_el": "Η τελευταία μάχη της 2ης Στρατιάς",
+   "text_el": "Με την 1η Ανατολική Στρατιά σχεδόν εκτός μάχης (της είχαν μείνει 30–35.000 άνδρες), ο Δημητρίεφ στράφηκε βόρεια. Τη νύχτα η 5η Μεραρχία αντεπιτέθηκε στο Γ΄ και στο ΙΖ΄ Σώμα και αποκρούστηκε· κατά τις τουρκικές πηγές έχασε τα τρία τέταρτα των αξιωματικών της. Το πρωί της 19ης Οκτωβρίου η 4η Μεραρχία χτύπησε στην Τσονγκαρά, ενώ μια ταξιαρχία της 3ης Μεραρχίας (Βαλκανικής) έφτασε μέσω Μπουνάρ Χισάρ και πίεσε το οθωμανικό δεξιό. Ο Μαχμούτ Μουχτάρ πασάς αντεπιτέθηκε με την εφεδρική Μεραρχία Σαμψούντας και κράτησε τις θέσεις του, αλλά γύρω στις 5 το απόγευμα τα πυροβόλα του έμειναν χωρίς βλήματα. Ο Ναζίμ πασάς διέταξε υποχώρηση. Οι βουλγαρικές πηγές γράφουν ότι η 4η Μεραρχία πήρε τις θέσεις Καραγάτς–Σογουτζάκ.",
+   "units": [
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "erenler",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_3div_br",
+     "side": "bulgarian",
+     "name_el": "Ταξ. 3ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 27.565,
+     "lat": 41.648,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.565,
+     "lat": 41.54,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.625,
+     "lat": 41.45,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.46,
+     "lat": 41.4,
+     "status": "holding"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "evrensekiz",
+     "status": "holding"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 27.5,
+     "lat": 41.33,
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "corlu",
+     "status": "holding"
+    },
+    {
+     "id": "tr_3corps",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.615,
+     "lat": 41.622,
+     "status": "holding"
+    },
+    {
+     "id": "tr_17corps",
+     "side": "turkish",
+     "name_el": "ΙΖ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.6,
+     "lat": 41.56,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_18corps",
+     "side": "turkish",
+     "name_el": "ΙΗ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "cevizkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "topcukoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "sinanli",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "buyukkaristiran",
+     "status": "routed"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_5div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       27.5699,
+       41.6282
+      ],
+      [
+       27.603,
+       41.627
+      ]
+     ]
+    },
+    {
+     "unit": "bg_3div_br",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       27.5158,
+       41.6255
+      ],
+      [
+       27.565,
+       41.648
+      ],
+      [
+       27.605,
+       41.645
+      ]
+     ]
+    },
+    {
+     "unit": "bg_4div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       27.545,
+       41.545
+      ],
+      [
+       27.565,
+       41.54
+      ],
+      [
+       27.5936,
+       41.5473
+      ]
+     ]
+    },
+    {
+     "unit": "bg_6div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       27.472,
+       41.4383
+      ],
+      [
+       27.5855,
+       41.4406
+      ],
+      [
+       27.625,
+       41.45
+      ]
+     ]
+    },
+    {
+     "unit": "tr_17corps",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       27.6,
+       41.56
+      ],
+      [
+       27.575,
+       41.555
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       27.615,
+       41.655
+      ],
+      [
+       27.605,
+       41.625
+      ],
+      [
+       27.6,
+       41.585
+      ],
+      [
+       27.5936,
+       41.5473
+      ],
+      [
+       27.6868,
+       41.5146
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.58,
+       41.652
+      ],
+      [
+       27.5699,
+       41.6282
+      ],
+      [
+       27.565,
+       41.59
+      ],
+      [
+       27.565,
+       41.54
+      ],
+      [
+       27.55,
+       41.48
+      ],
+      [
+       27.625,
+       41.45
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "cevizkoy",
+    "poyrali"
+   ],
+   "frame": [
+    "pinarhisar",
+    "sogucak",
+    "cevizkoy",
+    "topcukoy",
+    "sakizkoy",
+    "karaagac",
+    "ahmetbey"
+   ],
+   "held": {
+    "bulgarian": [
+     "kirklareli",
+     "babaeski",
+     "luleburgaz",
+     "lb_station",
+     "lb_heights",
+     "turgutbey",
+     "umurca",
+     "sakizkoy",
+     "celaliye",
+     "ceylankoy",
+     "karaagac",
+     "karaagac_heights",
+     "pinarhisar",
+     "erenler"
+    ],
+    "turkish": [
+     "poyrali",
+     "sogucak",
+     "evrencik",
+     "cevizkoy",
+     "topcukoy",
+     "musellim",
+     "vize"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-20",
+   "time_el": "20–21 Οκτωβρίου",
+   "title_el": "Η υποχώρηση προς την Τσατάλτζα",
+   "text_el": "Με τα τελευταία βλήματα, μέσα σε ομίχλη και βροχή, η 2η Ανατολική Στρατιά συμπτύχθηκε με τάξη· ως τη νύχτα της 20ής προς 21η Οκτωβρίου είχε περάσει όλη ανατολικά της Βιζύης, με κατεύθυνση το Σαράι και τις γραμμές της Τσατάλτζας. Τα σώματα της 1ης Στρατιάς έφευγαν άτακτα από κάθε μονοπάτι προς το Τσορλού και τον Εργίνη, ανάμεσα σε πρόσφυγες, και σύντομα τα χτύπησε η χολέρα. Η βουλγαρική διοίκηση δεν αντιλήφθηκε εγκαίρως την υποχώρηση, έχασε την επαφή και περίμενε περίπου πέντε μέρες. Η μάχη κόστισε στους Βουλγάρους 20.162 νεκρούς και τραυματίες, ανάμεσά τους 2.534 νεκρούς· οι Οθωμανοί έχασαν περίπου 22.000 νεκρούς και τραυματίες, 2.800 αιχμαλώτους και 45 πυροβόλα.",
+   "units": [
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.615,
+     "lat": 41.628,
+     "status": "holding"
+    },
+    {
+     "id": "bg_3div_br",
+     "side": "bulgarian",
+     "name_el": "Ταξ. 3ης Μερ.",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 27.605,
+     "lat": 41.645,
+     "status": "holding"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "cevizkoy",
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.625,
+     "lat": 41.45,
+     "status": "holding"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 27.46,
+     "lat": 41.4,
+     "status": "holding"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "evrensekiz",
+     "status": "holding"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 27.5,
+     "lat": 41.33,
+     "status": "holding"
+    },
+    {
+     "id": "tr_3corps",
+     "side": "turkish",
+     "name_el": "Γ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "vize",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_18corps",
+     "side": "turkish",
+     "name_el": "ΙΗ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.84,
+     "lat": 41.545,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_17corps",
+     "side": "turkish",
+     "name_el": "ΙΖ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "musellim",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_2corps",
+     "side": "turkish",
+     "name_el": "Β΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.775,
+     "lat": 41.335,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_1corps",
+     "side": "turkish",
+     "name_el": "Α΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 27.8,
+     "lat": 41.24,
+     "status": "routed"
+    },
+    {
+     "id": "tr_4corps",
+     "side": "turkish",
+     "name_el": "Δ΄ Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "corlu",
+     "status": "routed"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "corlu",
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_3corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.615,
+       41.622
+      ],
+      [
+       27.6565,
+       41.6409
+      ],
+      [
+       27.767,
+       41.5729
+      ],
+      [
+       27.9214,
+       41.4427
+      ]
+     ]
+    },
+    {
+     "unit": "tr_18corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.5936,
+       41.5473
+      ],
+      [
+       27.7,
+       41.56
+      ],
+      [
+       27.84,
+       41.545
+      ]
+     ]
+    },
+    {
+     "unit": "tr_17corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.6,
+       41.56
+      ],
+      [
+       27.6868,
+       41.5146
+      ],
+      [
+       27.7536,
+       41.4877
+      ]
+     ]
+    },
+    {
+     "unit": "tr_2corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "topcukoy",
+      "sinanli",
+      "karamehmet"
+     ]
+    },
+    {
+     "unit": "tr_1corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.7696,
+       41.3902
+      ],
+      [
+       27.8,
+       41.24
+      ]
+     ]
+    },
+    {
+     "unit": "tr_4corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "buyukkaristiran",
+      "corlu"
+     ]
+    },
+    {
+     "unit": "tr_hq",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.8041,
+       41.1591
+      ],
+      [
+       28.15,
+       41.15
+      ],
+      [
+       28.4605,
+       41.1437
+      ]
+     ]
+    },
+    {
+     "unit": "tr_3corps",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       27.9214,
+       41.4427
+      ],
+      [
+       28.25,
+       41.3
+      ],
+      [
+       28.4605,
+       41.1437
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       27.62,
+       41.66
+      ],
+      [
+       27.6565,
+       41.6409
+      ],
+      [
+       27.5936,
+       41.5473
+      ],
+      [
+       27.625,
+       41.45
+      ],
+      [
+       27.46,
+       41.4
+      ],
+      [
+       27.4925,
+       41.3734
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "vize",
+    "corlu"
+   ],
+   "frame": [
+    "luleburgaz",
+    "pinarhisar",
+    "vize",
+    "saray",
+    "corlu",
+    "catalca"
+   ],
+   "held": {
+    "bulgarian": [
+     "kirklareli",
+     "babaeski",
+     "luleburgaz",
+     "lb_station",
+     "lb_heights",
+     "turgutbey",
+     "umurca",
+     "sakizkoy",
+     "celaliye",
+     "ceylankoy",
+     "karaagac",
+     "karaagac_heights",
+     "pinarhisar",
+     "erenler",
+     "poyrali",
+     "sogucak",
+     "cevizkoy"
+    ],
+    "turkish": [
+     "saray",
+     "corlu",
+     "catalca"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Lule Burgas (αγγλική Βικιπαίδεια)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Lule_Burgas"
+  },
+  {
+   "title": "Люлебургаско-Бунархисарска операция (βουλγαρική Βικιπαίδεια)",
+   "url": "https://bg.wikipedia.org/wiki/Люлебургаско-Бунархисарска_операция"
+  },
+  {
+   "title": "Lüleburgaz Muharebesi (τουρκική Βικιπαίδεια)",
+   "url": "https://tr.wikipedia.org/wiki/L%C3%BCleburgaz_Muharebesi"
+  },
+  {
+   "title": "Schlacht von Lüleburgaz (γερμανική Βικιπαίδεια)",
+   "url": "https://de.wikipedia.org/wiki/Schlacht_von_L%C3%BCleburgaz"
+  },
+  {
+   "title": "Μάχη του Λουλέ Μπουργκάς (ελληνική Βικιπαίδεια)",
+   "url": "https://el.wikipedia.org/wiki/Μάχη_του_Λουλέ_Μπουργκάς"
+  },
+  {
+   "title": "Mahmud Muhtar Pascha, Meine Führung im Balkankriege 1912 (Berlin 1913), πλήρες κείμενο",
+   "url": "https://archive.org/stream/meinefuhrungim00mahm/meinefuhrungim00mahm_djvu.txt"
+  },
+  {
+   "title": "E. Ashmead-Bartlett, With the Turks in Thrace (1913), πλήρες κείμενο",
+   "url": "https://archive.org/stream/withturksinthrac00ashmuoft/withturksinthrac00ashmuoft_djvu.txt"
+  },
+  {
+   "title": "H. Wagner, With the Victorious Bulgarians (1913), πλήρες κείμενο",
+   "url": "https://archive.org/stream/withvictoriousbu00wagn/withvictoriousbu00wagn_djvu.txt"
+  },
+  {
+   "title": "Разгромът на турската Източна армия, боевете за Люлебургаз и Бунархисар (bTV)",
+   "url": "https://btvnovinite.bg/balkanskata/boini-deistvia/razgromt-na-turskata-iztochna-armiya-boevete-za-lyuleburgaz-i-bunarhisar.html"
+  },
+  {
+   "title": "Най-кървавата битка от Балканската война (bulgarianhistory.org)",
+   "url": "https://bulgarianhistory.org/naj-kurvavata-bitka-ot-balkanskata-vojna/"
+  },
+  {
+   "title": "Люлебургаско-Бунархисарска операция (BgWars.net)",
+   "url": "http://bgwars.net/p-Liuleburgasko-Bunarhisarska-operatsiya-39"
+  },
+  {
+   "title": "Епичните боеве при Люлебургас–Бунархисар (Bulgarian Times)",
+   "url": "https://bulgariantimes.co.uk/battle-of-luleburgaz-bunarhisar/"
+  },
+  {
+   "title": "Sakızköy, Lüleburgaz (αγγλική Βικιπαίδεια· παλιό όνομα Satık köy)",
+   "url": "https://en.wikipedia.org/wiki/Sak%C4%B1zk%C3%B6y,_L%C3%BCleburgaz"
+  },
+  {
+   "title": "OpenStreetMap (συντεταγμένες χωριών, ρεμάτων και σταθμών μέσω Overpass)",
+   "url": "https://www.openstreetmap.org/"
+  }
+ ],
+ "date_notes": "Η αφήγηση ακολουθεί το events.json (w1_lule_burgas: 15–20 Οκτωβρίου π.η. = 28 Οκτωβρίου–2 Νοεμβρίου ν.η.) και την κάρτα της μάχης· δεν βρέθηκε ουσιαστική σύγκρουση. Το 1ο βήμα (13–14 Οκτωβρίου) δείχνει την προσέγγιση, πριν από την αρχή της μάχης κατά το events.json· εκείνες τις μέρες ο Αμπντουλάχ πασάς είχε ακόμη το στρατηγείο του στο Τσορλού (Ashmead-Bartlett, 27 Οκτ. ν.η.). Αποκλίσεις μέσα στις πηγές: (α) Η είσοδος στο Λουλέ Μπουργκάς: η βουλγαρική Βικιπαίδεια τη βάζει το βράδυ της πρώτης μέρας (28 Οκτ. ν.η. = 15 π.η.), ο αυτόπτης Ashmead-Bartlett γύρω στις 14:00 της 29 Οκτ. ν.η. (16 π.η.), η τουρκική Βικιπαίδεια στις 30 Οκτ. ν.η. (17 π.η.)· οι βουλγαρικές αφηγήσεις (bTV, bulgarianhistory) λύνουν τη διαφορά: η 1η Ταξιαρχία της 6ης Μεραρχίας μπήκε στις 16 π.η., δέχτηκε αντεπίθεση και η 1η Μεραρχία ξαναπήρε την πόλη στις 17 π.η. Αυτό ακολουθεί η ιστορία. (β) Η διάσπαση στο Σατίκιοϊ: 31 Οκτ. ν.η. = 18 π.η. (αγγλική Βικιπαίδεια, bTV), ενώ μία ιστοσελίδα τη βάζει 1 Νοεμβρίου ν.η. (γ) Το τέλος: η κάρτα και η αγγλική Βικιπαίδεια δίνουν τη γενική υποχώρηση τη νύχτα 19/20 π.η. (1–2 Νοεμ. ν.η.)· η τουρκική Βικιπαίδεια τη σταδιακή σύμπτυξη της 2ης Στρατιάς ως τη νύχτα 20/21 π.η. (2–3 Νοεμ. ν.η.) και η γερμανική Βικιπαίδεια ξεκινά τη μάχη στις 29 Οκτ. ν.η. (δ) Οι βουλγαρικές ιστοσελίδες χρονολογούν την «επιχείρηση» 14–20 ή 15–19 Οκτωβρίου π.η. (ε) Ο Wagner (ν.η.) βάζει την κατάρρευση του οθωμανικού αριστερού στις 30 Οκτ. και μια τελευταία οθωμανική επίθεση στις 2 Νοεμ., μία μέρα αργότερα από τις άλλες πηγές· δεν χρησιμοποιήθηκε για ημερομηνίες. Οι ώρες: 05:30 έξοδος του Γ΄ Σώματος από τη Βιζύη, 16:30 είσοδος του ΙΗ΄ Σώματος στο κενό και μεσάνυχτα 17/18 μετακίνηση του στρατηγείου στο Αχμέτμπεϊ (Mahmud Muhtar)· 14:00 Λουλέ Μπουργκάς (Ashmead-Bartlett)· 15:00 επίθεση της 5ης Μεραρχίας, 15:40 υποχώρηση του Δ΄ Σώματος, 23:00 διαταγή σύμπτυξης, 08:30 επίθεση της 6ης Μεραρχίας, 17:00 εξάντληση πυρομαχικών (τουρκική Βικιπαίδεια).",
+ "notes": "Οι θέσεις των οθωμανικών σωμάτων στηρίζονται στο ημερολόγιο-απομνημόνευμα του Μαχμούτ Μουχτάρ πασά (Meine Führung im Balkankriege, με τις διαταγές και αναφορές της 2ης Ανατολικής Στρατιάς) και στον αυτόπτη Ashmead-Bartlett: Δ΄ Σώμα στο Λουλέ Μπουργκάς, Α΄ στο Τουρκμπέη, Β΄ στον λόφο ανατολικά του Καραγάτς, Γ΄ από τη Βιζύη στο ρέμα του Σογουτζάκ, ΙΖ΄ στα υψώματα 3 χλμ. δυτικά του Τοπτσούκιοϊ και μετά νότια της Τσονγκαράς, ΙΗ΄ στο κενό ανάμεσά τους· οι συγκεκριμένες συντεταγμένες είναι σχηματικές. Οι βουλγαρικές μεραρχίες τοποθετούνται κατά τη βουλγαρική Βικιπαίδεια και τις βουλγαρικές αφηγήσεις (5η στο Μπουνάρ Χισάρ, 4η στο Καραγάτς, 6η στο Τουρκμπέη–Λουλέ Μπουργκάς, 10η στο νοτιοδυτικό άκρο, 1η στο Λουλέ Μπουργκάς). Σχηματικά είναι: οι αφετηρίες των βουλγαρικών μεραρχιών στις 14–15 Οκτωβρίου (Τζελαλιγιέ, Τζεϊλάνκιοϊ), όλες οι θέσεις της 1ης και της 10ης Μεραρχίας και του βουλγαρικού ιππικού μετά τις 17 Οκτωβρίου, η διαδρομή της ταξιαρχίας της 3ης Μεραρχίας, οι θέσεις του ΙΖ΄ και του ΙΗ΄ Σώματος πριν από τη μάχη και οι γραμμές μετώπου. Κατά προσέγγιση: τα «Υψώματα ανατολικά του Καραγάτς» (στη ράχη Göldere Sırtı) και τα «Υψώματα ανατολικά του Λουλέ Μπουργκάς» (θέσεις του Δ΄ Σώματος). Ταυτίσεις: Σατίκιοϊ (Сатъкьой) = σημερινό Sakızköy, που αρχικά λεγόταν Satık köy· Τσονγκαρά = Cevizköy (τουρκική Βικιπαίδεια)· Τουρκ Μπέη = Turgutbey. Το Τατάρλι της οθωμανικής γραμμής Τοπτσούκιοϊ–Τατάρλι–Πασάκιοϊ δεν ταυτίστηκε (η τουρκική Βικιπαίδεια το συνδέει λανθασμένα με χωριό κοντά στη Ραιδεστό)· σχεδιάζεται ανάμεσα στο Τοπτσούκιοϊ και το Πασάκιοϊ, και εκεί τοποθετείται και η 6η Μεραρχία στις 19–20 Οκτωβρίου. Τα ρέματα Σογουτζάκ, Καραγάτς, Ποϊραλί και Τσονγκαρά δεν σχεδιάζονται· η θέση τους συνάγεται από τα χωριά (ρέουν προς τα νοτιοδυτικά, προς τον Εργίνη). Αμφισβητούμενα: η τουρκική Βικιπαίδεια γράφει ότι το Γ΄ Σώμα ξαναπήρε το Μπουνάρ Χισάρ στις 18 Οκτωβρίου π.η., αλλά οι διαταγές του ίδιου του Μαχμούτ Μουχτάρ δείχνουν τους Βουλγάρους να κρατούν θέση δυτικά του ρέματος του Καραγάτς κοντά στο Ποϊραλί και οι βουλγαρικές πηγές την 5η Μεραρχία στους λόφους ανατολικά της πόλης· η ιστορία κρατά την πόλη βουλγαρική. Η επίθεση της 4ης Μεραρχίας στις 19 Οκτωβρίου πέτυχε κατά τις βουλγαρικές πηγές και αποκρούστηκε κατά τις τουρκικές. Ο Wagner (Kavakdere, Τσερκέζκιοϊ) δεν ταιριάζει με τις άλλες πηγές και δεν χρησιμοποιήθηκε. Αριθμοί: Βούλγαροι 107.386–108.000 με 360 πυροβόλα και 116 πολυβόλα· Οθωμανοί 126.000–130.000 με 342 πυροβόλα· βουλγαρικές απώλειες 20.162 (νεκροί 2.534 ή 2.536)· οθωμανικές περίπου 22.000 νεκροί και τραυματίες (25–30.000 κατά βουλγαρικές πηγές), 2.800 αιχμάλωτοι, 45 πυροβόλα (42 ή 50 σε άλλες πηγές). Τα 36 πυροβόλα του Καραγάτς δίνονται από την αγγλική Βικιπαίδεια και βουλγαρικές αφηγήσεις."
+}
