@@ -27,6 +27,8 @@ async function initTours(){
   const j = await getJ('history/tours.json', null);
   const arr = Array.isArray(j) ? j : j && Array.isArray(j.tours) ? j.tours : [];
   TOUR.list = arr.filter(t => t && t.id && Array.isArray(t.steps) && t.steps.length);
+  // 3.23: the battle stories (battlestory.js) run in the same player: the map at the battlefield, the units drawn
+  if (typeof bsLoad === 'function') TOUR.list.push(...await bsLoad());
   TOUR.list.forEach(t => TOUR.byId[t.id] = t);
   // language switch in the History tab: repaint the card and the list
   const ls = $('#langSeg'); if (ls) ls.addEventListener('click', () => setTimeout(tourRepaint, 0));
@@ -50,8 +52,9 @@ function renderTours(){
   const el = $('#toursBody'); if (!el) return;
   if (!TOUR.list.length){ el.innerHTML = `<p class="hint pad">${esc(tu('none'))}</p>`; return; }
   // the main story of each war first (tours.json "main", else the war's first tour), then the others grouped by war
-  const wars = [...new Set(TOUR.list.map(t => String(t.war || 'all')))];
-  const mains = wars.map(w => TOUR.list.find(t => String(t.war || 'all') === w && t.main) || TOUR.list.find(t => String(t.war || 'all') === w));
+  const TL_ = TOUR.list.filter(t => t.kind !== 'battle'), BL_ = TOUR.list.filter(t => t.kind === 'battle');
+  const wars = [...new Set(TL_.map(t => String(t.war || 'all')))];
+  const mains = wars.map(w => TL_.find(t => String(t.war || 'all') === w && t.main) || TL_.find(t => String(t.war || 'all') === w));
   const play = '<svg viewBox="0 0 20 20"><path d="M7 4.5 13.5 10 7 15.5z"/></svg>';
   const meta = t => `<b>${t.steps.length}</b> ${esc(tu('steps'))} · ~${t.minutes || Math.max(2, Math.round(t.steps.length * .6))} ${esc(tu('min'))}`;
   const liveTxt = t => `${esc(tu('running'))} · ${TOUR.idx + 1}/${t.steps.length}`;
@@ -86,8 +89,9 @@ function renderTours(){
     </article>`;
   }
   h += '</div>';
+  if (BL_.length && typeof bsListHTML === 'function') h += bsListHTML(BL_, liveTxt, meta);
   for (const w of wars){
-    const subs = TOUR.list.filter(t => String(t.war || 'all') === w && !mains.includes(t));
+    const subs = TL_.filter(t => String(t.war || 'all') === w && !mains.includes(t));
     if (!subs.length) continue;
     h += `<div class="tr-sech w${esc(w)}"><i></i>${esc(tourWarName(w))} · ${esc(tu('moreSubs'))}<em>${subs.length}</em></div><ol class="tr-subs">`;
     for (const t of subs){
@@ -151,6 +155,7 @@ function exitTour(){
   const sv = TOUR.saved || {};
   TOUR.on = false; TOUR.auto = false; stopAutoTimer(); clearTimeout(TOUR.flyT);
   tourClearMarks();
+  if (typeof bsClear === 'function') bsClear();
   if (typeof setHighlight === 'function') setHighlight(null);
   if (typeof playClose === 'function' && !sv.playWasOn && typeof PLAYBACK !== 'undefined' && PLAYBACK.on) try { playClose(); } catch (err){ console.error(err); }
   if (!sv.stageWasOn && typeof STG !== 'undefined' && STG.on && typeof stageOff === 'function') stageOff();
@@ -175,7 +180,9 @@ function goStep(i){
   // the map on that day: playback when present (it shows both wars by date), else the step's war + the nearest stage
   const w = String(s.war || t.war || 'all');
   if (typeof setWar === 'function' && WAR !== (['1', '2'].includes(w) ? w : 'all')) setWar(w);
-  if (s.date_os && typeof playSetDate === 'function'){
+  if (t.kind === 'battle'){
+    if (typeof bsStep === 'function') bsStep(t, i);
+  } else if (s.date_os && typeof playSetDate === 'function'){
     try { playSetDate(s.date_os); } catch (err){ console.error(err); }
   } else {
     const st = tourStage(s);
@@ -321,7 +328,7 @@ function ensureTourCard(){
     else if (a === 'auto') setAuto(!TOUR.auto);
     else if (a === 'dot') goStep(+b.dataset.i);
     else if (a === 'lang'){ setLang(b.dataset.l); tourRepaint(); }
-    else if (a === 'more'){ const s = TOUR.cur.steps[TOUR.idx]; if (s.event_id && evById[s.event_id]) showInfo(() => infoEvent(evById[s.event_id]), {key: 'e' + s.event_id}); else if (s.place_key) showInfo(() => infoPlace(s.place_key), {key: 'p' + s.place_key}); if (isNarrow()) setSheet('half'); }
+    else if (a === 'more'){ const s = TOUR.cur.steps[TOUR.idx], eid = s.event_id || s.more_event; if (eid && evById[eid]) showInfo(() => infoEvent(evById[eid]), {key: 'e' + eid}); else if (s.place_key) showInfo(() => infoPlace(s.place_key), {key: 'p' + s.place_key}); if (isNarrow()) setSheet('half'); }
     else if (a === 'fold'){
       // the reader's own choice; it also lifts an automatic fold (tourLayout) until the sheet is back at its peek
       if (c.classList.contains('autofold')){ c.classList.remove('autofold'); TOUR.foldOff = true; }
@@ -354,7 +361,7 @@ function paintTourCard(){
   const i = TOUR.idx, s = t.steps[i], n = t.steps.length, last = i === n - 1;
   const w = String(s.war || t.war || 'all');
   const date = s.date_os ? dualDate(s.date_os, s.date_greg, s.date_os_end) : '';
-  const more = (s.event_id && evById[s.event_id]) || (s.place_key && DOSS[s.place_key]);
+  const more = (s.event_id && evById[s.event_id]) || (s.place_key && DOSS[s.place_key]) || (s.more_event && evById[s.more_event]);
   const dots = t.steps.map((x, k) => `<button class="td${k === i ? ' on' : k < i ? ' done' : ''}" data-tact="dot" data-i="${k}" title="${esc(tx(x, 'title'))}" aria-label="${esc(tu('step'))} ${k + 1}"></button>`).join('');
   c.className = `tour-card w${w}${TOUR.auto ? ' auto' : ''}${['folded', 'autofold', 'tc-side', 'tc-off'].filter(k => c.classList.contains(k)).map(k => ' ' + k).join('')}${c.classList.contains('held') ? ' held' : ''}`;
   c.innerHTML = `
@@ -366,7 +373,8 @@ function paintTourCard(){
       </div>
     </header>
     <div class="tc-body">
-      <div class="tc-date">${date}</div>
+      <div class="tc-date">${date}${t.kind === 'battle' && (s.time || s.time_el) ? `<span class="tc-time">${esc(s.time || s.time_el)}</span>` : ''}</div>
+      ${t.kind === 'battle' && typeof bsSidesHTML === 'function' ? bsSidesHTML(t) : ''}
       <h2 class="tc-t">${esc(tx(s, 'title'))}</h2>
       <p class="tc-p">${typeof lk === 'function' ? lk(tx(s, 'text')) : esc(tx(s, 'text'))}</p>
     </div>

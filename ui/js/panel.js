@@ -617,7 +617,7 @@ function pgEvent(e, extra = {}){
   const watch = typeof playSetDate === 'function' && e.date_os ? `<button class="btn ghost" data-evday="${esc(e.id)}"><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>${P2('Watch this day', 'Δες αυτή τη μέρα')}</button>` : '';
   const head = pgHead({kicker: evKicker(e), title: evTitle(e), sub: evOther(e),
     meta: pgDate(e.date_os, e.date_os_end, e.date_greg, e.date_greg_end) + pgPills(e.armies) + evWhereBtn(w),
-    actions: `<button class="btn" data-evmap="${esc(e.id)}">Δείξε στον χάρτη</button>${watch}`});
+    actions: `${typeof bsBtn === 'function' ? bsBtn(e.id) : ''}<button class="btn" data-evmap="${esc(e.id)}">Δείξε στον χάρτη</button>${watch}`});
   const tiles = [
     {v: esc(pgPhase(ph)), l: P2('Phase', 'Φάση'), t: ph ? tx(ph, 'title') : '', attrs: ph ? `data-phase="${esc(ph.id)}"` : ''},
     {v: rel.length, l: P2('Related', 'Σχετικά')}
@@ -659,7 +659,7 @@ function pgBattle(e, P, extra = {}){
     kicker: [esc(P.kindLabel), esc(pgWar(e.war || P.war)), esc(pgFront(evFront(e)))].filter(Boolean).join(' · '),
     title: evTitle(e), sub: evOther(e) || (P.title && P.title !== evTitle(e) ? esc(P.title) : ''),
     meta: pgDate(P.d0, P.d1) + evWhereBtn(w) + camps,
-    actions: `<button class="btn" data-evmap="${esc(e.id)}">Δείξε στον χάρτη</button>${pgWatchBattle(P)}`});
+    actions: `${typeof bsBtn === 'function' ? bsBtn(e.id) : ''}<button class="btn" data-evmap="${esc(e.id)}">Δείξε στον χάρτη</button>${pgWatchBattle(P)}`});
   const colOf = camp => camp.length ? armyCol(camp[0].side) : 'var(--text-4)';
   const ab = pair => pair ? `<span class="pg-ab"><span style="--c:${colOf(A)}">${esc(pair[0])}</span><span style="--c:${colOf(B)}">${esc(pair[1])}</span></span>` : '';
   const abT = pair => pair ? `${P.campText[0]}: ${pair[0]} · ${P.campText[1]}: ${pair[1]}` : '';

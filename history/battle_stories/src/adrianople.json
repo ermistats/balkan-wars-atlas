@@ -1,0 +1,4597 @@
+{
+ "id": "adrianople",
+ "title_el": "Αδριανούπολη: η πολιορκία και η έφοδος",
+ "subtitle_el": "Θράκη · Οκτώβριος 1912 – 13 Μαρτίου 1913",
+ "cover_el": "Πέντε μήνες αποκλεισμού και μια έφοδος τριάντα ωρών έκριναν τον πόλεμο στη Θράκη. Η Αδριανούπολη ήταν η πόλη που οι Οθωμανοί αρνούνταν να παραχωρήσουν στις διαπραγματεύσεις του Λονδίνου· με την πτώση της, στις 13 Μαρτίου 1913, δεν τους έμεινε τίποτα να διαπραγματευτούν και η ειρήνη ακολούθησε γρήγορα.",
+ "war": 1,
+ "event_ids": [
+  "w1_adrianople_siege_start",
+  "r_w1_serbs_at_adrianople",
+  "w1_adrianople_assault",
+  "w1_adrianople"
+ ],
+ "card_id": "w1_adrianople_siege_start",
+ "sides": [
+  {
+   "key": "bulgarian",
+   "name_el": "2η βουλγαρική Στρατιά",
+   "commander_el": "Νικόλα Ιβανόφ (ανατολικός τομέας: Γκεόργκι Βαζόφ)"
+  },
+  {
+   "key": "serbian",
+   "name_el": "2η σερβική Στρατιά",
+   "commander_el": "Στέπα Στεπάνοβιτς"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Οθωμανική φρουρά της Αδριανούπολης",
+   "commander_el": "Μεχμέτ Σουκρού πασάς"
+  }
+ ],
+ "places": [
+  {
+   "id": "adrianople",
+   "name_el": "Αδριανούπολη (Τέμενος Σελιμιέ)",
+   "kind": "town",
+   "lon": 26.5594,
+   "lat": 41.6781,
+   "src": "wikidata Q184534 (Selimiye)"
+  },
+  {
+   "id": "karaagac",
+   "name_el": "Σταθμός Καραγάτς",
+   "kind": "rail",
+   "lon": 26.5218,
+   "lat": 41.6517,
+   "src": "wikidata Q6086223"
+  },
+  {
+   "id": "river_maritsa",
+   "name_el": "π. Έβρος (Μαρίτσα)",
+   "kind": "river",
+   "lon": 26.5522,
+   "lat": 41.6635,
+   "src": "wikidata Q6015752 (γέφυρα Μεριτς)"
+  },
+  {
+   "id": "river_tundzha",
+   "name_el": "π. Τούντζα",
+   "kind": "river",
+   "lon": 26.5417,
+   "lat": 41.6767,
+   "src": "wikidata Q16838524 (γέφυρα Γαζί Μιχάλ)"
+  },
+  {
+   "id": "river_arda",
+   "name_el": "π. Άρδας",
+   "kind": "river",
+   "lon": 26.495,
+   "lat": 41.6608,
+   "src": "en.wiki / wikidata Q500954 (εκβολή)"
+  },
+  {
+   "id": "svilengrad",
+   "name_el": "Μουσταφά Πασά (Σβίλενγκραντ)",
+   "kind": "town",
+   "lon": 26.2,
+   "lat": 41.767,
+   "src": "en.wiki"
+  },
+  {
+   "id": "ayvazbaba",
+   "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+   "kind": "fort",
+   "lon": 26.6055,
+   "lat": 41.7256,
+   "src": "wikidata Q139430528"
+  },
+  {
+   "id": "aycioglu",
+   "name_el": "Οχυρό Αϊτζίογλου",
+   "kind": "fort",
+   "lon": 26.6028,
+   "lat": 41.7147,
+   "src": "wikidata Q139430530 (Bağlarönü Tabyası· ταύτιση εκτίμηση)",
+   "approx": true
+  },
+  {
+   "id": "tas_tabya",
+   "name_el": "Οχυρό Τας Ταμπιά",
+   "kind": "fort",
+   "lon": 26.5879,
+   "lat": 41.7343,
+   "src": "wikidata Q139430527 (Büyük Taşocağı Tabyası· ταύτιση εκτίμηση)",
+   "approx": true
+  },
+  {
+   "id": "kestenlik",
+   "name_el": "Οχυρό Κεστενλίκ",
+   "kind": "fort",
+   "lon": 26.596,
+   "lat": 41.6941,
+   "src": "wikidata Q139430540 (Kestanelik Tabyası)"
+  },
+  {
+   "id": "yildiz",
+   "name_el": "Οχυρό Γιλντίζ",
+   "kind": "fort",
+   "lon": 26.5939,
+   "lat": 41.6871,
+   "src": "wikidata Q139430611"
+  },
+  {
+   "id": "topyolu",
+   "name_el": "Οχυρό Τοπγιολού",
+   "kind": "fort",
+   "lon": 26.5919,
+   "lat": 41.6782,
+   "src": "wikidata Q139430542"
+  },
+  {
+   "id": "kavkaz",
+   "name_el": "Οχυρό Καυκάζ (Καφκάς)",
+   "kind": "fort",
+   "lon": 26.592,
+   "lat": 41.6658,
+   "src": "wikidata Q139436047 (Kavgaz Tabyası)"
+  },
+  {
+   "id": "kiyik",
+   "name_el": "Οχυρό Κιγίκ",
+   "kind": "fort",
+   "lon": 26.5765,
+   "lat": 41.6756,
+   "src": "wikidata Q138662183"
+  },
+  {
+   "id": "hidirlik",
+   "name_el": "Οχυρό Χιντιρλίκ",
+   "kind": "fort",
+   "lon": 26.519,
+   "lat": 41.6867,
+   "src": "wikidata Q52786190 / wikivoyage"
+  },
+  {
+   "id": "karagoz",
+   "name_el": "Οχυρό Καραγκιόζ",
+   "kind": "fort",
+   "lon": 26.4924,
+   "lat": 41.7235,
+   "src": "wikidata Q139430523"
+  },
+  {
+   "id": "bosna",
+   "name_el": "Οχυρό Μπόσνα",
+   "kind": "fort",
+   "lon": 26.5565,
+   "lat": 41.6291,
+   "src": "wikidata Q139430505"
+  },
+  {
+   "id": "papas_tepe",
+   "name_el": "Παπάς Τεπέ",
+   "kind": "hill",
+   "lon": 26.452,
+   "lat": 41.668,
+   "src": "εκτίμηση: δυτικά του Μαράς (bulgarianartillery.it, sr.wiki)",
+   "approx": true
+  },
+  {
+   "id": "maras",
+   "name_el": "Μαράς (Μαράσια)",
+   "kind": "village",
+   "lon": 26.4667,
+   "lat": 41.6667,
+   "src": "wikidata Q3562263"
+  },
+  {
+   "id": "kartal_tepe",
+   "name_el": "Κάρταλ Τεπέ",
+   "kind": "hill",
+   "lon": 26.505,
+   "lat": 41.622,
+   "src": "εκτίμηση: προκεχωρημένη θέση νοτιοδυτικά του Καραγάτς (bulgarianartillery.it, Ford 1915)",
+   "approx": true
+  },
+  {
+   "id": "kastanies",
+   "name_el": "Καστανιές",
+   "kind": "village",
+   "lon": 26.4754,
+   "lat": 41.6456,
+   "src": "wikidata Q3558311"
+  },
+  {
+   "id": "musabeyli",
+   "name_el": "Μουσάμπεϊλι",
+   "kind": "village",
+   "lon": 26.6614,
+   "lat": 41.6972,
+   "src": "wikidata Q3625151"
+  },
+  {
+   "id": "ekmekci",
+   "name_el": "Εκμεκτσί",
+   "kind": "village",
+   "lon": 26.4628,
+   "lat": 41.7406,
+   "src": "wikidata Q6761895"
+  },
+  {
+   "id": "karabulut",
+   "name_el": "Καραμπουλούτ",
+   "kind": "village",
+   "lon": 26.435,
+   "lat": 41.7686,
+   "src": "wikidata Q6642276"
+  },
+  {
+   "id": "maslak",
+   "name_el": "Μασλάκ",
+   "kind": "hill",
+   "lon": 26.613,
+   "lat": 41.764,
+   "src": "εκτίμηση: βόρειο άκρο της προκεχωρημένης γραμμής (bulgarianartillery.it, fakti.bg)",
+   "approx": true
+  },
+  {
+   "id": "demir_kapu",
+   "name_el": "Ντεμίρ Καπού",
+   "kind": "hill",
+   "lon": 26.622,
+   "lat": 41.67,
+   "src": "εκτίμηση: νότιο άκρο της προκεχωρημένης γραμμής, μπροστά στο Καυκάζ (bulgarianartillery.it)",
+   "approx": true
+  },
+  {
+   "id": "sarayici",
+   "name_el": "Σαράι Εσκί (Σαραγιτσί)",
+   "kind": "camp",
+   "lon": 26.556,
+   "lat": 41.6906,
+   "src": "wikivoyage"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-10-16",
+   "time_el": "Οκτώβριος 1912",
+   "title_el": "Το φρούριο και η προσέγγιση",
+   "text_el": "Η Αδριανούπολη, εκεί όπου η Τούντζα και ο Άρδας συναντούν τον Έβρο, ήταν το μεγάλο οθωμανικό φρούριο της Θράκης. Ο Μεχμέτ Σουκρού πασάς είχε περίπου 61.000 άνδρες και πάνω από 500 πυροβόλα σε τέσσερις τομείς: τον ανατολικό, με τα οχυρά Αϊβάζ Μπαμπά, Αϊτζίογλου, Γιλντίζ και Καυκάζ· τον βορειοδυτικό, με το στρατηγείο στο Χιντιρλίκ· τον δυτικό, με το Παπάς Τεπέ· και τον νότιο, γύρω από το Καραγάτς. Από το Μουσταφά Πασά κατέβαινε η 2η βουλγαρική Στρατιά του Νικόλα Ιβανόφ. Στις 16 Οκτωβρίου οι υπολοχαγοί Μίλκοφ και Ταρακτσίεφ έριξαν από αεροπλάνο βόμβες στον σταθμό του Καραγάτς, σε έναν από τους πρώτους αεροπορικούς βομβαρδισμούς της ιστορίας.",
+   "units": [
+    {
+     "id": "bg_2army",
+     "side": "bulgarian",
+     "name_el": "2η Στρατιά (Ιβανόφ)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "svilengrad",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_11div",
+     "side": "bulgarian",
+     "name_el": "11η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.33,
+     "lat": 41.775,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.33,
+     "lat": 41.735,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Μεραρχία Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.45,
+     "lat": 41.83,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_kartal",
+     "side": "turkish",
+     "name_el": "Φυλάκιο Κάρταλ Τεπέ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kartal_tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Σουκρού πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "hidirlik",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ayvazbaba",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ayvazbaba",
+     "status": "holding"
+    },
+    {
+     "id": "tr_aycioglu",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊτζίογλου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "aycioglu",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tas",
+     "side": "turkish",
+     "name_el": "Οχυρό Τας Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tas_tabya",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kestenlik",
+     "side": "turkish",
+     "name_el": "Οχυρό Κεστενλίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kestenlik",
+     "status": "holding"
+    },
+    {
+     "id": "tr_yildiz",
+     "side": "turkish",
+     "name_el": "Οχυρό Γιλντίζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "yildiz",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kavkaz",
+     "side": "turkish",
+     "name_el": "Οχυρό Καυκάζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kavkaz",
+     "status": "holding"
+    },
+    {
+     "id": "tr_topyolu",
+     "side": "turkish",
+     "name_el": "Οχυρό Τοπγιολού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "topyolu",
+     "status": "holding"
+    },
+    {
+     "id": "tr_nw",
+     "side": "turkish",
+     "name_el": "Βορειοδυτικός τομέας",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karagoz",
+     "status": "holding"
+    },
+    {
+     "id": "tr_papas",
+     "side": "turkish",
+     "name_el": "Θέση Παπάς Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "papas_tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_south",
+     "side": "turkish",
+     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karaagac",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_11div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       26.33,
+       41.775
+      ],
+      [
+       26.42,
+       41.772
+      ]
+     ]
+    },
+    {
+     "unit": "bg_8div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       26.33,
+       41.735
+      ],
+      [
+       26.415,
+       41.672
+      ]
+     ]
+    },
+    {
+     "unit": "bg_9div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       26.45,
+       41.83
+      ],
+      [
+       26.56,
+       41.815
+      ],
+      [
+       26.645,
+       41.715
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5559,
+       41.7087
+      ],
+      [
+       26.5723,
+       41.7312
+      ],
+      [
+       26.5879,
+       41.7343
+      ],
+      [
+       26.6055,
+       41.7256
+      ],
+      [
+       26.6028,
+       41.7147
+      ],
+      [
+       26.6004,
+       41.7026
+      ],
+      [
+       26.596,
+       41.6941
+      ],
+      [
+       26.5939,
+       41.6871
+      ],
+      [
+       26.5919,
+       41.6782
+      ],
+      [
+       26.592,
+       41.6658
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5565,
+       41.6291
+      ],
+      [
+       26.5421,
+       41.6384
+      ],
+      [
+       26.5284,
+       41.6473
+      ],
+      [
+       26.5098,
+       41.6501
+      ],
+      [
+       26.4978,
+       41.657
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.498,
+       41.6899
+      ],
+      [
+       26.5017,
+       41.7038
+      ],
+      [
+       26.4924,
+       41.7235
+      ],
+      [
+       26.5096,
+       41.7154
+      ],
+      [
+       26.5154,
+       41.7174
+      ],
+      [
+       26.5291,
+       41.71
+      ],
+      [
+       26.5504,
+       41.7112
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       26.452,
+       41.688
+      ],
+      [
+       26.452,
+       41.668
+      ],
+      [
+       26.458,
+       41.652
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "karaagac"
+   ],
+   "frame": [
+    "svilengrad",
+    "karaagac",
+    "ayvazbaba",
+    "kartal_tepe",
+    "musabeyli",
+    "karabulut",
+    "river_maritsa",
+    "river_tundzha",
+    "river_arda"
+   ]
+  },
+  {
+   "date_os": "1912-10-21",
+   "time_el": "τέλη Οκτωβρίου",
+   "title_el": "Ο κλοιός κλείνει",
+   "text_el": "Μετά τις νίκες στις Σαράντα Εκκλησιές και στον Λουλέ Μπουργκάς η Αδριανούπολη έμεινε αποκομμένη πίσω από το βουλγαρικό μέτωπο. Ως τις 21 Οκτωβρίου η 2η Στρατιά την είχε περικυκλώσει: η 9η Μεραρχία Πλέβνας στα ανατολικά, με τα οβιδοβόλα της κοντά στο Μουσάμπεϊλι· η 11η Μεραρχία στα βορειοδυτικά, ανάμεσα στον Έβρο και την Τούντζα· η 8η Μεραρχία Τούντζας στα δυτικά, ανάμεσα στον Έβρο και τον Άρδα, με στόχους το Παπάς Τεπέ και το Μαράς. Οι Οθωμανοί, ύστερα από σκληρές μάχες, κλείστηκαν στις οχυρωμένες γραμμές τους. Οι Βούλγαροι δεν είχαν βαρύ πολιορκητικό πυροβολικό, γι' αυτό διάλεξαν τον αποκλεισμό και όχι την έφοδο.",
+   "units": [
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Μεραρχία Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "musabeyli",
+     "status": "holding"
+    },
+    {
+     "id": "bg_11div",
+     "side": "bulgarian",
+     "name_el": "11η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "karabulut",
+     "status": "holding"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.425,
+     "lat": 41.668,
+     "status": "holding"
+    },
+    {
+     "id": "tr_kartal",
+     "side": "turkish",
+     "name_el": "Φυλάκιο Κάρταλ Τεπέ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kartal_tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Σουκρού πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "hidirlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_ayvazbaba",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ayvazbaba",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_aycioglu",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊτζίογλου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "aycioglu",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_tas",
+     "side": "turkish",
+     "name_el": "Οχυρό Τας Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tas_tabya",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kestenlik",
+     "side": "turkish",
+     "name_el": "Οχυρό Κεστενλίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kestenlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_yildiz",
+     "side": "turkish",
+     "name_el": "Οχυρό Γιλντίζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "yildiz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kavkaz",
+     "side": "turkish",
+     "name_el": "Οχυρό Καυκάζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kavkaz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_topyolu",
+     "side": "turkish",
+     "name_el": "Οχυρό Τοπγιολού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "topyolu",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_nw",
+     "side": "turkish",
+     "name_el": "Βορειοδυτικός τομέας",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karagoz",
+     "status": "holding"
+    },
+    {
+     "id": "tr_papas",
+     "side": "turkish",
+     "name_el": "Θέση Παπάς Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "papas_tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_south",
+     "side": "turkish",
+     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karaagac",
+     "status": "holding"
+    }
+   ],
+   "moves": [],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5559,
+       41.7087
+      ],
+      [
+       26.5723,
+       41.7312
+      ],
+      [
+       26.5879,
+       41.7343
+      ],
+      [
+       26.6055,
+       41.7256
+      ],
+      [
+       26.6028,
+       41.7147
+      ],
+      [
+       26.6004,
+       41.7026
+      ],
+      [
+       26.596,
+       41.6941
+      ],
+      [
+       26.5939,
+       41.6871
+      ],
+      [
+       26.5919,
+       41.6782
+      ],
+      [
+       26.592,
+       41.6658
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5565,
+       41.6291
+      ],
+      [
+       26.5421,
+       41.6384
+      ],
+      [
+       26.5284,
+       41.6473
+      ],
+      [
+       26.5098,
+       41.6501
+      ],
+      [
+       26.4978,
+       41.657
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.498,
+       41.6899
+      ],
+      [
+       26.5017,
+       41.7038
+      ],
+      [
+       26.4924,
+       41.7235
+      ],
+      [
+       26.5096,
+       41.7154
+      ],
+      [
+       26.5154,
+       41.7174
+      ],
+      [
+       26.5291,
+       41.71
+      ],
+      [
+       26.5504,
+       41.7112
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       26.452,
+       41.688
+      ],
+      [
+       26.452,
+       41.668
+      ],
+      [
+       26.458,
+       41.652
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "siege",
+     "path": [
+      [
+       26.553,
+       41.785
+      ],
+      [
+       26.6,
+       41.785
+      ],
+      [
+       26.645,
+       41.775
+      ],
+      [
+       26.658,
+       41.745
+      ],
+      [
+       26.662,
+       41.715
+      ],
+      [
+       26.66,
+       41.685
+      ],
+      [
+       26.648,
+       41.655
+      ],
+      [
+       26.62,
+       41.63
+      ],
+      [
+       26.595,
+       41.612
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "siege",
+     "path": [
+      [
+       26.585,
+       41.603
+      ],
+      [
+       26.55,
+       41.597
+      ],
+      [
+       26.515,
+       41.603
+      ],
+      [
+       26.488,
+       41.618
+      ],
+      [
+       26.474,
+       41.641
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "siege",
+     "path": [
+      [
+       26.447,
+       41.649
+      ],
+      [
+       26.438,
+       41.668
+      ],
+      [
+       26.442,
+       41.692
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "siege",
+     "path": [
+      [
+       26.432,
+       41.7
+      ],
+      [
+       26.455,
+       41.725
+      ],
+      [
+       26.475,
+       41.748
+      ],
+      [
+       26.51,
+       41.772
+      ],
+      [
+       26.553,
+       41.785
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "adrianople"
+   ],
+   "frame": [
+    "musabeyli",
+    "karabulut",
+    "kastanies",
+    "ayvazbaba",
+    "kartal_tepe",
+    "papas_tepe",
+    "river_maritsa",
+    "river_tundzha",
+    "river_arda"
+   ]
+  },
+  {
+   "date_os": "1912-10-24",
+   "time_el": "24 Οκτωβρίου – μέσα Νοεμβρίου",
+   "title_el": "Έρχονται οι Σέρβοι",
+   "text_el": "Στις 24 Οκτωβρίου τα πρώτα τμήματα της 2ης σερβικής Στρατιάς του Στέπα Στεπάνοβιτς αποβιβάστηκαν στον σταθμό του Μουσταφά Πασά: 47.275 άνδρες και 72 πυροβόλα, μαζί με τα βαριά πυροβόλα Σνάιντερ που έλειπαν από τους Βουλγάρους. Ως τα μέσα Νοεμβρίου η Μεραρχία Τίμοκ, ενισχυμένη με ένα βουλγαρικό σύνταγμα, ανέλαβε μέτωπο 15 χλμ. στα βορειοδυτικά, ανάμεσα στον Έβρο και την Τούντζα, και η Μεραρχία Δούναβη μέτωπο 5 χλμ. στα δυτικά, ανάμεσα στον Έβρο και τον Άρδα. Οι Βούλγαροι κράτησαν τον ανατολικό και τον νότιο τομέα. Η 9η Μεραρχία έφυγε για τη μάχη της Τσατάλτζας και άφησε πίσω την 3η Ταξιαρχία της.",
+   "units": [
+    {
+     "id": "sr_timok",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "ekmekci",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_danube",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.425,
+     "lat": 41.668,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Σερβικό βαρύ πυροβολικό",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.43,
+     "lat": 41.712,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.52,
+     "lat": 41.6,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_11div",
+     "side": "bulgarian",
+     "name_el": "11η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.648,
+     "lat": 41.748,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_9brig",
+     "side": "bulgarian",
+     "name_el": "3η Ταξ. 9ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 26.655,
+     "lat": 41.715,
+     "status": "holding"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Μεραρχία Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.7,
+     "lat": 41.68,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_kartal",
+     "side": "turkish",
+     "name_el": "Φυλάκιο Κάρταλ Τεπέ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kartal_tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Σουκρού πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "hidirlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_ayvazbaba",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ayvazbaba",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_aycioglu",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊτζίογλου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "aycioglu",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_tas",
+     "side": "turkish",
+     "name_el": "Οχυρό Τας Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tas_tabya",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kestenlik",
+     "side": "turkish",
+     "name_el": "Οχυρό Κεστενλίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kestenlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_yildiz",
+     "side": "turkish",
+     "name_el": "Οχυρό Γιλντίζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "yildiz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kavkaz",
+     "side": "turkish",
+     "name_el": "Οχυρό Καυκάζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kavkaz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_topyolu",
+     "side": "turkish",
+     "name_el": "Οχυρό Τοπγιολού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "topyolu",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_nw",
+     "side": "turkish",
+     "name_el": "Βορειοδυτικός τομέας",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karagoz",
+     "status": "holding"
+    },
+    {
+     "id": "tr_papas",
+     "side": "turkish",
+     "name_el": "Θέση Παπάς Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "papas_tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_south",
+     "side": "turkish",
+     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karaagac",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_timok",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "svilengrad",
+      "ekmekci"
+     ]
+    },
+    {
+     "unit": "sr_danube",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       26.2,
+       41.767
+      ],
+      [
+       26.33,
+       41.7
+      ],
+      [
+       26.425,
+       41.668
+      ]
+     ]
+    },
+    {
+     "unit": "bg_8div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       26.425,
+       41.668
+      ],
+      [
+       26.45,
+       41.625
+      ],
+      [
+       26.52,
+       41.6
+      ]
+     ]
+    },
+    {
+     "unit": "bg_11div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       26.435,
+       41.7686
+      ],
+      [
+       26.53,
+       41.8
+      ],
+      [
+       26.648,
+       41.748
+      ]
+     ]
+    },
+    {
+     "unit": "bg_9div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       26.6614,
+       41.6972
+      ],
+      [
+       26.74,
+       41.67
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5559,
+       41.7087
+      ],
+      [
+       26.5723,
+       41.7312
+      ],
+      [
+       26.5879,
+       41.7343
+      ],
+      [
+       26.6055,
+       41.7256
+      ],
+      [
+       26.6028,
+       41.7147
+      ],
+      [
+       26.6004,
+       41.7026
+      ],
+      [
+       26.596,
+       41.6941
+      ],
+      [
+       26.5939,
+       41.6871
+      ],
+      [
+       26.5919,
+       41.6782
+      ],
+      [
+       26.592,
+       41.6658
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5565,
+       41.6291
+      ],
+      [
+       26.5421,
+       41.6384
+      ],
+      [
+       26.5284,
+       41.6473
+      ],
+      [
+       26.5098,
+       41.6501
+      ],
+      [
+       26.4978,
+       41.657
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.498,
+       41.6899
+      ],
+      [
+       26.5017,
+       41.7038
+      ],
+      [
+       26.4924,
+       41.7235
+      ],
+      [
+       26.5096,
+       41.7154
+      ],
+      [
+       26.5154,
+       41.7174
+      ],
+      [
+       26.5291,
+       41.71
+      ],
+      [
+       26.5504,
+       41.7112
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       26.452,
+       41.688
+      ],
+      [
+       26.452,
+       41.668
+      ],
+      [
+       26.458,
+       41.652
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "siege",
+     "path": [
+      [
+       26.553,
+       41.785
+      ],
+      [
+       26.6,
+       41.785
+      ],
+      [
+       26.645,
+       41.775
+      ],
+      [
+       26.658,
+       41.745
+      ],
+      [
+       26.662,
+       41.715
+      ],
+      [
+       26.66,
+       41.685
+      ],
+      [
+       26.648,
+       41.655
+      ],
+      [
+       26.62,
+       41.63
+      ],
+      [
+       26.595,
+       41.612
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "siege",
+     "path": [
+      [
+       26.585,
+       41.603
+      ],
+      [
+       26.55,
+       41.597
+      ],
+      [
+       26.515,
+       41.603
+      ],
+      [
+       26.488,
+       41.618
+      ],
+      [
+       26.474,
+       41.641
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       26.447,
+       41.649
+      ],
+      [
+       26.438,
+       41.668
+      ],
+      [
+       26.442,
+       41.692
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       26.432,
+       41.7
+      ],
+      [
+       26.455,
+       41.725
+      ],
+      [
+       26.475,
+       41.748
+      ],
+      [
+       26.51,
+       41.772
+      ],
+      [
+       26.553,
+       41.785
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "svilengrad"
+   ],
+   "frame": [
+    "svilengrad",
+    "ayvazbaba",
+    "kartal_tepe",
+    "musabeyli",
+    "karabulut"
+   ]
+  },
+  {
+   "date_os": "1912-11-12",
+   "time_el": "μέσα Νοεμβρίου",
+   "title_el": "Κάρταλ Τεπέ και οι πρώτοι βομβαρδισμοί",
+   "text_el": "Στα μέσα Νοεμβρίου οι πολιορκητές πέρασαν από τον απλό αποκλεισμό σε τοπικές επιθέσεις. Στον νότιο τομέα οι Βούλγαροι πήραν, ύστερα από σκληρή μάχη, το Κάρταλ Τεπέ, προκεχωρημένη οθωμανική θέση νοτιοδυτικά του Καραγάτς: το ήθελαν για παρατηρητήριο, γιατί από εκεί φαινόταν η πόλη και πολλά οχυρά. Την ίδια εποχή άρχισε ο βομβαρδισμός της πόλης από τα ανατολικά, για να γίνει η ζωή στην Αδριανούπολη αφόρητη, ενώ στα δυτικά οι πυροβολαρχίες σημάδευαν το Παπάς Τεπέ και το Μαράς. Γενική έφοδος δεν επιχειρήθηκε. Στις 20 Νοεμβρίου υπογράφηκε η ανακωχή της Τσατάλτζας, όμως ο αποκλεισμός έμεινε.",
+   "units": [
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.515,
+     "lat": 41.606,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_11div",
+     "side": "bulgarian",
+     "name_el": "11η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.648,
+     "lat": 41.748,
+     "status": "holding"
+    },
+    {
+     "id": "bg_9brig",
+     "side": "bulgarian",
+     "name_el": "3η Ταξ. 9ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 26.655,
+     "lat": 41.715,
+     "status": "holding"
+    },
+    {
+     "id": "bg_art_east",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό Ανατ. τομέα",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "musabeyli",
+     "status": "firing"
+    },
+    {
+     "id": "sr_timok",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "ekmekci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.425,
+     "lat": 41.668,
+     "status": "holding"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Σερβικό βαρύ πυροβολικό",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.43,
+     "lat": 41.712,
+     "status": "firing"
+    },
+    {
+     "id": "tr_kartal",
+     "side": "turkish",
+     "name_el": "Φυλάκιο Κάρταλ Τεπέ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kartal_tepe",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Σουκρού πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "hidirlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_ayvazbaba",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ayvazbaba",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_aycioglu",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊτζίογλου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "aycioglu",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_tas",
+     "side": "turkish",
+     "name_el": "Οχυρό Τας Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tas_tabya",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kestenlik",
+     "side": "turkish",
+     "name_el": "Οχυρό Κεστενλίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kestenlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_yildiz",
+     "side": "turkish",
+     "name_el": "Οχυρό Γιλντίζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "yildiz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kavkaz",
+     "side": "turkish",
+     "name_el": "Οχυρό Καυκάζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kavkaz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_topyolu",
+     "side": "turkish",
+     "name_el": "Οχυρό Τοπγιολού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "topyolu",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_nw",
+     "side": "turkish",
+     "name_el": "Βορειοδυτικός τομέας",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karagoz",
+     "status": "holding"
+    },
+    {
+     "id": "tr_papas",
+     "side": "turkish",
+     "name_el": "Θέση Παπάς Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "papas_tepe",
+     "status": "holding"
+    },
+    {
+     "id": "tr_south",
+     "side": "turkish",
+     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karaagac",
+     "status": "besieged"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_8div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       26.515,
+       41.606
+      ],
+      [
+       26.505,
+       41.622
+      ]
+     ]
+    },
+    {
+     "unit": "tr_kartal",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       26.505,
+       41.622
+      ],
+      [
+       26.512,
+       41.645
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5559,
+       41.7087
+      ],
+      [
+       26.5723,
+       41.7312
+      ],
+      [
+       26.5879,
+       41.7343
+      ],
+      [
+       26.6055,
+       41.7256
+      ],
+      [
+       26.6028,
+       41.7147
+      ],
+      [
+       26.6004,
+       41.7026
+      ],
+      [
+       26.596,
+       41.6941
+      ],
+      [
+       26.5939,
+       41.6871
+      ],
+      [
+       26.5919,
+       41.6782
+      ],
+      [
+       26.592,
+       41.6658
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5565,
+       41.6291
+      ],
+      [
+       26.5421,
+       41.6384
+      ],
+      [
+       26.5284,
+       41.6473
+      ],
+      [
+       26.5098,
+       41.6501
+      ],
+      [
+       26.4978,
+       41.657
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.498,
+       41.6899
+      ],
+      [
+       26.5017,
+       41.7038
+      ],
+      [
+       26.4924,
+       41.7235
+      ],
+      [
+       26.5096,
+       41.7154
+      ],
+      [
+       26.5154,
+       41.7174
+      ],
+      [
+       26.5291,
+       41.71
+      ],
+      [
+       26.5504,
+       41.7112
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       26.452,
+       41.688
+      ],
+      [
+       26.452,
+       41.668
+      ],
+      [
+       26.458,
+       41.652
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "siege",
+     "path": [
+      [
+       26.553,
+       41.785
+      ],
+      [
+       26.6,
+       41.785
+      ],
+      [
+       26.645,
+       41.775
+      ],
+      [
+       26.658,
+       41.745
+      ],
+      [
+       26.662,
+       41.715
+      ],
+      [
+       26.66,
+       41.685
+      ],
+      [
+       26.648,
+       41.655
+      ],
+      [
+       26.62,
+       41.63
+      ],
+      [
+       26.595,
+       41.612
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "siege",
+     "path": [
+      [
+       26.585,
+       41.603
+      ],
+      [
+       26.55,
+       41.597
+      ],
+      [
+       26.515,
+       41.603
+      ],
+      [
+       26.488,
+       41.618
+      ],
+      [
+       26.474,
+       41.641
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       26.447,
+       41.649
+      ],
+      [
+       26.438,
+       41.668
+      ],
+      [
+       26.442,
+       41.692
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       26.432,
+       41.7
+      ],
+      [
+       26.455,
+       41.725
+      ],
+      [
+       26.475,
+       41.748
+      ],
+      [
+       26.51,
+       41.772
+      ],
+      [
+       26.553,
+       41.785
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "kartal_tepe",
+    "adrianople"
+   ],
+   "frame": [
+    "kartal_tepe",
+    "karaagac",
+    "bosna",
+    "musabeyli",
+    "papas_tepe",
+    "ayvazbaba",
+    "karabulut"
+   ]
+  },
+  {
+   "date_os": "1913-01-21",
+   "time_el": "Δεκέμβριος 1912 – Φεβρουάριος 1913",
+   "title_el": "Ανακωχή και χειμώνας πείνας",
+   "text_el": "Στην ανακωχή η πόλη έμεινε αποκλεισμένη: τρένα με εφόδια των συμμάχων περνούσαν από την πόλη, αλλά τρόφιμα και πυρομαχικά για τη φρουρά δεν έμπαιναν, και στα τέλη Νοεμβρίου εμφανίστηκε η χολέρα. Μετά το πραξικόπημα του Ενβέρ στην Κωνσταντινούπολη οι μάχες ξανάρχισαν στις 21 Ιανουαρίου. Το κρύο έφτασε τους −18 °C και το χιόνι το 1,8 μ.· βόδια χρειάζονταν έξι μέρες για να σύρουν τα πυροβόλα ως το μέτωπο, και 17.000 άνδρες της 2ης Στρατιάς βγήκαν εκτός μάχης. Τη νύχτα της 21ης προς 22α Ιανουαρίου 138 οβίδες έπεσαν στην πόλη. Τον ανατολικό τομέα είχε αναλάβει δύο μέρες νωρίτερα ο μηχανικός στρατηγός Γκεόργκι Βαζόφ.",
+   "units": [
+    {
+     "id": "bg_east",
+     "side": "bulgarian",
+     "name_el": "Ανατολικός τομέας (Βαζόφ)",
+     "type": "hq",
+     "echelon": "group",
+     "lon": 26.685,
+     "lat": 41.725,
+     "status": "holding"
+    },
+    {
+     "id": "bg_11div",
+     "side": "bulgarian",
+     "name_el": "11η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.648,
+     "lat": 41.748,
+     "status": "holding"
+    },
+    {
+     "id": "bg_9brig",
+     "side": "bulgarian",
+     "name_el": "3η Ταξ. 9ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 26.655,
+     "lat": 41.715,
+     "status": "holding"
+    },
+    {
+     "id": "bg_art_east",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό Ανατ. τομέα",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "musabeyli",
+     "status": "firing"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.515,
+     "lat": 41.606,
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "ekmekci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.425,
+     "lat": 41.668,
+     "status": "holding"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Σερβικό βαρύ πυροβολικό",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.43,
+     "lat": 41.712,
+     "status": "firing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Σουκρού πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "hidirlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_ayvazbaba",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ayvazbaba",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_aycioglu",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊτζίογλου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "aycioglu",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_tas",
+     "side": "turkish",
+     "name_el": "Οχυρό Τας Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tas_tabya",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kestenlik",
+     "side": "turkish",
+     "name_el": "Οχυρό Κεστενλίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kestenlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_yildiz",
+     "side": "turkish",
+     "name_el": "Οχυρό Γιλντίζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "yildiz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kavkaz",
+     "side": "turkish",
+     "name_el": "Οχυρό Καυκάζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kavkaz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_topyolu",
+     "side": "turkish",
+     "name_el": "Οχυρό Τοπγιολού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "topyolu",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_nw",
+     "side": "turkish",
+     "name_el": "Βορειοδυτικός τομέας",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karagoz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_papas",
+     "side": "turkish",
+     "name_el": "Θέση Παπάς Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "papas_tepe",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_south",
+     "side": "turkish",
+     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karaagac",
+     "status": "besieged"
+    }
+   ],
+   "moves": [],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5559,
+       41.7087
+      ],
+      [
+       26.5723,
+       41.7312
+      ],
+      [
+       26.5879,
+       41.7343
+      ],
+      [
+       26.6055,
+       41.7256
+      ],
+      [
+       26.6028,
+       41.7147
+      ],
+      [
+       26.6004,
+       41.7026
+      ],
+      [
+       26.596,
+       41.6941
+      ],
+      [
+       26.5939,
+       41.6871
+      ],
+      [
+       26.5919,
+       41.6782
+      ],
+      [
+       26.592,
+       41.6658
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5565,
+       41.6291
+      ],
+      [
+       26.5421,
+       41.6384
+      ],
+      [
+       26.5284,
+       41.6473
+      ],
+      [
+       26.5098,
+       41.6501
+      ],
+      [
+       26.4978,
+       41.657
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.498,
+       41.6899
+      ],
+      [
+       26.5017,
+       41.7038
+      ],
+      [
+       26.4924,
+       41.7235
+      ],
+      [
+       26.5096,
+       41.7154
+      ],
+      [
+       26.5154,
+       41.7174
+      ],
+      [
+       26.5291,
+       41.71
+      ],
+      [
+       26.5504,
+       41.7112
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       26.452,
+       41.688
+      ],
+      [
+       26.452,
+       41.668
+      ],
+      [
+       26.458,
+       41.652
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       26.613,
+       41.764
+      ],
+      [
+       26.632,
+       41.738
+      ],
+      [
+       26.636,
+       41.715
+      ],
+      [
+       26.633,
+       41.69
+      ],
+      [
+       26.622,
+       41.67
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "siege",
+     "path": [
+      [
+       26.553,
+       41.785
+      ],
+      [
+       26.6,
+       41.785
+      ],
+      [
+       26.645,
+       41.775
+      ],
+      [
+       26.658,
+       41.745
+      ],
+      [
+       26.662,
+       41.715
+      ],
+      [
+       26.66,
+       41.685
+      ],
+      [
+       26.648,
+       41.655
+      ],
+      [
+       26.62,
+       41.63
+      ],
+      [
+       26.595,
+       41.612
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "siege",
+     "path": [
+      [
+       26.585,
+       41.603
+      ],
+      [
+       26.55,
+       41.6
+      ],
+      [
+       26.505,
+       41.622
+      ],
+      [
+       26.488,
+       41.632
+      ],
+      [
+       26.474,
+       41.641
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       26.447,
+       41.649
+      ],
+      [
+       26.438,
+       41.668
+      ],
+      [
+       26.442,
+       41.692
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       26.432,
+       41.7
+      ],
+      [
+       26.455,
+       41.725
+      ],
+      [
+       26.475,
+       41.748
+      ],
+      [
+       26.51,
+       41.772
+      ],
+      [
+       26.553,
+       41.785
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "adrianople"
+   ],
+   "frame": [
+    "musabeyli",
+    "karabulut",
+    "kastanies",
+    "kartal_tepe",
+    "ayvazbaba",
+    "papas_tepe"
+   ]
+  },
+  {
+   "date_os": "1913-03-11",
+   "time": "13:00",
+   "title_el": "Το σχέδιο και ο βομβαρδισμός",
+   "text_el": "Τον Μάρτιο οι σύμμαχοι είχαν 106.000–126.000 Βουλγάρους με 424 πυροβόλα και 47.000 Σέρβους με 96. Το σχέδιο του Μιχαήλ Σάβοφ έριχνε το βάρος στα βορειοανατολικά οχυρά Αϊβάζ Μπαμπά και Αϊτζίογλου. Ο ανατολικός τομέας του Βαζόφ πήρε περίπου το 58% των δυνάμεων και 226 πυροβόλα, μαζί με τα βαριά σερβικά που μεταφέρθηκαν από τα δυτικά. Στον νότο η 8η Μεραρχία θα έκανε αντιπερισπασμό, εκεί όπου ο Σουκρού περίμενε την κύρια επίθεση· στα δυτικά και βορειοδυτικά κρατούσαν οι μεραρχίες Δούναβη και Τίμοκ. Στις 13:00 της 11ης Μαρτίου άνοιξαν πυρ όλοι οι τομείς, ως τις 23:00. Ο ανατολικός άρχισε αργότερα και σταμάτησε στις 18:30, για να ξεγελάσει την άμυνα.",
+   "units": [
+    {
+     "id": "bg_east",
+     "side": "bulgarian",
+     "name_el": "Ανατολικός τομέας (Βαζόφ)",
+     "type": "hq",
+     "echelon": "group",
+     "lon": 26.685,
+     "lat": 41.725,
+     "status": "holding"
+    },
+    {
+     "id": "bg_56",
+     "side": "bulgarian",
+     "name_el": "56ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 26.628,
+     "lat": 41.78,
+     "status": "holding"
+    },
+    {
+     "id": "bg_23",
+     "side": "bulgarian",
+     "name_el": "23ο Σύνταγμα Σίπκας",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 26.648,
+     "lat": 41.756,
+     "status": "holding"
+    },
+    {
+     "id": "bg_10",
+     "side": "bulgarian",
+     "name_el": "10ο Σύνταγμα Ροδόπης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 26.652,
+     "lat": 41.732,
+     "status": "holding"
+    },
+    {
+     "id": "bg_32",
+     "side": "bulgarian",
+     "name_el": "32ο Σύνταγμα Ζαγοράς",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 26.658,
+     "lat": 41.706,
+     "status": "holding"
+    },
+    {
+     "id": "bg_29",
+     "side": "bulgarian",
+     "name_el": "29ο Σύνταγμα Γιάμπολης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 26.655,
+     "lat": 41.684,
+     "status": "holding"
+    },
+    {
+     "id": "bg_art_east",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό Ανατ. τομέα",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "musabeyli",
+     "status": "firing"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Σερβικό βαρύ πυροβολικό",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.668,
+     "lat": 41.742,
+     "status": "firing"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.515,
+     "lat": 41.606,
+     "status": "firing"
+    },
+    {
+     "id": "sr_danube",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.425,
+     "lat": 41.668,
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "ekmekci",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fwd",
+     "side": "turkish",
+     "name_el": "Προκεχωρημένη γραμμή",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 26.632,
+     "lat": 41.722,
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Σουκρού πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "hidirlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_ayvazbaba",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ayvazbaba",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_aycioglu",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊτζίογλου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "aycioglu",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_tas",
+     "side": "turkish",
+     "name_el": "Οχυρό Τας Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tas_tabya",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kestenlik",
+     "side": "turkish",
+     "name_el": "Οχυρό Κεστενλίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kestenlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_yildiz",
+     "side": "turkish",
+     "name_el": "Οχυρό Γιλντίζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "yildiz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kavkaz",
+     "side": "turkish",
+     "name_el": "Οχυρό Καυκάζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kavkaz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_topyolu",
+     "side": "turkish",
+     "name_el": "Οχυρό Τοπγιολού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "topyolu",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_nw",
+     "side": "turkish",
+     "name_el": "Βορειοδυτικός τομέας",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karagoz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_papas",
+     "side": "turkish",
+     "name_el": "Θέση Παπάς Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "papas_tepe",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_south",
+     "side": "turkish",
+     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karaagac",
+     "status": "besieged"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_art",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       26.43,
+       41.712
+      ],
+      [
+       26.53,
+       41.805
+      ],
+      [
+       26.668,
+       41.742
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5559,
+       41.7087
+      ],
+      [
+       26.5723,
+       41.7312
+      ],
+      [
+       26.5879,
+       41.7343
+      ],
+      [
+       26.6055,
+       41.7256
+      ],
+      [
+       26.6028,
+       41.7147
+      ],
+      [
+       26.6004,
+       41.7026
+      ],
+      [
+       26.596,
+       41.6941
+      ],
+      [
+       26.5939,
+       41.6871
+      ],
+      [
+       26.5919,
+       41.6782
+      ],
+      [
+       26.592,
+       41.6658
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5565,
+       41.6291
+      ],
+      [
+       26.5421,
+       41.6384
+      ],
+      [
+       26.5284,
+       41.6473
+      ],
+      [
+       26.5098,
+       41.6501
+      ],
+      [
+       26.4978,
+       41.657
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.498,
+       41.6899
+      ],
+      [
+       26.5017,
+       41.7038
+      ],
+      [
+       26.4924,
+       41.7235
+      ],
+      [
+       26.5096,
+       41.7154
+      ],
+      [
+       26.5154,
+       41.7174
+      ],
+      [
+       26.5291,
+       41.71
+      ],
+      [
+       26.5504,
+       41.7112
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       26.452,
+       41.688
+      ],
+      [
+       26.452,
+       41.668
+      ],
+      [
+       26.458,
+       41.652
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       26.613,
+       41.764
+      ],
+      [
+       26.632,
+       41.738
+      ],
+      [
+       26.636,
+       41.715
+      ],
+      [
+       26.633,
+       41.69
+      ],
+      [
+       26.622,
+       41.67
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "siege",
+     "path": [
+      [
+       26.553,
+       41.785
+      ],
+      [
+       26.6,
+       41.785
+      ],
+      [
+       26.645,
+       41.775
+      ],
+      [
+       26.658,
+       41.745
+      ],
+      [
+       26.662,
+       41.715
+      ],
+      [
+       26.66,
+       41.685
+      ],
+      [
+       26.648,
+       41.655
+      ],
+      [
+       26.62,
+       41.63
+      ],
+      [
+       26.595,
+       41.612
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "siege",
+     "path": [
+      [
+       26.585,
+       41.603
+      ],
+      [
+       26.55,
+       41.6
+      ],
+      [
+       26.505,
+       41.622
+      ],
+      [
+       26.488,
+       41.632
+      ],
+      [
+       26.474,
+       41.641
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       26.447,
+       41.649
+      ],
+      [
+       26.438,
+       41.668
+      ],
+      [
+       26.442,
+       41.692
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       26.432,
+       41.7
+      ],
+      [
+       26.455,
+       41.725
+      ],
+      [
+       26.475,
+       41.748
+      ],
+      [
+       26.51,
+       41.772
+      ],
+      [
+       26.553,
+       41.785
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "ayvazbaba",
+    "aycioglu"
+   ],
+   "frame": [
+    "musabeyli",
+    "karabulut",
+    "kartal_tepe",
+    "papas_tepe",
+    "maslak",
+    "tas_tabya"
+   ]
+  },
+  {
+   "date_os": "1913-03-12",
+   "time": "04:00",
+   "title_el": "Η σιωπηλή έφοδος στην προκεχωρημένη γραμμή",
+   "text_el": "Γύρω στις 4 τα ξημερώματα της 12ης Μαρτίου το πεζικό του ανατολικού τομέα προχώρησε σιωπηλά, με τα μεταλλικά εξαρτήματα τυλιγμένα σε πανιά. Πρώτο το 56ο Σύνταγμα απώθησε τα φυλάκια στο ρέμα. Το 23ο Σίπκας έκοψε τα συρματοπλέγματα και πήρε τα χαρακώματα και τρεις οθωμανικές πυροβολαρχίες, με το 10ο Ροδόπης στα αριστερά του. Ως τις 8 το πρωί όλη η προκεχωρημένη γραμμή, 12 χλμ. από το Μασλάκ ως το Ντεμίρ Καπού, είχε πέσει: περίπου 1.000 Οθωμανοί νεκροί ή αιχμάλωτοι και 20 πυροβόλα. Μέσα στη μέρα η επίθεση σταμάτησε μπροστά στα οχυρά. Ο νότιος τομέας έκανε αντιπερισπασμό. Για τους Σέρβους οι πηγές διαφωνούν: αποκρούστηκαν, κατά τους Βουλγάρους· η Μεραρχία Τίμοκ πήρε σε 45 λεπτά τις βόρειες θέσεις, κατά τους Σέρβους.",
+   "units": [
+    {
+     "id": "bg_east",
+     "side": "bulgarian",
+     "name_el": "Ανατολικός τομέας (Βαζόφ)",
+     "type": "hq",
+     "echelon": "group",
+     "lon": 26.685,
+     "lat": 41.725,
+     "status": "holding"
+    },
+    {
+     "id": "bg_56",
+     "side": "bulgarian",
+     "name_el": "56ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "maslak",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_23",
+     "side": "bulgarian",
+     "name_el": "23ο Σύνταγμα Σίπκας",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 26.63,
+     "lat": 41.74,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_10",
+     "side": "bulgarian",
+     "name_el": "10ο Σύνταγμα Ροδόπης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 26.634,
+     "lat": 41.716,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_32",
+     "side": "bulgarian",
+     "name_el": "32ο Σύνταγμα Ζαγοράς",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 26.633,
+     "lat": 41.694,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_29",
+     "side": "bulgarian",
+     "name_el": "29ο Σύνταγμα Γιάμπολης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "demir_kapu",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_art_east",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό Ανατ. τομέα",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "musabeyli",
+     "status": "firing"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Σερβικό βαρύ πυροβολικό",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.668,
+     "lat": 41.742,
+     "status": "firing"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.515,
+     "lat": 41.618,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_danube",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.425,
+     "lat": 41.668,
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.475,
+     "lat": 41.738,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_fwd",
+     "side": "turkish",
+     "name_el": "Προκεχωρημένη γραμμή",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 26.618,
+     "lat": 41.722,
+     "status": "routed"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Σουκρού πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "hidirlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_ayvazbaba",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ayvazbaba",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_aycioglu",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊτζίογλου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "aycioglu",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_tas",
+     "side": "turkish",
+     "name_el": "Οχυρό Τας Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tas_tabya",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kestenlik",
+     "side": "turkish",
+     "name_el": "Οχυρό Κεστενλίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kestenlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_yildiz",
+     "side": "turkish",
+     "name_el": "Οχυρό Γιλντίζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "yildiz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kavkaz",
+     "side": "turkish",
+     "name_el": "Οχυρό Καυκάζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kavkaz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_topyolu",
+     "side": "turkish",
+     "name_el": "Οχυρό Τοπγιολού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "topyolu",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_nw",
+     "side": "turkish",
+     "name_el": "Βορειοδυτικός τομέας",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karagoz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_papas",
+     "side": "turkish",
+     "name_el": "Θέση Παπάς Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "papas_tepe",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_south",
+     "side": "turkish",
+     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karaagac",
+     "status": "besieged"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_56",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       26.628,
+       41.78
+      ],
+      [
+       26.613,
+       41.764
+      ]
+     ]
+    },
+    {
+     "unit": "bg_23",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       26.648,
+       41.756
+      ],
+      [
+       26.63,
+       41.74
+      ]
+     ]
+    },
+    {
+     "unit": "bg_10",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       26.652,
+       41.732
+      ],
+      [
+       26.634,
+       41.716
+      ]
+     ]
+    },
+    {
+     "unit": "bg_29",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       26.655,
+       41.684
+      ],
+      [
+       26.622,
+       41.67
+      ]
+     ]
+    },
+    {
+     "unit": "tr_fwd",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       26.632,
+       41.722
+      ],
+      [
+       26.608,
+       41.722
+      ]
+     ]
+    },
+    {
+     "unit": "bg_8div",
+     "side": "bulgarian",
+     "kind": "feint",
+     "path": [
+      [
+       26.515,
+       41.606
+      ],
+      [
+       26.515,
+       41.632
+      ]
+     ]
+    },
+    {
+     "unit": "sr_timok",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       26.4628,
+       41.7406
+      ],
+      [
+       26.488,
+       41.728
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5559,
+       41.7087
+      ],
+      [
+       26.5723,
+       41.7312
+      ],
+      [
+       26.5879,
+       41.7343
+      ],
+      [
+       26.6055,
+       41.7256
+      ],
+      [
+       26.6028,
+       41.7147
+      ],
+      [
+       26.6004,
+       41.7026
+      ],
+      [
+       26.596,
+       41.6941
+      ],
+      [
+       26.5939,
+       41.6871
+      ],
+      [
+       26.5919,
+       41.6782
+      ],
+      [
+       26.592,
+       41.6658
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5565,
+       41.6291
+      ],
+      [
+       26.5421,
+       41.6384
+      ],
+      [
+       26.5284,
+       41.6473
+      ],
+      [
+       26.5098,
+       41.6501
+      ],
+      [
+       26.4978,
+       41.657
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.498,
+       41.6899
+      ],
+      [
+       26.5017,
+       41.7038
+      ],
+      [
+       26.4924,
+       41.7235
+      ],
+      [
+       26.5096,
+       41.7154
+      ],
+      [
+       26.5154,
+       41.7174
+      ],
+      [
+       26.5291,
+       41.71
+      ],
+      [
+       26.5504,
+       41.7112
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       26.452,
+       41.688
+      ],
+      [
+       26.452,
+       41.668
+      ],
+      [
+       26.458,
+       41.652
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       26.613,
+       41.764
+      ],
+      [
+       26.628,
+       41.738
+      ],
+      [
+       26.632,
+       41.715
+      ],
+      [
+       26.63,
+       41.69
+      ],
+      [
+       26.62,
+       41.67
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "siege",
+     "path": [
+      [
+       26.585,
+       41.603
+      ],
+      [
+       26.55,
+       41.6
+      ],
+      [
+       26.505,
+       41.622
+      ],
+      [
+       26.488,
+       41.632
+      ],
+      [
+       26.474,
+       41.641
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       26.447,
+       41.649
+      ],
+      [
+       26.438,
+       41.668
+      ],
+      [
+       26.442,
+       41.692
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       26.432,
+       41.7
+      ],
+      [
+       26.455,
+       41.725
+      ],
+      [
+       26.475,
+       41.748
+      ],
+      [
+       26.51,
+       41.772
+      ],
+      [
+       26.553,
+       41.785
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "maslak",
+    "demir_kapu"
+   ],
+   "frame": [
+    "maslak",
+    "demir_kapu",
+    "tas_tabya",
+    "kavkaz",
+    "musabeyli",
+    "adrianople"
+   ]
+  },
+  {
+   "date_os": "1913-03-13",
+   "time": "01:45",
+   "time_el": "νύχτα 12 προς 13 Μαρτίου",
+   "title_el": "Η νύχτα των οχυρών",
+   "text_el": "Στις 20:30 της 12ης Μαρτίου ο Βαζόφ διέταξε νέα νυχτερινή έφοδο, με την προσταγή «Πισωγύρισμα δεν υπάρχει!». Στις 23:00 τα πυροβόλα ξανάνοιξαν πυρ και μισή ώρα αργότερα το πεζικό προχώρησε πίσω από ένα τείχος πυρός που μετακινούνταν μπροστά του, ενώ σκαπανείς άνοιγαν διόδους στα συρματοπλέγματα. Γύρω στη 1:45 το 10ο Σύνταγμα Ροδόπης μπήκε στο Αϊτζίογλου και ύψωσε φανάρι για να σταματήσει το δικό του πυροβολικό. Λίγο μετά τις 6:00 έπεσε στο 23ο Σίπκας και το Αϊβάζ Μπαμπά. Ο διοικητής του τηλεγράφησε ότι τα πυροβόλα του είχαν καταστραφεί και οι πυροβολητές του σκοτωθεί, κατέστρεψε τον τηλέγραφο και αυτοκτόνησε.",
+   "units": [
+    {
+     "id": "bg_east",
+     "side": "bulgarian",
+     "name_el": "Ανατολικός τομέας (Βαζόφ)",
+     "type": "hq",
+     "echelon": "group",
+     "lon": 26.685,
+     "lat": 41.725,
+     "status": "holding"
+    },
+    {
+     "id": "bg_56",
+     "side": "bulgarian",
+     "name_el": "56ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 26.602,
+     "lat": 41.748,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_23",
+     "side": "bulgarian",
+     "name_el": "23ο Σύνταγμα Σίπκας",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "ayvazbaba",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_10",
+     "side": "bulgarian",
+     "name_el": "10ο Σύνταγμα Ροδόπης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "aycioglu",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_32",
+     "side": "bulgarian",
+     "name_el": "32ο Σύνταγμα Ζαγοράς",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 26.633,
+     "lat": 41.694,
+     "status": "holding"
+    },
+    {
+     "id": "bg_29",
+     "side": "bulgarian",
+     "name_el": "29ο Σύνταγμα Γιάμπολης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "demir_kapu",
+     "status": "holding"
+    },
+    {
+     "id": "bg_art_east",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό Ανατ. τομέα",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.64,
+     "lat": 41.732,
+     "status": "firing"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Σερβικό βαρύ πυροβολικό",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.668,
+     "lat": 41.742,
+     "status": "firing"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.515,
+     "lat": 41.618,
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.425,
+     "lat": 41.668,
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.475,
+     "lat": 41.738,
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Σουκρού πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "hidirlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_ayvazbaba",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ayvazbaba",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_aycioglu",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊτζίογλου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "aycioglu",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_tas",
+     "side": "turkish",
+     "name_el": "Οχυρό Τας Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tas_tabya",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kestenlik",
+     "side": "turkish",
+     "name_el": "Οχυρό Κεστενλίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kestenlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_yildiz",
+     "side": "turkish",
+     "name_el": "Οχυρό Γιλντίζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "yildiz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kavkaz",
+     "side": "turkish",
+     "name_el": "Οχυρό Καυκάζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kavkaz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_topyolu",
+     "side": "turkish",
+     "name_el": "Οχυρό Τοπγιολού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "topyolu",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_nw",
+     "side": "turkish",
+     "name_el": "Βορειοδυτικός τομέας",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karagoz",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_papas",
+     "side": "turkish",
+     "name_el": "Θέση Παπάς Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "papas_tepe",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_south",
+     "side": "turkish",
+     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karaagac",
+     "status": "besieged"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_10",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       26.634,
+       41.716
+      ],
+      [
+       26.6028,
+       41.7147
+      ]
+     ]
+    },
+    {
+     "unit": "bg_23",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       26.63,
+       41.74
+      ],
+      [
+       26.6055,
+       41.7256
+      ]
+     ]
+    },
+    {
+     "unit": "bg_56",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       26.613,
+       41.764
+      ],
+      [
+       26.602,
+       41.748
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5559,
+       41.7087
+      ],
+      [
+       26.5723,
+       41.7312
+      ],
+      [
+       26.5879,
+       41.7343
+      ],
+      [
+       26.6055,
+       41.7256
+      ],
+      [
+       26.6028,
+       41.7147
+      ],
+      [
+       26.6004,
+       41.7026
+      ],
+      [
+       26.596,
+       41.6941
+      ],
+      [
+       26.5939,
+       41.6871
+      ],
+      [
+       26.5919,
+       41.6782
+      ],
+      [
+       26.592,
+       41.6658
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5565,
+       41.6291
+      ],
+      [
+       26.5421,
+       41.6384
+      ],
+      [
+       26.5284,
+       41.6473
+      ],
+      [
+       26.5098,
+       41.6501
+      ],
+      [
+       26.4978,
+       41.657
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.498,
+       41.6899
+      ],
+      [
+       26.5017,
+       41.7038
+      ],
+      [
+       26.4924,
+       41.7235
+      ],
+      [
+       26.5096,
+       41.7154
+      ],
+      [
+       26.5154,
+       41.7174
+      ],
+      [
+       26.5291,
+       41.71
+      ],
+      [
+       26.5504,
+       41.7112
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       26.452,
+       41.688
+      ],
+      [
+       26.452,
+       41.668
+      ],
+      [
+       26.458,
+       41.652
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       26.613,
+       41.764
+      ],
+      [
+       26.628,
+       41.738
+      ],
+      [
+       26.632,
+       41.715
+      ],
+      [
+       26.63,
+       41.69
+      ],
+      [
+       26.62,
+       41.67
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "aycioglu",
+    "ayvazbaba"
+   ],
+   "frame": [
+    "maslak",
+    "demir_kapu",
+    "tas_tabya",
+    "kavkaz",
+    "ayvazbaba",
+    "musabeyli"
+   ]
+  },
+  {
+   "date_os": "1913-03-13",
+   "time": "07:30",
+   "time_el": "πρωί 13 Μαρτίου",
+   "title_el": "Πέφτουν τα ανατολικά οχυρά",
+   "text_el": "Με το ρήγμα ανοιχτό, τα οχυρά έπεφταν διαδοχικά. Το 56ο Σύνταγμα, με τμήματα του 54ου, πήρε το Τας Ταμπιά. Το 32ο Ζαγοράς κατέλαβε το Κουρού Τσεσμέ και βγήκε στα νώτα του Γιλντίζ, που το χτυπούσε το 29ο Γιάμπολης· το Τοπγιολού παραδόθηκε και ως τις 7:30 το 43ο Σύνταγμα με τμήματα του 10ου πήρε το Κεστενλίκ. Τα δύο συντάγματα χτύπησαν έπειτα το Καυκάζ και το Κιγίκ· σε περίπου οκτώ ώρες είχαν πέσει όλα τα ανατολικά οχυρά. Στις 9:00 το ιππικό της Φρουράς του Μαρχόλεφ πέρασε από το ρήγμα προς την πόλη. Στα δυτικά η Μεραρχία Δούναβη πήρε το Παπάς Τεπέ και το Μπεκτσί Τεπέ κοντά στο Μαράς, και στα βορειοδυτικά η Μεραρχία Τίμοκ τη γραμμή των οχυρών.",
+   "units": [
+    {
+     "id": "bg_56",
+     "side": "bulgarian",
+     "name_el": "56ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "tas_tabya",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_23",
+     "side": "bulgarian",
+     "name_el": "23ο Σύνταγμα Σίπκας",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "ayvazbaba",
+     "status": "holding"
+    },
+    {
+     "id": "bg_10",
+     "side": "bulgarian",
+     "name_el": "10ο Σύνταγμα Ροδόπης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "kestenlik",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_32",
+     "side": "bulgarian",
+     "name_el": "32ο Σύνταγμα Ζαγοράς",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 26.61,
+     "lat": 41.692,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_29",
+     "side": "bulgarian",
+     "name_el": "29ο Σύνταγμα Γιάμπολης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "yildiz",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Ιππικό Φρουράς (Μαρχόλεφ)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 26.585,
+     "lat": 41.7,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_art_east",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό Ανατ. τομέα",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.64,
+     "lat": 41.732,
+     "status": "firing"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.515,
+     "lat": 41.618,
+     "status": "holding"
+    },
+    {
+     "id": "sr_danube",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "papas_tepe",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_timok",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.488,
+     "lat": 41.728,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Σουκρού πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "hidirlik",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_ayvazbaba",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ayvazbaba",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_aycioglu",
+     "side": "turkish",
+     "name_el": "Οχυρό Αϊτζίογλου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "aycioglu",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_tas",
+     "side": "turkish",
+     "name_el": "Οχυρό Τας Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tas_tabya",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_kestenlik",
+     "side": "turkish",
+     "name_el": "Οχυρό Κεστενλίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kestenlik",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_yildiz",
+     "side": "turkish",
+     "name_el": "Οχυρό Γιλντίζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "yildiz",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_kavkaz",
+     "side": "turkish",
+     "name_el": "Οχυρό Καυκάζ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kavkaz",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_topyolu",
+     "side": "turkish",
+     "name_el": "Οχυρό Τοπγιολού",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "topyolu",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_nw",
+     "side": "turkish",
+     "name_el": "Βορειοδυτικός τομέας",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karagoz",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_papas",
+     "side": "turkish",
+     "name_el": "Θέση Παπάς Τεπέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "papas_tepe",
+     "status": "routed"
+    },
+    {
+     "id": "tr_south",
+     "side": "turkish",
+     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "type": "fort",
+     "echelon": "group",
+     "at": "karaagac",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kiyik",
+     "side": "turkish",
+     "name_el": "Οχυρό Κιγίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kiyik",
+     "status": "besieged"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_56",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       26.602,
+       41.748
+      ],
+      [
+       26.5879,
+       41.7343
+      ]
+     ]
+    },
+    {
+     "unit": "bg_10",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "aycioglu",
+      "kestenlik"
+     ]
+    },
+    {
+     "unit": "bg_32",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       26.633,
+       41.694
+      ],
+      [
+       26.61,
+       41.692
+      ],
+      [
+       26.596,
+       41.69
+      ]
+     ]
+    },
+    {
+     "unit": "bg_29",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       26.622,
+       41.67
+      ],
+      [
+       26.5939,
+       41.6871
+      ]
+     ]
+    },
+    {
+     "unit": "bg_29",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "yildiz",
+      "topyolu",
+      "kavkaz"
+     ]
+    },
+    {
+     "unit": "bg_32",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "yildiz",
+      "kiyik"
+     ]
+    },
+    {
+     "unit": "bg_cav",
+     "side": "bulgarian",
+     "kind": "pursuit",
+     "via": [
+      "aycioglu",
+      "adrianople"
+     ]
+    },
+    {
+     "unit": "sr_danube",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       26.425,
+       41.668
+      ],
+      [
+       26.452,
+       41.668
+      ],
+      [
+       26.4667,
+       41.6667
+      ]
+     ]
+    },
+    {
+     "unit": "sr_timok",
+     "side": "serbian",
+     "kind": "attack",
+     "via": [
+      "ekmekci",
+      "karagoz"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.5565,
+       41.6291
+      ],
+      [
+       26.5421,
+       41.6384
+      ],
+      [
+       26.5284,
+       41.6473
+      ],
+      [
+       26.5098,
+       41.6501
+      ],
+      [
+       26.4978,
+       41.657
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       26.498,
+       41.6899
+      ],
+      [
+       26.5017,
+       41.7038
+      ],
+      [
+       26.4924,
+       41.7235
+      ],
+      [
+       26.5096,
+       41.7154
+      ],
+      [
+       26.5154,
+       41.7174
+      ],
+      [
+       26.5291,
+       41.71
+      ],
+      [
+       26.5504,
+       41.7112
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "tas_tabya",
+    "kestenlik",
+    "yildiz",
+    "papas_tepe"
+   ],
+   "frame": [
+    "tas_tabya",
+    "kavkaz",
+    "papas_tepe",
+    "maras",
+    "karagoz",
+    "musabeyli",
+    "adrianople"
+   ]
+  },
+  {
+   "date_os": "1913-03-13",
+   "time": "12:15",
+   "title_el": "Η παράδοση του Σουκρού πασά",
+   "text_el": "Ο Σουκρού πασάς διέταξε να καταστραφούν οι αποθήκες τροφίμων και πυρομαχικών και ο ασύρματος και έστειλε αξιωματικούς να ζητήσουν όρους· στις 8:30 δύο έφτασαν στο σερβικό 20ό Σύνταγμα και ο Στεπάνοβιτς τους παρέπεμψε στον Ιβανόφ. Στις 11:30 Βούλγαροι αξιωματικοί έφτασαν στο στρατηγείο του και στις 12:15 ο Σουκρού παρέδωσε το ξίφος του στον Νικόλα Ιβανόφ. Οι Σέρβοι υποστήριξαν ότι ο ταγματάρχης Γκαβρίλοβιτς τον συνέλαβε μία ώρα αργότερα στο Χιντιρλίκ. Ο υπαξιωματικός Μίχο Γκεόργκιεφ του 29ου Συντάγματος ύψωσε τη βουλγαρική σημαία στο Σελιμιέ. Αιχμαλωτίστηκαν, κατά την πηγή, από 33.500 ως 65.000 άνδρες και 413 πυροβόλα· πολλοί πέθαναν από πείνα και χολέρα στο νησάκι Σαράι Εσκί της Τούντζας.",
+   "units": [
+    {
+     "id": "bg_29",
+     "side": "bulgarian",
+     "name_el": "29ο Σύνταγμα Γιάμπολης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "adrianople",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_23",
+     "side": "bulgarian",
+     "name_el": "23ο Σύνταγμα Σίπκας",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 26.58,
+     "lat": 41.69,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_10",
+     "side": "bulgarian",
+     "name_el": "10ο Σύνταγμα Ροδόπης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 26.578,
+     "lat": 41.68,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_cav",
+     "side": "bulgarian",
+     "name_el": "Ιππικό Φρουράς (Μαρχόλεφ)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 26.528,
+     "lat": 41.684,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_8div",
+     "side": "bulgarian",
+     "name_el": "8η Μεραρχία Τούντζας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.515,
+     "lat": 41.618,
+     "status": "holding"
+    },
+    {
+     "id": "sr_timok",
+     "side": "serbian",
+     "name_el": "Μεραρχία Τίμοκ",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 26.505,
+     "lat": 41.7,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_danube",
+     "side": "serbian",
+     "name_el": "Μεραρχία Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "maras",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Σουκρού πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "hidirlik",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_garrison",
+     "side": "turkish",
+     "name_el": "Φρουρά (αιχμάλωτοι)",
+     "type": "infantry",
+     "echelon": "corps",
+     "at": "sarayici",
+     "status": "surrendered"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_29",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "yildiz",
+      "adrianople"
+     ]
+    },
+    {
+     "unit": "bg_cav",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "adrianople",
+      "hidirlik"
+     ]
+    },
+    {
+     "unit": "sr_timok",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "karagoz",
+      "hidirlik"
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "hidirlik",
+    "adrianople"
+   ],
+   "frame": [
+    "hidirlik",
+    "adrianople",
+    "sarayici",
+    "karaagac",
+    "yildiz",
+    "karagoz",
+    "maras",
+    "river_tundzha",
+    "river_maritsa"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Обсада на Одрин (1912 – 1913), bg.wikipedia (κατά Βάτσκοφ και τον επίσημο τόμο VI)",
+   "url": "https://bg.wikipedia.org/wiki/Обсада_на_Одрин_(1912_–_1913)"
+  },
+  {
+   "title": "Talk:Siege of Adrianople (1912–1913), en.wikipedia (βουλγαρικό κείμενο από την επίσημη ιστορία· αποσπάσματα από τα απομνημονεύματα του Στεπάνοβιτς)",
+   "url": "https://en.wikipedia.org/wiki/Talk:Siege_of_Adrianople_(1912–1913)"
+  },
+  {
+   "title": "Siege of Adrianople (1912–1913), en.wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Adrianople_(1912–1913)"
+  },
+  {
+   "title": "Опсада Једрена (1913), sr.wikipedia",
+   "url": "https://sr.wikipedia.org/wiki/Опсада_Једрена_(1913)"
+  },
+  {
+   "title": "Осада Адрианополя, ru.wikipedia",
+   "url": "https://ru.wikipedia.org/wiki/Осада_Адрианополя"
+  },
+  {
+   "title": "Edirne Kuşatması (1913), tr.wikipedia",
+   "url": "https://tr.wikipedia.org/wiki/Edirne_Kuşatması_(1913)"
+  },
+  {
+   "title": "Πολιορκία της Αδριανούπολης, el.wikipedia",
+   "url": "https://el.wikipedia.org/wiki/Πολιορκία_της_Αδριανούπολης"
+  },
+  {
+   "title": "The defences of the Odrin fortress (τομείς και οχυρά του 1912)",
+   "url": "https://bulgarianartillery.it/Bulgarian%20Artillery%201/Testi/T_Odrin2.htm"
+  },
+  {
+   "title": "The fortress of Odrin",
+   "url": "https://bulgarianartillery.it/Bulgarian%20Artillery%201/Testi/T_Odrin1.htm"
+  },
+  {
+   "title": "The siege of Odrin (ανάπτυξη πυροβολικού Οκτ.–Νοέ. 1912)",
+   "url": "https://bulgarianartillery.it/Bulgarian%20Artillery%201/Testi/T_Siege%20of%20Odrin.htm"
+  },
+  {
+   "title": "March 11, 1913: beginning of the Bulgarian army's attack on the Edirne fortress (fakti.bg, με αποσπάσματα από τα απομνημονεύματα του Βαζόφ)",
+   "url": "https://www.fakti.bg/en/bulgaria/559584-march-11-1913-beginning-of-the-bulgarian-army-s-attack-on-the-edirne-fortress"
+  },
+  {
+   "title": "Обсадата на Одрин, bulgarianhistory.org",
+   "url": "https://bulgarianhistory.org/obsadata-na-odrin/"
+  },
+  {
+   "title": "Одрин падна!, Национален военноисторически музей",
+   "url": "https://militarymuseum.bg/novini/2013/03/13/odrin-padna/"
+  },
+  {
+   "title": "Георги Вазов, bg.wikipedia",
+   "url": "https://bg.wikipedia.org/wiki/Георги_Вазов"
+  },
+  {
+   "title": "Осма пехотна тунджанска дивизия, bg.wikipedia",
+   "url": "https://bg.wikipedia.org/wiki/Осма_пехотна_тунджанска_дивизия"
+  },
+  {
+   "title": "Девета пехотна плевенска дивизия, bg.wikipedia",
+   "url": "https://bg.wikipedia.org/wiki/Девета_пехотна_плевенска_дивизия"
+  },
+  {
+   "title": "Единадесета пехотна сборна дивизия, bg.wikipedia",
+   "url": "https://bg.wikipedia.org/wiki/Единадесета_пехотна_сборна_дивизия"
+  },
+  {
+   "title": "Order of battle of the Bulgarian Army in the First Balkan War (1913), en.wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Order_of_battle_of_the_Bulgarian_Army_in_the_First_Balkan_War_(1913)"
+  },
+  {
+   "title": "Bulgarian Front of First Balkan War, en.wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bulgarian_Front_of_First_Balkan_War"
+  },
+  {
+   "title": "C. S. Ford, The Balkan wars: lectures delivered at the Army Service Schools (1915), archive.org",
+   "url": "https://archive.org/stream/balkanwarsbeings00fordrich/balkanwarsbeings00fordrich_djvu.txt"
+  },
+  {
+   "title": "Ayvaz Baba Tabyası, Kültür Portalı (Υπουργείο Πολιτισμού Τουρκίας)",
+   "url": "https://www.kulturportali.gov.tr/turkiye/edirne/kulturenvanteri/ayvaz-baba-tabyasi"
+  },
+  {
+   "title": "Wikidata: οχυρά (tabya) της Αδριανούπολης, π.χ. Ayvazbaba Tabyası",
+   "url": "https://www.wikidata.org/wiki/Q139430528"
+  },
+  {
+   "title": "Edirne, Wikivoyage (Hıdırlık, Sarayiçi)",
+   "url": "https://en.wikivoyage.org/wiki/Edirne"
+  }
+ ],
+ "date_notes": "events.json δίνει την αρχή της πολιορκίας (w1_adrianople_siege_start) στις 16 Οκτ. π.η.· αυτή είναι η μέρα του πρώτου αεροπορικού βομβαρδισμού του Καραγάτς. Το πλήρες κλείσιμο του κλοιού δίνεται συνήθως 3 Νοε. ν.η. = 21 Οκτ. π.η. (ru.wiki ρητά «21 октября (3 ноября)»· infobox en/bg.wiki 3 Νοε. 1912)· η tr.wiki έχει 2 Νοε. ν.η.· κατά το bulgarianartillery.it οι βουλγαρικές πυροβολαρχίες είχαν αναπτυχθεί ως τις 19 Οκτ. (πιθανώς π.η.). Η el.wiki δίνει κατάληψη του Τσερμέν στις 9 Οκτ. και του Μαράς στις 10 Οκτ., με μπερδεμένα ζεύγη ημερομηνιών· δεν χρησιμοποιήθηκε. Οι Σέρβοι: πρώτα τμήματα στο Μουσταφά Πασά 24 Οκτ. π.η./6 Νοε. ν.η. (en/sr.wiki· events.json r_w1_serbs_at_adrianople)· ο Ford γράφει ότι οι δύο μεραρχίες έφτασαν 12 Νοε. (ν.η. = 30 Οκτ. π.η.) και το bulgarianartillery.it ότι η Μεραρχία Δούναβη έφτασε 14 Νοε. (ημερολόγιο αδιευκρίνιστο). Κάρταλ Τεπέ και πρώτος βομβαρδισμός: Ford 25 Νοε. (ν.η. = 12 Νοε. π.η.)· η tr.wiki, κατά τον Cirilli, δίνει βομβαρδισμό 21 Νοε.–4 Δεκ. (ν.η. = 8–21 Νοε. π.η.)· το βήμα 4 χρονολογείται κατά προσέγγιση. Ανακωχή 20 Νοε. π.η. (3 Δεκ. ν.η.)· επανάληψη εχθροπραξιών 21 Ιαν. π.η. (3 Φεβ. ν.η.)· ο Βαζόφ ανέλαβε τον ανατολικό τομέα 1 Φεβ. ν.η. = 19 Ιαν. π.η.· οι 138 οβίδες της νύχτας 3/4 Φεβ. ν.η. (el.wiki, από εφημερίδα της εποχής) = 21/22 Ιαν. π.η. Έφοδος: events.json δίνει w1_adrianople_assault 11–12 Μαρ. π.η. και w1_adrianople (πτώση) 13 Μαρ. π.η. Οι πηγές συμφωνούν: βομβαρδισμός 11 Μαρ. 13:00–23:00, προκεχωρημένη γραμμή το πρωί της 12ης, οχυρά τη νύχτα 12/13, παράδοση 13 Μαρ.· άρα η έφοδος στα οχυρά κράτησε ως τις 13 Μαρ., μία μέρα μετά το date_os_end του events.json. Αποκλίσεις: ο Ford βάζει την προπαρασκευή πυροβολικού στις 23 Μαρ. ν.η. (= 10 Μαρ. π.η.) και την τελική έφοδο «στις 2 μ.μ.», μάλλον λάθη· η ru.wiki αρχίζει τον βομβαρδισμό 23 Μαρ.· η sr.wiki βάζει την επίθεση της Μεραρχίας Τίμοκ στις 03:00 της 25 Μαρ. ν.η. (= 12 π.η.)· η bg.wiki έχει επικεφαλίδα «12–13 Μαρτίου» με ημερομηνίες ν.η. στο σώμα· η el.wiki γράφει «13/24 Μαρτίου» (λάθος ζεύγος). Ώρα παράδοσης: 12:15 (sr.wiki) ή 12:45 (απομνημονεύματα Στεπάνοβιτς, σελ. 260, κατά τη σελίδα συζήτησης της en.wiki)· η bg.wiki λέει ότι η αντίσταση έληξε γύρω στο μεσημέρι. Σειρά πτώσης: κατά τις βουλγαρικές πηγές πρώτο έπεσε το Αϊτζίογλου (1:45–1:50) και μετά το Αϊβάζ Μπαμπά (λίγο μετά τις 6:00)· το τουρκικό Kültür Portalı γράφει ότι πρώτο έπεσε το Αϊβάζ Μπαμπά. Το Κεστενλίκ έπεσε ως τις 7:30 (σελίδα συζήτησης en.wiki).",
+ "notes": "Συντεταγμένες οχυρών από τα αντικείμενα Wikidata του τουρκικού καταλόγου μνημείων: Αϊβάζ Μπαμπά, Κεστενλίκ (Kestanelik), Γιλντίζ, Τοπγιολού, Καυκάζ (Kavgaz Tabyası: Кавказ στα βουλγαρικά, Kafkas στα τουρκικά, ένα και το ίδιο οχυρό), Κιγίκ, Χιντιρλίκ, Καραγκιόζ, Μπόσνα· τα τόξα του οθωμανικού δακτυλίου σχεδιάστηκαν από τα ίδια αντικείμενα (Çaytepe, Aynalı, Karagöz, Başkemer, Başhöyük, Toprak, Hacıdoğan, Ayvalık, Küçük/Büyük Taşocağı, Bağlarönü, Cevizlik, Arda, Karaağaç, İstasyon, Demirtaş, Bosna). Το Αϊτζίογλου (Айджиолу· «Aişe Yolu» στον οθωμανικό κατάλογο) δεν έχει λήμμα σε γαζετέερ· τοποθετήθηκε στο Bağlarönü Tabyası, το πρώτο οχυρό νότια του Αϊβάζ Μπαμπά, επειδή οι πηγές μιλούν για μέτωπο 2 χλμ. ανάμεσα στα δύο και επειδή το πήρε το 10ο Σύνταγμα, που προχωρούσε στα αριστερά (νότια) του 23ου· η ταύτιση είναι υπόθεση. Το «Tašhan» της ανάθεσης ερμηνεύτηκε ως Τας Ταμπιά (Таштабия· παλιό και νέο Taş Tabia στην ομάδα Kurt Köy)· τοποθετήθηκε στο Büyük Taşocağı Tabyası, κατά προσέγγιση. Το Κουρού Τσεσμέ (Kuru Çeşme) αναφέρεται στο κείμενο αλλά δεν σχεδιάστηκε, γιατί δεν βρέθηκε θέση· ο οθωμανικός κατάλογος το βάζει ανάμεσα στο Κεστενλίκ και στο Γιλντίζ. Το 43ο Σύνταγμα αναφέρεται μόνο στο κείμενο. Παπάς Τεπέ και Μπεκτσί Τεπέ: στον οθωμανικό δυτικό τομέα, ανάμεσα στον Έβρο και τον Άρδα, κοντά στο Μαράς (Μαράσια)· το Παπάς Τεπέ τοποθετήθηκε περίπου 1,3 χλμ. δυτικά του Μαράς (approx)· το Μπεκτσί Τεπέ δεν σχεδιάστηκε. Κάρταλ Τεπέ: προκεχωρημένη θέση του οθωμανικού νότιου τομέα (bulgarianartillery.it· «Güney Cephesi» στο τουρκικό επιτελικό έργο· «southwest sector» στον Ford)· τοποθετήθηκε νοτιοδυτικά του Καραγάτς κατά προσέγγιση. Ο τύμβος Kartaltepe κοντά στο Demirhanlı, ανατολικά, είναι άλλο σημείο. Μασλάκ και Ντεμίρ Καπού (άκρα της προκεχωρημένης γραμμής των 12 χλμ.): κατά προσέγγιση, 2,5–3 χλμ. ανατολικά των οχυρών, όπως τα περιγράφει το bulgarianartillery.it. Όλες οι γραμμές πολιορκίας είναι σχηματικές: χαράχτηκαν από τους ορισμούς των τομέων (ανάμεσα σε ποια ποτάμια), τα μήκη (Τίμοκ 15 χλμ., Δούναβη 5 χλμ.) και τις θέσεις των βουλγαρικών πυροβολαρχιών κοντά στο Μουσάμπεϊλι, όχι από χάρτη. Οι τομείς των βουλγαρικών μεραρχιών τον Οκτώβριο 1912 (8η δυτικά, 11η βορειοδυτικά, 9η ανατολικά) ακολουθούν την ανάπτυξη του πυροβολικού στο bulgarianartillery.it· η μετακίνηση της 8ης στον νότο και της 11ης στα ανατολικά τον Νοέμβριο συνάγεται από την παράταξη του Μαρτίου (ταξιαρχίες της 8ης στον νότο, 56ο–58ο ανατολικά, 55ο με τη Μεραρχία Τίμοκ). Τα βέλη προσέγγισης στα βήματα 1 και 3 και η μεταφορά του σερβικού πυροβολικού στο βήμα 6 είναι σχηματικά. Οι θέσεις των συνταγμάτων στον ανατολικό τομέα είναι σχηματικές, με σειρά από βορρά προς νότο κατά τους στόχους τους (56ο Τας Ταμπιά, 23ο Αϊβάζ Μπαμπά, 10ο Αϊτζίογλου, 32ο και 29ο Κουρού Τσεσμέ–Γιλντίζ). Οι οθωμανικές μονάδες αντιστοιχούν σε τομείς και οχυρά, όχι σε μεραρχίες· οι πηγές που διαβάστηκαν δεν λένε ποια μεραρχία (10η, 11η ή οι εφεδρικές της Αδριανούπολης, του Μπαμπαεσκί και της Γκιουμουλτζίνας) κρατούσε ποιον τομέα. Η θέση του στρατηγείου του Ιβανόφ τον Μάρτιο (στον νότιο τομέα) δεν βρέθηκε και δεν σχεδιάστηκε. Αμφισβητούμενα: τα αποτελέσματα των Σέρβων στις 12 Μαρτίου (κατάληψη των βόρειων θέσεων σε 45 λεπτά κατά τη sr.wiki, απόκρουση κατά τις βουλγαρικές πηγές)· η σύλληψη του Σουκρού (κατά τη bg.wiki έφτασε πρώτος στο στρατηγείο ο Ιβάν Μπαλαχούροφ του 29ου Συντάγματος και ίλη της Φρουράς του Μαρχόλεφ τον οδήγησε στον Βαζόφ και μετά στον Ιβανόφ· κατά τη sr.wiki τον συνέλαβε στο Χιντιρλίκ ο ταγματάρχης Μιλόβαν Γκαβρίλοβιτς)· οι αιχμάλωτοι (33.500 κατά το κείμενο της bg.wiki, περίπου 60.000 κατά τον Hall, ως 65.000 κατά βουλγαρικές εκτιμήσεις). Μια οθωμανική έξοδος στις 9 Φεβρουαρίου (el.wiki, από εφημερίδα) δεν επιβεβαιώθηκε αλλού και παραλείφθηκε. Το τουρκικό επιτελικό έργο (Edirne Kale Muharebeleri, PDF του msb.gov.tr) δεν ανοίχτηκε, σύμφωνα με τον κανόνα να μην κατεβαίνουν αρχεία. Η ιστορία καλύπτει και τις δύο κάρτες, w1_adrianople_siege_start (card_id) και w1_adrianople_assault."
+}

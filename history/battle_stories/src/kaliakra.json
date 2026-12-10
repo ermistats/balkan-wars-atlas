@@ -1,0 +1,613 @@
+{
+ "id": "kaliakra",
+ "title_el": "Καλιάκρα: τα τορπιλοβόλα κατά του «Χαμιδιέ»",
+ "subtitle_el": "Εύξεινος Πόντος · 7–8 Νοεμβρίου 1912",
+ "cover_el": "Τη νύχτα της 7ης προς 8η Νοεμβρίου 1912 τέσσερα μικρά βουλγαρικά τορπιλοβόλα από τη Βάρνα επιτέθηκαν στο οθωμανικό καταδρομικό «Χαμιδιέ» ανοιχτά του ακρωτηρίου Καλιάκρα. Η τορπίλη του «Ντράζκι» άνοιξε ρήγμα στην πλώρη του και το έβγαλε από τη μάχη για σχεδόν δύο μήνες. Είναι η πιο ένδοξη στιγμή του βουλγαρικού ναυτικού, και μετά από αυτήν ο οθωμανικός αποκλεισμός της βουλγαρικής ακτής χαλάρωσε.",
+ "war": 1,
+ "event_ids": [
+  "r_w1_kaliakra"
+ ],
+ "card_id": "NEW_kaliakra",
+ "sides": [
+  {
+   "key": "bulgarian",
+   "name_el": "Βουλγαρικό Ναυτικό (τορπιλοβόλα Βάρνας)",
+   "commander_el": "Ντιμιτάρ Ντόμπρεφ"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Οθωμανικό Ναυτικό",
+   "commander_el": "Ραούφ μπέης"
+  }
+ ],
+ "places": [
+  {
+   "id": "varna",
+   "name_el": "Βάρνα",
+   "kind": "town",
+   "lon": 27.9111,
+   "lat": 43.2114,
+   "src": "wikidata"
+  },
+  {
+   "id": "balchik",
+   "name_el": "Μπάλτσικ",
+   "kind": "town",
+   "lon": 28.1662,
+   "lat": 43.4102,
+   "src": "wikidata"
+  },
+  {
+   "id": "kavarna",
+   "name_el": "Καβάρνα",
+   "kind": "town",
+   "lon": 28.3392,
+   "lat": 43.436,
+   "src": "wikidata"
+  },
+  {
+   "id": "kaliakra",
+   "name_el": "Ακρωτήριο Καλιάκρα",
+   "kind": "hill",
+   "lon": 28.4655,
+   "lat": 43.3613,
+   "src": "wikidata"
+  },
+  {
+   "id": "attack_point",
+   "name_el": "Σημείο της επίθεσης",
+   "kind": "sea",
+   "lon": 28.62,
+   "lat": 43.3,
+   "src": "estimate: about 32 nautical miles from Varna, off Kaliakra (en/bg.wiki)",
+   "approx": true
+  },
+  {
+   "id": "open_sea",
+   "name_el": "Ανοιχτά του Εύξεινου Πόντου",
+   "kind": "sea",
+   "lon": 28.3,
+   "lat": 43.25,
+   "src": "estimate: on the course Varna – Kaliakra offshore",
+   "approx": true
+  },
+  {
+   "id": "to_bosporus",
+   "name_el": "Πορεία προς τον Βόσπορο",
+   "kind": "sea",
+   "lon": 28.74,
+   "lat": 42.85,
+   "src": "estimate: on the course Kaliakra – Bosphorus",
+   "approx": true
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-11-07",
+   "time_el": "βράδυ",
+   "title_el": "Ο οθωμανικός στόλος μπροστά στη Βάρνα",
+   "text_el": "Τον Νοέμβριο του 1912 ο οθωμανικός στόλος κυριαρχούσε στον Εύξεινο Πόντο. Οθωμανικά πλοία είχαν βομβαρδίσει τη Βάρνα, την Καβάρνα και άλλα σημεία της ακτής, και στις 29 Οκτωβρίου ο κυβερνήτης του καταδρομικού «Χαμιδιέ», Ραούφ μπέης, είχε ζητήσει να παραδοθούν η Βάρνα και το Μπάλτσικ. Το μικρό βουλγαρικό ναυτικό είχε στη Βάρνα την κανονιοφόρο «Ναντέζντα» και έξι τορπιλοβόλα. Στις 7 Νοεμβρίου έφτασε είδηση ότι δύο φορτηγά με πολεμικό υλικό ξεκινούσαν από την Κωστάντζα για την Κωνσταντινούπολη, και οι παρατηρητές της ακτής ανέφεραν οθωμανικά πολεμικά κοντά στο ακρωτήριο Καλιάκρα. Δόθηκε διαταγή να βυθιστούν ή να αιχμαλωτιστούν.",
+   "units": [
+    {
+     "id": "bg_letyashti",
+     "side": "bulgarian",
+     "name_el": "«Λετιάστι» (Ντόμπρεφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "varna",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_smeli",
+     "side": "bulgarian",
+     "name_el": "«Σμέλι»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "varna",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_strogi",
+     "side": "bulgarian",
+     "name_el": "«Στρόγκι»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "varna",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_drazki",
+     "side": "bulgarian",
+     "name_el": "«Ντράζκι» (Κούποφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "varna",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "«Χαμιδιέ» (Ραούφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "attack_point",
+     "status": "holding"
+    },
+    {
+     "id": "tr_destroyers",
+     "side": "turkish",
+     "name_el": "Αντιτορπιλικά συνοδείας",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 28.65,
+     "lat": 43.32,
+     "status": "holding"
+    }
+   ],
+   "moves": [],
+   "lines": [],
+   "hot": [
+    "kaliakra"
+   ],
+   "frame": [
+    "varna",
+    "balchik",
+    "kavarna",
+    "kaliakra",
+    "attack_point"
+   ]
+  },
+  {
+   "date_os": "1912-11-07",
+   "time": "22:30",
+   "title_el": "Έξοδος μέσα στη νύχτα",
+   "text_el": "Στις 22:30 τέσσερα τορπιλοβόλα, τα «Λετιάστι», «Σμέλι», «Στρόγκι» και «Ντράζκι», βγήκαν από τη Βάρνα με αρχηγό τον αντιπλοίαρχο Ντιμιτάρ Ντόμπρεφ, που επέβαινε στο «Λετιάστι». Ήταν μικρά σκάφη 97 τόνων, κατασκευασμένα στη Βάρνα με γαλλικά υλικά και τεχνική βοήθεια, με τρεις τορπιλοσωλήνες το καθένα και ταχύτητα ως 26 κόμβους. Στις 00:30 της 8ης Νοεμβρίου, περίπου 32 μίλια από τη Βάρνα, οι Βούλγαροι διέκριναν μέσα στο σκοτάδι ένα μεγάλο πλοίο: ήταν το «Χαμιδιέ», με αντιτορπιλικά για συνοδεία. Ο Ντόμπρεφ διέταξε τα σκάφη να πλησιάσουν σε γραμμή και να επιτεθούν.",
+   "units": [
+    {
+     "id": "bg_letyashti",
+     "side": "bulgarian",
+     "name_el": "«Λετιάστι» (Ντόμπρεφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.585,
+     "lat": 43.288,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_smeli",
+     "side": "bulgarian",
+     "name_el": "«Σμέλι»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.578,
+     "lat": 43.285,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_strogi",
+     "side": "bulgarian",
+     "name_el": "«Στρόγκι»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.571,
+     "lat": 43.282,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_drazki",
+     "side": "bulgarian",
+     "name_el": "«Ντράζκι» (Κούποφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.564,
+     "lat": 43.279,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "«Χαμιδιέ» (Ραούφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.625,
+     "lat": 43.302,
+     "status": "holding"
+    },
+    {
+     "id": "tr_destroyers",
+     "side": "turkish",
+     "name_el": "Αντιτορπιλικά συνοδείας",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 28.65,
+     "lat": 43.32,
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_letyashti",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "varna",
+      "open_sea",
+      "attack_point"
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "attack_point"
+   ],
+   "frame": [
+    "varna",
+    "open_sea",
+    "kaliakra",
+    "attack_point"
+   ]
+  },
+  {
+   "date_os": "1912-11-08",
+   "time": "00:40",
+   "title_el": "Τρεις αστοχίες",
+   "text_el": "Στις 00:40 το «Λετιάστι» έδωσε το σήμα της επίθεσης και λίγα λεπτά αργότερα έβαλε πρώτο, από 500–600 μέτρα· το καταδρομικό έστριψε και η τορπίλη πέρασε. Ακολούθησαν το «Σμέλι» από περίπου 300 μέτρα και το «Στρόγκι» από περίπου 100, πάλι χωρίς επιτυχία. Τα πυροβόλα του «Χαμιδιέ» άνοιξαν σφοδρό πυρ· ένα βλήμα 150 χιλιοστών χτύπησε το «Σμέλι» και τραυμάτισε έναν άνδρα, ενώ τα αντιτορπιλικά της συνοδείας έσπευσαν να καλύψουν το καταδρομικό. Το πλήρωμα του «Σμέλι» επισκεύασε πρόχειρα τη ζημιά και το σκάφος συνέχισε.",
+   "units": [
+    {
+     "id": "bg_letyashti",
+     "side": "bulgarian",
+     "name_el": "«Λετιάστι» (Ντόμπρεφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.585,
+     "lat": 43.293,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_smeli",
+     "side": "bulgarian",
+     "name_el": "«Σμέλι»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.596,
+     "lat": 43.286,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_strogi",
+     "side": "bulgarian",
+     "name_el": "«Στρόγκι»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.607,
+     "lat": 43.291,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_drazki",
+     "side": "bulgarian",
+     "name_el": "«Ντράζκι» (Κούποφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.572,
+     "lat": 43.284,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "«Χαμιδιέ» (Ραούφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.625,
+     "lat": 43.302,
+     "status": "firing"
+    },
+    {
+     "id": "tr_destroyers",
+     "side": "turkish",
+     "name_el": "Αντιτορπιλικά συνοδείας",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 28.643,
+     "lat": 43.316,
+     "status": "advancing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_letyashti",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       28.585,
+       43.293
+      ],
+      [
+       28.619,
+       43.301
+      ]
+     ]
+    },
+    {
+     "unit": "bg_smeli",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       28.596,
+       43.286
+      ],
+      [
+       28.621,
+       43.299
+      ]
+     ]
+    },
+    {
+     "unit": "bg_strogi",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       28.607,
+       43.291
+      ],
+      [
+       28.622,
+       43.3
+      ]
+     ]
+    },
+    {
+     "unit": "tr_destroyers",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       28.67,
+       43.336
+      ],
+      [
+       28.643,
+       43.316
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "attack_point"
+   ],
+   "frame": [
+    "attack_point",
+    "kaliakra"
+   ]
+  },
+  {
+   "date_os": "1912-11-08",
+   "time_el": "λίγο μετά τις 00:45",
+   "title_el": "Το χτύπημα του «Ντράζκι»",
+   "text_el": "Τελευταίο στη γραμμή, το «Ντράζκι» του Γκεόργκι Κούποφ πλησίασε περισσότερο από όλα, στα 60–100 μέτρα, και έβαλε. Η τορπίλη χτύπησε τη δεξιά πλευρά της πλώρης του «Χαμιδιέ» και άνοιξε ρήγμα περίπου 10 τετραγωνικών μέτρων. Ένα οθωμανικό βλήμα τρύπησε την καπνοδόχο του «Ντράζκι», αλλά το σκάφος ξέφυγε. Με τις τορπίλες εξαντλημένες και τα πυρά των οθωμανικών πλοίων να αποκλείουν δεύτερη επίθεση, τα τέσσερα τορπιλοβόλα απομακρύνθηκαν προς το σημείο συνάντησης και το πρωί έφτασαν στη Βάρνα, όπου τα υποδέχτηκαν με ενθουσιασμό.",
+   "units": [
+    {
+     "id": "bg_letyashti",
+     "side": "bulgarian",
+     "name_el": "«Λετιάστι» (Ντόμπρεφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.55,
+     "lat": 43.29,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_smeli",
+     "side": "bulgarian",
+     "name_el": "«Σμέλι»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.56,
+     "lat": 43.284,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_strogi",
+     "side": "bulgarian",
+     "name_el": "«Στρόγκι»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.57,
+     "lat": 43.292,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_drazki",
+     "side": "bulgarian",
+     "name_el": "«Ντράζκι» (Κούποφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.612,
+     "lat": 43.297,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "«Χαμιδιέ» (Ραούφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 28.625,
+     "lat": 43.302,
+     "status": "firing"
+    },
+    {
+     "id": "tr_destroyers",
+     "side": "turkish",
+     "name_el": "Αντιτορπιλικά συνοδείας",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 28.638,
+     "lat": 43.311,
+     "status": "firing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_drazki",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       28.572,
+       43.284
+      ],
+      [
+       28.6235,
+       43.3012
+      ]
+     ]
+    },
+    {
+     "unit": "bg_letyashti",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       28.585,
+       43.293
+      ],
+      [
+       28.51,
+       43.283
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "attack_point"
+   ],
+   "frame": [
+    "attack_point",
+    "kaliakra"
+   ]
+  },
+  {
+   "date_os": "1912-11-08",
+   "time": "02:30",
+   "title_el": "Η διάσωση του «Χαμιδιέ»",
+   "text_el": "Το νερό πλημμύρισε το πρωραίο αμπάρι, την πυριτιδαποθήκη, το πρωραίο λεβητοστάσιο και μια αποθήκη άνθρακα· οκτώ άνδρες σκοτώθηκαν και περίπου τριάντα τραυματίστηκαν. Το πλήρωμα γέμισε σκόπιμα με νερό διαμερίσματα της αριστερής πλευράς και ως τις 02:30 το πλοίο ξαναβρήκε την ισορροπία του. Με πέντε περίπου μίλια την ώρα και με ήρεμη θάλασσα, το «Χαμιδιέ» σύρθηκε νότια· στις 18:20 το συνάντησαν ρυμουλκά, που το οδήγησαν στον Βόσπορο, και το επόμενο πρωί μπήκε στη δεξαμενή του Κεράτιου. Ο Ραούφ ισχυρίστηκε ότι βύθισε δύο τορπιλοβόλα, όμως και τα τέσσερα σώθηκαν. Το καταδρομικό επισκευάστηκε και τον Ιανουάριο του 1913 ξεκίνησε την καταδρομή του στο Αιγαίο.",
+   "units": [
+    {
+     "id": "bg_letyashti",
+     "side": "bulgarian",
+     "name_el": "«Λετιάστι» (Ντόμπρεφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "varna",
+     "status": "holding"
+    },
+    {
+     "id": "bg_smeli",
+     "side": "bulgarian",
+     "name_el": "«Σμέλι»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "varna",
+     "status": "holding"
+    },
+    {
+     "id": "bg_strogi",
+     "side": "bulgarian",
+     "name_el": "«Στρόγκι»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "varna",
+     "status": "holding"
+    },
+    {
+     "id": "bg_drazki",
+     "side": "bulgarian",
+     "name_el": "«Ντράζκι» (Κούποφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "varna",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "«Χαμιδιέ» (Ραούφ)",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "to_bosporus",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_destroyers",
+     "side": "turkish",
+     "name_el": "Αντιτορπιλικά συνοδείας",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 28.77,
+     "lat": 42.88,
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_hamidiye",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "attack_point",
+      "to_bosporus"
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "to_bosporus"
+   ],
+   "frame": [
+    "varna",
+    "kaliakra",
+    "attack_point",
+    "to_bosporus"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Kaliakra (1912) (en.wikipedia; after Büyüktuğrul 1974, Langensiepen & Güleryüz 1995, Hall 2000)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kaliakra_(1912)"
+  },
+  {
+   "title": "Битка при Варна (1912) (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/Битка_при_Варна_(1912)"
+  },
+  {
+   "title": "Дръзки (миноносец) (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/Дръзки_(миноносец)"
+  },
+  {
+   "title": "Смели (миноносец) (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/Смели_(миноносец)"
+  },
+  {
+   "title": "Bulgarian torpedo boat Drazki (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bulgarian_torpedo_boat_Drazki"
+  },
+  {
+   "title": "Ottoman cruiser Hamidiye (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ottoman_cruiser_Hamidiye"
+  },
+  {
+   "title": "Hamidiye (kruvazör) (tr.wikipedia)",
+   "url": "https://tr.wikipedia.org/wiki/Hamidiye_(kruvazör)"
+  }
+ ],
+ "date_notes": "No conflict with events.json r_w1_kaliakra (8 Nov OS = 21 Nov NS). bg.wiki 'Битка при Варна (1912)' gives 8 Nov OS / 21 Nov NS; en.wiki gives NS only (boats left Varna on 20 Nov NS = 7 Nov OS, contact shortly after midnight on 21 Nov NS). Departure time: bg.wiki gives 22:30 but places the report and departure under '8 November'; since the sighting was at 00:30 on 8 Nov and bg.wiki's Smeli article says the boats got their mission 'late on 7 November', departure is dated 22:30 on 7 Nov OS. Attack time: en.wiki 00:43 (torpedoes fired); bg.wiki 00:40 signal and Letyashti's shot about five minutes later; step 3 uses 00:40 and the text says 'a few minutes later'. tr.wiki puts the attack on 20–21 December 1912, which is wrong (Hamidiye was already through the Dardanelles on 1/14 Jan 1913 after repairs) and was not followed.",
+ "notes": "Position: no source gives a bearing. en.wiki and bg.wiki say about 32 miles from Varna off Cape Kaliakra; their infobox point (43.317 N, 28.483 E) lies just south of the cape and only about 26 nautical miles from Varna, while events.json puts the event at 43.30 N, 28.66 E. The attack point is placed between them, about 31 nautical miles from Varna and 14 km south-east of the cape (approx). bg.wiki's Smeli article places the attack 'near Cape Emine' (south of Varna), contradicting all other accounts; not followed. Ship positions within the engagement (steps 2–4) are schematic: the sources give the order of attack and the ranges (100–600 m), not the geometry; the boats are drawn 1–5 km apart so that they can be told apart, closing from the south-west, from the direction of Varna. The return course to Varna and Hamidiye's course to the Bosphorus are drawn as straight schematic arrows; 'Πορεία προς τον Βόσπορο' is a point on that course, not a place. Escort: two destroyers (en.wiki) or four 'counter-destroyers' arriving during the fight (bg.wiki); not named in either. en.wiki names Yarhisar, Berkefşan and Berk-i Satvet only for movements after the attack; they are not drawn by name. The convoy itself (two cargo ships from Constanța in bg.wiki; 'Ottoman convoy' in en.wiki) is not drawn because its position at the time of the attack is not given. Ranges: Letyashti 500–600 m, Smeli about 300 m, Strogi about 100 m, Drazki about 60 m (bg.wiki); en.wiki gives about 100 m for Drazki; the text says 60–100 m. Damage: about 10 m² hole (en.wiki battle article, bg.wiki) or 10 ft (en.wiki Hamidiye article); the text uses 10 m². The hit is placed on the starboard bow after en.wiki (Kaliakra article: starboard side; Hamidiye article: starboard bow). Smeli: hit by a 150 mm shell (en.wiki), one man wounded (bg.wiki says an officer). Drazki's funnel pierced (bg.wiki). Hamidiye's return: met tugs and the gunboat Zuhaf at 18:20, docked in the Golden Horn next morning (en.wiki). Out of action: about two months (attack 8 Nov OS; she sailed through the Dardanelles on 1 Jan 1913 OS). Greek spellings follow the project's events and el_terms: «Χαμιδιέ», «Ντράζκι»."
+}

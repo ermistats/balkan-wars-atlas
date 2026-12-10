@@ -1,0 +1,2669 @@
+{
+ "id": "bizani",
+ "title_el": "Μπιζάνι: η άλωση των Ιωαννίνων",
+ "subtitle_el": "Ήπειρος · 29 Νοεμβρίου 1912 – 21 Φεβρουαρίου 1913",
+ "cover_el": "Τρεις μήνες τα οχυρά του Μπιζανίου έκλειναν στον Στρατό της Ηπείρου τον δρόμο για τα Ιωάννινα και δύο χειμερινές επιθέσεις απέτυχαν. Τον Φεβρουάριο του 1913 ο διάδοχος Κωνσταντίνος καθήλωσε τον Εσάτ πασά με αντιπερισπασμό στα ανατολικά και διέσπασε τη γραμμή στα δυτικά μέσα σε μία μέρα· την επομένη η πόλη παραδόθηκε με περίπου 8.600 αιχμαλώτους. Η νίκη έδωσε στην Ελλάδα την πρωτεύουσα της Ηπείρου.",
+ "war": 1,
+ "event_ids": [
+  "w1_ioannina_siege_start",
+  "w1_bizani_january",
+  "w1_bizani",
+  "w1_ioannina"
+ ],
+ "card_id": "w1_bizani",
+ "sides": [
+  {
+   "key": "greek",
+   "name_el": "Στρατός Ηπείρου",
+   "commander_el": "Κωνσταντίνος Σαπουντζάκης· από 10 Ιαν. 1913 διάδοχος Κωνσταντίνος"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Σώμα Ιωαννίνων",
+   "commander_el": "Εσάτ πασάς"
+  }
+ ],
+ "places": [
+  {
+   "id": "ioannina",
+   "name_el": "Ιωάννινα",
+   "kind": "town",
+   "lon": 20.8522,
+   "lat": 39.6636,
+   "src": "el.wiki"
+  },
+  {
+   "id": "lake_pamvotida",
+   "name_el": "Λίμνη Παμβώτιδα",
+   "kind": "lake",
+   "lon": 20.885,
+   "lat": 39.6625,
+   "src": "el.wiki"
+  },
+  {
+   "id": "mitsikeli",
+   "name_el": "Μιτσικέλι",
+   "kind": "mountain",
+   "lon": 20.9039,
+   "lat": 39.7119,
+   "src": "el.wiki"
+  },
+  {
+   "id": "tomaros",
+   "name_el": "Τόμαρος (Ολύτσικας)",
+   "kind": "mountain",
+   "lon": 20.7911,
+   "lat": 39.4881,
+   "src": "el.wiki"
+  },
+  {
+   "id": "bizani",
+   "name_el": "Μπιζάνι",
+   "kind": "fort",
+   "lon": 20.877,
+   "lat": 39.5678,
+   "src": "osm (ερείπια οχυρού, 766 μ.)"
+  },
+  {
+   "id": "kastritsa",
+   "name_el": "Καστρίτσα",
+   "kind": "fort",
+   "lon": 20.9165,
+   "lat": 39.6211,
+   "src": "osm (Λόφος Καστρίτσας, 770 μ.)"
+  },
+  {
+   "id": "manoliasa",
+   "name_el": "Μανωλιάσα",
+   "kind": "village",
+   "lon": 20.8222,
+   "lat": 39.5208,
+   "src": "el.wiki"
+  },
+  {
+   "id": "tsouka",
+   "name_el": "Τσούκα",
+   "kind": "hill",
+   "lon": 20.855,
+   "lat": 39.548,
+   "src": "εκτίμηση: δυτικά του Μπιζανίου (en.wiki Kalogeras), άκρο του μετώπου Μανωλιάσα–Τσούκα (ΓΕΣ/stratistoria)",
+   "approx": true
+  },
+  {
+   "id": "agios_nikolaos",
+   "name_el": "Άγιος Νικόλαος",
+   "kind": "hill",
+   "lon": 20.828,
+   "lat": 39.587,
+   "src": "εκτίμηση: ανάμεσα σε Βωτίβιστα και Ραψίστα (stratistoria, bg.wiki)",
+   "approx": true
+  },
+  {
+   "id": "ampelia",
+   "name_el": "Βωτίβιστα (Αμπέλια)",
+   "kind": "village",
+   "lon": 20.8343,
+   "lat": 39.5669,
+   "src": "el.wiki"
+  },
+  {
+   "id": "dourouti",
+   "name_el": "Δουρούτη (Άγ. Γεώργιος)",
+   "kind": "hill",
+   "lon": 20.836,
+   "lat": 39.614,
+   "src": "osm (Πανεπιστημιούπολη) και el.wiki Πεδινή: λόφος με τις μονές Αγ. Παρασκευής Δουρούτης και Αγ. Γεωργίου Περιστεράς",
+   "approx": true
+  },
+  {
+   "id": "pedini",
+   "name_el": "Ραψίστα (Πεδινή)",
+   "kind": "village",
+   "lon": 20.8426,
+   "lat": 39.5999,
+   "src": "el.wiki"
+  },
+  {
+   "id": "agios_ioannis",
+   "name_el": "Άγιος Ιωάννης",
+   "kind": "village",
+   "lon": 20.8632,
+   "lat": 39.6406,
+   "src": "osm (ναός Αγ. Ιωάννη Ανατολής/Μπονίλα)· οι πηγές: νότια άκρη της πόλης, ανάμεσα σε Μπιζάνι και Ιωάννινα",
+   "approx": true
+  },
+  {
+   "id": "melingoi",
+   "name_el": "Μελιγγοί",
+   "kind": "village",
+   "lon": 20.8006,
+   "lat": 39.5211,
+   "src": "el.wiki"
+  },
+  {
+   "id": "dodona",
+   "name_el": "Αρχαία Δωδώνη",
+   "kind": "village",
+   "lon": 20.7878,
+   "lat": 39.5464,
+   "src": "el.wiki"
+  },
+  {
+   "id": "koutselio",
+   "name_el": "Κουτσελιό",
+   "kind": "village",
+   "lon": 20.9124,
+   "lat": 39.5883,
+   "src": "el.wiki"
+  },
+  {
+   "id": "kyparissia",
+   "name_el": "Κυπαρίσσια",
+   "kind": "village",
+   "lon": 20.9333,
+   "lat": 39.5753,
+   "src": "el.wiki"
+  },
+  {
+   "id": "aetorachi",
+   "name_el": "Αετοράχη",
+   "kind": "village",
+   "lon": 20.9437,
+   "lat": 39.5196,
+   "src": "el.wiki"
+  },
+  {
+   "id": "lazaina",
+   "name_el": "Λάζαινα",
+   "kind": "village",
+   "lon": 20.9554,
+   "lat": 39.5181,
+   "src": "el.wiki"
+  },
+  {
+   "id": "elliniko",
+   "name_el": "Ελληνικό (Λοζέτσι)",
+   "kind": "village",
+   "lon": 20.9526,
+   "lat": 39.5496,
+   "src": "el.wiki"
+  },
+  {
+   "id": "kanetta",
+   "name_el": "Κανέτα",
+   "kind": "village",
+   "lon": 20.8715,
+   "lat": 39.4915,
+   "src": "el.wiki"
+  },
+  {
+   "id": "pesta",
+   "name_el": "Πεστά",
+   "kind": "village",
+   "lon": 20.9181,
+   "lat": 39.4608,
+   "src": "el.wiki"
+  },
+  {
+   "id": "emin_aga",
+   "name_el": "Χάνι Εμίν Αγά",
+   "kind": "camp",
+   "lon": 20.8678,
+   "lat": 39.4531,
+   "src": "en.wiki (Μουσείο Βαλκανικών Πολέμων 1912–1913)"
+  },
+  {
+   "id": "pente_pigadia",
+   "name_el": "Πέντε Πηγάδια",
+   "kind": "pass",
+   "lon": 20.9167,
+   "lat": 39.3833,
+   "src": "el.wiki"
+  },
+  {
+   "id": "driskos",
+   "name_el": "Δρίσκος",
+   "kind": "village",
+   "lon": 20.9989,
+   "lat": 39.6462,
+   "src": "el.wiki"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-11-29",
+   "time_el": "πρωί",
+   "title_el": "Μπροστά στα οχυρά του Μπιζανίου",
+   "text_el": "Στις 29 Νοεμβρίου, μια καθαρή παγωμένη μέρα, ο Στρατός της Ηπείρου του Κωνσταντίνου Σαπουντζάκη έδιωξε τους Οθωμανούς από τα Πεστά και κυρίευσε τέσσερα πυροβόλα. Μέσα σε δύο ώρες οι αμυνόμενοι ξαναστάθηκαν κάτω από τα κανόνια του Μπιζανίου. Μπροστά στους περίπου 25.000 Έλληνες, μαζί με τη 2η Μεραρχία που μόλις είχε φτάσει, απλωνόταν η οχυρή ζώνη των Ιωαννίνων: το Μπιζάνι και η Καστρίτσα, πέντε μικρότερα οχυρά και περίπου 102 πυροβόλα. Την κρατούσε το Σώμα Ιωαννίνων του Εσάτ πασά, περίπου 35.000 άνδρες. Ανατολικά της λίμνης, στον Δρίσκο, οι Γαριβαλδινοί είχαν αποκρουστεί στις 26–28 Νοεμβρίου.",
+   "units": [
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pesta",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_8div",
+     "side": "greek",
+     "name_el": "Τμήματα Ηπείρου",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.895,
+     "lat": 39.472,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_garib",
+     "side": "greek",
+     "name_el": "Γαριβαλδινοί",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 21.03,
+     "lat": 39.664,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bizani",
+     "side": "turkish",
+     "name_el": "Φρούριο Μπιζανίου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bizani",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_manoliasa",
+     "side": "turkish",
+     "name_el": "Θέσεις Μανωλιάσας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "manoliasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_driskos",
+     "side": "turkish",
+     "name_el": "Θέσεις Δρίσκου",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fuat",
+     "side": "turkish",
+     "name_el": "Τμήματα Φουάτ μπέη",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 20.905,
+     "lat": 39.49,
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_2div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.905,
+       39.43
+      ],
+      [
+       20.9181,
+       39.4608
+      ]
+     ]
+    },
+    {
+     "unit": "tr_fuat",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "pesta",
+      "bizani"
+     ]
+    },
+    {
+     "unit": "gr_garib",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       20.9989,
+       39.6462
+      ],
+      [
+       21.045,
+       39.672
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "manoliasa",
+      "tsouka",
+      "bizani",
+      "koutselio",
+      "kastritsa"
+     ]
+    }
+   ],
+   "hot": [
+    "pesta"
+   ],
+   "frame": [
+    "pente_pigadia",
+    "ioannina",
+    "manoliasa",
+    "driskos",
+    "kastritsa"
+   ]
+  },
+  {
+   "date_os": "1912-12-01",
+   "time": "16:00",
+   "title_el": "Μανωλιάσα και Αετοράχη",
+   "text_el": "Την 1η Δεκεμβρίου η ελληνική αριστερή πτέρυγα έφτασε στη νότια είσοδο του στενού της Μανωλιάσας και στις 4 το απόγευμα 200 Κρητικοί του Κωνσταντίνου Μάνου κατέλαβαν το χωριό. Την αυγή της επομένης αντεπιτέθηκαν τα τμήματα του Τζαβίτ πασά και στις 4 Δεκεμβρίου οι Οθωμανοί ξαναπήραν τη Μανωλιάσα· οι ελληνικές μονάδες εκεί είχαν χάσει περίπου τους μισούς άνδρες τους. Στα δεξιά, στην Αετοράχη, τέσσερα τάγματα ευζώνων συγκρούστηκαν με τις φάλαγγες του Φαΐκ μπέη και ως το βράδυ της 2ας Δεκεμβρίου αναγκάστηκαν να συμπτυχθούν. Η οθωμανική γραμμή δεν έσπασε πουθενά.",
+   "units": [
+    {
+     "id": "gr_cretans",
+     "side": "greek",
+     "name_el": "Κρητικοί Μάνου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 20.826,
+     "lat": 39.508,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_evzE",
+     "side": "greek",
+     "name_el": "Εύζωνοι (4 τάγματα)",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "aetorachi",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kanetta",
+     "status": "holding"
+    },
+    {
+     "id": "gr_8div",
+     "side": "greek",
+     "name_el": "Τμήματα Ηπείρου",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.92,
+     "lat": 39.495,
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bizani",
+     "side": "turkish",
+     "name_el": "Φρούριο Μπιζανίου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bizani",
+     "status": "firing"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_djavid",
+     "side": "turkish",
+     "name_el": "Τμήματα Τζαβίτ πασά",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.832,
+     "lat": 39.545,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_faik",
+     "side": "turkish",
+     "name_el": "Μεραρχία Φαΐκ μπέη",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.925,
+     "lat": 39.56,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_driskos",
+     "side": "turkish",
+     "name_el": "Θέσεις Δρίσκου",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "driskos",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_cretans",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.826,
+       39.503
+      ],
+      [
+       20.8222,
+       39.5208
+      ]
+     ]
+    },
+    {
+     "unit": "tr_djavid",
+     "side": "turkish",
+     "kind": "sortie",
+     "path": [
+      [
+       20.832,
+       39.545
+      ],
+      [
+       20.8235,
+       39.526
+      ]
+     ]
+    },
+    {
+     "unit": "tr_faik",
+     "side": "turkish",
+     "kind": "sortie",
+     "path": [
+      [
+       20.925,
+       39.565
+      ],
+      [
+       20.9437,
+       39.527
+      ]
+     ]
+    },
+    {
+     "unit": "gr_evzE",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       20.9437,
+       39.5196
+      ],
+      [
+       20.945,
+       39.497
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "manoliasa",
+      "tsouka",
+      "bizani",
+      "koutselio",
+      "kastritsa"
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "siege",
+     "path": [
+      [
+       20.795,
+       39.505
+      ],
+      [
+       20.826,
+       39.503
+      ],
+      [
+       20.8715,
+       39.4915
+      ],
+      [
+       20.91,
+       39.5
+      ],
+      [
+       20.944,
+       39.505
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "manoliasa",
+    "aetorachi"
+   ],
+   "frame": [
+    "manoliasa",
+    "aetorachi",
+    "bizani",
+    "kanetta"
+   ]
+  },
+  {
+   "date_os": "1913-01-03",
+   "title_el": "Μεραρχίες από τη Μακεδονία",
+   "text_el": "Με τη Μακεδονία κερδισμένη, η Αθήνα έστειλε ενισχύσεις στην Ήπειρο. Στις 12 Δεκεμβρίου οι αρχικές δυνάμεις του μετώπου συγκροτήθηκαν σε Μεραρχία Ηπείρου, τη μετέπειτα 8η. Στα μέσα του μήνα έφτασε η 4η Μεραρχία. Η 6η αποβιβάστηκε στην Πρέβεζα στις 26 Δεκεμβρίου και, ύστερα από πορεία μέσα στην κακοκαιρία, στις 3 Ιανουαρίου πήρε το δεξί άκρο της γραμμής, στη Λάζαινα. Ο Στρατός της Ηπείρου έφτασε περίπου τους 40.000 άνδρες, με 80 πυροβόλα, ανάμεσά τους 12 βαριά, και έξι αεροπλάνα. Απέναντι, το Σώμα Ιωαννίνων είχε πέσει σε περίπου 26.000 άνδρες, από τις απώλειες και τις λιποταξίες Αλβανών στρατιωτών.",
+   "units": [
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kanetta",
+     "status": "holding"
+    },
+    {
+     "id": "gr_8div",
+     "side": "greek",
+     "name_el": "Μεραρχία Ηπείρου",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.935,
+     "lat": 39.5,
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.85,
+     "lat": 39.497,
+     "status": "holding"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "lazaina",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bizani",
+     "side": "turkish",
+     "name_el": "Φρούριο Μπιζανίου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bizani",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_manoliasa",
+     "side": "turkish",
+     "name_el": "Θέσεις Μανωλιάσας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "manoliasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_faik",
+     "side": "turkish",
+     "name_el": "Μεραρχία Φαΐκ μπέη",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.93,
+     "lat": 39.545,
+     "status": "holding"
+    },
+    {
+     "id": "tr_driskos",
+     "side": "turkish",
+     "name_el": "Θέσεις Δρίσκου",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "driskos",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_6div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       20.9789,
+       39.4911
+      ],
+      [
+       20.9554,
+       39.5181
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "manoliasa",
+      "tsouka",
+      "bizani",
+      "koutselio",
+      "kastritsa"
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "siege",
+     "path": [
+      [
+       20.795,
+       39.505
+      ],
+      [
+       20.826,
+       39.503
+      ],
+      [
+       20.8715,
+       39.4915
+      ],
+      [
+       20.91,
+       39.5
+      ],
+      [
+       20.944,
+       39.505
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "lazaina"
+   ],
+   "frame": [
+    "emin_aga",
+    "ioannina",
+    "manoliasa",
+    "lazaina",
+    "kastritsa"
+   ]
+  },
+  {
+   "date_os": "1913-01-07",
+   "time": "08:00",
+   "title_el": "Η επίθεση του Ιανουαρίου",
+   "text_el": "Στις 7 Ιανουαρίου, στις 8 το πρωί, ο Σαπουντζάκης εξαπέλυσε νέα επίθεση με στόχο το Μπιζάνι. Τα πυροβόλα από την Κανέτα χτύπησαν τις οθωμανικές θέσεις και στις 8:30 η 4η Μεραρχία κινήθηκε δυτικά, προς τη Μανωλιάσα, ενώ η 2η προχώρησε από την Κανέτα προς το Μπιζάνι. Στα δεξιά οι εύζωνοι πήραν τη Λάζαινα και την Αετοράχη και προχώρησαν ως τα Κυπαρίσσια· εκεί τραυματίστηκε ο ταγματάρχης Βελισσαρίου. Στις 12:30 τα εννέα τάγματα του Φαΐκ μπέη αντεπιτέθηκαν στη δεξιά πτέρυγα, αλλά τα σταμάτησαν τρεις πυροβολαρχίες. Ως τις 7 το βράδυ οι εύζωνοι είχαν φτάσει περίπου 550 μέτρα από το οθωμανικό στήριγμα. Τότε ήρθε διαταγή να σταματήσουν και τη νύχτα άρχισε δυνατή βροχή.",
+   "units": [
+    {
+     "id": "gr_art",
+     "side": "greek",
+     "name_el": "Πυροβολικό",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "kanetta",
+     "status": "firing"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kanetta",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.85,
+     "lat": 39.497,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_8div",
+     "side": "greek",
+     "name_el": "Μεραρχία Ηπείρου",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.94,
+     "lat": 39.502,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "lazaina",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_evz9",
+     "side": "greek",
+     "name_el": "9ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kyparissia",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bizani",
+     "side": "turkish",
+     "name_el": "Φρούριο Μπιζανίου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bizani",
+     "status": "firing"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "firing"
+    },
+    {
+     "id": "tr_manoliasa",
+     "side": "turkish",
+     "name_el": "Θέσεις Μανωλιάσας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "manoliasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_faik",
+     "side": "turkish",
+     "name_el": "Μεραρχία Φαΐκ μπέη",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.925,
+     "lat": 39.565,
+     "status": "attacking"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.85,
+       39.5
+      ],
+      [
+       20.827,
+       39.516
+      ]
+     ]
+    },
+    {
+     "unit": "gr_2div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.8715,
+       39.4915
+      ],
+      [
+       20.876,
+       39.535
+      ]
+     ]
+    },
+    {
+     "unit": "gr_8div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.944,
+       39.503
+      ],
+      [
+       20.9437,
+       39.5196
+      ]
+     ]
+    },
+    {
+     "unit": "gr_evz9",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.957,
+       39.505
+      ],
+      [
+       20.9554,
+       39.5181
+      ],
+      [
+       20.9333,
+       39.5753
+      ]
+     ]
+    },
+    {
+     "unit": "tr_faik",
+     "side": "turkish",
+     "kind": "sortie",
+     "path": [
+      [
+       20.922,
+       39.568
+      ],
+      [
+       20.946,
+       39.538
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "manoliasa",
+      "tsouka",
+      "bizani",
+      "koutselio",
+      "kastritsa"
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "siege",
+     "path": [
+      [
+       20.795,
+       39.505
+      ],
+      [
+       20.826,
+       39.503
+      ],
+      [
+       20.8715,
+       39.4915
+      ],
+      [
+       20.91,
+       39.5
+      ],
+      [
+       20.944,
+       39.505
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "aetorachi",
+    "kyparissia",
+    "manoliasa"
+   ],
+   "frame": [
+    "manoliasa",
+    "kanetta",
+    "lazaina",
+    "kyparissia",
+    "bizani"
+   ]
+  },
+  {
+   "date_os": "1913-02-17",
+   "time_el": "17–19 Φεβρουαρίου",
+   "title_el": "Ο διάδοχος αλλάζει σχέδιο",
+   "text_el": "Στις 10 Ιανουαρίου τη διοίκηση ανέλαβε ο διάδοχος Κωνσταντίνος, με στρατηγείο στο Χάνι Εμίν Αγά. Ακολούθησε ένας μήνας αψιμαχιών και μονομαχιών πυροβολικού. Στις 15 Φεβρουαρίου το στρατηγείο άλλαξε το σχέδιο: αντιπερισπασμός στα ανατολικά και κύρια επίθεση στο δυτικό πλευρό, οχυρό αλλά πιο αραιά επανδρωμένο. Από τις 17 ως τις 19 Φεβρουαρίου συγκεντρώθηκαν κρυφά στα αριστερά 23 τάγματα και 8 ορειβατικές πυροβολαρχίες: το Β΄ Τμήμα Στρατιάς του Μοσχόπουλου, σε τρεις φάλαγγες, δύο στην κοιλάδα της Μανωλιάσας και μία πιο δυτικά. Ανατολικά έμεινε το Α΄ Τμήμα του Σαπουντζάκη, με την 6η, την 8η Μεραρχία και την Ταξιαρχία Μετσόβου, και στο κέντρο η 2η Μεραρχία. Συνολικά περίπου 41.000 άνδρες.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο",
+     "type": "hq",
+     "echelon": "army",
+     "at": "emin_aga",
+     "status": "holding"
+    },
+    {
+     "id": "gr_col1",
+     "side": "greek",
+     "name_el": "1η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 20.85,
+     "lat": 39.503,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_col2",
+     "side": "greek",
+     "name_el": "2η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 20.833,
+     "lat": 39.498,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_evz8",
+     "side": "greek",
+     "name_el": "8ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.827,
+     "lat": 39.506,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_evz9",
+     "side": "greek",
+     "name_el": "9ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.833,
+     "lat": 39.507,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_col3",
+     "side": "greek",
+     "name_el": "3η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 20.8,
+     "lat": 39.508,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_olytsika",
+     "side": "greek",
+     "name_el": "Απόσπ. Ολύτσικα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.79,
+     "lat": 39.497,
+     "status": "holding"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kanetta",
+     "status": "holding"
+    },
+    {
+     "id": "gr_art",
+     "side": "greek",
+     "name_el": "Πυροβολικό Στρατιάς",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 20.876,
+     "lat": 39.503,
+     "status": "holding"
+    },
+    {
+     "id": "gr_8div",
+     "side": "greek",
+     "name_el": "8η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.944,
+     "lat": 39.525,
+     "status": "holding"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "elliniko",
+     "status": "holding"
+    },
+    {
+     "id": "gr_metsovo",
+     "side": "greek",
+     "name_el": "Ταξ. Μετσόβου",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 21.035,
+     "lat": 39.665,
+     "status": "holding"
+    },
+    {
+     "id": "gr_cav",
+     "side": "greek",
+     "name_el": "Σ. Ιππικού Ηπείρου",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 20.865,
+     "lat": 39.472,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bizani",
+     "side": "turkish",
+     "name_el": "Φρούριο Μπιζανίου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bizani",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_manoliasa",
+     "side": "turkish",
+     "name_el": "Θέσεις Μανωλιάσας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "manoliasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tsouka",
+     "side": "turkish",
+     "name_el": "Θέσεις Τσούκας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "tsouka",
+     "status": "holding"
+    },
+    {
+     "id": "tr_agnik",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Αγ. Νικολάου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "agios_nikolaos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_dourouti",
+     "side": "turkish",
+     "name_el": "Θέσεις Δουρούτης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "dourouti",
+     "status": "holding"
+    },
+    {
+     "id": "tr_koutselio",
+     "side": "turkish",
+     "name_el": "Θέσεις Κουτσελιού",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "koutselio",
+     "status": "holding"
+    },
+    {
+     "id": "tr_driskos",
+     "side": "turkish",
+     "name_el": "Θέσεις Δρίσκου",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_reserve",
+     "side": "turkish",
+     "name_el": "Εφεδρείες Εσάτ",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 20.856,
+     "lat": 39.648,
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_col2",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       20.868,
+       39.484
+      ],
+      [
+       20.836,
+       39.499
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "manoliasa",
+      "tsouka",
+      "bizani",
+      "koutselio",
+      "kastritsa"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "via": [
+      "ampelia",
+      "agios_nikolaos",
+      "dourouti"
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "siege",
+     "path": [
+      [
+       20.79,
+       39.5
+      ],
+      [
+       20.826,
+       39.503
+      ],
+      [
+       20.8715,
+       39.495
+      ],
+      [
+       20.91,
+       39.505
+      ],
+      [
+       20.944,
+       39.522
+      ],
+      [
+       20.953,
+       39.55
+      ],
+      [
+       20.962,
+       39.6
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "manoliasa"
+   ],
+   "frame": [
+    "emin_aga",
+    "tomaros",
+    "ioannina",
+    "driskos",
+    "manoliasa",
+    "mitsikeli"
+   ]
+  },
+  {
+   "date_os": "1913-02-19",
+   "time_el": "όλη μέρα",
+   "title_el": "Βομβαρδισμός και αντιπερισπασμός",
+   "text_el": "Το πρωί της 19ης Φεβρουαρίου τα ελληνικά πυροβόλα άρχισαν τον προπαρασκευαστικό βομβαρδισμό του Μπιζανίου και της Καστρίτσας και τον συνέχισαν όλη μέρα· κάθε πυροβόλο έριξε περίπου 150 βλήματα. Οι οθωμανικές πυροβολαρχίες, με λίγα πυρομαχικά, απαντούσαν αδύναμα. Στα ανατολικά το πεζικό του Α΄ Τμήματος επιτέθηκε στον τομέα Μπιζάνι–Κουτσελιό–Καστρίτσα, για να τραβήξει εκεί την προσοχή του Εσάτ πασά. Στο άκρο δεξιό, ανατολικά της λίμνης, η Ταξιαρχία Μετσόβου κατέλαβε τον Δρίσκο και το Κοντοβράκι. Στο μεταξύ οι φάλαγγες του Μοσχόπουλου περίμεναν κρυμμένες γύρω από τη Μανωλιάσα.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο",
+     "type": "hq",
+     "echelon": "army",
+     "at": "emin_aga",
+     "status": "holding"
+    },
+    {
+     "id": "gr_art",
+     "side": "greek",
+     "name_el": "Πυροβολικό Στρατιάς",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 20.876,
+     "lat": 39.503,
+     "status": "firing"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kanetta",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_8div",
+     "side": "greek",
+     "name_el": "8η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.944,
+     "lat": 39.525,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "elliniko",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_metsovo",
+     "side": "greek",
+     "name_el": "Ταξ. Μετσόβου",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 21.02,
+     "lat": 39.655,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_col1",
+     "side": "greek",
+     "name_el": "1η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 20.85,
+     "lat": 39.503,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_col2",
+     "side": "greek",
+     "name_el": "2η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 20.833,
+     "lat": 39.498,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_evz8",
+     "side": "greek",
+     "name_el": "8ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.827,
+     "lat": 39.506,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_evz9",
+     "side": "greek",
+     "name_el": "9ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.833,
+     "lat": 39.507,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_col3",
+     "side": "greek",
+     "name_el": "3η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 20.8,
+     "lat": 39.508,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_olytsika",
+     "side": "greek",
+     "name_el": "Απόσπ. Ολύτσικα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.79,
+     "lat": 39.497,
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bizani",
+     "side": "turkish",
+     "name_el": "Φρούριο Μπιζανίου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bizani",
+     "status": "firing"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "firing"
+    },
+    {
+     "id": "tr_manoliasa",
+     "side": "turkish",
+     "name_el": "Θέσεις Μανωλιάσας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "manoliasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tsouka",
+     "side": "turkish",
+     "name_el": "Θέσεις Τσούκας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "tsouka",
+     "status": "holding"
+    },
+    {
+     "id": "tr_agnik",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Αγ. Νικολάου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "agios_nikolaos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_dourouti",
+     "side": "turkish",
+     "name_el": "Θέσεις Δουρούτης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "dourouti",
+     "status": "holding"
+    },
+    {
+     "id": "tr_koutselio",
+     "side": "turkish",
+     "name_el": "Θέσεις Κουτσελιού",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "koutselio",
+     "status": "holding"
+    },
+    {
+     "id": "tr_driskos",
+     "side": "turkish",
+     "name_el": "Θέσεις Δρίσκου",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "driskos",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_reserve",
+     "side": "turkish",
+     "name_el": "Εφεδρείες Εσάτ",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 20.856,
+     "lat": 39.648,
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_2div",
+     "side": "greek",
+     "kind": "feint",
+     "path": [
+      [
+       20.8715,
+       39.4915
+      ],
+      [
+       20.876,
+       39.545
+      ]
+     ]
+    },
+    {
+     "unit": "gr_8div",
+     "side": "greek",
+     "kind": "feint",
+     "path": [
+      [
+       20.944,
+       39.525
+      ],
+      [
+       20.914,
+       39.582
+      ]
+     ]
+    },
+    {
+     "unit": "gr_6div",
+     "side": "greek",
+     "kind": "feint",
+     "path": [
+      [
+       20.9526,
+       39.5496
+      ],
+      [
+       20.926,
+       39.612
+      ]
+     ]
+    },
+    {
+     "unit": "gr_metsovo",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       21.035,
+       39.665
+      ],
+      [
+       20.9989,
+       39.6462
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "manoliasa",
+      "tsouka",
+      "bizani",
+      "koutselio",
+      "kastritsa"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "via": [
+      "ampelia",
+      "agios_nikolaos",
+      "dourouti"
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "siege",
+     "path": [
+      [
+       20.79,
+       39.5
+      ],
+      [
+       20.826,
+       39.503
+      ],
+      [
+       20.8715,
+       39.495
+      ],
+      [
+       20.91,
+       39.505
+      ],
+      [
+       20.944,
+       39.522
+      ],
+      [
+       20.953,
+       39.55
+      ],
+      [
+       20.962,
+       39.6
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "bizani",
+    "kastritsa",
+    "driskos"
+   ],
+   "frame": [
+    "kanetta",
+    "bizani",
+    "kastritsa",
+    "driskos",
+    "ioannina",
+    "manoliasa",
+    "lake_pamvotida"
+   ]
+  },
+  {
+   "date_os": "1913-02-20",
+   "time_el": "αυγή – μεσημέρι",
+   "title_el": "Το χτύπημα στα δυτικά",
+   "text_el": "Με το πρώτο φως της 20ής Φεβρουαρίου οι τρεις φάλαγγες του Μοσχόπουλου χτύπησαν το μέτωπο Μανωλιάσα–Τσούκα, με υποστήριξη βαριού πυροβολικού. Η γραμμή υποχώρησε πρώτα στον τομέα της Τσούκας και τελικά έσπασε σε πέντε σημεία. Στο στενό της Μανωλιάσας η εμπροσθοφυλακή της 2ης Φάλαγγας, το 1ο Σύνταγμα Ευζώνων του αντισυνταγματάρχη Διονυσίου Παπαδόπουλου, σταμάτησε από πυρά νότια από το ύψωμα 788 και ύστερα πέρασε το στενό. Το μεσημέρι το 8ο Τάγμα του Γεωργίου Ιατρίδη έφτασε στον αυχένα ανατολικά από τους Μελιγγούς και στράφηκε προς την κοιλάδα της Δωδώνης· το 9ο του Βελισσαρίου το κάλυπτε. Η Ταξιαρχία Μετσόβου πίεζε από τα βορειοανατολικά και ο Εσάτ κράτησε πίσω τις εφεδρείες του.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο",
+     "type": "hq",
+     "echelon": "army",
+     "at": "emin_aga",
+     "status": "holding"
+    },
+    {
+     "id": "gr_art",
+     "side": "greek",
+     "name_el": "Πυροβολικό Στρατιάς",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 20.876,
+     "lat": 39.503,
+     "status": "firing"
+    },
+    {
+     "id": "gr_col1",
+     "side": "greek",
+     "name_el": "1η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 20.852,
+     "lat": 39.525,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_col2",
+     "side": "greek",
+     "name_el": "2η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 20.826,
+     "lat": 39.507,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_evz8",
+     "side": "greek",
+     "name_el": "8ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.81,
+     "lat": 39.522,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_evz9",
+     "side": "greek",
+     "name_el": "9ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.814,
+     "lat": 39.518,
+     "status": "holding"
+    },
+    {
+     "id": "gr_col3",
+     "side": "greek",
+     "name_el": "3η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 20.805,
+     "lat": 39.512,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_olytsika",
+     "side": "greek",
+     "name_el": "Απόσπ. Ολύτσικα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.79,
+     "lat": 39.497,
+     "status": "holding"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kanetta",
+     "status": "holding"
+    },
+    {
+     "id": "gr_8div",
+     "side": "greek",
+     "name_el": "8η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.935,
+     "lat": 39.545,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "elliniko",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_metsovo",
+     "side": "greek",
+     "name_el": "Ταξ. Μετσόβου",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "driskos",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bizani",
+     "side": "turkish",
+     "name_el": "Φρούριο Μπιζανίου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bizani",
+     "status": "firing"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_manoliasa",
+     "side": "turkish",
+     "name_el": "Θέσεις Μανωλιάσας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "manoliasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_tsouka",
+     "side": "turkish",
+     "name_el": "Θέσεις Τσούκας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "tsouka",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_agnik",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Αγ. Νικολάου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "agios_nikolaos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_dourouti",
+     "side": "turkish",
+     "name_el": "Θέσεις Δουρούτης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "dourouti",
+     "status": "holding"
+    },
+    {
+     "id": "tr_koutselio",
+     "side": "turkish",
+     "name_el": "Θέσεις Κουτσελιού",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "koutselio",
+     "status": "holding"
+    },
+    {
+     "id": "tr_reserve",
+     "side": "turkish",
+     "name_el": "Εφεδρείες Εσάτ",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 20.856,
+     "lat": 39.648,
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_col1",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.85,
+       39.505
+      ],
+      [
+       20.855,
+       39.548
+      ]
+     ]
+    },
+    {
+     "unit": "gr_col3",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.8,
+       39.508
+      ],
+      [
+       20.817,
+       39.523
+      ]
+     ]
+    },
+    {
+     "unit": "gr_evz8",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       20.828,
+       39.503
+      ],
+      [
+       20.818,
+       39.514
+      ],
+      [
+       20.81,
+       39.522
+      ],
+      [
+       20.795,
+       39.535
+      ]
+     ]
+    },
+    {
+     "unit": "gr_metsovo",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.9989,
+       39.6462
+      ],
+      [
+       20.962,
+       39.655
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "manoliasa",
+      "tsouka",
+      "bizani",
+      "koutselio",
+      "kastritsa"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "via": [
+      "ampelia",
+      "agios_nikolaos",
+      "dourouti"
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "siege",
+     "path": [
+      [
+       20.79,
+       39.5
+      ],
+      [
+       20.826,
+       39.503
+      ],
+      [
+       20.8715,
+       39.495
+      ],
+      [
+       20.91,
+       39.505
+      ],
+      [
+       20.944,
+       39.522
+      ],
+      [
+       20.953,
+       39.55
+      ],
+      [
+       20.962,
+       39.6
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "tsouka",
+    "manoliasa",
+    "melingoi"
+   ],
+   "frame": [
+    "melingoi",
+    "dodona",
+    "manoliasa",
+    "tsouka",
+    "bizani",
+    "pedini"
+   ]
+  },
+  {
+   "date_os": "1913-02-20",
+   "time": "18:00",
+   "title_el": "Οι εύζωνοι πίσω από τα οχυρά",
+   "text_el": "Οι εύζωνοι πέρασαν βόρεια από τα ερείπια της Δωδώνης και πήραν το μονοπάτι για τη Ραψίστα. Στις 3 το απόγευμα οι Οθωμανοί άρχισαν να συμπτύσσονται σε όλο το μέτωπο, από τη Μανωλιάσα ως την Τσούκα, προς τον κάμπο των Ιωαννίνων. Τα δύο τάγματα τους καταδίωξαν μέσα από βάλτους και πήραν τον Άγιο Νικόλαο και τη Ραψίστα. Στις 4 το Μπιζάνι και η Καστρίτσα είχαν αποκοπεί. Από τα υψώματα του Αγίου Ιωάννη τους χτυπούσε πυροβολικό· με παρότρυνση του Βελισσαρίου, χωρίς διαταγή, όρμησαν με το νερό ως τη μέση. Στις 6 το απόγευμα, με πρώτο το 9ο, κατέλαβαν τον Άγιο Ιωάννη και έκοψαν τις τηλεφωνικές γραμμές Ιωαννίνων–Μπιζανίου. Τη νύχτα αιχμαλώτισαν 37 αξιωματικούς και 935 στρατιώτες.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο",
+     "type": "hq",
+     "echelon": "army",
+     "at": "emin_aga",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz9",
+     "side": "greek",
+     "name_el": "9ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "agios_ioannis",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_evz8",
+     "side": "greek",
+     "name_el": "8ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.856,
+     "lat": 39.632,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_col2",
+     "side": "greek",
+     "name_el": "2η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "pedini",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_col1",
+     "side": "greek",
+     "name_el": "1η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "tsouka",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_col3",
+     "side": "greek",
+     "name_el": "3η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "manoliasa",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kanetta",
+     "status": "holding"
+    },
+    {
+     "id": "gr_8div",
+     "side": "greek",
+     "name_el": "8η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.935,
+     "lat": 39.545,
+     "status": "holding"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "elliniko",
+     "status": "holding"
+    },
+    {
+     "id": "gr_metsovo",
+     "side": "greek",
+     "name_el": "Ταξ. Μετσόβου",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 20.975,
+     "lat": 39.652,
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bizani",
+     "side": "turkish",
+     "name_el": "Φρούριο Μπιζανίου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bizani",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_manoliasa",
+     "side": "turkish",
+     "name_el": "Θέσεις Μανωλιάσας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "manoliasa",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_tsouka",
+     "side": "turkish",
+     "name_el": "Θέσεις Τσούκας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "tsouka",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_agnik",
+     "side": "turkish",
+     "name_el": "Πυροβολεία Αγ. Νικολάου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "agios_nikolaos",
+     "status": "routed"
+    },
+    {
+     "id": "tr_dourouti",
+     "side": "turkish",
+     "name_el": "Θέσεις Δουρούτης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "dourouti",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_koutselio",
+     "side": "turkish",
+     "name_el": "Θέσεις Κουτσελιού",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "koutselio",
+     "status": "holding"
+    },
+    {
+     "id": "tr_reserve",
+     "side": "turkish",
+     "name_el": "Εφεδρείες Εσάτ",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 20.856,
+     "lat": 39.648,
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_evz9",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.81,
+       39.522
+      ],
+      [
+       20.79,
+       39.556
+      ],
+      [
+       20.815,
+       39.58
+      ],
+      [
+       20.8426,
+       39.5999
+      ],
+      [
+       20.8632,
+       39.6406
+      ]
+     ]
+    },
+    {
+     "unit": "tr_manoliasa",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       20.8222,
+       39.5208
+      ],
+      [
+       20.8343,
+       39.5669
+      ],
+      [
+       20.846,
+       39.612
+      ]
+     ]
+    },
+    {
+     "unit": "tr_tsouka",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       20.855,
+       39.548
+      ],
+      [
+       20.862,
+       39.605
+      ]
+     ]
+    },
+    {
+     "unit": "tr_bizani",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       20.877,
+       39.5678
+      ],
+      [
+       20.866,
+       39.632
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "bizani",
+      "koutselio",
+      "kastritsa"
+     ]
+    }
+   ],
+   "hot": [
+    "agios_ioannis",
+    "pedini"
+   ],
+   "frame": [
+    "melingoi",
+    "dodona",
+    "pedini",
+    "agios_ioannis",
+    "bizani",
+    "kastritsa",
+    "ioannina"
+   ]
+  },
+  {
+   "date_os": "1913-02-20",
+   "time": "23:00",
+   "title_el": "Δύο φανοί μέσα στη νύχτα",
+   "text_el": "Γύρω στις 11 το βράδυ ο Βελισσαρίου και ο Ιατρίδης είδαν από τον Άγιο Ιωάννη δύο μεγάλους φανούς να πλησιάζουν. Πίσω τους ερχόταν ο επίσκοπος Δωδώνης με δύο Τούρκους αξιωματικούς, τον υπολοχαγό Ρεούφ και τον ανθυπολοχαγό Ταλαάτ. Έφερναν επιστολή των προξένων και του Εσάτ πασά: η φρουρά ζητούσε να παραδοθεί. Ο Εσάτ, κομμένος από τα οχυρά του, δεν ήξερε ότι το Μπιζάνι και ο ανατολικός τομέας κρατούσαν ακόμη και πίστευε ότι έξω από την πόλη βρισκόταν μεγάλη ελληνική δύναμη. Ο Βελισσαρίου συνόδευσε ο ίδιος τους απεσταλμένους στο Γενικό Στρατηγείο, στο Χάνι Εμίν Αγά, όπου έφτασαν γύρω στις 4 τα ξημερώματα.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο",
+     "type": "hq",
+     "echelon": "army",
+     "at": "emin_aga",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz9",
+     "side": "greek",
+     "name_el": "9ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "agios_ioannis",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz8",
+     "side": "greek",
+     "name_el": "8ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.856,
+     "lat": 39.632,
+     "status": "holding"
+    },
+    {
+     "id": "gr_col2",
+     "side": "greek",
+     "name_el": "2η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "pedini",
+     "status": "holding"
+    },
+    {
+     "id": "tr_envoys",
+     "side": "turkish",
+     "name_el": "Απεσταλμένοι Εσάτ",
+     "type": "hq",
+     "echelon": "group",
+     "lon": 20.858,
+     "lat": 39.652,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bizani",
+     "side": "turkish",
+     "name_el": "Φρούριο Μπιζανίου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bizani",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_koutselio",
+     "side": "turkish",
+     "name_el": "Θέσεις Κουτσελιού",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "koutselio",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_envoys",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "ioannina",
+      "agios_ioannis",
+      "emin_aga"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "bizani",
+      "koutselio",
+      "kastritsa"
+     ]
+    }
+   ],
+   "hot": [
+    "agios_ioannis",
+    "emin_aga"
+   ],
+   "frame": [
+    "ioannina",
+    "agios_ioannis",
+    "bizani",
+    "emin_aga"
+   ]
+  },
+  {
+   "date_os": "1913-02-21",
+   "time": "05:50",
+   "title_el": "Η παράδοση των Ιωαννίνων",
+   "text_el": "Στο Χάνι Εμίν Αγά η συμφωνία έκλεισε μέσα σε μισή ώρα. Πριν από την ανατολή οι λοχαγοί Ιωάννης Μεταξάς και Ξενοφών Στρατηγός υπέγραψαν με τον αντισυνταγματάρχη Βεχήπ το πρωτόκολλο 1527/Β΄: η οχυρή θέση παραδιδόταν και η φρουρά γινόταν αιχμάλωτη πολέμου, παραδίδοντας όπλα, άλογα και σημαίες. Στις 5:50 ο διάδοχος διέταξε να υψωθούν λευκές σημαίες. Στις 9 μπήκε στην πόλη το Σύνταγμα Ιππικού Ηπείρου και γύρω στις 10 ο στρατηγός Σούτσος. Το 10ο Τάγμα Ευζώνων παρέλαβε το Μπιζάνι, όπου παραδόθηκαν 5.700 άνδρες. Συνολικά αιχμαλωτίστηκαν περίπου 8.600 Οθωμανοί με 108 πυροβόλα· οι ελληνικές απώλειες ήταν 264 έως 500 νεκροί και τραυματίες.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο",
+     "type": "hq",
+     "echelon": "army",
+     "at": "emin_aga",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cav",
+     "side": "greek",
+     "name_el": "Σ. Ιππικού Ηπείρου",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "ioannina",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_evz10",
+     "side": "greek",
+     "name_el": "10ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "bizani",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_evz9",
+     "side": "greek",
+     "name_el": "9ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "agios_ioannis",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz8",
+     "side": "greek",
+     "name_el": "8ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.856,
+     "lat": 39.632,
+     "status": "holding"
+    },
+    {
+     "id": "gr_col2",
+     "side": "greek",
+     "name_el": "2η Φάλαγγα",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "pedini",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_bizani",
+     "side": "turkish",
+     "name_el": "Φρούριο Μπιζανίου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bizani",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_koutselio",
+     "side": "turkish",
+     "name_el": "Θέσεις Κουτσελιού",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "koutselio",
+     "status": "surrendered"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_cav",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       20.874,
+       39.6
+      ],
+      [
+       20.8522,
+       39.6636
+      ]
+     ]
+    },
+    {
+     "unit": "gr_evz10",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       20.874,
+       39.535
+      ],
+      [
+       20.877,
+       39.5678
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "ioannina",
+    "bizani"
+   ],
+   "frame": [
+    "emin_aga",
+    "bizani",
+    "kastritsa",
+    "ioannina"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Bizani (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bizani"
+  },
+  {
+   "title": "Μάχη του Μπιζανίου (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/Μάχη_του_Μπιζανίου"
+  },
+  {
+   "title": "Bizani Muharebesi (tr.wikipedia)",
+   "url": "https://tr.wikipedia.org/wiki/Bizani_Muharebesi"
+  },
+  {
+   "title": "Битка при Бизани (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/Битка_при_Бизани"
+  },
+  {
+   "title": "Army of Epirus, διάταξη μάχης (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Army_of_Epirus"
+  },
+  {
+   "title": "Yanya Corps (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yanya_Corps"
+  },
+  {
+   "title": "Απελευθέρωση Ιωαννίνων – Παράδοση Οχυρού Μπιζάνι, 21 Φεβ 1913 (stratistoria, κατά ΓΕΣ/ΔΙΣ)",
+   "url": "https://stratistoria.wordpress.com/1901-1950/1912-1913-valkanikoi-polemoi/1912-a-valkanikos/1913-ioannina/"
+  },
+  {
+   "title": "Βελισσαρίου Ιωάννης, ταγματάρχης Πεζικού (stratistoria)",
+   "url": "https://stratistoria.wordpress.com/2010/07/15/velissariou-ioannis/"
+  },
+  {
+   "title": "Ιωάννης Βελισσαρίου (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/Ιωάννης_Βελισσαρίου"
+  },
+  {
+   "title": "Ioannis Velissariou (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ioannis_Velissariou"
+  },
+  {
+   "title": "Ioannis Kalogeras (en.wikipedia): ο λόφος της Τσούκας",
+   "url": "https://en.wikipedia.org/wiki/Ioannis_Kalogeras"
+  },
+  {
+   "title": "Konstantinos Moschopoulos (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Konstantinos_Moschopoulos"
+  },
+  {
+   "title": "A. H. Trapmann, The Greeks Triumphant (1915), με την αναφορά του διαδόχου (archive.org)",
+   "url": "https://archive.org/stream/greekstriumphan00trap/greekstriumphan00trap_djvu.txt"
+  },
+  {
+   "title": "Ιωάννινα 21-2-1913: το τέλος της οθωμανικής κατοχής (in.gr)",
+   "url": "https://www.in.gr/2019/02/21/life/stories/features/iwannina-21-2-1913-to-telos-tis-othwmanikis-katoxis/"
+  },
+  {
+   "title": "February 21, 1913: the unknown facts of Ioannina's liberation (Protothema)",
+   "url": "https://en.protothema.gr/2025/02/22/february-21-1913-the-unknown-facts-of-ioanninas-liberation"
+  },
+  {
+   "title": "Ίδρυμα Ιωάννη Μεταξά: απελευθέρωση των Ιωαννίνων (μόνο απόσπασμα αποτελέσματος αναζήτησης)",
+   "url": "https://www.ioannismetaxas.gr/"
+  },
+  {
+   "title": "Liberation of Ioannina, 21 February 1913 (army.gr)",
+   "url": "https://army.gr/en/?p=39064"
+  },
+  {
+   "title": "21 Φεβρουαρίου 1913: η απελευθέρωση των Ιωαννίνων (offlinepost)",
+   "url": "https://www.offlinepost.gr/?p=198092"
+  },
+  {
+   "title": "1912–1913 War Museum / Χάνι Εμίν Αγά (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/1912%E2%80%931913_War_Museum"
+  },
+  {
+   "title": "Πεδινή Ιωαννίνων (el.wikipedia): Δουρούτη, Αγ. Γεώργιος Περιστεράς",
+   "url": "https://el.wikipedia.org/wiki/Πεδινή_Ιωαννίνων"
+  },
+  {
+   "title": "Αμπέλια Μπιζανίου (el.wikipedia): παλαιά Βωτίβιστα",
+   "url": "https://el.wikipedia.org/wiki/Αμπέλια_Μπιζανίου_Ιωαννίνων"
+  },
+  {
+   "title": "Μανωλιάσσα (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/Μανωλιάσσα"
+  },
+  {
+   "title": "Ελληνική Βικιπαίδεια, γεωαναζήτηση γύρω από το Μπιζάνι (συντεταγμένες οικισμών)",
+   "url": "https://el.wikipedia.org/w/api.php?action=query&list=geosearch&gscoord=39.58|20.86&gsradius=10000&gslimit=200&format=json"
+  },
+  {
+   "title": "OpenStreetMap: ερείπια Μπιζανίου, Λόφος Καστρίτσας, Πανεπιστημιούπολη Δουρούτης, ναός Αγ. Ιωάννη Ανατολής",
+   "url": "https://www.openstreetmap.org/"
+  },
+  {
+   "title": "SearchCulture: λιθογραφίες ΕΙΜ για τη Μανωλιάσα και τα πυροβόλα του Αγ. Νικολάου",
+   "url": "https://www.searchculture.gr/aggregator/portal/ekt-places/geonames-places-earth/263449"
+  }
+ ],
+ "date_notes": "1) w1_bizani: το events.json (και ο χάρτης, «18/19-2-13») δίνει 18–19 Φεβρ. π.η. Οι πηγές δίνουν συγκέντρωση 17–19 Φεβρ., βομβαρδισμό και κατάληψη του Δρίσκου στις 19, γενική επίθεση στις 20 και παράδοση στις 21 Φεβρ. π.η. (αγγλική και ελληνική Βικιπαίδεια· αναφορά του διαδόχου στον Trapmann: 2–4, 4, 5 και 6 Μαρτ. ν.η.· ΓΕΣ μέσω stratistoria). Ακολουθούνται οι πηγές. Μόνο η βουλγαρική Βικιπαίδεια δίνει 18–19 Φεβρ. π.η., μία μέρα νωρίτερα, όπως ο χάρτης. 2) Δεκέμβριος: ΓΕΣ/stratistoria 1–3 Δεκ.· Trapmann 14–17 Δεκ. ν.η. (1–4 Δεκ. π.η.) για τη Μανωλιάσα· η κάρτα (Erickson) 1–9 Δεκ. 3) Ιανουάριος: 7 Ιαν. π.η. = 20 Ιαν. ν.η. (Trapmann, αγγλ. Βικιπαίδεια, Μοσχόπουλος)· ΓΕΣ 7–10 Ιαν.· ο διάδοχος ανέλαβε στις 10 Ιαν. π.η. (23 Ιαν. ν.η.). 4) Ώρες της 20ής Φεβρ.: η αναφορά του διαδόχου (Trapmann) λέει ότι ως τις 7 π.μ. είχαν πέσει ο Άγιος Νικόλαος, η Δουρούτη και η Μανωλιάσα, και η κάρτα w1_bizani το επαναλαμβάνει. Η αφήγηση του ΓΕΣ (stratistoria) έχει την εμπροσθοφυλακή σταματημένη νότια από το ύψωμα 788 το πρωί, το 8ο Τάγμα στον αυχένα των Μελιγγών το μεσημέρι, γενική οθωμανική σύμπτυξη από Μανωλιάσα ως Τσούκα στις 15:00 και κατάληψη του Αγ. Νικολάου και της Ραψίστας κατά την καταδίωξη. Ακολουθείται ο ΓΕΣ. Η el.wiki (Βελισσαρίου) δίνει έναρξη προέλασης περίπου 07:45. Άγιος Ιωάννης: 18:00 (ΓΕΣ, en.wiki) ή περίπου 19:00 (βιογραφία στο stratistoria). Αιχμάλωτοι τη νύχτα: 37 αξιωματικοί (ΓΕΣ, el.wiki) ή 35 (en.wiki, κάρτα), και 935 οπλίτες. 5) Αίτημα για όρους: 23:00 της 20ής (el.wiki, ΓΕΣ). Η en.wiki και η tr.wiki γράφουν «6 Μαρτίου, 23:00» (21 Φεβρ. π.η.), που δεν συμβιβάζεται με τα υπόλοιπα. Οι απεσταλμένοι έφτασαν στο Εμίν Αγά στις 04:00 (Ίδρυμα Μεταξά) ή 04:30 (ΓΕΣ/stratistoria). Trapmann: παράδοση στις 5 π.μ. της 6ης Μαρτ. ν.η. Διαταγή 1505/Β για λευκές σημαίες στις 05:50 (Protothema). Το πρωτόκολλο έχει χρονολογία «Ιωάννινα, 21 Φεβρουαρίου 1913» και υπογράφηκε «τα ξημερώματα» (Protothema)· το in.gr γράφει ότι η συμφωνία έκλεισε τη νύχτα στο Χάνι Εμίν Αγά και ότι οι Μεταξάς και Στρατηγός μπήκαν στην πόλη με τον Σούτσο γύρω στις 10:00 ως πληρεξούσιοι για το πρωτόκολλο. Είσοδος του διαδόχου: 22 Φεβρ. π.η. (in.gr)· παρέλαση 7 Μαρτ. ν.η. (en.wiki). 6) Μεραρχίες: Μεραρχία Ηπείρου 12 Δεκ. π.η. (en.wiki)· 4η «27 Δεκ.» στην en.wiki, κατά πάσα πιθανότητα ν.η. (14 Δεκ. π.η.)· 6η: Πρέβεζα 26 Δεκ., Λάζαινα 3 Ιαν. (βιογραφία Βελισσαρίου στο stratistoria, μάλλον π.η.).",
+ "notes": "Σχηματικές θέσεις (approx): Τσούκα, ύψωμα δυτικά του Μπιζανίου, στο ανατολικό άκρο του μετώπου Μανωλιάσα–Τσούκα· Άγιος Νικόλαος, ανάμεσα σε Βωτίβιστα και Ραψίστα (ο ΓΕΣ τον δίνει ως στόχο της 2ης Φάλαγγας, η βιογραφία Βελισσαρίου τον βάζει δίπλα στη Ραψίστα, η bg.wiki τον αναφέρει μαζί με Δουρούτη και Βωτίβιστα)· Δουρούτη, ο λόφος δυτικά της Πεδινής με τις μονές Αγ. Παρασκευής και Αγ. Γεωργίου Περιστεράς, όπου συγχωνεύονται η Δουρούτη και τα υψώματα του Αγ. Γεωργίου· Άγιος Ιωάννης, στον ναό Αγ. Ιωάννη Ανατολής (Μπονίλα) του OSM, γιατί οι πηγές λένε μόνο «στη νότια άκρη της πόλης, ανάμεσα σε Μπιζάνι και Ιωάννινα» και «2 χλμ. από τους στρατώνες πυροβολικού». Η οθωμανική εσωτερική γραμμή Βωτίβιστα–Άγ. Νικόλαος–Δουρούτη είναι σχηματική. Φάλαγγες: δύο στην κοιλάδα/στενό της Μανωλιάσας (ΓΕΣ: Καλογερίτσα–στενωπός Μανωλιάσας) και η 3η «στην Πλέσσα» (Trapmann), τοποθεσία που δεν εντοπίστηκε· μπήκε σχηματικά δυτικά, κοντά στους Μελιγγούς, με το Απόσπασμα Ολύτσικα στον Τόμαρο. Τεκμηριωμένη είναι μόνο η πορεία της 2ης Φάλαγγας και των ευζώνων (στενό Μανωλιάσας – αυχένας ανατολικά των Μελιγγών – βόρεια της αρχαίας Δωδώνης – μονοπάτι προς Ραψίστα – Άγιος Ιωάννης)· τα βέλη της 1ης προς την Τσούκα και της 3ης προς τη Μανωλιάσα είναι συμπέρασμα (η αναφορά του διαδόχου λέει ότι «η τρίτη φάλαγγα» πήρε τη Μανωλιάσα). Θέσεις της 2ης, 6ης και 8ης Μεραρχίας, της Ταξ. Μετσόβου, του πυροβολικού και του ιππικού, καθώς και τα βέλη αντιπερισπασμού στα ανατολικά, είναι σχηματικά: η el.wiki δίνει μόνο τον τομέα Μπιζάνι–Κουτσελιό–Καστρίτσα. Ο Trapmann γράφει «μικτή μεραρχία» για την κατάληψη του Δρίσκου και του Κοντοβρακίου, η en.wiki για αντιπερισπασμό της Μικτής Ταξιαρχίας Μετσόβου από βορρά· εδώ αποδίδεται στην Ταξ. Μετσόβου. Οι οθωμανικές μονάδες δίνονται ανά τομέα, όχι ανά μεραρχία, γιατί οι πηγές δεν λένε ποια μεραρχία κρατούσε ποιον τομέα. Δεν εντοπίστηκαν: Κοντοβράκι, Σαδοβίτσα/«Sadovista» (ίσως η Βωτίβιστα), οχυρό Χιντζηρέλι (κατά τον ΓΕΣ κρατούσε ακόμη μαζί με Μπιζάνι και Καστρίτσα), «Sugarloaf Hill», «Valchora», Καλογερίτσα, ύψωμα 788. Ιανουάριος: ο Trapmann στέλνει την 4η Μεραρχία δυτικά προς τη Μανωλιάσα (όπως η κάρτα), ενώ η en.wiki γράφει ότι ο Μοσχόπουλος είχε τη δεξιά πτέρυγα με την 4η και τη Μεραρχία Ηπείρου· κρατήθηκε ο Trapmann. Η βιογραφία Βελισσαρίου (stratistoria) βάζει το 1ο Σύνταγμα Ευζώνων (6η Μεραρχία) στη δεξιά πτέρυγα, με προέλαση Λάζαινα–Αετοράχη–Κυπαρίσσια και τραυματισμό του Βελισσαρίου· η ίδια πηγή αναφέρει ώρα «23:00» για την κίνηση του 9ου Τάγματος, που δεν ταιριάζει με την έναρξη στις 8 π.μ. του Trapmann. Ο Trapmann γράφει ότι οι εύζωνοι έφτασαν «600 γιάρδες» από το οθωμανικό στήριγμα (περίπου 550 μ.). Το βέλος άφιξης της 6ης Μεραρχίας ξεκινά από το Καλέντζι (20.979, 39.491), όπου έφτασε το βράδυ της 3ης Ιανουαρίου. Τα 5.700 άνδρες στο Μπιζάνι (in.gr) είναι μέρος των περίπου 8.600 αιχμαλώτων· οι ελληνικές απώλειες της τελικής μάχης: 264 (el.wiki) ή περίπου 500 (Hall μέσω en.wiki)."
+}

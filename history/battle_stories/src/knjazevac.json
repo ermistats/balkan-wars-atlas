@@ -1,0 +1,938 @@
+{
+ "id": "knjazevac",
+ "title_el": "Κνιάζεβατς: η βουλγαρική επίθεση στον Τίμοκ",
+ "subtitle_el": "Ανατολική Σερβία · 21–24 Ιουνίου 1913",
+ "cover_el": "Στις αρχές του Β΄ Βαλκανικού Πολέμου η βουλγαρική 1η Στρατιά του Κουτιντσέφ πέρασε τα βουνά της βορειοδυτικής Βουλγαρίας, απώθησε τους εφέδρους της σερβικής Στρατιάς του Τίμοκ και κατέλαβε το Κνιάζεβατς. Η νίκη χάθηκε αμέσως: η στρατιά ανακλήθηκε, το ηθικό της κατέρρευσε, και οι Σέρβοι μαζί με τους Ρουμάνους κατέλαβαν σχεδόν όλη τη βορειοδυτική Βουλγαρία ως τα τείχη του Βιδινίου.",
+ "war": 2,
+ "event_ids": [
+  "r_w2_knjazevac"
+ ],
+ "card_id": "NEW_knjazevac",
+ "sides": [
+  {
+   "key": "bulgarian",
+   "name_el": "Βουλγαρική 1η Στρατιά",
+   "commander_el": "Βασίλ Κουτιντσέφ"
+  },
+  {
+   "key": "serbian",
+   "name_el": "Σερβική Στρατιά του Τίμοκ",
+   "commander_el": "Βούκομαν Αράτσιτς"
+  }
+ ],
+ "places": [
+  {
+   "id": "knjazevac",
+   "name_el": "Κνιάζεβατς",
+   "kind": "town",
+   "lon": 22.2569,
+   "lat": 43.5674,
+   "src": "sr.wiki"
+  },
+  {
+   "id": "novo_korito",
+   "name_el": "Νόβο Κόριτο",
+   "kind": "village",
+   "lon": 22.4439,
+   "lat": 43.6389,
+   "src": "wikidata"
+  },
+  {
+   "id": "kadibogaz",
+   "name_el": "Διάσελο Καντίμπογκαζ",
+   "kind": "pass",
+   "lon": 22.48,
+   "lat": 43.6233,
+   "src": "wikidata (sr.wiki)"
+  },
+  {
+   "id": "salash",
+   "name_el": "Σάλας",
+   "kind": "village",
+   "lon": 22.5254,
+   "lat": 43.6139,
+   "src": "wikidata (bg.wiki)"
+  },
+  {
+   "id": "belogradchik",
+   "name_el": "Μπελογκράντσικ",
+   "kind": "town",
+   "lon": 22.6866,
+   "lat": 43.6251,
+   "src": "wikidata"
+  },
+  {
+   "id": "chuprene",
+   "name_el": "Τσούπρενε",
+   "kind": "village",
+   "lon": 22.6665,
+   "lat": 43.5193,
+   "src": "wikidata"
+  },
+  {
+   "id": "sveti_nikola",
+   "name_el": "Διάσελο Αγίου Νικολάου",
+   "kind": "pass",
+   "lon": 22.5894,
+   "lat": 43.4483,
+   "src": "wikidata (bg.wiki)"
+  },
+  {
+   "id": "repusnica",
+   "name_el": "Ρεπούσνιτσα",
+   "kind": "village",
+   "lon": 22.4814,
+   "lat": 43.5017,
+   "src": "wikidata (sr.wiki)"
+  },
+  {
+   "id": "inovo",
+   "name_el": "Ίνοβο",
+   "kind": "village",
+   "lon": 22.4414,
+   "lat": 43.4094,
+   "src": "wikidata (sr.wiki)"
+  },
+  {
+   "id": "gabrovnica",
+   "name_el": "Γκαμπρόβνιτσα",
+   "kind": "village",
+   "lon": 22.4247,
+   "lat": 43.4411,
+   "src": "wikidata (sr.wiki)"
+  },
+  {
+   "id": "balta_berilovac",
+   "name_el": "Μπάλτα Μπερίλοβατς",
+   "kind": "village",
+   "lon": 22.4828,
+   "lat": 43.3936,
+   "src": "wikidata (sr.wiki)"
+  },
+  {
+   "id": "trnovac",
+   "name_el": "Τρνόβατς",
+   "kind": "village",
+   "lon": 22.2619,
+   "lat": 43.6794,
+   "src": "wikidata"
+  },
+  {
+   "id": "drenovac",
+   "name_el": "Ντρένοβατς",
+   "kind": "village",
+   "lon": 22.2711,
+   "lat": 43.6933,
+   "src": "wikidata"
+  },
+  {
+   "id": "vratarnica",
+   "name_el": "Βρατάρνιτσα",
+   "kind": "village",
+   "lon": 22.3147,
+   "lat": 43.7839,
+   "src": "wikidata (sr.wiki)"
+  },
+  {
+   "id": "zajecar",
+   "name_el": "Ζάγετσαρ",
+   "kind": "town",
+   "lon": 22.2847,
+   "lat": 43.9042,
+   "src": "wikidata"
+  },
+  {
+   "id": "kula",
+   "name_el": "Κούλα",
+   "kind": "town",
+   "lon": 22.5213,
+   "lat": 43.8875,
+   "src": "wikidata"
+  },
+  {
+   "id": "vidin",
+   "name_el": "Βιδίνιο",
+   "kind": "town",
+   "lon": 22.8741,
+   "lat": 43.9887,
+   "src": "wikidata"
+  },
+  {
+   "id": "montana",
+   "name_el": "Φερδινάνδος (Μοντάνα)",
+   "kind": "town",
+   "lon": 23.2242,
+   "lat": 43.4055,
+   "src": "wikidata"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1913-06-21",
+   "time_el": "βράδυ",
+   "title_el": "Η διαταγή για επίθεση",
+   "text_el": "Όταν ξέσπασε ο πόλεμος στις 16 Ιουνίου, η βουλγαρική 1η Στρατιά του Βασίλ Κουτιντσέφ, 56.689 άνδρες με 108 πυροβόλα, φύλαγε τα παλιά σύνορα με τη Σερβία από το Βιδίνιο ως τη Μπέρκοβιτσα. Απέναντι, στα υψώματα του Νόβο Κόριτο και του Αγίου Νικολάου, βρίσκονταν τα φυλάκια της σερβικής Στρατιάς του Τίμοκ του Βούκομαν Αράτσιτς, κυρίως ηλικιωμένοι έφεδροι. Το βράδυ της 21ης Ιουνίου ήρθε η διαταγή: η στρατιά να περάσει τα σύνορα, να πάρει το Κνιάζεβατς και έπειτα να στραφεί προς το Ζάγετσαρ και το Πιρότ. Η 5η Μεραρχία Δούναβη και η Ανεξάρτητη Ταξιαρχία θα προχωρούσαν από το Σάλας και το διάσελο Καντίμπογκαζ, η 9η Μεραρχία Πλέβνας από το Τσούπρενε και το διάσελο του Αγίου Νικολάου.",
+   "units": [
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "salash",
+     "status": "holding"
+    },
+    {
+     "id": "bg_indbr",
+     "side": "bulgarian",
+     "name_el": "Ανεξάρτητη Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "belogradchik",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Μεραρχία Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "chuprene",
+     "status": "holding"
+    },
+    {
+     "id": "sr_nk",
+     "side": "serbian",
+     "name_el": "Σερβικά τμήματα Νόβο Κόριτο",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "novo_korito",
+     "status": "holding"
+    },
+    {
+     "id": "sr_sn",
+     "side": "serbian",
+     "name_el": "Σερβικά τμήματα Αγ. Νικολάου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.56,
+     "lat": 43.452,
+     "status": "holding"
+    },
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "zajecar",
+     "status": "holding"
+    }
+   ],
+   "moves": [],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "via": [
+      "kadibogaz",
+      "sveti_nikola"
+     ]
+    }
+   ],
+   "hot": [
+    "kadibogaz",
+    "sveti_nikola"
+   ],
+   "frame": [
+    "knjazevac",
+    "zajecar",
+    "belogradchik",
+    "balta_berilovac"
+   ]
+  },
+  {
+   "date_os": "1913-06-22",
+   "time": "13:00",
+   "title_el": "Στα διάσελα",
+   "text_el": "Στις 22 Ιουνίου η αριστερή φάλαγγα της 5ης Μεραρχίας έφτασε στην κορυφογραμμή γύρω στη μία το μεσημέρι και ως τις πέντε το απόγευμα είχε πλησιάσει στα 1.000 περίπου βήματα από τα σερβικά χαρακώματα. Όταν μια βουλγαρική πυροβολαρχία ήρθε στα 2.000 μέτρα και άνοιξε πυρ, το σερβικό πεζικό πανικοβλήθηκε και εγκατέλειψε θέσεις και πυροβόλα. Στις 18:30 ένα τάγμα με ορειβατική πυροβολαρχία της δεξιάς φάλαγγας έβαλε από τα υψώματα βορειοανατολικά του Νόβο Κόριτο και οι Σέρβοι υποχώρησαν, αφήνοντας άλλα δύο πυροβόλα. Νότια, η 9η Μεραρχία πήρε με τη λόγχη τα χαρακώματα απέναντι από το διάσελο του Αγίου Νικολάου, ώσπου μια δυνατή βροχή σταμάτησε την καταδίωξη. Το Απόσπασμα Κούλας έπιασε θέσεις στην Κούλα.",
+   "units": [
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.462,
+     "lat": 43.636,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_indbr",
+     "side": "bulgarian",
+     "name_el": "Ανεξάρτητη Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "kadibogaz",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Μεραρχία Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sveti_nikola",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_kula",
+     "side": "bulgarian",
+     "name_el": "Απόσπασμα Κούλας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kula",
+     "status": "holding"
+    },
+    {
+     "id": "sr_nk",
+     "side": "serbian",
+     "name_el": "Σερβικά τμήματα Νόβο Κόριτο",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.405,
+     "lat": 43.625,
+     "status": "routed"
+    },
+    {
+     "id": "sr_sn",
+     "side": "serbian",
+     "name_el": "Σερβικά τμήματα Αγ. Νικολάου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.515,
+     "lat": 43.445,
+     "status": "routed"
+    },
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "zajecar",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_5div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.5254,
+       43.6139
+      ],
+      [
+       22.48,
+       43.6233
+      ],
+      [
+       22.452,
+       43.637
+      ]
+     ]
+    },
+    {
+     "unit": "bg_9div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.6665,
+       43.5193
+      ],
+      [
+       22.5894,
+       43.4483
+      ],
+      [
+       22.562,
+       43.452
+      ]
+     ]
+    },
+    {
+     "unit": "sr_nk",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.4439,
+       43.6389
+      ],
+      [
+       22.405,
+       43.625
+      ]
+     ]
+    },
+    {
+     "unit": "sr_sn",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.56,
+       43.452
+      ],
+      [
+       22.515,
+       43.445
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "novo_korito",
+    "sveti_nikola"
+   ],
+   "frame": [
+    "knjazevac",
+    "belogradchik",
+    "chuprene",
+    "novo_korito",
+    "sveti_nikola"
+   ]
+  },
+  {
+   "date_os": "1913-06-23",
+   "title_el": "Κατάβαση στον Τίμοκ",
+   "text_el": "Στις 23 Ιουνίου οι Σέρβοι προσπάθησαν να κρατηθούν σε διαδοχικές θέσεις, αλλά κάθε φορά υπερφαλαγγίζονταν και υποχωρούσαν. Δύο βουλγαρικοί λόχοι κατέλαβαν τις γέφυρες του Τίμοκ στο Ντρένοβατς και στο Τρνόβατς, βόρεια της πόλης. Ως το βράδυ οι δύο μεραρχίες κρατούσαν τα υψώματα πάνω από την κοιλάδα, περίπου 10 χλμ. από το Κνιάζεβατς. Ο Κουτιντσέφ δεν είχε καλές πληροφορίες και υπέθεσε ότι οι Σέρβοι θα αμύνονταν μπροστά στην πόλη. Διέταξε μια ταξιαρχία της 5ης Μεραρχίας, με ένα σύνταγμα της 9ης, να επιτεθεί στο Κνιάζεβατς, την Ανεξάρτητη Ταξιαρχία να βγει στα στενά της Βρατάρνιτσας και την 9η Μεραρχία να πιάσει τα στενά του Ίνοβο.",
+   "units": [
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.36,
+     "lat": 43.6,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_indbr",
+     "side": "bulgarian",
+     "name_el": "Ανεξάρτητη Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 22.38,
+     "lat": 43.665,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_coy",
+     "side": "bulgarian",
+     "name_el": "Δύο λόχοι (γέφυρες Τίμοκ)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "trnovac",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Μεραρχία Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.4,
+     "lat": 43.47,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_kula",
+     "side": "bulgarian",
+     "name_el": "Απόσπασμα Κούλας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kula",
+     "status": "holding"
+    },
+    {
+     "id": "sr_knj",
+     "side": "serbian",
+     "name_el": "Σερβικές δυνάμεις Κνιάζεβατς",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.3,
+     "lat": 43.575,
+     "status": "holding"
+    },
+    {
+     "id": "sr_nk",
+     "side": "serbian",
+     "name_el": "Σερβικά τμήματα Νόβο Κόριτο",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.33,
+     "lat": 43.615,
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_sn",
+     "side": "serbian",
+     "name_el": "Σερβικά τμήματα Αγ. Νικολάου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.36,
+     "lat": 43.49,
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "zajecar",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_5div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       22.452,
+       43.637
+      ],
+      [
+       22.36,
+       43.6
+      ]
+     ]
+    },
+    {
+     "unit": "bg_indbr",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       22.48,
+       43.6233
+      ],
+      [
+       22.4439,
+       43.6389
+      ],
+      [
+       22.38,
+       43.665
+      ]
+     ]
+    },
+    {
+     "unit": "bg_coy",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       22.38,
+       43.665
+      ],
+      [
+       22.2619,
+       43.6794
+      ]
+     ]
+    },
+    {
+     "unit": "bg_9div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       22.562,
+       43.452
+      ],
+      [
+       22.4814,
+       43.5017
+      ],
+      [
+       22.4,
+       43.47
+      ]
+     ]
+    },
+    {
+     "unit": "sr_nk",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.405,
+       43.625
+      ],
+      [
+       22.33,
+       43.615
+      ]
+     ]
+    },
+    {
+     "unit": "sr_sn",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.515,
+       43.445
+      ],
+      [
+       22.36,
+       43.49
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "trnovac",
+    "drenovac"
+   ],
+   "frame": [
+    "knjazevac",
+    "zajecar",
+    "belogradchik",
+    "balta_berilovac",
+    "inovo",
+    "repusnica"
+   ]
+  },
+  {
+   "date_os": "1913-06-24",
+   "title_el": "Το Κνιάζεβατς πέφτει",
+   "text_el": "Στις 24 Ιουνίου φάνηκε ότι οι Σέρβοι θα υπερασπίζονταν τις θέσεις μπροστά στο Κνιάζεβατς. Η ταξιαρχία της 5ης Μεραρχίας κατέλαβε τα υψώματα δυτικά της πόλης, και ύστερα από σκληρή μάχη το Κνιάζεβατς πέρασε σε βουλγαρικά χέρια. Η 9η Μεραρχία νίκησε τους Σέρβους εφέδρους απέναντί της και εγκαταστάθηκε στη γραμμή Γκαμπρόβνιτσα – Μπάλτα Μπερίλοβατς. Βόρεια, στην έξοδο των στενών της Βρατάρνιτσας, η Ανεξάρτητη Ταξιαρχία συνάντησε δύο ή τρία σερβικά τάγματα με δύο πυροβολαρχίες, που υποχώρησαν προς το Ζάγετσαρ. Κατά τη σερβική πλευρά, οι έφεδροι του Αράτσιτς ανέκοψαν στην Πλανίνιτσα την ώθηση προς το Ζάγετσαρ. Στις τριήμερες μάχες οι Βούλγαροι είχαν 280 νεκρούς και 820 τραυματίες.",
+   "units": [
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Μεραρχία Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "knjazevac",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_indbr",
+     "side": "bulgarian",
+     "name_el": "Ανεξάρτητη Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "vratarnica",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Μεραρχία Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "gabrovnica",
+     "status": "holding"
+    },
+    {
+     "id": "bg_kula",
+     "side": "bulgarian",
+     "name_el": "Απόσπασμα Κούλας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kula",
+     "status": "holding"
+    },
+    {
+     "id": "sr_knj",
+     "side": "serbian",
+     "name_el": "Σερβικές δυνάμεις Κνιάζεβατς",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.205,
+     "lat": 43.56,
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_vrat",
+     "side": "serbian",
+     "name_el": "Σερβικά τάγματα Βρατάρνιτσας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.3,
+     "lat": 43.85,
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "zajecar",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_5div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.36,
+       43.6
+      ],
+      [
+       22.2569,
+       43.5674
+      ]
+     ]
+    },
+    {
+     "unit": "bg_indbr",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.38,
+       43.665
+      ],
+      [
+       22.3147,
+       43.7839
+      ]
+     ]
+    },
+    {
+     "unit": "bg_9div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       22.4,
+       43.47
+      ],
+      [
+       22.4247,
+       43.4411
+      ]
+     ]
+    },
+    {
+     "unit": "sr_vrat",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.3147,
+       43.7839
+      ],
+      [
+       22.3,
+       43.85
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "vratarnica",
+      "knjazevac",
+      "gabrovnica",
+      "balta_berilovac"
+     ]
+    }
+   ],
+   "hot": [
+    "knjazevac",
+    "vratarnica"
+   ],
+   "frame": [
+    "knjazevac",
+    "zajecar",
+    "belogradchik",
+    "balta_berilovac",
+    "inovo"
+   ]
+  },
+  {
+   "date_os": "1913-07-12",
+   "title_el": "Η ανάκληση και η σερβική αντεπίθεση",
+   "text_el": "Την επομένη, 25 Ιουνίου, το βουλγαρικό στρατηγείο διέταξε την 1η Στρατιά να γυρίσει πίσω: το μακεδονικό μέτωπο υποχωρούσε και η Ρουμανία ετοιμαζόταν να εισβάλει. Η υποχώρηση τσάκισε το ηθικό· η 9η Μεραρχία στασίασε και στις 5 Ιουλίου η 2η Ταξιαρχία της παραδόθηκε στους Ρουμάνους στο Φερδινάνδ. Στις 2 Ιουλίου οι Σέρβοι του Αράτσιτς πέρασαν στην επίθεση: πήραν την Κούλα, στις 6 Ιουλίου συνάντησαν τους Ρουμάνους κοντά στο Τσούπρενε και στις 8 Ιουλίου κατέλαβαν το Μπελογκράντσικ. Από τις 12 Ιουλίου πολιόρκησαν το Βιδίνιο, όπου ο στρατηγός Κράστιου Μαρίνοφ, με περίπου 4.200 άνδρες και παλιά πυροβόλα, αρνήθηκε δύο φορές να παραδοθεί και απέκρουσε την έφοδο της 17ης Ιουλίου, ως την ανακωχή.",
+   "units": [
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Μεραρχία Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.12,
+     "lat": 43.43,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_9_2",
+     "side": "bulgarian",
+     "name_el": "2η Ταξ. 9ης Μεραρχίας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "montana",
+     "status": "surrendered"
+    },
+    {
+     "id": "bg_vidin",
+     "side": "bulgarian",
+     "name_el": "Φρουρά Βιδινίου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "vidin",
+     "status": "besieged"
+    },
+    {
+     "id": "sr_timok",
+     "side": "serbian",
+     "name_el": "Στρατιά του Τίμοκ",
+     "type": "infantry",
+     "echelon": "army",
+     "lon": 22.79,
+     "lat": 43.96,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_belo",
+     "side": "serbian",
+     "name_el": "Σερβικό απόσπασμα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "belogradchik",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_9div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "knjazevac",
+      "sveti_nikola",
+      "chuprene",
+      "montana"
+     ]
+    },
+    {
+     "unit": "sr_timok",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.2847,
+       43.9042
+      ],
+      [
+       22.5213,
+       43.8875
+      ],
+      [
+       22.79,
+       43.96
+      ]
+     ]
+    },
+    {
+     "unit": "sr_belo",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "novo_korito",
+      "kadibogaz",
+      "belogradchik"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       22.84,
+       44.04
+      ],
+      [
+       22.79,
+       43.995
+      ],
+      [
+       22.8,
+       43.95
+      ],
+      [
+       22.87,
+       43.93
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "vidin",
+    "belogradchik"
+   ],
+   "frame": [
+    "knjazevac",
+    "zajecar",
+    "vidin",
+    "montana",
+    "balta_berilovac"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Knjaževac (en.wikipedia; after Hristov 1922, Hall 2000, Hooton 2017)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Knjaževac"
+  },
+  {
+   "title": "First Army (Bulgaria) (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/First_Army_(Bulgaria)"
+  },
+  {
+   "title": "Siege of Vidin (1913) (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Vidin_(1913)"
+  },
+  {
+   "title": "Междусъюзническа война (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/Междусъюзническа_война"
+  },
+  {
+   "title": "Вукоман Арачић (sr.wikipedia)",
+   "url": "https://sr.wikipedia.org/wiki/Вукоман_Арачић"
+  },
+  {
+   "title": "Vukoman Aračić (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vukoman_Aračić"
+  },
+  {
+   "title": "Wikidata coordinates of the villages and passes (via en/sr/bg.wikipedia)",
+   "url": "https://www.wikidata.org"
+  }
+ ],
+ "date_notes": "Capture of Knjaževac: 24 Jun OS (7 Jul NS), as in events.json r_w2_knjazevac; en.wiki dates the action 4–7 Jul NS (order on the evening of 4 Jul NS = 21 Jun OS; passes 5 Jul = 22 Jun OS; Timok bridges 6 Jul = 23 Jun OS; town 7 Jul = 24 Jun OS); bg.wiki (OS) also gives 24 Jun. Withdrawal order: 'the next day' = 25 Jun OS (8 Jul NS). sr.wiki (Aračić) dates the Serbian stand at Planinica 23–24 Jun and converts it to 7–8 Jul NS (one day off: 23–24 Jun OS = 6–7 Jul NS); its counter-offensive starts 2/15 Jul and takes Belogradchik on 21 Jul NS = 8 Jul OS, which matches en.wiki's Siege of Vidin (Belogradchik overrun 8 Jul, entered 9 Jul, Vidin invested 12 Jul, bombarded from 14 Jul, assault 17 Jul, armistice 18 Jul; these dates are Old Style). events.json r_w2_belogradchik_link puts the Romanian–Serbian junction at Belogradchik on 12 Jul OS; bg.wiki has Romanian and Serbian troops meeting near Chuprene on 6 Jul OS. The story uses 6 Jul (Chuprene) and 8 Jul (Belogradchik) and leaves the 12 Jul link to that event. The 9th Division's 2nd Brigade surrendered to the Romanians near Ferdinand on 5 Jul OS (en.wiki Siege of Vidin). Kutinchev and his staff left for the south on 4/17 Jul. Step 5 is dated 12 Jul OS, the start of the siege of Vidin, which is the situation its map shows; its text runs from the recall on 25 Jun to the armistice of 18 Jul.",
+ "notes": "Unit positions given as lon/lat are schematic, placed between the named villages and passes of each column's route (en.wiki after Hristov 1922): 5th Division and Independent Brigade via Salash – Kadibogaz – Novo Korito; 9th Division via Chuprene – Sveti Nikola pass and Varbovo – Stakevtsi – Repušnica toward Inovo. 'Heights about 10 km from Knjaževac' (23 Jun) is drawn for the 5th Division east of the town; the 9th Division is drawn above the Trgoviški Timok valley towards Gabrovnica, since it ended on the Gabrovnica – Balta Berilovac line. The source's 'Grobnitsa' on that line, 'Yanchin Dol', 'Pisana Buka', 'Rayanovtsi', 'Shishka' and 'Lokva' could not be identified and are not drawn; the Independent Brigade is drawn at the exit of the Vratarnica defile; the source puts its positions for the night near Shishka, Zagrađe and Lokva, close by. Serbian positions are thinly documented: the outposts at Novo Korito and opposite the Sveti Nikola pass are from the Bulgarian account; 'Σερβικές δυνάμεις Κνιάζεβατς' stands for the Serbs who defended the positions in front of the town on 24 Jun, and their line of retreat west of the town is not given. The Timok Army HQ is drawn at Zaječar, seat of the Timok divisional area, as a reference point only. Planinica (sr.wiki) is mentioned in the text but not drawn: the Planinica in Wikidata lies 14 km west of the Timok and may not be the height meant. Strengths: Bulgarian 56,689 men and 108 guns is the whole 1st Army on 15 Jun (en.wiki First Army); Serbian strength 40,000 men and 68 guns (Hooton) or 31 battalions and 12 batteries is not repeated in the steps. Losses 280 killed and 820 wounded are Bulgarian (en.wiki infobox; side not stated in the text). en.wiki's claim of about 5,000 Bulgarians killed in a Serbian artillery ambush during the withdrawal (Hall) is left out, as in the battle card. Step 5 is a wider manoeuvre covering 25 Jun – 18 Jul: the Serbian advance arrows (Zaječar – Kula – Vidin; Novo Korito – Kadibogaz – Belogradchik) and the 9th Division's withdrawal route to Ferdinand are schematic; the sources give the places taken, not the roads. The siege line round Vidin is schematic on the western side (the Serbian assault of 17 Jul hit the western sector between Novoseltsi and Smardan). The Romanian army (no side key in this story) is mentioned in the text but not drawn. The Bregovo detachment is not drawn."
+}

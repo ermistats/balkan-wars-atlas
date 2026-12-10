@@ -1,0 +1,3024 @@
+{
+ "id": "kresna",
+ "title_el": "Κρέσνα: η τελευταία μάχη στον Στρυμόνα",
+ "subtitle_el": "Άνω Στρυμόνας · 8–18 Ιουλίου 1913",
+ "cover_el": "Η τελευταία μεγάλη μάχη των Βαλκανικών Πολέμων. Ο ελληνικός στρατός πέρασε τα στενά της Κρέσνας και έφτασε μπροστά στην Άνω Τζουμαγιά, στον δρόμο για τη Σόφια, αλλά η βουλγαρική αντεπίθεση και στα δύο πλευρά τον έφερε κοντά στην περικύκλωση, ώσπου η ανακωχή της 18ης Ιουλίου σταμάτησε τη μάχη. Έλληνες και Βούλγαροι διαφωνούν ως σήμερα για το ποιος κέρδιζε.",
+ "war": 2,
+ "event_ids": [
+  "w2_kresna",
+  "r_w2_kresna_counter",
+  "w2_dzhumaya",
+  "w2_armistice"
+ ],
+ "card_id": "w2_kresna",
+ "sides": [
+  {
+   "key": "greek",
+   "name_el": "Ελληνικός Στρατός (Στρατιά Μακεδονίας)",
+   "commander_el": "Βασιλιάς Κωνσταντίνος (επιτελάρχης Βίκτωρ Δούσμανης)"
+  },
+  {
+   "key": "bulgarian",
+   "name_el": "Βουλγαρική 2η και 4η Στρατιά",
+   "commander_el": "Νικόλα Ιβανόφ, από 14 Ιουλίου Μιχαήλ Σάβοφ (2η Στρατιά: Βασίλ Κουτιντσέφ από 16 Ιουλίου)"
+  }
+ ],
+ "places": [
+  {
+   "id": "rupel",
+   "name_el": "Ρούπελ",
+   "kind": "pass",
+   "lon": 23.35,
+   "lat": 41.3333,
+   "src": "wikidata (Roupel Pass)"
+  },
+  {
+   "id": "sidirokastro",
+   "name_el": "Σιδηρόκαστρο",
+   "kind": "town",
+   "lon": 23.3883,
+   "lat": 41.2336,
+   "src": "wikidata"
+  },
+  {
+   "id": "petrich",
+   "name_el": "Πετρίτσι",
+   "kind": "town",
+   "lon": 23.2069,
+   "lat": 41.3981,
+   "src": "wikidata"
+  },
+  {
+   "id": "levunovo",
+   "name_el": "Λιβούνοβο",
+   "kind": "village",
+   "lon": 23.3,
+   "lat": 41.4833,
+   "src": "en.wiki (Levunovo)"
+  },
+  {
+   "id": "kresna",
+   "name_el": "Κρέσνα",
+   "kind": "town",
+   "lon": 23.1608,
+   "lat": 41.7202,
+   "src": "wikidata"
+  },
+  {
+   "id": "yenikoy",
+   "name_el": "Γενήκιοϊ",
+   "kind": "village",
+   "lon": 23.1668,
+   "lat": 41.7267,
+   "src": "osm (Ново село, Кресна)"
+  },
+  {
+   "id": "breznitsa",
+   "name_el": "Μπρέζνιτσα",
+   "kind": "village",
+   "lon": 23.1163,
+   "lat": 41.7436,
+   "src": "wikidata (Горна Брезница)"
+  },
+  {
+   "id": "kresna_gorge",
+   "name_el": "Στενά της Κρέσνας",
+   "kind": "pass",
+   "lon": 23.155,
+   "lat": 41.7686,
+   "src": "wikidata (Kresna Gorge)"
+  },
+  {
+   "id": "krupnik",
+   "name_el": "Κρούπνικ",
+   "kind": "village",
+   "lon": 23.117,
+   "lat": 41.8504,
+   "src": "wikidata"
+  },
+  {
+   "id": "sushitsa",
+   "name_el": "Σούσιτσα",
+   "kind": "village",
+   "lon": 23.0585,
+   "lat": 41.8171,
+   "src": "wikidata (Сушица, обл. Благоевград)"
+  },
+  {
+   "id": "troskovo",
+   "name_el": "Τρόσκοβο",
+   "kind": "village",
+   "lon": 23.0667,
+   "lat": 41.85,
+   "src": "en.wiki (Troskovo)"
+  },
+  {
+   "id": "ruen",
+   "name_el": "Ρούεν (850)",
+   "kind": "hill",
+   "lon": 23.02,
+   "lat": 41.835,
+   "src": "estimate from Price 1914 (ridge Ruen–Oranovo–Ognyar covering the gorge exit)",
+   "approx": true
+  },
+  {
+   "id": "vidren",
+   "name_el": "Βίντρεν",
+   "kind": "hill",
+   "lon": 23.035,
+   "lat": 41.885,
+   "src": "estimate from Price 1914 and bg.wiki (height by Troskovo, west of Simitli)",
+   "approx": true
+  },
+  {
+   "id": "oranovo",
+   "name_el": "Οράνοβο",
+   "kind": "village",
+   "lon": 23.1247,
+   "lat": 41.8936,
+   "src": "wikidata (Ораново)"
+  },
+  {
+   "id": "simitli",
+   "name_el": "Σιμιτλί",
+   "kind": "town",
+   "lon": 23.1117,
+   "lat": 41.8914,
+   "src": "wikidata"
+  },
+  {
+   "id": "gradevo",
+   "name_el": "Γκράντεβο",
+   "kind": "village",
+   "lon": 23.1958,
+   "lat": 41.9197,
+   "src": "wikidata"
+  },
+  {
+   "id": "zheleznitsa",
+   "name_el": "Ζελέζνιτσα",
+   "kind": "village",
+   "lon": 23.105,
+   "lat": 41.9264,
+   "src": "wikidata"
+  },
+  {
+   "id": "tserovo",
+   "name_el": "Τσέροβο",
+   "kind": "village",
+   "lon": 23.1272,
+   "lat": 41.959,
+   "src": "wikidata"
+  },
+  {
+   "id": "h1378",
+   "name_el": "Ύψωμα 1378",
+   "kind": "hill",
+   "lon": 23.2,
+   "lat": 41.95,
+   "src": "estimate: Arisvanitsa range north of Gradevo, SE of Gorna Dzhumaya (Cassavetti 1914; bg.wiki; en.wiki)",
+   "approx": true
+  },
+  {
+   "id": "arisvanitsa",
+   "name_el": "Αρισβανίτσα",
+   "kind": "mountain",
+   "lon": 23.28,
+   "lat": 41.935,
+   "src": "estimate: ridge north of the Predel pass (bg.wiki; Price 1914)",
+   "approx": true
+  },
+  {
+   "id": "dzhumaya",
+   "name_el": "Άνω Τζουμαγιά",
+   "kind": "town",
+   "lon": 23.0897,
+   "lat": 42.0119,
+   "src": "wikidata (Blagoevgrad)"
+  },
+  {
+   "id": "dabrava",
+   "name_el": "Ντάμπραβα",
+   "kind": "village",
+   "lon": 23.1012,
+   "lat": 42.052,
+   "src": "wikidata (Дъбрава)"
+  },
+  {
+   "id": "logodazh",
+   "name_el": "Λογκόνταζ",
+   "kind": "village",
+   "lon": 22.9388,
+   "lat": 41.9931,
+   "src": "wikidata (Логодаж)"
+  },
+  {
+   "id": "leshko",
+   "name_el": "Λέσκο",
+   "kind": "village",
+   "lon": 22.9788,
+   "lat": 41.9318,
+   "src": "wikidata (Лешко)"
+  },
+  {
+   "id": "padesh",
+   "name_el": "Πάντες",
+   "kind": "village",
+   "lon": 23.0004,
+   "lat": 41.9303,
+   "src": "wikidata (Падеш)"
+  },
+  {
+   "id": "debochitsa",
+   "name_el": "Ντεμπότσιτσα",
+   "kind": "village",
+   "lon": 22.9483,
+   "lat": 41.8649,
+   "src": "wikidata (Дебочица)"
+  },
+  {
+   "id": "hasan_pasha",
+   "name_el": "Χασάν Πασά (1495)",
+   "kind": "hill",
+   "lon": 22.93,
+   "lat": 41.875,
+   "src": "estimate: Vlahina ridge by Debochitsa and Leshko (Price 1914; Cassavetti 1914; bg.wiki)",
+   "approx": true
+  },
+  {
+   "id": "zanoga",
+   "name_el": "Ζάνογκα",
+   "kind": "hill",
+   "lon": 22.96,
+   "lat": 41.82,
+   "src": "estimate: Vlahina peak between Beyaz Tepe and Ruen (bg.wiki; Cassavetti 1914)",
+   "approx": true
+  },
+  {
+   "id": "pehcevo",
+   "name_el": "Πέχτσεβο",
+   "kind": "town",
+   "lon": 22.8906,
+   "lat": 41.7592,
+   "src": "wikidata"
+  },
+  {
+   "id": "pancharevo",
+   "name_el": "Πάντσαρεβο",
+   "kind": "village",
+   "lon": 22.9017,
+   "lat": 41.8494,
+   "src": "mk.wiki (Панчарево)"
+  },
+  {
+   "id": "beyaz_tepe",
+   "name_el": "Μπεγιάζ Τεπέ (1235)",
+   "kind": "hill",
+   "lon": 22.92,
+   "lat": 41.81,
+   "src": "estimate: height above the upper Bregalnica between Pančarevo and Pehčevo (Price 1914; bg.wiki)",
+   "approx": true
+  },
+  {
+   "id": "bukovik",
+   "name_el": "Μπούκοβικ (1450)",
+   "kind": "hill",
+   "lon": 22.93,
+   "lat": 41.772,
+   "src": "estimate: heights between Pehčevo and Kadiica (Price 1914)",
+   "approx": true
+  },
+  {
+   "id": "kadiica",
+   "name_el": "Καντίιτσα",
+   "kind": "mountain",
+   "lon": 22.9666,
+   "lat": 41.7833,
+   "src": "mk.wiki (Кадиица)"
+  },
+  {
+   "id": "ratevo",
+   "name_el": "Ράτεβο",
+   "kind": "village",
+   "lon": 22.85,
+   "lat": 41.6831,
+   "src": "en.wiki (Ratevo)"
+  },
+  {
+   "id": "berovo",
+   "name_el": "Μπέροβο",
+   "kind": "town",
+   "lon": 22.8564,
+   "lat": 41.7078,
+   "src": "wikidata"
+  },
+  {
+   "id": "delcevo",
+   "name_el": "Τσάρεβο Σέλο (Ντέλτσεβο)",
+   "kind": "town",
+   "lon": 22.7747,
+   "lat": 41.9661,
+   "src": "wikidata (Delčevo)"
+  },
+  {
+   "id": "predel",
+   "name_el": "Αυχένας Πρέντελ",
+   "kind": "pass",
+   "lon": 23.3484,
+   "lat": 41.8813,
+   "src": "osm (mountain pass Предел)"
+  },
+  {
+   "id": "mehomia",
+   "name_el": "Μεχομιά (Ράζλογκ)",
+   "kind": "town",
+   "lon": 23.468,
+   "lat": 41.8865,
+   "src": "wikidata (Razlog)"
+  },
+  {
+   "id": "bansko",
+   "name_el": "Μπάνσκο",
+   "kind": "town",
+   "lon": 23.4888,
+   "lat": 41.8385,
+   "src": "wikidata"
+  },
+  {
+   "id": "kremen",
+   "name_el": "Κρέμεν",
+   "kind": "village",
+   "lon": 23.6367,
+   "lat": 41.7427,
+   "src": "wikidata (Кремен)"
+  },
+  {
+   "id": "yakoruda",
+   "name_el": "Γιακορούντα",
+   "kind": "town",
+   "lon": 23.6693,
+   "lat": 42.0184,
+   "src": "wikidata"
+  },
+  {
+   "id": "nevrokop",
+   "name_el": "Νευροκόπι",
+   "kind": "town",
+   "lon": 23.7333,
+   "lat": 41.5667,
+   "src": "en.wiki (Gotse Delchev)"
+  },
+  {
+   "id": "pirin",
+   "name_el": "Πιρίν",
+   "kind": "mountain",
+   "lon": 23.4,
+   "lat": 41.7778,
+   "src": "wikidata (Pirin Mountains)"
+  },
+  {
+   "id": "maleshevo",
+   "name_el": "Όρη Μαλέσεβο",
+   "kind": "mountain",
+   "lon": 23.0,
+   "lat": 41.6667,
+   "src": "wikidata (Малешевска планина)"
+  },
+  {
+   "id": "vlahina",
+   "name_el": "Βλαχίνα",
+   "kind": "mountain",
+   "lon": 22.9289,
+   "lat": 41.8569,
+   "src": "wikidata (Влахина)"
+  },
+  {
+   "id": "struma",
+   "name_el": "Στρυμόνας",
+   "kind": "river",
+   "lon": 23.145,
+   "lat": 41.8,
+   "src": "osm river course through the gorge; label point",
+   "approx": true
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1913-07-05",
+   "title_el": "Τρεις φάλαγγες προς τον βορρά",
+   "text_el": "Μετά τις νίκες στο Κιλκίς, στη Δοϊράνη και στο Σιδηρόκαστρο, ο βασιλιάς Κωνσταντίνος έστρεψε τον στρατό προς τη Σόφια, παρά τις αντιρρήσεις του Βενιζέλου. Από το στρατηγείο στο Λιβούνοβο, με 84 τάγματα και 37 πυροβολαρχίες, η προέλαση άρχισε σε τρεις κοιλάδες. Στο κέντρο η 1η Μεραρχία ακολούθησε τον δρόμο του Στρυμόνα· η 2η και η 4η ανέβηκαν στα βουνά δυτικά, η 6η ανατολικά, και η 5η έμεινε πίσω ως εφεδρεία. Αριστερά η 3η και η 10η κινήθηκαν από το Μπέροβο στην κοιλάδα του Βρεγαλνίτσα. Δεξιά η 7η προχωρούσε από το Νευροκόπι, που καταλήφθηκε στις 5 Ιουλίου. Η βουλγαρική 2η Στρατιά του Ιβανόφ υποχωρούσε με μάχες οπισθοφυλακής, ανατινάζοντας τις γέφυρες του δρόμου.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Στρατηγείο Κωνσταντίνου",
+     "type": "hq",
+     "echelon": "army",
+     "at": "levunovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.26,
+     "lat": 41.57,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.13,
+     "lat": 41.6,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.1,
+     "lat": 41.64,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.36,
+     "lat": 41.62,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.29,
+     "lat": 41.51,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_7div",
+     "side": "greek",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "nevrokop",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "ratevo",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_10div",
+     "side": "greek",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "berovo",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_centre",
+     "side": "bulgarian",
+     "name_el": "Κέντρο 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.21,
+     "lat": 41.65,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_tenev",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Τένεφ",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "bukovik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_delov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ντέλοφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.72,
+     "lat": 41.62,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_dikov",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Ντίκοφ",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.8,
+     "lat": 41.93,
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.84,
+     "lat": 41.99,
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_1div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       23.35,
+       41.3333
+      ],
+      [
+       23.3,
+       41.4833
+      ],
+      [
+       23.26,
+       41.57
+      ]
+     ]
+    },
+    {
+     "unit": "gr_7div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       23.76,
+       41.5
+      ],
+      [
+       23.7333,
+       41.5667
+      ]
+     ]
+    },
+    {
+     "unit": "bg_centre",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       23.21,
+       41.65
+      ],
+      [
+       23.17,
+       41.71
+      ]
+     ]
+    },
+    {
+     "unit": "bg_delov",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       23.72,
+       41.62
+      ],
+      [
+       23.64,
+       41.72
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "nevrokop"
+   ],
+   "frame": [
+    "rupel",
+    "levunovo",
+    "nevrokop",
+    "berovo",
+    "delcevo",
+    "dzhumaya"
+   ]
+  },
+  {
+   "date_os": "1913-07-08",
+   "title_el": "Μπροστά στα στενά",
+   "text_el": "Στις 6–7 Ιουλίου η 4η Μεραρχία κατέλαβε με τη λόγχη τα υψώματα του Ροσαλίν, δυτικά του Στρυμόνα. Στις 7 Ιουλίου, από τις 04:25 ως το σούρουπο, η 3η και η 10η Μεραρχία πήραν τα υψώματα νότια της Καντίιτσας και έπειτα το Μπεγιάζ Τεπέ, πάνω από τον Βρεγαλνίτσα, απωθώντας τις τρεις ταξιαρχίες του Τένεφ από το Μπούκοβικ. Ως τις 8 Ιουλίου η 1η Μεραρχία έφτασε στο Γενήκιοϊ, όπου οι Βούλγαροι είχαν ανατινάξει τη γέφυρα του Στρυμόνα, και η 2η στη Μπρέζνιτσα. Το βουλγαρικό κέντρο του Σαράφοφ οχυρώθηκε κατά πλάτος της νότιας εισόδου των στενών της Κρέσνας, μιας χαράδρας 18 χλμ. που ήταν ο μόνος δρόμος για τα πυροβόλα.",
+   "units": [
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "yenikoy",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "breznitsa",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.07,
+     "lat": 41.7,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.25,
+     "lat": 41.73,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.21,
+     "lat": 41.63,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_7div",
+     "side": "greek",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.68,
+     "lat": 41.68,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "beyaz_tepe",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_10div",
+     "side": "greek",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kadiica",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_centre",
+     "side": "bulgarian",
+     "name_el": "Κέντρο 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.16,
+     "lat": 41.747,
+     "status": "holding"
+    },
+    {
+     "id": "bg_tenev",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Τένεφ",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.92,
+     "lat": 41.86,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_delov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ντέλοφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.62,
+     "lat": 41.76,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_dikov",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Ντίκοφ",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.8,
+     "lat": 41.93,
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.84,
+     "lat": 41.99,
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_1div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       23.26,
+       41.57
+      ],
+      [
+       23.1668,
+       41.7267
+      ]
+     ]
+    },
+    {
+     "unit": "gr_2div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       23.13,
+       41.6
+      ],
+      [
+       23.1163,
+       41.7436
+      ]
+     ]
+    },
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       23.1,
+       41.64
+      ],
+      [
+       23.07,
+       41.7
+      ]
+     ]
+    },
+    {
+     "unit": "gr_3div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       22.85,
+       41.6831
+      ],
+      [
+       22.94,
+       41.76
+      ],
+      [
+       22.92,
+       41.81
+      ]
+     ]
+    },
+    {
+     "unit": "gr_10div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       22.8564,
+       41.7078
+      ],
+      [
+       22.9666,
+       41.7833
+      ]
+     ]
+    },
+    {
+     "unit": "bg_tenev",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.93,
+       41.772
+      ],
+      [
+       22.92,
+       41.86
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       23.1,
+       41.748
+      ],
+      [
+       23.16,
+       41.747
+      ],
+      [
+       23.22,
+       41.752
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "yenikoy",
+    "beyaz_tepe"
+   ],
+   "frame": [
+    "berovo",
+    "pancharevo",
+    "kresna",
+    "krupnik",
+    "kremen",
+    "breznitsa"
+   ]
+  },
+  {
+   "date_os": "1913-07-11",
+   "time_el": "9–12 Ιουλίου",
+   "title_el": "Μέσα από τα στενά",
+   "text_el": "Για να μη χτυπήσει κατά μέτωπο τη χαράδρα, το επιτελείο έστειλε τη 2η Μεραρχία από τα βουνά προς τη Σούσιτσα. Ο Σαράφοφ άφησε την είσοδο και πιάστηκε στα υψώματα Ρούεν, Οράνοβο και Ογκνιάρ μαχαλά, μπροστά στη βόρεια έξοδο, όπου πολιορκητικά πυροβόλα έλεγχαν τον δρόμο. Οι μηχανικοί ξανάστηναν τις ανατιναγμένες γέφυρες για να περάσει το πυροβολικό. Στις 11 Ιουλίου η 1η Μεραρχία άρχισε να βγαίνει από τα στενά κατά μικρές ομάδες, κάτω από πυρά. Την επομένη ένα τάγμα της κατέλαβε με έφοδο τα πολιορκητικά πυροβόλα, η 4η πήρε το Ρούεν με βαριές απώλειες και η 2η τη Σούσιτσα. Δεξιά η 7η πέρασε στις 10 Ιουλίου το Κρέμεν και έφτασε στο Μπάνσκο και στη Μεχομιά.",
+   "units": [
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "krupnik",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sushitsa",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "ruen",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.19,
+     "lat": 41.84,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kresna_gorge",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_7div",
+     "side": "greek",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "bansko",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "beyaz_tepe",
+     "status": "holding"
+    },
+    {
+     "id": "gr_10div",
+     "side": "greek",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pancharevo",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_centre",
+     "side": "bulgarian",
+     "name_el": "Κέντρο 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "oranovo",
+     "status": "holding"
+    },
+    {
+     "id": "bg_siege",
+     "side": "bulgarian",
+     "name_el": "Πολιορκητικά πυροβόλα",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 23.115,
+     "lat": 41.868,
+     "status": "firing"
+    },
+    {
+     "id": "bg_tenev",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Τένεφ",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "hasan_pasha",
+     "status": "holding"
+    },
+    {
+     "id": "bg_delov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ντέλοφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "yakoruda",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_dikov",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Ντίκοφ",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.8,
+     "lat": 41.93,
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.84,
+     "lat": 41.99,
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_1div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "yenikoy",
+      "kresna_gorge",
+      "krupnik"
+     ]
+    },
+    {
+     "unit": "gr_2div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "breznitsa",
+      "sushitsa"
+     ]
+    },
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       23.07,
+       41.7
+      ],
+      [
+       23.02,
+       41.835
+      ]
+     ]
+    },
+    {
+     "unit": "gr_6div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       23.25,
+       41.73
+      ],
+      [
+       23.19,
+       41.84
+      ]
+     ]
+    },
+    {
+     "unit": "gr_7div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       23.68,
+       41.68
+      ],
+      [
+       23.6367,
+       41.7427
+      ],
+      [
+       23.4888,
+       41.8385
+      ]
+     ]
+    },
+    {
+     "unit": "gr_10div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "kadiica",
+      "pancharevo"
+     ]
+    },
+    {
+     "unit": "bg_centre",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       23.16,
+       41.747
+      ],
+      [
+       23.1247,
+       41.8936
+      ]
+     ]
+    },
+    {
+     "unit": "bg_delov",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "kremen",
+      "mehomia",
+      "yakoruda"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "ruen",
+      "oranovo",
+      "gradevo"
+     ]
+    }
+   ],
+   "hot": [
+    "krupnik"
+   ],
+   "frame": [
+    "kresna",
+    "sushitsa",
+    "simitli",
+    "gradevo",
+    "bansko",
+    "kremen"
+   ]
+  },
+  {
+   "date_os": "1913-07-13",
+   "time": "12:00",
+   "time_el": "μεσημέρι ως 21:00",
+   "title_el": "Βίντρεν και Σιμιτλί",
+   "text_el": "Στις 12 Ιουλίου η επίθεση στο κέντρο καθηλώθηκε από τη σθεναρή άμυνα, το δύσβατο έδαφος και την κακοκαιρία. Στις 13 Ιουλίου η 2η και η 4η Μεραρχία χτύπησαν μαζί το ύψωμα Βίντρεν, δυτικά από το Σιμιτλί· ο αγώνας κράτησε όλη τη μέρα και μόλις στις 21:00 έπεσαν στα χέρια τους το Βίντρεν και η θέση του Τρόσκοβου. Το μεσημέρι τα πρώτα τμήματα της 1ης Μεραρχίας μπήκαν στο Σιμιτλί. Ανατολικά η 6η πήρε τον Ογκνιάρ μαχαλά κοντά στο Γκράντεβο και έσπρωξε τους Βουλγάρους πίσω στο ύψωμα 1378, ενώ η 7η κινήθηκε δυτικά από τη Μεχομιά και πήρε τον αυχένα του Πρέντελ. Η προσπάθεια κόστισε στους Έλληνες περίπου 3.000 νεκρούς και τραυματίες.",
+   "units": [
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "simitli",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "troskovo",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "vidren",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "krupnik",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "gradevo",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_7div",
+     "side": "greek",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "predel",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_7det",
+     "side": "greek",
+     "name_el": "Φρουρά Μεχομιάς",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "mehomia",
+     "status": "holding"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "beyaz_tepe",
+     "status": "holding"
+    },
+    {
+     "id": "gr_10div",
+     "side": "greek",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pancharevo",
+     "status": "holding"
+    },
+    {
+     "id": "bg_centre",
+     "side": "bulgarian",
+     "name_el": "Κέντρο 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tserovo",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_tenev",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Τένεφ",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "hasan_pasha",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_1army",
+     "side": "bulgarian",
+     "name_el": "Ενισχύσεις 1ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "arisvanitsa",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_delov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ντέλοφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "yakoruda",
+     "status": "holding"
+    },
+    {
+     "id": "bg_sirakov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Σιρακόφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.5,
+     "lat": 42.08,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_dikov",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Ντίκοφ",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.84,
+     "lat": 41.89,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.87,
+     "lat": 41.94,
+     "status": "advancing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_1div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "krupnik",
+      "simitli"
+     ]
+    },
+    {
+     "unit": "gr_2div",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "sushitsa",
+      "troskovo"
+     ]
+    },
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "ruen",
+      "vidren"
+     ]
+    },
+    {
+     "unit": "gr_6div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       23.19,
+       41.84
+      ],
+      [
+       23.1958,
+       41.9197
+      ],
+      [
+       23.2,
+       41.94
+      ]
+     ]
+    },
+    {
+     "unit": "gr_7div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "mehomia",
+      "predel"
+     ]
+    },
+    {
+     "unit": "bg_centre",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "oranovo",
+      "zheleznitsa",
+      "tserovo"
+     ]
+    },
+    {
+     "unit": "bg_tenev",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "vidren",
+      "hasan_pasha"
+     ]
+    },
+    {
+     "unit": "bg_1army",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       23.25,
+       42.03
+      ],
+      [
+       23.28,
+       41.935
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "hasan_pasha",
+      "debochitsa",
+      "padesh",
+      "tserovo",
+      "arisvanitsa"
+     ]
+    }
+   ],
+   "hot": [
+    "vidren",
+    "simitli"
+   ],
+   "frame": [
+    "troskovo",
+    "vidren",
+    "simitli",
+    "gradevo",
+    "h1378",
+    "predel",
+    "tserovo",
+    "debochitsa"
+   ]
+  },
+  {
+   "date_os": "1913-07-14",
+   "time_el": "απόγευμα και νύχτα",
+   "title_el": "Η μάχη για το ύψωμα 1378",
+   "text_el": "Στις 14 Ιουλίου ο Μιχαήλ Σάβοφ ανέλαβε τη 2η, την 4η και την 5η Στρατιά, με 110 τάγματα απέναντι σε 84 ελληνικά. Το σχέδιο ήταν να κλειστούν οι Έλληνες στον Στρυμόνα: η ομάδα Ντίκοφ από τη Βλαχίνα προς τη γέφυρα του Γενήκιοϊ, τα αποσπάσματα Ντέλοφ και Σιρακόφ από το Πρέντελ προς το Σιμιτλί. Την ίδια μέρα νωπές βουλγαρικές δυνάμεις χτύπησαν την κουρασμένη 6η Μεραρχία στο ύψωμα 1378. Κατά την ελληνική πλευρά τη γλίτωσαν τάγματα της 1ης και της 5ης που χτύπησαν στο πλευρό, και τη νύχτα η 7η, ερχόμενη από το Πρέντελ, κατέλαβε το ύψωμα. Κατά τη βουλγαρική πλευρά, η 3η Βαλκανική Μεραρχία κράτησε ώσπου πλευροκοπήθηκε και συμπτύχθηκε με διαταγή του Ιβανόφ βόρεια από την Τζουμαγιά.",
+   "units": [
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.197,
+     "lat": 41.94,
+     "status": "holding"
+    },
+    {
+     "id": "gr_7div",
+     "side": "greek",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.215,
+     "lat": 41.945,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.17,
+     "lat": 41.93,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "simitli",
+     "status": "holding"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "troskovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "vidren",
+     "status": "holding"
+    },
+    {
+     "id": "gr_7det",
+     "side": "greek",
+     "name_el": "Φρουρά Μεχομιάς",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "mehomia",
+     "status": "holding"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "beyaz_tepe",
+     "status": "holding"
+    },
+    {
+     "id": "gr_10div",
+     "side": "greek",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pancharevo",
+     "status": "holding"
+    },
+    {
+     "id": "bg_centre",
+     "side": "bulgarian",
+     "name_el": "Κέντρο 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "dabrava",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_1army",
+     "side": "bulgarian",
+     "name_el": "Ενισχύσεις 1ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "arisvanitsa",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_tenev",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Τένεφ",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "hasan_pasha",
+     "status": "holding"
+    },
+    {
+     "id": "bg_2a_right",
+     "side": "bulgarian",
+     "name_el": "Δεξιά 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "padesh",
+     "status": "holding"
+    },
+    {
+     "id": "bg_delov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ντέλοφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.6,
+     "lat": 41.97,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_sirakov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Σιρακόφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.46,
+     "lat": 42.04,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_dikov",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Ντίκοφ",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.86,
+     "lat": 41.87,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.89,
+     "lat": 41.91,
+     "status": "advancing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_1army",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "arisvanitsa",
+      "h1378"
+     ]
+    },
+    {
+     "unit": "gr_7div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       23.3484,
+       41.8813
+      ],
+      [
+       23.27,
+       41.915
+      ],
+      [
+       23.215,
+       41.945
+      ]
+     ]
+    },
+    {
+     "unit": "gr_5div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       23.117,
+       41.8504
+      ],
+      [
+       23.15,
+       41.9
+      ],
+      [
+       23.17,
+       41.93
+      ]
+     ]
+    },
+    {
+     "unit": "bg_centre",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "tserovo",
+      "dzhumaya",
+      "dabrava"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "hasan_pasha",
+      "debochitsa",
+      "padesh",
+      "tserovo",
+      "arisvanitsa"
+     ]
+    }
+   ],
+   "hot": [
+    "h1378"
+   ],
+   "frame": [
+    "simitli",
+    "gradevo",
+    "h1378",
+    "arisvanitsa",
+    "predel",
+    "dzhumaya",
+    "padesh"
+   ]
+  },
+  {
+   "date_os": "1913-07-15",
+   "title_el": "Μπροστά στην Τζουμαγιά, κίνδυνος στο Πέχτσεβο",
+   "text_el": "Στις 15 Ιουλίου οι Έλληνες κρατούσαν τη γραμμή Τσέροβο–ύψωμα 1378, στις προσβάσεις της Άνω Τζουμαγιάς. Μέρος της πόλης καιγόταν, αλλά βουλγαρικά πυροβόλα στα υψώματα της Ντάμπραβα τους κράτησαν έξω. Το βουλγαρικό 29ο Σύνταγμα χτύπησε το Βίντρεν, αποκρούστηκε και υποχώρησε άτακτα προς το Λογκόνταζ. Στο ελληνικό αριστερό όμως άρχισε η αντεπίθεση: η ομάδα Ντίκοφ πέρασε τον Βρεγαλνίτσα, πήρε το Μπεγιάζ Τεπέ και κατά τη βουλγαρική πλευρά έφτασε το βράδυ στο Πέχτσεβο, κόβοντας έναν δρόμο υποχώρησης. Κατά την ελληνική, ο Δαμιανός συμπτύχθηκε με τάξη και το βράδυ η 3η κρατούσε το Πέχτσεβο και η 10η το Μπούκοβικ. Στη Ζάνογκα το βουλγαρικό 27ο Σύνταγμα αποκρούστηκε με σχεδόν 900 απώλειες.",
+   "units": [
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "h1378",
+     "status": "holding"
+    },
+    {
+     "id": "gr_7div",
+     "side": "greek",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "h1378",
+     "status": "holding"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tserovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "troskovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "vidren",
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "ruen",
+     "status": "holding"
+    },
+    {
+     "id": "gr_7det",
+     "side": "greek",
+     "name_el": "Φρουρά Μεχομιάς",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "mehomia",
+     "status": "holding"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pehcevo",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_10div",
+     "side": "greek",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "bukovik",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_centre",
+     "side": "bulgarian",
+     "name_el": "Κέντρο 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "dabrava",
+     "status": "firing"
+    },
+    {
+     "id": "bg_2a_right",
+     "side": "bulgarian",
+     "name_el": "Δεξιά 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "logodazh",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_1army",
+     "side": "bulgarian",
+     "name_el": "Ενισχύσεις 1ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "arisvanitsa",
+     "status": "holding"
+    },
+    {
+     "id": "bg_tenev",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Τένεφ",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "hasan_pasha",
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "debochitsa",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_dikov",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Ντίκοφ",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.9,
+     "lat": 41.79,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_delov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ντέλοφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.55,
+     "lat": 41.95,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_sirakov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Σιρακόφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.44,
+     "lat": 42.01,
+     "status": "advancing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_2a_right",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       23.0004,
+       41.9303
+      ],
+      [
+       23.03,
+       41.895
+      ]
+     ]
+    },
+    {
+     "unit": "bg_2a_right",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       23.03,
+       41.895
+      ],
+      [
+       22.985,
+       41.95
+      ],
+      [
+       22.9388,
+       41.9931
+      ]
+     ]
+    },
+    {
+     "unit": "bg_dikov",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.86,
+       41.87
+      ],
+      [
+       22.905,
+       41.835
+      ],
+      [
+       22.92,
+       41.81
+      ],
+      [
+       22.8906,
+       41.7592
+      ]
+     ]
+    },
+    {
+     "unit": "bg_dikov",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.92,
+       41.81
+      ],
+      [
+       22.96,
+       41.82
+      ]
+     ]
+    },
+    {
+     "unit": "bg_6div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.89,
+       41.91
+      ],
+      [
+       22.9483,
+       41.8649
+      ],
+      [
+       22.995,
+       41.845
+      ]
+     ]
+    },
+    {
+     "unit": "gr_3div",
+     "side": "greek",
+     "kind": "withdrawal",
+     "via": [
+      "beyaz_tepe",
+      "pehcevo"
+     ]
+    },
+    {
+     "unit": "gr_10div",
+     "side": "greek",
+     "kind": "withdrawal",
+     "via": [
+      "pancharevo",
+      "bukovik"
+     ]
+    },
+    {
+     "unit": "gr_5div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       23.17,
+       41.93
+      ],
+      [
+       23.1272,
+       41.959
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "hasan_pasha",
+      "debochitsa",
+      "leshko",
+      "logodazh",
+      "dabrava",
+      "arisvanitsa"
+     ]
+    }
+   ],
+   "hot": [
+    "pehcevo",
+    "dzhumaya",
+    "zanoga"
+   ],
+   "frame": [
+    "pehcevo",
+    "beyaz_tepe",
+    "vidren",
+    "logodazh",
+    "dzhumaya",
+    "h1378",
+    "simitli"
+   ]
+  },
+  {
+   "date_os": "1913-07-16",
+   "title_el": "Χτύπημα στα νώτα: Μεχομιά και Πρέντελ",
+   "text_el": "Στις 16 Ιουλίου το απόσπασμα Δυτικής Ροδόπης του Ντέλοφ, με το 33ο Σύνταγμα του αποσπάσματος Σαμοκόβου, κατέβηκε από τη Γιακορούντα, πήρε τη Μεχομιά και τον αυχένα του Πρέντελ και βγήκε στα νώτα του ελληνικού κέντρου. Η φρουρά της Μεχομιάς, ένα τάγμα με τρεις ορειβατικές πυροβολαρχίες, υποχώρησε χάνοντας τις δύο. Ο Κουτιντσέφ αντικατέστησε τον Ιβανόφ στη 2η Στρατιά. Η 2η και η 4η Μεραρχία του Μοσχόπουλου χτυπούσαν το Χασάν Πασά και το Λέσκο, για να κόψουν τους Βουλγάρους του Πέχτσεβου. Με τον δρόμο Μπέροβο–Στρώμνιτσα κομμένο, πίσω έμενε μόνο η χαράδρα. Εκείνες τις μέρες ο Κωνσταντίνος τηλεγράφησε στον Βενιζέλο ότι ο στρατός είχε φτάσει στα όρια της σωματικής και ηθικής αντοχής και ζήτησε άμεση κατάπαυση του πυρός.",
+   "units": [
+    {
+     "id": "bg_delov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ντέλοφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "predel",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_sirakov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Σιρακόφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.37,
+     "lat": 41.965,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_7det",
+     "side": "greek",
+     "name_el": "Φρουρά Μεχομιάς",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 23.31,
+     "lat": 41.884,
+     "status": "routed"
+    },
+    {
+     "id": "gr_7div",
+     "side": "greek",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "h1378",
+     "status": "holding"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "h1378",
+     "status": "holding"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tserovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "troskovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.975,
+     "lat": 41.878,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.0,
+     "lat": 41.905,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pehcevo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_10div",
+     "side": "greek",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "bukovik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_dikov",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Ντίκοφ",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.895,
+     "lat": 41.785,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "debochitsa",
+     "status": "holding"
+    },
+    {
+     "id": "bg_tenev",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Τένεφ",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "hasan_pasha",
+     "status": "holding"
+    },
+    {
+     "id": "bg_2a_right",
+     "side": "bulgarian",
+     "name_el": "Δεξιά 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "logodazh",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_centre",
+     "side": "bulgarian",
+     "name_el": "Κέντρο 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "dabrava",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1army",
+     "side": "bulgarian",
+     "name_el": "Ενισχύσεις 1ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "arisvanitsa",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_delov",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       23.55,
+       41.95
+      ],
+      [
+       23.5,
+       41.93
+      ],
+      [
+       23.468,
+       41.8865
+      ],
+      [
+       23.3484,
+       41.8813
+      ]
+     ]
+    },
+    {
+     "unit": "gr_7det",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       23.468,
+       41.8865
+      ],
+      [
+       23.39,
+       41.883
+      ],
+      [
+       23.31,
+       41.884
+      ]
+     ]
+    },
+    {
+     "unit": "bg_sirakov",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       23.44,
+       42.01
+      ],
+      [
+       23.37,
+       41.965
+      ]
+     ]
+    },
+    {
+     "unit": "gr_2div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       23.035,
+       41.885
+      ],
+      [
+       22.975,
+       41.878
+      ],
+      [
+       22.93,
+       41.875
+      ]
+     ]
+    },
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       23.02,
+       41.835
+      ],
+      [
+       23.0,
+       41.905
+      ],
+      [
+       22.9788,
+       41.9318
+      ]
+     ]
+    },
+    {
+     "unit": "bg_dikov",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.9,
+       41.79
+      ],
+      [
+       22.895,
+       41.785
+      ],
+      [
+       22.93,
+       41.772
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       22.875,
+       41.79
+      ],
+      [
+       22.93,
+       41.875
+      ],
+      [
+       22.9483,
+       41.8649
+      ],
+      [
+       22.9788,
+       41.9318
+      ],
+      [
+       22.9388,
+       41.9931
+      ],
+      [
+       23.1012,
+       42.052
+      ],
+      [
+       23.28,
+       41.935
+      ],
+      [
+       23.3484,
+       41.8813
+      ],
+      [
+       23.468,
+       41.8865
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "mehomia",
+    "predel",
+    "kresna_gorge"
+   ],
+   "frame": [
+    "berovo",
+    "pehcevo",
+    "logodazh",
+    "dzhumaya",
+    "mehomia",
+    "kresna"
+   ]
+  },
+  {
+   "date_os": "1913-07-17",
+   "title_el": "Η κρισιμότερη μέρα",
+   "text_el": "Τη νύχτα η 7η Μεραρχία γύρισε από το ύψωμα 1378 και στις 17 Ιουλίου χτύπησε στο Πρέντελ. Κατά την ελληνική πλευρά ανέκτησε τα πυροβόλα και τη θέση· κατά τη βουλγαρική απώθησε τον Ντέλοφ 2 χλμ. ανατολικά του αυχένα, ώσπου τη σταμάτησαν το 4ο και το 34ο Σύνταγμα του Σιρακόφ στην Αρισβανίτσα. Η Μεχομιά έμεινε βουλγαρική. Ο Κουτιντσέφ αντεπιτέθηκε από το Λογκόνταζ, έφτασε στο Λέσκο, ενώθηκε με την 4η Στρατιά και κατά τη βουλγαρική πλευρά ξαναπήρε το 1378. Πριν χαράξει οι Βούλγαροι πήραν τη Ζάνογκα, αλλά οι εξαντλημένοι στρατιώτες αρνήθηκαν να προχωρήσουν προς την Κρέσνα. Κατά την ελληνική πλευρά, στις 21:00 η 2η και η 4η Μεραρχία έφτασαν 50 μέτρα από τα τελευταία χαρακώματα του Χασάν Πασά.",
+   "units": [
+    {
+     "id": "gr_7div",
+     "side": "greek",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "predel",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_delov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ντέλοφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.372,
+     "lat": 41.884,
+     "status": "holding"
+    },
+    {
+     "id": "bg_sirakov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Σιρακόφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.33,
+     "lat": 41.915,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_1army",
+     "side": "bulgarian",
+     "name_el": "Ενισχύσεις 1ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "arisvanitsa",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "h1378",
+     "status": "holding"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tserovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "troskovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.962,
+     "lat": 41.87,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.02,
+     "lat": 41.895,
+     "status": "holding"
+    },
+    {
+     "id": "bg_2a_right",
+     "side": "bulgarian",
+     "name_el": "Δεξιά 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.99,
+     "lat": 41.932,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_centre",
+     "side": "bulgarian",
+     "name_el": "Κέντρο 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "dabrava",
+     "status": "holding"
+    },
+    {
+     "id": "bg_tenev",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Τένεφ",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "hasan_pasha",
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "debochitsa",
+     "status": "holding"
+    },
+    {
+     "id": "bg_dikov",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Ντίκοφ",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "zanoga",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pehcevo",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_10div",
+     "side": "greek",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.935,
+     "lat": 41.795,
+     "status": "attacking"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_7div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       23.2,
+       41.95
+      ],
+      [
+       23.22,
+       41.905
+      ],
+      [
+       23.3484,
+       41.8813
+      ]
+     ]
+    },
+    {
+     "unit": "gr_7div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       23.3484,
+       41.8813
+      ],
+      [
+       23.372,
+       41.884
+      ]
+     ]
+    },
+    {
+     "unit": "bg_delov",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       23.3484,
+       41.8813
+      ],
+      [
+       23.372,
+       41.884
+      ]
+     ]
+    },
+    {
+     "unit": "bg_sirakov",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       23.37,
+       41.965
+      ],
+      [
+       23.33,
+       41.915
+      ]
+     ]
+    },
+    {
+     "unit": "bg_1army",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "arisvanitsa",
+      "h1378"
+     ]
+    },
+    {
+     "unit": "bg_2a_right",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "logodazh",
+      "leshko",
+      "padesh"
+     ]
+    },
+    {
+     "unit": "bg_dikov",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.895,
+       41.785
+      ],
+      [
+       22.96,
+       41.82
+      ]
+     ]
+    },
+    {
+     "unit": "gr_2div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       22.975,
+       41.878
+      ],
+      [
+       22.962,
+       41.87
+      ],
+      [
+       22.93,
+       41.875
+      ]
+     ]
+    },
+    {
+     "unit": "gr_10div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       22.93,
+       41.772
+      ],
+      [
+       22.935,
+       41.795
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       22.87,
+       41.8
+      ],
+      [
+       22.96,
+       41.82
+      ],
+      [
+       22.93,
+       41.875
+      ],
+      [
+       22.9483,
+       41.8649
+      ],
+      [
+       22.9788,
+       41.9318
+      ],
+      [
+       23.0004,
+       41.9303
+      ],
+      [
+       23.1012,
+       42.052
+      ],
+      [
+       23.28,
+       41.935
+      ],
+      [
+       23.33,
+       41.915
+      ],
+      [
+       23.372,
+       41.884
+      ],
+      [
+       23.468,
+       41.8865
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "predel",
+    "h1378",
+    "zanoga",
+    "hasan_pasha"
+   ],
+   "frame": [
+    "pehcevo",
+    "zanoga",
+    "logodazh",
+    "dzhumaya",
+    "arisvanitsa",
+    "mehomia",
+    "kresna_gorge"
+   ]
+  },
+  {
+   "date_os": "1913-07-18",
+   "time": "12:00",
+   "title_el": "Ανακωχή στη μέση της μάχης",
+   "text_el": "Τα μεσάνυχτα το ελληνικό στρατηγείο διέταξε νέα επίθεση: η 3η και η 10η προς τα βόρεια, η 2η και η 4η στο Χασάν Πασά, η 7η στη Μεχομιά. Αμέσως μετά έφτασε η είδηση της ανακωχής του Βουκουρεστίου και στις 12:00 της 18ης Ιουλίου τα πυρά σταμάτησαν. Οι Έλληνες κρατούσαν τα στενά, το Σιμιτλί και τα υψώματα νότια της Τζουμαγιάς· οι Βούλγαροι τους περιέβαλλαν σε τόξο από το Πέχτσεβο ως τη Μεχομιά. Η βουλγαρική πλευρά και οι περισσότεροι ιστορικοί κρίνουν ότι η περικύκλωση ήταν ζήτημα μίας ή δύο ημερών· ο Κασσαβέτης, κοντά στο ελληνικό επιτελείο, έγραψε ότι έλειπαν 3–4 ώρες για να κυκλωθούν δυόμισι βουλγαρικές μεραρχίες στο Πέχτσεβο. Οι ελληνικές απώλειες των 8–18 Ιουλίου ήταν περίπου 10.000.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Στρατηγείο Κωνσταντίνου",
+     "type": "hq",
+     "echelon": "army",
+     "at": "levunovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "troskovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.962,
+     "lat": 41.87,
+     "status": "holding"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pehcevo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 23.02,
+     "lat": 41.895,
+     "status": "holding"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tserovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "h1378",
+     "status": "holding"
+    },
+    {
+     "id": "gr_7div",
+     "side": "greek",
+     "name_el": "7η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "predel",
+     "status": "holding"
+    },
+    {
+     "id": "gr_10div",
+     "side": "greek",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.935,
+     "lat": 41.795,
+     "status": "holding"
+    },
+    {
+     "id": "bg_centre",
+     "side": "bulgarian",
+     "name_el": "Κέντρο 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "dabrava",
+     "status": "holding"
+    },
+    {
+     "id": "bg_2a_right",
+     "side": "bulgarian",
+     "name_el": "Δεξιά 2ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.99,
+     "lat": 41.932,
+     "status": "holding"
+    },
+    {
+     "id": "bg_1army",
+     "side": "bulgarian",
+     "name_el": "Ενισχύσεις 1ης Στρατιάς",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "arisvanitsa",
+     "status": "holding"
+    },
+    {
+     "id": "bg_tenev",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Τένεφ",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "hasan_pasha",
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "debochitsa",
+     "status": "holding"
+    },
+    {
+     "id": "bg_dikov",
+     "side": "bulgarian",
+     "name_el": "Ομάδα Ντίκοφ",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "zanoga",
+     "status": "holding"
+    },
+    {
+     "id": "bg_delov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Ντέλοφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.372,
+     "lat": 41.884,
+     "status": "holding"
+    },
+    {
+     "id": "bg_sirakov",
+     "side": "bulgarian",
+     "name_el": "Απόσπ. Σιρακόφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.33,
+     "lat": 41.915,
+     "status": "holding"
+    }
+   ],
+   "moves": [],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "path": [
+      [
+       22.87,
+       41.8
+      ],
+      [
+       22.96,
+       41.82
+      ],
+      [
+       22.93,
+       41.875
+      ],
+      [
+       22.9483,
+       41.8649
+      ],
+      [
+       22.9788,
+       41.9318
+      ],
+      [
+       23.0004,
+       41.9303
+      ],
+      [
+       23.1012,
+       42.052
+      ],
+      [
+       23.28,
+       41.935
+      ],
+      [
+       23.33,
+       41.915
+      ],
+      [
+       23.372,
+       41.884
+      ],
+      [
+       23.468,
+       41.8865
+      ]
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       22.86,
+       41.755
+      ],
+      [
+       22.8906,
+       41.7592
+      ],
+      [
+       22.935,
+       41.795
+      ]
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       22.95,
+       41.872
+      ],
+      [
+       23.02,
+       41.888
+      ],
+      [
+       23.06,
+       41.915
+      ],
+      [
+       23.1272,
+       41.955
+      ],
+      [
+       23.2,
+       41.945
+      ],
+      [
+       23.27,
+       41.91
+      ],
+      [
+       23.3484,
+       41.8813
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "kresna_gorge",
+    "pehcevo",
+    "predel"
+   ],
+   "frame": [
+    "pehcevo",
+    "logodazh",
+    "dzhumaya",
+    "arisvanitsa",
+    "mehomia",
+    "kresna"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "bg.wikipedia: Битка за Кресненския пролом (day by day; after Ivanov 1925, Ginchev 1963, Markov 1991, Hristov 1946)",
+   "url": "https://bg.wikipedia.org/wiki/Битка_за_Кресненския_пролом"
+  },
+  {
+   "title": "en.wikipedia: Battle of Kresna Gorge",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kresna_Gorge"
+  },
+  {
+   "title": "el.wikipedia: Μάχη της Κρέσνας",
+   "url": "https://el.wikipedia.org/wiki/Μάχη_της_Κρέσνας"
+  },
+  {
+   "title": "en.wikipedia: Second Balkan War (Hall 2000; Gedeon/ΓΕΣ 1998)",
+   "url": "https://en.wikipedia.org/wiki/Second_Balkan_War"
+  },
+  {
+   "title": "ΓΕΣ/ΔΙΣ, Βαλκανικοί Πόλεμοι 1912–1913, συνοπτική στρατιωτική ιστορία (archive.org)",
+   "url": "https://archive.org/details/u-1912-1913"
+  },
+  {
+   "title": "W. H. Crawfurd Price, The Balkan Cockpit (1914), ch. 'Mountain Warfare', pp. 328–341",
+   "url": "https://archive.org/stream/balkancockpitpol00pricuoft/balkancockpitpol00pricuoft_djvu.txt"
+  },
+  {
+   "title": "D. J. Cassavetti, Hellas and the Balkan Wars (1914), pp. 330–334",
+   "url": "https://archive.org/details/cu31924028258824"
+  },
+  {
+   "title": "A. H. Trapmann, The Greeks Triumphant (1915), chs X–XII",
+   "url": "https://archive.org/stream/greekstriumphan00trap/greekstriumphan00trap_djvu.txt"
+  },
+  {
+   "title": "en.wikipedia: Kresna Gorge (length, extent)",
+   "url": "https://en.wikipedia.org/wiki/Kresna_Gorge"
+  },
+  {
+   "title": "bg.wikipedia: Влахина (peaks, villages)",
+   "url": "https://bg.wikipedia.org/wiki/Влахина"
+  },
+  {
+   "title": "Coordinates: Wikidata, en/mk Wikipedia GeoData, OpenStreetMap Nominatim",
+   "url": "https://www.wikidata.org/"
+  }
+ ],
+ "date_notes": "Whole battle: en.wiki 8–18 Jul OS (21–31 Jul NS); bg.wiki and el.wiki date the battle proper 14–18 Jul OS. events.json gives w2_kresna a single day, 13 Jul OS (Simitli), and r_w2_kresna_counter 14–18 Jul OS; the story runs from the start of the general advance (5 Jul) to the armistice (18 Jul) and does not contradict either event. Nevrokop: Price and Cassavetti give 18 Jul NS = 5 Jul OS for its capture (start of the general advance); events.json r_w2_nevrokop has 6 Jul OS (19 Jul NS). Step 1 follows Price/Cassavetti. Crossing the gorge: bg.wiki has the Greeks across the gorge on 11 Jul OS; Price has the 1st Division starting to leave the northern end on 24 Jul NS (11 Jul OS) and the siege guns, Ruen and Sushitsa taken the next day (12 Jul OS). en.wiki: Krupnik 25 Jul NS (12 OS), Simitli 26 Jul NS (13 OS). el.wiki: 12 Jul attack held up, 13 Jul Vidren line broken and Simitli entered at noon. Price: Vidren/Troskovo taken at 21:00 on 26 Jul NS (13 OS). The battle card's note that Price puts Simitli on 25 Jul NS refers to the I Division's move 'to Simitli and Uranovo'; Price gives no explicit entry date. Trapmann's NS dates (march from Livunovo 22 Jul, arrival at the gorge 25 Jul, 'Battle of Semitli' 27 Jul) and Cassavetti's (fighting along Kresna 20–23 Jul, Mehomia raid 25 Jul) do not fit the other sources and were not followed for dates. 1378: Price 27 Jul NS (14 OS) Bulgarian attack and night capture by the VII Division; bg.wiki 14 Jul OS fight and Bulgarian withdrawal on the night of 14/15. Gorna Dzhumaya: Bulgarians left on the night 14/15 Jul OS (bg.wiki) or the evening of 28 Jul NS = 15 OS (Price, en.wiki); events.json w2_dzhumaya is 16 Jul OS, which matches Trapmann's general advance of the I and V Divisions on 29 Jul NS to a ridge about 3 km south of the town; no source has a Greek unit occupying it. Pehčevo/Beyaz Tepe: 15 Jul OS in both bg.wiki and Price (28 Jul NS). Mehomia/Predel Bulgarian capture: 16 Jul OS (bg.wiki; Price 29 Jul NS); Greek counter-attack 17 Jul OS (bg.wiki; Price 30 Jul NS). Kutinchev replaced Ivanov on 16 Jul OS (bg.wiki; en.wiki 29 Jul NS). Savov took over the combined armies on 14 Jul OS (bg.wiki). Armistice: in force from 12:00 on 18 Jul OS (ΓΕΣ concise history; events.json w2_armistice); bg.wiki says 'early afternoon'. Price says news of the signature arrived just after the midnight orders of 17/18 Jul; Trapmann was told at 04:00 on 31 Jul NS. King Constantine's telegram to Venizelos ('limits of physical and moral endurance'): bg.wiki places it 'in the middle of the battle', the battle card says 15–16 Jul; no source read gives an exact date, so step 7 says 'in those days'.",
+ "notes": "Schematic placements: the heights Ruen (850), Vidren, Hasan Pasha (1495), Zanoga, Beyaz Tepe (1235), Bukovik (1450), height 1378 and the Arisvanitsa ridge have no gazetteer entry and are placed from the descriptions in Price, Cassavetti and bg.wiki (approx: true). Note that bg.wiki's 'Ruen' for the Greek II/IV position is not the Ruen (1134 m) of the northern Vlahina near Boboshevo; Price's 'Rugen (summit 850)' covering the gorge exit is used. Division positions on mountain tracks in steps 1–3 (lon/lat points) are schematic: the sources give only 'mountain tracks to the left/right of the road', the Rosalin heights and Dolencesme for the IV Division, Bresnitza for the II. Price says the II Division went 'over the mountain to the east of the defile towards Susitsa', but Sushitsa lies west of the Struma and the II was on the left wing; it is drawn on the west side. Price's list of Greek positions on the night of 26 Jul NS gives '1378 and Ognar Mah (II)', taken as a misprint for VI. The ΓΕΣ concise history lists the II Division both in the centre group and as the right group in the Nestos valley in its 22 Jun order; all other sources put the VII (Sotilis) on the right (Nevrokop–Kremen–Mehomia–Predel), which is followed. Bulgarian units: names after bg.wiki (Dikov's group = 2nd Thracian Div + 1st Brigade/3rd Div; 6th Bdin Div; 2nd Army = two brigades of the 3rd Div, a brigade of the 10th, remnants of the Serres and Drama brigades; Delov's West Rhodope and Sirakov's Samokov detachments). 'Κέντρο 2ης Στρατιάς' follows Price's 'General Sarafoff commanding the Bulgarian centre'. 'Ομάδα Τένεφ' is Price's 'three brigades under General Teneff' on the Bregalnica and later on the Isternik–Hasan Pasha–Ruen line; his identity (perhaps Gen. Pravoslav Tenev) is not settled. 'Δεξιά 2ης Στρατιάς' stands for the right-flank units of the 2nd Army (with the 29th Regiment) that attacked Vidren on 15 Jul and counter-attacked from Logodazh on 17 Jul. 'Ενισχύσεις 1ης Στρατιάς' stands for the troops from the 1st Army sent to the Arisvanitsa sector: Price gives nine battalions and three batteries, plus the 1st and 9th Regiments of the 1st Division at 1378; Trapmann and Cassavetti speak of the Bulgarian 1st Division with 15,000–20,000 men; bg.wiki only says parts of the 1st Army were moved and puts the 3rd Balkan Division on 1378. Sirakov's detachment's starting point in the Rila passes (Tsarev Vrah–Belmeken) is off the map frame and placed schematically north of Yakoruda. Not shown: the Greek Cavalry Brigade (no position in the sources), the Serbian 3rd Army (stopped at Garlyani before Tsarevo Selo on 16–17 Jul), the Greek III/X field batteries sent to Djamitepe on 17 Jul. Front lines in steps 7–9 are drawn through the named villages and heights and are schematic between them; the two Greek line segments in step 9 reflect that the left (III, X) and Moschopoulos's II/IV had lost touch (Cassavetti). Disputed points shown both ways in the texts: (1) Pehčevo on 15 Jul: Bulgarian sources have Dikov reaching it, Price has the III Division holding it; Dikov is drawn just north of the town. (2) Zanoga on 17 Jul: bg.wiki says the Bulgarians took it before dawn; Cassavetti says Moschopoulos held the Zanoga–Hasan Pasha–Leska ridge at the ceasefire. (3) 1378 on 17 Jul: bg.wiki says Kutinchev's counter-attack reached it again; Price keeps the VI and VII there. The VI is left on 1378 with a Bulgarian attack arrow. (4) Predel/Mehomia on 17 Jul: Price says the VII recaptured the guns and restored the position but orders for 18 Jul still told it to take Mehomia; bg.wiki says Delov was pushed 2 km east of the pass and the Greek counter-attack was stopped by Sirakov's 4th and 34th Regiments on the Arisvanitsa ridge. (5) Who was winning: bg.wiki and most historians (Hall) hold that the encirclement of the Greek army was a matter of a day or two and call the battle a Bulgarian defensive victory; en.wiki says the Greeks considered it a defensive victory. Price (with Greek HQ, 'officially authorised') and Cassavetti argue the reverse: the Bulgarians' Jenikoi move had failed, Hasan Pasha–Leska was about to fall and 2.5 Bulgarian divisions (~50,000 men) at Pehčevo were 3–4 hours from being cut off; Price denies that Constantine asked the King of Romania to impose an armistice. The ΓΕΣ history calls the situation from 15 Jul 'threatening and dangerous', praises the III/X withdrawal and says the counter-attack was repulsed after three days by pressing on Hasan Pasha. Numbers: strengths 84 Greek battalions/12 squadrons/37 batteries against 110 Bulgarian battalions/10 squadrons/40+ batteries, all under strength (bg.wiki). Greek losses about 10,000 for 8–18 Jul (Cassavetti p. 334); about 3,000 for the Ruen–Vidren–Ognyar effort of 11–13 Jul (Price); Trapmann 1,000 Greek and 2,000 Bulgarian for the gorge itself. Bulgarian: no total; 27th Regt nearly 900 at Zanoga, 65th Regt 470 at Debochitsa, Delov and Sirakov over 1,000 at Predel (bg.wiki). Trapmann's claims (6th Division reduced from 5,000 to 1,500; 10,000 Bulgarians buried after 'Semitli') are uncorroborated and not used. The telegram's wording is from bg.wiki and en.wiki ('physically and morally exhausted'); its exact date was not found."
+}

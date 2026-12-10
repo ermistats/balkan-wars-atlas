@@ -1,0 +1,2619 @@
+{
+ "id": "sarantaporo",
+ "title_el": "Σαραντάπορο: η πύλη της Μακεδονίας",
+ "subtitle_el": "Θεσσαλία – Δυτική Μακεδονία · 5–10 Οκτωβρίου 1912",
+ "cover_el": "Στο Σαραντάπορο, στις 9 και 10 Οκτωβρίου 1912, ο ελληνικός στρατός κέρδισε την πρώτη μεγάλη νίκη του μετά την ήττα του 1897. Με κατά μέτωπο επίθεση στη βροχή και με την 4η Μεραρχία να βγαίνει πίσω από τις οθωμανικές θέσεις, ανάγκασε το Η΄ Σώμα να εγκαταλείψει μέσα στη νύχτα τα οχυρωμένα στενά, τη μόνη δίοδο από τη Θεσσαλία στη Μακεδονία. Ο δρόμος για τα Σέρβια, την Κοζάνη και τη Θεσσαλονίκη άνοιξε.",
+ "war": 1,
+ "event_ids": [
+  "w1_elassona",
+  "w1_deskati",
+  "w1_sarantaporo",
+  "w1_servia",
+  "w1_kozani"
+ ],
+ "card_id": "w1_sarantaporo",
+ "sides": [
+  {
+   "key": "greek",
+   "name_el": "Στρατιά Θεσσαλίας",
+   "commander_el": "Διάδοχος Κωνσταντίνος"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Οθωμανικό Η΄ Σώμα",
+   "commander_el": "Χασάν Ταχσίν πασάς"
+  }
+ ],
+ "places": [
+  {
+   "id": "elassona",
+   "name_el": "Ελασσόνα",
+   "kind": "town",
+   "lon": 22.1886,
+   "lat": 39.8947,
+   "src": "geonames"
+  },
+  {
+   "id": "tsaritsani",
+   "name_el": "Τσαρίτσανη",
+   "kind": "village",
+   "lon": 22.2275,
+   "lat": 39.8811,
+   "src": "geonames"
+  },
+  {
+   "id": "meluna",
+   "name_el": "Διάσελο Μελούνας",
+   "kind": "pass",
+   "lon": 22.2167,
+   "lat": 39.8333,
+   "src": "geonames (Meloúna, mountain)",
+   "approx": true
+  },
+  {
+   "id": "domeniko",
+   "name_el": "Δομένικο",
+   "kind": "village",
+   "lon": 22.1208,
+   "lat": 39.7917,
+   "src": "geonames"
+  },
+  {
+   "id": "vlachogianni",
+   "name_el": "Βλαχογιάννι",
+   "kind": "village",
+   "lon": 22.0883,
+   "lat": 39.7422,
+   "src": "geonames"
+  },
+  {
+   "id": "deskati",
+   "name_el": "Δεσκάτη",
+   "kind": "town",
+   "lon": 21.8103,
+   "lat": 39.9242,
+   "src": "geonames"
+  },
+  {
+   "id": "elati",
+   "name_el": "Ελάτη",
+   "kind": "village",
+   "lon": 21.8228,
+   "lat": 39.9794,
+   "src": "geonames"
+  },
+  {
+   "id": "lazarades",
+   "name_el": "Λαζαράδες",
+   "kind": "village",
+   "lon": 21.8542,
+   "lat": 40.0181,
+   "src": "geonames"
+  },
+  {
+   "id": "vogkopetra",
+   "name_el": "Βογγόπετρα",
+   "kind": "village",
+   "lon": 21.8833,
+   "lat": 40.0333,
+   "src": "geonames (ruin)"
+  },
+  {
+   "id": "mikrovalto",
+   "name_el": "Μικρόβαλτο",
+   "kind": "village",
+   "lon": 21.8764,
+   "lat": 40.0825,
+   "src": "geonames"
+  },
+  {
+   "id": "loutro",
+   "name_el": "Λουτρό",
+   "kind": "village",
+   "lon": 21.9336,
+   "lat": 39.9669,
+   "src": "geonames"
+  },
+  {
+   "id": "giannota",
+   "name_el": "Γιαννωτά",
+   "kind": "village",
+   "lon": 22.0436,
+   "lat": 39.9794,
+   "src": "geonames"
+  },
+  {
+   "id": "livadero",
+   "name_el": "Λιβαδερό (Μόκρο)",
+   "kind": "village",
+   "lon": 21.9428,
+   "lat": 40.0344,
+   "src": "geonames"
+  },
+  {
+   "id": "metaxas",
+   "name_el": "Μεταξάς",
+   "kind": "village",
+   "lon": 21.9717,
+   "lat": 40.0833,
+   "src": "el.wiki"
+  },
+  {
+   "id": "trigoniko",
+   "name_el": "Τριγωνικό",
+   "kind": "village",
+   "lon": 21.9325,
+   "lat": 40.1106,
+   "src": "geonames"
+  },
+  {
+   "id": "polyrrachos",
+   "name_el": "Πολύρραχο (Ράχοβο)",
+   "kind": "village",
+   "lon": 21.9531,
+   "lat": 40.1403,
+   "src": "el.wiki"
+  },
+  {
+   "id": "prosilio",
+   "name_el": "Προσήλιο",
+   "kind": "village",
+   "lon": 21.9444,
+   "lat": 40.1508,
+   "src": "geonames"
+  },
+  {
+   "id": "porta",
+   "name_el": "Στενά της Πόρτας",
+   "kind": "pass",
+   "lon": 21.998,
+   "lat": 40.158,
+   "src": "estimate: on the old road 2–3 km south of Servia, between Agios Christoforos (Kamvounia) and Voursana (Titaros), after kozani.tv and ΓΕΣ",
+   "approx": true
+  },
+  {
+   "id": "servia",
+   "name_el": "Σέρβια",
+   "kind": "town",
+   "lon": 21.9944,
+   "lat": 40.1797,
+   "src": "geonames"
+  },
+  {
+   "id": "aliakmon_bridge",
+   "name_el": "Γέφυρα Αλιάκμονα (Σέρβια)",
+   "kind": "bridge",
+   "lon": 21.972,
+   "lat": 40.212,
+   "src": "estimate: old Servia–Kozani crossing, now under Lake Polyfytos; modern bridge at 21.974, 40.233 (en.wiki)",
+   "approx": true
+  },
+  {
+   "id": "kozani",
+   "name_el": "Κοζάνη",
+   "kind": "town",
+   "lon": 21.7897,
+   "lat": 40.2994,
+   "src": "geonames"
+  },
+  {
+   "id": "lykoudi",
+   "name_el": "Λυκούδι",
+   "kind": "village",
+   "lon": 22.1161,
+   "lat": 39.9689,
+   "src": "geonames"
+  },
+  {
+   "id": "petroto",
+   "name_el": "Πετρωτό",
+   "kind": "village",
+   "lon": 22.1547,
+   "lat": 39.9806,
+   "src": "geonames"
+  },
+  {
+   "id": "gerania",
+   "name_el": "Γεράνια",
+   "kind": "village",
+   "lon": 22.1356,
+   "lat": 40.0103,
+   "src": "geonames"
+  },
+  {
+   "id": "kokkinogeio",
+   "name_el": "Κοκκινόγειο (Κοκκινόγη)",
+   "kind": "village",
+   "lon": 22.165,
+   "lat": 40.0342,
+   "src": "geonames"
+  },
+  {
+   "id": "kalyvia",
+   "name_el": "Καλύβια",
+   "kind": "village",
+   "lon": 22.2408,
+   "lat": 40.0231,
+   "src": "geonames"
+  },
+  {
+   "id": "kokkinoplos",
+   "name_el": "Κοκκινοπλός",
+   "kind": "village",
+   "lon": 22.2531,
+   "lat": 40.0956,
+   "src": "geonames"
+  },
+  {
+   "id": "livadi",
+   "name_el": "Λιβάδι (Βλαχολίβαδο)",
+   "kind": "village",
+   "lon": 22.1574,
+   "lat": 40.126,
+   "src": "el.wiki"
+  },
+  {
+   "id": "farmaki",
+   "name_el": "Φαρμάκι",
+   "kind": "village",
+   "lon": 22.0547,
+   "lat": 40.0278,
+   "src": "geonames"
+  },
+  {
+   "id": "tsapournia",
+   "name_el": "Τσαπουρνιά",
+   "kind": "village",
+   "lon": 22.0306,
+   "lat": 40.0439,
+   "src": "geonames"
+  },
+  {
+   "id": "sarantaporo",
+   "name_el": "Σαραντάπορο (Γλυκόβο)",
+   "kind": "village",
+   "lon": 22.0528,
+   "lat": 40.0678,
+   "src": "el.wiki"
+  },
+  {
+   "id": "chani_chatzigogou",
+   "name_el": "Χάνι Χατζηγώγου",
+   "kind": "camp",
+   "lon": 22.056,
+   "lat": 40.061,
+   "src": "estimate: on the Larissa–Kozani road at Sarantaporo (el.wiki: battle museum opposite the khan)",
+   "approx": true
+  },
+  {
+   "id": "sarantaporo_gorge",
+   "name_el": "Στενά Σαρανταπόρου",
+   "kind": "pass",
+   "lon": 22.0528,
+   "lat": 40.0981,
+   "src": "geonames"
+  },
+  {
+   "id": "skopia_height",
+   "name_el": "Ύψωμα Σκοπιά",
+   "kind": "hill",
+   "lon": 22.09,
+   "lat": 40.096,
+   "src": "estimate: 4–5 km NE of Sarantaporo (Turkish 1929 data via stratistoria)",
+   "approx": true
+  },
+  {
+   "id": "lava",
+   "name_el": "Λάβα",
+   "kind": "village",
+   "lon": 22.0211,
+   "lat": 40.1528,
+   "src": "geonames"
+  },
+  {
+   "id": "titaros",
+   "name_el": "Τίταρος (Τιτάριο)",
+   "kind": "mountain",
+   "lon": 22.1239,
+   "lat": 40.1633,
+   "src": "geonames"
+  },
+  {
+   "id": "kamvounia",
+   "name_el": "Καμβούνια",
+   "kind": "mountain",
+   "lon": 21.9347,
+   "lat": 39.9881,
+   "src": "geonames"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-10-05",
+   "time_el": "αυγή",
+   "title_el": "Η Στρατιά περνά τα σύνορα",
+   "text_el": "Τα ξημερώματα της 5ης Οκτωβρίου η Στρατιά Θεσσαλίας του διαδόχου Κωνσταντίνου, περίπου 100.000 άνδρες, πέρασε τα σύνορα του 1881. Ως το βράδυ η 1η Μεραρχία είχε πιάσει την Τσαρίτσανη, η 2η ανέβαινε από το διάσελο της Μελούνας, η 3η ήταν στο Δομένικο και η 4η στο Βλαχογιάννι· η 5η και η 6η ακολουθούσαν. Στα αριστερά, οι εύζωνοι του Γεννάδη πήραν το φυλάκιο της Τσούκας, νότια της Δεσκάτης. Τα οθωμανικά φυλάκια αντιστάθηκαν λίγες ώρες και υποχώρησαν. Πίσω από την Ελασσόνα, το Η΄ Σώμα του Χασάν Ταχσίν πασά περίμενε στα στενά του Σαρανταπόρου, οχυρωμένα με γερμανικές οδηγίες, και στους Λαζαράδες.",
+   "units": [
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tsaritsani",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "meluna",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "domeniko",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "vlachogianni",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_genn",
+     "side": "greek",
+     "name_el": "Απόσπ. Γεννάδη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.81,
+     "lat": 39.83,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_elassona",
+     "side": "turkish",
+     "name_el": "Προκάλυψη Ελασσόνας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "elassona",
+     "status": "holding"
+    },
+    {
+     "id": "tr_deskati",
+     "side": "turkish",
+     "name_el": "Φρουρά Δεσκάτης",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "deskati",
+     "status": "holding"
+    },
+    {
+     "id": "tr_22div",
+     "side": "turkish",
+     "name_el": "22η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "skopia_height",
+     "status": "holding"
+    },
+    {
+     "id": "tr_naslic",
+     "side": "turkish",
+     "name_el": "Μερ. Ανασελίτσας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sarantaporo",
+     "status": "holding"
+    },
+    {
+     "id": "tr_lazarades",
+     "side": "turkish",
+     "name_el": "Απόσπ. Λαζαράδων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lazarades",
+     "status": "holding"
+    },
+    {
+     "id": "tr_servia",
+     "side": "turkish",
+     "name_el": "Φρουρά Σερβίων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "servia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Η΄ Σώμα (Χασάν Ταχσίν)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "sarantaporo_gorge",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_1div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.27,
+       39.8
+      ],
+      [
+       22.2275,
+       39.8811
+      ]
+     ]
+    },
+    {
+     "unit": "gr_2div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.25,
+       39.77
+      ],
+      [
+       22.2167,
+       39.8333
+      ]
+     ]
+    },
+    {
+     "unit": "gr_3div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.16,
+       39.73
+      ],
+      [
+       22.1208,
+       39.7917
+      ]
+     ]
+    },
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.12,
+       39.68
+      ],
+      [
+       22.0883,
+       39.7422
+      ]
+     ]
+    },
+    {
+     "unit": "gr_genn",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       21.77,
+       39.78
+      ],
+      [
+       21.81,
+       39.83
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       22.008,
+       40.072
+      ],
+      [
+       22.05,
+       40.077
+      ],
+      [
+       22.09,
+       40.096
+      ],
+      [
+       22.135,
+       40.118
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lazarades",
+      "vogkopetra"
+     ]
+    }
+   ],
+   "hot": [
+    "meluna"
+   ],
+   "frame": [
+    "vlachogianni",
+    "domeniko",
+    "tsaritsani",
+    "deskati",
+    "servia",
+    "livadi"
+   ]
+  },
+  {
+   "date_os": "1912-10-06",
+   "time_el": "πρωί",
+   "title_el": "Ελασσόνα και Δεσκάτη",
+   "text_el": "Στις 6 Οκτωβρίου η 1η και η 2η Μεραρχία χτύπησαν την οθωμανική προκάλυψη βόρεια της Ελασσόνας: τρία τάγματα, δύο πυροβολαρχίες και μισή ίλη ιππικού. Ύστερα από τρεις περίπου ώρες, και μόλις έμαθαν ότι είχε πέσει η Δεσκάτη, οι αμυνόμενοι αποσύρθηκαν προς το Σαραντάπορο για να μην κυκλωθούν. Την ίδια μέρα το απόσπασμα Γεννάδη, με το 1ο και το 4ο τάγμα ευζώνων, πήρε τη Δεσκάτη ύστερα από αψιμαχία· σκοτώθηκαν ένας λοχαγός και δύο στρατιώτες και τραυματίστηκαν περίπου δέκα. Η οθωμανική φρουρά, πολυπληθέστερη κατά τις αναφορές, τράβηξε βόρεια. Το βράδυ η Στρατιά συγκεντρώθηκε γύρω από την Ελασσόνα και οι εμπροσθοφυλακές της κράτησαν τα υψώματα βόρεια της πόλης.",
+   "units": [
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.212,
+     "lat": 39.906,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "elassona",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.15,
+     "lat": 39.884,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.125,
+     "lat": 39.905,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_genn",
+     "side": "greek",
+     "name_el": "Απόσπ. Γεννάδη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "deskati",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γεν. Στρατηγείο",
+     "type": "hq",
+     "echelon": "army",
+     "at": "tsaritsani",
+     "status": "holding"
+    },
+    {
+     "id": "tr_elassona",
+     "side": "turkish",
+     "name_el": "Προκάλυψη Ελασσόνας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.19,
+     "lat": 39.918,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_deskati",
+     "side": "turkish",
+     "name_el": "Φρουρά Δεσκάτης",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.825,
+     "lat": 39.95,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_22div",
+     "side": "turkish",
+     "name_el": "22η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "skopia_height",
+     "status": "holding"
+    },
+    {
+     "id": "tr_naslic",
+     "side": "turkish",
+     "name_el": "Μερ. Ανασελίτσας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sarantaporo",
+     "status": "holding"
+    },
+    {
+     "id": "tr_lazarades",
+     "side": "turkish",
+     "name_el": "Απόσπ. Λαζαράδων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lazarades",
+     "status": "holding"
+    },
+    {
+     "id": "tr_servia",
+     "side": "turkish",
+     "name_el": "Φρουρά Σερβίων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "servia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Η΄ Σώμα (Χασάν Ταχσίν)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "sarantaporo_gorge",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_1div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       22.2275,
+       39.8811
+      ],
+      [
+       22.205,
+       39.913
+      ]
+     ]
+    },
+    {
+     "unit": "gr_2div",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "meluna",
+      "elassona"
+     ]
+    },
+    {
+     "unit": "tr_elassona",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.19,
+       39.918
+      ],
+      [
+       22.12,
+       39.99
+      ],
+      [
+       22.06,
+       40.06
+      ]
+     ]
+    },
+    {
+     "unit": "gr_genn",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       21.81,
+       39.83
+      ],
+      [
+       21.8103,
+       39.9242
+      ]
+     ]
+    },
+    {
+     "unit": "tr_deskati",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "deskati",
+      "lazarades"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       22.008,
+       40.072
+      ],
+      [
+       22.05,
+       40.077
+      ],
+      [
+       22.09,
+       40.096
+      ],
+      [
+       22.135,
+       40.118
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lazarades",
+      "vogkopetra"
+     ]
+    }
+   ],
+   "hot": [
+    "elassona",
+    "deskati"
+   ],
+   "frame": [
+    "deskati",
+    "elassona",
+    "tsaritsani",
+    "meluna",
+    "sarantaporo",
+    "lazarades"
+   ]
+  },
+  {
+   "date_os": "1912-10-08",
+   "time_el": "βράδυ",
+   "title_el": "Μπροστά στα στενά",
+   "text_el": "Στις 7 και 8 Οκτωβρίου η Στρατιά προχώρησε στο οροπέδιο. Το βράδυ της 8ης η 1η Μεραρχία ήταν στην Κοκκινόγη, η 2η ανατολικά και η 3η μέσα στο Λυκούδι, η 4η στα Γιαννωτά, η 5η στο Λουτρό και η 6η, εφεδρεία, στο Πετρωτό. Το ιππικό και ο Γεννάδης ήταν στη Δεσκάτη, ο Κωνσταντινόπουλος στα Καλύβια, το χειμαδιό του Κοκκινοπλού. Απέναντι, η 22η Μεραρχία (9 τάγματα, 12 πυροβόλα) κρατούσε τα υψώματα από τη Σκοπιά ως το Λιβάδι και η εφεδρική μεραρχία Ανασελίτσας (5 τάγματα, 10 πυροβόλα) το Γλυκόβο, το σημερινό Σαραντάπορο· τέσσερα τάγματα έφραζαν τους Λαζαράδες. Σχέδιο: επίθεση κατά μέτωπο και κυκλωτικές κινήσεις προς τη γέφυρα του Αλιάκμονα στα Σέρβια.",
+   "units": [
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kokkinogeio",
+     "status": "holding"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.135,
+     "lat": 39.972,
+     "status": "holding"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "lykoudi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "giannota",
+     "status": "holding"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "loutro",
+     "status": "holding"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "petroto",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_cav",
+     "side": "greek",
+     "name_el": "Ταξιαρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "at": "deskati",
+     "status": "holding"
+    },
+    {
+     "id": "gr_genn",
+     "side": "greek",
+     "name_el": "Απόσπ. Γεννάδη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "deskati",
+     "status": "holding"
+    },
+    {
+     "id": "gr_konst",
+     "side": "greek",
+     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kalyvia",
+     "status": "holding"
+    },
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γεν. Στρατηγείο",
+     "type": "hq",
+     "echelon": "army",
+     "at": "elassona",
+     "status": "holding"
+    },
+    {
+     "id": "tr_22div",
+     "side": "turkish",
+     "name_el": "22η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "skopia_height",
+     "status": "holding"
+    },
+    {
+     "id": "tr_naslic",
+     "side": "turkish",
+     "name_el": "Μερ. Ανασελίτσας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sarantaporo",
+     "status": "holding"
+    },
+    {
+     "id": "tr_lazarades",
+     "side": "turkish",
+     "name_el": "Απόσπ. Λαζαράδων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lazarades",
+     "status": "holding"
+    },
+    {
+     "id": "tr_servia",
+     "side": "turkish",
+     "name_el": "Φρουρά Σερβίων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "servia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Η΄ Σώμα (Χασάν Ταχσίν)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "sarantaporo_gorge",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_1div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "tsaritsani",
+      "kokkinogeio"
+     ]
+    },
+    {
+     "unit": "gr_3div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "elassona",
+      "lykoudi"
+     ]
+    },
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.125,
+       39.905
+      ],
+      [
+       22.0436,
+       39.9794
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       22.008,
+       40.072
+      ],
+      [
+       22.05,
+       40.077
+      ],
+      [
+       22.09,
+       40.096
+      ],
+      [
+       22.135,
+       40.118
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lazarades",
+      "vogkopetra"
+     ]
+    }
+   ],
+   "hot": [
+    "sarantaporo",
+    "lazarades"
+   ],
+   "frame": [
+    "deskati",
+    "elassona",
+    "kalyvia",
+    "kokkinoplos",
+    "servia",
+    "lazarades",
+    "titaros",
+    "kamvounia"
+   ]
+  },
+  {
+   "date_os": "1912-10-09",
+   "time": "07:30",
+   "title_el": "Κατά μέτωπο, μέσα στη νεροποντή",
+   "text_el": "Στις 7:30 της 9ης Οκτωβρίου η 2η και η 3η Μεραρχία ξεκίνησαν την επίθεση και στις 9:00 ακολούθησε η 1η. Έβρεχε καταρρακτωδώς ως τα ξημερώματα της επομένης. Από τις 10:00 οι τρεις μεραρχίες βρέθηκαν κάτω από εύστοχα πυρά. Η 3η, από το Φαρμάκι και την Τσαπουρνιά, πίεσε το Γλυκόβο από τα δυτικά. Η 2η, εκατέρωθεν του δρόμου, πήρε το ύψωμα 514 στις 13:00. Η 1η, δεξιά, κατέλαβε το ύψωμα Τσούμα στις 12:30 και προχώρησε προς την ανατολική Σκοπιά. Το πυροβολικό, χωρίς δρόμους και θέσεις, βοήθησε μόνο από το απόγευμα. Ως το σούρουπο οι μεραρχίες σταμάτησαν 500–1.000 μ. από τα χαρακώματα. Ο Κωνσταντίνος διηύθυνε τη μάχη από το Χάνι του Χατζηγώγου.",
+   "units": [
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.035,
+     "lat": 40.06,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.058,
+     "lat": 40.064,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.084,
+     "lat": 40.086,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "gerania",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γεν. Στρατηγείο",
+     "type": "hq",
+     "echelon": "army",
+     "at": "chani_chatzigogou",
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "livadero",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.895,
+     "lat": 39.995,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_genn",
+     "side": "greek",
+     "name_el": "Απόσπ. Γεννάδη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "elati",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_konst",
+     "side": "greek",
+     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.2,
+     "lat": 40.075,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_naslic",
+     "side": "turkish",
+     "name_el": "Μερ. Ανασελίτσας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.04,
+     "lat": 40.08,
+     "status": "holding"
+    },
+    {
+     "id": "tr_22div",
+     "side": "turkish",
+     "name_el": "22η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "skopia_height",
+     "status": "holding"
+    },
+    {
+     "id": "tr_art",
+     "side": "turkish",
+     "name_el": "Πυροβ. Η΄ Σώματος",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.062,
+     "lat": 40.088,
+     "status": "firing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Η΄ Σώμα (Χασάν Ταχσίν)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "sarantaporo_gorge",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_3div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       22.0547,
+       40.0278
+      ],
+      [
+       22.0306,
+       40.0439
+      ],
+      [
+       22.04,
+       40.063
+      ]
+     ]
+    },
+    {
+     "unit": "gr_2div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       22.1,
+       40.02
+      ],
+      [
+       22.075,
+       40.045
+      ],
+      [
+       22.058,
+       40.064
+      ]
+     ]
+    },
+    {
+     "unit": "gr_1div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       22.165,
+       40.034
+      ],
+      [
+       22.12,
+       40.066
+      ],
+      [
+       22.086,
+       40.084
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       22.008,
+       40.072
+      ],
+      [
+       22.05,
+       40.077
+      ],
+      [
+       22.09,
+       40.096
+      ],
+      [
+       22.135,
+       40.118
+      ]
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       22.022,
+       40.06
+      ],
+      [
+       22.052,
+       40.066
+      ],
+      [
+       22.084,
+       40.087
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "sarantaporo"
+   ],
+   "frame": [
+    "farmaki",
+    "tsapournia",
+    "sarantaporo",
+    "sarantaporo_gorge",
+    "skopia_height",
+    "kokkinogeio",
+    "gerania"
+   ]
+  },
+  {
+   "date_os": "1912-10-09",
+   "time": "11:00",
+   "title_el": "Λαζαράδες και Βλαχολίβαδο",
+   "text_el": "Στα αριστερά, η 5η Μεραρχία ξεκίνησε στις 7:00 από το Λουτρό και στις 11:00 έπεσε πάνω στα τέσσερα τάγματα της γραμμής Λαζαράδων–Βογγόπετρας. Το 23ο Σύνταγμα χτύπησε προς τη Βογγόπετρα, το 16ο προς τους Λαζαράδες· ο διοικητής του 22ου, αντισυνταγματάρχης Μαυρομιχάλης, τραυματίστηκε θανάσιμα. Ο Γεννάδης, που από τη Δεσκάτη είχε φτάσει στην Ελάτη, επιτέθηκε από τις 16:00, αλλά οι Οθωμανοί κράτησαν ως τη δύση. Η Ταξιαρχία Ιππικού σταμάτησε το μεσημέρι νότια του πόρου της Ζάμπουρδας στον Αλιάκμονα και έμεινε αδρανής. Στα δεξιά, οι εύζωνοι του Κωνσταντινόπουλου ξεκίνησαν στις 6:30 από τα Καλύβια και στις 15:00 έφτασαν στους λόφους του Βλαχολίβαδου (Λιβάδι), όπου, μόλις σήκωσε η ομίχλη, δέχτηκαν πυρά.",
+   "units": [
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.872,
+     "lat": 40.012,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_genn",
+     "side": "greek",
+     "name_el": "Απόσπ. Γεννάδη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.842,
+     "lat": 40.006,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_cav",
+     "side": "greek",
+     "name_el": "Ταξιαρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "at": "elati",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_lazarades",
+     "side": "turkish",
+     "name_el": "Απόσπ. Λαζαράδων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lazarades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_konst",
+     "side": "greek",
+     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "livadi",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_22div",
+     "side": "turkish",
+     "name_el": "22η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "skopia_height",
+     "status": "holding"
+    },
+    {
+     "id": "tr_naslic",
+     "side": "turkish",
+     "name_el": "Μερ. Ανασελίτσας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.04,
+     "lat": 40.08,
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "metaxas",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.035,
+     "lat": 40.06,
+     "status": "holding"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.058,
+     "lat": 40.064,
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.084,
+     "lat": 40.086,
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Η΄ Σώμα (Χασάν Ταχσίν)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "sarantaporo_gorge",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_5div",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "loutro",
+      "vogkopetra"
+     ]
+    },
+    {
+     "unit": "gr_5div",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "loutro",
+      "lazarades"
+     ]
+    },
+    {
+     "unit": "gr_genn",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "deskati",
+      "elati",
+      "lazarades"
+     ]
+    },
+    {
+     "unit": "gr_konst",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "kalyvia",
+      "livadi"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       22.008,
+       40.072
+      ],
+      [
+       22.05,
+       40.077
+      ],
+      [
+       22.09,
+       40.096
+      ],
+      [
+       22.135,
+       40.118
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lazarades",
+      "vogkopetra"
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       22.022,
+       40.06
+      ],
+      [
+       22.052,
+       40.066
+      ],
+      [
+       22.084,
+       40.087
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "lazarades",
+    "livadi"
+   ],
+   "frame": [
+    "deskati",
+    "lazarades",
+    "vogkopetra",
+    "loutro",
+    "sarantaporo",
+    "livadi",
+    "kalyvia",
+    "kokkinoplos"
+   ]
+  },
+  {
+   "date_os": "1912-10-09",
+   "time": "17:30",
+   "title_el": "Η 4η Μεραρχία πίσω από τη γραμμή",
+   "text_el": "Το κλειδί του σχεδίου ήταν η 4η Μεραρχία του υποστράτηγου Μοσχόπουλου. Από τις 6 το πρωί προχώρησε γρήγορα από τα Γιαννωτά μέσα από τα Καμβούνια, στο Λιβαδερό (Μόκρο) και στον Μεταξά, όπου ένα τάγμα έμεινε να καλύπτει τα δεξιά. Γύρω στις 14:00 έφτασε στο Τριγωνικό. Η εμπροσθοφυλακή της, με δύο περίπου τάγματα, σκόρπισε νότια του Αγίου Χριστοφόρου μια οθωμανική φάλαγγα που πήγαινε από τα Σέρβια στους Λαζαράδες. Γύρω στις 17:30 ο κύριος όγκος κατέλαβε το Πολύρραχο (Ράχοβο) και το Προσήλιο, και οι Οθωμανοί υποχώρησαν άτακτα προς τα Στενά της Πόρτας. Η μεραρχία στεκόταν πια πάνω από τον μοναδικό δρόμο υποχώρησης του Η΄ Σώματος.",
+   "units": [
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "polyrrachos",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_column",
+     "side": "turkish",
+     "name_el": "Οθωμ. φάλαγγα",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.952,
+     "lat": 40.12,
+     "status": "routed"
+    },
+    {
+     "id": "tr_servia",
+     "side": "turkish",
+     "name_el": "Φρουρά Σερβίων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "servia",
+     "status": "holding"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.035,
+     "lat": 40.06,
+     "status": "holding"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.058,
+     "lat": 40.064,
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.084,
+     "lat": 40.086,
+     "status": "holding"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.872,
+     "lat": 40.012,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_genn",
+     "side": "greek",
+     "name_el": "Απόσπ. Γεννάδη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.842,
+     "lat": 40.006,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_konst",
+     "side": "greek",
+     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "livadi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_naslic",
+     "side": "turkish",
+     "name_el": "Μερ. Ανασελίτσας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.04,
+     "lat": 40.08,
+     "status": "holding"
+    },
+    {
+     "id": "tr_22div",
+     "side": "turkish",
+     "name_el": "22η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "skopia_height",
+     "status": "holding"
+    },
+    {
+     "id": "tr_art",
+     "side": "turkish",
+     "name_el": "Πυροβ. Η΄ Σώματος",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.062,
+     "lat": 40.088,
+     "status": "firing"
+    },
+    {
+     "id": "tr_lazarades",
+     "side": "turkish",
+     "name_el": "Απόσπ. Λαζαράδων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lazarades",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Η΄ Σώμα (Χασάν Ταχσίν)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "sarantaporo_gorge",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "giannota",
+      "livadero",
+      "metaxas",
+      "trigoniko",
+      "polyrrachos"
+     ]
+    },
+    {
+     "unit": "tr_column",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.952,
+       40.12
+      ],
+      [
+       21.975,
+       40.14
+      ],
+      [
+       21.998,
+       40.158
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       22.008,
+       40.072
+      ],
+      [
+       22.05,
+       40.077
+      ],
+      [
+       22.09,
+       40.096
+      ],
+      [
+       22.135,
+       40.118
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lazarades",
+      "vogkopetra"
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       22.022,
+       40.06
+      ],
+      [
+       22.052,
+       40.066
+      ],
+      [
+       22.084,
+       40.087
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "polyrrachos",
+    "prosilio"
+   ],
+   "frame": [
+    "giannota",
+    "livadero",
+    "metaxas",
+    "trigoniko",
+    "polyrrachos",
+    "prosilio",
+    "porta",
+    "servia",
+    "sarantaporo"
+   ]
+  },
+  {
+   "date_os": "1912-10-09",
+   "time_el": "νύχτα 9/10",
+   "title_el": "Σύμπτυξη μέσα στη νύχτα",
+   "text_el": "Με το σούρουπο η μάχη στο κέντρο σταμάτησε. Στις 22:00 ο Κωνσταντίνος διέταξε την 1η ως την 4η Μεραρχία να συνεχίσουν την επομένη, βέβαιος για τη νίκη. Ο Χασάν Ταχσίν όμως έμαθε ότι οι Λαζαράδες πιέζονταν και ότι η 4η Μεραρχία στεκόταν στα υψώματα του Πολυρράχου, πάνω από την Πόρτα, και διέταξε σύμπτυξη. Μετά τα μεσάνυχτα, μέσα στη βροχή και την ομίχλη, οι φάλαγγες άδειασαν τα χαρακώματα και κατέβηκαν βιαστικά τα στενά προς τα Σέρβια, αφήνοντας πίσω σχεδόν όλο το τροχήλατο υλικό. Η φρουρά των Λαζαράδων πήρε τον δρόμο προς τα Σέρβια. Οι Έλληνες, χωρίς στενή επαφή, δεν κατάλαβαν τίποτα ως το πρωί.",
+   "units": [
+    {
+     "id": "tr_naslic",
+     "side": "turkish",
+     "name_el": "Μερ. Ανασελίτσας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.052,
+     "lat": 40.1,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_22div",
+     "side": "turkish",
+     "name_el": "22η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.07,
+     "lat": 40.11,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_art",
+     "side": "turkish",
+     "name_el": "Πυροβ. Η΄ Σώματος",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.045,
+     "lat": 40.112,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_lazarades",
+     "side": "turkish",
+     "name_el": "Απόσπ. Λαζαράδων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lazarades",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Η΄ Σώμα (Χασάν Ταχσίν)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "servia",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_servia",
+     "side": "turkish",
+     "name_el": "Φρουρά Σερβίων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "servia",
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.084,
+     "lat": 40.086,
+     "status": "holding"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.058,
+     "lat": 40.064,
+     "status": "holding"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.035,
+     "lat": 40.06,
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "polyrrachos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.872,
+     "lat": 40.012,
+     "status": "holding"
+    },
+    {
+     "id": "gr_genn",
+     "side": "greek",
+     "name_el": "Απόσπ. Γεννάδη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.842,
+     "lat": 40.006,
+     "status": "holding"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "chani_chatzigogou",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γεν. Στρατηγείο",
+     "type": "hq",
+     "echelon": "army",
+     "at": "chani_chatzigogou",
+     "status": "holding"
+    },
+    {
+     "id": "gr_konst",
+     "side": "greek",
+     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "livadi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cav",
+     "side": "greek",
+     "name_el": "Ταξιαρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "at": "elati",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_naslic",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.04,
+       40.08
+      ],
+      [
+       22.0528,
+       40.0981
+      ],
+      [
+       22.03,
+       40.13
+      ],
+      [
+       21.998,
+       40.158
+      ]
+     ]
+    },
+    {
+     "unit": "tr_22div",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.09,
+       40.096
+      ],
+      [
+       22.06,
+       40.118
+      ],
+      [
+       22.03,
+       40.14
+      ]
+     ]
+    },
+    {
+     "unit": "tr_hq",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "sarantaporo_gorge",
+      "servia"
+     ]
+    },
+    {
+     "unit": "tr_lazarades",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "lazarades",
+      "mikrovalto"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       22.008,
+       40.072
+      ],
+      [
+       22.05,
+       40.077
+      ],
+      [
+       22.09,
+       40.096
+      ],
+      [
+       22.135,
+       40.118
+      ]
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       22.022,
+       40.06
+      ],
+      [
+       22.052,
+       40.066
+      ],
+      [
+       22.084,
+       40.087
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "sarantaporo_gorge"
+   ],
+   "frame": [
+    "sarantaporo",
+    "sarantaporo_gorge",
+    "porta",
+    "servia",
+    "polyrrachos",
+    "lazarades",
+    "livadi"
+   ]
+  },
+  {
+   "date_os": "1912-10-10",
+   "time": "09:00",
+   "title_el": "Η καταδίωξη και η μάχη της Πόρτας",
+   "text_el": "Με το χάραμα της 10ης η 4η Μεραρχία, από το Πολύρραχο και το Προσήλιο, αιφνιδίασε τις φάλαγγες που κατέβαιναν προς την Πόρτα και στις 7:00 απέκρουσε επίθεση από τα Σέρβια. Από τις 9:00 η 6η Μεραρχία προσπέρασε τη 2η και κατέβηκε τα στενά, πιέζοντας τους Οθωμανούς από τον νότο. Ανάμεσα στις δύο μεραρχίες η υποχώρηση έγινε φυγή: όλο το πεδινό πυροβολικό της θέσης, 22 πυροβόλα Krupp, έμεινε στον δρόμο και στις ρεματιές. Εκεί έπεσαν ο ταγματάρχης Παπαδήμας και άνδρες του 8ου Συντάγματος. Στις 11:00 η 4η Μεραρχία έτρεψε προς την Κοζάνη μια φάλαγγα από τον δρόμο των Λαζαράδων. Το ιππικό έμαθε τη σύμπτυξη μόλις στις 9:30 και έφτασε ως το Προσήλιο χωρίς να καταδιώξει.",
+   "units": [
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.975,
+     "lat": 40.15,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.03,
+     "lat": 40.13,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sarantaporo_gorge",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sarantaporo",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.072,
+     "lat": 40.112,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_konst",
+     "side": "greek",
+     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "livadi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "lazarades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_genn",
+     "side": "greek",
+     "name_el": "Απόσπ. Γεννάδη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lazarades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cav",
+     "side": "greek",
+     "name_el": "Ταξιαρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "at": "lazarades",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γεν. Στρατηγείο",
+     "type": "hq",
+     "echelon": "army",
+     "at": "chani_chatzigogou",
+     "status": "holding"
+    },
+    {
+     "id": "tr_naslic",
+     "side": "turkish",
+     "name_el": "Μερ. Ανασελίτσας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "porta",
+     "status": "routed"
+    },
+    {
+     "id": "tr_art",
+     "side": "turkish",
+     "name_el": "Πυροβ. Η΄ Σώματος",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "porta",
+     "status": "routed"
+    },
+    {
+     "id": "tr_22div",
+     "side": "turkish",
+     "name_el": "22η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.012,
+     "lat": 40.166,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_servia",
+     "side": "turkish",
+     "name_el": "Φρουρά Σερβίων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.97,
+     "lat": 40.17,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_lazarades",
+     "side": "turkish",
+     "name_el": "Απόσπ. Λαζαράδων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.925,
+     "lat": 40.135,
+     "status": "routed"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Η΄ Σώμα (Χασάν Ταχσίν)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "servia",
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "polyrrachos",
+      "porta"
+     ]
+    },
+    {
+     "unit": "gr_6div",
+     "side": "greek",
+     "kind": "pursuit",
+     "via": [
+      "sarantaporo",
+      "sarantaporo_gorge",
+      "porta"
+     ]
+    },
+    {
+     "unit": "gr_2div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "sarantaporo",
+      "sarantaporo_gorge"
+     ]
+    },
+    {
+     "unit": "gr_1div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.086,
+       40.086
+      ],
+      [
+       22.072,
+       40.112
+      ],
+      [
+       22.05,
+       40.135
+      ]
+     ]
+    },
+    {
+     "unit": "tr_servia",
+     "side": "turkish",
+     "kind": "sortie",
+     "path": [
+      [
+       21.9944,
+       40.1797
+      ],
+      [
+       21.97,
+       40.17
+      ],
+      [
+       21.95,
+       40.156
+      ]
+     ]
+    },
+    {
+     "unit": "tr_naslic",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "porta",
+      "servia",
+      "aliakmon_bridge"
+     ]
+    },
+    {
+     "unit": "tr_lazarades",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.925,
+       40.135
+      ],
+      [
+       21.9,
+       40.18
+      ],
+      [
+       21.87,
+       40.215
+      ]
+     ]
+    },
+    {
+     "unit": "gr_cav",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "lazarades",
+      "mikrovalto",
+      "prosilio"
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "porta"
+   ],
+   "frame": [
+    "polyrrachos",
+    "prosilio",
+    "porta",
+    "servia",
+    "sarantaporo",
+    "sarantaporo_gorge",
+    "lazarades"
+   ]
+  },
+  {
+   "date_os": "1912-10-10",
+   "time": "16:00",
+   "title_el": "Σέρβια, Αλιάκμονας, Κοζάνη",
+   "text_el": "Το απόγευμα της 10ης ο υπίλαρχος Πέτρος Μάνος μπήκε στα Σέρβια με 14 ιππείς· στις 16:00 έφτασε η 4η Μεραρχία και βρήκε άθικτη τη γέφυρα του Αλιάκμονα. Στους δρόμους κείτονταν οι χριστιανοί όμηροι που σκότωσαν οι Οθωμανοί πριν φύγουν: περίπου 70 κατά την επίσημη ιστορία, 117 κατά τις τοπικές πηγές. Πιάστηκαν περίπου 700 αιχμάλωτοι. Στις 11 Οκτωβρίου όλη η Στρατιά έφτασε στον Αλιάκμονα και οι πρώτοι ιππείς μπήκαν αμαχητί στην Κοζάνη· στις 13 εγκαταστάθηκε εκεί το Γενικό Στρατηγείο. Η νίκη κόστισε 182 νεκρούς και 995 τραυματίες. Οι Οθωμανοί έχασαν περίπου 500 νεκρούς, 1.000 τραυματίες και 22 πυροβόλα· το Η΄ Σώμα υποχώρησε από την Κοζάνη προς τον βορρά και προς το Βέρμιο.",
+   "units": [
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "servia",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "porta",
+     "status": "holding"
+    },
+    {
+     "id": "gr_2div",
+     "side": "greek",
+     "name_el": "2η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.03,
+     "lat": 40.132,
+     "status": "holding"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "sarantaporo_gorge",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.05,
+     "lat": 40.135,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_konst",
+     "side": "greek",
+     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "livadi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "lazarades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_genn",
+     "side": "greek",
+     "name_el": "Απόσπ. Γεννάδη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lazarades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cav",
+     "side": "greek",
+     "name_el": "Ταξιαρχία Ιππικού",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "at": "prosilio",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γεν. Στρατηγείο",
+     "type": "hq",
+     "echelon": "army",
+     "at": "sarantaporo_gorge",
+     "status": "holding"
+    },
+    {
+     "id": "tr_servia",
+     "side": "turkish",
+     "name_el": "Φρουρά Σερβίων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "servia",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_naslic",
+     "side": "turkish",
+     "name_el": "Μερ. Ανασελίτσας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.88,
+     "lat": 40.255,
+     "status": "routed"
+    },
+    {
+     "id": "tr_22div",
+     "side": "turkish",
+     "name_el": "22η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.9,
+     "lat": 40.24,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Η΄ Σώμα (Χασάν Ταχσίν)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "kozani",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_kozani",
+     "side": "turkish",
+     "name_el": "Εφεδρείες Κοζάνης",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "kozani",
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "porta",
+      "servia",
+      "aliakmon_bridge"
+     ]
+    },
+    {
+     "unit": "gr_1div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.05,
+       40.135
+      ],
+      [
+       22.0211,
+       40.1528
+      ]
+     ]
+    },
+    {
+     "unit": "gr_cav",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "prosilio",
+      "kozani"
+     ]
+    },
+    {
+     "unit": "tr_naslic",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.88,
+       40.255
+      ],
+      [
+       21.7897,
+       40.2994
+      ]
+     ]
+    },
+    {
+     "unit": "tr_hq",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.7897,
+       40.2994
+      ],
+      [
+       21.74,
+       40.4
+      ]
+     ]
+    },
+    {
+     "unit": "tr_kozani",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.7897,
+       40.2994
+      ],
+      [
+       21.95,
+       40.4
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "hot": [
+    "servia",
+    "aliakmon_bridge"
+   ],
+   "frame": [
+    "porta",
+    "servia",
+    "aliakmon_bridge",
+    "kozani",
+    "prosilio",
+    "sarantaporo_gorge",
+    "lava"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "ΓΕΣ/Δ4 (Γ. Νίκας), «Η μάχη του Σαρανταπόρου (09–10 Οκτ 1912)», stelexi.army.gr (κατά την Επίτομη Ιστορία των Βαλκανικών Πολέμων, ΔΙΣ 1987)",
+   "url": "https://stelexi.army.gr/istoriko-gegonos/i-machi-tou-sarantaporou-09-10-okt-1912/"
+  },
+  {
+   "title": "Στρατιωτική Ιστορία (stratistoria), «Μάχη Σαρανταπόρου (9-10 Οκτ 1912)»: θέσεις 8 Οκτ., διαταγές, ώρες, οθωμανική διάταξη (στοιχεία Τουρκικού Επιτελείου 1929), απώλειες",
+   "url": "https://stratistoria.wordpress.com/1901-1950/1912-1913-valkanikoi-polemoi/1912-a-valkanikos/19121009-sarantaporo/"
+  },
+  {
+   "title": "ΓΕΣ/ΔΙΣ, Βαλκανικοί Πόλεμοι 1912–1913 (συνοπτική στρατιωτική ιστορία), archive.org",
+   "url": "https://archive.org/details/u-1912-1913"
+  },
+  {
+   "title": "D. J. Cassavetti, Hellas and the Balkan Wars (1914), κεφ. για τη Μακεδονική εκστρατεία (ημερομηνίες ν.η.)",
+   "url": "https://archive.org/stream/cu31924028258824/cu31924028258824_djvu.txt"
+  },
+  {
+   "title": "Wikipedia (en), Battle of Sarantaporo",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Sarantaporo"
+  },
+  {
+   "title": "Wikipedia (tr), Sarantaporo Muharebesi",
+   "url": "https://tr.wikipedia.org/wiki/Sarantaporo_Muharebesi"
+  },
+  {
+   "title": "Βικιπαίδεια, Μάχη του Σαρανταπόρου",
+   "url": "https://el.wikipedia.org/wiki/Μάχη_του_Σαρανταπόρου"
+  },
+  {
+   "title": "Wikipedia (en), First Balkan War order of battle: Hellenic Army",
+   "url": "https://en.wikipedia.org/wiki/First_Balkan_War_order_of_battle:_Hellenic_Army"
+  },
+  {
+   "title": "Kozani.tv, «Οι μάχες των Στενών του Σαρανταπόρου, του Στενού της Πόρτας και η απελευθέρωση των Σερβίων (1912)»",
+   "url": "https://kozani.tv/index.php/110308-1912.html"
+  },
+  {
+   "title": "Olympia.gr, «Η Μάχη του Σαρανταπόρου, 9 με 10 Οκτωβρίου 1912» (με βάση την αφήγηση του Μελά)",
+   "url": "https://www.olympia.gr/1511410/istoria/i-machi-toy-sarantaporoy-9-me-10-oktovrioy-1912-xekina-o-thrylos-ton-eyzonon/"
+  },
+  {
+   "title": "Βικιπαίδεια, Σαραντάπορο Λάρισας (Γλυκόβο, Χάνι Χατζηγώγου)",
+   "url": "https://el.wikipedia.org/wiki/Σαραντάπορο_Λάρισας"
+  },
+  {
+   "title": "Βικιπαίδεια, Λιβάδι Λάρισας (Βλαχολίβαδο)",
+   "url": "https://el.wikipedia.org/wiki/Λιβάδι_Λάρισας"
+  },
+  {
+   "title": "Βικιπαίδεια, Πολύρραχο Κοζάνης",
+   "url": "https://el.wikipedia.org/wiki/Πολύρραχο_Κοζάνης"
+  },
+  {
+   "title": "Βικιπαίδεια, Μεταξάς Κοζάνης",
+   "url": "https://el.wikipedia.org/wiki/Μεταξάς_Κοζάνης"
+  },
+  {
+   "title": "Wikipedia (en), Kalyvia, Larissa (ιδρύθηκε από Βλάχους του Κοκκινοπλού)",
+   "url": "https://en.wikipedia.org/wiki/Kalyvia,_Larissa"
+  },
+  {
+   "title": "Wikipedia (en), Lake Polyfytos Bridge",
+   "url": "https://en.wikipedia.org/wiki/Lake_Polyfytos_Bridge"
+  },
+  {
+   "title": "Foundation of the Hellenic World, Chronos: the Balkan Wars",
+   "url": "https://www2.fhw.gr/chronos/13/en/foreign_policy/facts/05.html"
+  },
+  {
+   "title": "GeoNames (αναζητήσεις Servia, Elassona, Deskati, Kozani, Kokkinoplos, Kamvounia)",
+   "url": "https://www.geonames.org/"
+  }
+ ],
+ "date_notes": "events.json w1_sarantaporo δίνει 8–9 Οκτ. π.η. (date_greg 21 Οκτ.). Οι πηγές δίνουν την επίθεση στις 9 Οκτ. π.η. = 22 Οκτ. ν.η. και την καταδίωξη/κατάληψη των Σερβίων στις 10 Οκτ.: ΓΕΣ/stelexi «09–10 Οκτ 1912», stratistoria 9–10 Οκτ., Cassavetti 22–23 Oct (ν.η.), fhw 9/10 Οκτ., en.wiki 9–10 Οκτ.· η el.wiki δίνει 9–11 Οκτ. Η 8η Οκτ. ήταν η μέρα της προσέγγισης (βήμα 3). Η ιστορία ακολουθεί 9–10 Οκτ. Η συνοπτική ιστορία του ΓΕΣ (archive.org, OCR) γράφει «2ης Οκτωβρίου» για την έναρξη της επίθεσης: σφάλμα OCR για 9η. Κοζάνη: events.json w1_kozani 12 Οκτ. (όλη η Ταξιαρχία Ιππικού), με πρώτους ιππείς στις 11 Οκτ.· η κάρτα και η en.wiki λένε 11 Οκτ.· η ιστορία αναφέρει τους πρώτους ιππείς στις 11 Οκτ. και το Γενικό Στρατηγείο στις 13 Οκτ. Δεσκάτη: 6 Οκτ. (Cassavetti 19 Oct ν.η., events.json, stratistoria)· τοπικές πηγές 7 ή 8 Οκτ. Σέρβια: 10 Οκτ. απόγευμα (ΓΕΣ 16:00· kozani.tv πρώτοι 14 ιππείς γύρω στις 14:00)· ένα τοπικό άρθρο (prlogos) δίνει 11 Οκτ. Ώρα έναρξης: διαταγές για 07:30 (2η, 3η) και 09:00 (1η) κατά stratistoria· en.wiki 07:00· Cassavetti διαταγή 06:00, επαφή περ. 09:00· ΓΕΣ πυρά από 10:00. Ώρα σύμπτυξης: en.wiki/tr.wiki 19:00 με εικοσάλεπτο φραγμό πυρών· stratistoria (ΓΕΣ) «μετά τα μεσάνυχτα»· kozani.tv διαταγή το βράδυ· η ιστορία γράφει διαταγή το βράδυ και κίνηση μετά τα μεσάνυχτα.",
+ "notes": "Σχηματικά: (1) Στενά της Πόρτας: δεν βρέθηκαν σε gazetteer· τοποθετήθηκαν στον παλιό δρόμο 2–3 χλμ. νότια των Σερβίων, ανάμεσα στον Άγιο Χριστόφορο (Καμβούνια) και τη Βουρσάνα (Τίταρος), κατά kozani.tv και ΓΕΣ. (2) Γέφυρα Αλιάκμονα: η γέφυρα του 1912 βρίσκεται κάτω από τη λίμνη Πολυφύτου· σημείο κατ' εκτίμηση κοντά στη σημερινή γέφυρα. (3) Ύψωμα Σκοπιά, Χάνι Χατζηγώγου: κατ' εκτίμηση. (4) Η οθωμανική γραμμή (Αμάρβες/Καμβούνια – υψώματα βόρεια Γλυκόβου – Σκοπιά – Λιβάδι) και οι θέσεις της 1ης–3ης Μεραρχίας στις 9 Οκτ. (υψώματα 514, Τσούμα 821/810, 673, 667) είναι σχηματικές. (5) Οι θέσεις της 3ης και 4ης Μεραρχίας στις 6 Οκτ. («ανατολικά και δυτικά της Ελασσόνας») και τα βέλη της 5ης Οκτ. είναι σχηματικά· η Τσούκα (αφετηρία Γεννάδη) μπήκε 11 χλμ. νότια της Δεσκάτης κατά Cassavetti. (6) Τα βέλη υποχώρησης πέρα από την Κοζάνη (προς βορρά και Βέρμιο) και της φάλαγγας των Λαζαράδων προς την Κοζάνη είναι κατευθύνσεις, όχι διαδρομές. (7) Η «Οθωμ. φάλαγγα» του βήματος 5 είναι η φάλαγγα Σερβίων–Λαζαράδων που σκόρπισε η 4η Μεραρχία νότια του Αγίου Χριστοφόρου. Πλευρές: το άρθρο ΓΕΣ/stelexi βάζει στο σχέδιο τον Κωνσταντινόπουλο «δυτικά» και την 4η/5η «ανατολικά», ενώ η αφήγησή του και όλες οι άλλες πηγές δίνουν το αντίθετο· ακολουθήθηκε η γεωγραφία: 4η, 5η, ιππικό, Γεννάδης αριστερά (δυτικά), Κωνσταντινόπουλος δεξιά (ανατολικά). Το Βλαχολίβαδο είναι το Λιβάδι στον Τίταρο (el.wiki) και ήταν στόχος των ευζώνων του Κωνσταντινόπουλου, όχι της 4ης Μεραρχίας· η 4η πέρασε Λιβαδερό–Μεταξά–Πολύρραχο προς την Πόρτα και η 5η κινήθηκε Λουτρό–Λαζαράδες. Ο Κοκκινοπλός εμφανίζεται μόνο ως το χωριό των Καλυβιών (αφετηρία του Κωνσταντινόπουλου)· καμία πηγή δεν αναφέρει μάχη εκεί. Διάταξη: ο Cassavetti βάζει την 1η Μεραρχία στο κέντρο του δρόμου· η αφήγηση του ΓΕΣ (stratistoria) τη 2η στον δρόμο και την 1η δεξιά· ακολουθήθηκε το ΓΕΣ. Η 7η Μεραρχία συγκεντρωνόταν στη Λάρισα και στις 10 Οκτ. στάλθηκε να καλύψει τα Στενά της Πέτρας· δεν σχεδιάστηκε. Οθωμανική σύνθεση: 22η Μεραρχία και εφεδρική Ανασελίτσας (Nasliç) συμφωνούν όλες οι πηγές· η τρίτη μεραρχία δίνεται ως Αϊδινίου (en.wiki, κάρτα) ή Δράμας (στοιχεία Τουρκικού Επιτελείου 1929 μέσω stratistoria, olympia)· εμφανίζεται γενικά ως «Εφεδρείες Κοζάνης». Σύνολο στη θέση: περίπου 21 τάγματα, 22 πυροβόλα, 3 λόχοι πολυβόλων. Η έδρα του Χασάν Ταχσίν μπήκε στα Χάνια της Βίγλας μέσα στα στενά (en.wiki)· η tr.wiki λέει ότι έμενε στην Κοζάνη. Αριθμοί: ελληνικές απώλειες 182 νεκροί/995 τραυματίες (ΓΕΣ)· η ανάλυση αξιωματικών/οπλιτών στο stratistoria αθροίζει 174 νεκρούς/995 τραυματίες· Cassavetti περίπου 1.500 συνολικά· στους Λαζαράδες περίπου 150. Πυροβόλα: 22 (ΓΕΣ, Cassavetti), 21 (el.wiki), 22–25 (en.wiki). Ποιος τα πήρε: το ΓΕΣ τα πιστώνει στην 6η Μεραρχία (εγκαταλειμμένα περίπου 8 χλμ. βόρεια της Σκοπιάς), η en.wiki/κάρτα στην έφοδο της 4ης από το Ράχοβο, οι τοπικές πηγές στη μάχη της Πόρτας ανάμεσα στις δύο. Σφαγή στα Σέρβια: περίπου 70 χριστιανοί και 5 ιερείς (συνοπτική ΓΕΣ, Cassavetti) ή 117 (kozani.tv, olympia, en.wiki). Αιχμάλωτοι: 701 (en.wiki κατά Özcan)· περίπου 700 με 19 αξιωματικούς στα Σέρβια (kozani.tv). Οθωμανικές απώλειες περίπου 500 νεκροί και 1.000 τραυματίες (en.wiki, tr.wiki). Δεν διαβάστηκαν ο τόμος Α΄ της ΔΙΣ, ο Erickson ή το Yunan Cephesi του ΓΕΣ της Τουρκίας."
+}
