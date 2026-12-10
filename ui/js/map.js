@@ -378,8 +378,8 @@ const viewSize = () => { VW = view.clientWidth; VH = view.clientHeight; };
 if (typeof ResizeObserver !== 'undefined') new ResizeObserver(viewSize).observe(view);
 function winRect(){
   if (!VW) viewSize();
-  const vw = VW / S, vh = VH / S, x0 = -TX / S, y0 = -TY / S;
-  return [Math.floor(x0 - vw * WIN_M), Math.floor(y0 - vh * WIN_M), Math.ceil(x0 + vw * (1 + WIN_M)), Math.ceil(y0 + vh * (1 + WIN_M))];
+  const vw = VW / S, vh = VH / S, x0 = -TX / S, y0 = -TY / S, m = typeof BAKING !== 'undefined' && BAKING ? .02 : WIN_M;   // the bake: just the shot
+  return [Math.floor(x0 - vw * m), Math.floor(y0 - vh * m), Math.ceil(x0 + vw * (1 + m)), Math.ceil(y0 + vh * (1 + m))];
 }
 function winSet(svg, a, b, c, d){
   if (!svg) return;
@@ -421,11 +421,82 @@ function crispLetters(){
   G.ovt.style.willChange = 'auto'; if (xs) xs.style.willChange = 'auto';
   crispT = requestAnimationFrame(() => { crispT = requestAnimationFrame(() => { G.ovt.style.willChange = ''; if (xs) xs.style.willChange = ''; }); });
 }
+/* ---------------- 3.21: the baked digital map ----------------
+   The static map (paper ground, land and sea, borders, rivers, coasts, frames, graticule, the names, the wider map
+   around the sheet) is drawn once ahead of time into image squares at five zoom levels (tools/bake.mjs, 512 css px
+   squares at 2x pixels), the way web maps are served: the browser only places the squares in view. Live on top: the
+   army routes, fronts, symbols, the playback, the highlight, the names that change with date or war (carto.js
+   labLive), and the names' boxes (hover and click). Close in (S > BK_MAXS) or in any state the squares were not made
+   for (a layer switched off, a search, a filtered category, an inset view), the whole map is drawn live as before. */
+let BK = null, BAKED = false, bkPL = '';
+const BK_MAXS = .75, bkTiles = new Map();
+fetch('tiles_dig/meta.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).then(m => { if (m && m.levels){ BK = m; if (typeof render === 'function' && META) render(); } }).catch(() => {});
+function bakeKey(){
+  const f = typeof FOCUS !== 'undefined' ? FOCUS : 'all';
+  const ls = typeof VL !== 'undefined' ? VL.filter(l => !l.adv && l.g && l.g.parentNode && l.g.parentNode.id === 'g-base').map(l => l.on ? 1 : 0).join('') : '';
+  const lt = $('#optLetter') ? +$('#optLetter').checked : 1;
+  const cats = Object.keys(onCat).sort().map(k => onCat[k] ? 1 : 0).join(''), areas = Object.keys(onArea).sort().map(k => onArea[k] ? 1 : 0).join('');
+  return [f, ls, lt, cats, areas].join('|');
+}
+function bkWant(){
+  if (!BK || MODE !== 'digital' || query) return null;
+  const f = BK.focus[typeof FOCUS !== 'undefined' ? FOCUS : 'all'];
+  return f && f.key === bakeKey() ? f : null;
+}
+function bkSet(on){
+  if (on === BAKED) return;
+  BAKED = on;
+  view.classList.toggle('baked', on);
+  if (!on) bkPL = '';
+  if (typeof layoutLettering === 'function' && typeof LETTER !== 'undefined' && LETTER.length) layoutLettering();   // baked names off / live names on
+  if (typeof fitHighlight === 'function') fitHighlight();
+}
+function bkDraw(){
+  // closer than the finest squares (S > BK_MAXS) the map is drawn live, with the finest squares kept under it: a part
+  // the browser has not painted yet while moving shows the map a little soft, never a hole
+  const f = bkWant();
+  bkSet(!!f && S <= BK_MAXS);
+  if (!f){ if (bkTiles.size){ for (const im of bkTiles.values()) im.remove(); bkTiles.clear(); } return; }
+  if (!G.bt){ G.bt = document.createElement('div'); G.bt.id = 'btiles'; world.insertBefore(G.bt, G.bg ? G.bg.nextSibling : world.firstChild); }
+  const levels = BK.levels, T = BK.tile, fk = typeof FOCUS !== 'undefined' ? FOCUS : 'all';
+  // the squares are cut to the region they were made for (beyond it: the view's own background, as before)
+  const [ra, rb, rc, rd] = f.rect;
+  if (G.bt.dataset.f !== fk){ G.bt.dataset.f = fk; for (const im of bkTiles.values()) im.remove(); bkTiles.clear();
+    Object.assign(G.bt.style, {left: ra + 'px', top: rb + 'px', width: (rc - ra) + 'px', height: (rd - rb) + 'px'}); }
+  // the level whose scale is nearest the view's (squares shown between 0.71x and 1.41x their size)
+  let L = Math.round(Math.log2(1 / S)); L = Math.max(levels[0], Math.min(levels[levels.length - 1], L));
+  const need = new Set(), vw = view.clientWidth / S, vh = view.clientHeight / S, x0 = -TX / S, y0 = -TY / S;
+  const want = (L, all) => {
+    const span = T * 2 ** L, [r0, r1, r2, r3] = f.rect;
+    let i0 = Math.floor(r0 / span), i1 = Math.ceil(r2 / span) - 1, j0 = Math.floor(r1 / span), j1 = Math.ceil(r3 / span) - 1;
+    if (!all){ i0 = Math.max(i0, Math.floor((x0 - vw * .25) / span)); i1 = Math.min(i1, Math.floor((x0 + vw * 1.25) / span));
+               j0 = Math.max(j0, Math.floor((y0 - vh * .25) / span)); j1 = Math.min(j1, Math.floor((y0 + vh * 1.25) / span)); }
+    for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++){
+      const key = `${fk}/${L}/${i}_${j}`; need.add(key);
+      if (!bkTiles.has(key)){
+        const im = new Image(); im.decoding = 'async'; im.alt = ''; im.draggable = false;
+        im.style.left = (i * span - ra) + 'px'; im.style.top = (j * span - rb) + 'px'; im.style.width = im.style.height = span + 'px';
+        im.style.zIndex = 10 - L;
+        im.src = `tiles_dig/${key}.${BK.ext || 'webp'}`; bkTiles.set(key, im); G.bt.appendChild(im);
+      }
+    }
+  };
+  // which names this level's squares show: their towns' dots go with them (carto.js updateTowns)
+  if (BAKED && bkPL !== fk + L && typeof LETTER !== 'undefined' && LETTER.length){
+    bkPL = fk + L; const set = new Set((f.placed && f.placed[L]) || []);
+    for (const o of LETTER) o.bkPlaced = set.has(o.id);
+    if (typeof updateTowns === 'function') updateTowns();
+  }
+  const top = levels[levels.length - 1];
+  want(top, true);                         // the coarsest level, whole: never a blank while the sharp squares load
+  if (L !== top) want(L, false);
+  for (const [k, im] of bkTiles) if (!need.has(k)){ im.remove(); bkTiles.delete(k); }
+}
 function draw(){
   if (!META) return;
   placeCallout();                            // reads layout before the writes below (no forced restyle)
   // the main map alone (3.17): the view never leaves the wider map drawn around it (extmap.js)
-  if (mainOnly() && typeof EXT !== 'undefined' && EXT.j){
+  if (mainOnly() && !(typeof BAKING !== 'undefined' && BAKING) && typeof EXT !== 'undefined' && EXT.j){
     const [a, b, c, d] = EXT.j.rect, vw = view.clientWidth, vh = view.clientHeight;
     if (vw - c * S <= -a * S) TX = clamp(TX, vw - c * S, -a * S);
     if (vh - d * S <= -b * S) TY = clamp(TY, vh - d * S, -b * S);
@@ -442,6 +513,7 @@ function draw(){
   // line widths (--k) restyle thousands of nodes: while the view moves the promoted layer just scales; settle() sets it
   if (!K_ON || (!MOVING && Math.abs(Math.log(k / K_ON)) > .18)) setK(k, !K_ON);
   if (S !== lastS){ lastS = S; settleSoon(); }
+  bkDraw();
   if (MODE === 'digital') return;            // no scan in the digital map
   const top = META.levels.length - 1, T = META.tile;
   let lv = Math.floor(Math.log2(1 / (S * devicePixelRatio)));

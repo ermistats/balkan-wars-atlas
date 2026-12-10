@@ -70,3 +70,14 @@ body main.dig #world, body[data-focus] main.dig #world{background-image:none}
 main.dig #wbg{background-image:radial-gradient(ellipse at 50% 50%,rgba(255,250,235,0) 58%,rgba(120,88,45,.20) 100%),var(--paper-img,none);
   background-size:var(--ww) var(--wh),var(--paper-size,1024px) var(--paper-size,1024px);background-repeat:no-repeat,repeat}
 body[data-focus="main"] main.dig #wbg{background-image:var(--paper-img,none);background-size:var(--paper-size,1024px) var(--paper-size,1024px);background-repeat:repeat}
+
+/* 3.21 the baked map (map.js BK): the squares stand in for the static map; its live drawing stays in the page, unseen
+   (no paint), so the names' boxes, the routes and the symbols on top keep hover and click */
+#btiles{position:absolute;left:0;top:0;width:0;height:0;overflow:hidden;pointer-events:none}
+body[data-mode] #world #btiles img{position:absolute;display:block;opacity:1;max-width:none;user-select:none;-webkit-user-drag:none}
+#view.baked #wbg, #view.baked #ovf, #view.baked #g-base, #view.baked #ext, #view.baked .veil{visibility:hidden}   /* the veil: under the wider map, in the squares */
+#view.baked #world{background:none}
+#ovt .lt.bk-ghost{visibility:hidden}
+/* the names are in the squares: their boxes take hover and click (unseen; a faint tint on hover, as on the scan) */
+#view.baked #ovt.dig #g-boxes .lbox:not(.sel){display:inline;fill-opacity:0;stroke-opacity:0}
+#view.baked #ovt.dig #g-boxes .lbox:not(.sel):hover{fill-opacity:.14}

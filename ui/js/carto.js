@@ -353,7 +353,7 @@ function flash(fb){ const e = fb.el; if (!e) return; e.classList.remove('flash')
 
 /* ---------------- layer visibility ---------------- */
 const advWarOk = l => !l.adv || typeof WAR === 'undefined' || WAR === 'all' || String(l.war) === WAR;
-function vshow(){ VL.forEach(l => { const v = l.on && advWarOk(l) ? '' : 'none'; if (l.g) l.g.style.display = v; if (l.gf) l.gf.style.display = v; (l.gls || []).forEach(g => g.style.display = v); }); if (typeof buildLegend === 'function') buildLegend(); }
+function vshow(){ VL.forEach(l => { const v = l.on && advWarOk(l) ? '' : 'none'; if (l.g) l.g.style.display = v; if (l.gf) l.gf.style.display = v; (l.gls || []).forEach(g => g.style.display = v); }); if (typeof buildLegend === 'function') buildLegend();  if (typeof bkDraw === 'function' && typeof BAKING !== 'undefined' && !BAKING && typeof META !== 'undefined' && META) bkDraw(); }
 function setLayer(l, v){ l.on = v; l.onBy[modeKey()] = v; }
 function applyModeLayers(){ VL.forEach(l => l.on = l.onBy[modeKey()]); vshow(); if (typeof syncLayerUI === 'function') syncLayerUI(); }
 
@@ -511,6 +511,7 @@ function buildLettering(){
 // greedy declutter in screen space: important labels first, then whatever still fits
 function layoutLettering(){
   if (!LETTER.length) return;
+  if (typeof bkDraw === 'function' && !BAKING) bkDraw();     // 3.21: a state the squares were not made for draws live
   const show = MODE !== 'paper' && $('#optLetter').checked;
   G.text.style.display = show ? '' : 'none';
   if (show) placeLabels();
@@ -520,12 +521,29 @@ function layoutLettering(){
 // each zoom). Names well outside the view (more than half a screen beyond it) are left as they are and laid out when the
 // view comes to them (map.js moveEnd), so a close view only lays out the names around it.
 let LAY_AT = null;
+// 3.21 baked map (map.js BK): names whose showing depends on the date or the war (printed dates, events, war-tagged
+// names) are drawn live over the baked squares; every other name is in the squares. BAKE_RECT: the bake lays the
+// names out over a whole region at once (tools/bake.mjs), so squares shot separately agree at their edges.
+let BAKE_RECT = null, BAKING = false;
+function labLive(o){
+  if (o._live === undefined){ const w = typeof labelWar === 'function' ? labelWar(o) : null; o._live = o.c === 'D' || o.c === 'E' || (w != null && w !== 0); }
+  return o._live;
+}
 function placeLabels(){
-  const s = S, cand = [];
-  const vw = view.clientWidth / s, vh = view.clientHeight / s, vx0 = -TX / s - vw * .5, vy0 = -TY / s - vh * .5, vx1 = vx0 + vw * 2, vy1 = vy0 + vh * 2;
-  LAY_AT = [vx0, vy0, vx1, vy1, s];
+  const s = S, cand = [], bk = typeof BAKED !== 'undefined' && BAKED;
+  const vw = view.clientWidth / s, vh = view.clientHeight / s;
+  let vx0 = -TX / s - vw * .5, vy0 = -TY / s - vh * .5, vx1 = vx0 + vw * 2, vy1 = vy0 + vh * 2;
+  if (BAKE_RECT) [vx0, vy0, vx1, vy1] = BAKE_RECT;
+  LAY_AT = [vx0, vy0, vx1, vy1, s, bk];
+  const hl = typeof HLL !== 'undefined' && HLL ? HLL : [];
   for (const o of LETTER){
     const sp = o.ls;
+    if (BAKING && labLive(o)){ lwPut(o, false); o.placed = false; continue; }
+    // baked view: a baked name is drawn only when selected or highlighted, and then unseen (its box is measured for
+    // the highlight; the squares show the name itself)
+    const ghost = bk && !labLive(o);
+    if (o.dt.classList.contains('bk-ghost') !== ghost) o.dt.classList.toggle('bk-ghost', ghost);
+    if (ghost && o !== SELL && !hl.includes(o)){ lwPut(o, false); o.placed = !!o.bkPlaced; continue; }   // placed as in the squares
     if (o !== SELL && (o.b[2] < vx0 || o.b[0] > vx1 || o.b[3] < vy0 || o.b[1] > vy1)){ o.offView = true; continue; }
     o.offView = false;
     if (!visible(o)){ lwPut(o, false); o.placed = false; continue; }
