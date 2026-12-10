@@ -5,7 +5,7 @@ The map's georeference (vectors/georef.json) is a degree-2 polynomial with an rm
 battlefield scale. Each point is therefore corrected by the residuals of the printed towns around it
 (history/places.json lon/lat against the town symbol in vectors/towns.geojson), weighted by distance, and a story
 place that is one of those towns (within ~3 km) takes the town's own symbol position, so the drawing sits on the map's
-own names. Usage: python tools/battle_build.py [src dir]"""
+own names. Usage: python tools/battle_build.py [src dir] [--skip id,id]"""
 import glob
 import json
 import math
@@ -217,8 +217,12 @@ def build(src):
 
 
 def main():
-    src = sys.argv[1] if len(sys.argv) > 1 else J('history', 'battle_stories', 'src')
-    files = sorted(glob.glob(os.path.join(src, '*.json')))
+    args = sys.argv[1:]
+    skip = set()
+    if '--skip' in args:            # --skip a,b: sources still being written
+        k = args.index('--skip'); skip = set(args[k + 1].split(',')); del args[k:k + 2]
+    src = args[0] if args else J('history', 'battle_stories', 'src')
+    files = [f for f in sorted(glob.glob(os.path.join(src, '*.json'))) if os.path.basename(f)[:-5] not in skip]
     # by date, first war then second
     order = ['sarantaporo', 'kumanovo', 'kirk_kilisse', 'giannitsa', 'lule_burgas', 'sorovich', 'monastir', 'catalca', 'kaliakra',
              'elli', 'scutari', 'lemnos', 'bizani', 'gallipoli', 'adrianople', 'bregalnica', 'kilkis_lachanas', 'doiran', 'knjazevac',
