@@ -5,7 +5,7 @@
 
 let LANG = 'el';          // Greek only for now (the English texts stay in the data)
 let TAB = 'info', PREV_TAB = 'places';
-const TAB_NAME = {info: 'Ιστορικό', places: 'Τόποι', events: 'Γεγονότα', tours: 'Αφηγήσεις'};
+const TAB_NAME = {info: 'Γεγονότα', places: 'Περιοχές', events: 'Γεγονότα', tours: 'Ιστορικό'};
 const tx = (o, base) => o ? (o[base + '_' + LANG] || o[base + '_en'] || o[base + '_el'] || '') : '';
 const evTitle = e => (LANG === 'el' ? e.title_el || e.title_en : e.title_en || e.title_el) || e.place || e.id;
 const evText = e => (LANG === 'el' ? e.event_el || e.event : e.event || e.event_el) || '';

@@ -14,7 +14,7 @@ const TOUR_UI = {
     auto: 'Auto-play', step: 'Step', of: 'of', more: 'Read more', w1: 'First Balkan War', w2: 'Second Balkan War', wall: 'Both wars',
     none: 'No tours yet (history/tours.json).', exitT: 'Exit the tour (Esc)', keys: '← → to step · Esc to exit', running: 'Now playing',
     mainH: 'Start here: the two wars', mainB: 'Main story', moreSubs: 'More stories', evs: 'events, day by day', playSub: 'The whole war on the timeline, with every event as it happens'},
-  el: {stories: 'Αφηγήσεις', intro: 'Σύντομες αφηγημένες περιηγήσεις στους πολέμους. Ο χάρτης πετά σε κάθε στιγμή, οι στρατοί κινούνται στη μέρα εκείνη και μια κάρτα αφηγείται την ιστορία.',
+  el: {stories: 'Ιστορικό', intro: 'Σύντομες αφηγημένες περιηγήσεις στους πολέμους. Ο χάρτης πετά σε κάθε στιγμή, οι στρατοί κινούνται στη μέρα εκείνη και μια κάρτα αφηγείται την ιστορία.',
     start: 'Έναρξη', resume: 'Συνέχεια', steps: 'βήματα', min: 'λεπτά', next: 'Επόμενο', back: 'Πίσω', finish: 'Τέλος', exit: 'Έξοδος',
     auto: 'Αυτόματα', step: 'Βήμα', of: 'από', more: 'Περισσότερα', w1: 'Α΄ Βαλκανικός Πόλεμος', w2: 'Β΄ Βαλκανικός Πόλεμος', wall: 'Και οι δύο πόλεμοι',
     none: 'Δεν υπάρχουν ακόμη περιηγήσεις.', exitT: 'Έξοδος από την περιήγηση (Esc)', keys: '← → για βήματα · Esc για έξοδο', running: 'Σε εξέλιξη',

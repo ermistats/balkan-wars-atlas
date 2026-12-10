@@ -188,7 +188,7 @@ function fitHighlight(){
 function paintCallout(){
   const c = $('#callout');
   if (!CALL || !CALL.title){ c.hidden = true; return; }
-  c.innerHTML = `<button class="co-main" title="Λεπτομέρειες στην καρτέλα Ιστορικό"><b>${esc(CALL.title)}</b>${CALL.sub ? `<span>${esc(CALL.sub)}</span>` : ''}</button><button class="co-x" title="Καθαρισμός (Esc)" aria-label="Καθαρισμός">×</button>`;
+  c.innerHTML = `<button class="co-main" title="Λεπτομέρειες στην καρτέλα Γεγονότα"><b>${esc(CALL.title)}</b>${CALL.sub ? `<span>${esc(CALL.sub)}</span>` : ''}</button><button class="co-x" title="Καθαρισμός (Esc)" aria-label="Καθαρισμός">×</button>`;
   c.hidden = false;
   c.querySelector('.co-main').onclick = () => { setTab('info'); if (isNarrow()) setSheet('half'); };   // setTab also opens a collapsed panel
   c.querySelector('.co-x').onclick = () => closeSelection();
