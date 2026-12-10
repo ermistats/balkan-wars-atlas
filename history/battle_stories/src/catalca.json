@@ -1,0 +1,3937 @@
+{
+ "id": "catalca",
+ "title_el": "Οι γραμμές της Τσατάλτζας",
+ "subtitle_el": "Ανατολική Θράκη · Νοέμβριος 1912 – Μάρτιος 1913",
+ "cover_el": "Στα 30 χιλιόμετρα από την Κωνσταντινούπολη, ανάμεσα σε δύο λίμνες και δύο θάλασσες, η βουλγαρική προέλαση σταμάτησε. Στις 4–5 Νοεμβρίου 1912 οι στρατιές του Ράντκο Δημητρίεφ χτύπησαν τα οχυρά του Ναζίμ πασά μέσα στην ομίχλη και τη χολέρα, έχασαν πάνω από 12.000 άνδρες και σταμάτησαν. Τον χειμώνα του 1913 οι Οθωμανοί ξαναπήραν έδαφος, τον Μάρτιο οι Βούλγαροι το ανέκτησαν ως τον Καρασού, αλλά τα οχυρά της Τσατάλτζας δεν έπεσαν ποτέ.",
+ "war": 1,
+ "event_ids": [
+  "w1_catalca",
+  "w1_armistice_1912",
+  "w1_war_resumes",
+  "w1_catalca_second",
+  "w1_armistice_april_1913"
+ ],
+ "card_id": "w1_catalca",
+ "sides": [
+  {
+   "key": "bulgarian",
+   "name_el": "1η και 3η βουλγαρική Στρατιά",
+   "commander_el": "Στρατηγός Ράντκο Δημητρίεφ"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Οθωμανική Στρατιά της Τσατάλτζας",
+   "commander_el": "Ναζίμ πασάς"
+  }
+ ],
+ "site": "catalca",
+ "places": [
+  {
+   "id": "catalca",
+   "name_el": "Τσατάλτζα",
+   "kind": "town",
+   "lon": 28.4583,
+   "lat": 41.1425,
+   "src": "wikidata"
+  },
+  {
+   "id": "catalca_station",
+   "name_el": "Σταθμός Τσατάλτζας",
+   "kind": "rail",
+   "lon": 28.4802,
+   "lat": 41.1506,
+   "src": "osm"
+  },
+  {
+   "id": "catalca_heights",
+   "name_el": "Υψώματα δυτικά της Τσατάλτζας",
+   "kind": "hill",
+   "lon": 28.4462,
+   "lat": 41.1365,
+   "src": "osm (Şehitlik Tepesi, στον δρόμο προς Ελμπασάν)",
+   "approx": true
+  },
+  {
+   "id": "hadimkoy",
+   "name_el": "Χαντέμκιοϊ",
+   "kind": "village",
+   "lon": 28.6213,
+   "lat": 41.1586,
+   "src": "nominatim"
+  },
+  {
+   "id": "buyukcekmece",
+   "name_el": "Μπουγιούκ Τσεκμετζέ",
+   "kind": "town",
+   "lon": 28.5798,
+   "lat": 41.0217,
+   "src": "osm"
+  },
+  {
+   "id": "lake_bcekmece",
+   "name_el": "Λίμνη Μπουγιούκ Τσεκμετζέ",
+   "kind": "lake",
+   "lon": 28.5531,
+   "lat": 41.0667,
+   "src": "wikidata"
+  },
+  {
+   "id": "lake_bcekmece_n",
+   "name_el": "Βόρειο άκρο της λίμνης",
+   "kind": "lake",
+   "lon": 28.545,
+   "lat": 41.095,
+   "src": "osm (περίγραμμα λίμνης, βόρειο άκρο)",
+   "approx": true
+  },
+  {
+   "id": "lake_terkos",
+   "name_el": "Λίμνη Δέρκου (Τέρκος)",
+   "kind": "lake",
+   "lon": 28.5711,
+   "lat": 41.3399,
+   "src": "wikidata"
+  },
+  {
+   "id": "bcekmece_bay",
+   "name_el": "Κόλπος Μπουγιούκ Τσεκμετζέ",
+   "kind": "sea",
+   "lon": 28.575,
+   "lat": 40.995,
+   "src": "osm (ακτογραμμή)· θέση πλοίων κατ' εκτίμηση",
+   "approx": true
+  },
+  {
+   "id": "marmara_w",
+   "name_el": "Προποντίδα, ανοιχτά του Κουμπουργάζ",
+   "kind": "sea",
+   "lon": 28.44,
+   "lat": 41.008,
+   "src": "osm (ακτογραμμή)· θέση πλοίων κατ' εκτίμηση",
+   "approx": true
+  },
+  {
+   "id": "black_sea",
+   "name_el": "Εύξεινος Πόντος, ανοιχτά του Καράμπουρνου",
+   "kind": "sea",
+   "lon": 28.7,
+   "lat": 41.37,
+   "src": "osm (ακτογραμμή)· θέση πλοίων κατ' εκτίμηση",
+   "approx": true
+  },
+  {
+   "id": "bahceis",
+   "name_el": "Ταμπιά Μπαχτσεΐς",
+   "kind": "fort",
+   "lon": 28.5623,
+   "lat": 41.1255,
+   "src": "osm (περιοχή σταθμού Μπαχσαγίς)",
+   "approx": true
+  },
+  {
+   "id": "ahmet_pasa",
+   "name_el": "Οχυρό Αχμέτ πασά",
+   "kind": "fort",
+   "lon": 28.561,
+   "lat": 41.1379,
+   "src": "osm (ύψωμα Ahmetsırrıpaşa Tepe)",
+   "approx": true
+  },
+  {
+   "id": "hamidiye",
+   "name_el": "Οχυρά Χαμιδιέ",
+   "kind": "fort",
+   "lon": 28.5531,
+   "lat": 41.152,
+   "src": "osm (ύψωμα Büyükhamidiye Tepe, 114 μ.)"
+  },
+  {
+   "id": "mahmudiye",
+   "name_el": "Οχυρό Μαχμουντιγιέ",
+   "kind": "fort",
+   "lon": 28.556,
+   "lat": 41.17,
+   "src": "εκτίμηση από τη σειρά των έργων (Ashmead-Bartlett)",
+   "approx": true
+  },
+  {
+   "id": "nakkas",
+   "name_el": "Νακκάσκιοϊ",
+   "kind": "village",
+   "lon": 28.5561,
+   "lat": 41.1873,
+   "src": "osm"
+  },
+  {
+   "id": "kurtdere",
+   "name_el": "Οχυρό Κιουρτντερέ",
+   "kind": "fort",
+   "lon": 28.566,
+   "lat": 41.205,
+   "src": "εκτίμηση από τη σειρά των έργων (Ashmead-Bartlett)",
+   "approx": true
+  },
+  {
+   "id": "gazibayir",
+   "name_el": "Οχυρό Γαζή Μπαΐρ",
+   "kind": "fort",
+   "lon": 28.585,
+   "lat": 41.222,
+   "src": "εκτίμηση από τη σειρά των έργων (Ashmead-Bartlett)",
+   "approx": true
+  },
+  {
+   "id": "yassioren",
+   "name_el": "Γιασσίορεν",
+   "kind": "village",
+   "lon": 28.5956,
+   "lat": 41.2349,
+   "src": "osm"
+  },
+  {
+   "id": "ileri_tabya",
+   "name_el": "Ιλερί Ταμπιά (ύψ. Κιζιλτζαλί)",
+   "kind": "fort",
+   "lon": 28.5594,
+   "lat": 41.2362,
+   "src": "osm (χωριό Kızılcaali)· το ύψωμα του Lionel James δεν εντοπίστηκε",
+   "approx": true
+  },
+  {
+   "id": "deliyunus",
+   "name_el": "Ντελή Γιουνούς",
+   "kind": "village",
+   "lon": 28.5833,
+   "lat": 41.2833,
+   "src": "wikidata"
+  },
+  {
+   "id": "durusu",
+   "name_el": "Δέρκος (Ντούρουσου)",
+   "kind": "village",
+   "lon": 28.6775,
+   "lat": 41.3008,
+   "src": "wikidata"
+  },
+  {
+   "id": "karaburun",
+   "name_el": "Καράμπουρνου",
+   "kind": "village",
+   "lon": 28.6819,
+   "lat": 41.3458,
+   "src": "wikidata"
+  },
+  {
+   "id": "izzettin",
+   "name_el": "Εζετίν",
+   "kind": "village",
+   "lon": 28.5033,
+   "lat": 41.1778,
+   "src": "wikidata (Izzettin)"
+  },
+  {
+   "id": "katirci",
+   "name_el": "Ρέμα Κατιρτζή",
+   "kind": "river",
+   "lon": 28.5402,
+   "lat": 41.1352,
+   "src": "osm (Katırcı Mevkii)"
+  },
+  {
+   "id": "orcunlu",
+   "name_el": "Ορτζουνλού",
+   "kind": "village",
+   "lon": 28.5239,
+   "lat": 41.2236,
+   "src": "osm"
+  },
+  {
+   "id": "canakca",
+   "name_el": "Τσανάκτσα",
+   "kind": "village",
+   "lon": 28.4953,
+   "lat": 41.2467,
+   "src": "wikidata"
+  },
+  {
+   "id": "yazlik",
+   "name_el": "Λαζάρκιοϊ",
+   "kind": "village",
+   "lon": 28.5167,
+   "lat": 41.2942,
+   "src": "wikidata (Yazlık)"
+  },
+  {
+   "id": "dagyenice",
+   "name_el": "Υψώματα Γενίκιοϊ",
+   "kind": "hill",
+   "lon": 28.4826,
+   "lat": 41.2734,
+   "src": "osm (Dağyenice)· ταύτιση με το Γενίκιοϊ των πηγών κατ' εκτίμηση",
+   "approx": true
+  },
+  {
+   "id": "tarfa",
+   "name_el": "Τάρφα",
+   "kind": "village",
+   "lon": 28.4811,
+   "lat": 41.3289,
+   "src": "wikidata (Örencik)"
+  },
+  {
+   "id": "celep",
+   "name_el": "Τζελέπκιοϊ",
+   "kind": "village",
+   "lon": 28.4997,
+   "lat": 41.3675,
+   "src": "wikidata"
+  },
+  {
+   "id": "kalfa",
+   "name_el": "Καλφάκιοϊ",
+   "kind": "village",
+   "lon": 28.4397,
+   "lat": 41.2903,
+   "src": "wikidata"
+  },
+  {
+   "id": "akalan",
+   "name_el": "Ακαλάν",
+   "kind": "village",
+   "lon": 28.4194,
+   "lat": 41.2564,
+   "src": "osm"
+  },
+  {
+   "id": "subasi",
+   "name_el": "Σουμπασί",
+   "kind": "village",
+   "lon": 28.4586,
+   "lat": 41.2269,
+   "src": "osm"
+  },
+  {
+   "id": "gokceali",
+   "name_el": "Γκιοκτσεαλή",
+   "kind": "village",
+   "lon": 28.4435,
+   "lat": 41.2011,
+   "src": "osm"
+  },
+  {
+   "id": "karasu",
+   "name_el": "π. Καρασού",
+   "kind": "river",
+   "lon": 28.4574,
+   "lat": 41.1714,
+   "src": "osm (Sazlı Dere, ο Καρασού των πηγών)"
+  },
+  {
+   "id": "karasu_low",
+   "name_el": "Κάτω Καρασού",
+   "kind": "river",
+   "lon": 28.4942,
+   "lat": 41.1325,
+   "src": "osm (Sazlı Dere)"
+  },
+  {
+   "id": "kel_tepe",
+   "name_el": "Ράχη Κελ Τεπέ",
+   "kind": "hill",
+   "lon": 28.4888,
+   "lat": 41.071,
+   "src": "osm (Kel Tepe, 131 μ.)"
+  },
+  {
+   "id": "lahanatepe",
+   "name_el": "Λαχανά Τεπέ",
+   "kind": "hill",
+   "lon": 28.4949,
+   "lat": 41.0903,
+   "src": "osm (τοπωνύμιο Lahanatepe)",
+   "approx": true
+  },
+  {
+   "id": "kumburgaz",
+   "name_el": "Κουμπουργάζ",
+   "kind": "village",
+   "lon": 28.4537,
+   "lat": 41.0311,
+   "src": "osm"
+  },
+  {
+   "id": "arnautkoy",
+   "name_el": "Αρναούτκιοϊ",
+   "kind": "village",
+   "lon": 28.532,
+   "lat": 41.032,
+   "src": "εκτίμηση: δυτική όχθη, απέναντι από το Μπουγιούκ Τσεκμετζέ",
+   "approx": true
+  },
+  {
+   "id": "ormanli",
+   "name_el": "Ορμανλί",
+   "kind": "village",
+   "lon": 28.4525,
+   "lat": 41.3939,
+   "src": "wikidata"
+  },
+  {
+   "id": "karacakoy",
+   "name_el": "Καρατζάκιοϊ",
+   "kind": "village",
+   "lon": 28.3806,
+   "lat": 41.4033,
+   "src": "wikidata"
+  },
+  {
+   "id": "ciftlikkoy",
+   "name_el": "Τσιφλίκκιοϊ",
+   "kind": "village",
+   "lon": 28.4078,
+   "lat": 41.3417,
+   "src": "wikidata"
+  },
+  {
+   "id": "kabakca_st",
+   "name_el": "Σταθμός Καμπάκτσα",
+   "kind": "rail",
+   "lon": 28.3647,
+   "lat": 41.2156,
+   "src": "osm"
+  },
+  {
+   "id": "incegiz",
+   "name_el": "Ιντζεγκίζ",
+   "kind": "village",
+   "lon": 28.4039,
+   "lat": 41.1864,
+   "src": "wikidata"
+  },
+  {
+   "id": "elbasan",
+   "name_el": "Ελμπασάν",
+   "kind": "village",
+   "lon": 28.4147,
+   "lat": 41.1392,
+   "src": "wikidata"
+  },
+  {
+   "id": "kadikoy",
+   "name_el": "Καντίκιοϊ",
+   "kind": "village",
+   "lon": 28.3647,
+   "lat": 41.1372,
+   "src": "wikidata"
+  },
+  {
+   "id": "ortakoy",
+   "name_el": "Σουργκιούνκιοϊ",
+   "kind": "village",
+   "lon": 28.3759,
+   "lat": 41.1015,
+   "src": "wikidata (Ortaköy)"
+  },
+  {
+   "id": "selimpasa",
+   "name_el": "Επιβάτες",
+   "kind": "town",
+   "lon": 28.3666,
+   "lat": 41.0547,
+   "src": "osm (Selimpaşa)"
+  },
+  {
+   "id": "silivri",
+   "name_el": "Σηλυβρία",
+   "kind": "town",
+   "lon": 28.2482,
+   "lat": 41.0742,
+   "src": "osm"
+  },
+  {
+   "id": "arab_tepe",
+   "name_el": "Αράπ Τεπέ",
+   "kind": "hill",
+   "lon": 28.3,
+   "lat": 41.09,
+   "src": "εκτίμηση: το οχύρωμα ανατολικά της Σηλυβρίας (ru.wiki)",
+   "approx": true
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-10-31",
+   "time_el": "30–31 Οκτωβρίου",
+   "title_el": "Η τελευταία γραμμή πριν από την Πόλη",
+   "text_el": "Μετά τις ήττες στο Κιρκ Κιλισέ και στο Λουλέ Μπουργκάς, ο Ναζίμ πασάς μάζεψε τον στρατό του στις γραμμές της Τσατάλτζας, περίπου 30 χλμ. από τα τείχη της Κωνσταντινούπολης. Η γραμμή, μήκους 26–28 χλμ., έκλεινε τον ισθμό ανάμεσα στη λίμνη Μπουγιούκ Τσεκμετζέ, στην Προποντίδα, και στη λίμνη Δέρκου, στον Εύξεινο. Τα οχυρά της χτίζονταν από το 1878 και είχαν ενισχυθεί με τρία φρούρια από σκυρόδεμα. Το 1ο Σώμα κρατούσε τον νότο, το 2ο το κέντρο και το 3ο τον βορρά, με 316 πυροβόλα· στον βορρά μια προκεχωρημένη γραμμή απλωνόταν 6–7 χλμ. μπροστά από τα οχυρά. Στις 30–31 Οκτωβρίου έφτασαν οι βουλγαρικές εμπροσθοφυλακές, εξαντλημένες από τις πορείες και τη χολέρα.",
+   "units": [
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο της Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "hadimkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_c1",
+     "side": "turkish",
+     "name_el": "1ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.578,
+     "lat": 41.128,
+     "status": "holding"
+    },
+    {
+     "id": "tr_c2",
+     "side": "turkish",
+     "name_el": "2ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.582,
+     "lat": 41.18,
+     "status": "holding"
+    },
+    {
+     "id": "tr_c3",
+     "side": "turkish",
+     "name_el": "3ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.605,
+     "lat": 41.255,
+     "status": "holding"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Εφεδρικά σώματα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.628,
+     "lat": 41.205,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_bahceis",
+     "side": "turkish",
+     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bahceis",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ahmet",
+     "side": "turkish",
+     "name_el": "Οχυρό Αχμέτ πασά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ahmet_pasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "Οχυρά Χαμιδιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "hamidiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mahmudiye",
+     "side": "turkish",
+     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "mahmudiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kurtdere",
+     "side": "turkish",
+     "name_el": "Οχυρό Κιουρτντερέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kurtdere",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gazibayir",
+     "side": "turkish",
+     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "gazibayir",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ileri",
+     "side": "turkish",
+     "name_el": "Ιλερί Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ileri_tabya",
+     "status": "holding"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Βαλκανική",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kalfa",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "subasi",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Βιδινίου",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "izzettin",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Σόφιας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "catalca_station",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arnautkoy",
+     "status": "advancing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_3div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "akalan",
+      "kalfa"
+     ]
+    },
+    {
+     "unit": "bg_9div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "gokceali",
+      "subasi"
+     ]
+    },
+    {
+     "unit": "bg_6div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "incegiz",
+      "karasu",
+      "izzettin"
+     ]
+    },
+    {
+     "unit": "bg_1div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "elbasan",
+      "catalca",
+      "catalca_station"
+     ]
+    },
+    {
+     "unit": "bg_10div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       28.367,
+       41.062
+      ],
+      [
+       28.41,
+       41.056
+      ],
+      [
+       28.455,
+       41.042
+      ],
+      [
+       28.532,
+       41.032
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lake_bcekmece_n",
+      "bahceis",
+      "ahmet_pasa",
+      "hamidiye",
+      "mahmudiye",
+      "nakkas",
+      "kurtdere",
+      "gazibayir",
+      "yassioren",
+      "deliyunus"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "durusu",
+      "karaburun"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "via": [
+      "kurtdere",
+      "orcunlu",
+      "canakca",
+      "dagyenice",
+      "yazlik"
+     ]
+    }
+   ],
+   "hot": [
+    "hamidiye",
+    "catalca"
+   ],
+   "frame": [
+    "kalfa",
+    "yazlik",
+    "lake_terkos",
+    "lake_bcekmece",
+    "karaburun",
+    "hadimkoy",
+    "buyukcekmece",
+    "arnautkoy",
+    "catalca",
+    "selimpasa",
+    "akalan"
+   ],
+   "held": {
+    "turkish": [
+     "hadimkoy",
+     "buyukcekmece",
+     "bahceis",
+     "ahmet_pasa",
+     "hamidiye",
+     "mahmudiye",
+     "nakkas",
+     "kurtdere",
+     "gazibayir",
+     "yassioren",
+     "deliyunus",
+     "durusu",
+     "karaburun",
+     "orcunlu",
+     "canakca",
+     "dagyenice",
+     "yazlik"
+    ],
+    "bulgarian": [
+     "catalca",
+     "catalca_station",
+     "karasu",
+     "izzettin",
+     "subasi",
+     "kalfa",
+     "kel_tepe",
+     "arnautkoy"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-11-03",
+   "time_el": "παραμονή της επίθεσης",
+   "title_el": "Η παράταξη της παραμονής",
+   "text_el": "Ο Ράντκο Δημητρίεφ, με τη 1η Στρατιά του Κουτιντσέφ και την 3η δική του, παρέταξε από τον βορρά προς τον νότο την 3η Βαλκανική, την 9η Πλέβνας, την 6η Βιδινίου και την 1η Σόφιας. Η 10η στεκόταν δυτικά της λίμνης Μπουγιούκ Τσεκμετζέ, ενώ η 4η και η 5η έμεναν σε δεύτερη γραμμή. Περίπου 176.000 Βούλγαροι με 462 πυροβόλα αντίκριζαν 140.000 Οθωμανούς. Το κύριο χτύπημα θα έπεφτε στη βόρεια πτέρυγα. Οι πυροβολαρχίες στήθηκαν 4–6 χλμ. πίσω από το μέτωπο, χωρίς αρκετό βαρύ πυροβολικό. Στις 2 Νοεμβρίου τα θωρηκτά Μπαρμπαρός Χαϊρεντίν και Μεσουντιέ ήρθαν στον κόλπο του Μπουγιούκ Τσεκμετζέ· οθωμανικά πλοία κάλυπταν και το άκρο της γραμμής στον Εύξεινο.",
+   "units": [
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο της Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "hadimkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_c1",
+     "side": "turkish",
+     "name_el": "1ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.578,
+     "lat": 41.128,
+     "status": "holding"
+    },
+    {
+     "id": "tr_c2",
+     "side": "turkish",
+     "name_el": "2ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.582,
+     "lat": 41.18,
+     "status": "holding"
+    },
+    {
+     "id": "tr_c3",
+     "side": "turkish",
+     "name_el": "3ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.605,
+     "lat": 41.255,
+     "status": "holding"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Εφεδρικά σώματα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.628,
+     "lat": 41.205,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_bahceis",
+     "side": "turkish",
+     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bahceis",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ahmet",
+     "side": "turkish",
+     "name_el": "Οχυρό Αχμέτ πασά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ahmet_pasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "Οχυρά Χαμιδιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "hamidiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mahmudiye",
+     "side": "turkish",
+     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "mahmudiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kurtdere",
+     "side": "turkish",
+     "name_el": "Οχυρό Κιουρτντερέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kurtdere",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gazibayir",
+     "side": "turkish",
+     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "gazibayir",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ileri",
+     "side": "turkish",
+     "name_el": "Ιλερί Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ileri_tabya",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fleet",
+     "side": "turkish",
+     "name_el": "Θωρηκτά Μπαρμπαρός και Μεσουντιέ",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "bcekmece_bay",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ships_bs",
+     "side": "turkish",
+     "name_el": "Πλοία στον Εύξεινο",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "black_sea",
+     "status": "holding"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Βαλκανική",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kalfa",
+     "status": "holding"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "subasi",
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Βιδινίου",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "izzettin",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Σόφιας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "catalca_station",
+     "status": "holding"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arnautkoy",
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "akalan",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Πρεσλάβας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "gokceali",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_art",
+     "side": "bulgarian",
+     "name_el": "Βουλγαρικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 28.486,
+     "lat": 41.17,
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_fleet",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       28.72,
+       40.95
+      ],
+      [
+       28.575,
+       40.995
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lake_bcekmece_n",
+      "bahceis",
+      "ahmet_pasa",
+      "hamidiye",
+      "mahmudiye",
+      "nakkas",
+      "kurtdere",
+      "gazibayir",
+      "yassioren",
+      "deliyunus"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "durusu",
+      "karaburun"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "via": [
+      "kurtdere",
+      "orcunlu",
+      "canakca",
+      "dagyenice",
+      "yazlik"
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "kalfa",
+      "subasi",
+      "izzettin",
+      "catalca_station",
+      "kel_tepe",
+      "arnautkoy"
+     ]
+    }
+   ],
+   "hot": [
+    "bcekmece_bay",
+    "kalfa"
+   ],
+   "frame": [
+    "kalfa",
+    "yazlik",
+    "lake_terkos",
+    "lake_bcekmece",
+    "karaburun",
+    "hadimkoy",
+    "buyukcekmece",
+    "arnautkoy",
+    "catalca",
+    "bcekmece_bay",
+    "black_sea",
+    "akalan"
+   ],
+   "held": {
+    "turkish": [
+     "hadimkoy",
+     "buyukcekmece",
+     "bahceis",
+     "ahmet_pasa",
+     "hamidiye",
+     "mahmudiye",
+     "nakkas",
+     "kurtdere",
+     "gazibayir",
+     "yassioren",
+     "deliyunus",
+     "durusu",
+     "karaburun",
+     "orcunlu",
+     "canakca",
+     "dagyenice",
+     "yazlik"
+    ],
+    "bulgarian": [
+     "catalca",
+     "catalca_station",
+     "karasu",
+     "izzettin",
+     "subasi",
+     "kalfa",
+     "kel_tepe",
+     "arnautkoy"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-11-04",
+   "time": "05:00",
+   "title_el": "Έφοδος μέσα στην ομίχλη",
+   "text_el": "Στις 5 το πρωί, ακόμη στο σκοτάδι και μέσα σε πυκνή ομίχλη, οι βουλγαρικές μεραρχίες εξόρμησαν κατά των θέσεων του Γενίκιοϊ, του Κατιρτζή και του Καρασού. Η 3η Βαλκανική, αποδεκατισμένη από τη χολέρα, έκανε την κύρια επίθεση στη βόρεια πτέρυγα: πήρε το Λαζάρκιοϊ και τα γύρω υψώματα και οχυρώθηκε κάτω από σφοδρά πυρά. Το 4ο Σύνταγμα Πλέβνας κατέλαβε ένα έργο κοντά στο Τσανάκτσα, αλλά η 9η σταμάτησε 300–400 βήματα πριν από τα οχυρά. Η 6η πέρασε το ρέμα και έφτασε 600–700 βήματα από τα Χαμιδιέ. Η 1η, στα νότια, καθηλώθηκε από τα διασταυρούμενα πυρά της Μπαχτσεΐς, της Γκιούρ Ταμπιά και των Χαμιδιέ. Ως τις 9 το πρωί το πεζικό είχε κολλήσει στο έδαφος.",
+   "units": [
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο της Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "hadimkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_c1",
+     "side": "turkish",
+     "name_el": "1ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.578,
+     "lat": 41.128,
+     "status": "holding"
+    },
+    {
+     "id": "tr_c2",
+     "side": "turkish",
+     "name_el": "2ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.582,
+     "lat": 41.18,
+     "status": "holding"
+    },
+    {
+     "id": "tr_c3",
+     "side": "turkish",
+     "name_el": "3ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.605,
+     "lat": 41.255,
+     "status": "holding"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Εφεδρικά σώματα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.628,
+     "lat": 41.205,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_bahceis",
+     "side": "turkish",
+     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bahceis",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ahmet",
+     "side": "turkish",
+     "name_el": "Οχυρό Αχμέτ πασά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ahmet_pasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "Οχυρά Χαμιδιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "hamidiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mahmudiye",
+     "side": "turkish",
+     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "mahmudiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kurtdere",
+     "side": "turkish",
+     "name_el": "Οχυρό Κιουρτντερέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kurtdere",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gazibayir",
+     "side": "turkish",
+     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "gazibayir",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ileri",
+     "side": "turkish",
+     "name_el": "Ιλερί Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ileri_tabya",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fleet",
+     "side": "turkish",
+     "name_el": "Θωρηκτά Μπαρμπαρός και Μεσουντιέ",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "bcekmece_bay",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ships_bs",
+     "side": "turkish",
+     "name_el": "Πλοία στον Εύξεινο",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "black_sea",
+     "status": "holding"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Βαλκανική",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "yazlik",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "canakca",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Βιδινίου",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 28.538,
+     "lat": 41.16,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Σόφιας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "katirci",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arnautkoy",
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "akalan",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Πρεσλάβας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "gokceali",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_art",
+     "side": "bulgarian",
+     "name_el": "Βουλγαρικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 28.486,
+     "lat": 41.17,
+     "status": "firing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_3div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "kalfa",
+      "dagyenice",
+      "yazlik"
+     ]
+    },
+    {
+     "unit": "bg_9div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "subasi",
+      "canakca"
+     ]
+    },
+    {
+     "unit": "bg_6div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "izzettin",
+      "hamidiye"
+     ]
+    },
+    {
+     "unit": "bg_1div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "catalca_station",
+      "katirci"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lake_bcekmece_n",
+      "bahceis",
+      "ahmet_pasa",
+      "hamidiye",
+      "mahmudiye",
+      "nakkas",
+      "kurtdere",
+      "gazibayir",
+      "yassioren",
+      "deliyunus"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "durusu",
+      "karaburun"
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "yazlik",
+      "canakca",
+      "izzettin",
+      "katirci"
+     ]
+    }
+   ],
+   "hot": [
+    "yazlik",
+    "canakca",
+    "hamidiye",
+    "katirci"
+   ],
+   "frame": [
+    "dagyenice",
+    "yazlik",
+    "ileri_tabya",
+    "yassioren",
+    "hadimkoy",
+    "bahceis",
+    "katirci",
+    "catalca_station",
+    "subasi",
+    "izzettin",
+    "kalfa"
+   ],
+   "held": {
+    "turkish": [
+     "hadimkoy",
+     "buyukcekmece",
+     "bahceis",
+     "ahmet_pasa",
+     "hamidiye",
+     "mahmudiye",
+     "nakkas",
+     "kurtdere",
+     "gazibayir",
+     "yassioren",
+     "deliyunus",
+     "durusu",
+     "karaburun",
+     "orcunlu",
+     "ileri_tabya"
+    ],
+    "bulgarian": [
+     "catalca",
+     "catalca_station",
+     "karasu",
+     "izzettin",
+     "subasi",
+     "kalfa",
+     "kel_tepe",
+     "arnautkoy",
+     "dagyenice",
+     "yazlik",
+     "canakca"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-11-04",
+   "time": "13:30",
+   "title_el": "Τα κανόνια του στόλου",
+   "text_el": "Το οθωμανικό πυροβολικό, με μεγαλύτερο βεληνεκές, είχε πάρει το πάνω χέρι από τις βουλγαρικές πυροβολαρχίες. Στις 13:30 μπήκαν στη μάχη και τα θωρηκτά από τον κόλπο του Μπουγιούκ Τσεκμετζέ, στηρίζοντας το 1ο Σώμα με παρατηρητές στην ξηρά. Η σκόπευση ήταν κακή, όμως οι βροντές των βαριών πυροβόλων ανέβασαν το ηθικό των αμυνομένων. Τις ίδιες μέρες οι οβίδες τους χτύπησαν και τις βουλγαρικές προφυλακές στη ράχη δυτικά της λίμνης, έβαλαν φωτιά σε δύο χωριά και γκρέμισαν καμάρες της παλιάς γέφυρας. Γύρω στις 5 το απόγευμα οθωμανικές αντεπιθέσεις έσπρωξαν πολλά βουλγαρικά τμήματα πίσω, προς τις αφετηρίες τους.",
+   "units": [
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο της Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "hadimkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_c1",
+     "side": "turkish",
+     "name_el": "1ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.578,
+     "lat": 41.128,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_c2",
+     "side": "turkish",
+     "name_el": "2ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.582,
+     "lat": 41.18,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_c3",
+     "side": "turkish",
+     "name_el": "3ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.605,
+     "lat": 41.255,
+     "status": "holding"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Εφεδρικά σώματα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.628,
+     "lat": 41.205,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_bahceis",
+     "side": "turkish",
+     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bahceis",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ahmet",
+     "side": "turkish",
+     "name_el": "Οχυρό Αχμέτ πασά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ahmet_pasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "Οχυρά Χαμιδιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "hamidiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mahmudiye",
+     "side": "turkish",
+     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "mahmudiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kurtdere",
+     "side": "turkish",
+     "name_el": "Οχυρό Κιουρτντερέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kurtdere",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gazibayir",
+     "side": "turkish",
+     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "gazibayir",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ileri",
+     "side": "turkish",
+     "name_el": "Ιλερί Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ileri_tabya",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fleet",
+     "side": "turkish",
+     "name_el": "Θωρηκτά Μπαρμπαρός και Μεσουντιέ",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "bcekmece_bay",
+     "status": "firing"
+    },
+    {
+     "id": "tr_ships_bs",
+     "side": "turkish",
+     "name_el": "Πλοία στον Εύξεινο",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "black_sea",
+     "status": "holding"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Βαλκανική",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "yazlik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "canakca",
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Βιδινίου",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 28.528,
+     "lat": 41.163,
+     "status": "holding"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Σόφιας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 28.525,
+     "lat": 41.138,
+     "status": "holding"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arnautkoy",
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "akalan",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Πρεσλάβας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "gokceali",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_art",
+     "side": "bulgarian",
+     "name_el": "Βουλγαρικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 28.486,
+     "lat": 41.17,
+     "status": "firing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_fleet",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "bcekmece_bay",
+      "kel_tepe"
+     ]
+    },
+    {
+     "unit": "tr_fleet",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "bcekmece_bay",
+      "katirci"
+     ]
+    },
+    {
+     "unit": "tr_c1",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "ahmet_pasa",
+      "katirci"
+     ]
+    },
+    {
+     "unit": "tr_c2",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "mahmudiye",
+      "izzettin"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lake_bcekmece_n",
+      "bahceis",
+      "ahmet_pasa",
+      "hamidiye",
+      "mahmudiye",
+      "nakkas",
+      "kurtdere",
+      "gazibayir",
+      "yassioren",
+      "deliyunus"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "durusu",
+      "karaburun"
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "yazlik",
+      "canakca",
+      "izzettin",
+      "katirci"
+     ]
+    }
+   ],
+   "hot": [
+    "bcekmece_bay",
+    "katirci"
+   ],
+   "frame": [
+    "izzettin",
+    "hamidiye",
+    "hadimkoy",
+    "catalca_station",
+    "kel_tepe",
+    "arnautkoy",
+    "bcekmece_bay",
+    "buyukcekmece"
+   ],
+   "held": {
+    "turkish": [
+     "hadimkoy",
+     "buyukcekmece",
+     "bahceis",
+     "ahmet_pasa",
+     "hamidiye",
+     "mahmudiye",
+     "nakkas",
+     "kurtdere",
+     "gazibayir",
+     "yassioren",
+     "deliyunus",
+     "durusu",
+     "karaburun",
+     "orcunlu",
+     "ileri_tabya"
+    ],
+    "bulgarian": [
+     "catalca",
+     "catalca_station",
+     "karasu",
+     "izzettin",
+     "subasi",
+     "kalfa",
+     "kel_tepe",
+     "arnautkoy",
+     "dagyenice",
+     "yazlik",
+     "canakca"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-11-05",
+   "time": "01:00",
+   "title_el": "Νυχτερινή έφοδος στην Ιλερί Ταμπιά",
+   "text_el": "Τη νύχτα οι Βούλγαροι ξαναδοκίμασαν. Γύρω στη μία μετά τα μεσάνυχτα το 29ο Σύνταγμα Γιάμπολ της 3ης Μεραρχίας γλίστρησε μέσα στην ομίχλη ως την Ιλερί Ταμπιά, το προκεχωρημένο έργο στο ύψωμα Κιζιλτζαλί, και ξιφολόγχισε στον ύπνο το τάγμα εφέδρων της Αλάνιας: σκοτώθηκαν 7 αξιωματικοί και 157 άνδρες. Το σύνταγμα προχώρησε περίπου 500 μ. μέσα στη γραμμή. Μέσα στην ομίχλη η επιτυχία δεν έγινε γνωστή και κανείς δεν έσπευσε να τη στηρίξει. Νοτιότερα μια ταξιαρχία της Σόφιας πήρε φωλιές πολυβόλων και έφτασε 600–700 βήματα από τα οχυρά Αχμέτ πασά, Χαμιδιέ και Μαχμουντιγιέ. Τμήματα της 9ης μπήκαν στα χαρακώματα βόρεια του οχυρού Μεσελί, αλλά τα διασταυρούμενα πυρά τα έδιωξαν.",
+   "units": [
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο της Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "hadimkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_c1",
+     "side": "turkish",
+     "name_el": "1ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.578,
+     "lat": 41.128,
+     "status": "holding"
+    },
+    {
+     "id": "tr_c2",
+     "side": "turkish",
+     "name_el": "2ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.582,
+     "lat": 41.18,
+     "status": "holding"
+    },
+    {
+     "id": "tr_c3",
+     "side": "turkish",
+     "name_el": "3ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.605,
+     "lat": 41.255,
+     "status": "holding"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Εφεδρικά σώματα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.628,
+     "lat": 41.205,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_bahceis",
+     "side": "turkish",
+     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bahceis",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ahmet",
+     "side": "turkish",
+     "name_el": "Οχυρό Αχμέτ πασά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ahmet_pasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "Οχυρά Χαμιδιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "hamidiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mahmudiye",
+     "side": "turkish",
+     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "mahmudiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kurtdere",
+     "side": "turkish",
+     "name_el": "Οχυρό Κιουρτντερέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kurtdere",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gazibayir",
+     "side": "turkish",
+     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "gazibayir",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ileri",
+     "side": "turkish",
+     "name_el": "Ιλερί Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ileri_tabya",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_fleet",
+     "side": "turkish",
+     "name_el": "Θωρηκτά Μπαρμπαρός και Μεσουντιέ",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "bcekmece_bay",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ships_bs",
+     "side": "turkish",
+     "name_el": "Πλοία στον Εύξεινο",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "black_sea",
+     "status": "holding"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Βαλκανική",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "yazlik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_29reg",
+     "side": "bulgarian",
+     "name_el": "29ο Σύνταγμα Γιάμπολ",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 28.552,
+     "lat": 41.243,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "canakca",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Βιδινίου",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 28.528,
+     "lat": 41.163,
+     "status": "holding"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Σόφιας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 28.548,
+     "lat": 41.14,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arnautkoy",
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "akalan",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Πρεσλάβας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "gokceali",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_art",
+     "side": "bulgarian",
+     "name_el": "Βουλγαρικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 28.486,
+     "lat": 41.17,
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_29reg",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "yazlik",
+      "ileri_tabya"
+     ]
+    },
+    {
+     "unit": "bg_1div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "katirci",
+      "ahmet_pasa"
+     ]
+    },
+    {
+     "unit": "bg_9div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "canakca",
+      "orcunlu"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lake_bcekmece_n",
+      "bahceis",
+      "ahmet_pasa",
+      "hamidiye",
+      "mahmudiye",
+      "nakkas",
+      "kurtdere",
+      "gazibayir",
+      "yassioren",
+      "deliyunus"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "durusu",
+      "karaburun"
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "yazlik",
+      "canakca",
+      "izzettin",
+      "katirci"
+     ]
+    }
+   ],
+   "hot": [
+    "ileri_tabya"
+   ],
+   "frame": [
+    "dagyenice",
+    "yazlik",
+    "ileri_tabya",
+    "yassioren",
+    "hadimkoy",
+    "bahceis",
+    "katirci",
+    "catalca_station",
+    "subasi",
+    "izzettin"
+   ],
+   "held": {
+    "turkish": [
+     "hadimkoy",
+     "buyukcekmece",
+     "bahceis",
+     "ahmet_pasa",
+     "hamidiye",
+     "mahmudiye",
+     "nakkas",
+     "kurtdere",
+     "gazibayir",
+     "yassioren",
+     "deliyunus",
+     "durusu",
+     "karaburun",
+     "orcunlu"
+    ],
+    "bulgarian": [
+     "catalca",
+     "catalca_station",
+     "karasu",
+     "izzettin",
+     "subasi",
+     "kalfa",
+     "kel_tepe",
+     "arnautkoy",
+     "dagyenice",
+     "yazlik",
+     "canakca",
+     "ileri_tabya"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-11-05",
+   "time_el": "ξημέρωμα ως τις 16:00",
+   "title_el": "Αντεπίθεση και διαταγή για οχύρωση",
+   "text_el": "Με το φως ο Μαχμούτ Μουχτάρ πασάς οδήγησε ο ίδιος την αντεπίθεση του 3ου Σώματος στην Ιλερί Ταμπιά και τραυματίστηκε· το σώμα το ανέλαβε ο Αχμέτ Αμπούκ. Το έργο ξαναπέρασε σε οθωμανικά χέρια και περίπου 400 άνδρες του 29ου Συντάγματος σκοτώθηκαν. Στο βόρειο άκρο η 3η Βαλκανική, ενισχυμένη με ταξιαρχίες της 5ης και της 4ης, προχώρησε περίπου 4 χλμ. μέσα στην ομίχλη προς τη λίμνη Δέρκου. Οι Οθωμανοί αντεπιτίθεντο όλη μέρα σε όλο το μέτωπο. Γύρω στις 4 το απόγευμα ο Δημητρίεφ σταμάτησε την επίθεση και διέταξε οχύρωση, αν και είχε ακόμη εφεδρείες. Ο Κουτιντσέφ πίεσε λίγο ακόμη στον άξονα Χαμιδιέ–Μαχμουντιγιέ και σταμάτησε κι αυτός.",
+   "units": [
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο της Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "hadimkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_c1",
+     "side": "turkish",
+     "name_el": "1ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.578,
+     "lat": 41.128,
+     "status": "holding"
+    },
+    {
+     "id": "tr_c2",
+     "side": "turkish",
+     "name_el": "2ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.582,
+     "lat": 41.18,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_c3",
+     "side": "turkish",
+     "name_el": "3ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.605,
+     "lat": 41.255,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Εφεδρικά σώματα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.628,
+     "lat": 41.205,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_bahceis",
+     "side": "turkish",
+     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bahceis",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ahmet",
+     "side": "turkish",
+     "name_el": "Οχυρό Αχμέτ πασά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ahmet_pasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "Οχυρά Χαμιδιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "hamidiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mahmudiye",
+     "side": "turkish",
+     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "mahmudiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kurtdere",
+     "side": "turkish",
+     "name_el": "Οχυρό Κιουρτντερέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kurtdere",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gazibayir",
+     "side": "turkish",
+     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "gazibayir",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ileri",
+     "side": "turkish",
+     "name_el": "Ιλερί Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ileri_tabya",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fleet",
+     "side": "turkish",
+     "name_el": "Θωρηκτά Μπαρμπαρός και Μεσουντιέ",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "bcekmece_bay",
+     "status": "firing"
+    },
+    {
+     "id": "tr_ships_bs",
+     "side": "turkish",
+     "name_el": "Πλοία στον Εύξεινο",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "black_sea",
+     "status": "holding"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Βαλκανική",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 28.56,
+     "lat": 41.288,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_29reg",
+     "side": "bulgarian",
+     "name_el": "29ο Σύνταγμα Γιάμπολ",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 28.532,
+     "lat": 41.27,
+     "status": "routed"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "canakca",
+     "status": "holding"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Βιδινίου",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 28.535,
+     "lat": 41.165,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Σόφιας",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 28.53,
+     "lat": 41.138,
+     "status": "holding"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arnautkoy",
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "yazlik",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Πρεσλάβας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "gokceali",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_art",
+     "side": "bulgarian",
+     "name_el": "Βουλγαρικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 28.486,
+     "lat": 41.17,
+     "status": "firing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_c3",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "yassioren",
+      "ileri_tabya"
+     ]
+    },
+    {
+     "unit": "bg_29reg",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "ileri_tabya",
+      "yazlik"
+     ]
+    },
+    {
+     "unit": "bg_3div",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       28.517,
+       41.294
+      ],
+      [
+       28.562,
+       41.29
+      ]
+     ]
+    },
+    {
+     "unit": "bg_6div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "izzettin",
+      "mahmudiye"
+     ]
+    },
+    {
+     "unit": "tr_c2",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "hamidiye",
+      "izzettin"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lake_bcekmece_n",
+      "bahceis",
+      "ahmet_pasa",
+      "hamidiye",
+      "mahmudiye",
+      "nakkas",
+      "kurtdere",
+      "gazibayir",
+      "yassioren",
+      "deliyunus"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "durusu",
+      "karaburun"
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "trench",
+     "via": [
+      "yazlik",
+      "canakca",
+      "izzettin",
+      "katirci"
+     ]
+    }
+   ],
+   "hot": [
+    "ileri_tabya",
+    "mahmudiye"
+   ],
+   "frame": [
+    "dagyenice",
+    "yazlik",
+    "ileri_tabya",
+    "yassioren",
+    "hadimkoy",
+    "bahceis",
+    "katirci",
+    "catalca_station",
+    "subasi",
+    "izzettin",
+    "deliyunus"
+   ],
+   "held": {
+    "turkish": [
+     "hadimkoy",
+     "buyukcekmece",
+     "bahceis",
+     "ahmet_pasa",
+     "hamidiye",
+     "mahmudiye",
+     "nakkas",
+     "kurtdere",
+     "gazibayir",
+     "yassioren",
+     "deliyunus",
+     "durusu",
+     "karaburun",
+     "orcunlu",
+     "ileri_tabya"
+    ],
+    "bulgarian": [
+     "catalca",
+     "catalca_station",
+     "karasu",
+     "izzettin",
+     "subasi",
+     "kalfa",
+     "kel_tepe",
+     "arnautkoy",
+     "dagyenice",
+     "yazlik",
+     "canakca"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-11-20",
+   "time_el": "6–20 Νοεμβρίου",
+   "title_el": "Απαγκίστρωση και ανακωχή",
+   "text_el": "Η επίθεση κόστισε στους Βουλγάρους 1.482 νεκρούς, 9.129 τραυματίες και 1.401 αγνοούμενους, ενώ η χολέρα σκότωσε ακόμη περίπου 1.600. Οι οθωμανικές απώλειες υπολογίζονται σε 5.000–10.000. Στις 6 Νοεμβρίου οθωμανικά τμήματα προχώρησαν λίγο βόρεια της λίμνης Δέρκου και επέστρεψαν στη γραμμή. Τις επόμενες μέρες οι βουλγαρικές μεραρχίες απομακρύνθηκαν από τα οχυρά και έκαψαν τον σταθμό της Τσατάλτζας, κρατώντας όμως τα υψώματα απέναντι από τη βόρεια οθωμανική πτέρυγα. Στις 20 Νοεμβρίου υπογράφηκε ανακωχή· ο Ναζίμ και ο Σάβοφ έσφιξαν τα χέρια σε ένα βαγόνι-εστιατόριο κοντά στις γραμμές. Η Ελλάδα δεν την υπέγραψε.",
+   "units": [
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο της Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "hadimkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_c1",
+     "side": "turkish",
+     "name_el": "1ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.578,
+     "lat": 41.128,
+     "status": "holding"
+    },
+    {
+     "id": "tr_c2",
+     "side": "turkish",
+     "name_el": "2ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.582,
+     "lat": 41.18,
+     "status": "holding"
+    },
+    {
+     "id": "tr_c3",
+     "side": "turkish",
+     "name_el": "3ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.605,
+     "lat": 41.255,
+     "status": "holding"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Εφεδρικά σώματα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.628,
+     "lat": 41.205,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_bahceis",
+     "side": "turkish",
+     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bahceis",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ahmet",
+     "side": "turkish",
+     "name_el": "Οχυρό Αχμέτ πασά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ahmet_pasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "Οχυρά Χαμιδιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "hamidiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mahmudiye",
+     "side": "turkish",
+     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "mahmudiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kurtdere",
+     "side": "turkish",
+     "name_el": "Οχυρό Κιουρτντερέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kurtdere",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gazibayir",
+     "side": "turkish",
+     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "gazibayir",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ileri",
+     "side": "turkish",
+     "name_el": "Ιλερί Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ileri_tabya",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fleet",
+     "side": "turkish",
+     "name_el": "Θωρηκτά Μπαρμπαρός και Μεσουντιέ",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "bcekmece_bay",
+     "status": "holding"
+    },
+    {
+     "id": "bg_3div",
+     "side": "bulgarian",
+     "name_el": "3η Βαλκανική",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "dagyenice",
+     "status": "holding"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "subasi",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Βιδινίου",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "izzettin",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Σόφιας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "catalca",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arnautkoy",
+     "status": "holding"
+    },
+    {
+     "id": "bg_5div",
+     "side": "bulgarian",
+     "name_el": "5η Δούναβη",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "akalan",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Πρεσλάβας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "gokceali",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_9div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "canakca",
+      "subasi"
+     ]
+    },
+    {
+     "unit": "bg_6div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       28.535,
+       41.165
+      ],
+      [
+       28.503,
+       41.178
+      ]
+     ]
+    },
+    {
+     "unit": "bg_1div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "katirci",
+      "catalca_station",
+      "catalca"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lake_bcekmece_n",
+      "bahceis",
+      "ahmet_pasa",
+      "hamidiye",
+      "mahmudiye",
+      "nakkas",
+      "kurtdere",
+      "gazibayir",
+      "yassioren",
+      "deliyunus"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "durusu",
+      "karaburun"
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "yazlik",
+      "dagyenice",
+      "subasi",
+      "izzettin",
+      "catalca",
+      "kel_tepe",
+      "arnautkoy"
+     ]
+    }
+   ],
+   "hot": [
+    "catalca_station"
+   ],
+   "frame": [
+    "kalfa",
+    "yazlik",
+    "lake_terkos",
+    "lake_bcekmece",
+    "karaburun",
+    "hadimkoy",
+    "buyukcekmece",
+    "arnautkoy",
+    "catalca"
+   ],
+   "held": {
+    "turkish": [
+     "hadimkoy",
+     "buyukcekmece",
+     "bahceis",
+     "ahmet_pasa",
+     "hamidiye",
+     "mahmudiye",
+     "nakkas",
+     "kurtdere",
+     "gazibayir",
+     "yassioren",
+     "deliyunus",
+     "durusu",
+     "karaburun",
+     "orcunlu",
+     "ileri_tabya"
+    ],
+    "bulgarian": [
+     "catalca",
+     "karasu",
+     "izzettin",
+     "subasi",
+     "kalfa",
+     "dagyenice",
+     "yazlik",
+     "kel_tepe",
+     "arnautkoy"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-01-23",
+   "time_el": "23 Ιανουαρίου – 2 Φεβρουαρίου",
+   "title_el": "Η οθωμανική επίθεση του χειμώνα",
+   "text_el": "Η ανακωχή έληξε στις 21 Ιανουαρίου 1913. Η Στρατιά της Τσατάλτζας του Αχμέτ Αμπούκ έπρεπε να καθηλώσει τους Βουλγάρους, ενώ το κύριο χτύπημα θα δινόταν στο Μπουλαΐρ και στο Σαρκιοΐ. Μπροστά της στεκόταν η 10η Μεραρχία με τρεις ταξιαρχίες της 4ης και της 9ης, υπό τον Κλίμεντ Μπογιάτζιεφ. Στις 23 Ιανουαρίου οι Οθωμανοί χτύπησαν τη βόρεια πτέρυγα και στις 24 διέσπασαν την 10η δίπλα στη λίμνη, στήνοντας προγεφύρωμα στη δυτική όχθη. Στις 27 η 10η άφησε το Αρναούτκιοϊ και στις 28 η 4η πέρασε στη δεύτερη, οχυρωμένη γραμμή, όπως προέβλεπε το βουλγαρικό σχέδιο. Οι Οθωμανοί κέρδισαν 10–15 χλμ. Νέες επιθέσεις ως τις 2 Φεβρουαρίου αποκρούστηκαν, και οι χιονοθύελλες πάγωσαν το μέτωπο.",
+   "units": [
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο της Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "hadimkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bahceis",
+     "side": "turkish",
+     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bahceis",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ahmet",
+     "side": "turkish",
+     "name_el": "Οχυρό Αχμέτ πασά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ahmet_pasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "Οχυρά Χαμιδιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "hamidiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mahmudiye",
+     "side": "turkish",
+     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "mahmudiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kurtdere",
+     "side": "turkish",
+     "name_el": "Οχυρό Κιουρτντερέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kurtdere",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gazibayir",
+     "side": "turkish",
+     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "gazibayir",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ileri",
+     "side": "turkish",
+     "name_el": "Ιλερί Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ileri_tabya",
+     "status": "holding"
+    },
+    {
+     "id": "tr_n",
+     "side": "turkish",
+     "name_el": "Οθωμανοί, βόρειος τομέας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "dagyenice",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_c",
+     "side": "turkish",
+     "name_el": "Οθωμανοί, κέντρο",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "catalca",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_s",
+     "side": "turkish",
+     "name_el": "Οθωμανοί, νότιος τομέας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "arnautkoy",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_4div",
+     "side": "bulgarian",
+     "name_el": "4η Πρεσλάβας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kalfa",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "akalan",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_10div",
+     "side": "bulgarian",
+     "name_el": "10η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arab_tepe",
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_n",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "ileri_tabya",
+      "canakca",
+      "dagyenice"
+     ]
+    },
+    {
+     "unit": "tr_c",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "hamidiye",
+      "izzettin",
+      "catalca"
+     ]
+    },
+    {
+     "unit": "tr_s",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "buyukcekmece",
+      "arnautkoy"
+     ]
+    },
+    {
+     "unit": "bg_4div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "yazlik",
+      "dagyenice",
+      "kalfa"
+     ]
+    },
+    {
+     "unit": "bg_9div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "izzettin",
+      "subasi",
+      "akalan"
+     ]
+    },
+    {
+     "unit": "bg_10div",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       28.532,
+       41.032
+      ],
+      [
+       28.455,
+       41.042
+      ],
+      [
+       28.41,
+       41.056
+      ],
+      [
+       28.367,
+       41.062
+      ],
+      [
+       28.3,
+       41.09
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lake_bcekmece_n",
+      "bahceis",
+      "ahmet_pasa",
+      "hamidiye",
+      "mahmudiye",
+      "nakkas",
+      "kurtdere",
+      "gazibayir",
+      "yassioren",
+      "deliyunus"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "durusu",
+      "karaburun"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "celep",
+      "tarfa",
+      "dagyenice",
+      "subasi",
+      "incegiz",
+      "elbasan",
+      "ortakoy",
+      "selimpasa"
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "ormanli",
+      "ciftlikkoy",
+      "kalfa",
+      "akalan",
+      "kabakca_st",
+      "kadikoy",
+      "arab_tepe"
+     ]
+    }
+   ],
+   "hot": [
+    "arnautkoy",
+    "dagyenice"
+   ],
+   "frame": [
+    "karacakoy",
+    "ormanli",
+    "lake_terkos",
+    "hadimkoy",
+    "lake_bcekmece",
+    "buyukcekmece",
+    "arab_tepe",
+    "kadikoy",
+    "kalfa"
+   ],
+   "held": {
+    "turkish": [
+     "hadimkoy",
+     "buyukcekmece",
+     "bahceis",
+     "ahmet_pasa",
+     "hamidiye",
+     "mahmudiye",
+     "nakkas",
+     "kurtdere",
+     "gazibayir",
+     "yassioren",
+     "deliyunus",
+     "durusu",
+     "karaburun",
+     "orcunlu",
+     "ileri_tabya",
+     "canakca",
+     "yazlik",
+     "dagyenice",
+     "subasi",
+     "izzettin",
+     "catalca",
+     "catalca_station",
+     "karasu",
+     "karasu_low",
+     "incegiz",
+     "elbasan",
+     "ortakoy",
+     "selimpasa",
+     "kumburgaz",
+     "arnautkoy",
+     "kel_tepe",
+     "lahanatepe",
+     "tarfa",
+     "celep"
+    ],
+    "bulgarian": [
+     "ormanli",
+     "karacakoy",
+     "ciftlikkoy",
+     "kalfa",
+     "akalan",
+     "kabakca_st",
+     "kadikoy",
+     "arab_tepe",
+     "silivri"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-03-11",
+   "time_el": "11–13 Μαρτίου",
+   "title_el": "Η βουλγαρική αντεπίθεση του Μαρτίου",
+   "text_el": "Τον Φεβρουάριο και στις αρχές Μαρτίου οθωμανικές επιθέσεις στο Ακαλάν, στο Καντίκιοϊ και στο Αράπ Τεπέ αποκρούστηκαν. Στις 11 Μαρτίου, την ημέρα της εφόδου στην Αδριανούπολη, η 1η και η 9η Μεραρχία του Στέφαν Τόσεφ, περίπου 25.000 άνδρες απέναντι σε 50.000, πέρασαν στην επίθεση. Η 1η πήρε τους Επιβάτες, το Ιντζεγκίζ και τα υψώματα δυτικά της Τσατάλτζας, δεξιά και αριστερά του δρόμου από το Ελμπασάν. Η 2η Ταξιαρχία της 9ης πέρασε το ρέμα Σοφάς, κατέλαβε τα υψώματα του Γενίκιοϊ και, ύστερα από αλλεπάλληλες εφόδους, το Τσατάλ Τεπέ. Οι Οθωμανοί εγκατέλειψαν την Τσατάλτζα και ως τις 13 Μαρτίου είχαν συμπτυχθεί πίσω από τον Καρασού. Εκείνη τη μέρα τα θωρηκτά Μπαρμπαρός και Τουργκούτ Ρέις έβαλλαν από τη θάλασσα κατά της 1ης Μεραρχίας.",
+   "units": [
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο της Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "hadimkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bahceis",
+     "side": "turkish",
+     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bahceis",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ahmet",
+     "side": "turkish",
+     "name_el": "Οχυρό Αχμέτ πασά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ahmet_pasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "Οχυρά Χαμιδιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "hamidiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mahmudiye",
+     "side": "turkish",
+     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "mahmudiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kurtdere",
+     "side": "turkish",
+     "name_el": "Οχυρό Κιουρτντερέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kurtdere",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gazibayir",
+     "side": "turkish",
+     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "gazibayir",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ileri",
+     "side": "turkish",
+     "name_el": "Ιλερί Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ileri_tabya",
+     "status": "holding"
+    },
+    {
+     "id": "tr_n",
+     "side": "turkish",
+     "name_el": "Οθωμανοί, βόρειος τομέας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "canakca",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_c",
+     "side": "turkish",
+     "name_el": "Οθωμανοί, κέντρο",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "catalca_station",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_s",
+     "side": "turkish",
+     "name_el": "Οθωμανοί, νότιος τομέας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "arnautkoy",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_fleet13",
+     "side": "turkish",
+     "name_el": "Θωρηκτά Μπαρμπαρός και Τουργκούτ Ρέις",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "marmara_w",
+     "status": "firing"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "dagyenice",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Σόφιας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "catalca_heights",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_1div_s",
+     "side": "bulgarian",
+     "name_el": "1η Σόφιας (νότια πτέρυγα)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "kumburgaz",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Βιδινίου",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "ortakoy",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_9div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "akalan",
+      "dagyenice"
+     ]
+    },
+    {
+     "unit": "bg_1div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "via": [
+      "kadikoy",
+      "elbasan",
+      "catalca_heights"
+     ]
+    },
+    {
+     "unit": "bg_1div_s",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       28.3,
+       41.09
+      ],
+      [
+       28.367,
+       41.062
+      ],
+      [
+       28.41,
+       41.056
+      ],
+      [
+       28.452,
+       41.04
+      ]
+     ]
+    },
+    {
+     "unit": "tr_c",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "catalca",
+      "catalca_station"
+     ]
+    },
+    {
+     "unit": "tr_n",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "dagyenice",
+      "canakca"
+     ]
+    },
+    {
+     "unit": "tr_s",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       28.375,
+       41.07
+      ],
+      [
+       28.42,
+       41.066
+      ],
+      [
+       28.465,
+       41.05
+      ],
+      [
+       28.528,
+       41.04
+      ]
+     ]
+    },
+    {
+     "unit": "tr_fleet13",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "marmara_w",
+      "selimpasa"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lake_bcekmece_n",
+      "bahceis",
+      "ahmet_pasa",
+      "hamidiye",
+      "mahmudiye",
+      "nakkas",
+      "kurtdere",
+      "gazibayir",
+      "yassioren",
+      "deliyunus"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "durusu",
+      "karaburun"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "yazlik",
+      "canakca",
+      "izzettin",
+      "catalca_station",
+      "katirci",
+      "lake_bcekmece_n"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       28.536,
+       41.064
+      ],
+      [
+       28.522,
+       41.048
+      ],
+      [
+       28.512,
+       41.03
+      ],
+      [
+       28.512,
+       41.012
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "dagyenice",
+      "subasi",
+      "karasu",
+      "karasu_low",
+      "lahanatepe",
+      "kel_tepe",
+      "kumburgaz"
+     ]
+    }
+   ],
+   "hot": [
+    "catalca",
+    "catalca_heights",
+    "dagyenice",
+    "selimpasa"
+   ],
+   "frame": [
+    "kalfa",
+    "yazlik",
+    "hadimkoy",
+    "buyukcekmece",
+    "arab_tepe",
+    "kadikoy",
+    "akalan"
+   ],
+   "held": {
+    "turkish": [
+     "hadimkoy",
+     "buyukcekmece",
+     "bahceis",
+     "ahmet_pasa",
+     "hamidiye",
+     "mahmudiye",
+     "nakkas",
+     "kurtdere",
+     "gazibayir",
+     "yassioren",
+     "deliyunus",
+     "durusu",
+     "karaburun",
+     "orcunlu",
+     "ileri_tabya",
+     "canakca",
+     "yazlik",
+     "izzettin",
+     "catalca_station",
+     "katirci",
+     "arnautkoy"
+    ],
+    "bulgarian": [
+     "ormanli",
+     "karacakoy",
+     "ciftlikkoy",
+     "kalfa",
+     "akalan",
+     "kabakca_st",
+     "kadikoy",
+     "arab_tepe",
+     "silivri",
+     "dagyenice",
+     "subasi",
+     "gokceali",
+     "incegiz",
+     "elbasan",
+     "catalca",
+     "catalca_heights",
+     "karasu",
+     "karasu_low",
+     "ortakoy",
+     "selimpasa",
+     "kumburgaz",
+     "kel_tepe",
+     "lahanatepe"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-03-15",
+   "time_el": "15 Μαρτίου – 1 Απριλίου",
+   "title_el": "Αρναούτκιοϊ, Κουμπουργάζ και ανακωχή",
+   "text_el": "Στο προγεφύρωμα του Μπουγιούκ Τσεκμετζέ οι Οθωμανοί είχαν οχυρώσει τα έργα του Αρναούτκιοϊ και είχαν φέρει το 10ο Σώμα από το Σαρκιοΐ. Τη νύχτα της 15ης Μαρτίου το 37ο Σύνταγμα πήρε μέρος των έργων, αλλά τα γειτονικά τμήματα σταμάτησαν. Με πυρά από τρεις πλευρές, και από τη θάλασσα, έχασε σχεδόν το ένα τέταρτο της δύναμής του και αποσύρθηκε. Στις 17–18 Μαρτίου η οθωμανική αντεπίθεση προς το Κουμπουργάζ σταμάτησε στις εφεδρείες της 6ης Μεραρχίας. Τον Μάρτιο οι Βούλγαροι έχασαν περίπου 2.670 άνδρες και μέτρησαν 2.006 οθωμανικούς νεκρούς. Το μέτωπο πάγωσε στον κάτω Καρασού και στη Λαχανά Τεπέ, και την 1η Απριλίου υπογράφηκε νέα ανακωχή. Η γραμμή της Τσατάλτζας δεν έπεσε ποτέ και έμεινε οθωμανική.",
+   "units": [
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο της Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "hadimkoy",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bahceis",
+     "side": "turkish",
+     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "bahceis",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ahmet",
+     "side": "turkish",
+     "name_el": "Οχυρό Αχμέτ πασά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ahmet_pasa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hamidiye",
+     "side": "turkish",
+     "name_el": "Οχυρά Χαμιδιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "hamidiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mahmudiye",
+     "side": "turkish",
+     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "mahmudiye",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kurtdere",
+     "side": "turkish",
+     "name_el": "Οχυρό Κιουρτντερέ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kurtdere",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gazibayir",
+     "side": "turkish",
+     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "gazibayir",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ileri",
+     "side": "turkish",
+     "name_el": "Ιλερί Ταμπιά",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "ileri_tabya",
+     "status": "holding"
+    },
+    {
+     "id": "tr_n",
+     "side": "turkish",
+     "name_el": "Οθωμανοί, βόρειος τομέας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "canakca",
+     "status": "holding"
+    },
+    {
+     "id": "tr_c",
+     "side": "turkish",
+     "name_el": "Οθωμανοί, κέντρο",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "catalca_station",
+     "status": "holding"
+    },
+    {
+     "id": "tr_s",
+     "side": "turkish",
+     "name_el": "Οθωμανοί, νότιος τομέας",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "arnautkoy",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_c10",
+     "side": "turkish",
+     "name_el": "10ο Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 28.545,
+     "lat": 41.042,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_fleet13",
+     "side": "turkish",
+     "name_el": "Θωρηκτά Μπαρμπαρός και Τουργκούτ Ρέις",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "marmara_w",
+     "status": "firing"
+    },
+    {
+     "id": "bg_9div",
+     "side": "bulgarian",
+     "name_el": "9η Πλέβνας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "dagyenice",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1div",
+     "side": "bulgarian",
+     "name_el": "1η Σόφιας",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "catalca_heights",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1div_s",
+     "side": "bulgarian",
+     "name_el": "1η Σόφιας (νότια πτέρυγα)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "lahanatepe",
+     "status": "holding"
+    },
+    {
+     "id": "bg_37reg",
+     "side": "bulgarian",
+     "name_el": "37ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 28.49,
+     "lat": 41.045,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_6div",
+     "side": "bulgarian",
+     "name_el": "6η Βιδινίου",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 28.44,
+     "lat": 41.055,
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_37reg",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       28.47,
+       41.046
+      ],
+      [
+       28.527,
+       41.038
+      ]
+     ]
+    },
+    {
+     "unit": "tr_fleet13",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       28.44,
+       41.008
+      ],
+      [
+       28.505,
+       41.04
+      ]
+     ]
+    },
+    {
+     "unit": "tr_s",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       28.528,
+       41.027
+      ],
+      [
+       28.465,
+       41.038
+      ]
+     ]
+    },
+    {
+     "unit": "bg_6div",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       28.44,
+       41.055
+      ],
+      [
+       28.458,
+       41.041
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "lake_bcekmece_n",
+      "bahceis",
+      "ahmet_pasa",
+      "hamidiye",
+      "mahmudiye",
+      "nakkas",
+      "kurtdere",
+      "gazibayir",
+      "yassioren",
+      "deliyunus"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "durusu",
+      "karaburun"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "yazlik",
+      "canakca",
+      "izzettin",
+      "catalca_station",
+      "katirci",
+      "lake_bcekmece_n"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "trench",
+     "path": [
+      [
+       28.536,
+       41.064
+      ],
+      [
+       28.522,
+       41.048
+      ],
+      [
+       28.512,
+       41.03
+      ],
+      [
+       28.512,
+       41.012
+      ]
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "dagyenice",
+      "subasi",
+      "karasu",
+      "karasu_low",
+      "lahanatepe",
+      "kel_tepe",
+      "kumburgaz"
+     ]
+    }
+   ],
+   "hot": [
+    "arnautkoy",
+    "kumburgaz"
+   ],
+   "frame": [
+    "izzettin",
+    "hadimkoy",
+    "buyukcekmece",
+    "kumburgaz",
+    "marmara_w",
+    "catalca_heights",
+    "lahanatepe"
+   ],
+   "held": {
+    "turkish": [
+     "hadimkoy",
+     "buyukcekmece",
+     "bahceis",
+     "ahmet_pasa",
+     "hamidiye",
+     "mahmudiye",
+     "nakkas",
+     "kurtdere",
+     "gazibayir",
+     "yassioren",
+     "deliyunus",
+     "durusu",
+     "karaburun",
+     "orcunlu",
+     "ileri_tabya",
+     "canakca",
+     "yazlik",
+     "izzettin",
+     "catalca_station",
+     "katirci",
+     "arnautkoy"
+    ],
+    "bulgarian": [
+     "ormanli",
+     "karacakoy",
+     "ciftlikkoy",
+     "kalfa",
+     "akalan",
+     "kabakca_st",
+     "kadikoy",
+     "arab_tepe",
+     "silivri",
+     "dagyenice",
+     "subasi",
+     "gokceali",
+     "incegiz",
+     "elbasan",
+     "catalca",
+     "catalca_heights",
+     "karasu",
+     "karasu_low",
+     "ortakoy",
+     "selimpasa",
+     "kumburgaz",
+     "kel_tepe",
+     "lahanatepe"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  {
+   "title": "Αγγλική Βικιπαίδεια: First Battle of Çatalca",
+   "url": "https://en.wikipedia.org/wiki/First_Battle_of_%C3%87atalca"
+  },
+  {
+   "title": "Αγγλική Βικιπαίδεια: Second Battle of Çatalca",
+   "url": "https://en.wikipedia.org/wiki/Second_Battle_of_%C3%87atalca"
+  },
+  {
+   "title": "Βουλγαρική Βικιπαίδεια: Битка при Чаталджа (1912)",
+   "url": "https://bg.wikipedia.org/wiki/Битка_при_Чаталджа_(1912)"
+  },
+  {
+   "title": "Βουλγαρική Βικιπαίδεια: Битка при Чаталджа (11–18 март 1913)",
+   "url": "https://bg.wikipedia.org/wiki/Битка_при_Чаталджа_(11-18_март_1913)"
+  },
+  {
+   "title": "Τουρκική Βικιπαίδεια: Birinci Çatalca Muharebesi",
+   "url": "https://tr.wikipedia.org/wiki/Birinci_Çatalca_Muharebesi"
+  },
+  {
+   "title": "Τουρκική Βικιπαίδεια: İkinci Çatalca Muharebesi",
+   "url": "https://tr.wikipedia.org/wiki/İkinci_Çatalca_Muharebesi"
+  },
+  {
+   "title": "Ρωσική Βικιπαίδεια: Чаталджинское сражение",
+   "url": "https://ru.wikipedia.org/wiki/Чаталджинское_сражение"
+  },
+  {
+   "title": "Ρωσική Βικιπαίδεια: Второе сражение при Чаталдже",
+   "url": "https://ru.wikipedia.org/wiki/Второе_сражение_при_Чаталдже"
+  },
+  {
+   "title": "Ρωσική Βικιπαίδεια: Третье сражение при Чаталдже",
+   "url": "https://ru.wikipedia.org/wiki/Третье_сражение_при_Чаталдже"
+  },
+  {
+   "title": "Ρωσική Βικιπαίδεια: Четвёртое сражение при Чаталдже",
+   "url": "https://ru.wikipedia.org/wiki/Четвёртое_сражение_при_Чаталдже"
+  },
+  {
+   "title": "Αγγλική Βικιπαίδεια: Ottoman battleship Barbaros Hayreddin",
+   "url": "https://en.wikipedia.org/wiki/Ottoman_battleship_Barbaros_Hayreddin"
+  },
+  {
+   "title": "Αγγλική Βικιπαίδεια: Ottoman battleship Mesudiye",
+   "url": "https://en.wikipedia.org/wiki/Ottoman_battleship_Mesudiye"
+  },
+  {
+   "title": "Bulgarian Artillery: η μάχη της Τσατάλτζας (1912)",
+   "url": "https://bulgarianartillery.it/Bulgarian%20Artillery%201/Testi/T_Chataldzha.htm"
+  },
+  {
+   "title": "Bulgarian Artillery: διάταξη μάχης, Τσατάλτζα 1913",
+   "url": "https://bulgarianartillery.it/Bulgarian%20Artillery%201/T_OOB/Balkan%20war_Turkey_Chataldzha_1913.htm"
+  },
+  {
+   "title": "E. Ashmead-Bartlett, With the Turks in Thrace (1913), archive.org",
+   "url": "https://archive.org/stream/withturksinthrac00ashmuoft/withturksinthrac00ashmuoft_djvu.txt"
+  },
+  {
+   "title": "Lionel James, With the Conquered Turk (1913), archive.org",
+   "url": "https://archive.org/stream/withconqueredtur00jamerich/withconqueredtur00jamerich_djvu.txt"
+  },
+  {
+   "title": "OpenStreetMap (Overpass, Nominatim) και Wikidata για τις συντεταγμένες",
+   "url": "https://www.openstreetmap.org/"
+  }
+ ],
+ "date_notes": "Πρώτη μάχη: όλες οι πηγές δίνουν 4–5 Νοεμβρίου 1912 π.η. (17–18 Νοεμβρίου ν.η.), σε συμφωνία με το w1_catalca. Τα θωρηκτά έφτασαν στο Μπουγιούκ Τσεκμετζέ στις 2 Νοεμβρίου π.η. (15 ν.η.) και μπήκαν στη μάχη στις 13:30 της 4ης (αγγλική Βικιπαίδεια). Η ώρα της νυχτερινής εφόδου στην Ιλερί Ταμπιά (περίπου 01:00 της 5ης) και η διακοπή της επίθεσης γύρω στις 16:00 της 5ης ακολουθούν την τουρκική και την αγγλική Βικιπαίδεια· η βουλγαρική Βικιπαίδεια βάζει τη διαταγή για στάση αμέσως μετά τις νυχτερινές εφόδους. Για το τέλος της μάχης η βουλγαρική Βικιπαίδεια γράφει ότι οι Βούλγαροι γύρισαν στις αφετηρίες τους, ενώ η τουρκική ότι υποχώρησαν 15–20 χλμ. τη νύχτα της 5ης· η κάρτα w1_catalca_second δίνει την ίδια απόσταση για τη σκόπιμη σύμπτυξη του Ιανουαρίου 1913. Ο χάρτης ακολουθεί τον Ashmead-Bartlett: στις 8 Νοεμβρίου οι Βούλγαροι είχαν αφήσει τα οχυρά, είχαν κάψει τον σταθμό της Τσατάλτζας και κρατούσαν τα υψώματα απέναντι από τη βόρεια οθωμανική πτέρυγα. Η ανακωχή της 20ής Νοεμβρίου π.η. (3 Δεκεμβρίου ν.η.) συμφωνεί με το w1_armistice_1912. Δεύτερη μάχη: το w1_catalca_second αρχίζει στις 7 Φεβρουαρίου 1913 π.η. (20 Φεβρουαρίου ν.η., όπως η αγγλική Βικιπαίδεια) και τελειώνει στις 21 Μαρτίου π.η. Η ρωσική και η τουρκική Βικιπαίδεια τοποθετούν την οθωμανική επίθεση στις 5–15 Φεβρουαρίου ν.η., δηλαδή 23 Ιανουαρίου – 2 Φεβρουαρίου π.η., μαζί με την επιχείρηση του Μπουλαΐρ (26 Ιανουαρίου π.η., κάρτα)· η ιστορία ακολουθεί αυτή τη χρονολόγηση. Η ρωσική Βικιπαίδεια χωρίζει τις μάχες σε δεύτερη (23 Ιανουαρίου – 2 Φεβρουαρίου π.η.), τρίτη (5–8 Μαρτίου π.η., 18–21 Μαρτίου ν.η.) και τέταρτη (11–18 Μαρτίου π.η., 24–31 Μαρτίου ν.η.). Η αγγλική Βικιπαίδεια (θωρηκτό Μπαρμπαρός) δίνει πυρά στις 26 και 30 Μαρτίου ν.η., δηλαδή 13 και 17 Μαρτίου π.η. Η ανακωχή της 1ης Απριλίου π.η. συμφωνεί με το w1_armistice_april_1913. Κανένα γεγονός δεν άλλαξε.",
+ "notes": "Η αφήγηση της πρώτης μάχης στηρίζεται στη βουλγαρική, την τουρκική, την αγγλική και τη ρωσική Βικιπαίδεια, ελεγμένη με τους ανταποκριτές Ashmead-Bartlett και Lionel James, που ήταν στην οθωμανική πλευρά. Η δεύτερη μάχη στηρίζεται κυρίως στη ρωσική Βικιπαίδεια, ελεγμένη με την τουρκική, τη βουλγαρική και την κάρτα. Θέσεις οχυρών: τα Χαμιδιέ μπήκαν στο ύψωμα Büyükhamidiye Tepe. Ο Αχμέτ πασάς μπήκε στο ύψωμα Ahmetsırrıpaşa Tepe και η Μπαχτσεΐς κοντά στον σταθμό Μπαχσαγίς, και οι δύο κατά προσέγγιση. Το Μαχμουντιγιέ, το Κιουρτντερέ και το Γαζή Μπαΐρ τοποθετήθηκαν κατ' εκτίμηση με τη σειρά που δίνει ο Ashmead-Bartlett (Χαμιδιέ, Μαχμουντιγιέ, Νακκάσκιοϊ, Κιουρτντερέ, Γαζή Μπαΐρ, από τον Μαρμαρά προς τον Εύξεινο). Η Γκιούρ Ταμπιά, το οχυρό Μεσελί και το Καρακόλ δεν εντοπίστηκαν και δεν σχεδιάζονται. Η Ιλερί Ταμπιά, που ο Lionel James ονομάζει ύψωμα Κιζιλτζαλί, μπήκε στο ομώνυμο χωριό. Το Γενίκιοϊ των πηγών ταυτίστηκε κατ' εκτίμηση με το Νταγγενίτζε. Ο Καρασού ταυτίστηκε με το σημερινό Sazlı Dere, που περνά από το Karasu Çiftliği, δίπλα από τον σταθμό της Τσατάλτζας, και χύνεται στη λίμνη Μπουγιούκ Τσεκμετζέ. Το Κατιρτζή είναι η θέση Katırcı με τη γέφυρά της, μπροστά από το οχυρό Αχμέτ πασά. Το Αρναούτκιοϊ δεν βρέθηκε σε σημερινό χάρτη. Μπήκε στη δυτική πλευρά της λίμνης, απέναντι από το Μπουγιούκ Τσεκμετζέ, όπου η κάρτα βάζει το προγεφύρωμα. Το Αράπ Τεπέ μπήκε κατ' εκτίμηση ανατολικά της Σηλυβρίας. Τα υψώματα δυτικά της Τσατάλτζας μπήκαν στο Şehitlik Tepesi, πάνω στον δρόμο προς το Ελμπασάν. Το Τσατάλ Τεπέ, το ρέμα Σοφάς και η θέση «Γιαλός» της τελικής γραμμής δεν εντοπίστηκαν. Σχηματικά: η οθωμανική οχυρή γραμμή χαράσσεται από το βόρειο άκρο της λίμνης Μπουγιούκ Τσεκμετζέ ως το Ντελή Γιουνούς στη λίμνη Δέρκου. Το κομμάτι Δέρκος–Καράμπουρνου στηρίζεται στον Ashmead-Bartlett, που περιγράφει ημικύκλιο ως το Καράμπουρνου. Η προκεχωρημένη γραμμή Λαζάρκιοϊ–Τσανάκτσα–Ορτζουνλού στηρίζεται στη μνεία ότι η βόρεια άμυνα απλωνόταν 6–7 χλμ. μπροστά από τα οχυρά. Επίσης σχηματικές είναι οι θέσεις των βουλγαρικών μεραρχιών, για τις οποίες οι πηγές δίνουν μόνο τη σειρά από βορρά προς νότο, και οι θέσεις των οθωμανικών σωμάτων πίσω από τους τομείς τους. Η προέλαση της 3ης Μεραρχίας στις 5 Νοεμβρίου γίνεται, κατά τη βουλγαρική Βικιπαίδεια, «ανάμεσα στη λίμνη Δέρκου και τον Εύξεινο». Το έδαφος δεν εντοπίστηκε, και το βέλος σχεδιάζεται ανατολικά του Λαζάρκιοϊ, νότια της λίμνης. Το νυχτερινό βέλος της 9ης προς το Ορτζουνλού είναι επίσης σχηματικό. Σχηματικό είναι και το βέλος της 1ης Μεραρχίας προς το Κατιρτζή: οι πηγές αναφέρουν τις θέσεις του Κατιρτζή ανάμεσα σε όσες δέχτηκαν επίθεση, και η 1η ήταν η νοτιότερη μεραρχία. Τα βέλη του Μαρτίου 1913 είναι σχηματικά: η 1η Μεραρχία από το Καντίκιοϊ προς τα υψώματα δυτικά της Τσατάλτζας και από το Αράπ Τεπέ προς τους Επιβάτες, η 9η από το Ακαλάν προς το Γενίκιοϊ, και τα πυρά της 13ης Μαρτίου προς τους Επιβάτες. Η «νότια πτέρυγα της 1ης» είναι βοηθητική μονάδα του χάρτη για τη δεύτερη στήλη της μεραρχίας. Οι θέσεις των πλοίων είναι κατ' εκτίμηση. Τα βέλη από τη θάλασσα δείχνουν πυρά, όχι κίνηση. Το βέλος προς το Κατιρτζή είναι σχηματικό: η πηγή λέει μόνο ότι τα θωρηκτά στήριζαν το 1ο Σώμα. Τα πλοία στον Εύξεινο στηρίζονται στη ρωσική Βικιπαίδεια και στον Lionel James, που γράφουν ότι ο στόλος κάλυπτε και τα δύο άκρα. Για το 1913 οι οθωμανικές δυνάμεις εμφανίζονται ανά τομέα, γιατί οι πηγές δεν δίνουν τη διάταξή τους. Η βουλγαρική πίσω γραμμή ακολουθεί τη ρωσική Βικιπαίδεια (Καρατζάκιοϊ–Τσιφλίκκιοϊ–Ακαλάν–σταθμός Καμπάκτσα και Καντίκιοϊ–Αράπ Τεπέ). Η αριστερή της πτέρυγα φτάνει ως το Ορμανλί, όπως σε μια υποσημείωση της ίδιας πηγής, που την περνά από τα υψώματα του Καλφάκιοϊ και του Γκιοκτσεαλή. Το οθωμανικό μέτωπο του Φεβρουαρίου χαράσσεται σχηματικά από τα χωριά που η ίδια πηγή δείχνει σε οθωμανικά χέρια τον Μάρτιο (Ιντζεγκίζ, Ελμπασάν, Σουργκιούνκιοϊ, Επιβάτες). Αποκλίσεις: η βουλγαρική δύναμη στην πρώτη μάχη δίνεται 176.400 (κάρτα) ή περίπου 118.000 (βουλγαρική Βικιπαίδεια) και η οθωμανική 140.571 (κάρτα) ή 138.176 (τουρκική Βικιπαίδεια). Οι οθωμανικές απώλειες είναι 5.000–10.000 κατά τον Erickson· ο Ashmead-Bartlett μεταφέρει την οθωμανική ανακοίνωση για 700. Για την αντεπίθεση της 17ης Μαρτίου, η αγγλική Βικιπαίδεια (θωρηκτό Μπαρμπαρός) γράφει ότι κέρδισε περίπου 1.500 μ. πριν την απωθήσει η 1η Ταξιαρχία της 1ης Μεραρχίας, ενώ η ρωσική ότι τη σταμάτησαν οι εφεδρείες της 6ης Μεραρχίας. Η τουρκική Βικιπαίδεια αναφέρει τον τορπιλισμό του καταδρομικού Χαμιδιέ, που όμως έγινε έξω από τη Βάρνα, και δεν περιλήφθηκε. Η απόσταση των 30 χλμ. μετριέται σε ευθεία από τη γραμμή ως τα τείχη. Η ξενάγηση γράφει «περίπου πενήντα χιλιόμετρα», όσο περίπου απέχει η πόλη της Τσατάλτζας από το κέντρο οδικώς. Ο Ναζίμ και ο Σάβοφ στο βαγόνι-εστιατόριο: λεζάντα φωτογραφίας στον Lionel James. Ο αριθμός των 7 αξιωματικών και 157 ανδρών της Αλάνιας και των περίπου 400 νεκρών του 29ου Συντάγματος προέρχεται από την τουρκική Βικιπαίδεια."
+}

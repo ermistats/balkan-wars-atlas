@@ -381,10 +381,11 @@ function bsZones(s){
     } else if (m.kind === 'withdrawal') add(p[p.length - 1], m.side);
   }
   if (!X.length) return null;
-  const fw = Math.max(f[2] - f[0], 60), fh = Math.max(f[3] - f[1], 45);
-  const x0 = f[0] - fw * .6, y0 = f[1] - fh * .6, RW = fw * 2.2, RH = fh * 2.2;
+  // the shaded area follows the screen's shape (wide), so a tall narrow step never ends in hard side edges
+  const f0 = Math.max(f[2] - f[0], 60), h0 = Math.max(f[3] - f[1], 45), fw = Math.max(f0, h0 * 1.8), fh = Math.max(h0, f0 / 1.8);
+  const cx = (f[0] + f[2]) / 2, cy = (f[1] + f[3]) / 2, RW = fw * 2.2, RH = fh * 2.2, x0 = cx - RW / 2, y0 = cy - RH / 2;
   const c = Math.max(RW / 260, RH / 260, .75), nx = Math.ceil(RW / c), ny = Math.ceil(RH / c);
-  const R = Math.min(220, Math.max(26, .3 * Math.max(fw, fh))), R2 = R * R, A = 80;
+  const R = Math.min(220, Math.max(26, .3 * Math.max(f0, h0))), R2 = R * R, A = 80;   // reach: from the step's own frame
   const a = document.createElement('canvas'); a.width = nx; a.height = ny;
   const ax = a.getContext('2d'), im = ax.createImageData(nx, ny), D = im.data, ns = X.length, S2 = sides.length;
   const best = new Float64Array(S2), rgb = sides.map(bsRGB);
