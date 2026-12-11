@@ -554,12 +554,7 @@ function placeLabels(){
     if (o !== SELL && (o.b[2] < vx0 || o.b[0] > vx1 || o.b[3] < vy0 || o.b[1] > vy1)){ o.offView = true; continue; }
     o.offView = false;
     if (!visible(o)){ lwPut(o, false); o.placed = false; continue; }
-    let scr = sp.fs * s;
-    // every town name gets a readable minimum size; the declutter below then keeps the ones that fit,
-    // so towns stay spread evenly at every zoom (Greece's small print no longer vanishes first)
-    const boost = (o.c === 'C' ? TOWN_MIN[sp.rank] : o.c === 'I' ? ISLE_MIN[sp.rank] : 0) || MINSCR[sp.rank] || 0;
-    if (scr < boost) scr = sp.path ? Math.min(boost, scr * 2.2) : boost;
-    scr = Math.min(scr, MAXSCR[sp.rank] || 16, o.c === 'C' || o.c === 'D' ? (o.c === 'C' ? 21 : 13) : 99);
+    let scr = labScr(o, s);
     if (scr < HIDE_BELOW && o !== SELL){ lwPut(o, false); o.placed = false; continue; }
     cand.push({o, scr, pri: (o === SELL ? 1e6 : 0) + sp.rank * 100 + (o.c === 'I' ? 60 : 0) + Math.min(scr, 40) + sp.imp * 4});
   }
@@ -640,6 +635,45 @@ function labelBox(sp, fe){
   const a = sp.angle * Math.PI / 180, c = Math.cos(a), si = Math.sin(a);
   const pts = [[lx0, -H / 2], [lx1, -H / 2], [lx1, H / 2], [lx0, H / 2]].map(([x, y]) => [sp.x + x * c - y * si, sp.y + x * si + y * c]);
   return [Math.min(...pts.map(p => p[0])), Math.min(...pts.map(p => p[1])), Math.max(...pts.map(p => p[0])), Math.max(...pts.map(p => p[1]))];
+}
+// a name's screen size (px) at the scale s, before the declutter (placeLabels, and so also the baked squares)
+function labScr(o, s){
+  const sp = o.ls; let scr = sp.fs * s;
+  // every town name gets a readable minimum size; the declutter then keeps the ones that fit,
+  // so towns stay spread evenly at every zoom (Greece's small print no longer vanishes first)
+  const boost = (o.c === 'C' ? TOWN_MIN[sp.rank] : o.c === 'I' ? ISLE_MIN[sp.rank] : 0) || MINSCR[sp.rank] || 0;
+  if (scr < boost) scr = sp.path ? Math.min(boost, scr * 2.2) : boost;
+  return Math.min(scr, MAXSCR[sp.rank] || 16, o.c === 'C' || o.c === 'D' ? (o.c === 'C' ? 21 : 13) : 99);
+}
+// 3.25 baked map: the names are pictures in the squares, so a click on one fell through to the land under it. Each name
+// the squares show gets an unseen shape of the name's size as baked at this level (scale s = 2^-L), in #g-nhit under the
+// symbols and the town dots (perf.css): a click on the name opens it, a battle symbol on a name still opens the battle.
+function nameHits(s){
+  if (!G.nhit) return;
+  const pad = 2 / s;
+  for (const o of LETTER){
+    const sp = o.ls;
+    if (!o.bkPlaced || !sp){ if (o.hit) o.hit.style.display = 'none'; continue; }
+    const fe = labScr(o, s) / s;
+    if (!o.hit){
+      o.hit = svgEl(sp.path ? 'path' : 'rect', {class: 'nhit' + (sp.path ? ' p' : '')}, G.nhit);
+      if (!sp.path) o.hit.setAttribute('transform', `translate(${sp.x.toFixed(1)} ${sp.y.toFixed(1)})${sp.angle ? ` rotate(${sp.angle})` : ''}`);
+      o.hit.onmouseenter = e => showTip(o, e); o.hit.onmousemove = moveTip; o.hit.onmouseleave = hideTip;
+      o.hit.onclick = () => { if (!moved) selectLabel(o, false); };
+    }
+    if (sp.path){
+      // the name is centred on its curve; longer than the curve, it runs on past both ends
+      const ext = Math.max(0, sp.wEm * fe - sp.pathLen) / 2;
+      o.hit.setAttribute('d', ptsD((ext ? extendPath(sp.path, ext) : sp.path).map(p => [Math.round(p[0]), Math.round(p[1])])));
+      o.hit.style.strokeWidth = (fe * .95 + 2 * pad).toFixed(1);
+    } else {
+      const W = sp.wEm * fe, H = (sp.lines.length - 1) * sp.gap * fe + fe * .85;
+      const lx0 = sp.anchor === 'start' ? 0 : sp.anchor === 'end' ? -W : -W / 2;
+      o.hit.setAttribute('x', (lx0 - pad).toFixed(1)); o.hit.setAttribute('y', (-H / 2 - pad).toFixed(1));
+      o.hit.setAttribute('width', (W + 2 * pad).toFixed(1)); o.hit.setAttribute('height', (H + 2 * pad).toFixed(1));
+    }
+    o.hit.style.display = '';
+  }
 }
 // town symbols follow the lettering: a dot without its name is clutter at low zoom
 function updateTowns(){

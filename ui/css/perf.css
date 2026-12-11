@@ -85,3 +85,11 @@ body[data-focus="main"] main.dig #wbg{background-image:var(--paper-img,none);bac
 #view.baked #ovt.dig #g-boxes .lbox:not(.sel){display:inline;fill-opacity:0;stroke-opacity:0}
 #view.baked #ovt.dig #g-boxes .lbox:not(.sel):hover{fill-opacity:.14}
 #view:not(.baked) #bkcv{visibility:hidden}
+/* 3.25: the names in the squares take the click through unseen shapes of their size (carto.js nameHits), with a faint
+   tint on hover; not over the plain squares, whose names are drawn live */
+#g-nhit{display:none}
+#view.baked:not(.bkplain) #ov.dig #g-nhit{display:inline}
+.nhit{fill:#a9531f;fill-opacity:0;stroke:none;cursor:pointer;pointer-events:all}
+.nhit.p{fill:none;stroke:#a9531f;stroke-opacity:0;stroke-linecap:round;pointer-events:stroke}
+.nhit:hover{fill-opacity:.12}
+.nhit.p:hover{stroke-opacity:.12}

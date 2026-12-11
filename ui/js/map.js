@@ -58,7 +58,7 @@ function initOverlay(){
   ov.after(G.ovt);
   const mirror = () => { const c = ov.getAttribute('class') || ''; G.ovt.setAttribute('class', c); G.fill.setAttribute('class', c); };
   mirror(); new MutationObserver(mirror).observe(ov, {attributes: true, attributeFilter: ['class']});
-  for (const k of ['base', 'stage', 'army', 'sym']) G[k] = svgEl('g', {id: 'g-' + k}, ov);
+  for (const k of ['base', 'stage', 'army', 'nhit', 'sym']) G[k] = svgEl('g', {id: 'g-' + k}, ov);   // nhit: carto.js nameHits
   for (const k of ['text', 'boxes', 'texts', 'hl']) G[k] = svgEl('g', {id: 'g-' + k}, G.ovt);
 }
 
@@ -461,7 +461,7 @@ function bkWant(){
 function bkSet(on, plain = false){
   if (on === BAKED && plain === BKPLAIN) return;
   BAKED = on; BKPLAIN = on && plain;
-  view.classList.toggle('baked', on);
+  view.classList.toggle('baked', on); view.classList.toggle('bkplain', BKPLAIN);
   bkPL = '';
   if (typeof layoutLettering === 'function' && typeof LETTER !== 'undefined' && LETTER.length) layoutLettering();   // baked names off / live names on
   if (typeof fitHighlight === 'function') fitHighlight();
@@ -556,6 +556,7 @@ function bkDraw(){
     bkPL = PL; const set = new Set((LD !== null ? d.placed[LD] : f.placed && f.placed[L]) || []);
     for (const o of LETTER) o.bkPlaced = set.has(o.id);
     if (typeof updateTowns === 'function') updateTowns();
+    if (typeof nameHits === 'function') nameHits(2 ** -(LD !== null ? LD : L));   // the names in the squares take the click
   }
   // squares no longer near the view: a load still running is dropped; decoded ones are kept, the most recently used
   // first, up to the cap
