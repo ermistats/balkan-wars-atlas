@@ -326,6 +326,7 @@ function ensureTourCard(){
     else if (a === 'prev') tourPrev();
     else if (a === 'exit') exitTour();
     else if (a === 'auto') setAuto(!TOUR.auto);
+    else if (a === 't3' && typeof t3Toggle === 'function') t3Toggle();
     else if (a === 'dot') goStep(+b.dataset.i);
     else if (a === 'lang'){ setLang(b.dataset.l); tourRepaint(); }
     else if (a === 'more'){ const s = TOUR.cur.steps[TOUR.idx], eid = s.event_id || s.more_event; if (eid && evById[eid]) showInfo(() => infoEvent(evById[eid]), {key: 'e' + eid}); else if (s.place_key) showInfo(() => infoPlace(s.place_key), {key: 'p' + s.place_key}); if (isNarrow()) setSheet('half'); }
@@ -368,6 +369,7 @@ function paintTourCard(){
     <header class="tc-h">
       <div class="tc-k"><span class="tc-tour">${esc(tx(t, 'title'))}</span><span class="tc-n">${esc(tu('step'))} ${i + 1} ${esc(tu('of'))} ${n}</span></div>
       <div class="tc-tools">
+        ${t.kind === 'battle' && typeof t3Btn === 'function' ? t3Btn() : ''}
         <button class="tc-fold" data-tact="fold" title="Σύμπτυξη" aria-label="Σύμπτυξη"><svg viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg></button>
         <button class="tc-x" data-tact="exit" title="${esc(tu('exitT'))}" aria-label="${esc(tu('exit'))}"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
       </div>

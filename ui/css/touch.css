@@ -1,0 +1,49 @@
+/* touch.css (3.27): the touch mode (touch.js; Map tools «Λειτουργία αφής»). Targets of at least 44–48 px, larger
+   text in the cards, no keyboard hints. The map itself is unchanged; small targets on it get a wider tap area. */
+body.touchui{--fs-sm:15px}
+body.touchui #zoomctl.zoomctl{width:52px}
+body.touchui .zoomctl button{height:52px}
+body.touchui .zoomctl svg{width:22px;height:22px}
+body.touchui .icon-btn{width:44px;height:44px}
+body.touchui .tools-tab{min-height:48px;padding-inline:16px;font-size:15px}
+body.touchui .tools{width:340px}
+body.touchui .tools .opt,body.touchui .tools .qrow,body.touchui .tools .lr{min-height:48px;font-size:15px}
+body.touchui .tools input[type=checkbox]{width:22px;height:22px}
+body.touchui .seg button{height:44px;font-size:15px}
+body.touchui nav#tabs.tabs{height:50px}
+body.touchui nav#tabs.tabs button{height:46px;font-size:15.5px}
+body.touchui .btn{min-height:46px;font-size:15px}
+body.touchui .chip,body.touchui .chips.small .chip{height:40px;font-size:14.5px}
+body.touchui :is(.pl,.tr-row){min-height:56px}
+body.touchui .tr-rgo{width:44px;height:44px}
+body.touchui .ip,body.touchui .ip.lead{font-size:16px;line-height:1.6}
+body.touchui .tl-show{min-height:52px;font-size:16px;padding-inline:18px}
+body.touchui #timeline button{min-height:40px}
+body.touchui .sheet-handle{height:28px}
+body.touchui .legend .lg-h{min-height:44px}
+
+/* the story card */
+body.touchui .tc-p{font-size:17px;line-height:1.6}
+body.touchui .tc-t{font-size:21px}
+body.touchui .tc-b,body.touchui .tc-auto{height:50px;font-size:16px;padding-inline:12px}
+body.touchui .tc-auto span{display:none}
+body.touchui .tc-x,body.touchui .tc-fold{width:44px;height:44px}
+body.touchui .tc-x svg,body.touchui .tc-fold svg{width:22px;height:22px}
+body.touchui .tc-more{min-height:44px;font-size:15.5px}
+body.touchui .td{flex-basis:34px;min-width:26px;height:44px}
+body.touchui .td:before{width:12px;height:12px}
+body.touchui .td.on{flex-basis:44px}
+body.touchui .td.on:before{width:28px}
+body.touchui .tc-keys{display:none}
+body.touchui .bs-side{font-size:14px}
+
+/* the battle units: a wider tap area, and their card */
+.bs-hit{fill:transparent;stroke:none;transform-box:fill-box;transform-origin:center}
+body.touchui .bs-hit{transform:scale(1.4)}
+body.touchui .bs-uc{width:380px;font-size:15.5px}
+body.touchui .uc-tt b{font-size:17px}
+body.touchui .uc-x{width:44px;height:44px}
+body.touchui .ut-row{gap:8px}
+body.touchui .ut-d{width:26px;height:26px}
+body.touchui .ut-d.no{width:14px;height:4px}
+body.touchui .bs-t3 button{min-height:46px}

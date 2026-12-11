@@ -79,11 +79,20 @@ function bsRoot(){
   BS.gm = svgEl('g', {class: 'bs-moves'}, BS.g);
   BS.gh = svgEl('g', {class: 'bs-hot'}, BS.g);
   BS.gu = svgEl('g', {class: 'bs-units'}, BS.g);
+  // 3.27: a unit clicked or tapped opens its card (bsunit.js)
+  BS.gu.addEventListener('click', e => {
+    const g = e.target.closest('.bs-u'); if (!g || (typeof moved !== 'undefined' && moved)) return;
+    e.stopPropagation();
+    if (typeof buOpen === 'function') (BU.id === g.dataset.id ? buClose() : buOpen(g.dataset.id));
+  });
   // 3.24: the ground each side holds, under the map's rivers and coasts (#ov, before #g-base)
   if (G.base && G.base.parentNode){ BS.gz = svgEl('g', {id: 'g-bsz'}); G.base.parentNode.insertBefore(BS.gz, G.base); }
   return BS.g;
 }
 function bsClear(){
+  if (typeof t3Off === 'function') t3Off();
+  if (typeof buClose === 'function' && BU.id) buClose();
+  BS.gtr = null;
   document.body.classList.remove('bstory');
   if (BS.g){ BS.g.remove(); BS.g = null; }
   if (BS.gz){ BS.gz.remove(); BS.gz = null; }
@@ -117,6 +126,7 @@ function bsUnitSym(g, u){
   const ld = svgEl('g', {class: 'bs-ld', style: `--c:${c}`}, g);
   svgEl('path', {class: 'bs-ldl', d: 'M0,0'}, ld); svgEl('circle', {class: 'bs-ldd', r: 2.6}, ld);
   const s = svgEl('g', {class: 'bs-s'}, g);
+  svgEl('rect', {class: 'bs-hit', x: -24, y: -22, width: 48, height: 52}, s);     // 3.27: the tap area (wider in the touch mode)
   if (t === 'fort'){
     svgEl('path', {class: 'bs-fr', d: 'M0,-12 L11,-4 L7,10 L-7,10 L-11,-4 Z', style: `--c:${c}`}, s);
     svgEl('path', {class: 'bs-mk', d: 'M-4,3 L-4,-2 L-2,-2 L-2,0 L0,0 L0,-2 L2,-2 L2,0 L4,0 L4,-2', style: `--c:${c}`}, s);
@@ -300,7 +310,7 @@ function bsStep(t, i){
     return l ? [p[b][0] + (p[a][0] - p[b][0]) / n * l, p[b][1] + (p[a][1] - p[b][1]) / n * l] : p[b];
   };
   (s.moves || []).forEach((m, k) => {
-    const g = svgEl('g', {class: `bs-mv k-${m.kind || 'advance'}`, style: `--c:${bsSide(m.side)};--dl:${(.25 + k * .18).toFixed(2)}s`}, BS.gm);
+    const g = svgEl('g', {class: `bs-mv k-${m.kind || 'advance'}`, style: `--c:${bsSide(m.side)};--dl:${(.25 + k * .18).toFixed(2)}s`, 'data-u': m.unit}, BS.gm);
     const q = m.pts.map(v => v.slice()), n = q.length;
     q[n - 1] = trim(q, n - 2, n - 1, 5); q[0] = trim(q, 1, 0, 1);
     m = {...m, pts: q};
@@ -325,7 +335,7 @@ function bsStep(t, i){
     let g = BS.units.get(key);
     const sig = [u.type, u.echelon, u.status, u.name_el, u.side].join('|'), isNew = !g;
     if (g && g.dataset.sig !== sig){ g.textContent = ''; bsUnitSym(g, u); g.dataset.sig = sig; }
-    if (!g){ g = svgEl('g', {}, BS.gu); g.dataset.sig = sig; bsUnitSym(g, u); BS.units.set(key, g); }
+    if (!g){ g = svgEl('g', {}, BS.gu); g.dataset.sig = sig; g.dataset.id = key; bsUnitSym(g, u); BS.units.set(key, g); }
     // screen-constant offsets (--ox/--oy in screen px under the --k scale), with the line back to the true position
     const o = L.units.get(key) || {ox: 0, oy: 0};
     g.style.setProperty('--ox', o.ox + 'px'); g.style.setProperty('--oy', o.oy + 'px');
@@ -337,6 +347,8 @@ function bsStep(t, i){
     if (isNew) requestAnimationFrame(() => requestAnimationFrame(() => g.classList.remove('in')));
   }
   for (const [key, g] of BS.units) if (!keep.has(key)){ g.classList.add('out'); BS.units.delete(key); setTimeout(() => g.remove(), 450); }
+  if (typeof buStep === 'function') buStep();
+  if (typeof t3Step === 'function') t3Step(t, i);
 }
 
 /* ---------------- 3.24: the ground each side holds ----------------

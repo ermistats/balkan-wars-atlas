@@ -233,7 +233,8 @@
       "varna",
       "open_sea",
       "attack_point"
-     ]
+     ],
+     "desc_el": "Στις 22:30 τα τέσσερα τορπιλοβόλα, με τον Ντόμπρεφ στο «Λετιάστι», βγαίνουν από τη Βάρνα· στις 00:30, περίπου 32 μίλια μακριά, διακρίνουν μέσα στο σκοτάδι το «Χαμιδιέ» ανοιχτά της Καλιάκρας."
     }
    ],
    "lines": [],
@@ -328,7 +329,8 @@
        28.619,
        43.301
       ]
-     ]
+     ],
+     "desc_el": "Στις 00:40 το «Λετιάστι» δίνει το σήμα και λίγα λεπτά αργότερα βάλλει πρώτο, από 500–600 μέτρα· το καταδρομικό στρίβει και η τορπίλη περνά."
     },
     {
      "unit": "bg_smeli",
@@ -343,7 +345,8 @@
        28.621,
        43.299
       ]
-     ]
+     ],
+     "desc_el": "Το «Σμέλι» πλησιάζει στα 300 περίπου μέτρα και βάλλει χωρίς επιτυχία· ένα βλήμα 150 χλστ. το χτυπά και τραυματίζει έναν άνδρα."
     },
     {
      "unit": "bg_strogi",
@@ -358,7 +361,8 @@
        28.622,
        43.3
       ]
-     ]
+     ],
+     "desc_el": "Το «Στρόγκι» φτάνει στα 100 περίπου μέτρα από το «Χαμιδιέ» και βάλλει, πάλι χωρίς επιτυχία, μέσα σε σφοδρά πυρά."
     },
     {
      "unit": "tr_destroyers",
@@ -373,7 +377,8 @@
        28.643,
        43.316
       ]
-     ]
+     ],
+     "desc_el": "Τα αντιτορπιλικά της συνοδείας σπεύδουν να καλύψουν το καταδρομικό, ενώ τα πυροβόλα του «Χαμιδιέ» βάλλουν κατά των τορπιλοβόλων."
     }
    ],
    "lines": [],
@@ -466,7 +471,8 @@
        28.6235,
        43.3012
       ]
-     ]
+     ],
+     "desc_el": "Τελευταίο στη γραμμή, το «Ντράζκι» του Κούποφ πλησιάζει στα 60–100 μέτρα και βάλλει· η τορπίλη ανοίγει ρήγμα στη δεξιά πλευρά της πλώρης του «Χαμιδιέ»."
     },
     {
      "unit": "bg_letyashti",
@@ -481,7 +487,8 @@
        28.51,
        43.283
       ]
-     ]
+     ],
+     "desc_el": "Με τις τορπίλες εξαντλημένες και κάτω από τα οθωμανικά πυρά, τα τορπιλοβόλα απομακρύνονται δυτικά προς το σημείο συνάντησης και το πρωί φτάνουν στη Βάρνα."
     }
    ],
    "lines": [],
@@ -563,7 +570,8 @@
      "via": [
       "attack_point",
       "to_bosporus"
-     ]
+     ],
+     "desc_el": "Ως τις 02:30 το πλήρωμα ξαναβρίσκει την ισορροπία του πλοίου· με πέντε περίπου μίλια την ώρα το «Χαμιδιέ» σύρεται νότια· στις 18:20 το συναντούν ρυμουλκά, που το οδηγούν στον Βόσπορο."
     }
    ],
    "lines": [],
@@ -609,5 +617,52 @@
   }
  ],
  "date_notes": "No conflict with events.json r_w1_kaliakra (8 Nov OS = 21 Nov NS). bg.wiki 'Битка при Варна (1912)' gives 8 Nov OS / 21 Nov NS; en.wiki gives NS only (boats left Varna on 20 Nov NS = 7 Nov OS, contact shortly after midnight on 21 Nov NS). Departure time: bg.wiki gives 22:30 but places the report and departure under '8 November'; since the sighting was at 00:30 on 8 Nov and bg.wiki's Smeli article says the boats got their mission 'late on 7 November', departure is dated 22:30 on 7 Nov OS. Attack time: en.wiki 00:43 (torpedoes fired); bg.wiki 00:40 signal and Letyashti's shot about five minutes later; step 3 uses 00:40 and the text says 'a few minutes later'. tr.wiki puts the attack on 20–21 December 1912, which is wrong (Hamidiye was already through the Dardanelles on 1/14 Jan 1913 after repairs) and was not followed.",
- "notes": "Position: no source gives a bearing. en.wiki and bg.wiki say about 32 miles from Varna off Cape Kaliakra; their infobox point (43.317 N, 28.483 E) lies just south of the cape and only about 26 nautical miles from Varna, while events.json puts the event at 43.30 N, 28.66 E. The attack point is placed between them, about 31 nautical miles from Varna and 14 km south-east of the cape (approx). bg.wiki's Smeli article places the attack 'near Cape Emine' (south of Varna), contradicting all other accounts; not followed. Ship positions within the engagement (steps 2–4) are schematic: the sources give the order of attack and the ranges (100–600 m), not the geometry; the boats are drawn 1–5 km apart so that they can be told apart, closing from the south-west, from the direction of Varna. The return course to Varna and Hamidiye's course to the Bosphorus are drawn as straight schematic arrows; 'Πορεία προς τον Βόσπορο' is a point on that course, not a place. Escort: two destroyers (en.wiki) or four 'counter-destroyers' arriving during the fight (bg.wiki); not named in either. en.wiki names Yarhisar, Berkefşan and Berk-i Satvet only for movements after the attack; they are not drawn by name. The convoy itself (two cargo ships from Constanța in bg.wiki; 'Ottoman convoy' in en.wiki) is not drawn because its position at the time of the attack is not given. Ranges: Letyashti 500–600 m, Smeli about 300 m, Strogi about 100 m, Drazki about 60 m (bg.wiki); en.wiki gives about 100 m for Drazki; the text says 60–100 m. Damage: about 10 m² hole (en.wiki battle article, bg.wiki) or 10 ft (en.wiki Hamidiye article); the text uses 10 m². The hit is placed on the starboard bow after en.wiki (Kaliakra article: starboard side; Hamidiye article: starboard bow). Smeli: hit by a 150 mm shell (en.wiki), one man wounded (bg.wiki says an officer). Drazki's funnel pierced (bg.wiki). Hamidiye's return: met tugs and the gunboat Zuhaf at 18:20, docked in the Golden Horn next morning (en.wiki). Out of action: about two months (attack 8 Nov OS; she sailed through the Dardanelles on 1 Jan 1913 OS). Greek spellings follow the project's events and el_terms: «Χαμιδιέ», «Ντράζκι»."
+ "notes": "Position: no source gives a bearing. en.wiki and bg.wiki say about 32 miles from Varna off Cape Kaliakra; their infobox point (43.317 N, 28.483 E) lies just south of the cape and only about 26 nautical miles from Varna, while events.json puts the event at 43.30 N, 28.66 E. The attack point is placed between them, about 31 nautical miles from Varna and 14 km south-east of the cape (approx). bg.wiki's Smeli article places the attack 'near Cape Emine' (south of Varna), contradicting all other accounts; not followed. Ship positions within the engagement (steps 2–4) are schematic: the sources give the order of attack and the ranges (100–600 m), not the geometry; the boats are drawn 1–5 km apart so that they can be told apart, closing from the south-west, from the direction of Varna. The return course to Varna and Hamidiye's course to the Bosphorus are drawn as straight schematic arrows; 'Πορεία προς τον Βόσπορο' is a point on that course, not a place. Escort: two destroyers (en.wiki) or four 'counter-destroyers' arriving during the fight (bg.wiki); not named in either. en.wiki names Yarhisar, Berkefşan and Berk-i Satvet only for movements after the attack; they are not drawn by name. The convoy itself (two cargo ships from Constanța in bg.wiki; 'Ottoman convoy' in en.wiki) is not drawn because its position at the time of the attack is not given. Ranges: Letyashti 500–600 m, Smeli about 300 m, Strogi about 100 m, Drazki about 60 m (bg.wiki); en.wiki gives about 100 m for Drazki; the text says 60–100 m. Damage: about 10 m² hole (en.wiki battle article, bg.wiki) or 10 ft (en.wiki Hamidiye article); the text uses 10 m². The hit is placed on the starboard bow after en.wiki (Kaliakra article: starboard side; Hamidiye article: starboard bow). Smeli: hit by a 150 mm shell (en.wiki), one man wounded (bg.wiki says an officer). Drazki's funnel pierced (bg.wiki). Hamidiye's return: met tugs and the gunboat Zuhaf at 18:20, docked in the Golden Horn next morning (en.wiki). Out of action: about two months (attack 8 Nov OS; she sailed through the Dardanelles on 1 Jan 1913 OS). Greek spellings follow the project's events and el_terms: «Χαμιδιέ», «Ντράζκι».",
+ "roster": {
+  "bg_letyashti": {
+   "full_el": "Τορπιλοβόλο «Λετιάστι», επικεφαλής της ομάδας",
+   "parent_el": "Βουλγαρικό Ναυτικό, ομάδα τορπιλοβόλων της Βάρνας",
+   "commander_el": "Αντιπλοίαρχος (καπετάν Β΄ τάξης) Ντιμιτάρ Ντόμπρεφ, αρχηγός της ομάδας των τεσσάρων τορπιλοβόλων, που επέβαινε στο σκάφος",
+   "strength_el": "≈ 97 τόνοι· 3 τορπιλοσωλήνες 450 χλστ. και δύο ή τρία ελαφρά πυροβόλα 47 χλστ.· πλήρωμα 23–30· ως 26 κόμβοι",
+   "origin_el": "Ένα από τα έξι όμοια τορπιλοβόλα που κατασκεύασε για τη Βουλγαρία η γαλλική Σνεϊντέρ· τα τμήματά τους στάλθηκαν το 1905–1906 και συναρμολογήθηκαν στη Βάρνα, όπου μπήκαν σε υπηρεσία το 1907. Βγήκε από τη Βάρνα στις 22:30 της 7ης Νοεμβρίου.",
+   "role_el": "Στις 00:40 έδωσε το σήμα της επίθεσης και έβαλε πρώτο, από 500–600 μέτρα· το «Χαμιδιέ» έστριψε και η τορπίλη πέρασε. Το πρωί οδήγησε την ομάδα πίσω στη Βάρνα."
+  },
+  "bg_smeli": {
+   "full_el": "Τορπιλοβόλο «Σμέλι»",
+   "parent_el": "Βουλγαρικό Ναυτικό, ομάδα τορπιλοβόλων της Βάρνας",
+   "strength_el": "≈ 97 τόνοι· 3 τορπιλοσωλήνες 450 χλστ. και δύο ή τρία ελαφρά πυροβόλα 47 χλστ.· πλήρωμα 23–30· ως 26 κόμβοι",
+   "origin_el": "Ένα από τα έξι όμοια τορπιλοβόλα που κατασκεύασε για τη Βουλγαρία η γαλλική Σνεϊντέρ· τα τμήματά τους στάλθηκαν το 1905–1906 και συναρμολογήθηκαν στη Βάρνα, όπου μπήκαν σε υπηρεσία το 1907. Βγήκε από τη Βάρνα στις 22:30 της 7ης Νοεμβρίου.",
+   "role_el": "Έβαλε δεύτερο, από περίπου 300 μέτρα, χωρίς επιτυχία. Ένα βλήμα 150 χλστ. το χτύπησε και τραυμάτισε έναν άνδρα· το πλήρωμα επισκεύασε πρόχειρα τη ζημιά και το σκάφος γύρισε στη Βάρνα."
+  },
+  "bg_strogi": {
+   "full_el": "Τορπιλοβόλο «Στρόγκι»",
+   "parent_el": "Βουλγαρικό Ναυτικό, ομάδα τορπιλοβόλων της Βάρνας",
+   "strength_el": "≈ 97 τόνοι· 3 τορπιλοσωλήνες 450 χλστ. και δύο ή τρία ελαφρά πυροβόλα 47 χλστ.· πλήρωμα 23–30· ως 26 κόμβοι",
+   "origin_el": "Ένα από τα έξι όμοια τορπιλοβόλα που κατασκεύασε για τη Βουλγαρία η γαλλική Σνεϊντέρ· τα τμήματά τους στάλθηκαν το 1905–1906 και συναρμολογήθηκαν στη Βάρνα, όπου μπήκαν σε υπηρεσία το 1907. Βγήκε από τη Βάρνα στις 22:30 της 7ης Νοεμβρίου.",
+   "role_el": "Έβαλε τρίτο, από περίπου 100 μέτρα, χωρίς επιτυχία, και το πρωί γύρισε με τα άλλα στη Βάρνα."
+  },
+  "bg_drazki": {
+   "full_el": "Τορπιλοβόλο «Ντράζκι»",
+   "parent_el": "Βουλγαρικό Ναυτικό, ομάδα τορπιλοβόλων της Βάρνας",
+   "commander_el": "Ανθυποπλοίαρχος (μίτσμαν Α΄ τάξης) Γκεόργκι Κούποφ",
+   "strength_el": "≈ 97 τόνοι· 3 τορπιλοσωλήνες 450 χλστ. και δύο ή τρία ελαφρά πυροβόλα 47 χλστ.· πλήρωμα 23–30· ως 26 κόμβοι",
+   "origin_el": "Ένα από τα έξι όμοια τορπιλοβόλα που κατασκεύασε για τη Βουλγαρία η γαλλική Σνεϊντέρ· τα τμήματά τους στάλθηκαν το 1905–1906 και συναρμολογήθηκαν στη Βάρνα, όπου μπήκαν σε υπηρεσία το 1907. Βγήκε από τη Βάρνα στις 22:30 της 7ης Νοεμβρίου.",
+   "role_el": "Τελευταίο στη γραμμή, πλησίασε στα 60–100 μέτρα και η τορπίλη του άνοιξε ρήγμα περίπου 10 τ.μ. στη δεξιά πλευρά της πλώρης του «Χαμιδιέ». Ένα βλήμα τρύπησε την καπνοδόχο του, αλλά ξέφυγε· σώζεται σήμερα ως πλοίο-μουσείο στη Βάρνα."
+  },
+  "tr_hamidiye": {
+   "full_el": "Καταδρομικό «Χαμιδιέ»",
+   "parent_el": "Οθωμανικό Ναυτικό",
+   "commander_el": "Χουσεΐν Ραούφ μπέης (ο μετέπειτα Ραούφ Ορμπάι), κιντεμλί γιουζμπασί (πρεσβύτερος υποπλοίαρχος), κυβερνήτης",
+   "strength_el": "≈ 3.800–3.900 τόνοι· 2 πυροβόλα 150 χλστ., 8 των 120 χλστ., ελαφρά πυροβόλα και 2 τορπιλοσωλήνες· πλήρωμα ≈ 300· ως 22 κόμβοι",
+   "origin_el": "Ναυπηγήθηκε στο Νιούκασλ της Αγγλίας (Άρμστρονγκ) και μπήκε σε υπηρεσία το 1904. Από την αρχή του πολέμου έδρασε στον Εύξεινο Πόντο, με βάση την Κωνσταντινούπολη, βομβαρδίζοντας τη βουλγαρική ακτή.",
+   "role_el": "Τον χτύπησε η τορπίλη του «Ντράζκι» στην πλώρη: πλημμύρισαν διαμερίσματα, σκοτώθηκαν 8 άνδρες και τραυματίστηκαν περίπου 30. Με πέντε περίπου μίλια την ώρα και με τη βοήθεια ρυμουλκών έφτασε στον Βόσπορο, επισκευάστηκε στον Κεράτιο και τον Ιανουάριο του 1913 πέρασε στο Αιγαίο για την καταδρομή του."
+  },
+  "tr_destroyers": {
+   "full_el": "Αντιτορπιλικά συνοδείας του «Χαμιδιέ»",
+   "parent_el": "Οθωμανικό Ναυτικό",
+   "strength_el": "Δύο αντιτορπιλικά κατά τις οθωμανικές πηγές· η βουλγαρική αφήγηση μιλά για τέσσερα που έσπευσαν κατά τη μάχη. Τα ονόματά τους δεν δίνονται.",
+   "origin_el": "Συνόδευαν το καταδρομικό στον Εύξεινο Πόντο.",
+   "role_el": "Έσπευσαν να καλύψουν το «Χαμιδιέ» και με τα πυρά τους απέκλεισαν δεύτερη επίθεση των τορπιλοβόλων· αποσύρθηκαν με το χτυπημένο καταδρομικό προς τα νότια."
+  }
+ }
 }

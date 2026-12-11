@@ -106,7 +106,88 @@ def make_proj(pts):
         x += sum(w * rx for w, rx, _ in ws) / t; y += sum(w * ry for w, _, ry in ws) / t
         return [round(x, 1), round(y, 1)], None
     proj.info = f'fit on {len(W)} towns, scale {sc:.2f}'
+    proj.fit = (P_, Q_, gx, gy, mx, my, [(a['lon'], a['lat'], rx, ry) for a, rx, ry in res], cl)   # 3.27: terrain_build.py
     return proj
+
+
+W_POINT = {'fort', 'redoubt', 'battery', 'blockhouse', 'castle', 'tower', 'barracks'}
+W_LINE = {'trench', 'wall', 'wire', 'boom', 'mines'}
+W_SHAPE = {'fort': 'polygon', 'redoubt': 'square', 'battery': 'crescent', 'castle': 'irregular', 'blockhouse': 'square', 'tower': 'round', 'barracks': 'rect'}
+W_TEXT = ('guns_el', 'built_el', 'garrison_el', 'desc_el')
+
+
+def build_works(sid, P, to_px, nsteps, probs):
+    """The story's works on the map: a point work's place, size (map px) and facing (degrees clockwise from the map's
+    up), a line work's route; its steps 0-based."""
+    f = J('history', 'battle_stories', 'works', sid + '.json')
+    if not os.path.exists(f):
+        return []
+    d = load(f)
+    out = []
+    for w in d.get('works') or []:
+        k, wid = w.get('kind'), w.get('id')
+        if k not in W_POINT | W_LINE or not wid or not w.get('name_el'):
+            probs.append(f'work {wid}: kind {k!r} or name missing')
+            continue
+        o = {'id': wid, 'kind': k, 'name_el': w['name_el'].strip()}
+        for key in ('side', 'material'):
+            if w.get(key):
+                o[key] = w[key]
+        for key in W_TEXT:
+            if w.get(key) and str(w[key]).strip():
+                o[key] = str(w[key]).strip()
+        if w.get('certain') is False:
+            o['approx'] = True
+        if k in W_POINT:
+            if w.get('at'):
+                if w['at'] not in P:
+                    probs.append(f'work {wid}: unknown place {w["at"]}')
+                    continue
+                xy = P[w['at']]
+                lon, lat = next(((float(p['lon']), float(p['lat'])) for p in load(J('history', 'battle_stories', 'src', sid + '.json'))['places'] if p['id'] == w['at']))
+            elif w.get('lon') is not None and w.get('lat') is not None:
+                lon, lat = float(w['lon']), float(w['lat'])
+                xy = to_px(lon, lat, False)[0]
+            else:
+                probs.append(f'work {wid}: no place')
+                continue
+            # the local scale and the map's north: a point 500 m north and 500 m east
+            n = to_px(lon, lat + 500 / 111320, False)[0]
+            e = to_px(lon + 500 / (111320 * math.cos(math.radians(lat))), lat, False)[0]
+            ppm = (math.hypot(n[0] - xy[0], n[1] - xy[1]) + math.hypot(e[0] - xy[0], e[1] - xy[1])) / 1000
+            north = math.degrees(math.atan2(n[0] - xy[0], -(n[1] - xy[1])))
+            o['xy'] = xy
+            o['shape'] = w.get('shape') or W_SHAPE.get(k, 'square')
+            o['size'] = round(max(float(w.get('size_m') or 0), 20) * ppm, 2)
+            if w.get('face_deg') is not None:
+                o['rot'] = round((float(w['face_deg']) + north) % 360, 1)
+        else:
+            path = w.get('path') or []
+            pts = []
+            for q in path:
+                if isinstance(q, str):
+                    if q in P:
+                        pts.append(P[q])
+                elif isinstance(q, (list, tuple)) and len(q) >= 2:
+                    pts.append(to_px(float(q[0]), float(q[1]), False)[0])
+            if len(pts) < 2:
+                probs.append(f'work {wid}: path of {len(pts)} points')
+                continue
+            o['pts'] = pts
+        fs = w.get('from_step')
+        if fs:
+            o['from'] = max(0, min(nsteps - 1, int(fs) - 1))
+        fate = []
+        for x in w.get('fate') or []:
+            if x.get('state') in ('captured', 'destroyed', 'abandoned', 'damaged', 'built') and x.get('step'):
+                fate.append({'i': max(0, min(nsteps - 1, int(x['step']) - 1)), 'state': x['state']} | {kk: x[kk] for kk in ('by', 'note_el') if x.get(kk)})
+        if fate:
+            o['fate'] = sorted(fate, key=lambda x: x['i'])
+            b = [x['i'] for x in fate if x['state'] == 'built']
+            if b and 'from' not in o:
+                o['from'] = min(b)
+        out.append(o)
+    return out
 
 
 def build(src):
@@ -147,18 +228,49 @@ def build(src):
             return out
         return [to_px(float(a), float(b), snap=False)[0] for a, b in o.get('path') or []]
 
+    # 3.27: for the unit card: where a unit stands and where a move goes, by the story's own place names, and how long
+    LL = {p['id']: (float(p['lon']), float(p['lat']), p.get('name_el', ''), p.get('kind', '')) for p in d.get('places', [])}
+
+    def km(a, b):
+        cl = math.cos(math.radians((a[1] + b[1]) / 2))
+        return math.hypot((a[0] - b[0]) * cl, a[1] - b[1]) * 111.2
+
+    def near(lon, lat, lim=3.0):
+        best = min(LL.values(), key=lambda q: km(q, (lon, lat)), default=None)
+        return best[2] if best and best[2] and km(best, (lon, lat)) <= lim else None
+
+    def move_info(m):
+        if m.get('via'):
+            q = [LL[k] for k in m['via'] if k in LL]
+            ll, names = [(a[0], a[1]) for a in q], [a[2] for a in q]
+        else:
+            ll = [(float(a), float(b)) for a, b in m.get('path') or []]
+            names = [near(*ll[0]), *[None] * max(0, len(ll) - 2), near(*ll[-1])] if ll else []
+        if len(ll) < 2:
+            return {}
+        o = {'km': round(sum(km(ll[i], ll[i + 1]) for i in range(len(ll) - 1)), 1)}
+        if names[0]:
+            o['from_el'] = names[0]
+        if names[-1]:
+            o['to_el'] = names[-1]
+        mid = [x for x in names[1:-1] if x and x not in (names[0], names[-1])]
+        if mid:
+            o['via_el'] = list(dict.fromkeys(mid))[:3]
+        return o
+
     steps = []
     for n, s in enumerate(d.get('steps', [])):
         units = []
         for u in s.get('units', []):
             xy = pt(u, f'step {n + 1} unit {u.get("id")}')
             if xy:
-                units.append({k: u[k] for k in ('id', 'side', 'name_el', 'type', 'echelon', 'status') if u.get(k)} | {'xy': xy})
+                at = LL[u['at']][2] if u.get('at') in LL else near(float(u['lon']), float(u['lat']), 2.5) if u.get('lon') is not None else None
+                units.append({k: u[k] for k in ('id', 'side', 'name_el', 'type', 'echelon', 'status') if u.get(k)} | {'xy': xy} | ({'at_el': at} if at else {}))
         moves = []
         for m in s.get('moves', []):
             q = pts(m, f'step {n + 1} move {m.get("unit")}')
             if len(q) >= 2:
-                moves.append({k: m[k] for k in ('unit', 'side', 'kind') if m.get(k)} | {'pts': q})
+                moves.append({k: m[k] for k in ('unit', 'side', 'kind', 'desc_el') if m.get(k)} | {'pts': q} | move_info(m))
         lines = []
         for li in s.get('lines', []):
             q = pts(li, f'step {n + 1} line')
@@ -204,6 +316,17 @@ def build(src):
               for p in d.get('places', []) if p['id'] in P and p['id'] in used]
     out = {k: d[k] for k in ('title_el', 'subtitle_el', 'cover_el', 'war', 'event_ids', 'card_id', 'sides', 'sources') if d.get(k) is not None}
     out.update(id='bs_' + sid, kind='battle', places=places, steps=steps)
+    # 3.27: the units' cards (researched), for the units the steps use
+    uids = {u['id'] for s in steps for u in s['units'] if u.get('id')}
+    RK = ('full_el', 'parent_el', 'commander_el', 'strength_el', 'origin_el', 'role_el')
+    roster = {k: {f: str(v[f]).strip() for f in RK if v.get(f) and str(v[f]).strip()} for k, v in (d.get('roster') or {}).items() if k in uids and isinstance(v, dict)}
+    roster = {k: v for k, v in roster.items() if v}
+    if roster:
+        out['roster'] = roster
+    # 3.28: the fortifications (works), researched into history/battle_stories/works/<id>.json
+    works = build_works(sid, P, to_px, len(steps), probs)
+    if works:
+        out['works'] = works
     # 3.24: where the map's battle symbol goes: the story's own site, else the place most often marked hot, else the
     # middle of the first step's frame
     hots = [k for s in d.get('steps', []) for k in s.get('hot', []) if k in P]
