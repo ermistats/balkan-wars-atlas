@@ -203,7 +203,7 @@ function t3Overlay(t, i, prog = 1){
   }
   cx.setLineDash([]);
   // the open unit's trail: its place in each step so far (bsunit.js draws the same on the flat map)
-  if (BU.id){
+  if (BU.id && !BU.id.startsWith('w:')){
     const tr = [];
     for (let k = 0; k <= i; k++){ const u = (t.steps[k].units || []).find(q => q.id === BU.id); if (u){ const p = tr[tr.length - 1]; if (!p || Math.hypot(p[0] - u.xy[0], p[1] - u.xy[1]) > .5) tr.push(u.xy); } }
     const u = s.units.find(q => q.id === BU.id);
@@ -216,7 +216,7 @@ function t3Overlay(t, i, prog = 1){
   (s.moves || []).forEach((m, k) => {
     const d = (.25 + k * .18) / 1.5, f = clamp((prog * 1.6 - d) / .7, 0, 1); if (f <= 0) return;
     const col = bsSide(m.side), att = m.kind === 'attack', dash = m.kind === 'withdrawal' || m.kind === 'feint';
-    const sel = BU.id && m.unit === BU.id, dim = BU.id && !sel;
+    const uid = BU.id && !BU.id.startsWith('w:') ? BU.id : null, sel = uid && m.unit === uid, dim = uid && !sel;
     cx.globalAlpha = dim ? .35 : 1;
     // the path cut to the share drawn so far
     const pts = m.pts; let len = 0; for (let q = 1; q < pts.length; q++) len += Math.hypot(pts[q][0] - pts[q - 1][0], pts[q][1] - pts[q - 1][1]);
@@ -288,6 +288,8 @@ function t3Off(){
   cancelAnimationFrame(T3.raf); T3.raf = 0; cancelAnimationFrame(T3.ovAnim);
   if (T3.wrap) T3.wrap.remove();
   T3.units.clear(); if (T3.svg) T3.svg.textContent = '';
+  if (BU.id && BU.id.startsWith('w:')) buClose();          // a fortification's card has no place on the flat map
+  if (typeof W3 !== 'undefined'){ W3.items = []; W3.n = 0; W3.story = null; W3.hover = -1; }
   BU.anchor = null;
   if (typeof paintTourCard === 'function' && typeof TOUR !== 'undefined' && TOUR.on) paintTourCard();
   if (BU.id && typeof buPaint === 'function') buPaint();
@@ -313,6 +315,7 @@ function t3Step(t, i, fly = true){
   if (s._z === undefined){ try { s._z = bsZones(s); } catch (e){ s._z = null; } }
   t3OverlayAnim(t, i);
   t3UnitsStep(t, i);
+  if (typeof w3Step === 'function') w3Step(t, i);
   if (fly && s.frame) t3FlyTo(s.frame);
   T3.dirty = true; t3Kick();
 }
@@ -396,6 +399,7 @@ function t3Draw(now){
   gl.uniform1i(T3.loc.uWall, 1);
   gl.bindVertexArray(g.gl.vW); gl.drawElements(gl.TRIANGLES, g.gl.nW, gl.UNSIGNED_INT, 0);
   gl.bindVertexArray(null);
+  if (typeof w3Draw === 'function') w3Draw();             // the fortifications (works3d.js)
   t3Units(now);
   const n = T3.wrap.querySelector('.t3-nn'); if (n) n.parentNode.style.transform = `rotate(${(-T3.cam.yaw * 180 / Math.PI).toFixed(1)}deg)`;
 }
@@ -428,7 +432,7 @@ function t3Units(now = performance.now()){
   const svg = T3.svg, g = T3.cur; if (!svg || !g || !T3.M) return;
   if (!T3.lab){
     svg.textContent = '';
-    T3.lab = {towns: svgEl('g', {class: 't3-towns'}, svg), places: svgEl('g', {class: 't3-places'}, svg), hot: svgEl('g', {class: 't3-hot'}, svg), units: svgEl('g', {class: 't3-units'}, svg)};
+    T3.lab = {towns: svgEl('g', {class: 't3-towns'}, svg), places: svgEl('g', {class: 't3-places'}, svg), works: svgEl('g', {class: 't3-works'}, svg), hot: svgEl('g', {class: 't3-hot'}, svg), units: svgEl('g', {class: 't3-units'}, svg)};
     for (const o of T3.units.values()) o.el = null;
   }
   const Lb = T3.lab;
@@ -483,6 +487,8 @@ function t3Units(now = performance.now()){
       svgEl('line', {x1: 0, y1: 0, x2: 0, y2: -30}, stem); svgEl('ellipse', {class: 't3-foot', rx: 5, ry: 2.4}, stem);
       const sym = svgEl('g', {class: 't3-sym'}, o.el); bsUnitSym(sym, u);
       for (const x of sym.querySelectorAll('.bs-ld')) x.remove();
+      // the tap area stops above the stem's foot, so the fortification under a garrison stays clickable
+      const hit = sym.querySelector('.bs-hit'); if (hit) hit.setAttribute('height', 40);
     }
     if (Lb.units.lastChild !== o.el) Lb.units.appendChild(o.el);
     o.el.style.display = '';
@@ -491,10 +497,12 @@ function t3Units(now = performance.now()){
     o.el.querySelector('.t3-sym').setAttribute('transform', `translate(0,${(-lift * sc).toFixed(1)}) scale(${sc.toFixed(3)})`);
     o.el.classList.toggle('hid', hid);
     o.el.classList.toggle('sel', BU.id === k);
-    o.el.classList.toggle('dim', !!BU.id && BU.id !== k);
+    o.el.classList.toggle('dim', !!BU.id && !BU.id.startsWith('w:') && BU.id !== k);
     if (o.fresh){ o.fresh = false; o.el.classList.add('in'); requestAnimationFrame(() => requestAnimationFrame(() => o.el && o.el.classList.remove('in'))); }
     o.box = {x0: sp.x - 18 * sc, x1: sp.x + 18 * sc, y0: sp.y - (lift + 13) * sc, y1: sp.y - (lift - 13) * sc};
   }
+  // the fortifications' names, where the units leave room
+  if (typeof w3Labels === 'function') w3Labels(Lb.works, boxes.slice());
 }
 
 /* ---------------- input ---------------- */
@@ -516,7 +524,13 @@ function t3Wire(w){
     drag = {x: e.clientX, y: e.clientY, rot: e.button === 2 || e.ctrlKey || e.shiftKey || e.altKey}; movedT = false; T3.fly = null;
   });
   w.addEventListener('pointermove', e => {
-    if (!ptr.has(e.pointerId)) return;
+    if (!ptr.has(e.pointerId)){
+      // the pointer over a fortification: it lights up, and says what it is
+      if (e.pointerType !== 'mouse' || typeof w3Pick !== 'function' || e.target.closest('.t3-ctl, .t3-u')) return;
+      const r = w.getBoundingClientRect(), n = w3Pick(e.clientX - r.left, e.clientY - r.top);
+      if (n !== W3.hover){ W3.hover = n; w.style.cursor = n >= 0 ? 'pointer' : ''; w.title = n >= 0 ? W3.items[n].w.name_el : ''; T3.dirty = true; t3Kick(); }
+      return;
+    }
     const prev = ptr.get(e.pointerId); ptr.set(e.pointerId, {x: e.clientX, y: e.clientY});
     const dx = e.clientX - prev.x, dy = e.clientY - prev.y;
     if (Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y) > 4) movedT = true;
@@ -541,7 +555,16 @@ function t3Wire(w){
   }, {passive: false});
   // a unit: its card (the click is not a drag)
   w.addEventListener('click', e => {
-    const u = e.target.closest('.t3-u'); if (!u || movedT) return;
+    if (movedT) return;
+    const u = e.target.closest('.t3-u');
+    if (!u){
+      if (typeof w3Pick !== 'function' || e.target.closest('.t3-ctl')) return;
+      const lb = e.target.closest('.t3-w'), r = w.getBoundingClientRect();
+      const n = lb ? +lb.dataset.t3w : w3Pick(e.clientX - r.left, e.clientY - r.top);
+      if (n >= 0){ e.stopPropagation(); w3Open(n); }
+      else if (BU.id && BU.id.startsWith('w:')) buClose();
+      return;
+    }
     e.stopPropagation();
     const k = u.dataset.t3u;
     if (BU.id === k){ buClose(); return; }

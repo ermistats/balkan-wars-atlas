@@ -35,6 +35,7 @@ function buMoveHTML(m){
   return `<div class="uc-mv k-${esc(m.kind || 'advance')}"><div class="uc-mvh"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h12M11 5.5 15.5 10 11 14.5"/></svg>${esc(kind)}${km}</div>${route}${m.desc_el ? `<p class="uc-desc">${esc(m.desc_el)}</p>` : ''}</div>`;
 }
 function buHTML(t, i, id){
+  if (id.startsWith('w:')) return typeof w3HTML === 'function' ? w3HTML(t, i, id.slice(2)) : '';   // a fortification (works3d.js)
   const tr = buTrack(t, id), cur = tr[i].u; if (!cur) return '';
   const first = tr.findIndex(x => x.u), last = tr.length - 1 - [...tr].reverse().findIndex(x => x.u);
   const r = (t.roster || {})[id] || {}, name = r.full_el || cur.name_el || '';
@@ -59,8 +60,15 @@ function buHTML(t, i, id){
       ${dl ? `<dl class="uc-dl">${dl}</dl>` : ''}
       ${mv ? `<section class="uc-sec"><h4>Η κίνηση σε αυτό το βήμα</h4>${mv}</section>` : ''}
       ${r.role_el ? `<section class="uc-sec"><h4>Στη μάχη</h4><p class="uc-role">${esc(r.role_el)}</p></section>` : ''}
+      ${buWorkLink(t, i, cur)}
       <section class="uc-sec uc-trk"><h4>${esc(span)}</h4><div class="ut-row">${dots}</div></section>
     </div>`;
+}
+// a garrison standing on a fortification: a link to the fortification's card (3D, where the works are drawn)
+function buWorkLink(t, i, u){
+  if (typeof T3 === 'undefined' || !T3.on || !t.works || typeof w3State !== 'function') return '';
+  const w = t.works.find(w => w.xy && w3State(w, i) && Math.hypot(w.xy[0] - u.xy[0], w.xy[1] - u.xy[1]) < Math.max(1.5, (w.size || 0) * .6));
+  return w ? `<button class="uc-wlink" data-uc="work" data-w="${esc(w.id)}"><svg viewBox="-21 -19 42 34" aria-hidden="true">${w3Glyph(w)}</svg><span>${esc(w.name_el)}</span><b aria-hidden="true">→</b></button>` : '';
 }
 function buEnsure(){
   if (BU.el) return BU.el;
@@ -70,6 +78,7 @@ function buEnsure(){
     const b = e.target.closest('[data-uc]'); if (!b) return;
     if (b.dataset.uc === 'x') buClose();
     else if (b.dataset.uc === 'go' && typeof goStep === 'function'){ goStep(+b.dataset.i); }
+    else if (b.dataset.uc === 'work' && typeof w3Open === 'function'){ const n = W3.items.findIndex(x => x.w.id === b.dataset.w); if (n >= 0) w3Open(n); }
   });
   // the reader is busy with the card: the story waits
   c.addEventListener('pointerenter', () => { if (typeof TOUR !== 'undefined') TOUR.hold = true; });
@@ -112,7 +121,7 @@ function buClose(){
 function buMark(){
   if (!BS.g) return;
   const id = BU.id;
-  BS.g.classList.toggle('bs-focus', !!id);
+  BS.g.classList.toggle('bs-focus', !!id && !id.startsWith('w:'));
   for (const [k, g] of BS.units) g.classList.toggle('sel', k === id);
   for (const g of BS.gm ? BS.gm.children : []) g.classList.toggle('sel', !!id && g.dataset.u === id);
   if (!BS.gtr){ BS.gtr = svgEl('g', {class: 'bs-trail'}); BS.g.insertBefore(BS.gtr, BS.gm); }
@@ -129,7 +138,12 @@ function buMark(){
   for (const p of pts.slice(0, -1)){ const d = svgEl('g', {class: 'bs-trd'}, g); d.style.transform = `translate(${p[0]}px,${p[1]}px)`; svgEl('circle', {r: 3.2, class: 'bs-s'}, d); }
 }
 // a new step: the card follows its unit (closed when the unit is no longer on the field)
-function buStep(){ if (BU.id){ const ok = BS.story && BS.story.steps[BS.idx].units.some(u => u.id === BU.id); if (ok) buPaint(); else buClose(); } }
+function buStep(){
+  if (!BU.id) return;
+  const t = BS.story, wk = BU.id.startsWith('w:') && t && typeof w3Find === 'function' ? w3Find(t, BU.id.slice(2)) : null;
+  const ok = t && (wk ? w3State(wk, BS.idx) : t.steps[BS.idx].units.some(u => u.id === BU.id));
+  if (ok) buPaint(); else buClose();
+}
 
 /* placing: beside the unit (the free area, clear of the panel and the dock); on a phone at the top of the free area */
 function buAnchor(){

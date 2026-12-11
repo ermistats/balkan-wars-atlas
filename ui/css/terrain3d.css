@@ -49,3 +49,25 @@ body.touchui .t3-ctl svg{width:22px;height:22px}
   .t3-ctl :is([data-t3="in"],[data-t3="out"],[data-t3="rl"],[data-t3="rr"]){display:none}
 }
 .t3-toast{position:absolute;left:50%;top:72px;transform:translateX(-50%);z-index:calc(var(--z-tour,70) + 2);padding:9px 15px;border-radius:10px;background:rgba(29,26,22,.86);color:#fff;font-size:14px;max-width:calc(100% - 32px);text-align:center;animation:bsFade .2s ease both}
+/* 3.28: the fortifications' names, and their card (bsunit.js) */
+#t3svg .t3-w{cursor:pointer}
+#t3svg .t3-w.hid{opacity:.45}
+#t3svg .t3-wl{font:600 11.5px/1 var(--font-ui,Commissioner,system-ui,sans-serif);fill:#3b3226;paint-order:stroke;stroke:rgba(251,246,234,.92);stroke-width:3.4px;stroke-linejoin:round;letter-spacing:.01em}
+#t3svg .t3-w.s-destroyed .t3-wl{fill:#6b5f52;text-decoration:line-through}
+.bs-uc .uc-wk .wg{fill:color-mix(in srgb,var(--c,#8a7a5c) 18%,#e9dfc8);stroke:#6b5a3e;stroke-width:2.2;stroke-linejoin:round}
+.bs-uc .uc-wk .wg-l{fill:none;stroke:#6b5a3e;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.bs-uc ol.wf{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.bs-uc ol.wf li{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;align-items:baseline;font-size:13px;line-height:1.4}
+.bs-uc ol.wf li b{font-weight:600}
+.bs-uc ol.wf li span{grid-column:2;color:var(--ink-2,#5b5246)}
+.bs-uc .wf-s{grid-row:span 2;font:600 11px/1 inherit;padding:4px 7px;border-radius:6px;border:1px solid rgba(60,50,35,.18);background:#fbf6ea;color:#4a4033;cursor:pointer;white-space:nowrap}
+.bs-uc .wf-s.on{background:var(--c,#555);color:#fff;border-color:transparent}
+.bs-uc .wf-s:hover{border-color:rgba(60,50,35,.4)}
+.bs-uc .uc-note{margin:10px 0 0;font-size:12px;color:var(--ink-3,#7a7062);font-style:italic}
+body.touchui #t3svg .t3-wl{font-size:13.5px}
+.bs-uc .uc-wlink{display:flex;align-items:center;gap:8px;width:100%;margin-top:12px;padding:7px 10px;border-radius:9px;border:1px solid rgba(60,50,35,.16);background:#f6efdf;font:600 13px/1.2 inherit;color:#3b3226;cursor:pointer;text-align:left}
+.bs-uc .uc-wlink:hover{border-color:rgba(60,50,35,.38);background:#f1e7d2}
+.bs-uc .uc-wlink svg{width:26px;height:21px;flex:none;overflow:visible}
+.bs-uc .uc-wlink svg .wg{fill:#e9dfc8;stroke:#6b5a3e;stroke-width:2.4;stroke-linejoin:round}
+.bs-uc .uc-wlink span{flex:1}
+.bs-uc .uc-wlink b{color:#8a7a5c}
