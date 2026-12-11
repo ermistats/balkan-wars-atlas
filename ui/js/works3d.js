@@ -20,14 +20,12 @@ const W3_MAT = {earth: 'χωμάτινο', stone: 'πέτρινο', concrete: '�
 const W3_STATE = {captured: 'Καταλήφθηκε', destroyed: 'Καταστράφηκε', abandoned: 'Εγκαταλείφθηκε', damaged: 'Υπέστη ζημιές', built: 'Κατασκευάστηκε'};
 const W3_COL = {earth: [.60, .51, .36], stone: [.70, .67, .60], concrete: [.77, .76, .72], mixed: [.67, .61, .50]};
 const W3_FLOOR = [.72, .66, .52], W3_ROOF = [.58, .34, .25], W3_IRON = [.23, .23, .23];
-// real widths of the line works, in metres (the shader keeps them readable from afar)
-// the least drawn size of a point work, as a share of the camera's distance (≈ 45 px across on screen)
-const W3_MIN = .036;
+// real widths of the line works, in metres (drawn no thinner than the story's own line width, W3.lw)
 const W3_LW = {trench: 8, wall: 4, wire: 10, boom: 6, mines: 12, fortified: 14};
 
 const W3_VS = `#version 300 es
 in vec2 aC; in vec3 aL; in vec3 aN; in vec3 aS; in vec3 aK; in float aI;
-uniform mat4 uM; uniform float uE; uniform float uMin; uniform float uK;
+uniform mat4 uM; uniform float uE; uniform float uK;
 uniform highp sampler2D uH; uniform vec4 uR; uniform vec2 uO; uniform vec2 uG;
 out vec3 vK; out vec3 vN; out float vD; flat out int vI;
 // the ground's height (metres) under a scene point, on the terrain mesh's own triangles
@@ -40,7 +38,7 @@ float hAt(vec2 p){
   return t.x + t.y <= 1.0 ? a + (b - a) * t.x + (c - a) * t.y : d + (c - d) * (1.0 - t.x) + (b - d) * (1.0 - t.y);
 }
 void main(){
-  float s = aS.z > 0.5 ? max(aS.x, uMin * 0.14) : max(aS.x, uMin);
+  float s = aS.x;
   float ca = cos(aS.y), sa = sin(aS.y);
   vec2 p = aC + vec2(aL.x * ca - aL.y * sa, aL.x * sa + aL.y * ca) * s;
   gl_Position = uM * vec4(p, hAt(p) * uK * uE + aL.z * s, 1.0);
@@ -70,7 +68,7 @@ function w3GL(){
   if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
   W3.prog = p; W3.loc = {};
   for (const n of ['aC', 'aL', 'aN', 'aS', 'aK', 'aI']) W3.loc[n] = gl.getAttribLocation(p, n);
-  for (const n of ['uM', 'uE', 'uMin', 'uK', 'uH', 'uR', 'uO', 'uG', 'uL', 'uF', 'uFc', 'uHi', 'uSel']) W3.loc[n] = gl.getUniformLocation(p, n);
+  for (const n of ['uM', 'uE', 'uK', 'uH', 'uR', 'uO', 'uG', 'uL', 'uF', 'uFc', 'uHi', 'uSel']) W3.loc[n] = gl.getUniformLocation(p, n);
   W3.vao = gl.createVertexArray(); W3.vbo = gl.createBuffer();
   gl.bindVertexArray(W3.vao); gl.bindBuffer(gl.ARRAY_BUFFER, W3.vbo);
   const F = 15 * 4; let off = 0;
@@ -209,9 +207,26 @@ function w3State(w, i){
 }
 
 /* ---------------- a step's works ---------------- */
+// each work's one drawn size on the ground (scene units), the same at every zoom: its real size, or more where the
+// works stand apart, up to the most that keeps it clear of its nearest neighbour (≈ 0.7 of the gap), and no more than
+// 1.2% of the field's width. The line works take a share of the middle size as their least width.
+function w3Fixed(t, g){
+  if (W3.fsFor === t && W3.fsG === g) return W3.fs;
+  const pts = (t.works || []).filter(w => w.xy), cap = g.W * .012, fs = new Map();
+  for (const w of pts){
+    let nn = Infinity;
+    for (const v of pts) if (v !== w){ const d = Math.hypot(v.xy[0] - w.xy[0], v.xy[1] - w.xy[1]); if (d > .01 && d < nn) nn = d; }
+    fs.set(w.id, Math.max(w.size || 2, Math.min(cap, nn * .72)));
+  }
+  const a = [...fs.values()].sort((p, q) => p - q);
+  W3.lw = Math.max(.5, (a.length ? a[a.length >> 1] : cap * .5) * .15);
+  W3.fs = fs; W3.fsFor = t; W3.fsG = g;
+  return fs;
+}
 function w3Step(t, i){
   if (!T3.on || !T3.cur || !w3GL()) return;
   const g = T3.cur, B = w3Builder(), items = [], mpp = g.mpp;
+  w3Fixed(t, g);
   const sc = p => [p[0] - g.ox, -(p[1] - g.oy)];
   // the point works
   for (const w of t.works || []){
@@ -222,7 +237,7 @@ function w3Step(t, i){
     const ruin = s.st === 'destroyed', hk = ruin ? .4 : 1;
     const base = w3Dark(mat, ruin ? .5 : s.st === 'damaged' ? .82 : s.st === 'abandoned' ? .92 : 1);
     const flagCol = s.holder && !ruin && s.st !== 'abandoned' ? w3Rgb(bsSide(s.holder)) : null;
-    B.at(sc(w.xy), [w.size || 2, -(w.rot || 0) * Math.PI / 180, 0], base, id);
+    B.at(sc(w.xy), [w3Size(w), -(w.rot || 0) * Math.PI / 180, 0], base, id);
     const k = w.kind;
     if (k === 'blockhouse' || k === 'tower' || k === 'barracks'){
       const [bw, bd, bh] = k === 'tower' ? [.34, .34, .72] : k === 'barracks' ? [1, .38, .24] : [.6, .6, .32];
@@ -287,7 +302,7 @@ function w3Line(B, g, l, mpp){
     default: X = [[-.5, -.06], [-.3, .42], [.3, .42], [.5, -.06]]; K = mix(earth, sideK, .3);       // a trench's parapet
   }
   if (l.ruin) K = w3Dark(K, .55);
-  const W = (W3_LW[l.kind] || 8) / mpp;
+  const W = Math.max((W3_LW[l.kind] || 8) / mpp, W3.lw || 0);
   const cx = X.reduce((s, q) => s + q[0], 0) / X.length, cz = X.reduce((s, q) => s + q[1], 0) / X.length;
   const V = B.V, put = (k, x, z, n) => V.push(P[k][0], P[k][1], x, 0, z, n[0], n[1], n[2], W, ang[k], 1, K[0], K[1], K[2], l.id);
   const fn = (a, b) => { let n = [-(b[1] - a[1]), 0, b[0] - a[0]]; const m = [(a[0] + b[0]) / 2 - cx, 0, (a[1] + b[1]) / 2 - cz]; if (n[0] * m[0] + n[2] * m[2] < 0) n = [-n[0], 0, -n[2]]; const ln = Math.hypot(...n) || 1; return [n[0] / ln, 0, n[2] / ln]; };
@@ -313,7 +328,6 @@ function w3Draw(){
   gl.useProgram(W3.prog);
   gl.uniformMatrix4fv(W3.loc.uM, false, T3.M);
   gl.uniform1f(W3.loc.uE, T3.exag); gl.uniform1f(W3.loc.uK, 1 / g.mpp);
-  gl.uniform1f(W3.loc.uMin, T3.cam.dist * W3_MIN);
   gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, w3HTex(g)); gl.uniform1i(W3.loc.uH, 2);
   gl.uniform4f(W3.loc.uR, g.rect[0], g.rect[1], g.W, g.Hh); gl.uniform2f(W3.loc.uO, g.ox, g.oy); gl.uniform2f(W3.loc.uG, g.nx, g.ny);
   const L = [-.55, .55, .63], ll = Math.hypot(...L); gl.uniform3f(W3.loc.uL, L[0] / ll, L[1] / ll, L[2] / ll);
@@ -325,7 +339,7 @@ function w3Draw(){
 
 /* ---------------- finding a work under the pointer, and its labels ---------------- */
 // the drawn size (scene units) of a point work now, and its footprint on screen
-function w3Size(w){ return Math.max(w.size || 2, T3.cam.dist * W3_MIN); }
+function w3Size(w){ return (W3.fs && W3.fs.get(w.id)) || w.size || 2; }
 function w3ScreenBox(it){
   const g = T3.cur, w = it.w;
   if (w.xy){
@@ -363,10 +377,10 @@ function w3Labels(layer, boxes){
   const list = [];
   W3.items.forEach((it, n) => {
     const w = it.w; if (!w.xy || !/^(fort|castle|redoubt|battery)$/.test(w.kind)) return;
-    // named only once the camera is close enough for the work to show near its real size
-    const b = w3ScreenBox(it); if (!b || b.r < 13 || b.r * (w.size || 2) / w3Size(w) < 9) return;
+    // named once it is drawn large enough on the screen
+    const b = w3ScreenBox(it); if (!b || b.r < 15) return;
     const st = BS.story && BS.story.steps[BS.idx];
-    if (st && (st.units || []).some(u => Math.hypot(u.xy[0] - w.xy[0], u.xy[1] - w.xy[1]) < Math.max(1.5, (w.size || 0) * .6))) return;
+    if (st && (st.units || []).some(u => Math.hypot(u.xy[0] - w.xy[0], u.xy[1] - w.xy[1]) < Math.max(1.5, w3Size(w) * .6))) return;
     list.push({it, n, b});
   });
   list.sort((a, b) => a.b.d - b.b.d);

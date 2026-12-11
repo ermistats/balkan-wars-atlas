@@ -172,6 +172,20 @@ async function t3Base(g){
     cx.drawImage(bmp, X, Y, span * sc + .5, span * sc + .5); if (bmp.close) bmp.close();
   }).catch(() => {}));
   await Promise.all(jobs);
+  // the rivers as thin, smooth lines here too (the squares draw them broad and stepped, which the drape magnifies),
+  // where the squares are the map's deepest and their widths known
+  if (L <= 0) try {
+    const r = g.rect, rv = t3Lines().filter(l => (l.kind === 'river' || l.kind === 'minor') && !(l.b[2] < r[0] || l.b[0] > r[2] || l.b[3] < r[1] || l.b[1] > r[3]));
+    if (rv.length){
+      cx.save(); cx.setTransform(sc, 0, 0, sc, -r[0] * sc, -r[1] * sc); cx.lineCap = 'round'; cx.lineJoin = 'round';
+      t3RiverOff(cx, c, r, sc, rv, L);
+      for (const kind of ['minor', 'river']) for (const l of rv) if (l.kind === kind){
+        cx.strokeStyle = T3_LS[kind].s; cx.lineWidth = Math.max(T3_LS[kind].w * 2 ** L * .25, T3_LS[kind].w * 1.5 / sc);
+        for (const p of t3Poly(l)){ if (p.length < 2) continue; const q = t3Smooth(p); cx.beginPath(); cx.moveTo(q[0][0], q[0][1]); for (let n = 1; n < q.length; n++) cx.lineTo(q[n][0], q[n][1]); cx.stroke(); }
+      }
+      cx.restore();
+    }
+  } catch (_){}
   g.baseTex = t3Tex(c, true);
   return g.baseTex;
 }
@@ -206,12 +220,14 @@ function t3Square(u){
 // the map's rivers, lakes and coast as it draws them (map px), read once from its own layers
 function t3Lines(){
   if (T3.lines) return T3.lines;
+  // the full geometry, as the map pictures were drawn from (the map itself may be showing a simplified one)
+  const full = new Map(); if (typeof LOD !== 'undefined') for (const r of LOD.reg) full.set(r.el, r.fs);
   const out = [], add = (sel, kind) => {
     for (const p of ov.querySelectorAll(sel)){
-      const d = p.getAttribute('d'), n = d && d.match(/-?\d+(?:\.\d+)?/g); if (!n) continue;
+      const fs = full.get(p), d = fs && typeof featD === 'function' ? fs.map(f => featD(f, 0)).join('') : p.getAttribute('d'), n = d && d.match(/-?\d+(?:\.\d+)?/g); if (!n) continue;
       let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
       for (let k = 0; k + 1 < n.length; k += 2){ const x = +n[k], y = +n[k + 1]; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
-      out.push({kind, d, b: [x0, y0, x1, y1], p: null});
+      out.push({kind, d, b: [x0, y0, x1, y1], p: null, pl: null});
     }
   };
   add('.t-lakes.grp-main path', 'lake'); add('.t-coastline.grp-main.raw path', 'coast');
@@ -240,15 +256,75 @@ function t3VisRect(g){
   const m = Math.max(x1 - x0, y1 - y0) * .04;
   return {r: [x0 - m, y0 - m, x1 + m, y1 + m], near: hit(R.x + R.w / 2, R.y + R.h * .92)};
 }
-// the paper's own colour in a drawn part (the median of its paper-like pixels), to paper over a line with
-function t3PaperOf(c){
-  const k = document.createElement('canvas'); k.width = k.height = 48;
-  const x = k.getContext('2d', {willReadFrequently: true}); x.drawImage(c, 0, 0, 48, 48);
-  const d = x.getImageData(0, 0, 48, 48).data, R = [], G = [], B = [];
-  for (let i = 0; i < d.length; i += 4) if (d[i] > 175 && d[i + 1] > 165 && d[i + 2] > 135 && d[i] - d[i + 2] < 60 && d[i] >= d[i + 2]){ R.push(d[i]); G.push(d[i + 1]); B.push(d[i + 2]); }
-  if (R.length < 40) return null;
-  const med = a => a.sort((p, q) => p - q)[a.length >> 1];
-  return `rgb(${med(R)},${med(G)},${med(B)})`;
+// a line's own polylines (its path is M/L/Z with plain numbers)
+function t3Poly(l){
+  if (l.pl) return l.pl;
+  const out = []; let cur = null, xy = [];
+  for (const t of l.d.match(/[MLZmlz]|-?\d+(?:\.\d+)?/g) || []){
+    if (t === 'M' || t === 'm'){ cur = []; out.push(cur); xy = []; continue; }
+    if (t === 'Z' || t === 'z'){ if (cur && cur.length) cur.push(cur[0].slice()); continue; }
+    if (t === 'L' || t === 'l') continue;
+    xy.push(+t); if (xy.length === 2){ if (!cur){ cur = []; out.push(cur); } cur.push(xy); xy = []; }
+  }
+  return (l.pl = out.filter(p => p.length > 1));
+}
+// a smoother course for a drawn river: corner cutting (twice), the ends kept
+function t3Smooth(p){
+  for (let n = 0; n < 2 && p.length > 2; n++){
+    const q = [p[0]];
+    for (let k = 0; k < p.length - 1; k++){
+      const a = p[k], b = p[k + 1];
+      q.push([a[0] * .75 + b[0] * .25, a[1] * .75 + b[1] * .25], [a[0] * .25 + b[0] * .75, a[1] * .25 + b[1] * .75]);
+    }
+    q.push(p[p.length - 1]); p = q;
+  }
+  return p;
+}
+// the squares' own (broader) river taken off the paper before the thin one goes on: each side of it is filled with the
+// colour found just beyond that side, so a border or a country's tint running along the river stays as it was
+function t3RiverOff(cx, c, r, sc, lines, L){
+  const k = Math.min(1, 1024 / Math.max(c.width, c.height)), sw = Math.max(1, Math.round(c.width * k)), sh = Math.max(1, Math.round(c.height * k));
+  const sm = document.createElement('canvas'); sm.width = sw; sm.height = sh;
+  const sx = sm.getContext('2d', {willReadFrequently: true}); sx.drawImage(c, 0, 0, sw, sh);
+  const D = sx.getImageData(0, 0, sw, sh).data, f = sc * k;
+  const at = (x, y) => {
+    const u = Math.round((x - r[0]) * f), v = Math.round((y - r[1]) * f); if (u < 0 || v < 0 || u >= sw || v >= sh) return null;
+    const i = (v * sw + u) * 4, q = [D[i], D[i + 1], D[i + 2]];
+    return q[2] - q[0] > 18 ? null : q;                      // still the river (or other water)
+  };
+  for (const l of lines){
+    const hw = T3_LS[l.kind].w * 2 ** L / 2 + .5 * 2 ** L, gap = 2.5 / f;
+    for (const p0 of t3Poly(l)){
+      if (p0.length < 2) continue;
+      // the ends run on by half a width (the squares draw round ends)
+      const p = p0.slice(), e = (a, b) => { const dx = a[0] - b[0], dy = a[1] - b[1], n = Math.hypot(dx, dy) || 1; return [a[0] + dx / n * hw, a[1] + dy / n * hw]; };
+      p.unshift(e(p0[0], p0[1])); p.push(e(p0[p0.length - 1], p0[p0.length - 2]));
+      const N = p.map((q, n) => {
+        const a = p[Math.max(0, n - 1)], b = p[Math.min(p.length - 1, n + 1)];
+        let tx = b[0] - a[0], ty = b[1] - a[1]; const tl = Math.hypot(tx, ty) || 1; tx /= tl; ty /= tl;
+        let m = 1;
+        if (n > 0 && n < p.length - 1){                      // a mitred corner, so the turn's outside stays covered
+          const ax = q[0] - a[0], ay = q[1] - a[1], al = Math.hypot(ax, ay) || 1, cs = Math.abs((ax / al) * tx + (ay / al) * ty);
+          m = Math.min(2.2, 1 / Math.max(.45, cs));
+        }
+        return [-ty * m, tx * m];
+      });
+      const side = sg => p.map((q, n) => {
+        for (const d of [hw + gap, 2 * hw + 2 * gap, 3 * hw + 3 * gap]){ const s = at(q[0] + N[n][0] * d * sg, q[1] + N[n][1] * d * sg); if (s) return s; }
+        return null;
+      });
+      const Lc = side(1), Rc = side(-1);
+      for (let n = 0; n < p.length - 1; n++){
+        for (const [sg, C] of [[1, Lc], [-1, Rc]]){
+          const a = C[n] || C[n + 1] || (sg > 0 ? Rc : Lc)[n], b = C[n + 1] || a; if (!a) continue;
+          cx.fillStyle = `rgb(${(a[0] + b[0]) >> 1},${(a[1] + b[1]) >> 1},${(a[2] + b[2]) >> 1})`;
+          const h = hw * sg, P = p[n], Q = p[n + 1];
+          cx.beginPath(); cx.moveTo(P[0] - N[n][0] * .05 * sg, P[1] - N[n][1] * .05 * sg); cx.lineTo(Q[0] - N[n + 1][0] * .05 * sg, Q[1] - N[n + 1][1] * .05 * sg);
+          cx.lineTo(Q[0] + N[n + 1][0] * h, Q[1] + N[n + 1][1] * h); cx.lineTo(P[0] + N[n][0] * h, P[1] + N[n][1] * h); cx.closePath(); cx.fill();
+        }
+      }
+    }
+  }
 }
 function t3DetFree(g){
   const d = g && g.det; if (!d) return;
@@ -289,21 +365,24 @@ async function t3Detail(){
   if (gen !== T3.detGen || T3.cur !== g || !T3.on) return;
   for (const {b, i, j} of sq) if (b) try { cx.drawImage(b, (i * span - r[0]) * sc, (j * span - r[1]) * sc, span * sc + .6, span * sc + .6); } catch (_){}
   // the lines, sharp, over the squares' own (only where the squares are the map's deepest: their widths are known).
-  // The rivers grow no wider than the map draws them on the screen: the squares' broader river is papered over first.
+  // The rivers grow no wider than the map draws them on the screen: the squares' broader river is taken off first,
+  // and the thin one drawn on a smoothed course. Lakes and the coast keep the squares' widths.
   if (L <= 0){
-    const ppm = sc / dpr, paper = t3PaperOf(c);
+    const ppm = sc / dpr;
     cx.save(); cx.setTransform(sc, 0, 0, sc, -r[0] * sc, -r[1] * sc); cx.lineCap = 'round'; cx.lineJoin = 'round';
     const lines = t3Lines().filter(l => { const b = l.b, w = T3_LS[l.kind].w * 2 ** L; return !(b[2] < r[0] - w || b[0] > r[2] + w || b[3] < r[1] - w || b[1] > r[3] + w); });
     const path = l => l.p || (l.p = new Path2D(l.d));
-    const thin = l => { const w = T3_LS[l.kind].w * 2 ** L; return T3_LS[l.kind].f || l.kind === 'coast' ? w : clamp(T3_LS[l.kind].w / ppm, w * .2, w); };
-    if (paper) for (const l of lines){
-      const w = T3_LS[l.kind].w * 2 ** L; if (thin(l) >= w) continue;
-      cx.strokeStyle = paper; cx.lineWidth = w + 1.3; cx.stroke(path(l));
-    }
-    for (const kind of ['lake', 'coast', 'minor', 'river']) for (const l of lines) if (l.kind === kind){
+    const thin = l => clamp(T3_LS[l.kind].w / ppm, T3_LS[l.kind].w * 2 ** L * .2, T3_LS[l.kind].w * 2 ** L);
+    const rv = lines.filter(l => (l.kind === 'river' || l.kind === 'minor') && thin(l) < T3_LS[l.kind].w * 2 ** L * .95);
+    if (rv.length) t3RiverOff(cx, c, r, sc, rv, L);
+    for (const kind of ['lake', 'coast']) for (const l of lines) if (l.kind === kind){
       const st = T3_LS[kind];
       if (st.f){ cx.fillStyle = st.f; cx.fill(path(l)); }
-      cx.strokeStyle = st.s; cx.lineWidth = thin(l); cx.stroke(path(l));
+      cx.strokeStyle = st.s; cx.lineWidth = T3_LS[kind].w * 2 ** L; cx.stroke(path(l));
+    }
+    for (const kind of ['minor', 'river']) for (const l of lines) if (l.kind === kind){
+      cx.strokeStyle = T3_LS[kind].s; cx.lineWidth = thin(l);
+      for (const p of t3Poly(l)){ const q = t3Smooth(p); cx.beginPath(); cx.moveTo(q[0][0], q[0][1]); for (let n = 1; n < q.length; n++) cx.lineTo(q[n][0], q[n][1]); cx.stroke(); }
     }
     cx.restore();
   }
@@ -585,14 +664,65 @@ function t3UPos(o, now){
   const p = (now - o.t0) / 1000, e = p < .5 ? 2 * p * p : 1 - (-2 * p + 2) ** 2 / 2;
   return [o.from[0] + (o.to[0] - o.from[0]) * e, o.from[1] + (o.to[1] - o.from[1]) * e];
 }
+// the print's river names on this ground: for each, the points of the river near its printed place (on this ground),
+// nearest first, each with the river's way there; drawn at the nearest one that is in view
+function t3RiverNames(g){
+  if (T3.rivNames && T3.rivNames.g === g) return T3.rivNames.list;
+  const r = g.rect, list = [], R = 420, mx = (r[2] - r[0]) * .04, my = (r[3] - r[1]) * .04;   // R: printed names this far off the ground still count
+  const rl = t3Lines().filter(l => l.kind === 'river' || l.kind === 'minor');
+  for (const o of typeof LABELS !== 'undefined' ? LABELS : []){
+    if (o.c !== 'R' || !o.b || o.b[2] < r[0] - R || o.b[0] > r[2] + R || o.b[3] < r[1] - R || o.b[1] > r[3] + R) continue;
+    const cx = (o.b[0] + o.b[2]) / 2, cy = (o.b[1] + o.b[3]) / 2, pts = [];
+    // the river the name is printed on (the drawn piece nearest it), and the pieces that run on from its ends
+    const near = l => { let m = Infinity; for (const p of t3Poly(l)) for (const q of p) m = Math.min(m, Math.hypot(q[0] - cx, q[1] - cy)); return m; };
+    let first = null, fd = 200;
+    for (const l of rl){ if (l.b[2] < cx - fd || l.b[0] > cx + fd || l.b[3] < cy - fd || l.b[1] > cy + fd) continue; const d = near(l); if (d < fd){ fd = d; first = l; } }
+    if (!first) continue;
+    const ends = l => t3Poly(l).flatMap(p => p.length ? [p[0], p[p.length - 1]] : []), set = new Set([first]);
+    for (let k = 0; k < 6; k++){
+      const E = [...set].flatMap(ends); let grew = false;
+      for (const l of rl) if (!set.has(l) && ends(l).some(e => E.some(f => Math.abs(e[0] - f[0]) < 8 && Math.abs(e[1] - f[1]) < 8))){ set.add(l); grew = true; }
+      if (!grew) break;
+    }
+    for (const l of set){
+      for (const p of t3Poly(l)) for (let n = 0; n < p.length; n++){
+        const q = p[n]; if (q[0] < r[0] + mx || q[0] > r[2] - mx || q[1] < r[1] + my || q[1] > r[3] - my) continue;
+        const d = Math.hypot(q[0] - cx, q[1] - cy);
+        const a = p[Math.max(0, n - 1)], b = p[Math.min(p.length - 1, n + 1)], tl = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
+        pts.push({d, xy: q, tan: [(b[0] - a[0]) / tl, (b[1] - a[1]) / tl]});
+      }
+    }
+    pts.sort((a, b) => a.d - b.d);
+    if (pts.length) list.push({t: o.t, pts: pts.filter((q, n) => n % 2 === 0).slice(0, 160)});
+  }
+  T3.rivNames = {g, list};
+  return list;
+}
 function t3Units(now = performance.now()){
   const svg = T3.svg, g = T3.cur; if (!svg || !g || !T3.M) return;
   if (!T3.lab){
     svg.textContent = '';
-    T3.lab = {towns: svgEl('g', {class: 't3-towns'}, svg), places: svgEl('g', {class: 't3-places'}, svg), works: svgEl('g', {class: 't3-works'}, svg), hot: svgEl('g', {class: 't3-hot'}, svg), units: svgEl('g', {class: 't3-units'}, svg)};
+    T3.lab = {rivers: svgEl('g', {class: 't3-rivers'}, svg), towns: svgEl('g', {class: 't3-towns'}, svg), places: svgEl('g', {class: 't3-places'}, svg), works: svgEl('g', {class: 't3-works'}, svg), hot: svgEl('g', {class: 't3-hot'}, svg), units: svgEl('g', {class: 't3-units'}, svg)};
     for (const o of T3.units.values()) o.el = null;
   }
   const Lb = T3.lab;
+  // the rivers' printed names, where the print sets them, turned along the river beside them
+  Lb.rivers.textContent = '';
+  const sd = document.getElementById('side'), sr = sd && sd.offsetWidth ? sd.getBoundingClientRect() : null, vr = T3.wrap.getBoundingClientRect();
+  const x0 = sr && sr.right < vr.left + T3.vw * .6 ? sr.right - vr.left + 70 : 70;
+  for (const o of t3RiverNames(g)){
+    let w = null, sp = null, q = null;
+    for (const c of o.pts){
+      const cw = t3W(g, c.xy[0], c.xy[1]), cs = t3Scr(cw);
+      if (cs && cs.x > x0 && cs.x < T3.vw - 80 && cs.y > 50 && cs.y < T3.vh - 50 && !t3Hidden(cw)){ w = cw; sp = cs; q = c; break; }
+    }
+    if (!sp) continue;
+    const s2 = t3Scr(t3W(g, q.xy[0] + q.tan[0] * 20, q.xy[1] + q.tan[1] * 20));
+    let a = s2 ? Math.atan2(s2.y - sp.y, s2.x - sp.x) * 180 / Math.PI : 0;
+    if (a > 90) a -= 180; else if (a < -90) a += 180;
+    const e = svgEl('g', {class: `t3-r${t3Hidden(w) ? ' hid' : ''}`, transform: `translate(${sp.x.toFixed(1)},${sp.y.toFixed(1)}) rotate(${a.toFixed(1)})`}, Lb.rivers);
+    svgEl('text', {class: 't3-rl', 'text-anchor': 'middle', y: -5}, e).textContent = o.t;
+  }
   // towns: a dot on the ground, the name beside it
   Lb.towns.textContent = '';
   for (const o of T3.towns || []){
