@@ -586,6 +586,8 @@ function draw(){
   const k = 1 / S;
   // line widths (--k) restyle thousands of nodes: while the view moves the promoted layer just scales; settle() sets it
   if (!K_ON || (!MOVING && Math.abs(Math.log(k / K_ON)) > .18)) setK(k, !K_ON);
+  // a battle's units, towns, fronts and moves (a few hundred nodes) keep their screen size every frame, also mid-zoom
+  if (typeof BS !== 'undefined' && BS.g){ const kv = k.toFixed(4); if (BS.kv !== kv){ BS.kv = kv; BS.g.style.setProperty('--k', kv); } }
   if (S !== lastS){ lastS = S; settleSoon(); }
   bkDraw();
   if (MODE === 'digital') return;            // no scan in the digital map

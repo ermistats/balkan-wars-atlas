@@ -74,6 +74,7 @@ const T3_FS = `#version 300 es
 precision highp float;
 in vec2 vU; in vec3 vN; in float vD;
 uniform sampler2D uB; uniform sampler2D uO; uniform vec3 uL; uniform vec2 uF; uniform vec3 uFc; uniform int uWall;
+uniform sampler2D uDB; uniform sampler2D uDO; uniform vec4 uDR; uniform float uDon;
 out vec4 o;
 void main(){
   vec3 n = normalize(vN);
@@ -82,6 +83,11 @@ void main(){
   if (uWall == 1){ c = vec3(0.47, 0.40, 0.31) * (0.72 + 0.28 * abs(n.x)); }
   else {
     vec3 b = texture(uB, vU).rgb; vec4 ov = texture(uO, vU);
+    // the sharp drawing of the part in view, faded in from its edges
+    vec2 d = (vU - uDR.xy) / (uDR.zw - uDR.xy);
+    float e = min(min(d.x, 1.0 - d.x), min(d.y, 1.0 - d.y)), w = uDon * smoothstep(0.0, 0.035, e);
+    vec2 dc = clamp(d, 0.0, 1.0);
+    b = mix(b, texture(uDB, dc).rgb, w); ov = mix(ov, texture(uDO, dc), w);
     c = mix(b, ov.rgb, ov.a) * (0.60 + 0.52 * lam);
   }
   float f = smoothstep(uF.x, uF.y, vD);
@@ -96,7 +102,7 @@ function t3GL(){
   if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
   T3.prog = p; T3.loc = {};
   for (const n of ['aP', 'aG', 'aU']) T3.loc[n] = gl.getAttribLocation(p, n);
-  for (const n of ['uM', 'uE', 'uB', 'uO', 'uL', 'uF', 'uFc', 'uWall']) T3.loc[n] = gl.getUniformLocation(p, n);
+  for (const n of ['uM', 'uE', 'uB', 'uO', 'uL', 'uF', 'uFc', 'uWall', 'uDB', 'uDO', 'uDR', 'uDon']) T3.loc[n] = gl.getUniformLocation(p, n);
   T3.aniso = gl.getExtension('EXT_texture_filter_anisotropic');
   T3.gl = gl;
   return gl;
@@ -181,14 +187,157 @@ function t3Tex(c, mip){
   if (T3.aniso) gl.texParameterf(gl.TEXTURE_2D, T3.aniso.TEXTURE_MAX_ANISOTROPY_EXT, Math.min(8, gl.getParameter(T3.aniso.MAX_TEXTURE_MAX_ANISOTROPY_EXT)));
   return t;
 }
+/* ---------------- the sharp drawing of the part in view (3.29) ----------------
+   The whole field's drape is one texture (at most 4096 px a side: 1.7–7 px per map px), soft from close by. Once the
+   camera rests, the part it sees is drawn again at the sharpness the view wants (up to 12 px per map px): the map's
+   deepest plain squares, then its rivers, lakes and coast over them as the map's own lines (at the squares' own widths,
+   so the two agree and only the edges sharpen), and the step's fronts and moves. The shader fades it in over the
+   whole-field drape; while the camera moves the last one stays (it is tied to the ground, not to the view). */
+const T3_SQ = new Map();                       // decoded squares (promises), the most recently used last
+function t3Square(u){
+  if (T3_SQ.has(u)){ const p = T3_SQ.get(u); T3_SQ.delete(u); T3_SQ.set(u, p); return p; }
+  const get = () => fetch(u).then(r => r.ok ? r.blob() : null);
+  const p = get().catch(() => new Promise(r => setTimeout(r, 400)).then(get)).then(b => b && createImageBitmap(b)).catch(() => null);
+  T3_SQ.set(u, p);
+  p.then(b => { if (!b) T3_SQ.delete(u); });
+  while (T3_SQ.size > 220){ const [k] = T3_SQ.keys(); T3_SQ.delete(k); }
+  return p;
+}
+// the map's rivers, lakes and coast as it draws them (map px), read once from its own layers
+function t3Lines(){
+  if (T3.lines) return T3.lines;
+  const out = [], add = (sel, kind) => {
+    for (const p of ov.querySelectorAll(sel)){
+      const d = p.getAttribute('d'), n = d && d.match(/-?\d+(?:\.\d+)?/g); if (!n) continue;
+      let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+      for (let k = 0; k + 1 < n.length; k += 2){ const x = +n[k], y = +n[k + 1]; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+      out.push({kind, d, b: [x0, y0, x1, y1], p: null});
+    }
+  };
+  add('.t-lakes.grp-main path', 'lake'); add('.t-coastline.grp-main.raw path', 'coast');
+  add('.t-minor_rivers.grp-main.raw path', 'minor'); add('.t-rivers.grp-main.raw path', 'river');
+  return (T3.lines = out);
+}
+// as the plain squares draw them (the map at its deepest zoom, the groups' opacity laid on the paper): css px wide at
+// the square's own scale, so map px = css · 2^L
+const T3_LS = {lake: {w: 4, s: '#4f7f95', f: '#b5ced2'}, coast: {w: 4.4, s: '#3e6a82'}, minor: {w: 4.8, s: '#628fb1'}, river: {w: 6, s: '#5082aa'}};
+// where the camera's rays through the free part of the view meet the ground (at the target's height): the map
+// rectangle it sees, and the point at the bottom middle (the nearest ground)
+function t3VisRect(g){
+  const V = T3.V, P = T3.P, e = T3.eye, c = T3.cam; if (!V) return null;
+  const R = visibleViewRect(), zt = t3H(g, c.x, c.y) / g.mpp * T3.exag, far = c.dist * 4;
+  const hit = (sx, sy) => {
+    const u = (sx / T3.vw * 2 - 1 + P[8]) / P[0], v = (1 - sy / T3.vh * 2 + P[9]) / P[5];
+    const dx = V[0] * u + V[1] * v - V[2], dy = V[4] * u + V[5] * v - V[6], dz = V[8] * u + V[9] * v - V[10], l = Math.hypot(dx, dy, dz);
+    let t = dz < -1e-6 ? (zt - e[2]) / dz : far / l; if (t * l > far) t = far / l;
+    return [e[0] + dx * t + g.ox, -(e[1] + dy * t) + g.oy];
+  };
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  for (let a = 0; a <= 6; a++) for (let b = 0; b <= 4; b++){
+    const [x, y] = hit(R.x + R.w * a / 6, R.y + R.h * b / 4);
+    if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y;
+  }
+  const m = Math.max(x1 - x0, y1 - y0) * .04;
+  return {r: [x0 - m, y0 - m, x1 + m, y1 + m], near: hit(R.x + R.w / 2, R.y + R.h * .92)};
+}
+// the paper's own colour in a drawn part (the median of its paper-like pixels), to paper over a line with
+function t3PaperOf(c){
+  const k = document.createElement('canvas'); k.width = k.height = 48;
+  const x = k.getContext('2d', {willReadFrequently: true}); x.drawImage(c, 0, 0, 48, 48);
+  const d = x.getImageData(0, 0, 48, 48).data, R = [], G = [], B = [];
+  for (let i = 0; i < d.length; i += 4) if (d[i] > 175 && d[i + 1] > 165 && d[i + 2] > 135 && d[i] - d[i + 2] < 60 && d[i] >= d[i + 2]){ R.push(d[i]); G.push(d[i + 1]); B.push(d[i + 2]); }
+  if (R.length < 40) return null;
+  const med = a => a.sort((p, q) => p - q)[a.length >> 1];
+  return `rgb(${med(R)},${med(G)},${med(B)})`;
+}
+function t3DetFree(g){
+  const d = g && g.det; if (!d) return;
+  if (d.baseTex) T3.gl.deleteTexture(d.baseTex); if (d.ovTex) T3.gl.deleteTexture(d.ovTex);
+  g.det = null;
+}
+async function t3Detail(){
+  const g = T3.cur, gl = T3.gl; if (!T3.on || !g || !gl || !T3.V || !g.baseTex) return;
+  const dpr = Math.min(devicePixelRatio || 1, 2), base = t3TexSize(g)[0] / g.W;
+  // the view's own sharpness near the middle: screen px per map px, a little more for the nearer ground
+  const want = Math.min(16, T3.vh / 2 * T3.P[5] / T3.cam.dist * 1.3 * dpr);
+  if (want < base * 1.3){ if (g.det){ t3DetFree(g); T3.dirty = true; t3Kick(); } return; }
+  const vis = t3VisRect(g); if (!vis) return;
+  const r = vis.r, small = matchMedia('(pointer: coarse)').matches, MAX = Math.min(small ? 2048 : 4096, gl.getParameter(gl.MAX_TEXTURE_SIZE)), lim = MAX / want;
+  // more ground in view than that sharpness can cover: the part between the target and the nearest ground
+  const cxm = (T3.cam.x + vis.near[0]) / 2, cym = (T3.cam.y + vis.near[1]) / 2;
+  if (r[2] - r[0] > lim){ const m = clamp(cxm, r[0] + lim / 2, r[2] - lim / 2); r[0] = m - lim / 2; r[2] = m + lim / 2; }
+  if (r[3] - r[1] > lim){ const m = clamp(cym, r[1] + lim / 2, r[3] - lim / 2); r[1] = m - lim / 2; r[3] = m + lim / 2; }
+  r[0] = Math.floor(Math.max(r[0], g.rect[0])); r[1] = Math.floor(Math.max(r[1], g.rect[1]));
+  r[2] = Math.ceil(Math.min(r[2], g.rect[2])); r[3] = Math.ceil(Math.min(r[3], g.rect[3]));
+  const rw = r[2] - r[0], rh = r[3] - r[1]; if (rw < 4 || rh < 4) return;
+  const sc = Math.min(want, MAX / rw, MAX / rh);
+  if (sc < base * 1.3){ if (g.det){ t3DetFree(g); T3.dirty = true; t3Kick(); } return; }
+  const o = g.det;
+  if (o && o.rect[0] <= r[0] && o.rect[1] <= r[1] && o.rect[2] >= r[2] && o.rect[3] >= r[3] && o.sc >= sc * .75) return;
+  const gen = T3.detGen = (T3.detGen || 0) + 1;
+  // the squares: the deepest level whose sharpness reaches this one
+  const fk = typeof FOCUS !== 'undefined' && BKP && BKP.focus[FOCUS] ? FOCUS : 'main';
+  const deep = BKPD && BKD_USE[fk] && r[0] >= BKD_USE[fk][0] && r[1] >= BKD_USE[fk][1] && r[2] <= BKD_USE[fk][2] && r[3] <= BKD_USE[fk][3];
+  const L = clamp(Math.round(1 - Math.log2(sc)), deep ? -1 : 1, 5), span = 256 * 2 ** L;
+  const dir = L <= 0 ? `tiles_dig_plain_deep/${L}` : `tiles_dig_plain/${fk}/${L}`, ext = ((L <= 0 ? BKPD : BKP) || {}).ext || 'webp';
+  const W = Math.ceil(rw * sc), H = Math.ceil(rh * sc), c = document.createElement('canvas'); c.width = W; c.height = H;
+  const cx = c.getContext('2d'); cx.fillStyle = '#efe7d2'; cx.fillRect(0, 0, W, H); cx.imageSmoothingQuality = 'high';
+  const jobs = [];
+  for (let j = Math.floor(r[1] / span); j <= Math.floor(r[3] / span); j++) for (let i = Math.floor(r[0] / span); i <= Math.floor(r[2] / span); i++)
+    jobs.push(t3Square(`${dir}/${i}_${j}.${ext}`).then(b => ({b, i, j})));
+  const sq = await Promise.all(jobs);
+  if (gen !== T3.detGen || T3.cur !== g || !T3.on) return;
+  for (const {b, i, j} of sq) if (b) try { cx.drawImage(b, (i * span - r[0]) * sc, (j * span - r[1]) * sc, span * sc + .6, span * sc + .6); } catch (_){}
+  // the lines, sharp, over the squares' own (only where the squares are the map's deepest: their widths are known).
+  // The rivers grow no wider than the map draws them on the screen: the squares' broader river is papered over first.
+  if (L <= 0){
+    const ppm = sc / dpr, paper = t3PaperOf(c);
+    cx.save(); cx.setTransform(sc, 0, 0, sc, -r[0] * sc, -r[1] * sc); cx.lineCap = 'round'; cx.lineJoin = 'round';
+    const lines = t3Lines().filter(l => { const b = l.b, w = T3_LS[l.kind].w * 2 ** L; return !(b[2] < r[0] - w || b[0] > r[2] + w || b[3] < r[1] - w || b[1] > r[3] + w); });
+    const path = l => l.p || (l.p = new Path2D(l.d));
+    const thin = l => { const w = T3_LS[l.kind].w * 2 ** L; return T3_LS[l.kind].f || l.kind === 'coast' ? w : clamp(T3_LS[l.kind].w / ppm, w * .2, w); };
+    if (paper) for (const l of lines){
+      const w = T3_LS[l.kind].w * 2 ** L; if (thin(l) >= w) continue;
+      cx.strokeStyle = paper; cx.lineWidth = w + 1.3; cx.stroke(path(l));
+    }
+    for (const kind of ['lake', 'coast', 'minor', 'river']) for (const l of lines) if (l.kind === kind){
+      const st = T3_LS[kind];
+      if (st.f){ cx.fillStyle = st.f; cx.fill(path(l)); }
+      cx.strokeStyle = st.s; cx.lineWidth = thin(l); cx.stroke(path(l));
+    }
+    cx.restore();
+  }
+  // the step's drawing for the same part (at most 2048 px a side, 1536 on touch screens: it is redrawn as moves draw on)
+  const om = small || (typeof TOUCH !== 'undefined' && TOUCH.on) ? 1536 : 2048, osc = Math.min(sc, om / rw, om / rh);
+  const ovc = document.createElement('canvas'); ovc.width = Math.ceil(rw * osc); ovc.height = Math.ceil(rh * osc);
+  const a = T3.ovArgs && T3.ovArgs[0] === BS.story && T3.ovArgs[1] === BS.idx ? T3.ovArgs : [BS.story, BS.idx, 1];
+  if (a[0]) t3OvPaint(ovc, r, osc, a[0], a[1], a[2]);
+  t3DetFree(g);
+  g.det = {rect: r, sc, osc, ovc, baseTex: t3Tex(c, true), ovTex: t3Tex(ovc, false)};
+  T3.dirty = true; t3Kick();
+}
 // the step's own drawing on the ground, in the same colours and forms as the flat map (the moves drawn on over a second)
 function t3Overlay(t, i, prog = 1){
   const g = T3.cur, gl = T3.gl; if (!g || !gl) return;
-  const s = t.steps[i], [tw0, th0] = t3TexSize(g), tw = Math.round(tw0 / 2), th = Math.round(th0 / 2), sc = tw / g.W;
+  const [tw0, th0] = t3TexSize(g), tw = Math.round(tw0 / 2), th = Math.round(th0 / 2);
   if (!T3.ovc){ T3.ovc = document.createElement('canvas'); }
   const c = T3.ovc; if (c.width !== tw || c.height !== th){ c.width = tw; c.height = th; }
-  const cx = c.getContext('2d'); cx.clearRect(0, 0, tw, th);
-  cx.save(); cx.setTransform(sc, 0, 0, sc, -g.rect[0] * sc, -g.rect[1] * sc);
+  t3OvPaint(c, g.rect, tw / g.W, t, i, prog);
+  if (!g.ovTex){ g.ovTex = t3Tex(c, false); }
+  else { gl.bindTexture(gl.TEXTURE_2D, g.ovTex); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, c); }
+  const d = g.det;
+  if (d && d.ovc){
+    t3OvPaint(d.ovc, d.rect, d.osc, t, i, prog);
+    gl.bindTexture(gl.TEXTURE_2D, d.ovTex); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, d.ovc);
+  }
+  T3.ovArgs = [t, i, prog];
+  T3.dirty = true; t3Kick();
+}
+// the step's drawing into a canvas that covers the map rectangle r at sc canvas px per map px
+function t3OvPaint(c, r, sc, t, i, prog){
+  const s = t.steps[i], cx = c.getContext('2d');
+  cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, c.width, c.height);
+  cx.save(); cx.setTransform(sc, 0, 0, sc, -r[0] * sc, -r[1] * sc);
   // sizes: as the flat map draws them at the step's own scale
   const ts = typeof bsScaleFor === 'function' ? bsScaleFor(s) : 1, px = v => v / ts;
   const z = s._z; if (z && z.img && z.img.complete) cx.drawImage(z.img, z.x, z.y, z.w, z.h);
@@ -234,9 +383,6 @@ function t3Overlay(t, i, prog = 1){
   });
   cx.globalAlpha = 1;
   cx.restore();
-  if (!g.ovTex){ g.ovTex = t3Tex(c, false); }
-  else { gl.bindTexture(gl.TEXTURE_2D, g.ovTex); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, c); }
-  T3.dirty = true; t3Kick();
 }
 function t3OverlayAnim(t, i){
   cancelAnimationFrame(T3.ovAnim);
@@ -301,8 +447,10 @@ async function t3Story(t, i, fly){
   if (!T3.on) return;
   if (!g){ t3Off(); t3Toast('Για αυτή τη μάχη δεν υπάρχει ακόμη ανάγλυφο.'); return; }
   if (T3.cur !== g){
+    if (T3.cur) t3DetFree(T3.cur);
     T3.cur = g; T3.story = t;
     if (!g.gl) t3Mesh(g);
+    T3.camSig = null;
     await t3Base(g);
     T3.units.clear(); T3.svg.textContent = '';
   }
@@ -377,6 +525,8 @@ function t3Frame(now){
   if (T3.units.size && [...T3.units.values()].some(u => u.t0 && now - u.t0 < 1000)){ more = true; T3.dirty = true; }
   if (T3.dirty){ T3.dirty = false; t3Draw(now); }
   if (more) t3Kick();
+  const c = T3.cam, sig = [c.x, c.y, c.dist, c.yaw, c.pitch, T3.exag, T3.vw, T3.vh].map(v => v.toFixed(2)).join();
+  if (sig !== T3.camSig){ T3.camSig = sig; clearTimeout(T3.detT); T3.detT = setTimeout(t3Detail, 260); }
 }
 function t3Draw(now){
   const gl = T3.gl, g = T3.cur, cv = T3.cv, dpr = Math.min(devicePixelRatio || 1, 2);
@@ -394,6 +544,13 @@ function t3Draw(now){
   gl.uniform2f(T3.loc.uF, T3.cam.dist * .9, T3.cam.dist * 3.2); gl.uniform3f(T3.loc.uFc, .93, .92, .88);
   gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, g.baseTex); gl.uniform1i(T3.loc.uB, 0);
   gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, g.ovTex || g.baseTex); gl.uniform1i(T3.loc.uO, 1);
+  const d = g.det && g.det.baseTex ? g.det : null;
+  gl.activeTexture(gl.TEXTURE3); gl.bindTexture(gl.TEXTURE_2D, d ? d.baseTex : g.baseTex); gl.uniform1i(T3.loc.uDB, 3);
+  gl.activeTexture(gl.TEXTURE4); gl.bindTexture(gl.TEXTURE_2D, d ? d.ovTex : (g.ovTex || g.baseTex)); gl.uniform1i(T3.loc.uDO, 4);
+  if (d) gl.uniform4f(T3.loc.uDR, (d.rect[0] - g.rect[0]) / g.W, (d.rect[1] - g.rect[1]) / g.Hh, (d.rect[2] - g.rect[0]) / g.W, (d.rect[3] - g.rect[1]) / g.Hh);
+  else gl.uniform4f(T3.loc.uDR, 0, 0, 1, 1);
+  gl.uniform1f(T3.loc.uDon, d ? 1 : 0);
+  gl.activeTexture(gl.TEXTURE0);
   gl.uniform1i(T3.loc.uWall, 0);
   gl.bindVertexArray(g.gl.vT); gl.drawElements(gl.TRIANGLES, g.gl.nT, gl.UNSIGNED_INT, 0);
   gl.uniform1i(T3.loc.uWall, 1);
@@ -467,7 +624,7 @@ function t3Units(now = performance.now()){
   list.sort((a, b) => a.sp.d - b.sp.d);
   const boxes = [], ref = T3.cam.dist;
   for (const it of list){
-    const sc = clamp(Math.pow(ref / it.sp.d, .35), .78, 1.12);
+    const sc = clamp(Math.pow(ref / it.sp.d, .35), .8, 1);   // the nearer never grow past their normal size
     let lift = 30;
     for (let n = 0; n < 4; n++){
       const b = {x0: it.sp.x - 17 * sc, x1: it.sp.x + 17 * sc, y0: it.sp.y - (lift + 12) * sc, y1: it.sp.y - (lift - 12) * sc};
