@@ -1,0 +1,3059 @@
+{
+ "id": "pente_pigadia",
+ "title_el": "Πέντε Πηγάδια: η άμυνα στο Ξηροβούνι",
+ "subtitle_el": "Ήπειρος · 6–28 Οκτωβρίου 1912",
+ "cover_el": "Μετά την Πρέβεζα ο Εσάτ πασάς κατέβηκε με δύο μεραρχίες στους δρόμους Άρτας–Ιωαννίνων, για να ρίξει τον μικρό Στρατό της Ηπείρου πίσω στην Άρτα. Από τις 22 ως τις 26 Οκτωβρίου 1912 τάγματα ευζώνων, κρητικά τάγματα και το 15ο Σύνταγμα κράτησαν τις ράχες του Ξηροβουνιού πάνω από το στενό των Πέντε Πηγαδιών, ενώ η βροχή, το χιόνι και οι λιποταξίες διέλυαν τα αλβανικά τάγματα Ρεντίφ. Οι Οθωμανοί συμπτύχθηκαν στα Πεστά και ο δρόμος για τα Ιωάννινα άνοιξε ως τις γραμμές του Μπιζανίου.",
+ "war": 1,
+ "event_ids": [
+  "w1_pente_pigadia",
+  "w1_arta_start",
+  "w1_philippias"
+ ],
+ "card_id": "w1_pente_pigadia",
+ "site": "pente_pigadia",
+ "sides": [
+  {
+   "key": "greek",
+   "name_el": "Στρατός Ηπείρου",
+   "commander_el": "Αντιστράτηγος Κωνσταντίνος Σαπουντζάκης"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Σώμα Ιωαννίνων",
+   "commander_el": "Εσάτ πασάς"
+  }
+ ],
+ "places": [
+  {
+   "id": "arta",
+   "name_el": "Άρτα",
+   "kind": "town",
+   "lon": 20.9875,
+   "lat": 39.165,
+   "src": "el.wiki"
+  },
+  {
+   "id": "arta_bridge",
+   "name_el": "Γεφύρι της Άρτας",
+   "kind": "bridge",
+   "lon": 20.9747,
+   "lat": 39.1517,
+   "src": "el.wiki"
+  },
+  {
+   "id": "gribovo",
+   "name_el": "Γρίμποβο",
+   "kind": "village",
+   "lon": 20.9564,
+   "lat": 39.2117,
+   "src": "el.wiki"
+  },
+  {
+   "id": "kampi",
+   "name_el": "Στρεβίνα (Καμπή)",
+   "kind": "village",
+   "lon": 20.9,
+   "lat": 39.2175,
+   "src": "el.wiki"
+  },
+  {
+   "id": "ammotopos",
+   "name_el": "Κουμτζάδες (Αμμότοπος)",
+   "kind": "village",
+   "lon": 20.9447,
+   "lat": 39.2708,
+   "src": "el.wiki"
+  },
+  {
+   "id": "filippiada",
+   "name_el": "Φιλιππιάδα",
+   "kind": "town",
+   "lon": 20.8842,
+   "lat": 39.2028,
+   "src": "el.wiki"
+  },
+  {
+   "id": "koprena",
+   "name_el": "Κόπραινα",
+   "kind": "village",
+   "lon": 21.0737,
+   "lat": 39.038,
+   "src": "el.wiki"
+  },
+  {
+   "id": "nicopolis",
+   "name_el": "Νικόπολη",
+   "kind": "village",
+   "lon": 20.7361,
+   "lat": 39.008,
+   "src": "el.wiki (Αρχαία Νικόπολη)"
+  },
+  {
+   "id": "preveza",
+   "name_el": "Πρέβεζα",
+   "kind": "town",
+   "lon": 20.7517,
+   "lat": 38.9575,
+   "src": "el.wiki"
+  },
+  {
+   "id": "louros_gorge",
+   "name_el": "Στενά του Λούρου",
+   "kind": "pass",
+   "lon": 20.8653,
+   "lat": 39.2502,
+   "src": "el.wiki (οικισμός Υδροηλεκτρικού Σταθμού Λούρου)· το «στενό βόρεια της Φιλιππιάδας» του Trapmann",
+   "approx": true
+  },
+  {
+   "id": "codes",
+   "name_el": "Κόδες",
+   "kind": "village",
+   "lon": 20.884,
+   "lat": 39.335,
+   "src": "εκτίμηση: το «Codes» του Trapmann, στον αμαξιτό δρόμο του Λούρου, στα μισά Φιλιππιάδας–χανιού Φουάτ μπέη, απ' όπου μονοπάτι 1,5 ώρας ανεβαίνει στα Πέντε Πηγάδια· δεν ταυτίστηκε με σημερινό χωριό· σχηματικά στον Άνω Δρυμώνα (osm)",
+   "approx": true
+  },
+  {
+   "id": "kleisoura",
+   "name_el": "Κλεισούρα",
+   "kind": "village",
+   "lon": 20.8915,
+   "lat": 39.3606,
+   "src": "osm"
+  },
+  {
+   "id": "gorgomylos",
+   "name_el": "Γοργόμυλος",
+   "kind": "village",
+   "lon": 20.943,
+   "lat": 39.323,
+   "src": "el.wiki"
+  },
+  {
+   "id": "tsagkaropoulo",
+   "name_el": "Τσαγκαρόπουλο",
+   "kind": "village",
+   "lon": 20.9094,
+   "lat": 39.3389,
+   "src": "el.wiki"
+  },
+  {
+   "id": "goura",
+   "name_el": "Ύψωμα Γκούρα",
+   "kind": "hill",
+   "lon": 20.9408,
+   "lat": 39.3533,
+   "src": "εκτίμηση: κορυφή 1.170 μ. (osm) ανάμεσα στον οικισμό Γκούρα (el.wiki 39.3334, 20.9369) και στο Ανώγειο· ο ΓΕΣ: «ύψωμα Γκούρα στην περιοχή Ανωγείου»",
+   "approx": true
+  },
+  {
+   "id": "anogeio",
+   "name_el": "Ανώγειο",
+   "kind": "village",
+   "lon": 20.9416,
+   "lat": 39.3741,
+   "src": "osm"
+  },
+  {
+   "id": "pente_pigadia",
+   "name_el": "Κάστρο Πέντε Πηγαδιών",
+   "kind": "fort",
+   "lon": 20.9125,
+   "lat": 39.3854,
+   "src": "osm («Κάστρο στα Πέντε Πηγάδια», δίπλα στον οικισμό 39.383, 20.914)"
+  },
+  {
+   "id": "sklivani",
+   "name_el": "Σκλίβανη",
+   "kind": "village",
+   "lon": 20.94,
+   "lat": 39.4161,
+   "src": "osm"
+  },
+  {
+   "id": "kipos",
+   "name_el": "Ύψωμα Κήπος (1.582 μ.)",
+   "kind": "hill",
+   "lon": 20.9725,
+   "lat": 39.4197,
+   "src": "osm"
+  },
+  {
+   "id": "height_1495",
+   "name_el": "Ύψωμα 1495 (Μπριάσκοβο)",
+   "kind": "hill",
+   "lon": 20.972,
+   "lat": 39.443,
+   "src": "εκτίμηση: στη βόρεια ράχη του Ξηροβουνιού, ανάμεσα στην κορυφή 1.562 μ. (osm) και στα Πηγάδια· το Μπριάσκοβο δεν εντοπίστηκε",
+   "approx": true
+  },
+  {
+   "id": "lakka",
+   "name_el": "Ύψωμα Λάκκα (1.250 μ.)",
+   "kind": "hill",
+   "lon": 20.9443,
+   "lat": 39.4708,
+   "src": "εκτίμηση: κορυφή 1.220 μ. (osm) ΒΔ των Πηγαδιών, ανάμεσα στα Πηγάδια και στα Πεστά· ΓΕΣ: «ύψωμα Λάκκα κοντά στο χωριό Πηγάδια»· Trapmann: «ύψωμα 1.250 μ. στη Valchoura» (Βαλτσώρα, το παλιό όνομα των Πηγαδιών)",
+   "approx": true
+  },
+  {
+   "id": "pigadia",
+   "name_el": "Πηγάδια (Βαλτσώρα)",
+   "kind": "village",
+   "lon": 20.969,
+   "lat": 39.4604,
+   "src": "el.wiki"
+  },
+  {
+   "id": "pesta",
+   "name_el": "Πεστά",
+   "kind": "village",
+   "lon": 20.9181,
+   "lat": 39.4608,
+   "src": "el.wiki"
+  },
+  {
+   "id": "varlaam",
+   "name_el": "Βαρλαάμ",
+   "kind": "village",
+   "lon": 20.8944,
+   "lat": 39.4194,
+   "src": "el.wiki"
+  },
+  {
+   "id": "terovo",
+   "name_el": "Τέροβο",
+   "kind": "village",
+   "lon": 20.8711,
+   "lat": 39.4119,
+   "src": "el.wiki"
+  },
+  {
+   "id": "emin_aga",
+   "name_el": "Χάνι Εμίν Αγά",
+   "kind": "camp",
+   "lon": 20.8678,
+   "lat": 39.4531,
+   "src": "en.wiki (Μουσείο Βαλκανικών Πολέμων 1912–1913)"
+  },
+  {
+   "id": "aetorachi",
+   "name_el": "Αετοράχη",
+   "kind": "village",
+   "lon": 20.9437,
+   "lat": 39.5196,
+   "src": "el.wiki"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-10-06",
+   "time": "14:00",
+   "time_el": "6–8 Οκτωβρίου",
+   "title_el": "Από το γεφύρι της Άρτας στις Κουμτζάδες",
+   "text_el": "Όταν κηρύχτηκε ο πόλεμος, ο Στρατός της Ηπείρου του αντιστράτηγου Κωνσταντίνου Σαπουντζάκη, περίπου 10.500 άνδρες με το 15ο Σύνταγμα, τέσσερα τάγματα ευζώνων και 24 πυροβόλα, στεκόταν στην Άρτα. Στις 2 το μεσημέρι της 6ης Οκτωβρίου το 7ο Τάγμα Ευζώνων πέρασε το γεφύρι με κάλυψη πυροβολικού και έδιωξε περίπου 30 Τούρκους από την αντίπερα όχθη· ως το βράδυ τέσσερις λόχοι ευζώνων με 50 άτακτους έφτασαν στα υψώματα του Γρίμποβου. Την ίδια νύχτα η οθωμανική 23η Μεραρχία (Νιζάμ), εννέα αδύναμα τάγματα με τρεις πεδινές πυροβολαρχίες, έφτασε στη Φιλιππιάδα, ενώ τέσσερα αλβανικά τάγματα Ρεντίφ φύλαγαν τον Άραχθο. Στις 8 Οκτωβρίου, στις 9 το πρωί, οι Οθωμανοί άφησαν τις Κουμτζάδες (Αμμότοπο), στους πρόποδες του Ξηροβουνιού, και τις πήραν οι εύζωνοι.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Στρατηγείο Σαπουντζάκη",
+     "type": "hq",
+     "echelon": "army",
+     "at": "arta",
+     "status": "holding"
+    },
+    {
+     "id": "gr_field",
+     "side": "greek",
+     "name_el": "Πεδινές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "arta",
+     "status": "firing"
+    },
+    {
+     "id": "gr_evz7",
+     "side": "greek",
+     "name_el": "7ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "ammotopos",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_ioannou",
+     "side": "greek",
+     "name_el": "Ομάδα Ιωάννου",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "gribovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_15",
+     "side": "greek",
+     "name_el": "15ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 20.952,
+     "lat": 39.205,
+     "status": "holding"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 20.95,
+     "lat": 39.258,
+     "status": "holding"
+    },
+    {
+     "id": "tr_23div",
+     "side": "turkish",
+     "name_el": "23η Μεραρχία (Νιζάμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "filippiada",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Ρεντίφ Ιωαννίνων",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kampi",
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_evz7",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "arta",
+      "arta_bridge",
+      "gribovo",
+      "ammotopos"
+     ]
+    },
+    {
+     "unit": "gr_ioannou",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "arta_bridge",
+      "gribovo"
+     ]
+    },
+    {
+     "unit": "tr_redif",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "ammotopos",
+      "kampi"
+     ]
+    },
+    {
+     "unit": "tr_23div",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       20.8653,
+       39.2502
+      ],
+      [
+       20.8842,
+       39.2028
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "gribovo",
+      "ammotopos"
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "arta",
+     "arta_bridge",
+     "gribovo",
+     "ammotopos"
+    ],
+    "turkish": [
+     "filippiada",
+     "kampi",
+     "louros_gorge",
+     "gorgomylos",
+     "anogeio",
+     "pente_pigadia"
+    ]
+   },
+   "hot": [
+    "arta_bridge",
+    "ammotopos"
+   ],
+   "frame": [
+    "arta",
+    "arta_bridge",
+    "gribovo",
+    "ammotopos",
+    "kampi",
+    "filippiada",
+    "louros_gorge"
+   ]
+  },
+  {
+   "date_os": "1912-10-10",
+   "time": "09:00",
+   "time_el": "10 Οκτωβρίου, πρωί και νύχτα",
+   "title_el": "Η οθωμανική αντεπίθεση στο Γρίμποβο",
+   "text_el": "Στις 9 το πρωί της 10ης Οκτωβρίου οι Οθωμανοί επιτέθηκαν σε μέτωπο περίπου 20 χιλιομέτρων, με το βάρος στις Κουμτζάδες και δύο πεδινές πυροβολαρχίες. Ως το μεσημέρι η ελληνική ορειβατική πυροβολαρχία αποσύρθηκε και ο λόχος του 15ου μέσα στο χωριό, χωρίς πεδίο βολής και με λίγα φυσίγγια, υπέστη βαριές απώλειες· οι δύο λόχοι ευζώνων συμπτύχθηκαν με τάξη. Στο χωριό οι Οθωμανοί εκτέλεσαν τον ιερέα και περίπου 25 άοπλους κατοίκους. Στις 2 τη νύχτα μια νέα επίθεση στα υψώματα του Γρίμποβου έδιωξε τους Έλληνες από τις βόρειες ράχες· το 15ο Σύνταγμα του αντισυνταγματάρχη Γεωργίου Πολυμενάκου κράτησε τη νότια γραμμή. Την ίδια νύχτα περίπου 150 εύζωνοι ανέβηκαν και έπιασαν το Ανώγειο, ψηλά στο Ξηροβούνι.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Στρατηγείο Σαπουντζάκη",
+     "type": "hq",
+     "echelon": "army",
+     "at": "arta",
+     "status": "holding"
+    },
+    {
+     "id": "gr_15",
+     "side": "greek",
+     "name_el": "15ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 20.955,
+     "lat": 39.2,
+     "status": "holding"
+    },
+    {
+     "id": "gr_ioannou",
+     "side": "greek",
+     "name_el": "Ομάδα Ιωάννου",
+     "type": "hq",
+     "echelon": "detachment",
+     "lon": 20.962,
+     "lat": 39.195,
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz7",
+     "side": "greek",
+     "name_el": "7ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.952,
+     "lat": 39.235,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 20.958,
+     "lat": 39.222,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_anogeio",
+     "side": "greek",
+     "name_el": "Εύζωνοι Ανωγείου (150)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "anogeio",
+     "status": "holding"
+    },
+    {
+     "id": "tr_23div",
+     "side": "turkish",
+     "name_el": "23η Μεραρχία (Νιζάμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.93,
+     "lat": 39.255,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Ρεντίφ Ιωαννίνων",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.94,
+     "lat": 39.222,
+     "status": "attacking"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_23div",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "kampi",
+      "ammotopos"
+     ]
+    },
+    {
+     "unit": "tr_redif",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.9,
+       39.2175
+      ],
+      [
+       20.925,
+       39.218
+      ],
+      [
+       20.9564,
+       39.2117
+      ]
+     ]
+    },
+    {
+     "unit": "gr_evz7",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       20.9447,
+       39.2708
+      ],
+      [
+       20.952,
+       39.235
+      ]
+     ]
+    },
+    {
+     "unit": "gr_anogeio",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       20.9447,
+       39.2708
+      ],
+      [
+       20.957,
+       39.32
+      ],
+      [
+       20.9416,
+       39.3741
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       20.9,
+       39.2175
+      ],
+      [
+       20.93,
+       39.222
+      ],
+      [
+       20.9447,
+       39.2708
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "arta",
+     "arta_bridge",
+     "anogeio"
+    ],
+    "turkish": [
+     "filippiada",
+     "kampi",
+     "ammotopos",
+     "louros_gorge",
+     "gorgomylos",
+     "pente_pigadia"
+    ]
+   },
+   "hot": [
+    "ammotopos",
+    "gribovo"
+   ],
+   "frame": [
+    "arta",
+    "gribovo",
+    "ammotopos",
+    "kampi",
+    "filippiada",
+    "gorgomylos",
+    "anogeio"
+   ]
+  },
+  {
+   "date_os": "1912-10-11",
+   "time": "16:00",
+   "time_el": "11 Οκτωβρίου",
+   "title_el": "Ανάκτηση του Γρίμποβου, είσοδος στη Φιλιππιάδα",
+   "text_el": "Τα ξημερώματα της 11ης Οκτωβρίου έφτασε ενίσχυση, το 3ο Τάγμα Ευζώνων του Αλέξανδρου Κοντούλη. Ως το μεσημέρι ένα τάγμα του 15ου ξαναπήρε με τη λόγχη το ύψωμα που είχε χαθεί τη νύχτα, οι Έλληνες κέρδισαν την πρωτοβουλία σε όλο το μέτωπο και οι Οθωμανοί διώχτηκαν από το Γρίμποβο. Οι εύζωνοι του Ανωγείου απέκρουσαν επίθεση και, κατά τις τοπικές αφηγήσεις, το σούρουπο έφτασαν ως το κάστρο των Πέντε Πηγαδιών. Στις 4 το απόγευμα οι Οθωμανοί υποχωρούσαν στον δρόμο προς τα Πέντε Πηγάδια και ο Εσάτ πασάς διέταξε σύμπτυξη προς τα Ιωάννινα. Πριν νυχτώσει, ο υπολοχαγός Γεώργιος Μελάς μπήκε στη Φιλιππιάδα και πήρε την αποθήκη πυρομαχικών και το τηλεγραφείο. Οι Οθωμανοί έχασαν περίπου 1.000 άνδρες, οι Έλληνες περίπου 300.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Στρατηγείο Σαπουντζάκη",
+     "type": "hq",
+     "echelon": "army",
+     "at": "arta",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz3",
+     "side": "greek",
+     "name_el": "3ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "gribovo",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_15",
+     "side": "greek",
+     "name_el": "15ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 20.95,
+     "lat": 39.235,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_evz7",
+     "side": "greek",
+     "name_el": "7ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "ammotopos",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_ioannou",
+     "side": "greek",
+     "name_el": "Ομάδα Ιωάννου",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "filippiada",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 20.958,
+     "lat": 39.222,
+     "status": "firing"
+    },
+    {
+     "id": "gr_anogeio",
+     "side": "greek",
+     "name_el": "Εύζωνοι Ανωγείου (150)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "anogeio",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_23div",
+     "side": "turkish",
+     "name_el": "23η Μεραρχία (Νιζάμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "louros_gorge",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Ρεντίφ Ιωαννίνων",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "gorgomylos",
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_evz3",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "arta",
+      "arta_bridge",
+      "gribovo"
+     ]
+    },
+    {
+     "unit": "gr_15",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.955,
+       39.2
+      ],
+      [
+       20.95,
+       39.235
+      ]
+     ]
+    },
+    {
+     "unit": "gr_ioannou",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "gribovo",
+      "kampi",
+      "filippiada"
+     ]
+    },
+    {
+     "unit": "gr_anogeio",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "anogeio",
+      "pente_pigadia"
+     ]
+    },
+    {
+     "unit": "tr_redif",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "ammotopos",
+      "gorgomylos",
+      "tsagkaropoulo",
+      "pente_pigadia"
+     ]
+    },
+    {
+     "unit": "tr_23div",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "filippiada",
+      "louros_gorge",
+      "codes",
+      "kleisoura"
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "arta",
+     "arta_bridge",
+     "gribovo",
+     "ammotopos",
+     "kampi",
+     "filippiada",
+     "anogeio"
+    ],
+    "turkish": [
+     "kleisoura",
+     "pesta",
+     "terovo"
+    ]
+   },
+   "hot": [
+    "gribovo",
+    "filippiada"
+   ],
+   "frame": [
+    "arta",
+    "gribovo",
+    "ammotopos",
+    "kampi",
+    "filippiada",
+    "louros_gorge",
+    "anogeio",
+    "pente_pigadia"
+   ]
+  },
+  {
+   "date_os": "1912-10-20",
+   "time": "07:00",
+   "time_el": "17–21 Οκτωβρίου",
+   "title_el": "Κρητικοί, Νικόπολη και Πρέβεζα",
+   "text_el": "Στις 17 Οκτωβρίου αποβιβάστηκαν στην Κόπραινα δύο τάγματα κρητικής πολιτοφυλακής και περίπου 300 εθελοντές του Κωνσταντίνου Μάνου. Στις 19 τα κρητικά τάγματα ανέβηκαν στο μέτωπο του Ξηροβουνιού και ελευθέρωσαν ένα τάγμα του 15ου για την Πρέβεζα. Στις 5 το πρωί της 20ής η φάλαγγα του ταγματάρχη Σπηλιάδη, με το τάγμα αυτό, δύο πεδινά πυροβόλα, τους Κρητικούς του Μάνου και 300 Ηπειρώτες εθελοντές, ξεκίνησε και στις 7 χτύπησε τη Νικόπολη· ύστερα από έξι ώρες μάχης οι Οθωμανοί κατέφυγαν στην πόλη. Τα μεσάνυχτα η Πρέβεζα συνθηκολόγησε και στις 21 πιάστηκαν 850 αιχμάλωτοι. Ο Εσάτ πασάς μετέφερε τότε το στρατηγείο του στο κάστρο των Πέντε Πηγαδιών, το επισκεύασε και εξόπλισε ντόπιους Τσάμηδες.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Στρατηγείο Σαπουντζάκη",
+     "type": "hq",
+     "echelon": "army",
+     "at": "preveza",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_15prev",
+     "side": "greek",
+     "name_el": "Τάγμα 15ου (Σπηλιάδης)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "nicopolis",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_manos",
+     "side": "greek",
+     "name_el": "Κρητικοί Μάνου (300)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 20.745,
+     "lat": 39.0,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_epirotes",
+     "side": "greek",
+     "name_el": "Ηπειρώτες εθελοντές (300)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 20.728,
+     "lat": 38.998,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_cretan",
+     "side": "greek",
+     "name_el": "Κρητικά τάγματα (2)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "gorgomylos",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_ioannou",
+     "side": "greek",
+     "name_el": "Ομάδα Ιωάννου",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "gorgomylos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz3",
+     "side": "greek",
+     "name_el": "3ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "goura",
+     "status": "holding"
+    },
+    {
+     "id": "gr_15",
+     "side": "greek",
+     "name_el": "15ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "louros_gorge",
+     "status": "holding"
+    },
+    {
+     "id": "tr_preveza",
+     "side": "turkish",
+     "name_el": "Φρουρά Πρέβεζας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "preveza",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "pente_pigadia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Ρεντίφ Ιωαννίνων",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pente_pigadia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_23div",
+     "side": "turkish",
+     "name_el": "23η Μεραρχία (Νιζάμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "terovo",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_15prev",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "filippiada",
+      "nicopolis",
+      "preveza"
+     ]
+    },
+    {
+     "unit": "gr_cretan",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "koprena",
+      "arta",
+      "gribovo",
+      "gorgomylos"
+     ]
+    },
+    {
+     "unit": "tr_preveza",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "nicopolis",
+      "preveza"
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "arta",
+     "arta_bridge",
+     "gribovo",
+     "ammotopos",
+     "kampi",
+     "filippiada",
+     "louros_gorge",
+     "gorgomylos",
+     "goura",
+     "anogeio",
+     "nicopolis",
+     "preveza"
+    ],
+    "turkish": [
+     "pente_pigadia",
+     "kleisoura",
+     "pesta",
+     "terovo",
+     "emin_aga"
+    ]
+   },
+   "hot": [
+    "nicopolis",
+    "preveza"
+   ],
+   "frame": [
+    "preveza",
+    "nicopolis",
+    "koprena",
+    "arta",
+    "filippiada",
+    "gorgomylos",
+    "anogeio",
+    "pente_pigadia"
+   ]
+  },
+  {
+   "date_os": "1912-10-22",
+   "time": "10:30",
+   "time_el": "22 Οκτωβρίου",
+   "title_el": "Η ελληνική γραμμή στο Ξηροβούνι",
+   "text_el": "Στις 22 Οκτωβρίου το 3ο Τάγμα Ευζώνων με την 1η Ορειβατική Πυροβολαρχία ήταν οχυρωμένο στο ύψωμα Γκούρα, στην περιοχή του Ανωγείου. Το 10ο Τάγμα Ευζώνων κρατούσε το ύψωμα Κήπος, νοτιοανατολικά της Σκλίβανης, και τάγμα ευζώνων το ύψωμα Λάκκα κοντά στα Πηγάδια (Βαλτσώρα). Πίσω, στον παλιό δρόμο της Άρτας, στεκόταν η ομάδα του συνταγματάρχη Ιωάννου με τρεις ορειβατικές πυροβολαρχίες και τα δύο κρητικά τάγματα· τρία τάγματα έφραζαν τα στενά του Λούρου. Ο Εσάτ κινήθηκε και στους δύο δρόμους: τέσσερα τάγματα της Νιζάμ κατέβηκαν τον δρόμο του Λούρου και δύο τάγματα Ρεντίφ στάθμευσαν 4 χιλιόμετρα νότια του κάστρου. Στις 10:30 άνοιξε πυρ το οθωμανικό πυροβολικό και πέντε τάγματα αναπτύχθηκαν απέναντι στο Ανώγειο. Το απόγευμα η μάχη έσβησε· οι Έλληνες είχαν 4 νεκρούς και 2 τραυματίες.",
+   "units": [
+    {
+     "id": "gr_evz3",
+     "side": "greek",
+     "name_el": "3ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "goura",
+     "status": "holding"
+    },
+    {
+     "id": "gr_mtn1",
+     "side": "greek",
+     "name_el": "1η Ορειβ. Πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "goura",
+     "status": "firing"
+    },
+    {
+     "id": "gr_evz10",
+     "side": "greek",
+     "name_el": "10ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kipos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_lakka",
+     "side": "greek",
+     "name_el": "Τάγμα Ευζώνων Λάκκας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "lakka",
+     "status": "holding"
+    },
+    {
+     "id": "gr_ioannou",
+     "side": "greek",
+     "name_el": "Ομάδα Ιωάννου",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "gorgomylos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "gorgomylos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cretan",
+     "side": "greek",
+     "name_el": "Κρητικά τάγματα (2)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "gorgomylos",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_15",
+     "side": "greek",
+     "name_el": "15ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "louros_gorge",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "pente_pigadia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_art",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία 23ου Συντ.",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "pente_pigadia",
+     "status": "firing"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Ρεντίφ Ιωαννίνων",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.927,
+     "lat": 39.378,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_redif_ag",
+     "side": "turkish",
+     "name_el": "Εμπροσθοφυλακή Ρεντίφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "tsagkaropoulo",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_23div",
+     "side": "turkish",
+     "name_el": "23η Μεραρχία (Νιζάμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kleisoura",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_67",
+     "side": "turkish",
+     "name_el": "67ο Σύνταγμα (Ι, ΙΙΙ)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "pesta",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_redif",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.9125,
+       39.3854
+      ],
+      [
+       20.927,
+       39.378
+      ],
+      [
+       20.9385,
+       39.3745
+      ]
+     ]
+    },
+    {
+     "unit": "tr_redif_ag",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "pente_pigadia",
+      "tsagkaropoulo"
+     ]
+    },
+    {
+     "unit": "tr_23div",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "emin_aga",
+      "terovo",
+      "kleisoura"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "goura",
+      "anogeio",
+      "kipos",
+      "height_1495",
+      "lakka"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       20.9094,
+       39.3389
+      ],
+      [
+       20.9125,
+       39.3854
+      ],
+      [
+       20.925,
+       39.415
+      ],
+      [
+       20.9181,
+       39.4608
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "goura",
+     "anogeio",
+     "kipos",
+     "lakka",
+     "gorgomylos",
+     "louros_gorge",
+     "filippiada"
+    ],
+    "turkish": [
+     "pente_pigadia",
+     "tsagkaropoulo",
+     "kleisoura",
+     "pesta",
+     "terovo",
+     "varlaam",
+     "emin_aga"
+    ]
+   },
+   "hot": [
+    "anogeio",
+    "goura"
+   ],
+   "frame": [
+    "louros_gorge",
+    "gorgomylos",
+    "tsagkaropoulo",
+    "goura",
+    "anogeio",
+    "pente_pigadia",
+    "kleisoura",
+    "kipos",
+    "lakka",
+    "pesta",
+    "terovo"
+   ]
+  },
+  {
+   "date_os": "1912-10-23",
+   "time": "10:00",
+   "time_el": "23 Οκτωβρίου, πρωί",
+   "title_el": "Ανώγειο, Χαλάσματα και ύψωμα 1495",
+   "text_el": "Στις 8 το πρωί της 23ης το ΙΙ/67 Τάγμα, που στάλθηκε να καλύψει το οθωμανικό αριστερό προς το Ανώγειο, βρήκε την κορυφή πιασμένη και δέχτηκε πυρά. Τρία τάγματα Ρεντίφ, της Πρεμετής, του Δελβίνου και του Λεσκοβικίου, με μισό λόχο πολυβόλων, προσπάθησαν να πάρουν το βουνό που οι Οθωμανοί έλεγαν Χαλάσματα, αλλά καθηλώθηκαν από τα ελληνικά πυρά τουφεκιού και πυροβολικού. Το Ι και το ΙΙΙ/67 έμειναν στα Πεστά να φυλάνε τα νώτα από τους ευζώνους της Λάκκας. Στις 10:00 οθωμανικό τάγμα από την κατεύθυνση της Αετοράχης χτύπησε το ύψωμα 1495 του Μπριάσκοβου, για να βγει πίσω από την ελληνική γραμμή. Ο 1ος και ο 3ος Λόχος του 10ου Τάγματος Ευζώνων και ο 2ος Λόχος του 3ου άντεξαν, αντεπιτέθηκαν και το απώθησαν· ο εχθρός άφησε πίσω νεκρούς και τραυματίες.",
+   "units": [
+    {
+     "id": "gr_evz3",
+     "side": "greek",
+     "name_el": "3ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "goura",
+     "status": "holding"
+    },
+    {
+     "id": "gr_mtn1",
+     "side": "greek",
+     "name_el": "1η Ορειβ. Πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "goura",
+     "status": "firing"
+    },
+    {
+     "id": "gr_evz10",
+     "side": "greek",
+     "name_el": "10ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kipos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz10_13",
+     "side": "greek",
+     "name_el": "1ος και 3ος Λόχος/10ου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "height_1495",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_evz3_2",
+     "side": "greek",
+     "name_el": "2ος Λόχος/3ου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "height_1495",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_lakka",
+     "side": "greek",
+     "name_el": "Τάγμα Ευζώνων Λάκκας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "lakka",
+     "status": "holding"
+    },
+    {
+     "id": "gr_ioannou",
+     "side": "greek",
+     "name_el": "Ομάδα Ιωάννου",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "gorgomylos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "gorgomylos",
+     "status": "firing"
+    },
+    {
+     "id": "gr_cretan",
+     "side": "greek",
+     "name_el": "Κρητικά τάγματα (2)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "gorgomylos",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_15",
+     "side": "greek",
+     "name_el": "15ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "louros_gorge",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "pente_pigadia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_art",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία 23ου Συντ.",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "pente_pigadia",
+     "status": "firing"
+    },
+    {
+     "id": "tr_ii67",
+     "side": "turkish",
+     "name_el": "ΙΙ/67 Τάγμα",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.93,
+     "lat": 39.381,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_khal",
+     "side": "turkish",
+     "name_el": "Ρεντίφ Πρεμετής κ.ά. (3 τάγμ.)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.924,
+     "lat": 39.355,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Ρεντίφ Ιωαννίνων",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pente_pigadia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_redif_ag",
+     "side": "turkish",
+     "name_el": "Εμπροσθοφυλακή Ρεντίφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "tsagkaropoulo",
+     "status": "holding"
+    },
+    {
+     "id": "tr_67",
+     "side": "turkish",
+     "name_el": "67ο Σύνταγμα (Ι, ΙΙΙ)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "pesta",
+     "status": "holding"
+    },
+    {
+     "id": "tr_aetorachi",
+     "side": "turkish",
+     "name_el": "Τάγμα από Αετοράχη",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.966,
+     "lat": 39.456,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_23div",
+     "side": "turkish",
+     "name_el": "23η Μεραρχία (Νιζάμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "codes",
+     "status": "advancing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_ii67",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.9125,
+       39.3854
+      ],
+      [
+       20.93,
+       39.381
+      ],
+      [
+       20.9385,
+       39.3765
+      ]
+     ]
+    },
+    {
+     "unit": "tr_khal",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.9094,
+       39.3389
+      ],
+      [
+       20.924,
+       39.355
+      ],
+      [
+       20.936,
+       39.3545
+      ]
+     ]
+    },
+    {
+     "unit": "tr_aetorachi",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.9437,
+       39.5196
+      ],
+      [
+       20.969,
+       39.4604
+      ],
+      [
+       20.9715,
+       39.4455
+      ]
+     ]
+    },
+    {
+     "unit": "gr_evz10_13",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.972,
+       39.443
+      ],
+      [
+       20.967,
+       39.455
+      ]
+     ]
+    },
+    {
+     "unit": "tr_23div",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "kleisoura",
+      "codes"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "goura",
+      "anogeio",
+      "kipos",
+      "height_1495",
+      "lakka"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       20.9094,
+       39.3389
+      ],
+      [
+       20.9125,
+       39.3854
+      ],
+      [
+       20.925,
+       39.415
+      ],
+      [
+       20.9181,
+       39.4608
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "goura",
+     "anogeio",
+     "kipos",
+     "height_1495",
+     "lakka",
+     "gorgomylos",
+     "louros_gorge",
+     "filippiada"
+    ],
+    "turkish": [
+     "pente_pigadia",
+     "tsagkaropoulo",
+     "kleisoura",
+     "pesta",
+     "terovo",
+     "varlaam",
+     "emin_aga",
+     "aetorachi"
+    ]
+   },
+   "hot": [
+    "height_1495",
+    "goura",
+    "anogeio"
+   ],
+   "frame": [
+    "tsagkaropoulo",
+    "gorgomylos",
+    "goura",
+    "anogeio",
+    "pente_pigadia",
+    "kipos",
+    "height_1495",
+    "lakka",
+    "pigadia",
+    "pesta",
+    "aetorachi"
+   ]
+  },
+  {
+   "date_os": "1912-10-23",
+   "time": "20:00",
+   "time_el": "23 Οκτωβρίου, απόγευμα και νύχτα",
+   "title_el": "Ο Εσάτ ανακαλεί τη δεξιά φάλαγγα",
+   "text_el": "Το μεσημέρι τα τάγματα του Αϊδονάτ και των Φιλιατών στάλθηκαν να υπερκεράσουν από τα νότια και στις 2 καθηλώθηκαν 900 μέτρα από τις ελληνικές θέσεις.Το τάγμα της Αυλώνας κινήθηκε προς τη θέση της ομάδας Ιωάννου και του Αργυροκάστρου προς το Τέροβο. Στον δρόμο του Λούρου η εμπροσθοφυλακή της Νιζάμ συγκρούστηκε στις Κόδες με τάγμα του 15ου από τις 2 ως τις 4 και προχώρησε 6 χιλιόμετρα.Στις 5 το ΙΙ/67 ανέφερε ότι οι εύζωνοι ενισχύθηκαν και στάλθηκε το τάγμα του Τεπελενίου. Στις 8 ο Εσάτ, μαθαίνοντας ότι ενισχύθηκε και η Λάκκα, έκρινε ότι οι Έλληνες χτυπούσαν το αριστερό του και ανακάλεσε τη δεξιά φάλαγγα. Η διαταγή έφτασε στις 11· οι άνδρες βάδισαν όλη νύχτα, έκαψαν το χάνι του Σεφίκ μπέη και τα ξημερώματα έφτασαν νότια του κάστρου, νηστικοί δύο μέρες.",
+   "units": [
+    {
+     "id": "gr_evz3",
+     "side": "greek",
+     "name_el": "3ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "goura",
+     "status": "holding"
+    },
+    {
+     "id": "gr_mtn1",
+     "side": "greek",
+     "name_el": "1η Ορειβ. Πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "goura",
+     "status": "firing"
+    },
+    {
+     "id": "gr_evz10",
+     "side": "greek",
+     "name_el": "10ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kipos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz10_13",
+     "side": "greek",
+     "name_el": "1ος και 3ος Λόχος/10ου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "height_1495",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz3_2",
+     "side": "greek",
+     "name_el": "2ος Λόχος/3ου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "height_1495",
+     "status": "holding"
+    },
+    {
+     "id": "gr_lakka",
+     "side": "greek",
+     "name_el": "Τάγμα Ευζώνων Λάκκας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "lakka",
+     "status": "holding"
+    },
+    {
+     "id": "gr_ioannou",
+     "side": "greek",
+     "name_el": "Ομάδα Ιωάννου",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "gorgomylos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "gorgomylos",
+     "status": "firing"
+    },
+    {
+     "id": "gr_cretan",
+     "side": "greek",
+     "name_el": "Κρητικά τάγματα (2)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "gorgomylos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_15",
+     "side": "greek",
+     "name_el": "15ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "codes",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "pente_pigadia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_art",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία 23ου Συντ.",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "pente_pigadia",
+     "status": "firing"
+    },
+    {
+     "id": "tr_ii67",
+     "side": "turkish",
+     "name_el": "ΙΙ/67 Τάγμα",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.93,
+     "lat": 39.381,
+     "status": "holding"
+    },
+    {
+     "id": "tr_tepelene",
+     "side": "turkish",
+     "name_el": "Τάγμα Τεπελενίου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.925,
+     "lat": 39.386,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_khal",
+     "side": "turkish",
+     "name_el": "Ρεντίφ Πρεμετής κ.ά. (3 τάγμ.)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.924,
+     "lat": 39.355,
+     "status": "holding"
+    },
+    {
+     "id": "tr_flank",
+     "side": "turkish",
+     "name_el": "Τάγματα Αϊδονάτ–Φιλιατών",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.93,
+     "lat": 39.339,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_avlona",
+     "side": "turkish",
+     "name_el": "Τάγμα Αυλώνας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.926,
+     "lat": 39.329,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_argyro",
+     "side": "turkish",
+     "name_el": "Τάγμα Αργυροκάστρου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.885,
+     "lat": 39.4,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_redif_ag",
+     "side": "turkish",
+     "name_el": "Εμπροσθοφυλακή Ρεντίφ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "tsagkaropoulo",
+     "status": "holding"
+    },
+    {
+     "id": "tr_67",
+     "side": "turkish",
+     "name_el": "67ο Σύνταγμα (Ι, ΙΙΙ)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "pesta",
+     "status": "holding"
+    },
+    {
+     "id": "tr_23div",
+     "side": "turkish",
+     "name_el": "23η Μεραρχία (Νιζάμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.896,
+     "lat": 39.358,
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_flank",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.915,
+       39.352
+      ],
+      [
+       20.922,
+       39.343
+      ],
+      [
+       20.93,
+       39.339
+      ]
+     ]
+    },
+    {
+     "unit": "tr_avlona",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       20.9094,
+       39.3389
+      ],
+      [
+       20.926,
+       39.329
+      ]
+     ]
+    },
+    {
+     "unit": "tr_argyro",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       20.9094,
+       39.3389
+      ],
+      [
+       20.905,
+       39.37
+      ],
+      [
+       20.885,
+       39.4
+      ]
+     ]
+    },
+    {
+     "unit": "tr_tepelene",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       20.9125,
+       39.3854
+      ],
+      [
+       20.925,
+       39.386
+      ]
+     ]
+    },
+    {
+     "unit": "tr_23div",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.8915,
+       39.3606
+      ],
+      [
+       20.884,
+       39.335
+      ],
+      [
+       20.875,
+       39.295
+      ]
+     ]
+    },
+    {
+     "unit": "tr_23div",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       20.875,
+       39.295
+      ],
+      [
+       20.884,
+       39.335
+      ],
+      [
+       20.8915,
+       39.3606
+      ],
+      [
+       20.9,
+       39.352
+      ],
+      [
+       20.9094,
+       39.3389
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "goura",
+      "anogeio",
+      "kipos",
+      "height_1495",
+      "lakka"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       20.9094,
+       39.3389
+      ],
+      [
+       20.9125,
+       39.3854
+      ],
+      [
+       20.925,
+       39.415
+      ],
+      [
+       20.9181,
+       39.4608
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "goura",
+     "anogeio",
+     "kipos",
+     "height_1495",
+     "lakka",
+     "gorgomylos",
+     "louros_gorge",
+     "filippiada"
+    ],
+    "turkish": [
+     "pente_pigadia",
+     "tsagkaropoulo",
+     "kleisoura",
+     "pesta",
+     "terovo",
+     "varlaam",
+     "emin_aga",
+     "aetorachi"
+    ]
+   },
+   "hot": [
+    "codes",
+    "goura"
+   ],
+   "frame": [
+    "louros_gorge",
+    "codes",
+    "kleisoura",
+    "tsagkaropoulo",
+    "gorgomylos",
+    "goura",
+    "anogeio",
+    "pente_pigadia",
+    "terovo",
+    "kipos"
+   ]
+  },
+  {
+   "date_os": "1912-10-24",
+   "time": "15:00",
+   "time_el": "24 Οκτωβρίου",
+   "title_el": "Επίθεση στη Λάκκα, χιόνι στις κορυφές",
+   "text_el": "Το πρωί της 24ης το 15ο Σύνταγμα, με ένα τάγμα που γύρισε από την Πρέβεζα και ένα από τη μάχη στις Κόδες, ξεκίνησε πλαγιοπορεία μέσα από τα βουνά προς την ομάδα Ιωάννου· για να το καλύψει, ελληνική ορειβατική πυροβολαρχία χτυπούσε την οθωμανική στο κάστρο, με περισσότερα από 300 βλήματα. Στις 2 το 15ο έφτασε. Στις 11 είχαν φτάσει στα Πεστά η οθωμανική ίλη ιππικού και δύο πυροβολαρχίες· το ΙΙ/68 έμεινε στο Χάνι Εμίν Αγά. Γύρω στις 3 το Ι και το ΙΙΙ/67 εξόρμησαν από τα Πεστά κατά της Λάκκας και, όταν σκοτείνιασε, αποσύρθηκαν αφήνοντας έναν αξιωματικό και 15 νεκρούς. Τη νύχτα δυνατή βροχή πλημμύρισε τις ρεματιές και στις κορυφές έπεσε πυκνό χιόνι. Οι Ρεντίφ εγκατέλειπαν τη γραμμή για να βρουν στέγη· οι εύζωνοι έμειναν στις θέσεις τους.",
+   "units": [
+    {
+     "id": "gr_evz3",
+     "side": "greek",
+     "name_el": "3ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "goura",
+     "status": "holding"
+    },
+    {
+     "id": "gr_mtn1",
+     "side": "greek",
+     "name_el": "1η Ορειβ. Πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "goura",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz10",
+     "side": "greek",
+     "name_el": "10ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kipos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz10_13",
+     "side": "greek",
+     "name_el": "1ος και 3ος Λόχος/10ου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "height_1495",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz3_2",
+     "side": "greek",
+     "name_el": "2ος Λόχος/3ου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "height_1495",
+     "status": "holding"
+    },
+    {
+     "id": "gr_lakka",
+     "side": "greek",
+     "name_el": "Τάγμα Ευζώνων Λάκκας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "lakka",
+     "status": "holding"
+    },
+    {
+     "id": "gr_ioannou",
+     "side": "greek",
+     "name_el": "Ομάδα Ιωάννου",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "gorgomylos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "gorgomylos",
+     "status": "firing"
+    },
+    {
+     "id": "gr_cretan",
+     "side": "greek",
+     "name_el": "Κρητικά τάγματα (2)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "gorgomylos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_15",
+     "side": "greek",
+     "name_el": "15ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 20.935,
+     "lat": 39.318,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "pente_pigadia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_art",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία 23ου Συντ.",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "pente_pigadia",
+     "status": "firing"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Ρεντίφ Ιωαννίνων",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.9,
+     "lat": 39.398,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_ii67",
+     "side": "turkish",
+     "name_el": "ΙΙ/67 Τάγμα",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.93,
+     "lat": 39.381,
+     "status": "holding"
+    },
+    {
+     "id": "tr_khal",
+     "side": "turkish",
+     "name_el": "Ρεντίφ Πρεμετής κ.ά. (3 τάγμ.)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.924,
+     "lat": 39.355,
+     "status": "holding"
+    },
+    {
+     "id": "tr_23div",
+     "side": "turkish",
+     "name_el": "23η Μεραρχία (Νιζάμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tsagkaropoulo",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_67",
+     "side": "turkish",
+     "name_el": "67ο Σύνταγμα (Ι, ΙΙΙ)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 20.935,
+     "lat": 39.467,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_cav",
+     "side": "turkish",
+     "name_el": "Ίλη ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "at": "pesta",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ii68",
+     "side": "turkish",
+     "name_el": "ΙΙ/68 Τάγμα",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "emin_aga",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_15",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       20.884,
+       39.335
+      ],
+      [
+       20.9,
+       39.322
+      ],
+      [
+       20.92,
+       39.315
+      ],
+      [
+       20.935,
+       39.318
+      ]
+     ]
+    },
+    {
+     "unit": "tr_67",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.9181,
+       39.4608
+      ],
+      [
+       20.935,
+       39.467
+      ],
+      [
+       20.9425,
+       39.4702
+      ]
+     ]
+    },
+    {
+     "unit": "tr_cav",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "emin_aga",
+      "pesta"
+     ]
+    },
+    {
+     "unit": "tr_redif",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       20.915,
+       39.375
+      ],
+      [
+       20.905,
+       39.39
+      ],
+      [
+       20.89,
+       39.405
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "goura",
+      "anogeio",
+      "kipos",
+      "height_1495",
+      "lakka"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       20.9094,
+       39.3389
+      ],
+      [
+       20.9125,
+       39.3854
+      ],
+      [
+       20.925,
+       39.415
+      ],
+      [
+       20.9181,
+       39.4608
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "goura",
+     "anogeio",
+     "kipos",
+     "height_1495",
+     "lakka",
+     "gorgomylos",
+     "louros_gorge",
+     "filippiada"
+    ],
+    "turkish": [
+     "pente_pigadia",
+     "tsagkaropoulo",
+     "kleisoura",
+     "pesta",
+     "terovo",
+     "varlaam",
+     "emin_aga",
+     "aetorachi"
+    ]
+   },
+   "hot": [
+    "lakka",
+    "pente_pigadia"
+   ],
+   "frame": [
+    "codes",
+    "tsagkaropoulo",
+    "gorgomylos",
+    "goura",
+    "anogeio",
+    "pente_pigadia",
+    "kipos",
+    "lakka",
+    "pesta",
+    "emin_aga",
+    "terovo"
+   ]
+  },
+  {
+   "date_os": "1912-10-25",
+   "time_el": "25 Οκτωβρίου, πρωί",
+   "title_el": "Έφοδος μέσα στη νεροποντή",
+   "text_el": "Για τις 25 Οκτωβρίου το οθωμανικό επιτελείο σχεδίαζε να καθαρίσουν δύο τακτικά τάγματα τις κορυφές των Χαλασμάτων και να ακολουθήσει έφοδος με τη λόγχη από επτά τάγματα. Τα τάγματα Ρεντίφ όμως είχαν μείνει ομάδες των 40–60 ανδρών· οι υπόλοιποι είχαν κρυφτεί σε υπόστεγα ανάμεσα στα Πέντε Πηγάδια και στο Τέροβο, και η επίθεση ματαιώθηκε. Επιτέθηκαν αντίθετα οι Έλληνες: οι εύζωνοι και το 15ο Σύνταγμα όρμησαν μέσα στη νεροποντή κατά των οθωμανικών θέσεων, γενναία αλλά χωρίς συντονισμό. Δύο πολυβόλα έβαλλαν πλαγίως στη γραμμή τους και, ύστερα από τρεις προσπάθειες, σταμάτησαν με βαριές απώλειες. Ο επιτελάρχης Φουάτ μπέης, με ιππείς και χωροφύλακες, μάζευε τους Αλβανούς λιποτάκτες και είπε ότι γύρισε πίσω χίλιους· τη νύχτα στήθηκε κλοιός πίσω από τη γραμμή και όσοι λιποτακτούσαν τουφεκίζονταν.",
+   "units": [
+    {
+     "id": "gr_evz3",
+     "side": "greek",
+     "name_el": "3ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "goura",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_mtn1",
+     "side": "greek",
+     "name_el": "1η Ορειβ. Πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "goura",
+     "status": "firing"
+    },
+    {
+     "id": "gr_evz10",
+     "side": "greek",
+     "name_el": "10ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kipos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz10_13",
+     "side": "greek",
+     "name_el": "1ος και 3ος Λόχος/10ου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "height_1495",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz3_2",
+     "side": "greek",
+     "name_el": "2ος Λόχος/3ου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "height_1495",
+     "status": "holding"
+    },
+    {
+     "id": "gr_lakka",
+     "side": "greek",
+     "name_el": "Τάγμα Ευζώνων Λάκκας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "lakka",
+     "status": "holding"
+    },
+    {
+     "id": "gr_ioannou",
+     "side": "greek",
+     "name_el": "Ομάδα Ιωάννου",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "gorgomylos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "gorgomylos",
+     "status": "firing"
+    },
+    {
+     "id": "gr_cretan",
+     "side": "greek",
+     "name_el": "Κρητικά τάγματα (2)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "gorgomylos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_15",
+     "side": "greek",
+     "name_el": "15ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 20.935,
+     "lat": 39.318,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "pente_pigadia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_art",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία 23ου Συντ.",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "pente_pigadia",
+     "status": "firing"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Ρεντίφ Ιωαννίνων",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.89,
+     "lat": 39.405,
+     "status": "routed"
+    },
+    {
+     "id": "tr_khal",
+     "side": "turkish",
+     "name_el": "Ρεντίφ Πρεμετής κ.ά. (3 τάγμ.)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.924,
+     "lat": 39.355,
+     "status": "holding"
+    },
+    {
+     "id": "tr_ii67",
+     "side": "turkish",
+     "name_el": "ΙΙ/67 Τάγμα",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.93,
+     "lat": 39.381,
+     "status": "holding"
+    },
+    {
+     "id": "tr_23div",
+     "side": "turkish",
+     "name_el": "23η Μεραρχία (Νιζάμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tsagkaropoulo",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cav",
+     "side": "turkish",
+     "name_el": "Ίλη ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 20.905,
+     "lat": 39.395,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_67",
+     "side": "turkish",
+     "name_el": "67ο Σύνταγμα (Ι, ΙΙΙ)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "pesta",
+     "status": "holding"
+    },
+    {
+     "id": "tr_ii68",
+     "side": "turkish",
+     "name_el": "ΙΙ/68 Τάγμα",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "emin_aga",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_evz3",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.9408,
+       39.3533
+      ],
+      [
+       20.93,
+       39.3535
+      ],
+      [
+       20.922,
+       39.352
+      ]
+     ]
+    },
+    {
+     "unit": "gr_15",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.935,
+       39.318
+      ],
+      [
+       20.922,
+       39.328
+      ],
+      [
+       20.913,
+       39.336
+      ]
+     ]
+    },
+    {
+     "unit": "tr_cav",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       20.9181,
+       39.4608
+      ],
+      [
+       20.91,
+       39.43
+      ],
+      [
+       20.905,
+       39.395
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "goura",
+      "anogeio",
+      "kipos",
+      "height_1495",
+      "lakka"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       20.9094,
+       39.3389
+      ],
+      [
+       20.9125,
+       39.3854
+      ],
+      [
+       20.925,
+       39.415
+      ],
+      [
+       20.9181,
+       39.4608
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "goura",
+     "anogeio",
+     "kipos",
+     "height_1495",
+     "lakka",
+     "gorgomylos",
+     "louros_gorge",
+     "filippiada"
+    ],
+    "turkish": [
+     "pente_pigadia",
+     "tsagkaropoulo",
+     "kleisoura",
+     "pesta",
+     "terovo",
+     "varlaam",
+     "emin_aga",
+     "aetorachi"
+    ]
+   },
+   "hot": [
+    "tsagkaropoulo",
+    "goura"
+   ],
+   "frame": [
+    "tsagkaropoulo",
+    "gorgomylos",
+    "goura",
+    "anogeio",
+    "pente_pigadia",
+    "kleisoura",
+    "terovo",
+    "kipos",
+    "lakka",
+    "pesta"
+   ]
+  },
+  {
+   "date_os": "1912-10-28",
+   "time_el": "26–30 Οκτωβρίου",
+   "title_el": "Σύμπτυξη στα Πεστά",
+   "text_el": "Στις 26 Οκτωβρίου μια τελευταία οθωμανική απόπειρα έσβησε, ενώ η βροχή κρατούσε ακίνητους τους Έλληνες. Τη νύχτα οι Ρεντίφ αποσύρθηκαν βόρεια με την κάλυψη της Νιζάμ, αφήνοντας στο κάστρο μια πυροβολαρχία και δύο χαλασμένα πυροβόλα· η Νιζάμ οπισθοχώρησε στα Πεστά. Την αυγή της 27ης οι Έλληνες προχώρησαν προσεκτικά και σταμάτησαν περίπου 4,5 χιλιόμετρα πριν από τα Πεστά, όταν τους χτύπησε το οθωμανικό πυροβολικό. Στις 28 κατέλαβαν τα Πέντε Πηγάδια· κρητικά εθελοντικά σώματα πολέμησαν στο Τσαγκαρόπουλο, στο κάστρο και στο Βαρλαάμ, και αψιμαχίες κράτησαν ως τις 30. Οι Έλληνες είχαν 26 νεκρούς και 222 τραυματίες. Ο δρόμος Άρτας–Ιωαννίνων άνοιξε, αλλά ο Τράπμαν κατηγόρησε τον Σαπουντζάκη, που έμενε στην Άρτα, ότι δεν έριξε το 15ο από το Τέροβο στα νώτα του εχθρού: «η πρώτη μεγάλη χαμένη ευκαιρία».",
+   "units": [
+    {
+     "id": "gr_evz3",
+     "side": "greek",
+     "name_el": "3ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "pente_pigadia",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_mtn1",
+     "side": "greek",
+     "name_el": "1η Ορειβ. Πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "anogeio",
+     "status": "holding"
+    },
+    {
+     "id": "gr_ioannou",
+     "side": "greek",
+     "name_el": "Ομάδα Ιωάννου",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "tsagkaropoulo",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_15",
+     "side": "greek",
+     "name_el": "15ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "varlaam",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_evz10",
+     "side": "greek",
+     "name_el": "10ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "sklivani",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_lakka",
+     "side": "greek",
+     "name_el": "Τάγμα Ευζώνων Λάκκας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "lakka",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cretan",
+     "side": "greek",
+     "name_el": "Κρητικά τάγματα (2)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.905,
+     "lat": 39.403,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_bands",
+     "side": "greek",
+     "name_el": "Κρητικά εθελοντικά σώματα",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 20.9,
+     "lat": 39.412,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Εσάτ πασά",
+     "type": "hq",
+     "echelon": "corps",
+     "lon": 20.912,
+     "lat": 39.468,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_23div",
+     "side": "turkish",
+     "name_el": "23η Μεραρχία (Νιζάμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pesta",
+     "status": "holding"
+    },
+    {
+     "id": "tr_67",
+     "side": "turkish",
+     "name_el": "67ο Σύνταγμα (Ι, ΙΙΙ)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 20.93,
+     "lat": 39.466,
+     "status": "holding"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Ρεντίφ Ιωαννίνων",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.885,
+     "lat": 39.445,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_cav",
+     "side": "turkish",
+     "name_el": "Ίλη ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 20.905,
+     "lat": 39.462,
+     "status": "holding"
+    },
+    {
+     "id": "tr_ii68",
+     "side": "turkish",
+     "name_el": "ΙΙ/68 Τάγμα",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "emin_aga",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_23div",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       20.9094,
+       39.3389
+      ],
+      [
+       20.9125,
+       39.3854
+      ],
+      [
+       20.915,
+       39.425
+      ],
+      [
+       20.9181,
+       39.4608
+      ]
+     ]
+    },
+    {
+     "unit": "tr_redif",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       20.89,
+       39.405
+      ],
+      [
+       20.887,
+       39.425
+      ],
+      [
+       20.885,
+       39.445
+      ]
+     ]
+    },
+    {
+     "unit": "gr_evz3",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "goura",
+      "anogeio",
+      "pente_pigadia"
+     ]
+    },
+    {
+     "unit": "gr_15",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       20.935,
+       39.318
+      ],
+      [
+       20.9094,
+       39.3389
+      ],
+      [
+       20.9125,
+       39.3854
+      ],
+      [
+       20.8944,
+       39.4194
+      ]
+     ]
+    },
+    {
+     "unit": "gr_evz10",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "kipos",
+      "sklivani"
+     ]
+    },
+    {
+     "unit": "gr_bands",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       20.9094,
+       39.3389
+      ],
+      [
+       20.9125,
+       39.3854
+      ],
+      [
+       20.9,
+       39.412
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       20.8944,
+       39.4194
+      ],
+      [
+       20.915,
+       39.42
+      ],
+      [
+       20.94,
+       39.4161
+      ],
+      [
+       20.9443,
+       39.4708
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       20.868,
+       39.452
+      ],
+      [
+       20.895,
+       39.457
+      ],
+      [
+       20.9181,
+       39.4608
+      ],
+      [
+       20.932,
+       39.475
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "goura",
+     "anogeio",
+     "pente_pigadia",
+     "tsagkaropoulo",
+     "kleisoura",
+     "codes",
+     "sklivani",
+     "varlaam",
+     "kipos",
+     "height_1495",
+     "lakka",
+     "gorgomylos",
+     "louros_gorge",
+     "filippiada"
+    ],
+    "turkish": [
+     "pesta",
+     "emin_aga",
+     "aetorachi"
+    ]
+   },
+   "hot": [
+    "pente_pigadia",
+    "pesta"
+   ],
+   "frame": [
+    "tsagkaropoulo",
+    "goura",
+    "anogeio",
+    "pente_pigadia",
+    "sklivani",
+    "varlaam",
+    "terovo",
+    "kipos",
+    "lakka",
+    "pesta",
+    "emin_aga"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Pente Pigadia (en.wikipedia, κατά ΓΕΣ 1991 τ. 2 σ. 31–32, Οικονόμου 1977, Καργάκο 2012)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Pente_Pigadia"
+  },
+  {
+   "title": "Beşpınar Muharebesi (tr.wikipedia, κατά Erickson 2003)",
+   "url": "https://tr.wikipedia.org/wiki/Beşpınar_Muharebesi"
+  },
+  {
+   "title": "Μάχη των Πέντε Πηγαδιών (1912) (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/Μάχη_των_Πέντε_Πηγαδιών_(1912)"
+  },
+  {
+   "title": "Η Ελλάδα στον Α' Βαλκανικό πόλεμο (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/Η_Ελλάδα_στον_Α'_Βαλκανικό_πόλεμο"
+  },
+  {
+   "title": "A. H. Trapmann, The Greeks Triumphant (1915), κεφ. IV–IX: Γρίμποβο–Κουμτζάδες, Πρέβεζα, «Pentepigardia» (archive.org)",
+   "url": "https://archive.org/stream/greekstriumphan00trap/greekstriumphan00trap_djvu.txt"
+  },
+  {
+   "title": "D. J. Cassavetti, Hellas and the Balkan Wars (1914), κεφ. «The Epirus Campaign» (archive.org)",
+   "url": "https://archive.org/stream/cu31924028258824/cu31924028258824_djvu.txt"
+  },
+  {
+   "title": "ΓΕΣ/ΔΙΣ, Βαλκανικοί Πόλεμοι 1912–1913 (επίτομη ιστορία, archive.org)",
+   "url": "https://archive.org/details/u-1912-1913"
+  },
+  {
+   "title": "Καμπή Άρτας (el.wikipedia): 7ο Τάγμα Ευζώνων, Πολυμενάκος, Κοντούλης, Ανώγειο, 6–11 Οκτ. 1912",
+   "url": "https://el.wikipedia.org/wiki/Καμπή_Άρτας"
+  },
+  {
+   "title": "Anogeio (en.wikipedia): 150 εύζωνοι στο Ανώγειο, 10–11 Οκτ. 1912",
+   "url": "https://en.wikipedia.org/wiki/Anogeio"
+  },
+  {
+   "title": "Γρίμποβο Άρτας (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/Γρίμποβο_Άρτας"
+  },
+  {
+   "title": "Αμμότοπος Άρτας (el.wikipedia): παλαιά ονομασία Κουμτζάδες",
+   "url": "https://el.wikipedia.org/wiki/Αμμότοπος_Άρτας"
+  },
+  {
+   "title": "Πηγάδια Ιωαννίνων (el.wikipedia): παλαιά ονομασία Βαλτσώρα",
+   "url": "https://el.wikipedia.org/wiki/Πηγάδια_Ιωαννίνων"
+  },
+  {
+   "title": "Order of battle of the Army of Epirus (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Army_of_Epirus"
+  },
+  {
+   "title": "Yanya Corps (en.wikipedia, κατά Erickson)",
+   "url": "https://en.wikipedia.org/wiki/Yanya_Corps"
+  },
+  {
+   "title": "3/40 Evzone Regiment (en.wikipedia): 3ο Τάγμα Ευζώνων, Κοντούλης",
+   "url": "https://en.wikipedia.org/wiki/3/40_Evzone_Regiment"
+  },
+  {
+   "title": "Αλέξανδρος Κοντούλης (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/Αλέξανδρος_Κοντούλης"
+  },
+  {
+   "title": "Αντώνιος Γ. Μπετεινάκης (el.wikipedia): Κρητικοί εθελοντές στο Τσαγκαρόπουλο, στα Πέντε Πηγάδια, στο Βαρλαάμ",
+   "url": "https://el.wikipedia.org/wiki/Αντώνιος_Γ._Μπετεινάκης"
+  },
+  {
+   "title": "Ιωάννης Πάτρος (el.wikipedia): σώμα Κρητών Μαντάκα στα Πέντε Πηγάδια",
+   "url": "https://el.wikipedia.org/wiki/Ιωάννης_Πάτρος"
+  },
+  {
+   "title": "Μάχη των Πεστών (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/Μάχη_των_Πεστών"
+  },
+  {
+   "title": "Pente Pigadia (en.wikipedia) και Πέντε Πηγάδια Πρέβεζας (el.wikipedia): οικισμός και κάστρο",
+   "url": "https://en.wikipedia.org/wiki/Pente_Pigadia"
+  },
+  {
+   "title": "Κάστρο Πέντε Πηγαδιών (epirusexplorer)",
+   "url": "https://epirusexplorer.com/en/?p=6953"
+  },
+  {
+   "title": "OpenStreetMap / Nominatim: κάστρο και οικισμός Πέντε Πηγάδια",
+   "url": "https://nominatim.openstreetmap.org/search?q=Πέντε+Πηγάδια&format=json&countrycodes=gr"
+  },
+  {
+   "title": "OpenStreetMap (Overpass): κορυφές του Ξηροβουνιού (Κήπος 1.582 μ. κ.ά.) και οικισμοί",
+   "url": "https://www.openstreetmap.org/"
+  },
+  {
+   "title": "Ελληνική Βικιπαίδεια, γεωαναζήτηση γύρω από τα Πέντε Πηγάδια και την Άρτα (συντεταγμένες οικισμών)",
+   "url": "https://el.wikipedia.org/w/api.php?action=query&list=geosearch&gscoord=39.40|20.90&gsradius=10000&gslimit=100&format=json"
+  }
+ ],
+ "date_notes": "1) w1_pente_pigadia: το events.json (και ο χάρτης, «23/26-10-12») δίνει 23–26 Οκτ. π.η. Οι πηγές: en.wiki 22–30 Οκτ. π.η. (ΓΕΣ 1991, Οικονόμου 1977)· tr.wiki 21–23 Οκτ. στο πλαίσιο, αλλά στο κείμενο έναρξη στις 5 Νοεμ. ν.η. (23 Οκτ. π.η.) και διάρκεια περίπου επτά μέρες· el.wiki («Η Ελλάδα στον Α' Βαλκανικό πόλεμο») 24–30 Οκτ.· Trapmann (ν.η.) 4–9 Νοεμ. = 22–27 Οκτ. π.η.· Cassavetti: οι Τούρκοι έφυγαν από τα Πέντε Πηγάδια στις 9 Νοεμ. ν.η. = 27 Οκτ. π.η.· Επίτομη ιστορία ΓΕΣ: «στις 28 Οκτωβρίου κατελήφθησαν τα Πέντε Πηγάδια». Η en.wiki για τον οικισμό γράφει 21 Οκτ., που είναι η μέρα της Πρέβεζας. Η ιστορία ακολουθεί: οθωμανική προέλαση και πρώτα πυρά 22 Οκτ., κύρια μάχη 23–26, σύμπτυξη τη νύχτα 26/27, κατάληψη 28, αψιμαχίες ως τις 30· δηλαδή περιέχει όλο το διάστημα του events.json. 2) Πρώτη μέρα: ο ΓΕΣ (μέσω en.wiki) βάζει τον βομβαρδισμό των 10:30 και τα πέντε τάγματα απέναντι στο Ανώγειο στις 22 Οκτ. και την επίθεση στο ύψωμα 1495 στις 23 Οκτ., 10:00. Ο Trapmann (από την αναφορά του οθωμανικού επιτελείου) έχει στις 4 Νοεμ. ν.η. (22 Οκτ.) μόνο την προέλαση και στις 5 Νοεμ. ν.η. (23 Οκτ.) την κύρια σύγκρουση στο Ανώγειο και στα Χαλάσματα· ίσως είναι η ίδια επίθεση με μία μέρα διαφορά. 3) w1_arta_start: events.json 5 Οκτ. (κήρυξη του πολέμου)· το πέρασμα της γέφυρας έγινε στις 6 Οκτ., 14:00 (el.wiki Καμπή· Trapmann 19 Οκτ. ν.η. «περίπου 2 μ.μ.»· en.wiki «μεσημέρι»). 4) Γρίμποβο: Επίτομη ΓΕΣ «κατέλαβε στις 10 Οκτωβρίου το Γρίμποβο»· en.wiki: αντεπίθεση 9 Οκτ. και απώθηση προς την Άρτα τη νύχτα 10–11· Trapmann: οθωμανική επίθεση 23 Οκτ. ν.η. (10 π.η.) στις 9 π.μ., νυχτερινή στις 2 π.μ., ανάκτηση 24 Οκτ. ν.η. (11 π.η.)· el.wiki Καμπή: νυχτερινή επίθεση 10 Οκτ., ανάκτηση 11. Ακολουθούνται ο Trapmann και η el.wiki. Κουμτζάδες: κατάληψη 21 Οκτ. ν.η. (8 π.η.) στις 9 π.μ. (Trapmann). 5) w1_philippias: events.json 12 Οκτ.· Trapmann: «πριν νυχτώσει» στις 24 Οκτ. ν.η. = 11 Οκτ. π.η. (ημερολόγιο Μελά με ημερομηνία Παρασκευή 25 Οκτ. ν.η.)· en.wiki 11 Οκτ.· Επίτομη ΓΕΣ και el.wiki 12 Οκτ. Η ιστορία δείχνει την είσοδο το βράδυ της 11ης. 6) Κρητικοί και Πρέβεζα: αποβίβαση στην Κόπραινα Τετάρτη 30 Οκτ. ν.η. = 17 Οκτ. π.η.· στο μέτωπο 1 Νοεμ. ν.η. = 19 Οκτ. π.η. (Trapmann). Νικόπολη 2 Νοεμ. ν.η. = 20 Οκτ. π.η. (ημερολόγιο Μελά: αναχώρηση 05:00, Νικόπολη περίπου 07:00, πυροβόλα πιάστηκαν περίπου 16:00· ο Trapmann γράφει έξι ώρες μάχης)· συνθηκολόγηση τα μεσάνυχτα 2/3 Νοεμ. ν.η. και επίσημη είσοδος 3 Νοεμ. ν.η. = 21 Οκτ. π.η., όπως στο events.json. Οι ημερομηνίες των Trapmann και Cassavetti είναι ν.η. και μετατράπηκαν αφαιρώντας 13 μέρες.",
+ "notes": "Πηγές των θέσεων: οι ελληνικές θέσεις της 22ας Οκτ. (Γκούρα, Κήπος, Λάκκα) και η μάχη για το ύψωμα 1495 είναι από τον ΓΕΣ (1991, τ. 2, σ. 31–32) μέσω en.wiki· οι οθωμανικές κινήσεις ανά τάγμα και ώρα είναι από τον Trapmann, κεφ. IX, που στηρίζεται στην αναφορά του οθωμανικού επιτελάρχη (Trapmann «Major Phwat Bey»· en.wiki Yanya Corps: ταγματάρχης Ali Fuad Bey). Ταυτίσεις τοπωνυμίων του Trapmann: Anoy = Ανώγειο· Valchoura = Βαλτσώρα, σημερινά Πηγάδια (el.wiki)· Tirovo = Τέροβο· Kumuzades = Κουμτζάδες, σημερινός Αμμότοπος (el.wiki)· Zerovo Mountains = Ξηροβούνι· Colonel Yoanno = ο επιτελάρχης συνταγματάρχης Ιωάννου (Cassavetti: «Chief of Staff Colonel Joannou»). Δεν ταυτίστηκαν και μπήκαν σχηματικά: Codes (place codes, στον δρόμο του Λούρου στα μισά Φιλιππιάδας–χανιού Φουάτ μπέη)· Khani Buracha, «4 χλμ. νότια του κάστρου» στον παλιό δρόμο, όπου στάθμευσε η εμπροσθοφυλακή των Ρεντίφ και γύρισε η δεξιά φάλαγγα (στο Τσαγκαρόπουλο, όπου κατά την el.wiki πολέμησαν και Κρητικοί εθελοντές)· Khani Khavasera, θέση της ομάδας Ιωάννου και στόχος της πλαγιοπορείας του 15ου (στον Γοργόμυλο, στον παλιό δρόμο Άρτας–Πέντε Πηγαδιών, πίσω από τη Γκούρα)· το βουνό Khalasmata (Χαλάσματα), που κατά τον Trapmann κρατούσαν οι Έλληνες απέναντι στο οθωμανικό αριστερό κοντά στο Ανώγειο (η μάχη του σημειώνεται στη Γκούρα)· το Μπριάσκοβο του ύψωματος 1495· Khani Sefik Bey (με λίμνη και καταρράκτη, στον δρόμο του Λούρου)· Khani Phwat Bey, όπου ο Trapmann βάζει τον Εσάτ το βράδυ της 23ης και όπου αποσύρθηκαν οι Ρεντίφ (στη συμβολή των δύο δρόμων, 11 μίλια από τα Ιωάννινα· εδώ το βέλος των Ρεντίφ σταματά νότια του Εμίν Αγά)· Khani Redin Pasha (εφεδρεία τριών πεδινών πυροβολαρχιών, δεν σχεδιάζεται)· Kilverina, Kiaffa και Imaret στο Γρίμποβο. Το «ύψωμα 1.250 μ. στη Valchoura» του Trapmann ταυτίζεται με το ύψωμα Λάκκα του ΓΕΣ («κοντά στο χωριό Πηγάδια»). Κάστρο: το OSM έχει δύο σημεία κάστρου, 39.3854/20.9125 («Κάστρο στα Πέντε Πηγάδια», δίπλα στον οικισμό) και 39.3673/20.8984 (πάνω από την Κλεισούρα)· η el.wiki μιλά για το κάστρο του Αλή πασά και για ερείπια παλαιότερου κάστρου του Κουρτ πασά κοντά του. Χρησιμοποιήθηκε το πρώτο. Η θέση του events.json (39.43, 20.87) πέφτει κοντά στο Τέροβο, όχι στο κάστρο. Ανώγειο: el.wiki 39.3667/20.9333 (στρογγυλεμένο), OSM 39.3741/20.9416· χρησιμοποιήθηκε το OSM. Μονάδες: η en.wiki (Army of Epirus) δίνει στην έναρξη 3ο, 3ο Ανεξάρτητο, 7ο και 10ο Εφεδρικό Τάγμα Ευζώνων, το 15ο Σύνταγμα και το 2ο Τάγμα Εθνοφυλακής. Το τάγμα της Λάκκας δεν κατονομάζεται (en.wiki «the 10th Evzone Battalions», Trapmann «an Evzone battalion»). Το πέρασμα της γέφυρας από το 7ο Τάγμα, ο Πολυμενάκος και η κατάληψη του Ανωγείου από 150 ευζώνους είναι από την el.wiki (Καμπή) και την en.wiki (Anogeio, που γράφει «30th Battalion»). Η κατάληψη του κάστρου των Πέντε Πηγαδιών το σούρουπο της 11ης Οκτ., που αναφέρουν αυτές οι δύο σελίδες, δεν υπάρχει σε άλλη πηγή· κατά τον Trapmann και την en.wiki οι Οθωμανοί κρατούσαν το κάστρο ως τις 26–27 Οκτ., γι' αυτό το κάστρο μένει έξω από το held στο βήμα 3. Διοικητές μεραρχιών: ο Trapmann γράφει Νιζάμ = Jelal Bey και Ρεντίφ = συνταγματάρχης Djavid πασάς, η en.wiki (Yanya Corps, κατά Erickson) 23η Μεραρχία = Djevat πασάς και Εφεδρική = συνταγματάρχης Celal· γι' αυτό δεν κατονομάζονται. Ο Trapmann γράφει ότι τα τάγματα Δελβίνου, Φιλιατών και Λεσκοβικίου «δεν συγκεντρώθηκαν», αλλά στην αφήγηση της 23ης τα βάζει στη μάχη· ακολουθείται η αφήγηση. Απώλειες: ελληνικές 26 νεκροί και 222 τραυματίες για όλη τη μάχη (Οικονόμου 1977 μέσω en.wiki)· ο Trapmann γράφει ότι οι ελληνικές ήταν λίγο μεγαλύτερες από τις οθωμανικές (1 αντισυνταγματάρχης νεκρός, 3 αξιωματικοί τραυματίες, περίπου 60 οπλίτες), κυρίως από πολυβόλα. Γρίμποβο–Κουμτζάδες: Οθωμανοί περίπου 1.000, Έλληνες περίπου 300 (Trapmann). Δύναμη: 10.500 άνδρες (en.wiki, Επίτομη ΓΕΣ)· ο Trapmann γράφει 6.500 και η tr.wiki 8.000 με 24 πυροβόλα· Σώμα Ιωαννίνων: tr.wiki 14.000 με 32 πεδινά πυροβόλα. Σχηματικά: τα βέλη της 10ης Οκτ. (οι πηγές δεν δίνουν δρόμους επίθεσης), η άνοδος των 150 ευζώνων στο Ανώγειο, το βέλος των ευζώνων προς το κάστρο στις 11 Οκτ., η πορεία της Νιζάμ στον δρόμο του Λούρου και η νυχτερινή επιστροφή της στον παλιό δρόμο (το πέρασμα δεν εντοπίστηκε· το «4 μίλια» μετά τις Κόδες δίνεται ως 6 χλμ. νότια), η πλαγιοπορεία του 15ου, η ελληνική έφοδος της 25ης (ο Trapmann δεν λέει πού χτύπησε), οι θέσεις των οθωμανικών ταγμάτων γύρω από το κάστρο, η απόσυρση των Ρεντίφ και η ελληνική γραμμή της 27–28ης (από τις «5.000 γιάρδες» πριν από το οθωμανικό πυροβολικό των Πεστών). Ο Σαπουντζάκης δεν εμφανίζεται ως μονάδα στα βήματα 5–10, γιατί ο Trapmann τον βάζει στην Άρτα. Οι Κρητικοί εθελοντές (Μπετεινάκης· σώμα Μαντάκα με τον Ιωάννη Πάτρο) πολέμησαν κατά την el.wiki στο Τσαγκαρόπουλο, στα Πέντε Πηγάδια και στο Βαρλαάμ, χωρίς ημερομηνίες· μπαίνουν στο τελευταίο βήμα. Τα δύο κρητικά τάγματα πολιτοφυλακής δείχνονται με την ομάδα Ιωάννου, όπου τα βάζει ο Trapmann· καμία πηγή δεν τους αποδίδει συγκεκριμένη μάχη στις 22–26 Οκτ."
+}

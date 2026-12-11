@@ -1,0 +1,3648 @@
+{
+ "id": "driskos",
+ "title_el": "Δρίσκος: οι Γαριβαλδινοί και ο Μαβίλης",
+ "subtitle_el": "Ήπειρος · 26–28 Νοεμβρίου 1912",
+ "cover_el": "Στα τέλη Νοεμβρίου 1912, ενώ ο Στρατός της Ηπείρου πλησίαζε το Μπιζάνι, το Απόσπασμα Μετσόβου, με αιχμή τους ερυθροχίτωνες εθελοντές του Γαριβάλδη, πήρε με νυχτερινή έφοδο τον Δρίσκο, την κορυφογραμμή πάνω από την ανατολική όχθη της Παμβώτιδας. Η οθωμανική 19η Μεραρχία, που μόλις είχε φτάσει από το Μοναστήρι, αντεπιτέθηκε δύο μέρες και έδιωξε τους εθελοντές, που είχαν μείνει χωρίς πυρομαχικά. Εκεί σκοτώθηκε ο ποιητής Λορέντζος Μαβίλης, και η τελευταία γαριβαλδινή εκστρατεία για την Ελλάδα τελείωσε με τη διάλυση της λεγεώνας.",
+ "war": 1,
+ "event_ids": [
+  "w1_driskos"
+ ],
+ "card_id": "w1_driskos",
+ "site": "driskos",
+ "sides": [
+  {
+   "key": "greek",
+   "name_el": "Απόσπασμα Μετσόβου και ερυθροχίτωνες",
+   "commander_el": "Συνταγματάρχης Δημήτριος Ματθαιόπουλος · Ριτσιότι Γαριβάλδης"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Σώμα Ιωαννίνων και 19η Μεραρχία",
+   "commander_el": "Εσάτ πασάς · Φαΐκ μπέης"
+  }
+ ],
+ "places": [
+  {
+   "id": "metsovo",
+   "name_el": "Μέτσοβο",
+   "kind": "town",
+   "lon": 21.1839,
+   "lat": 39.7703,
+   "src": "el.wiki"
+  },
+  {
+   "id": "chrysovitsa",
+   "name_el": "Χρυσοβίτσα",
+   "kind": "village",
+   "lon": 21.0746,
+   "lat": 39.7796,
+   "src": "osm"
+  },
+  {
+   "id": "baldouma",
+   "name_el": "Γέφυρα Μπαλντούμα",
+   "kind": "bridge",
+   "lon": 20.9985,
+   "lat": 39.697,
+   "src": "osm (οικισμός Μπαλτούμα, Δήμος Μετσόβου)· η γέφυρα στο πέρασμα του ποταμού δίπλα στον οικισμό",
+   "approx": true
+  },
+  {
+   "id": "kamber_aga",
+   "name_el": "Χάνι Καμπέρ Αγά",
+   "kind": "camp",
+   "lon": 20.963,
+   "lat": 39.7242,
+   "src": "osm (Γεφύρι Καμπέρ Αγά)· το χάνι δίπλα στο γεφύρι, βορειοανατολικά της Κρυόβρυσης (en.wiki)",
+   "approx": true
+  },
+  {
+   "id": "greveniti",
+   "name_el": "Γρεβενίτι",
+   "kind": "village",
+   "lon": 21.0041,
+   "lat": 39.8057,
+   "src": "osm"
+  },
+  {
+   "id": "tristeno",
+   "name_el": "Τρίστενο",
+   "kind": "village",
+   "lon": 21.0007,
+   "lat": 39.793,
+   "src": "osm"
+  },
+  {
+   "id": "kryovrysi",
+   "name_el": "Γοβριτσά (Κρυόβρυση)",
+   "kind": "village",
+   "lon": 20.9478,
+   "lat": 39.6972,
+   "src": "el.wiki (παλιά ονομασία Γοβριτσά· η «Giobourtza»/«Γιοβουρτσά» των πηγών)"
+  },
+  {
+   "id": "ligkiades",
+   "name_el": "Λιγκιάδες",
+   "kind": "village",
+   "lon": 20.89,
+   "lat": 39.69,
+   "src": "en.wiki"
+  },
+  {
+   "id": "mazia",
+   "name_el": "Μάζια (Μάζι)",
+   "kind": "village",
+   "lon": 20.9489,
+   "lat": 39.6731,
+   "src": "el.wiki"
+  },
+  {
+   "id": "loggades",
+   "name_el": "Λογγάδες",
+   "kind": "village",
+   "lon": 20.9392,
+   "lat": 39.6589,
+   "src": "el.wiki"
+  },
+  {
+   "id": "vasiliki",
+   "name_el": "Βασιλική (Γιάνιστα)",
+   "kind": "village",
+   "lon": 20.9475,
+   "lat": 39.642,
+   "src": "osm"
+  },
+  {
+   "id": "driskos",
+   "name_el": "Δρίσκος",
+   "kind": "mountain",
+   "lon": 20.9728,
+   "lat": 39.6686,
+   "src": "geonames (όρος Δρίσκος, ~943 μ.)· εδώ και το οθωμανικό στρατόπεδο"
+  },
+  {
+   "id": "h1053",
+   "name_el": "Ύψωμα 1053",
+   "kind": "hill",
+   "lon": 20.9745,
+   "lat": 39.6635,
+   "src": "εκτίμηση: στην κορυφογραμμή του Δρίσκου, ανάμεσα στο στρατόπεδο και την Αγία Παρασκευή",
+   "approx": true
+  },
+  {
+   "id": "h1078",
+   "name_el": "Ύψωμα 1078",
+   "kind": "hill",
+   "lon": 20.977,
+   "lat": 39.6575,
+   "src": "εκτίμηση: στην κορυφογραμμή του Δρίσκου (ύψος 1.078 μ. κατά athensmagazine), βόρεια της Αγίας Παρασκευής",
+   "approx": true
+  },
+  {
+   "id": "agia_paraskevi",
+   "name_el": "Αγία Παρασκευή – μονή Τζιόρας",
+   "kind": "pass",
+   "lon": 20.9762,
+   "lat": 39.6508,
+   "src": "osm: ναΐσκος Αγ. Παρασκευής (39.6510, 20.9774) και ναός Αγ. Νικολάου (39.6507, 20.9751) στην παλαιά οδό Ιωαννίνων–Μετσόβου, δίπλα στο μνημείο Μαβίλη (39.6506, 20.9723, travelioannina)· ταύτιση με τη μονή Αγ. Νικολάου Τζιόρας κατά poimin.gr («δυτική πλαγιά του Δρίσκου, 3 χλμ. από τη Βασιλική»)",
+   "approx": true
+  },
+  {
+   "id": "lefka_khan",
+   "name_el": "Χάνι της Λεύκας",
+   "kind": "camp",
+   "lon": 20.934,
+   "lat": 39.646,
+   "src": "εκτίμηση: «κοντά στη λίμνη» (athensmagazine, ellinonfos)· ανατολική όχθη, ανάμεσα σε Λογγάδες και Βασιλική",
+   "approx": true
+  },
+  {
+   "id": "kastritsa",
+   "name_el": "Καστρίτσα",
+   "kind": "fort",
+   "lon": 20.9165,
+   "lat": 39.6211,
+   "src": "osm (Λόφος Καστρίτσας, 770 μ.)"
+  },
+  {
+   "id": "koutselio",
+   "name_el": "Κουτσελιό",
+   "kind": "village",
+   "lon": 20.9124,
+   "lat": 39.5883,
+   "src": "el.wiki"
+  },
+  {
+   "id": "ioannina",
+   "name_el": "Ιωάννινα",
+   "kind": "town",
+   "lon": 20.8522,
+   "lat": 39.6636,
+   "src": "el.wiki"
+  },
+  {
+   "id": "island",
+   "name_el": "Νησί Ιωαννίνων",
+   "kind": "village",
+   "lon": 20.8753,
+   "lat": 39.6775,
+   "src": "osm, en.wiki"
+  },
+  {
+   "id": "lake",
+   "name_el": "Λίμνη Παμβώτιδα",
+   "kind": "lake",
+   "lon": 20.885,
+   "lat": 39.6625,
+   "src": "el.wiki"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-11-24",
+   "time_el": "17–24 Νοεμβρίου",
+   "title_el": "Το Απόσπασμα Μετσόβου",
+   "text_el": "Από τις 17 ως τις 20 Νοεμβρίου έφτασαν στο Μέτσοβο οι ερυθροχίτωνες του Ριτσιότι Γαριβάλδη: 2.224 εθελοντές σε τέσσερα τάγματα, μόνο 140–200 από αυτούς Ιταλοί, με παλιά τουφέκια Γκρα και χωρίς χειμερινές χλαίνες. Δύο από τα τάγματα αποτελούσαν το Σώμα Ελλήνων Ερυθροχιτώνων του κόμη Αλέξανδρου Ρώμα, έξι λόχοι των 200 περίπου ανδρών. Μαζί με ένα τάγμα τακτικού σχημάτισαν το Απόσπασμα Μετσόβου, περίπου 3.800 άνδρες, που ανέλαβε στις 23 ο συνταγματάρχης Δημήτριος Ματθαιόπουλος. Στις 24 ο Σαπουντζάκης διέταξε τον Ρώμα να πάρει τον Δρίσκο και τη βορειοανατολική όχθη της Παμβώτιδας, και οι λόχοι του ξεκίνησαν μέσω Χρυσοβίτσας. Ο Πεππίνο Γαριβάλδης βάδιζε ήδη με 500 άνδρες προς τη γέφυρα του Μπαλντούμα. Στον Δρίσκο φύλαγαν περίπου 600 Οθωμανοί με δύο πυροβόλα.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_regbat",
+     "side": "greek",
+     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_dil",
+     "side": "greek",
+     "name_el": "Διλοχία τακτικού",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "metsovo",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_gar2",
+     "side": "greek",
+     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "metsovo",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_cret_b",
+     "side": "greek",
+     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_romas",
+     "side": "greek",
+     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "chrysovitsa",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_rs1",
+     "side": "greek",
+     "name_el": "1ος λόχος (Δαπόντες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.12,
+     "lat": 39.776,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_rs2",
+     "side": "greek",
+     "name_el": "2ος λόχος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.12,
+     "lat": 39.776,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_rs3",
+     "side": "greek",
+     "name_el": "3ος λόχος (Βέργης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "chrysovitsa",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_rs4",
+     "side": "greek",
+     "name_el": "4ος λόχος (Κονδύλης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "chrysovitsa",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_rs5",
+     "side": "greek",
+     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.04,
+     "lat": 39.748,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_rs6",
+     "side": "greek",
+     "name_el": "Λόχος Γιοβάνη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.04,
+     "lat": 39.748,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_pep",
+     "side": "greek",
+     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "baldouma",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_vol_grev",
+     "side": "greek",
+     "name_el": "Εθελοντές Γρεβενιτίου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "greveniti",
+     "status": "holding"
+    },
+    {
+     "id": "gr_vol_tris",
+     "side": "greek",
+     "name_el": "Εθελοντές Τριστένου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "tristeno",
+     "status": "holding"
+    },
+    {
+     "id": "tr_chass",
+     "side": "turkish",
+     "name_el": "23ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_obty",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία Δρίσκου (2 πυρ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_esat",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_island",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία Νησιού",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "island",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_pep",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "metsovo",
+      "chrysovitsa",
+      "baldouma"
+     ]
+    },
+    {
+     "unit": "gr_romas",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "metsovo",
+      "chrysovitsa"
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "metsovo",
+     "chrysovitsa",
+     "baldouma",
+     "greveniti",
+     "tristeno"
+    ],
+    "turkish": [
+     "driskos",
+     "h1078",
+     "h1053",
+     "agia_paraskevi",
+     "mazia",
+     "loggades",
+     "lefka_khan",
+     "ligkiades",
+     "vasiliki",
+     "koutselio",
+     "kastritsa",
+     "ioannina",
+     "island"
+    ]
+   },
+   "hot": [
+    "metsovo"
+   ],
+   "frame": [
+    "metsovo",
+    "greveniti",
+    "kamber_aga",
+    "driskos",
+    "ioannina",
+    "kastritsa"
+   ]
+  },
+  {
+   "date_os": "1912-11-25",
+   "time_el": "απόγευμα",
+   "title_el": "Στο χάνι του Καμπέρ Αγά",
+   "text_el": "Στις 25 Νοεμβρίου οι 500 του Πεππίνο έφτασαν χωρίς αντίσταση στο χάνι του Καμπέρ Αγά, βορειοανατολικά της Γοβριτσάς (σήμερα Κρυόβρυση), στον παλιό δρόμο προς τα Γιάννενα. Πίσω τους, από τη γέφυρα του Μπαλντούμα, ανέβαιναν οι έξι λόχοι του Ρώμα με επιτελάρχη τον ταγματάρχη Δημήτριο Μπαρδόπουλο· ακολουθούσαν το κύριο σώμα των Γαριβαλδινών και 270 Κρητικοί. Το απόγευμα έγινε σύσκεψη στους πρόποδες του Δρίσκου και αποφασίστηκε αναγνώριση με 60 άνδρες υπό τον λοχαγό Παλιούρα. Ο Ματθαιόπουλος διέταξε τους εθελοντές του Τριστένου και του Γρεβενιτίου να κατέβουν προς την Κρυόβρυση. Απέναντι, το 23ο Τάγμα Κυνηγών, ένα τάγμα ρεντίφ και μια πυροβολαρχία κρατούσαν την κορυφογραμμή του Δρίσκου πάνω από τον δρόμο.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_regbat",
+     "side": "greek",
+     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_dil",
+     "side": "greek",
+     "name_el": "Διλοχία τακτικού",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "metsovo",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_gar2",
+     "side": "greek",
+     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "baldouma",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_cret_b",
+     "side": "greek",
+     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "chrysovitsa",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_pep",
+     "side": "greek",
+     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kamber_aga",
+     "status": "holding"
+    },
+    {
+     "id": "gr_romas",
+     "side": "greek",
+     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "type": "hq",
+     "echelon": "detachment",
+     "lon": 20.9555,
+     "lat": 39.712,
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs1",
+     "side": "greek",
+     "name_el": "1ος λόχος (Δαπόντες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kamber_aga",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_rs2",
+     "side": "greek",
+     "name_el": "2ος λόχος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.9555,
+     "lat": 39.712,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_rs3",
+     "side": "greek",
+     "name_el": "3ος λόχος (Βέργης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.9555,
+     "lat": 39.712,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_rs4",
+     "side": "greek",
+     "name_el": "4ος λόχος (Κονδύλης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kamber_aga",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_rs5",
+     "side": "greek",
+     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.9555,
+     "lat": 39.712,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_rs6",
+     "side": "greek",
+     "name_el": "Λόχος Γιοβάνη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kamber_aga",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_vol_grev",
+     "side": "greek",
+     "name_el": "Εθελοντές Γρεβενιτίου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "greveniti",
+     "status": "holding"
+    },
+    {
+     "id": "gr_vol_tris",
+     "side": "greek",
+     "name_el": "Εθελοντές Τριστένου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "tristeno",
+     "status": "holding"
+    },
+    {
+     "id": "tr_chass",
+     "side": "turkish",
+     "name_el": "23ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_obty",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία Δρίσκου (2 πυρ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_esat",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_island",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία Νησιού",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "island",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_pep",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "baldouma",
+      "kamber_aga"
+     ]
+    },
+    {
+     "unit": "gr_romas",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       21.0746,
+       39.7796
+      ],
+      [
+       20.9985,
+       39.697
+      ],
+      [
+       20.963,
+       39.7242
+      ],
+      [
+       20.9555,
+       39.712
+      ]
+     ]
+    },
+    {
+     "unit": "gr_gar2",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "metsovo",
+      "chrysovitsa",
+      "baldouma"
+     ]
+    },
+    {
+     "unit": "gr_cret_b",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "metsovo",
+      "chrysovitsa"
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "metsovo",
+     "chrysovitsa",
+     "baldouma",
+     "kamber_aga",
+     "greveniti",
+     "tristeno"
+    ],
+    "turkish": [
+     "driskos",
+     "h1078",
+     "h1053",
+     "agia_paraskevi",
+     "mazia",
+     "loggades",
+     "lefka_khan",
+     "ligkiades",
+     "vasiliki",
+     "koutselio",
+     "kastritsa",
+     "ioannina",
+     "island"
+    ]
+   },
+   "hot": [
+    "kamber_aga"
+   ],
+   "frame": [
+    "kamber_aga",
+    "baldouma",
+    "chrysovitsa",
+    "tristeno",
+    "kryovrysi",
+    "driskos",
+    "mazia"
+   ]
+  },
+  {
+   "date_os": "1912-11-26",
+   "time": "02:00",
+   "title_el": "Νυχτερινή έφοδος στον Δρίσκο",
+   "text_el": "Στις 2 τα ξημερώματα της 26ης οι Έλληνες ερυθροχίτωνες χτύπησαν αιφνιδιαστικά. Ο 2ος λόχος, ο 3ος του Βέργη και ο 5ος του Μαντζουράνη πέρασαν από τη Γοβριτσά· ο 2ος έπιασε τα στενά των Λιγκιάδων και οι άλλοι δύο όρμησαν με τη λόγχη στο στρατόπεδο του Δρίσκου. Ο Γιοβάνης πήρε τον λόφο αριστερά της Βίγλας, ο Κονδύλης τα υψώματα δεξιά και ο Δαπόντες τα υψώματα πάνω από το Μάζι. Οι περίπου 600 της φρουράς έφυγαν άτακτα προς τη Βασιλική και την όχθη της λίμνης και άφησαν πίσω 42 σκηνές και όπλα. Ως τις 8 το πρωί το στρατόπεδο ήταν ελληνικό· οι ερυθροχίτωνες στεγάστηκαν στο Μάζι και στη μονή της Κοιμήσεως της Θεοτόκου.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_regbat",
+     "side": "greek",
+     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_dil",
+     "side": "greek",
+     "name_el": "Διλοχία τακτικού",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "metsovo",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_gar2",
+     "side": "greek",
+     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kamber_aga",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_cret_b",
+     "side": "greek",
+     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "baldouma",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_pep",
+     "side": "greek",
+     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kryovrysi",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_romas",
+     "side": "greek",
+     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_rs2",
+     "side": "greek",
+     "name_el": "2ος λόχος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "ligkiades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs3",
+     "side": "greek",
+     "name_el": "3ος λόχος (Βέργης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_rs5",
+     "side": "greek",
+     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_rs6",
+     "side": "greek",
+     "name_el": "Λόχος Γιοβάνη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.981,
+     "lat": 39.662,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_rs4",
+     "side": "greek",
+     "name_el": "4ος λόχος (Κονδύλης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.962,
+     "lat": 39.681,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_rs1",
+     "side": "greek",
+     "name_el": "1ος λόχος (Δαπόντες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.957,
+     "lat": 39.672,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_cret_a",
+     "side": "greek",
+     "name_el": "Κρητικοί εθελοντές",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_vol_grev",
+     "side": "greek",
+     "name_el": "Εθελοντές Γρεβενιτίου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "greveniti",
+     "status": "holding"
+    },
+    {
+     "id": "gr_vol_tris",
+     "side": "greek",
+     "name_el": "Εθελοντές Τριστένου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "tristeno",
+     "status": "holding"
+    },
+    {
+     "id": "tr_chass",
+     "side": "turkish",
+     "name_el": "23ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vasiliki",
+     "status": "routed"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "loggades",
+     "status": "routed"
+    },
+    {
+     "id": "tr_obty",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία Δρίσκου (2 πυρ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vasiliki",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_esat",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_island",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία Νησιού",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "island",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_rs3",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "kryovrysi",
+      "driskos"
+     ]
+    },
+    {
+     "unit": "gr_rs5",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.953,
+       39.695
+      ],
+      [
+       20.9728,
+       39.6686
+      ]
+     ]
+    },
+    {
+     "unit": "gr_rs2",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "kryovrysi",
+      "ligkiades"
+     ]
+    },
+    {
+     "unit": "gr_rs6",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.968,
+       39.695
+      ],
+      [
+       20.981,
+       39.662
+      ]
+     ]
+    },
+    {
+     "unit": "gr_rs4",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.956,
+       39.6965
+      ],
+      [
+       20.962,
+       39.681
+      ]
+     ]
+    },
+    {
+     "unit": "gr_rs1",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       20.9478,
+       39.6972
+      ],
+      [
+       20.957,
+       39.672
+      ]
+     ]
+    },
+    {
+     "unit": "tr_chass",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "driskos",
+      "vasiliki"
+     ]
+    },
+    {
+     "unit": "tr_redif",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       20.9728,
+       39.6686
+      ],
+      [
+       20.955,
+       39.66
+      ],
+      [
+       20.9392,
+       39.6589
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "metsovo",
+     "chrysovitsa",
+     "baldouma",
+     "kamber_aga",
+     "greveniti",
+     "tristeno",
+     "kryovrysi",
+     "ligkiades",
+     "mazia",
+     "driskos"
+    ],
+    "turkish": [
+     "loggades",
+     "lefka_khan",
+     "vasiliki",
+     "koutselio",
+     "kastritsa",
+     "ioannina",
+     "island"
+    ]
+   },
+   "hot": [
+    "driskos"
+   ],
+   "frame": [
+    "kamber_aga",
+    "kryovrysi",
+    "ligkiades",
+    "mazia",
+    "driskos",
+    "h1078",
+    "vasiliki",
+    "loggades"
+   ]
+  },
+  {
+   "date_os": "1912-11-26",
+   "time_el": "μεσημέρι – βράδυ",
+   "title_el": "Οι Κρητικοί στις Λιγκιάδες, η 19η Μεραρχία στα Γιάννενα",
+   "text_el": "Κρητικοί εθελοντές συμπλέκονταν ως το μεσημέρι γύρω από το ύψωμα Ζυγός. Το απόγευμα το κύριο σώμα των Γαριβαλδινών έπιασε τη Γοβριτσά και 270 Κρητικοί των Κριάρη και Μακρή τις Λιγκιάδες, όπου αποκρούστηκε μια οθωμανική επίθεση στο σώμα του Πεππίνο. Οι λόχοι του Ρώμα κράτησαν τα υψώματα πάνω από τον δρόμο των Ιωαννίνων και έφτασαν ως κάτω από την Αγία Παρασκευή. Η σύζυγος και η κόρη του Γαριβάλδη έστησαν χειρουργείο στη μονή του Σωτήρος, στα μετόπισθεν. Οι Οθωμανοί είχαν χάσει περίπου 200 νεκρούς. Το ίδιο βράδυ όμως έφτασε στα Γιάννενα η 19η Μεραρχία του Φαΐκ μπέη, περίπου 5.000 άνδρες, ύστερα από πορεία από το Μοναστήρι μέσω Κορυτσάς.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_regbat",
+     "side": "greek",
+     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_dil",
+     "side": "greek",
+     "name_el": "Διλοχία τακτικού",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "metsovo",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_gar2",
+     "side": "greek",
+     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kryovrysi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cret_b",
+     "side": "greek",
+     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "ligkiades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_pep",
+     "side": "greek",
+     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "ligkiades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_romas",
+     "side": "greek",
+     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs1",
+     "side": "greek",
+     "name_el": "1ος λόχος (Δαπόντες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.957,
+     "lat": 39.672,
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs2",
+     "side": "greek",
+     "name_el": "2ος λόχος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "ligkiades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs3",
+     "side": "greek",
+     "name_el": "3ος λόχος (Βέργης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "h1053",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs4",
+     "side": "greek",
+     "name_el": "4ος λόχος (Κονδύλης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "agia_paraskevi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs5",
+     "side": "greek",
+     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs6",
+     "side": "greek",
+     "name_el": "Λόχος Γιοβάνη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "h1078",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cret_a",
+     "side": "greek",
+     "name_el": "Κρητικοί εθελοντές",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "h1053",
+     "status": "holding"
+    },
+    {
+     "id": "gr_vol_grev",
+     "side": "greek",
+     "name_el": "Εθελοντές Γρεβενιτίου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "greveniti",
+     "status": "holding"
+    },
+    {
+     "id": "gr_vol_tris",
+     "side": "greek",
+     "name_el": "Εθελοντές Τριστένου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "tristeno",
+     "status": "holding"
+    },
+    {
+     "id": "tr_chass",
+     "side": "turkish",
+     "name_el": "23ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vasiliki",
+     "status": "holding"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vasiliki",
+     "status": "holding"
+    },
+    {
+     "id": "tr_obty",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία Δρίσκου (2 πυρ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vasiliki",
+     "status": "holding"
+    },
+    {
+     "id": "tr_19v",
+     "side": "turkish",
+     "name_el": "19η Μεραρχία (Φαΐκ μπέης)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "ioannina",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_sbty",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία του Σόροβιτς",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "ioannina",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_esat",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_island",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία Νησιού",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "island",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_gar2",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "kamber_aga",
+      "kryovrysi"
+     ]
+    },
+    {
+     "unit": "gr_cret_b",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "kamber_aga",
+      "kryovrysi",
+      "ligkiades"
+     ]
+    },
+    {
+     "unit": "gr_rs6",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       20.981,
+       39.662
+      ],
+      [
+       20.977,
+       39.6575
+      ]
+     ]
+    },
+    {
+     "unit": "gr_rs4",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       20.962,
+       39.681
+      ],
+      [
+       20.9728,
+       39.6686
+      ],
+      [
+       20.9762,
+       39.6508
+      ]
+     ]
+    },
+    {
+     "unit": "tr_19v",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       20.79,
+       39.755
+      ],
+      [
+       20.8522,
+       39.6636
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "agia_paraskevi",
+      "h1078",
+      "h1053",
+      "mazia"
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "metsovo",
+     "chrysovitsa",
+     "baldouma",
+     "kamber_aga",
+     "greveniti",
+     "tristeno",
+     "kryovrysi",
+     "ligkiades",
+     "mazia",
+     "driskos",
+     "h1053",
+     "h1078",
+     "agia_paraskevi"
+    ],
+    "turkish": [
+     "vasiliki",
+     "koutselio",
+     "kastritsa",
+     "ioannina",
+     "island"
+    ]
+   },
+   "hot": [
+    "ligkiades",
+    "ioannina"
+   ],
+   "frame": [
+    "ligkiades",
+    "kryovrysi",
+    "mazia",
+    "driskos",
+    "agia_paraskevi",
+    "vasiliki",
+    "ioannina",
+    "island"
+   ]
+  },
+  {
+   "date_os": "1912-11-27",
+   "time_el": "αυγή",
+   "title_el": "Η αντεπίθεση της 19ης Μεραρχίας",
+   "text_el": "Τη νύχτα η 19η Μεραρχία προχώρησε στο Κουτσελιό και στη Βασιλική. Με τις ενισχύσεις οι Οθωμανοί έφτασαν τις 7.000–10.000, με ισχυρό προβολέα, δύο πολυβόλα και μια πυροβολαρχία που είχαν πάρει στο Σόροβιτς από τη μεραρχία του ίδιου του Ματθαιόπουλου. Τα χαράματα κανονιοβολούσαν το φρούριο της Καστρίτσας και τα πυροβόλα του Νησιού. Το πεζικό χτύπησε από τη Βασιλική τις ελληνικές προφυλακές γύρω από το Χάνι της Λεύκας, ενώ άλλα τμήματα ανέβηκαν από τα νότια, από την κορυφογραμμή του Προφήτη Ηλία, προς τη μονή Τζιόρας και την Αγία Παρασκευή. Ο Ρώμας και ο Μπαρδόπουλος ανέβηκαν έφιπποι στην πρώτη γραμμή με τον 3ο λόχο. Ο λοχαγός Βέργης τραυματίστηκε· ο Μπαρδόπουλος χτυπήθηκε στο αριστερό χέρι αλλά έμεινε στη θέση του.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "baldouma",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_dil",
+     "side": "greek",
+     "name_el": "Διλοχία τακτικού",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "baldouma",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "baldouma",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_regbat",
+     "side": "greek",
+     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_gar2",
+     "side": "greek",
+     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kryovrysi",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_cret_b",
+     "side": "greek",
+     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "ligkiades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_pep",
+     "side": "greek",
+     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "ligkiades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_romas",
+     "side": "greek",
+     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "type": "hq",
+     "echelon": "detachment",
+     "lon": 20.944,
+     "lat": 39.649,
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs3",
+     "side": "greek",
+     "name_el": "3ος λόχος (Βέργης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.944,
+     "lat": 39.649,
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs1",
+     "side": "greek",
+     "name_el": "1ος λόχος (Δαπόντες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.957,
+     "lat": 39.672,
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs2",
+     "side": "greek",
+     "name_el": "2ος λόχος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "ligkiades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs4",
+     "side": "greek",
+     "name_el": "4ος λόχος (Κονδύλης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "agia_paraskevi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs5",
+     "side": "greek",
+     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs6",
+     "side": "greek",
+     "name_el": "Λόχος Γιοβάνη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "h1078",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cret_a",
+     "side": "greek",
+     "name_el": "Κρητικοί εθελοντές",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "h1053",
+     "status": "holding"
+    },
+    {
+     "id": "gr_vol_grev",
+     "side": "greek",
+     "name_el": "Εθελοντές Γρεβενιτίου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "greveniti",
+     "status": "holding"
+    },
+    {
+     "id": "gr_vol_tris",
+     "side": "greek",
+     "name_el": "Εθελοντές Τριστένου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "tristeno",
+     "status": "holding"
+    },
+    {
+     "id": "tr_19v",
+     "side": "turkish",
+     "name_el": "19η Μεραρχία (Φαΐκ μπέης)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "vasiliki",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_19k",
+     "side": "turkish",
+     "name_el": "Τμήματα 19ης Μερ. (Κουτσελιό)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.965,
+     "lat": 39.641,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_chass",
+     "side": "turkish",
+     "name_el": "23ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.94,
+     "lat": 39.645,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vasiliki",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_sbty",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία του Σόροβιτς",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vasiliki",
+     "status": "firing"
+    },
+    {
+     "id": "tr_esat",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "firing"
+    },
+    {
+     "id": "tr_island",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία Νησιού",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "island",
+     "status": "firing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_19v",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "ioannina",
+      "vasiliki"
+     ]
+    },
+    {
+     "unit": "tr_19k",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       20.8522,
+       39.6636
+      ],
+      [
+       20.9124,
+       39.5883
+      ],
+      [
+       20.965,
+       39.641
+      ]
+     ]
+    },
+    {
+     "unit": "tr_19k",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.965,
+       39.641
+      ],
+      [
+       20.9762,
+       39.6508
+      ]
+     ]
+    },
+    {
+     "unit": "tr_chass",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.9475,
+       39.642
+      ],
+      [
+       20.944,
+       39.649
+      ]
+     ]
+    },
+    {
+     "unit": "gr_rs3",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       20.977,
+       39.6575
+      ],
+      [
+       20.944,
+       39.649
+      ]
+     ]
+    },
+    {
+     "unit": "gr_hq",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "metsovo",
+      "chrysovitsa",
+      "baldouma"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "agia_paraskevi",
+      "h1078",
+      "h1053",
+      "mazia"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       20.965,
+       39.641
+      ],
+      [
+       20.9475,
+       39.642
+      ],
+      [
+       20.934,
+       39.646
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "metsovo",
+     "chrysovitsa",
+     "baldouma",
+     "kamber_aga",
+     "greveniti",
+     "tristeno",
+     "kryovrysi",
+     "ligkiades",
+     "mazia",
+     "driskos",
+     "h1053",
+     "h1078",
+     "agia_paraskevi"
+    ],
+    "turkish": [
+     "vasiliki",
+     "koutselio",
+     "kastritsa",
+     "ioannina",
+     "island"
+    ]
+   },
+   "hot": [
+    "lefka_khan",
+    "agia_paraskevi"
+   ],
+   "frame": [
+    "ioannina",
+    "island",
+    "kastritsa",
+    "koutselio",
+    "vasiliki",
+    "lefka_khan",
+    "agia_paraskevi",
+    "mazia",
+    "driskos"
+   ]
+  },
+  {
+   "date_os": "1912-11-27",
+   "time": "11:30",
+   "title_el": "Ενισχύσεις και ο θάνατος του Μακρή",
+   "text_el": "Στις 11.30 έφτασε στον Δρίσκο νέο κρητικό τμήμα, και το μεσημέρι ήρθε ο ίδιος ο Ματθαιόπουλος με τρία ορειβατικά πυροβόλα και μια διλοχία τακτικού στρατού. Επειδή το δεξί πλευρό ήταν ακάλυπτο, έστειλε δύο κρητικούς λόχους στις θέσεις βόρεια από το Μάζι. Ένα άλλο κρητικό τμήμα κατέβηκε από το Μάζι στην όχθη της Παμβώτιδας προς τις Λογγάδες, απώθησε τους Οθωμανούς και εμπόδισε μια απόβαση με βάρκες από τα Γιάννενα. Οι Έλληνες κράτησαν τις θέσεις τους ως το σούρουπο, αλλά σκοτώθηκαν ο Κρητικός οπλαρχηγός Χρήστος Μακρής και ο λοχαγός Βραχνός, και τραυματίστηκαν κι άλλοι αξιωματικοί, ανάμεσά τους ο Σκορδαράς.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "kryovrysi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "driskos",
+     "status": "firing"
+    },
+    {
+     "id": "gr_dil",
+     "side": "greek",
+     "name_el": "Διλοχία τακτικού",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_regbat",
+     "side": "greek",
+     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cret_c",
+     "side": "greek",
+     "name_el": "Κρητικοί (ενίσχυση 27/11)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 20.948,
+     "lat": 39.683,
+     "status": "holding"
+    },
+    {
+     "id": "gr_cret_b",
+     "side": "greek",
+     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "loggades",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_cret_a",
+     "side": "greek",
+     "name_el": "Κρητικοί εθελοντές",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "h1053",
+     "status": "holding"
+    },
+    {
+     "id": "gr_gar2",
+     "side": "greek",
+     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kryovrysi",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_pep",
+     "side": "greek",
+     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "ligkiades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_romas",
+     "side": "greek",
+     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "type": "hq",
+     "echelon": "detachment",
+     "lon": 20.944,
+     "lat": 39.649,
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs3",
+     "side": "greek",
+     "name_el": "3ος λόχος (Βέργης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.944,
+     "lat": 39.649,
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs1",
+     "side": "greek",
+     "name_el": "1ος λόχος (Δαπόντες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.957,
+     "lat": 39.672,
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs2",
+     "side": "greek",
+     "name_el": "2ος λόχος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "ligkiades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs4",
+     "side": "greek",
+     "name_el": "4ος λόχος (Κονδύλης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "agia_paraskevi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs5",
+     "side": "greek",
+     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs6",
+     "side": "greek",
+     "name_el": "Λόχος Γιοβάνη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "h1078",
+     "status": "holding"
+    },
+    {
+     "id": "gr_vol_grev",
+     "side": "greek",
+     "name_el": "Εθελοντές Γρεβενιτίου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "greveniti",
+     "status": "holding"
+    },
+    {
+     "id": "gr_vol_tris",
+     "side": "greek",
+     "name_el": "Εθελοντές Τριστένου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "tristeno",
+     "status": "holding"
+    },
+    {
+     "id": "tr_19v",
+     "side": "turkish",
+     "name_el": "19η Μεραρχία (Φαΐκ μπέης)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "vasiliki",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_19k",
+     "side": "turkish",
+     "name_el": "Τμήματα 19ης Μερ. (Κουτσελιό)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.965,
+     "lat": 39.641,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_chass",
+     "side": "turkish",
+     "name_el": "23ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.94,
+     "lat": 39.645,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vasiliki",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_boats",
+     "side": "turkish",
+     "name_el": "Τμήμα με βάρκες",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.93,
+     "lat": 39.652,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_sbty",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία του Σόροβιτς",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vasiliki",
+     "status": "firing"
+    },
+    {
+     "id": "tr_esat",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "firing"
+    },
+    {
+     "id": "tr_island",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία Νησιού",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "island",
+     "status": "firing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_cret_c",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       20.963,
+       39.7242
+      ],
+      [
+       20.9478,
+       39.6972
+      ],
+      [
+       20.948,
+       39.683
+      ]
+     ]
+    },
+    {
+     "unit": "gr_hq",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "baldouma",
+      "kamber_aga",
+      "kryovrysi"
+     ]
+    },
+    {
+     "unit": "gr_mtn",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "kamber_aga",
+      "kryovrysi",
+      "driskos"
+     ]
+    },
+    {
+     "unit": "gr_cret_b",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "ligkiades",
+      "mazia",
+      "loggades"
+     ]
+    },
+    {
+     "unit": "tr_boats",
+     "side": "turkish",
+     "kind": "landing",
+     "path": [
+      [
+       20.864,
+       39.668
+      ],
+      [
+       20.93,
+       39.652
+      ]
+     ]
+    },
+    {
+     "unit": "tr_19k",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.965,
+       39.641
+      ],
+      [
+       20.9762,
+       39.6508
+      ]
+     ]
+    },
+    {
+     "unit": "tr_19v",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.9475,
+       39.642
+      ],
+      [
+       20.977,
+       39.6575
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "agia_paraskevi",
+      "h1078",
+      "h1053",
+      "mazia"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       20.965,
+       39.641
+      ],
+      [
+       20.9475,
+       39.642
+      ],
+      [
+       20.934,
+       39.646
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "metsovo",
+     "chrysovitsa",
+     "baldouma",
+     "kamber_aga",
+     "greveniti",
+     "tristeno",
+     "kryovrysi",
+     "ligkiades",
+     "mazia",
+     "driskos",
+     "h1053",
+     "h1078",
+     "agia_paraskevi"
+    ],
+    "turkish": [
+     "vasiliki",
+     "koutselio",
+     "kastritsa",
+     "ioannina",
+     "island"
+    ]
+   },
+   "hot": [
+    "mazia",
+    "loggades"
+   ],
+   "frame": [
+    "kryovrysi",
+    "mazia",
+    "loggades",
+    "lefka_khan",
+    "vasiliki",
+    "agia_paraskevi",
+    "driskos",
+    "island"
+   ]
+  },
+  {
+   "date_os": "1912-11-28",
+   "time": "07:00",
+   "title_el": "Η επίθεση στα υψώματα 1078 και 1053",
+   "text_el": "Στις 28 Νοεμβρίου οι Οθωμανοί χτύπησαν με περίπου 8.000 άνδρες, 10 ως 20 πυροβόλα και πολλά πολυβόλα. Η πυροβολαρχία μεταφέρθηκε στο Χάνι της Λεύκας, στην όχθη της λίμνης, και έβαλλε κατά των υψωμάτων 1078 και 1053, που κρατούσαν Κρητικοί. Το βάρος έπεσε στο αριστερό των ερυθροχιτώνων, στην Αγία Παρασκευή· εκεί έφτασαν στις 7 το πρωί 44 στρατιώτες με τουφέκια Μάνλιχερ και ένα ορειβατικό πυροβόλο Σνάιντερ-Δαγκλή των 75 χιλ. Στις 9 ο Ματθαιόπουλος έστειλε βιαστικά δύο λόχους από το Γρεβενίτι και εθελοντές από το Μέτσοβο. Οι Οθωμανοί έριξαν στη μάχη και Αλβανούς άτακτους, και η μάχη έγινε σώμα με σώμα. Η φάλαγγα πυρομαχικών από τα Γρεβενά αργούσε και τα φυσίγγια τελείωναν.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "kryovrysi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "driskos",
+     "status": "firing"
+    },
+    {
+     "id": "gr_dil",
+     "side": "greek",
+     "name_el": "Διλοχία τακτικού",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_gun",
+     "side": "greek",
+     "name_el": "Πυροβόλο 75 χιλ. και 44 άνδρες",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "agia_paraskevi",
+     "status": "firing"
+    },
+    {
+     "id": "gr_regbat",
+     "side": "greek",
+     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cret_a",
+     "side": "greek",
+     "name_el": "Κρητικοί εθελοντές",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "h1053",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cret_b",
+     "side": "greek",
+     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "h1078",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cret_c",
+     "side": "greek",
+     "name_el": "Κρητικοί (ενίσχυση 27/11)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 20.948,
+     "lat": 39.683,
+     "status": "holding"
+    },
+    {
+     "id": "gr_gar2",
+     "side": "greek",
+     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kryovrysi",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_pep",
+     "side": "greek",
+     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "ligkiades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_romas",
+     "side": "greek",
+     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "agia_paraskevi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs3",
+     "side": "greek",
+     "name_el": "3ος λόχος (Βέργης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.9715,
+     "lat": 39.6535,
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs4",
+     "side": "greek",
+     "name_el": "4ος λόχος (Κονδύλης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "agia_paraskevi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs6",
+     "side": "greek",
+     "name_el": "Λόχος Γιοβάνη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.979,
+     "lat": 39.6545,
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs5",
+     "side": "greek",
+     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs1",
+     "side": "greek",
+     "name_el": "1ος λόχος (Δαπόντες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.957,
+     "lat": 39.672,
+     "status": "holding"
+    },
+    {
+     "id": "gr_rs2",
+     "side": "greek",
+     "name_el": "2ος λόχος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "ligkiades",
+     "status": "holding"
+    },
+    {
+     "id": "gr_vol_grev",
+     "side": "greek",
+     "name_el": "Εθελοντές Γρεβενιτίου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "greveniti",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_vol_tris",
+     "side": "greek",
+     "name_el": "Εθελοντές Τριστένου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "tristeno",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_vol_mets",
+     "side": "greek",
+     "name_el": "Εθελοντές Μετσόβου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_sbty",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία του Σόροβιτς",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "lefka_khan",
+     "status": "firing"
+    },
+    {
+     "id": "tr_19v",
+     "side": "turkish",
+     "name_el": "19η Μεραρχία (Φαΐκ μπέης)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 20.958,
+     "lat": 39.652,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_chass",
+     "side": "turkish",
+     "name_el": "23ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 20.95,
+     "lat": 39.658,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_19k",
+     "side": "turkish",
+     "name_el": "Τμήματα 19ης Μερ. (Κουτσελιό)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.965,
+     "lat": 39.641,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_alb",
+     "side": "turkish",
+     "name_el": "Αλβανοί άτακτοι",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 20.958,
+     "lat": 39.645,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "loggades",
+     "status": "holding"
+    },
+    {
+     "id": "tr_esat",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "firing"
+    },
+    {
+     "id": "tr_island",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία Νησιού",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "island",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_sbty",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "vasiliki",
+      "lefka_khan"
+     ]
+    },
+    {
+     "unit": "tr_19v",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.958,
+       39.652
+      ],
+      [
+       20.977,
+       39.6575
+      ]
+     ]
+    },
+    {
+     "unit": "tr_chass",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.95,
+       39.658
+      ],
+      [
+       20.9745,
+       39.6635
+      ]
+     ]
+    },
+    {
+     "unit": "tr_19k",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.965,
+       39.641
+      ],
+      [
+       20.9762,
+       39.6508
+      ]
+     ]
+    },
+    {
+     "unit": "tr_alb",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.9475,
+       39.642
+      ],
+      [
+       20.958,
+       39.645
+      ],
+      [
+       20.9762,
+       39.6508
+      ]
+     ]
+    },
+    {
+     "unit": "gr_gun",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "driskos",
+      "h1053",
+      "h1078",
+      "agia_paraskevi"
+     ]
+    },
+    {
+     "unit": "gr_vol_grev",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "greveniti",
+      "kamber_aga"
+     ]
+    },
+    {
+     "unit": "gr_vol_tris",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "tristeno",
+      "kamber_aga"
+     ]
+    },
+    {
+     "unit": "gr_vol_mets",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "metsovo",
+      "chrysovitsa"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "agia_paraskevi",
+      "h1078",
+      "h1053",
+      "mazia"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       20.965,
+       39.641
+      ],
+      [
+       20.9475,
+       39.642
+      ],
+      [
+       20.934,
+       39.646
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "metsovo",
+     "chrysovitsa",
+     "baldouma",
+     "kamber_aga",
+     "greveniti",
+     "tristeno",
+     "kryovrysi",
+     "ligkiades",
+     "mazia",
+     "driskos",
+     "h1053",
+     "h1078",
+     "agia_paraskevi"
+    ],
+    "turkish": [
+     "lefka_khan",
+     "vasiliki",
+     "koutselio",
+     "kastritsa",
+     "ioannina",
+     "island"
+    ]
+   },
+   "hot": [
+    "h1078",
+    "h1053",
+    "agia_paraskevi"
+   ],
+   "frame": [
+    "agia_paraskevi",
+    "h1078",
+    "h1053",
+    "driskos",
+    "mazia",
+    "kryovrysi",
+    "lefka_khan",
+    "vasiliki",
+    "loggades"
+   ]
+  },
+  {
+   "date_os": "1912-11-28",
+   "time_el": "09:00 – 12:00",
+   "title_el": "Πέφτει ο Μαβίλης, χάνονται τα υψώματα",
+   "text_el": "Γύρω στις 9 τραυματίστηκαν ο Ρώμας στο δεξί μπράτσο και ο Μπαρδόπουλος, για δεύτερη φορά, στο γόνατο· χτυπήθηκαν επίσης ο Γιοβάνης και ο Χατζηκυριάκος. Ο ποιητής Λορέντζος Μαβίλης, εθελοντής λοχαγός 52 ετών, δέχτηκε δύο σφαίρες στο κεφάλι και πέθανε λίγο αργότερα· έπεσαν και ο Γερακάρης και ο Τοπάλης. Τη διοίκηση πήρε ο Πεππίνο Γαριβάλδης. Στις 11 οι ερυθροχίτωνες άρχισαν να υποχωρούν από την Αγία Παρασκευή· οι Οθωμανοί πήραν τη μονή της Κοιμήσεως και μία ώρα αργότερα τα υψώματα 1078 και 1053. Το μεσημέρι ο Ματθαιόπουλος, φοβούμενος υπερκέραση, διέταξε το απόσπασμα να συμπτυχθεί στο Μέτσοβο μέσω του χανιού του Καμπέρ Αγά.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "kryovrysi",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "driskos",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_dil",
+     "side": "greek",
+     "name_el": "Διλοχία τακτικού",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "gr_gun",
+     "side": "greek",
+     "name_el": "Πυροβόλο 75 χιλ. και 44 άνδρες",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "driskos",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_regbat",
+     "side": "greek",
+     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_romas",
+     "side": "greek",
+     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_rs3",
+     "side": "greek",
+     "name_el": "3ος λόχος (Βέργης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "driskos",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_rs4",
+     "side": "greek",
+     "name_el": "4ος λόχος (Κονδύλης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.97,
+     "lat": 39.672,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_rs6",
+     "side": "greek",
+     "name_el": "Λόχος Γιοβάνη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 20.97,
+     "lat": 39.672,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_rs5",
+     "side": "greek",
+     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kryovrysi",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_rs1",
+     "side": "greek",
+     "name_el": "1ος λόχος (Δαπόντες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "mazia",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_rs2",
+     "side": "greek",
+     "name_el": "2ος λόχος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "ligkiades",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_cret_a",
+     "side": "greek",
+     "name_el": "Κρητικοί εθελοντές",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 20.965,
+     "lat": 39.675,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_cret_b",
+     "side": "greek",
+     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 20.965,
+     "lat": 39.675,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_cret_c",
+     "side": "greek",
+     "name_el": "Κρητικοί (ενίσχυση 27/11)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 20.948,
+     "lat": 39.683,
+     "status": "holding"
+    },
+    {
+     "id": "gr_pep",
+     "side": "greek",
+     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kryovrysi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_gar2",
+     "side": "greek",
+     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kryovrysi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_vol_grev",
+     "side": "greek",
+     "name_el": "Εθελοντές Γρεβενιτίου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "kamber_aga",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_vol_tris",
+     "side": "greek",
+     "name_el": "Εθελοντές Τριστένου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 20.98,
+     "lat": 39.76,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_vol_mets",
+     "side": "greek",
+     "name_el": "Εθελοντές Μετσόβου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "baldouma",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_19v",
+     "side": "turkish",
+     "name_el": "19η Μεραρχία (Φαΐκ μπέης)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "h1078",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_chass",
+     "side": "turkish",
+     "name_el": "23ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "h1053",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_19k",
+     "side": "turkish",
+     "name_el": "Τμήματα 19ης Μερ. (Κουτσελιό)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "agia_paraskevi",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_alb",
+     "side": "turkish",
+     "name_el": "Αλβανοί άτακτοι",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 20.968,
+     "lat": 39.656,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_sbty",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία του Σόροβιτς",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "lefka_khan",
+     "status": "firing"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "loggades",
+     "status": "holding"
+    },
+    {
+     "id": "tr_esat",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "firing"
+    },
+    {
+     "id": "tr_island",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία Νησιού",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "island",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_19v",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.958,
+       39.652
+      ],
+      [
+       20.977,
+       39.6575
+      ]
+     ]
+    },
+    {
+     "unit": "tr_chass",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.95,
+       39.658
+      ],
+      [
+       20.9745,
+       39.6635
+      ]
+     ]
+    },
+    {
+     "unit": "tr_19k",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.965,
+       39.641
+      ],
+      [
+       20.9762,
+       39.6508
+      ]
+     ]
+    },
+    {
+     "unit": "gr_rs4",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       20.9762,
+       39.6508
+      ],
+      [
+       20.977,
+       39.6575
+      ],
+      [
+       20.9745,
+       39.6635
+      ],
+      [
+       20.97,
+       39.672
+      ]
+     ]
+    },
+    {
+     "unit": "gr_cret_a",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       20.9745,
+       39.6635
+      ],
+      [
+       20.965,
+       39.675
+      ]
+     ]
+    },
+    {
+     "unit": "gr_romas",
+     "side": "greek",
+     "kind": "withdrawal",
+     "via": [
+      "driskos",
+      "kryovrysi",
+      "kamber_aga"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "agia_paraskevi",
+      "h1078",
+      "h1053"
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "metsovo",
+     "chrysovitsa",
+     "baldouma",
+     "kamber_aga",
+     "greveniti",
+     "tristeno",
+     "kryovrysi",
+     "ligkiades"
+    ],
+    "turkish": [
+     "agia_paraskevi",
+     "h1078",
+     "h1053",
+     "lefka_khan",
+     "vasiliki",
+     "koutselio",
+     "kastritsa",
+     "ioannina",
+     "island"
+    ]
+   },
+   "hot": [
+    "agia_paraskevi",
+    "h1078",
+    "h1053"
+   ],
+   "frame": [
+    "agia_paraskevi",
+    "h1078",
+    "h1053",
+    "driskos",
+    "mazia",
+    "kryovrysi",
+    "kamber_aga",
+    "lefka_khan",
+    "vasiliki"
+   ]
+  },
+  {
+   "date_os": "1912-11-30",
+   "time_el": "28–30 Νοεμβρίου",
+   "title_el": "Υποχώρηση στο Μέτσοβο και τέλος της λεγεώνας",
+   "text_el": "Τα τάγματα των Γαριβαλδινών, που είχαν πολεμήσει λιγότερο, κάλυψαν την υποχώρηση και μάζεψαν τους τραυματίες. Μετά τη γέφυρα του Μπαλντούμα όμως ερυθροχίτωνες και εθελοντές έτρεξαν πανικόβλητοι προς τη Χρυσοβίτσα και το Μέτσοβο, όπου οι τελευταίοι έφτασαν το απόγευμα της 30ής. Οι ενισχύσεις από το Τρίστενο έφτασαν όταν η γραμμή είχε ήδη σπάσει και γύρισαν πίσω. Οι Έλληνες είχαν 200–400 νεκρούς και περίπου 400 τραυματίες, οι Οθωμανοί 1.000–2.000 νεκρούς και τραυματίες. Στις 30 ο Σαπουντζάκης ζήτησε νέα επίθεση στον Δρίσκο· ο Γαριβάλδης αρνήθηκε και διέλυσε τη λεγεώνα. Από τις 3 Δεκεμβρίου έμειναν μόνο 300 Έλληνες ερυθροχίτωνες με τον Ρώμα, και η 19η Μεραρχία γύρισε στις θέσεις της Καστρίτσας.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_regbat",
+     "side": "greek",
+     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_vol_mets",
+     "side": "greek",
+     "name_el": "Εθελοντές Μετσόβου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "holding"
+    },
+    {
+     "id": "gr_romas",
+     "side": "greek",
+     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_rs5",
+     "side": "greek",
+     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_rs6",
+     "side": "greek",
+     "name_el": "Λόχος Γιοβάνη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "metsovo",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_rs1",
+     "side": "greek",
+     "name_el": "1ος λόχος (Δαπόντες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "chrysovitsa",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_rs2",
+     "side": "greek",
+     "name_el": "2ος λόχος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "chrysovitsa",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_mtn",
+     "side": "greek",
+     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "chrysovitsa",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_gar2",
+     "side": "greek",
+     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "chrysovitsa",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_rs3",
+     "side": "greek",
+     "name_el": "3ος λόχος (Βέργης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.035,
+     "lat": 39.742,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_rs4",
+     "side": "greek",
+     "name_el": "4ος λόχος (Κονδύλης)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.035,
+     "lat": 39.742,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_cret_c",
+     "side": "greek",
+     "name_el": "Κρητικοί (ενίσχυση 27/11)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 21.035,
+     "lat": 39.742,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_cret_a",
+     "side": "greek",
+     "name_el": "Κρητικοί εθελοντές",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "baldouma",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_cret_b",
+     "side": "greek",
+     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "baldouma",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_pep",
+     "side": "greek",
+     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "baldouma",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_dil",
+     "side": "greek",
+     "name_el": "Διλοχία τακτικού",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kamber_aga",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_vol_tris",
+     "side": "greek",
+     "name_el": "Εθελοντές Τριστένου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "kamber_aga",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_vol_grev",
+     "side": "greek",
+     "name_el": "Εθελοντές Γρεβενιτίου",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "greveniti",
+     "status": "holding"
+    },
+    {
+     "id": "tr_chass",
+     "side": "turkish",
+     "name_el": "23ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "driskos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_redif",
+     "side": "turkish",
+     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "mazia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_19k",
+     "side": "turkish",
+     "name_el": "Τμήματα 19ης Μερ. (Κουτσελιό)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "agia_paraskevi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_alb",
+     "side": "turkish",
+     "name_el": "Αλβανοί άτακτοι",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "h1078",
+     "status": "holding"
+    },
+    {
+     "id": "tr_19v",
+     "side": "turkish",
+     "name_el": "19η Μεραρχία (Φαΐκ μπέης)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kastritsa",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_sbty",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία του Σόροβιτς",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "lefka_khan",
+     "status": "holding"
+    },
+    {
+     "id": "tr_esat",
+     "side": "turkish",
+     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "ioannina",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kastritsa",
+     "side": "turkish",
+     "name_el": "Φρούριο Καστρίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "kastritsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_island",
+     "side": "turkish",
+     "name_el": "Πυροβολαρχία Νησιού",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "island",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_romas",
+     "side": "greek",
+     "kind": "withdrawal",
+     "via": [
+      "kamber_aga",
+      "baldouma",
+      "chrysovitsa",
+      "metsovo"
+     ]
+    },
+    {
+     "unit": "gr_pep",
+     "side": "greek",
+     "kind": "withdrawal",
+     "via": [
+      "kryovrysi",
+      "kamber_aga",
+      "baldouma"
+     ]
+    },
+    {
+     "unit": "gr_gar2",
+     "side": "greek",
+     "kind": "withdrawal",
+     "via": [
+      "baldouma",
+      "chrysovitsa"
+     ]
+    },
+    {
+     "unit": "gr_vol_tris",
+     "side": "greek",
+     "kind": "withdrawal",
+     "via": [
+      "kamber_aga",
+      "tristeno"
+     ]
+    },
+    {
+     "unit": "gr_vol_grev",
+     "side": "greek",
+     "kind": "withdrawal",
+     "via": [
+      "kamber_aga",
+      "greveniti"
+     ]
+    },
+    {
+     "unit": "tr_chass",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "h1053",
+      "driskos"
+     ]
+    },
+    {
+     "unit": "tr_19v",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "h1078",
+      "vasiliki",
+      "kastritsa"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "agia_paraskevi",
+      "h1078",
+      "h1053",
+      "driskos",
+      "mazia"
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "metsovo",
+     "chrysovitsa",
+     "greveniti",
+     "tristeno"
+    ],
+    "turkish": [
+     "driskos",
+     "h1053",
+     "h1078",
+     "agia_paraskevi",
+     "mazia",
+     "loggades",
+     "lefka_khan",
+     "vasiliki",
+     "koutselio",
+     "kastritsa",
+     "ioannina",
+     "island"
+    ]
+   },
+   "hot": [
+    "baldouma",
+    "metsovo"
+   ],
+   "frame": [
+    "metsovo",
+    "chrysovitsa",
+    "baldouma",
+    "kamber_aga",
+    "kryovrysi",
+    "driskos",
+    "tristeno",
+    "greveniti"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Driskos (αγγλική Βικιπαίδεια· ημερομηνίες π.η., ώρες, υψώματα 1078 και 1053, χάνια Καμπέρ Αγά και Λεύκας, απώλειες)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Driskos"
+  },
+  {
+   "title": "Μάχη του Δρίσκου (ελληνική Βικιπαίδεια)",
+   "url": "https://el.wikipedia.org/wiki/Μάχη_του_Δρίσκου"
+  },
+  {
+   "title": "Driskos Muharebesi (τουρκική Βικιπαίδεια· 19η Μεραρχία από Μοναστήρι μέσω Κορυτσάς, Κοντοβράκι, Βίγλα–Τουφεκίστρα)",
+   "url": "https://tr.wikipedia.org/wiki/Driskos_Muharebesi"
+  },
+  {
+   "title": "Trapmann, The Greeks Triumphant (1915), κεφ. XIII: Driskos, 23ο Τάγμα Κυνηγών, τάγμα ρεντίφ, Φαΐκ μπέης (ν.η.)",
+   "url": "https://archive.org/stream/greekstriumphan00trap/greekstriumphan00trap_djvu.txt"
+  },
+  {
+   "title": "Π. Αθανασιάδης, «Η μάχη του Δρίσκου το 1912» (Νεότερη Ελληνική Ιστορία, 2015· εκθέσεις Ρώμα και Μπαρδόπουλου, αφήγηση Καρβούνη)",
+   "url": "https://sitalkisking.blogspot.com/2015/01/1912.html"
+  },
+  {
+   "title": "Σαν σήμερα 26 Νοεμβρίου 1912: Αρχίζει η Μάχη του Δρίσκου (athensmagazine.gr)",
+   "url": "https://www.athensmagazine.gr/article/life/retromania/312841-san-shmera-26-noembrioy-1912-arxizei-h-maxh-toy-driskoy-photos/"
+  },
+  {
+   "title": "Η μάχη του Δρίσκου 28/11/1912 (Ἑλλήνων Φῶς, κατά την Ιστορική Συλλογή Βαλκανικών Πολέμων)",
+   "url": "https://ellinonfos.gr/i-machi-tou-driskou-28-11-1912/"
+  },
+  {
+   "title": "Η Μάχη του Δρίσκου στα Γιάννενα (Μολών Λαβέ, 2025)",
+   "url": "https://www.mwlonlave.com/2025/11/28-1912.html"
+  },
+  {
+   "title": "Κατάληψη του Δρίσκου, η θυσία των Γαριβαλδινών εθελοντών (military-history.gr)",
+   "url": "https://military-history.gr/1912-12-09-driskos-battle/"
+  },
+  {
+   "title": "Οι Ελληνοαμερικανοί που πολέμησαν για τα Γιάννενα (agon.gr· ο Τύπος της εποχής)",
+   "url": "https://www.agon.gr/istories/45743/oi-ellinoamerikanoi-poy-polemisan-gia-ta-giannena/"
+  },
+  {
+   "title": "Οι Γαριβαλδινοί και η δράση τους στην απελευθέρωση της Δυτικής Μακεδονίας (greveniotis.gr· λόχοι και αξιωματικοί των ερυθροχιτώνων)",
+   "url": "https://greveniotis.gr/istoria-laografia/1504-oi-garivaldinoi-kai-i-drasi-tous-stin-apeleftherosi-tis-dytikis-makedonias/"
+  },
+  {
+   "title": "Lorentzos Mavilis (αγγλική Βικιπαίδεια)",
+   "url": "https://en.wikipedia.org/wiki/Lorentzos_Mavilis"
+  },
+  {
+   "title": "Μνημείο Λορέντζου Μαβίλη, Δρίσκος (travelioannina.com)",
+   "url": "https://travelioannina.com/en/sights/istorikes-topotesies-12/20-mnemeio-lorentzou-mabile-(driskos)"
+  },
+  {
+   "title": "Μονή Αγίου Νικολάου Τζιόρας (poimin.gr)",
+   "url": "https://poimin.gr/?p=300750"
+  },
+  {
+   "title": "Yanya Corps (αγγλική Βικιπαίδεια· 19η Μεραρχία, Φαΐκ μπέης)",
+   "url": "https://en.wikipedia.org/wiki/Yanya_Corps"
+  },
+  {
+   "title": "Κρυόβρυση Ιωαννίνων (ελληνική Βικιπαίδεια· παλιά ονομασία Γοβριτσά)",
+   "url": "https://el.wikipedia.org/wiki/Κρυόβρυση_Ιωαννίνων"
+  },
+  {
+   "title": "Kryovrysi, Ioannina (αγγλική Βικιπαίδεια· Εγνατία Μάζια–Μπαλντούμα, Καμπέρ Αγά)",
+   "url": "https://en.wikipedia.org/wiki/Kryovrysi,_Ioannina"
+  },
+  {
+   "title": "Λογγάδες Ιωαννίνων και Μάζια Ιωαννίνων (ελληνική Βικιπαίδεια)",
+   "url": "https://el.wikipedia.org/wiki/Λογγάδες_Ιωαννίνων"
+  },
+  {
+   "title": "OpenStreetMap / Nominatim (Γεφύρι Καμπέρ Αγά, Μπαλτούμα, Βασιλική, Αγ. Παρασκευή, Γρεβενίτι, Τρίστενο, Χρυσοβίτσα)",
+   "url": "https://nominatim.openstreetmap.org/"
+  },
+  {
+   "title": "GeoNames: Drískos (όρος και οικισμός)",
+   "url": "https://www.geonames.org/search.html?q=Driskos&country=GR"
+  }
+ ],
+ "date_notes": "Το events.json (w1_driskos) δίνει 26 Νοεμβρίου 1912 π.η. χωρίς ημερομηνία λήξης· όλες οι πηγές δίνουν μάχη 26–28 Νοεμβρίου π.η. (9–11 Δεκεμβρίου ν.η.), άρα δεν υπάρχει σύγκρουση. Ο Trapmann (ν.η.) βάζει την επίθεση των Γαριβαλδινών στις 9 Δεκεμβρίου και τη διάσωσή τους από ελληνικό πεζικό στις 10 (= 26 και 27 Νοεμβρίου π.η.). Ώρα της νυχτερινής εφόδου: 02:00 κατά την αγγλική Βικιπαίδεια (λήξη στις 08:00), περίπου 01:00 κατά την τουρκική· η έκθεση του Ρώμα γράφει ότι η μάχη άρχισε στις 8 το πρωί και κράτησε ως τη νύχτα, και το athensmagazine βάζει την κατάληψη των θέσεων ανάμεσα στη Βίγλα και την Τουφεκίστρα στις 13:00· ακολουθήθηκε η αγγλική Βικιπαίδεια. Η αναγνώριση των 60 ανδρών: λίγο πριν από την αυγή της 25ης κατά τον Καρβούνη, μετά τη σύσκεψη του απογεύματος της 25ης κατά τον Μπαρδόπουλο. Ο Πεππίνο έφτασε βορειοανατολικά της Κρυόβρυσης στις 22 (Αθανασιάδης) ή στο χάνι του Καμπέρ Αγά στις 25 (αγγλική Βικιπαίδεια)· ακολουθήθηκε η δεύτερη. Η 19η Μεραρχία έφτασε στα Ιωάννινα το βράδυ της 26ης π.η. κατά τον Trapmann και την κάρτα, ενώ η τουρκική Βικιπαίδεια γράφει τα ξημερώματα της 5ης Δεκεμβρίου ν.η. (22 Νοεμβρίου π.η.)· ακολουθήθηκε ο Trapmann. Η τουρκική Βικιπαίδεια αναφέρει και προηγούμενη σύγκρουση στο Κοντοβράκι στις 22–23 Νοεμβρίου π.η., το neoskosmos τη νύχτα της 25ης· δεν πήρε δικό της βήμα. Το agon.gr, κατά τον Τύπο της εποχής, βάζει την άφιξη του κύριου σώματος του Πεππίνο στις 9 το πρωί της 27ης, ενώ η αγγλική Βικιπαίδεια το απόγευμα της 26ης· ακολουθήθηκε η δεύτερη. Τραυματισμοί της 28ης: Ρώμας και Μπαρδόπουλος στις 9 (Μπαρδόπουλος), ο Ρώμας περίπου στις 9.30 και ο Μαβίλης δέκα λεπτά αργότερα (agon.gr). Εγκατάλειψη του Δρίσκου: διαταγή το μεσημέρι (αγγλική Βικιπαίδεια), εγκατάλειψη το απόγευμα (Μπαρδόπουλος)· άφιξη στο Μέτσοβο το απόγευμα της 30ής. Ο θάνατος του Μαβίλη: 28 Νοεμβρίου σε όλες τις πηγές εκτός από μια λεζάντα του greveniotis.gr (26). Το Μέτσοβο είχε απελευθερωθεί στις 27 Οκτωβρίου κατά την αγγλική Βικιπαίδεια και στις 31 κατά την ελληνική.",
+ "notes": "Θέσεις: το Μέτσοβο, η Χρυσοβίτσα, το Γρεβενίτι, το Τρίστενο, η Γοβριτσά (Κρυόβρυση), τα Μάζια (το «Μάζι» των πηγών), οι Λογγάδες, η Βασιλική (Γιάνιστα), οι Λιγκιάδες, το Κουτσελιό, το Νησί και τα Ιωάννινα είναι πραγματικά σημεία. Το χάνι του Καμπέρ Αγά μπήκε στο ομώνυμο γεφύρι του OSM, βορειοανατολικά της Κρυόβρυσης όπως το περιγράφει η αγγλική Βικιπαίδεια· η γέφυρα του Μπαλντούμα στον οικισμό Μπαλτούμα. Το οθωμανικό στρατόπεδο τοποθετήθηκε στο σημείο «Δρίσκος» του GeoNames (όρος). Τα υψώματα 1078 και 1053 δεν εντοπίστηκαν και μπήκαν σχηματικά στην κορυφογραμμή, ανάμεσα στο στρατόπεδο και στην Αγία Παρασκευή. Η Αγία Παρασκευή και η μονή Αγίου Νικολάου Τζιόρας (ή του Όρους) έγιναν ένα σημείο: ο ναΐσκος της Αγίας Παρασκευής και ο ναός του Αγίου Νικολάου βρίσκονται στην παλιά οδό Ιωαννίνων–Μετσόβου, 200 μ. από το μνημείο του Μαβίλη· η ταύτιση του ναού με τη μονή στηρίζεται στην περιγραφή «δυτική πλαγιά του Δρίσκου, 3 χλμ. από τη Βασιλική» και στο ότι εκεί είχε το στρατηγείο του το τάγμα του Μαβίλη. Η «Μονή Τζούρας» του athensmagazine και η «Tzoura» της αγγλικής Βικιπαίδειας θεωρήθηκαν η ίδια μονή. Το Χάνι της Λεύκας («κοντά στη λίμνη») μπήκε σχηματικά στην ανατολική όχθη, ανάμεσα σε Λογγάδες και Βασιλική. Τα «στενά των Λιγκιάδων» ταυτίστηκαν με το χωριό Λιγκιάδες του Μιτσικελιού, και η «Giobourtza»/«Γιοβουρτσά» με τη Γοβριτσά. Δεν εντοπίστηκαν: η μονή της Κοιμήσεως της Θεοτόκου, η μονή του Σωτήρος, τα υψώματα Βίγλα, Τουφεκίστρα και Ζυγός, η κορυφογραμμή του Προφήτη Ηλία (μπήκε σχηματικά νότια της Αγίας Παρασκευής), το Κοντοβράκι και το Λιάπι. Οι θέσεις των λόχων τη νύχτα της 26ης ακολουθούν την έκθεση του Μπαρδόπουλου και είναι σχηματικές· μετά την 26η οι πηγές δεν δίνουν θέσεις ανά λόχο, και οι λόχοι μοιράστηκαν σχηματικά στη γραμμή Αγία Παρασκευή–1078–1053–Μάζια. Ποιο κρητικό τμήμα αντεπιτέθηκε στην όχθη στις 27 και ποιο κρατούσε το 1078 στις 28 δεν λέγεται. Οργάνωση: οι έξι λόχοι των 200 περίπου ανδρών (greveniotis.gr) ήταν τα δύο τάγματα του Ρώμα· ο 4ος λόχος είχε διοικητή τον Παναγιώτη Κονδύλη. Τα δύο τάγματα των Ιταλών και ξένων Γαριβαλδινών φαίνονται ως «Γαριβαλδινοί Πεππίνο» και «κύριο σώμα», γιατί οι πηγές δεν τα ονομάζουν. Το Απόσπασμα Μετσόβου των 3.800: Γαριβαλδινοί και ένα τάγμα τακτικού για την ασφάλεια των μετόπισθεν (αγγλική Βικιπαίδεια)· ο Trapmann γράφει για τη λεγεώνα, δύο νεοσύστατα τάγματα πεζικού και μία πυροβολαρχία. Ο Ματθαιόπουλος ήρθε το μεσημέρι της 27ης με τρία ορειβατικά πυροβόλα και μία διλοχία (Μπαρδόπουλος). Ο βαθμός του: συνταγματάρχης (ελληνικές αναρτήσεις), στρατηγός (αγγλική Βικιπαίδεια), αντισυνταγματάρχης του Μηχανικού (Αθανασιάδης). Οθωμανικές μονάδες: το 23ο Τάγμα Κυνηγών, το τάγμα ρεντίφ «Malakas» (πιθανότατα της Μαλακάστρας) και μία πυροβολαρχία κατά τον Trapmann· 600 άνδρες και 2 πυροβόλα κατά την αγγλική Βικιπαίδεια. Η 19η Μεραρχία χωρίστηκε σχηματικά σε δύο ομάδες, στη Βασιλική και στο Κουτσελιό, όπου κατά την αγγλική Βικιπαίδεια συγκεντρώθηκαν οι Οθωμανοί· τα συντάγματά της δεν αναφέρονται. Η πορεία της προς τα Ιωάννινα σχεδιάστηκε σχηματικά από τα βορειοδυτικά. Το βέλος της απόβασης με βάρκες είναι σχηματικό (Καρβούνης: «στη νότια όχθη της λίμνης»). Αριθμοί: οθωμανική δύναμη 7.000–10.000 (αγγλική Βικιπαίδεια), πάνω από 8.000 (Ρώμας, ελληνικές αναρτήσεις), 7.000–8.000 (military-history.gr), 5.000–6.000 (Ιταλός ανταποκριτής κατά το agon.gr)· 19η Μεραρχία περίπου 5.000 (Trapmann). Πυροβόλα στις 28: 10 (Ρώμας) ή 20 (Μπαρδόπουλος). Απώλειες: 200–400 νεκροί και περίπου 400 τραυματίες Έλληνες, 1.000–2.000 Οθωμανοί νεκροί και τραυματίες (αγγλική Βικιπαίδεια)· πάνω από 200 νεκροί Γαριβαλδινοί και πάνω από 1.400 οθωμανικές απώλειες κατά τις ελληνικές αναρτήσεις. Η διαδρομή υποχώρησης Καμπέρ Αγά–Μπαλντούμα–Χρυσοβίτσα–Μέτσοβο συνδυάζει την αγγλική Βικιπαίδεια και τον Μπαρδόπουλο (μέσω Λιάπι και Χρυσοβίτσας). Η επιστροφή της 19ης Μεραρχίας στην Καστρίτσα είναι της τουρκικής Βικιπαίδειας. Η ιταλική Βικιπαίδεια δεν έχει λήμμα για τη μάχη· το κεφάλαιο του Μπιρτάχα (2019) και οι ιταλικές μελέτες για τους Γαριβαλδινούς του 1912 κυκλοφορούν μόνο σε PDF και δεν διαβάστηκαν."
+}

@@ -1,0 +1,4338 @@
+{
+ "id": "vidin",
+ "title_el": "Βιδίνιο: η σερβική πολιορκία του 1913",
+ "subtitle_el": "Βορειοδυτική Βουλγαρία · 5–18 Ιουλίου 1913",
+ "cover_el": "Τον Ιούλιο του 1913, με τον βουλγαρικό στρατό μακριά στον νότο, η σερβική Στρατιά του Τίμοκ πήρε την Κούλα και το Μπελογκράντσικ και περικύκλωσε το Βιδίνιο, το παλιό φρούριο του Δούναβη. Ο στρατηγός Κράστιου Μαρίνοφ, με πολιτοφύλακες, εθελοντές και απαρχαιωμένα πυροβόλα, πλημμύρισε τον κάμπο, απέκρουσε τις εφόδους της 17ης και της 18ης Ιουλίου και κράτησε την πόλη ως την ανακωχή: μία από τις λίγες βουλγαρικές επιτυχίες των τελευταίων εβδομάδων του πολέμου.",
+ "war": 2,
+ "event_ids": [
+  "w2_vidin_siege"
+ ],
+ "card_id": "w2_vidin_siege",
+ "site": "vidin",
+ "sides": [
+  {
+   "key": "serbian",
+   "name_el": "Σερβική Στρατιά του Τίμοκ",
+   "commander_el": "Βούκομαν Αράτσιτς"
+  },
+  {
+   "key": "bulgarian",
+   "name_el": "Βουλγαρική φρουρά Βιδινίου",
+   "commander_el": "Κράστιου Μαρίνοφ"
+  }
+ ],
+ "places": [
+  {
+   "id": "vidin",
+   "name_el": "Βιδίνιο",
+   "kind": "town",
+   "lon": 22.8741,
+   "lat": 43.9887,
+   "src": "wikidata Q178531"
+  },
+  {
+   "id": "vidin_fortress",
+   "name_el": "Φρούριο Βιδινίου (Κάλε)",
+   "kind": "fort",
+   "lon": 22.8764,
+   "lat": 43.9853,
+   "src": "wikidata Q20500925 / bg.wiki"
+  },
+  {
+   "id": "baba_vida",
+   "name_el": "Μπάμπα Βίντα",
+   "kind": "fort",
+   "lon": 22.8867,
+   "lat": 43.9931,
+   "src": "en.wiki"
+  },
+  {
+   "id": "novoseltsi",
+   "name_el": "Νοβοσέλτσι",
+   "kind": "village",
+   "lon": 22.8246,
+   "lat": 43.9857,
+   "src": "wikidata Q1079033 / bg.wiki"
+  },
+  {
+   "id": "smardan",
+   "name_el": "Σμάρνταν (σήμερα Ίνοβο)",
+   "kind": "village",
+   "lon": 22.8311,
+   "lat": 44.0303,
+   "src": "bg.wiki / wikidata Q1078605 (Ίνοβο· το Σμάρνταν συγχωνεύτηκε σε αυτό το 1960)",
+   "approx": true
+  },
+  {
+   "id": "kapitanovtsi",
+   "name_el": "Καπιτάνοβτσι",
+   "kind": "village",
+   "lon": 22.881,
+   "lat": 44.0339,
+   "src": "wikidata Q1078502"
+  },
+  {
+   "id": "pokrayna",
+   "name_el": "Ποκράινα",
+   "kind": "village",
+   "lon": 22.9074,
+   "lat": 44.0315,
+   "src": "wikidata Q1078937"
+  },
+  {
+   "id": "tatardzhik",
+   "name_el": "Οχυρό Ταταρτζίκ",
+   "kind": "fort",
+   "lon": 22.85,
+   "lat": 43.957,
+   "src": "εκτίμηση: νότιος τομέας κατά bg.wiki, χωρίς λήμμα σε γαζετέερ",
+   "approx": true
+  },
+  {
+   "id": "flood",
+   "name_el": "Πλημμυρισμένος κάμπος",
+   "kind": "lake",
+   "lon": 22.846,
+   "lat": 43.94,
+   "src": "εκτίμηση: νότιος τομέας, πεδιάδα Βιδινίου (bg.wiki, ru.wiki)",
+   "approx": true
+  },
+  {
+   "id": "danube",
+   "name_el": "π. Δούναβης",
+   "kind": "river",
+   "lon": 22.905,
+   "lat": 43.99,
+   "src": "osm (κοίτη ανάμεσα σε Βιδίνιο και Καλαφάτ)",
+   "approx": true
+  },
+  {
+   "id": "calafat",
+   "name_el": "Καλαφάτ",
+   "kind": "town",
+   "lon": 22.9575,
+   "lat": 43.9858,
+   "src": "wikidata Q652856"
+  },
+  {
+   "id": "bela_rada",
+   "name_el": "Μπέλα Ράντα",
+   "kind": "village",
+   "lon": 22.7576,
+   "lat": 43.9762,
+   "src": "wikidata Q1078593"
+  },
+  {
+   "id": "musumane",
+   "name_el": "Μουσουμάνε (Γκενεράλ Μαρίνοβο)",
+   "kind": "village",
+   "lon": 22.7478,
+   "lat": 44.0004,
+   "src": "wikidata Q1077820 / bg.wiki"
+  },
+  {
+   "id": "tarnyane",
+   "name_el": "Τάρνιανε",
+   "kind": "village",
+   "lon": 22.7972,
+   "lat": 43.922,
+   "src": "wikidata Q1079103"
+  },
+  {
+   "id": "dunavtsi",
+   "name_el": "Ντουνάβτσι",
+   "kind": "town",
+   "lon": 22.8119,
+   "lat": 43.9103,
+   "src": "wikidata Q405856"
+  },
+  {
+   "id": "vidbol_mouth",
+   "name_el": "Εκβολή του Βίντμπολ",
+   "kind": "river",
+   "lon": 22.8386,
+   "lat": 43.8981,
+   "src": "bg.wiki (Видбол, εκβολή)"
+  },
+  {
+   "id": "dinkovitsa",
+   "name_el": "Ντινκόβιτσα",
+   "kind": "village",
+   "lon": 22.7778,
+   "lat": 44.038,
+   "src": "wikidata Q1078524"
+  },
+  {
+   "id": "negovanovtsi",
+   "name_el": "Νεγκοβάνοβτσι",
+   "kind": "village",
+   "lon": 22.8637,
+   "lat": 44.0887,
+   "src": "wikidata Q2458945"
+  },
+  {
+   "id": "gomotartsi",
+   "name_el": "Γκομοτάρτσι",
+   "kind": "village",
+   "lon": 22.9733,
+   "lat": 44.091,
+   "src": "wikidata Q1078475"
+  },
+  {
+   "id": "bregovo",
+   "name_el": "Μπρέγκοβο",
+   "kind": "town",
+   "lon": 22.6393,
+   "lat": 44.1513,
+   "src": "wikidata Q405383"
+  },
+  {
+   "id": "negotin",
+   "name_el": "Νεγκότιν",
+   "kind": "town",
+   "lon": 22.5306,
+   "lat": 44.2292,
+   "src": "en.wiki"
+  },
+  {
+   "id": "zajecar",
+   "name_el": "Ζάγετσαρ",
+   "kind": "town",
+   "lon": 22.2847,
+   "lat": 43.9042,
+   "src": "wikidata"
+  },
+  {
+   "id": "vrashka_chuka",
+   "name_el": "Διάσελο Βράσκα Τσούκα",
+   "kind": "pass",
+   "lon": 22.3883,
+   "lat": 43.8475,
+   "src": "wikidata Q25486242"
+  },
+  {
+   "id": "kula",
+   "name_el": "Κούλα",
+   "kind": "town",
+   "lon": 22.5213,
+   "lat": 43.8875,
+   "src": "wikidata Q404762"
+  },
+  {
+   "id": "golemanovo",
+   "name_el": "Γκολεμάνοβο",
+   "kind": "village",
+   "lon": 22.4441,
+   "lat": 43.9215,
+   "src": "wikidata Q2457220"
+  },
+  {
+   "id": "brankovtsi",
+   "name_el": "Μπράνκοβτσι",
+   "kind": "village",
+   "lon": 22.5682,
+   "lat": 43.8274,
+   "src": "wikidata Q1078530"
+  },
+  {
+   "id": "rabisha",
+   "name_el": "Ράμπισα",
+   "kind": "village",
+   "lon": 22.601,
+   "lat": 43.7182,
+   "src": "wikidata Q2654374"
+  },
+  {
+   "id": "voynitsa",
+   "name_el": "Βόινιτσα",
+   "kind": "village",
+   "lon": 22.6987,
+   "lat": 43.9368,
+   "src": "wikidata Q4122641"
+  },
+  {
+   "id": "gramada",
+   "name_el": "Γκράμαντα",
+   "kind": "town",
+   "lon": 22.661,
+   "lat": 43.8348,
+   "src": "wikidata Q405591"
+  },
+  {
+   "id": "belogradchik",
+   "name_el": "Μπελογκράντσικ",
+   "kind": "town",
+   "lon": 22.6866,
+   "lat": 43.6251,
+   "src": "wikidata Q407234 / bg.wiki"
+  },
+  {
+   "id": "belogradchik_fort",
+   "name_el": "Φρούριο Μπελογκράντσικ",
+   "kind": "fort",
+   "lon": 22.6772,
+   "lat": 43.6233,
+   "src": "wikidata Q2915222"
+  },
+  {
+   "id": "chuprene",
+   "name_el": "Τσούπρενε",
+   "kind": "village",
+   "lon": 22.6665,
+   "lat": 43.5193,
+   "src": "wikidata Q2380966"
+  },
+  {
+   "id": "sveti_nikola",
+   "name_el": "Διάσελο Αγίου Νικολάου",
+   "kind": "pass",
+   "lon": 22.5894,
+   "lat": 43.4483,
+   "src": "wikidata (bg.wiki)"
+  },
+  {
+   "id": "lom",
+   "name_el": "Λομ",
+   "kind": "town",
+   "lon": 23.2374,
+   "lat": 43.8254,
+   "src": "wikidata Q237254"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1913-07-05",
+   "title_el": "Ο Μαρίνοφ αναλαμβάνει το Βιδίνιο",
+   "text_el": "Στις αρχές Ιουλίου η βουλγαρική 1η Στρατιά είχε σταλεί νότια, και στις 5 Ιουλίου μεγάλο μέρος της 9ης Μεραρχίας στασίασε και παραδόθηκε στους Ρουμάνους κοντά στο Φερδινάνδ. Το στρατηγείο είχε αποφασίσει να εγκαταλείψει το παλιό φρούριο, αλλά με την υποστήριξη του Ράντκο Δημητρίεφ ανέλαβε την ίδια μέρα διοικητής ο στρατηγός Κράστιου Μαρίνοφ. Είχε πολιτοφύλακες, εθελοντές, τραυματίες του νοσοκομείου, το 1ο Τάγμα πολιτοφυλακής του ταγματάρχη Μάνοφ και παλιά πυροβόλα φρουρίου. Δύο λόχοι κρατούσαν την Κούλα, και ένα απόσπασμα από τμήματα της 9ης Μεραρχίας και τρία τάγματα πολιτοφυλακής το Μπελογκράντσικ. Απέναντι, η σερβική Στρατιά του Τίμοκ του συνταγματάρχη Βούκομαν Αράτσιτς, 20.719 άνδρες με 103 πυροβόλα, κυρίως έφεδροι τρίτης κλήσης, είχε διαταχθεί μετά το πέρασμα των Ρουμάνων στον Δούναβη να προχωρήσει προς την Κούλα, το Μπελογκράντσικ και το Βιδίνιο.",
+   "units": [
+    {
+     "id": "bg_hq",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο Μαρίνοφ",
+     "type": "hq",
+     "echelon": "fort",
+     "at": "vidin_fortress",
+     "status": "holding"
+    },
+    {
+     "id": "bg_fortart",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vidin",
+     "status": "holding"
+    },
+    {
+     "id": "bg_babavida",
+     "side": "bulgarian",
+     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "baba_vida",
+     "status": "holding"
+    },
+    {
+     "id": "bg_novoselo",
+     "side": "bulgarian",
+     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "novoseltsi",
+     "status": "holding"
+    },
+    {
+     "id": "bg_smardan",
+     "side": "bulgarian",
+     "name_el": "Θέσεις Σμάρνταν",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "smardan",
+     "status": "holding"
+    },
+    {
+     "id": "bg_tatar",
+     "side": "bulgarian",
+     "name_el": "Οχυρό Ταταρτζίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tatardzhik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1opal",
+     "side": "bulgarian",
+     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vidin",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_avg",
+     "side": "bulgarian",
+     "name_el": "Εμπροσθοφυλακή (2 λόχοι)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kula",
+     "status": "holding"
+    },
+    {
+     "id": "bg_belofort",
+     "side": "bulgarian",
+     "name_el": "Φρούριο Μπελογκράντσικ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "belogradchik_fort",
+     "status": "holding"
+    },
+    {
+     "id": "bg_17",
+     "side": "bulgarian",
+     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "belogradchik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_31",
+     "side": "bulgarian",
+     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.7,
+     "lat": 43.63,
+     "status": "holding"
+    },
+    {
+     "id": "bg_vidopal",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.672,
+     "lat": 43.615,
+     "status": "holding"
+    },
+    {
+     "id": "bg_mtn",
+     "side": "bulgarian",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.69,
+     "lat": 43.64,
+     "status": "holding"
+    },
+    {
+     "id": "bg_beloopal",
+     "side": "bulgarian",
+     "name_el": "Τάγματα πολιτοφυλακής Μπελογκράντσικ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.7,
+     "lat": 43.612,
+     "status": "holding"
+    },
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "zajecar",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.33,
+     "lat": 43.875,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r8",
+     "side": "serbian",
+     "name_el": "8ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.34,
+     "lat": 43.905,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r13",
+     "side": "serbian",
+     "name_el": "13ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.322,
+     "lat": 43.93,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Ιππικό (2 ίλες)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 22.31,
+     "lat": 43.89,
+     "status": "holding"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.315,
+     "lat": 43.872,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r7",
+     "side": "serbian",
+     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.36,
+     "lat": 43.955,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r7bty",
+     "side": "serbian",
+     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.352,
+     "lat": 43.948,
+     "status": "holding"
+    },
+    {
+     "id": "sr_3pr",
+     "side": "serbian",
+     "name_el": "3ο Υπεράριθμο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "sveti_nikola",
+     "status": "holding"
+    },
+    {
+     "id": "sr_negotin",
+     "side": "serbian",
+     "name_el": "Απόσπασμα Νεγκότιν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.615,
+     "lat": 44.165,
+     "status": "holding"
+    }
+   ],
+   "moves": [],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "fortified",
+     "path": [
+      [
+       22.912,
+       44.037
+      ],
+      [
+       22.881,
+       44.0339
+      ],
+      [
+       22.8311,
+       44.0303
+      ],
+      [
+       22.822,
+       44.008
+      ],
+      [
+       22.8246,
+       43.9857
+      ],
+      [
+       22.832,
+       43.968
+      ],
+      [
+       22.85,
+       43.957
+      ],
+      [
+       22.893,
+       43.954
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "vidin",
+    "zajecar"
+   ],
+   "frame": [
+    "zajecar",
+    "negotin",
+    "vidin",
+    "belogradchik",
+    "calafat"
+   ],
+   "held": {
+    "bulgarian": [
+     "vidin",
+     "vidin_fortress",
+     "baba_vida",
+     "novoseltsi",
+     "smardan",
+     "kapitanovtsi",
+     "pokrayna",
+     "tatardzhik",
+     "bela_rada",
+     "musumane",
+     "voynitsa",
+     "kula",
+     "golemanovo",
+     "brankovtsi",
+     "rabisha",
+     "gramada",
+     "belogradchik",
+     "belogradchik_fort",
+     "dunavtsi",
+     "tarnyane",
+     "bregovo"
+    ],
+    "serbian": [
+     "zajecar",
+     "negotin",
+     "sveti_nikola"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-07-06",
+   "time_el": "απόγευμα – βράδυ",
+   "title_el": "Δύο φάλαγγες στα σύνορα: πέφτει η Κούλα",
+   "text_el": "Το απόγευμα της 6ης Ιουλίου η Στρατιά του Τίμοκ πέρασε τα σύνορα σε δύο φάλαγγες. Η δεξιά, τα 2ο, 8ο και 13ο Σύνταγμα τρίτης κλήσης με δύο ίλες ιππικού και έξι πυροβολαρχίες, κατέβηκε από το διάσελο Βράσκα Τσούκα, απώθησε τους δύο βουλγαρικούς λόχους της εμπροσθοφυλακής και λίγο πριν νυχτώσει μπήκε στην Κούλα, όπου διανυκτέρευσε. Η αριστερή, το 7ο Σύνταγμα τρίτης κλήσης με μία πεδινή πυροβολαρχία, υπό τον αντισυνταγματάρχη Σρέτεν Ρίστιτς, βρήκε λίγη αντίσταση και σταμάτησε με το σκοτάδι στα υψώματα πάνω από το Γκολεμάνοβο, στον δρόμο για το Βιδίνιο. Νότια, το 3ο Υπεράριθμο Σύνταγμα της σερβικής 2ης Στρατιάς, που είχε πάρει το διάσελο του Αγίου Νικολάου, κατέβηκε στο Τσούπρενε με κατεύθυνση το Μπελογκράντσικ.",
+   "units": [
+    {
+     "id": "bg_hq",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο Μαρίνοφ",
+     "type": "hq",
+     "echelon": "fort",
+     "at": "vidin_fortress",
+     "status": "holding"
+    },
+    {
+     "id": "bg_fortart",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vidin",
+     "status": "holding"
+    },
+    {
+     "id": "bg_babavida",
+     "side": "bulgarian",
+     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "baba_vida",
+     "status": "holding"
+    },
+    {
+     "id": "bg_novoselo",
+     "side": "bulgarian",
+     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "novoseltsi",
+     "status": "holding"
+    },
+    {
+     "id": "bg_smardan",
+     "side": "bulgarian",
+     "name_el": "Θέσεις Σμάρνταν",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "smardan",
+     "status": "holding"
+    },
+    {
+     "id": "bg_tatar",
+     "side": "bulgarian",
+     "name_el": "Οχυρό Ταταρτζίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tatardzhik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1opal",
+     "side": "bulgarian",
+     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vidin",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_avg",
+     "side": "bulgarian",
+     "name_el": "Εμπροσθοφυλακή (2 λόχοι)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.6,
+     "lat": 43.905,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_belofort",
+     "side": "bulgarian",
+     "name_el": "Φρούριο Μπελογκράντσικ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "belogradchik_fort",
+     "status": "holding"
+    },
+    {
+     "id": "bg_17",
+     "side": "bulgarian",
+     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "belogradchik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_31",
+     "side": "bulgarian",
+     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.7,
+     "lat": 43.63,
+     "status": "holding"
+    },
+    {
+     "id": "bg_vidopal",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.672,
+     "lat": 43.615,
+     "status": "holding"
+    },
+    {
+     "id": "bg_mtn",
+     "side": "bulgarian",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.69,
+     "lat": 43.64,
+     "status": "holding"
+    },
+    {
+     "id": "bg_beloopal",
+     "side": "bulgarian",
+     "name_el": "Τάγματα πολιτοφυλακής Μπελογκράντσικ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.7,
+     "lat": 43.612,
+     "status": "holding"
+    },
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "zajecar",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r8",
+     "side": "serbian",
+     "name_el": "8ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "kula",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.5,
+     "lat": 43.872,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r13",
+     "side": "serbian",
+     "name_el": "13ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.488,
+     "lat": 43.88,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Ιππικό (2 ίλες)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 22.548,
+     "lat": 43.875,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.47,
+     "lat": 43.862,
+     "status": "firing"
+    },
+    {
+     "id": "sr_r7",
+     "side": "serbian",
+     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.462,
+     "lat": 43.932,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r7bty",
+     "side": "serbian",
+     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.452,
+     "lat": 43.938,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_3pr",
+     "side": "serbian",
+     "name_el": "3ο Υπεράριθμο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "chuprene",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_negotin",
+     "side": "serbian",
+     "name_el": "Απόσπασμα Νεγκότιν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.615,
+     "lat": 44.165,
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_r8",
+     "side": "serbian",
+     "kind": "attack",
+     "via": [
+      "vrashka_chuka",
+      "kula"
+     ]
+    },
+    {
+     "unit": "sr_r2",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.33,
+       43.875
+      ],
+      [
+       22.392,
+       43.842
+      ],
+      [
+       22.5,
+       43.872
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r7",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.36,
+       43.955
+      ],
+      [
+       22.42,
+       43.945
+      ],
+      [
+       22.462,
+       43.932
+      ]
+     ]
+    },
+    {
+     "unit": "sr_3pr",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "sveti_nikola",
+      "chuprene"
+     ]
+    },
+    {
+     "unit": "bg_avg",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.5213,
+       43.8875
+      ],
+      [
+       22.6,
+       43.905
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "fortified",
+     "path": [
+      [
+       22.912,
+       44.037
+      ],
+      [
+       22.881,
+       44.0339
+      ],
+      [
+       22.8311,
+       44.0303
+      ],
+      [
+       22.822,
+       44.008
+      ],
+      [
+       22.8246,
+       43.9857
+      ],
+      [
+       22.832,
+       43.968
+      ],
+      [
+       22.85,
+       43.957
+      ],
+      [
+       22.893,
+       43.954
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "kula",
+    "golemanovo"
+   ],
+   "frame": [
+    "zajecar",
+    "vidin",
+    "belogradchik",
+    "chuprene",
+    "golemanovo"
+   ],
+   "held": {
+    "bulgarian": [
+     "vidin",
+     "vidin_fortress",
+     "baba_vida",
+     "novoseltsi",
+     "smardan",
+     "kapitanovtsi",
+     "pokrayna",
+     "tatardzhik",
+     "bela_rada",
+     "musumane",
+     "voynitsa",
+     "brankovtsi",
+     "rabisha",
+     "gramada",
+     "belogradchik",
+     "belogradchik_fort",
+     "dunavtsi",
+     "tarnyane",
+     "bregovo"
+    ],
+    "serbian": [
+     "zajecar",
+     "negotin",
+     "sveti_nikola",
+     "vrashka_chuka",
+     "kula",
+     "golemanovo",
+     "chuprene"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-07-07",
+   "time_el": "όλη τη μέρα",
+   "title_el": "Ενέδρα στη Βόινιτσα",
+   "text_el": "Στις 7 Ιουλίου οι δύο φάλαγγες χώρισαν. Η δεξιά στράφηκε νότια, προς το Μπελογκράντσικ: πέρασε από το Μπράνκοβτσι χωρίς σοβαρή αντίσταση και διανυκτέρευσε στη Ράμπισα, ενώ το ιππικό της έκοψε τις τηλεφωνικές και τηλεγραφικές γραμμές Βιδινίου – Μπελογκράντσικ. Η αριστερή προχώρησε στον δρόμο Κούλας – Βιδινίου και σκόνταψε στη Βόινιτσα. Εκεί είκοσι Βούλγαροι εθελοντές είχαν πιάσει ένα σπίτι στην άκρη του χωριού και χτυπούσαν τη φάλαγγα που πλησίαζε. Οι Σέρβοι πήραν τις θέσεις μόνο ύστερα από τετράωρη μάχη, με 70 απώλειες, και έβαλαν φωτιά στο χωριό· από τους είκοσι επέζησε μόνο ένας, βαριά τραυματισμένος. Ο Ρίστιτς πήρε έπειτα διαταγή να αποφεύγει τις σοβαρές συγκρούσεις.",
+   "units": [
+    {
+     "id": "bg_hq",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο Μαρίνοφ",
+     "type": "hq",
+     "echelon": "fort",
+     "at": "vidin_fortress",
+     "status": "holding"
+    },
+    {
+     "id": "bg_fortart",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vidin",
+     "status": "holding"
+    },
+    {
+     "id": "bg_babavida",
+     "side": "bulgarian",
+     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "baba_vida",
+     "status": "holding"
+    },
+    {
+     "id": "bg_novoselo",
+     "side": "bulgarian",
+     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "novoseltsi",
+     "status": "holding"
+    },
+    {
+     "id": "bg_smardan",
+     "side": "bulgarian",
+     "name_el": "Θέσεις Σμάρνταν",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "smardan",
+     "status": "holding"
+    },
+    {
+     "id": "bg_tatar",
+     "side": "bulgarian",
+     "name_el": "Οχυρό Ταταρτζίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tatardzhik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1opal",
+     "side": "bulgarian",
+     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vidin",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_voyn",
+     "side": "bulgarian",
+     "name_el": "Ενέδρα Βόινιτσας (20 εθελοντές)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "voynitsa",
+     "status": "holding"
+    },
+    {
+     "id": "bg_avg",
+     "side": "bulgarian",
+     "name_el": "Εμπροσθοφυλακή (2 λόχοι)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.735,
+     "lat": 43.958,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_belofort",
+     "side": "bulgarian",
+     "name_el": "Φρούριο Μπελογκράντσικ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "belogradchik_fort",
+     "status": "holding"
+    },
+    {
+     "id": "bg_17",
+     "side": "bulgarian",
+     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "belogradchik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_31",
+     "side": "bulgarian",
+     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.7,
+     "lat": 43.63,
+     "status": "holding"
+    },
+    {
+     "id": "bg_vidopal",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.672,
+     "lat": 43.615,
+     "status": "holding"
+    },
+    {
+     "id": "bg_mtn",
+     "side": "bulgarian",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.69,
+     "lat": 43.64,
+     "status": "holding"
+    },
+    {
+     "id": "bg_beloopal",
+     "side": "bulgarian",
+     "name_el": "Τάγματα πολιτοφυλακής Μπελογκράντσικ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.7,
+     "lat": 43.612,
+     "status": "holding"
+    },
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "kula",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r8",
+     "side": "serbian",
+     "name_el": "8ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "rabisha",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.585,
+     "lat": 43.732,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r13",
+     "side": "serbian",
+     "name_el": "13ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.615,
+     "lat": 43.735,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Ιππικό (2 ίλες)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 22.7,
+     "lat": 43.765,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.578,
+     "lat": 43.748,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r7",
+     "side": "serbian",
+     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.672,
+     "lat": 43.934,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_r7bty",
+     "side": "serbian",
+     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.655,
+     "lat": 43.928,
+     "status": "firing"
+    },
+    {
+     "id": "sr_3pr",
+     "side": "serbian",
+     "name_el": "3ο Υπεράριθμο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.668,
+     "lat": 43.572,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_negotin",
+     "side": "serbian",
+     "name_el": "Απόσπασμα Νεγκότιν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.615,
+     "lat": 44.165,
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_r8",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "kula",
+      "brankovtsi",
+      "rabisha"
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.5682,
+       43.8274
+      ],
+      [
+       22.7,
+       43.765
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r7",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       22.462,
+       43.932
+      ],
+      [
+       22.58,
+       43.935
+      ],
+      [
+       22.6987,
+       43.9368
+      ]
+     ]
+    },
+    {
+     "unit": "sr_3pr",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.6665,
+       43.5193
+      ],
+      [
+       22.668,
+       43.572
+      ]
+     ]
+    },
+    {
+     "unit": "bg_avg",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.6,
+       43.905
+      ],
+      [
+       22.6987,
+       43.9368
+      ],
+      [
+       22.735,
+       43.958
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "fortified",
+     "path": [
+      [
+       22.912,
+       44.037
+      ],
+      [
+       22.881,
+       44.0339
+      ],
+      [
+       22.8311,
+       44.0303
+      ],
+      [
+       22.822,
+       44.008
+      ],
+      [
+       22.8246,
+       43.9857
+      ],
+      [
+       22.832,
+       43.968
+      ],
+      [
+       22.85,
+       43.957
+      ],
+      [
+       22.893,
+       43.954
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "voynitsa",
+    "rabisha"
+   ],
+   "frame": [
+    "kula",
+    "vidin",
+    "belogradchik",
+    "rabisha",
+    "voynitsa"
+   ],
+   "held": {
+    "bulgarian": [
+     "vidin",
+     "vidin_fortress",
+     "baba_vida",
+     "novoseltsi",
+     "smardan",
+     "kapitanovtsi",
+     "pokrayna",
+     "tatardzhik",
+     "bela_rada",
+     "musumane",
+     "gramada",
+     "belogradchik",
+     "belogradchik_fort",
+     "dunavtsi",
+     "tarnyane",
+     "bregovo"
+    ],
+    "serbian": [
+     "zajecar",
+     "negotin",
+     "sveti_nikola",
+     "vrashka_chuka",
+     "kula",
+     "golemanovo",
+     "chuprene",
+     "brankovtsi",
+     "rabisha",
+     "voynitsa"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-07-08",
+   "time_el": "πρωί",
+   "title_el": "Έφοδος στο Μπελογκράντσικ",
+   "text_el": "Το πρωί της 8ης Ιουλίου η δεξιά φάλαγγα από τη Ράμπισα και το 3ο Υπεράριθμο Σύνταγμα από το Τσούπρενε χτύπησαν το Μπελογκράντσικ ομόκεντρα, από δύο πλευρές, ύστερα από ισχυρή προπαρασκευή πυροβολικού. Μέρος της πολιτοφυλακής του αποσπάσματος σκόρπισε· το βάρος σήκωσαν τα τακτικά τμήματα της 9ης Μεραρχίας Πλέβνας, με τα παλιά πυροβόλα του φρουρίου, και το σερβικό πεζικό καθηλώθηκε 600–800 μέτρα μπροστά στα οχυρώματα. Την ίδια μέρα η αριστερή φάλαγγα του Ρίστιτς έφτασε στις θέσεις της Μπέλα Ράντα, 9 χλμ. από το Βιδίνιο, και σταμάτησε μπροστά στη βουλγαρική εμπροσθοφυλακή. Οι Βούλγαροι απείλησαν να την υπερφαλαγγίσουν από τα δεξιά, και ο Ρίστιτς ζήτησε βοήθεια: του στάλθηκε αμέσως ένα τάγμα του 1ου Μικτού Συντάγματος τρίτης κλήσης.",
+   "units": [
+    {
+     "id": "bg_hq",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο Μαρίνοφ",
+     "type": "hq",
+     "echelon": "fort",
+     "at": "vidin_fortress",
+     "status": "holding"
+    },
+    {
+     "id": "bg_fortart",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vidin",
+     "status": "holding"
+    },
+    {
+     "id": "bg_babavida",
+     "side": "bulgarian",
+     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "baba_vida",
+     "status": "holding"
+    },
+    {
+     "id": "bg_novoselo",
+     "side": "bulgarian",
+     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "novoseltsi",
+     "status": "holding"
+    },
+    {
+     "id": "bg_smardan",
+     "side": "bulgarian",
+     "name_el": "Θέσεις Σμάρνταν",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "smardan",
+     "status": "holding"
+    },
+    {
+     "id": "bg_tatar",
+     "side": "bulgarian",
+     "name_el": "Οχυρό Ταταρτζίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tatardzhik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1opal",
+     "side": "bulgarian",
+     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vidin",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_avg",
+     "side": "bulgarian",
+     "name_el": "Εμπροσθοφυλακή (2 λόχοι)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.772,
+     "lat": 43.972,
+     "status": "holding"
+    },
+    {
+     "id": "bg_belofort",
+     "side": "bulgarian",
+     "name_el": "Φρούριο Μπελογκράντσικ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "belogradchik_fort",
+     "status": "firing"
+    },
+    {
+     "id": "bg_17",
+     "side": "bulgarian",
+     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "belogradchik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_31",
+     "side": "bulgarian",
+     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.7,
+     "lat": 43.63,
+     "status": "holding"
+    },
+    {
+     "id": "bg_vidopal",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.672,
+     "lat": 43.615,
+     "status": "holding"
+    },
+    {
+     "id": "bg_mtn",
+     "side": "bulgarian",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.69,
+     "lat": 43.64,
+     "status": "firing"
+    },
+    {
+     "id": "bg_beloopal",
+     "side": "bulgarian",
+     "name_el": "Τάγματα πολιτοφυλακής Μπελογκράντσικ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.715,
+     "lat": 43.618,
+     "status": "routed"
+    },
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "kula",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r8",
+     "side": "serbian",
+     "name_el": "8ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.684,
+     "lat": 43.652,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.664,
+     "lat": 43.648,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_r13",
+     "side": "serbian",
+     "name_el": "13ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.704,
+     "lat": 43.65,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.66,
+     "lat": 43.672,
+     "status": "firing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Ιππικό (2 ίλες)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 22.72,
+     "lat": 43.7,
+     "status": "holding"
+    },
+    {
+     "id": "sr_3pr",
+     "side": "serbian",
+     "name_el": "3ο Υπεράριθμο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.684,
+     "lat": 43.603,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_r7",
+     "side": "serbian",
+     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.737,
+     "lat": 43.972,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r7bty",
+     "side": "serbian",
+     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.726,
+     "lat": 43.968,
+     "status": "firing"
+    },
+    {
+     "id": "sr_1komb",
+     "side": "serbian",
+     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.748,
+     "lat": 43.955,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_negotin",
+     "side": "serbian",
+     "name_el": "Απόσπασμα Νεγκότιν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.615,
+     "lat": 44.165,
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_r8",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       22.601,
+       43.7182
+      ],
+      [
+       22.684,
+       43.652
+      ],
+      [
+       22.686,
+       43.633
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r2",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       22.585,
+       43.732
+      ],
+      [
+       22.664,
+       43.648
+      ],
+      [
+       22.676,
+       43.63
+      ]
+     ]
+    },
+    {
+     "unit": "sr_3pr",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       22.668,
+       43.572
+      ],
+      [
+       22.684,
+       43.603
+      ],
+      [
+       22.686,
+       43.618
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r7",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.6987,
+       43.9368
+      ],
+      [
+       22.737,
+       43.972
+      ]
+     ]
+    },
+    {
+     "unit": "sr_1komb",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.7,
+       43.925
+      ],
+      [
+       22.748,
+       43.955
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "fortified",
+     "path": [
+      [
+       22.912,
+       44.037
+      ],
+      [
+       22.881,
+       44.0339
+      ],
+      [
+       22.8311,
+       44.0303
+      ],
+      [
+       22.822,
+       44.008
+      ],
+      [
+       22.8246,
+       43.9857
+      ],
+      [
+       22.832,
+       43.968
+      ],
+      [
+       22.85,
+       43.957
+      ],
+      [
+       22.893,
+       43.954
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       22.65,
+       43.655
+      ],
+      [
+       22.684,
+       43.66
+      ],
+      [
+       22.712,
+       43.648
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       22.665,
+       43.6
+      ],
+      [
+       22.7,
+       43.6
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "belogradchik",
+    "bela_rada"
+   ],
+   "frame": [
+    "belogradchik",
+    "rabisha",
+    "chuprene",
+    "bela_rada",
+    "vidin"
+   ],
+   "held": {
+    "bulgarian": [
+     "vidin",
+     "vidin_fortress",
+     "baba_vida",
+     "novoseltsi",
+     "smardan",
+     "kapitanovtsi",
+     "pokrayna",
+     "tatardzhik",
+     "musumane",
+     "gramada",
+     "belogradchik",
+     "belogradchik_fort",
+     "dunavtsi",
+     "tarnyane",
+     "bregovo"
+    ],
+    "serbian": [
+     "zajecar",
+     "negotin",
+     "sveti_nikola",
+     "vrashka_chuka",
+     "kula",
+     "golemanovo",
+     "chuprene",
+     "brankovtsi",
+     "rabisha",
+     "voynitsa"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-07-09",
+   "time_el": "8 Ιουλίου σούρουπο – 9 Ιουλίου 15:00",
+   "title_el": "Η έξοδος της φρουράς στη Μπέλα Ράντα",
+   "text_el": "Η εμπροσθοφυλακή ανέφερε ότι απέναντί της στη Μπέλα Ράντα ήταν δύο ή τρία σερβικά τάγματα με δύο πυροβόλα και ότι από το Μπρέγκοβο δεν είχε περάσει ακόμη κανείς. Ο Μαρίνοφ αποφάσισε να χτυπήσει πρώτος: το σούρουπο της 8ης Ιουλίου έκανε έξοδο με δύο τάγματα και μία πυροβολαρχία. Η μάχη κράτησε όλη την επομένη. Οι Βούλγαροι πίεσαν κυρίως την αριστερή, βόρεια πτέρυγα των Σέρβων, που έριξαν στη μάχη πέντε τάγματα, μία οβιδοβόλο πυροβολαρχία και έξι πεδινά πυροβόλα. Η επίθεση αποκρούστηκε γύρω στις 15:00, όταν η πτέρυγα ενισχύθηκε με ένα τάγμα και δύο πεδινές πυροβολαρχίες· οι Σέρβοι έχασαν περίπου 130 άνδρες. Κατά τον Μαρίνοφ, η μάχη έκανε τους Σέρβους επιφυλακτικούς, καθυστέρησε τον αποκλεισμό και κράτησε ανοιχτό τον δρόμο για όσους υποχωρούσαν από το Μπελογκράντσικ.",
+   "units": [
+    {
+     "id": "bg_hq",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο Μαρίνοφ",
+     "type": "hq",
+     "echelon": "fort",
+     "at": "vidin_fortress",
+     "status": "holding"
+    },
+    {
+     "id": "bg_fortart",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vidin",
+     "status": "holding"
+    },
+    {
+     "id": "bg_babavida",
+     "side": "bulgarian",
+     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "baba_vida",
+     "status": "holding"
+    },
+    {
+     "id": "bg_novoselo",
+     "side": "bulgarian",
+     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "novoseltsi",
+     "status": "holding"
+    },
+    {
+     "id": "bg_smardan",
+     "side": "bulgarian",
+     "name_el": "Θέσεις Σμάρνταν",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "smardan",
+     "status": "holding"
+    },
+    {
+     "id": "bg_tatar",
+     "side": "bulgarian",
+     "name_el": "Οχυρό Ταταρτζίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tatardzhik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1opal",
+     "side": "bulgarian",
+     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vidin",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_sortie",
+     "side": "bulgarian",
+     "name_el": "Έξοδος: 2 τάγματα, 1 πυροβολαρχία",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.752,
+     "lat": 43.994,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_avg",
+     "side": "bulgarian",
+     "name_el": "Εμπροσθοφυλακή (2 λόχοι)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.775,
+     "lat": 43.968,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_17",
+     "side": "bulgarian",
+     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.74,
+     "lat": 43.725,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_31",
+     "side": "bulgarian",
+     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.748,
+     "lat": 43.735,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_vidopal",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.73,
+     "lat": 43.742,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_mtn",
+     "side": "bulgarian",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.735,
+     "lat": 43.715,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_beloopal",
+     "side": "bulgarian",
+     "name_el": "Τάγματα πολιτοφυλακής Μπελογκράντσικ",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.83,
+     "lat": 43.7,
+     "status": "routed"
+    },
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "kula",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r7",
+     "side": "serbian",
+     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.737,
+     "lat": 43.976,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r7bty",
+     "side": "serbian",
+     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.726,
+     "lat": 43.968,
+     "status": "firing"
+    },
+    {
+     "id": "sr_how",
+     "side": "serbian",
+     "name_el": "Οβιδοβόλος πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.722,
+     "lat": 43.985,
+     "status": "firing"
+    },
+    {
+     "id": "sr_1komb",
+     "side": "serbian",
+     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.75,
+     "lat": 43.955,
+     "status": "holding"
+    },
+    {
+     "id": "sr_rein",
+     "side": "serbian",
+     "name_el": "Ενίσχυση: 1 τάγμα, 2 πυροβολαρχίες",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.733,
+     "lat": 43.998,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r8",
+     "side": "serbian",
+     "name_el": "8ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "belogradchik",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.67,
+     "lat": 43.636,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r13",
+     "side": "serbian",
+     "name_el": "13ο Σύνταγμα Γ΄ κλήσης",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.7,
+     "lat": 43.638,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.66,
+     "lat": 43.672,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Ιππικό (2 ίλες)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 22.725,
+     "lat": 43.78,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_3pr",
+     "side": "serbian",
+     "name_el": "3ο Υπεράριθμο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.684,
+     "lat": 43.603,
+     "status": "holding"
+    },
+    {
+     "id": "sr_negotin",
+     "side": "serbian",
+     "name_el": "Απόσπασμα Νεγκότιν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.615,
+     "lat": 44.165,
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_sortie",
+     "side": "bulgarian",
+     "kind": "sortie",
+     "path": [
+      [
+       22.8246,
+       43.9857
+      ],
+      [
+       22.79,
+       43.996
+      ],
+      [
+       22.752,
+       43.994
+      ]
+     ]
+    },
+    {
+     "unit": "bg_avg",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.8,
+       43.972
+      ],
+      [
+       22.775,
+       43.968
+      ]
+     ]
+    },
+    {
+     "unit": "sr_rein",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.7,
+       43.99
+      ],
+      [
+       22.733,
+       43.998
+      ]
+     ]
+    },
+    {
+     "unit": "bg_beloopal",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.6866,
+       43.6251
+      ],
+      [
+       22.83,
+       43.7
+      ]
+     ]
+    },
+    {
+     "unit": "bg_17",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.6866,
+       43.6251
+      ],
+      [
+       22.74,
+       43.725
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "fortified",
+     "path": [
+      [
+       22.912,
+       44.037
+      ],
+      [
+       22.881,
+       44.0339
+      ],
+      [
+       22.8311,
+       44.0303
+      ],
+      [
+       22.822,
+       44.008
+      ],
+      [
+       22.8246,
+       43.9857
+      ],
+      [
+       22.832,
+       43.968
+      ],
+      [
+       22.85,
+       43.957
+      ],
+      [
+       22.893,
+       43.954
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       22.738,
+       44.006
+      ],
+      [
+       22.745,
+       43.988
+      ],
+      [
+       22.7576,
+       43.9762
+      ],
+      [
+       22.755,
+       43.952
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "bela_rada",
+    "musumane"
+   ],
+   "frame": [
+    "musumane",
+    "bela_rada",
+    "voynitsa",
+    "novoseltsi",
+    "vidin"
+   ],
+   "held": {
+    "bulgarian": [
+     "vidin",
+     "vidin_fortress",
+     "baba_vida",
+     "novoseltsi",
+     "smardan",
+     "kapitanovtsi",
+     "pokrayna",
+     "tatardzhik",
+     "dunavtsi",
+     "tarnyane",
+     "bregovo"
+    ],
+    "serbian": [
+     "zajecar",
+     "negotin",
+     "sveti_nikola",
+     "vrashka_chuka",
+     "kula",
+     "golemanovo",
+     "chuprene",
+     "brankovtsi",
+     "rabisha",
+     "voynitsa"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-07-10",
+   "time_el": "9 Ιουλίου – νύχτα 9 προς 10 Ιουλίου",
+   "title_el": "Το Μπελογκράντσικ εγκαταλείπεται",
+   "text_el": "Η φρουρά του Μπελογκράντσικ, με βαριές απώλειες και σχεδόν χωρίς βλήματα, είχε εκμεταλλευτεί τη νύχτα για να υποχωρήσει προς το Βιδίνιο, αφήνοντας όλα τα πυροβόλα της. Η υποχώρηση έγινε άτακτη: μερικοί πολιτοφύλακες σκόρπισαν, άλλοι τράβηξαν προς το Λομ και αφοπλίστηκαν από τους Ρουμάνους. Στις 9 Ιουλίου η δεξιά σερβική φάλαγγα μπήκε στην άδεια πόλη, άφησε εκεί ένα σύνταγμα και έσπευσε προς το Βιδίνιο· το 3ο Υπεράριθμο γύρισε στο Πιρότ. Το σερβικό ιππικό έκοψε τις χερσαίες συγκοινωνίες του Βιδινίου με την υπόλοιπη Βουλγαρία. Τη νύχτα της 9ης προς 10η μπήκαν στο φρούριο ένα τάγμα του 17ου Συντάγματος Ντοροστόλ, δύο λόχοι του 31ου, το Τάγμα πολιτοφυλακής Βιδινίου, μία ορειβατική πυροβολαρχία, μια ομάδα τηλεγράφου και 17 ιππείς.",
+   "units": [
+    {
+     "id": "bg_hq",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο Μαρίνοφ",
+     "type": "hq",
+     "echelon": "fort",
+     "at": "vidin_fortress",
+     "status": "holding"
+    },
+    {
+     "id": "bg_fortart",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vidin",
+     "status": "holding"
+    },
+    {
+     "id": "bg_babavida",
+     "side": "bulgarian",
+     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "baba_vida",
+     "status": "holding"
+    },
+    {
+     "id": "bg_novoselo",
+     "side": "bulgarian",
+     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "novoseltsi",
+     "status": "holding"
+    },
+    {
+     "id": "bg_smardan",
+     "side": "bulgarian",
+     "name_el": "Θέσεις Σμάρνταν",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "smardan",
+     "status": "holding"
+    },
+    {
+     "id": "bg_tatar",
+     "side": "bulgarian",
+     "name_el": "Οχυρό Ταταρτζίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tatardzhik",
+     "status": "holding"
+    },
+    {
+     "id": "bg_1opal",
+     "side": "bulgarian",
+     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vidin",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_17",
+     "side": "bulgarian",
+     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.858,
+     "lat": 43.978,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_31",
+     "side": "bulgarian",
+     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.866,
+     "lat": 43.972,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_vidopal",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.85,
+     "lat": 43.968,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_mtn",
+     "side": "bulgarian",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.862,
+     "lat": 43.982,
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "type": "hq",
+     "echelon": "army",
+     "at": "kula",
+     "status": "holding"
+    },
+    {
+     "id": "sr_belo",
+     "side": "serbian",
+     "name_el": "Φρουρά Μπελογκράντσικ (1 σύνταγμα)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "belogradchik",
+     "status": "holding"
+    },
+    {
+     "id": "sr_rcol",
+     "side": "serbian",
+     "name_el": "Δεξιά φάλαγγα (2 συντάγματα Γ΄ κλ.)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 22.722,
+     "lat": 43.83,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.71,
+     "lat": 43.805,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Ιππικό (2 ίλες)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 22.8,
+     "lat": 43.9,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_3pr",
+     "side": "serbian",
+     "name_el": "3ο Υπεράριθμο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "chuprene",
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_r7",
+     "side": "serbian",
+     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.737,
+     "lat": 43.976,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r7bty",
+     "side": "serbian",
+     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.726,
+     "lat": 43.968,
+     "status": "holding"
+    },
+    {
+     "id": "sr_how",
+     "side": "serbian",
+     "name_el": "Οβιδοβόλος πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.722,
+     "lat": 43.985,
+     "status": "holding"
+    },
+    {
+     "id": "sr_1komb",
+     "side": "serbian",
+     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.75,
+     "lat": 43.955,
+     "status": "holding"
+    },
+    {
+     "id": "sr_negotin",
+     "side": "serbian",
+     "name_el": "Απόσπασμα Νεγκότιν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "bregovo",
+     "status": "advancing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_17",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.74,
+       43.725
+      ],
+      [
+       22.8,
+       43.86
+      ],
+      [
+       22.835,
+       43.935
+      ],
+      [
+       22.858,
+       43.978
+      ]
+     ]
+    },
+    {
+     "unit": "sr_rcol",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.6866,
+       43.6251
+      ],
+      [
+       22.7,
+       43.73
+      ],
+      [
+       22.722,
+       43.83
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.725,
+       43.78
+      ],
+      [
+       22.77,
+       43.85
+      ],
+      [
+       22.8,
+       43.9
+      ]
+     ]
+    },
+    {
+     "unit": "sr_3pr",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "via": [
+      "belogradchik",
+      "chuprene"
+     ]
+    },
+    {
+     "unit": "sr_negotin",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.615,
+       44.165
+      ],
+      [
+       22.6393,
+       44.1513
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "fortified",
+     "path": [
+      [
+       22.912,
+       44.037
+      ],
+      [
+       22.881,
+       44.0339
+      ],
+      [
+       22.8311,
+       44.0303
+      ],
+      [
+       22.822,
+       44.008
+      ],
+      [
+       22.8246,
+       43.9857
+      ],
+      [
+       22.832,
+       43.968
+      ],
+      [
+       22.85,
+       43.957
+      ],
+      [
+       22.893,
+       43.954
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "belogradchik",
+    "vidin"
+   ],
+   "frame": [
+    "belogradchik",
+    "kula",
+    "vidin",
+    "bregovo",
+    "dunavtsi"
+   ],
+   "held": {
+    "bulgarian": [
+     "vidin",
+     "vidin_fortress",
+     "baba_vida",
+     "novoseltsi",
+     "smardan",
+     "kapitanovtsi",
+     "pokrayna",
+     "tatardzhik"
+    ],
+    "serbian": [
+     "zajecar",
+     "negotin",
+     "sveti_nikola",
+     "vrashka_chuka",
+     "kula",
+     "golemanovo",
+     "chuprene",
+     "brankovtsi",
+     "rabisha",
+     "voynitsa",
+     "belogradchik",
+     "belogradchik_fort"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-07-12",
+   "title_el": "Ο κλοιός κλείνει",
+   "text_el": "Ως τις 12 Ιουλίου 21 σερβικά τάγματα με 54 πυροβόλα είχαν φτάσει σε μια γραμμή που ξεκινούσε από τον Δούναβη στις εκβολές του Βίντμπολ, περνούσε από τη Μπέλα Ράντα και ξανάβγαινε στον Δούναβη βόρεια της πόλης· το Βιδίνιο ήταν πια περικυκλωμένο. Η κύρια βουλγαρική γραμμή, 3–4 χλμ. μπροστά από το παλιό φρούριο, ήταν καλά οχυρωμένη και ακουμπούσε με τα δύο άκρα της στον Δούναβη· στη δύση την κρατούσε ο τομέας του Νοβοσέλτσι, στον νότο το οχυρό Ταταρτζίκ. Ο Μαρίνοφ άνοιξε τα νερά του Δούναβη στις τάφρους του φρουρίου· ξεχείλισαν και πλημμύρισαν τον κάμπο, κυρίως στον νότιο τομέα, σταματώντας τους Σέρβους μερικά χιλιόμετρα έξω από την πόλη. Οι Σέρβοι υπολόγιζαν τη φρουρά σε 4.200 άνδρες με πάνω από 50 πυροβόλα· βουλγαρικές πηγές δίνουν 5.727, τα δύο τρίτα εθελοντές και τραυματίες.",
+   "units": [
+    {
+     "id": "bg_hq",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο Μαρίνοφ",
+     "type": "hq",
+     "echelon": "fort",
+     "at": "vidin_fortress",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_fortart",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vidin",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_babavida",
+     "side": "bulgarian",
+     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "baba_vida",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_novoselo",
+     "side": "bulgarian",
+     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "novoseltsi",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_smardan",
+     "side": "bulgarian",
+     "name_el": "Θέσεις Σμάρνταν",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "smardan",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_tatar",
+     "side": "bulgarian",
+     "name_el": "Οχυρό Ταταρτζίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tatardzhik",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_1opal",
+     "side": "bulgarian",
+     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vidin",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_17",
+     "side": "bulgarian",
+     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.86,
+     "lat": 43.984,
+     "status": "reserve"
+    },
+    {
+     "id": "bg_31",
+     "side": "bulgarian",
+     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.864,
+     "lat": 43.996,
+     "status": "reserve"
+    },
+    {
+     "id": "bg_vidopal",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.858,
+     "lat": 43.975,
+     "status": "reserve"
+    },
+    {
+     "id": "bg_mtn",
+     "side": "bulgarian",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.868,
+     "lat": 43.978,
+     "status": "reserve"
+    },
+    {
+     "id": "bg_ruse",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Ρούσε",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.885,
+     "lat": 44.04,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r7",
+     "side": "serbian",
+     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.77,
+     "lat": 43.98,
+     "status": "holding"
+    },
+    {
+     "id": "sr_1komb",
+     "side": "serbian",
+     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.772,
+     "lat": 43.958,
+     "status": "holding"
+    },
+    {
+     "id": "sr_rcol",
+     "side": "serbian",
+     "name_el": "Δεξιά φάλαγγα (2 συντάγματα Γ΄ κλ.)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 22.765,
+     "lat": 44.012,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r7bty",
+     "side": "serbian",
+     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.752,
+     "lat": 43.986,
+     "status": "holding"
+    },
+    {
+     "id": "sr_how",
+     "side": "serbian",
+     "name_el": "Οβιδοβόλος πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.756,
+     "lat": 44.002,
+     "status": "holding"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.762,
+     "lat": 43.966,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Ιππικό (2 ίλες)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 22.8,
+     "lat": 43.915,
+     "status": "holding"
+    },
+    {
+     "id": "sr_negotin",
+     "side": "serbian",
+     "name_el": "Απόσπασμα Νεγκότιν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.866,
+     "lat": 44.08,
+     "status": "holding"
+    },
+    {
+     "id": "sr_belo",
+     "side": "serbian",
+     "name_el": "Φρουρά Μπελογκράντσικ (1 σύνταγμα)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "belogradchik",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_rcol",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.722,
+       43.83
+      ],
+      [
+       22.735,
+       43.93
+      ],
+      [
+       22.765,
+       44.012
+      ]
+     ]
+    },
+    {
+     "unit": "sr_negotin",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       22.6393,
+       44.1513
+      ],
+      [
+       22.786,
+       44.14
+      ],
+      [
+       22.866,
+       44.08
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "fortified",
+     "path": [
+      [
+       22.912,
+       44.037
+      ],
+      [
+       22.881,
+       44.0339
+      ],
+      [
+       22.8311,
+       44.0303
+      ],
+      [
+       22.822,
+       44.008
+      ],
+      [
+       22.8246,
+       43.9857
+      ],
+      [
+       22.832,
+       43.968
+      ],
+      [
+       22.85,
+       43.957
+      ],
+      [
+       22.893,
+       43.954
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       22.8386,
+       43.8981
+      ],
+      [
+       22.7972,
+       43.922
+      ],
+      [
+       22.762,
+       43.94
+      ],
+      [
+       22.7576,
+       43.9762
+      ],
+      [
+       22.7478,
+       44.0004
+      ],
+      [
+       22.7778,
+       44.038
+      ],
+      [
+       22.825,
+       44.072
+      ],
+      [
+       22.8637,
+       44.0887
+      ],
+      [
+       22.93,
+       44.093
+      ],
+      [
+       22.9733,
+       44.091
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "flood",
+    "bela_rada"
+   ],
+   "frame": [
+    "musumane",
+    "bela_rada",
+    "tarnyane",
+    "negovanovtsi",
+    "calafat",
+    "smardan"
+   ],
+   "held": {
+    "bulgarian": [
+     "vidin",
+     "vidin_fortress",
+     "baba_vida",
+     "novoseltsi",
+     "smardan",
+     "kapitanovtsi",
+     "pokrayna",
+     "tatardzhik"
+    ],
+    "serbian": [
+     "zajecar",
+     "negotin",
+     "sveti_nikola",
+     "vrashka_chuka",
+     "kula",
+     "golemanovo",
+     "chuprene",
+     "brankovtsi",
+     "rabisha",
+     "voynitsa",
+     "belogradchik",
+     "belogradchik_fort",
+     "bela_rada",
+     "musumane"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-07-14",
+   "time": "12:00",
+   "title_el": "Τελεσίγραφο και βομβαρδισμός",
+   "text_el": "Στις 14 Ιουλίου ο Αράτσιτς έστειλε στον Μαρίνοφ γραπτή πρόταση να του παραδοθούν «στο όνομα της ανθρωπότητας» η πόλη και η φρουρά, με προθεσμία ως τις 12:00· αλλιώς θα βομβάρδιζε το Βιδίνιο. Ο Μαρίνοφ αρνήθηκε· κατά την παράδοση απάντησε ότι τον είχαν μάθει να παίρνει φρούρια, όχι να τα παραδίδει. Ο Αράτσιτς ήθελε να λυγίσει τη φρουρά με το πυροβολικό και να γλιτώσει το πεζικό του. Τα σερβικά πυροβόλα, ανάμεσά τους μια οβιδοβόλος πυροβολαρχία, χτυπούσαν τρεις μέρες τους προμαχώνες και την πόλη, με μικρό αποτέλεσμα και λίγες απώλειες σε στρατιώτες και αμάχους. Κατά τον Μαρίνοφ, από τις 15 Ιουλίου άρχισαν και επιθέσεις στον τομέα του Νοβοσέλτσι, που αποκρούστηκαν όλες. Ο Μαρίνοφ αρνήθηκε συνολικά δύο φορές να παραδοθεί.",
+   "units": [
+    {
+     "id": "bg_hq",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο Μαρίνοφ",
+     "type": "hq",
+     "echelon": "fort",
+     "at": "vidin_fortress",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_fortart",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vidin",
+     "status": "firing"
+    },
+    {
+     "id": "bg_babavida",
+     "side": "bulgarian",
+     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "baba_vida",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_novoselo",
+     "side": "bulgarian",
+     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "novoseltsi",
+     "status": "firing"
+    },
+    {
+     "id": "bg_smardan",
+     "side": "bulgarian",
+     "name_el": "Θέσεις Σμάρνταν",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "smardan",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_tatar",
+     "side": "bulgarian",
+     "name_el": "Οχυρό Ταταρτζίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tatardzhik",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_1opal",
+     "side": "bulgarian",
+     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vidin",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_17",
+     "side": "bulgarian",
+     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.86,
+     "lat": 43.984,
+     "status": "reserve"
+    },
+    {
+     "id": "bg_31",
+     "side": "bulgarian",
+     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.864,
+     "lat": 43.996,
+     "status": "reserve"
+    },
+    {
+     "id": "bg_vidopal",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.858,
+     "lat": 43.975,
+     "status": "reserve"
+    },
+    {
+     "id": "bg_mtn",
+     "side": "bulgarian",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.868,
+     "lat": 43.978,
+     "status": "reserve"
+    },
+    {
+     "id": "bg_ruse",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Ρούσε",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.885,
+     "lat": 44.04,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r7",
+     "side": "serbian",
+     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.77,
+     "lat": 43.98,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_1komb",
+     "side": "serbian",
+     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.772,
+     "lat": 43.958,
+     "status": "holding"
+    },
+    {
+     "id": "sr_rcol",
+     "side": "serbian",
+     "name_el": "Δεξιά φάλαγγα (2 συντάγματα Γ΄ κλ.)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 22.765,
+     "lat": 44.012,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r7bty",
+     "side": "serbian",
+     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.752,
+     "lat": 43.986,
+     "status": "firing"
+    },
+    {
+     "id": "sr_how",
+     "side": "serbian",
+     "name_el": "Οβιδοβόλος πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.756,
+     "lat": 44.002,
+     "status": "firing"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.762,
+     "lat": 43.966,
+     "status": "firing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Ιππικό (2 ίλες)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 22.8,
+     "lat": 43.915,
+     "status": "holding"
+    },
+    {
+     "id": "sr_negotin",
+     "side": "serbian",
+     "name_el": "Απόσπασμα Νεγκότιν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.866,
+     "lat": 44.08,
+     "status": "holding"
+    },
+    {
+     "id": "sr_belo",
+     "side": "serbian",
+     "name_el": "Φρουρά Μπελογκράντσικ (1 σύνταγμα)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "belogradchik",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_r7",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       22.77,
+       43.98
+      ],
+      [
+       22.8,
+       43.984
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "fortified",
+     "path": [
+      [
+       22.912,
+       44.037
+      ],
+      [
+       22.881,
+       44.0339
+      ],
+      [
+       22.8311,
+       44.0303
+      ],
+      [
+       22.822,
+       44.008
+      ],
+      [
+       22.8246,
+       43.9857
+      ],
+      [
+       22.832,
+       43.968
+      ],
+      [
+       22.85,
+       43.957
+      ],
+      [
+       22.893,
+       43.954
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       22.8386,
+       43.8981
+      ],
+      [
+       22.7972,
+       43.922
+      ],
+      [
+       22.762,
+       43.94
+      ],
+      [
+       22.7576,
+       43.9762
+      ],
+      [
+       22.7478,
+       44.0004
+      ],
+      [
+       22.7778,
+       44.038
+      ],
+      [
+       22.825,
+       44.072
+      ],
+      [
+       22.8637,
+       44.0887
+      ],
+      [
+       22.93,
+       44.093
+      ],
+      [
+       22.9733,
+       44.091
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "vidin",
+    "novoseltsi"
+   ],
+   "frame": [
+    "musumane",
+    "bela_rada",
+    "tarnyane",
+    "negovanovtsi",
+    "calafat",
+    "smardan"
+   ],
+   "held": {
+    "bulgarian": [
+     "vidin",
+     "vidin_fortress",
+     "baba_vida",
+     "novoseltsi",
+     "smardan",
+     "kapitanovtsi",
+     "pokrayna",
+     "tatardzhik"
+    ],
+    "serbian": [
+     "zajecar",
+     "negotin",
+     "sveti_nikola",
+     "vrashka_chuka",
+     "kula",
+     "golemanovo",
+     "chuprene",
+     "brankovtsi",
+     "rabisha",
+     "voynitsa",
+     "belogradchik",
+     "belogradchik_fort",
+     "bela_rada",
+     "musumane"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-07-17",
+   "time": "13:00",
+   "title_el": "Η γενική έφοδος στον δυτικό τομέα",
+   "text_el": "Το πρωί της 17ης Ιουλίου η σερβική Ανώτατη Διοίκηση διέταξε τον Αράτσιτς να επισπεύσει την κατάληψη, γιατί είχε πληροφορίες ότι οι Βούλγαροι σκόπευαν να παραδώσουν το Βιδίνιο στους Ρουμάνους. Στις 13:00, ύστερα από προπαρασκευή πυροβολικού, το σερβικό πεζικό εξόρμησε κατά του δυτικού τομέα, ανάμεσα στο Νοβοσέλτσι και το Σμάρνταν. Το δέχτηκαν πυκνά πυρά πυροβολικού, πολυβόλων και τυφεκίων· καθηλώθηκε ή γύρισε στις αφετηρίες του. Και δεύτερη έφοδος σε όλο το μέτωπο απέτυχε, αν και σε μερικά σημεία έφτασαν στη λόγχη. Επειδή ο πλημμυρισμένος νότος κρατιόταν εύκολα, ο Μαρίνοφ μετέφερε δυνάμεις στον απειλούμενο τομέα. Κατά την αναφορά του, στις επιθέσεις αυτών των ημερών οι Σέρβοι έριξαν περίπου τρία συντάγματα με 28–30 πυροβόλα.",
+   "units": [
+    {
+     "id": "bg_hq",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο Μαρίνοφ",
+     "type": "hq",
+     "echelon": "fort",
+     "at": "vidin_fortress",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_fortart",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vidin",
+     "status": "firing"
+    },
+    {
+     "id": "bg_babavida",
+     "side": "bulgarian",
+     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "baba_vida",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_novoselo",
+     "side": "bulgarian",
+     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "novoseltsi",
+     "status": "firing"
+    },
+    {
+     "id": "bg_smardan",
+     "side": "bulgarian",
+     "name_el": "Θέσεις Σμάρνταν",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "smardan",
+     "status": "firing"
+    },
+    {
+     "id": "bg_tatar",
+     "side": "bulgarian",
+     "name_el": "Οχυρό Ταταρτζίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tatardzhik",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_1opal",
+     "side": "bulgarian",
+     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vidin",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_17",
+     "side": "bulgarian",
+     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.829,
+     "lat": 43.993,
+     "status": "holding"
+    },
+    {
+     "id": "bg_31",
+     "side": "bulgarian",
+     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.833,
+     "lat": 44.02,
+     "status": "holding"
+    },
+    {
+     "id": "bg_vidopal",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.83,
+     "lat": 43.976,
+     "status": "holding"
+    },
+    {
+     "id": "bg_mtn",
+     "side": "bulgarian",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.842,
+     "lat": 44.004,
+     "status": "firing"
+    },
+    {
+     "id": "bg_ruse",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Ρούσε",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.885,
+     "lat": 44.04,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r7",
+     "side": "serbian",
+     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.795,
+     "lat": 43.984,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_1komb",
+     "side": "serbian",
+     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.8,
+     "lat": 43.966,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_rcol",
+     "side": "serbian",
+     "name_el": "Δεξιά φάλαγγα (2 συντάγματα Γ΄ κλ.)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 22.797,
+     "lat": 44.022,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_r7bty",
+     "side": "serbian",
+     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.752,
+     "lat": 43.986,
+     "status": "firing"
+    },
+    {
+     "id": "sr_how",
+     "side": "serbian",
+     "name_el": "Οβιδοβόλος πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.756,
+     "lat": 44.002,
+     "status": "firing"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.762,
+     "lat": 43.966,
+     "status": "firing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Ιππικό (2 ίλες)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 22.8,
+     "lat": 43.915,
+     "status": "holding"
+    },
+    {
+     "id": "sr_negotin",
+     "side": "serbian",
+     "name_el": "Απόσπασμα Νεγκότιν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.868,
+     "lat": 44.064,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_belo",
+     "side": "serbian",
+     "name_el": "Φρουρά Μπελογκράντσικ (1 σύνταγμα)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "belogradchik",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_r7",
+     "side": "serbian",
+     "kind": "attack",
+     "via": [
+      "bela_rada",
+      "novoseltsi"
+     ]
+    },
+    {
+     "unit": "sr_1komb",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       22.772,
+       43.958
+      ],
+      [
+       22.8,
+       43.966
+      ],
+      [
+       22.822,
+       43.978
+      ]
+     ]
+    },
+    {
+     "unit": "sr_rcol",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       22.765,
+       44.012
+      ],
+      [
+       22.797,
+       44.022
+      ],
+      [
+       22.8311,
+       44.0303
+      ]
+     ]
+    },
+    {
+     "unit": "sr_negotin",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       22.866,
+       44.08
+      ],
+      [
+       22.868,
+       44.064
+      ],
+      [
+       22.876,
+       44.044
+      ]
+     ]
+    },
+    {
+     "unit": "bg_17",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       22.86,
+       43.984
+      ],
+      [
+       22.829,
+       43.993
+      ]
+     ]
+    },
+    {
+     "unit": "bg_31",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       22.864,
+       43.996
+      ],
+      [
+       22.833,
+       44.02
+      ]
+     ]
+    },
+    {
+     "unit": "bg_vidopal",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       22.858,
+       43.975
+      ],
+      [
+       22.83,
+       43.976
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "fortified",
+     "path": [
+      [
+       22.912,
+       44.037
+      ],
+      [
+       22.881,
+       44.0339
+      ],
+      [
+       22.8311,
+       44.0303
+      ],
+      [
+       22.822,
+       44.008
+      ],
+      [
+       22.8246,
+       43.9857
+      ],
+      [
+       22.832,
+       43.968
+      ],
+      [
+       22.85,
+       43.957
+      ],
+      [
+       22.893,
+       43.954
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       22.8386,
+       43.8981
+      ],
+      [
+       22.7972,
+       43.922
+      ],
+      [
+       22.762,
+       43.94
+      ],
+      [
+       22.7576,
+       43.9762
+      ],
+      [
+       22.7478,
+       44.0004
+      ],
+      [
+       22.7778,
+       44.038
+      ],
+      [
+       22.825,
+       44.072
+      ],
+      [
+       22.8637,
+       44.0887
+      ],
+      [
+       22.93,
+       44.093
+      ],
+      [
+       22.9733,
+       44.091
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "novoseltsi",
+    "smardan"
+   ],
+   "frame": [
+    "musumane",
+    "bela_rada",
+    "tarnyane",
+    "negovanovtsi",
+    "calafat",
+    "smardan"
+   ],
+   "held": {
+    "bulgarian": [
+     "vidin",
+     "vidin_fortress",
+     "baba_vida",
+     "novoseltsi",
+     "smardan",
+     "kapitanovtsi",
+     "pokrayna",
+     "tatardzhik"
+    ],
+    "serbian": [
+     "zajecar",
+     "negotin",
+     "sveti_nikola",
+     "vrashka_chuka",
+     "kula",
+     "golemanovo",
+     "chuprene",
+     "brankovtsi",
+     "rabisha",
+     "voynitsa",
+     "belogradchik",
+     "belogradchik_fort",
+     "bela_rada",
+     "musumane"
+    ]
+   }
+  },
+  {
+   "date_os": "1913-07-18",
+   "time": "12:00",
+   "time_el": "πρωί – 15:00",
+   "title_el": "Η ανακωχή: το Βιδίνιο δεν πέφτει",
+   "text_el": "Στις 18 Ιουλίου οι Σέρβοι ξανάρχισαν τον βομβαρδισμό. Ύστερα από δύο ώρες, τη στιγμή που το πεζικό ετοιμαζόταν να επιτεθεί, έφτασε τηλεγράφημα: η Διάσκεψη του Βουκουρεστίου αποφάσισε πενθήμερη ανακωχή από τις 12:00. Ο Αράτσιτς διέταξε να σταματήσουν όλοι ως τις 12:00 και να μείνουν στις θέσεις τους· μόνο το Απόσπασμα Νεγκότιν, που δεν πήρε εγκαίρως τη διαταγή, πολέμησε ως τις 15:00. Στον βορρά μια τελευταία σερβική επίθεση αποκρούστηκε με αντεπίθεση του Τάγματος πολιτοφυλακής του Ρούσε. Την ίδια μέρα δύο Ρουμάνοι αξιωματικοί πέρασαν με βάρκα από το Καλαφάτ με λευκή σημαία. Το Βιδίνιο δεν έπεσε. Κατά τον Μαρίνοφ, η φρουρά είχε 45 νεκρούς, 328 τραυματίες, 70 κλονισμένους και 23 αγνοούμενους· της έμεναν 52 πυροβόλα με 19.819 βλήματα. Μετά τη Συνθήκη του Βουκουρεστίου οι Σέρβοι αποσύρθηκαν.",
+   "units": [
+    {
+     "id": "bg_hq",
+     "side": "bulgarian",
+     "name_el": "Στρατηγείο Μαρίνοφ",
+     "type": "hq",
+     "echelon": "fort",
+     "at": "vidin_fortress",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_fortart",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "vidin",
+     "status": "firing"
+    },
+    {
+     "id": "bg_babavida",
+     "side": "bulgarian",
+     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "baba_vida",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_novoselo",
+     "side": "bulgarian",
+     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "novoseltsi",
+     "status": "firing"
+    },
+    {
+     "id": "bg_smardan",
+     "side": "bulgarian",
+     "name_el": "Θέσεις Σμάρνταν",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "smardan",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_tatar",
+     "side": "bulgarian",
+     "name_el": "Οχυρό Ταταρτζίκ",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tatardzhik",
+     "status": "besieged"
+    },
+    {
+     "id": "bg_1opal",
+     "side": "bulgarian",
+     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vidin",
+     "status": "reserve"
+    },
+    {
+     "id": "bg_17",
+     "side": "bulgarian",
+     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.829,
+     "lat": 43.993,
+     "status": "holding"
+    },
+    {
+     "id": "bg_31",
+     "side": "bulgarian",
+     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.833,
+     "lat": 44.02,
+     "status": "holding"
+    },
+    {
+     "id": "bg_vidopal",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.83,
+     "lat": 43.976,
+     "status": "holding"
+    },
+    {
+     "id": "bg_mtn",
+     "side": "bulgarian",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.842,
+     "lat": 44.004,
+     "status": "holding"
+    },
+    {
+     "id": "bg_ruse",
+     "side": "bulgarian",
+     "name_el": "Τάγμα πολιτοφυλακής Ρούσε",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.878,
+     "lat": 44.052,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_r7",
+     "side": "serbian",
+     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.77,
+     "lat": 43.98,
+     "status": "holding"
+    },
+    {
+     "id": "sr_1komb",
+     "side": "serbian",
+     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.772,
+     "lat": 43.958,
+     "status": "holding"
+    },
+    {
+     "id": "sr_rcol",
+     "side": "serbian",
+     "name_el": "Δεξιά φάλαγγα (2 συντάγματα Γ΄ κλ.)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 22.765,
+     "lat": 44.012,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r7bty",
+     "side": "serbian",
+     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.752,
+     "lat": 43.986,
+     "status": "firing"
+    },
+    {
+     "id": "sr_how",
+     "side": "serbian",
+     "name_el": "Οβιδοβόλος πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "battalion",
+     "lon": 22.756,
+     "lat": 44.002,
+     "status": "firing"
+    },
+    {
+     "id": "sr_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.762,
+     "lat": 43.966,
+     "status": "firing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Ιππικό (2 ίλες)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 22.8,
+     "lat": 43.915,
+     "status": "holding"
+    },
+    {
+     "id": "sr_negotin",
+     "side": "serbian",
+     "name_el": "Απόσπασμα Νεγκότιν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.868,
+     "lat": 44.078,
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_belo",
+     "side": "serbian",
+     "name_el": "Φρουρά Μπελογκράντσικ (1 σύνταγμα)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "belogradchik",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_ruse",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       22.885,
+       44.04
+      ],
+      [
+       22.878,
+       44.052
+      ],
+      [
+       22.87,
+       44.066
+      ]
+     ]
+    },
+    {
+     "unit": "sr_negotin",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.868,
+       44.064
+      ],
+      [
+       22.868,
+       44.078
+      ],
+      [
+       22.8637,
+       44.0887
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "fortified",
+     "path": [
+      [
+       22.912,
+       44.037
+      ],
+      [
+       22.881,
+       44.0339
+      ],
+      [
+       22.8311,
+       44.0303
+      ],
+      [
+       22.822,
+       44.008
+      ],
+      [
+       22.8246,
+       43.9857
+      ],
+      [
+       22.832,
+       43.968
+      ],
+      [
+       22.85,
+       43.957
+      ],
+      [
+       22.893,
+       43.954
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "siege",
+     "path": [
+      [
+       22.8386,
+       43.8981
+      ],
+      [
+       22.7972,
+       43.922
+      ],
+      [
+       22.762,
+       43.94
+      ],
+      [
+       22.7576,
+       43.9762
+      ],
+      [
+       22.7478,
+       44.0004
+      ],
+      [
+       22.7778,
+       44.038
+      ],
+      [
+       22.825,
+       44.072
+      ],
+      [
+       22.8637,
+       44.0887
+      ],
+      [
+       22.93,
+       44.093
+      ],
+      [
+       22.9733,
+       44.091
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "kapitanovtsi",
+    "vidin"
+   ],
+   "frame": [
+    "musumane",
+    "bela_rada",
+    "tarnyane",
+    "negovanovtsi",
+    "calafat",
+    "smardan"
+   ],
+   "held": {
+    "bulgarian": [
+     "vidin",
+     "vidin_fortress",
+     "baba_vida",
+     "novoseltsi",
+     "smardan",
+     "kapitanovtsi",
+     "pokrayna",
+     "tatardzhik"
+    ],
+    "serbian": [
+     "zajecar",
+     "negotin",
+     "sveti_nikola",
+     "vrashka_chuka",
+     "kula",
+     "golemanovo",
+     "chuprene",
+     "brankovtsi",
+     "rabisha",
+     "voynitsa",
+     "belogradchik",
+     "belogradchik_fort",
+     "bela_rada",
+     "musumane"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  {
+   "title": "Наступање Тимочке војске према Белоградчику, Кули и Видину (velikirat.rs· σερβική επίσημη αφήγηση, ημερομηνίες ν.η.)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/drugi-balkanski-rat-page/operacije-nakon-bregalnicke-bitke/nastupanje-timocke-vojske-prema-belogradciku-kuli-i-vidinu/"
+  },
+  {
+   "title": "Операције на фронту Тимочке војске: офанзива бугарске 1. армије према Књажевцу и Зајечару (velikirat.rs· σύνθεση της Στρατιάς του Τίμοκ)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/drugi-balkanski-rat-page/operacije-nakon-bregalnicke-bitke/operacije-na-frontu-timocke-vojske-ofanziva-bugarske-1-armije-prema-knjazevcu-i-zajecaru/"
+  },
+  {
+   "title": "Паметник «Бдинци – Победен щурм» (strannik.bg· αναφορά του Κ. Μαρίνοφ της 2ας Αυγούστου 1913, π.η.)",
+   "url": "https://strannik.bg/o/5799/pametnik-ploshtad-bdintsi-pobeden-shturm"
+  },
+  {
+   "title": "Siege of Vidin (1913) (en.wikipedia· κατά Hristov 1945, Darvingov 1925)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Vidin_(1913)"
+  },
+  {
+   "title": "Обсада на Видин (1913) (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/Обсада_на_Видин_(1913)"
+  },
+  {
+   "title": "Осада Видина (1913) (ru.wikipedia)",
+   "url": "https://ru.wikipedia.org/wiki/Осада_Видина_(1913)"
+  },
+  {
+   "title": "Опсада Видина (sr.wikipedia)",
+   "url": "https://sr.wikipedia.org/wiki/Опсада_Видина"
+  },
+  {
+   "title": "Вукоман Арачић (sr.wikipedia)",
+   "url": "https://sr.wikipedia.org/wiki/Вукоман_Арачић"
+  },
+  {
+   "title": "Белоградчик (bg.wikipedia· η πτώση της πόλης, 8–9 Ιουλίου 1913)",
+   "url": "https://bg.wikipedia.org/wiki/Белоградчик"
+  },
+  {
+   "title": "Видинска крепост (bg.wikipedia· οι τρεις οχυρωματικοί δακτύλιοι και η τάφρος)",
+   "url": "https://bg.wikipedia.org/wiki/Видинска_крепост"
+  },
+  {
+   "title": "The Fortress Artillery during the Balkan Wars (bulgarianartillery.it· πυροβολικό φρουρίου Βιδινίου 1913)",
+   "url": "https://bulgarianartillery.it/Bulgarian%20Artillery%201/Testi/TB_Fortress%20Artillery%201912-13.htm"
+  },
+  {
+   "title": "104 години от обсадата на Видин (niebg.net· Βόινιτσα, Μπάμπα Βίντα, Ρουμάνοι αξιωματικοί)",
+   "url": "https://niebg.net/novini/104-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B8-%D0%BE%D1%82-%D0%BE%D0%B1%D1%81%D0%B0%D0%B4%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%B2%D0%B8%D0%B4%D0%B8%D0%BD-%D0%B8-%D0%B3%D0%B5%D1%80%D0%BE%D0%B8%D1%87%D0%BD/"
+  },
+  {
+   "title": "Генерал-майор Кръстю Маринов спасява Видин през 1913 г. (otbrana.com)",
+   "url": "https://www.otbrana.com/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8_7567"
+  },
+  {
+   "title": "Генерал Кръстю Маринов (bgnow.eu, από το desant.net)",
+   "url": "http://www.bgnow.eu/news.php?cat=2&cp=4&newsid=46197"
+  },
+  {
+   "title": "След превземането на Белоградчик (юли 1913 г.) сърбите настъпват към Видин (bvtoshev.wordpress.com· 1ο τάγμα πολιτοφυλακής, Μάνοφ)",
+   "url": "https://bvtoshev.wordpress.com/2017/04/10/след-превземането-на-белоградчик-юли-19/"
+  },
+  {
+   "title": "Генерал Мариново, Новоселци, Иново (bg.wikipedia· Μουσουμάνε, Σμάρνταν)",
+   "url": "https://bg.wikipedia.org/wiki/Генерал_Мариново"
+  },
+  {
+   "title": "Генерал Кръстю Маринов – спасителят на Видинската крепост (namegdana.com· Μουσουμάνε)",
+   "url": "https://namegdana.com/general-krastio-marinov-spasitelqt-na-vidinskata-krepost/"
+  },
+  {
+   "title": "First Army (Bulgaria) (en.wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/First_Army_(Bulgaria)"
+  },
+  {
+   "title": "Wikidata: συντεταγμένες χωριών, πόλεων και διασέλων (ερωτήματα SPARQL)",
+   "url": "https://www.wikidata.org"
+  }
+ ],
+ "date_notes": "Όλες οι ημερομηνίες είναι π.η. Η σερβική επίσημη αφήγηση (velikirat.rs) δίνει ν.η.: έναρξη προέλασης το απόγευμα της 19 Ιουλ. ν.η. = 6 Ιουλ. π.η., Κούλα το ίδιο βράδυ· Ράμπισα και Βόινιτσα 20 Ιουλ. ν.η. = 7· έφοδος στο Μπελογκράντσικ το πρωί της 21 Ιουλ. ν.η. = 8, είσοδος 22 Ιουλ. ν.η. = 9· Μπέλα Ράντα 21–22 Ιουλ. ν.η. = 8–9· κλοιός 25 Ιουλ. ν.η. = 12· πρόταση παράδοσης 27 Ιουλ. ν.η. = 14· γενική έφοδος 13:00 της 30 Ιουλ. ν.η. = 17· ανακωχή 12:00 της 31 Ιουλ. ν.η. = 18 Ιουλ. π.η. Η αναφορά του Μαρίνοφ (π.η.) συμφωνεί για Κούλα (6 Ιουλ.), Μπέλα Ράντα (8–9 Ιουλ.) και την είσοδο των τμημάτων του Μπελογκράντσικ στο Βιδίνιο (νύχτα 9/10 Ιουλ.)· όμως γράφει ότι οι Σέρβοι απέκλεισαν το φρούριο μόλις στις 15 Ιουλ. και επιτέθηκαν στον τομέα του Νοβοσέλτσι στις 15, 17 και 18 Ιουλ., και ότι οι εχθροπραξίες έληξαν «το σούρουπο» της 18ης. Η ιστορία ακολουθεί τη σερβική αφήγηση για τον κλοιό (12 Ιουλ.) και τις ώρες. Ώρα εφόδου 17 Ιουλ.: 13:00 κατά τη σερβική αφήγηση, «αργά το απόγευμα» κατά en/bg.wiki. Η βουλγαρική εκδοχή ότι οι Σέρβοι επιτέθηκαν από βορρά αφού ανακοίνωσαν την ανακωχή (bg/en.wiki) δεν ταυτίζεται ρητά με το Απόσπασμα Νεγκότιν που πολέμησε ως τις 15:00· η ru.wiki βάζει τη γενική κατάπαυση του πυρός την επομένη. Το events.json (w2_vidin_siege, 12–18 Ιουλ. π.η.) συμφωνεί με τις πηγές· η ιστορία αρχίζει νωρίτερα, στις 5 Ιουλ. (ανάληψη διοίκησης από τον Μαρίνοφ· ru.wiki «5(18) июля»), για να καλύψει Κούλα και Μπελογκράντσικ. Το r_w2_belogradchik_link βάζει τη συνάντηση Ρουμάνων και Σέρβων στο Μπελογκράντσικ στις 12 Ιουλ.· η bg.wiki (Белоградчик) τη βάζει στις 9 Ιουλ., κατά την είσοδο των Σέρβων. Η sr.wiki (Вукоман Арачић) δίνει αντεπίθεση από 2/15 Ιουλ. και Μπελογκράντσικ «21 Ιουλίου» (ν.η.)· η sr.wiki «Опсада Видина» και το riznica.net δίνουν 25–31 Ιουλ. ν.η. Το historyofbg.com γράφει «14 Ιουνίου» (τυπογραφικό) και ο δήμος Βιδινίου «10–15 Ιουλίου». Η αφήγηση του Κνιάζεβατς γράφει ότι η σερβική αντεπίθεση ξεκίνησε 2 Ιουλ. και πήρε την Κούλα· οι πηγές αυτής της ιστορίας δίνουν για την Κούλα 6 Ιουλ.",
+ "notes": "Συντεταγμένες από Wikidata (ερωτήματα SPARQL) και τα infobox της bg/en.wiki. Το Σμάρνταν συγχωνεύτηκε στο Ίνοβο το 1960 και σχεδιάστηκε στο κέντρο του Ίνοβο (κατά προσέγγιση). Το Μουσουμάνε είναι το σημερινό Γκενεράλ Μαρίνοβο (μετονομασία 1934)· κατά το namegdana.com εκεί δόθηκαν οι κύριες μάχες με τους Σέρβους. Το «Гулманово» της σερβικής αφήγησης ταυτίστηκε με το Γκολεμάνοβο (Големаново), δυτικά της Κούλας· η ταύτιση είναι υπόθεση. Το «Рајков сават» (κοντά στο σερβικό Βέλικι Ίζβορ) δεν σχεδιάστηκε. Το οχυρό Ταταρτζίκ (bg.wiki: νότιος τομέας, πλημμυρισμένος) δεν έχει λήμμα σε γαζετέερ· τοποθετήθηκε 3,5 χλμ. νοτιονοτιοδυτικά του φρουρίου, όπως και το σημάδι του πλημμυρισμένου κάμπου, κατά προσέγγιση. Ο σερβικός κλοιός ορίζεται στην πηγή ως «Δούναβης – Вибдол – Грљане – Бела Рада – Чунгуруз – Δούναβης»· το Вибдол ερμηνεύτηκε ως ο ποταμός Βίντμπολ (εκβολή κοντά στο Ντουνάβτσι), ενώ το Грљане και το Чунгуруз δεν ταυτίστηκαν. Γι' αυτό η γραμμή κλοιού είναι σχηματική: εκβολή Βίντμπολ – Τάρνιανε – Μπέλα Ράντα – Μουσουμάνε – Ντινκόβιτσα – Νεγκοβάνοβτσι – Δούναβης στο Γκομοτάρτσι. Η βουλγαρική κύρια γραμμή είναι επίσης σχηματική, 3–4 χλμ. από το παλιό φρούριο, με άκρα στον Δούναβη (πηγή: σερβική αφήγηση)· το βόρειο άκρο κοντά στο Καπιτάνοβτσι και την Ποκράινα είναι εκτίμηση. Οι πηγές ονομάζουν μόνο τον τομέα του Νοβοσέλτσι (δύση· «Новоселски участък» στην αναφορά του Μαρίνοφ), τον νότιο τομέα (Ταταρτζίκ) και τον βόρειο (επίθεση της 18ης). Θέσεις μονάδων: στην πολιορκία οι πηγές δίνουν ρητά μόνο την αριστερή φάλαγγα (7ο Σύνταγμα, τάγμα 1ου Μικτού) στη Μπέλα Ράντα και τον τομέα της εφόδου (Νοβοσέλτσι – Σμάρνταν). Η δεξιά φάλαγγα (δύο συντάγματα, αφού ένα έμεινε φρουρά στο Μπελογκράντσικ· η πηγή δεν λέει ποιο) σχεδιάστηκε δυτικά–βορειοδυτικά, στο Μουσουμάνε· το ιππικό στον νότο, όπου έκοβε τους δρόμους· το Απόσπασμα Νεγκότιν (2 τάγματα «τελευταίας άμυνας» και 1 πυροβολαρχία θέσεως) στον βορρά, ερχόμενο από το Μπρέγκοβο. Ότι η βόρεια επίθεση της 18ης που απέκρουσε το τάγμα του Ρούσε ήταν του Αποσπάσματος Νεγκότιν είναι συμπέρασμα, όχι δεδομένο των πηγών. Επειδή δεν είναι γνωστό ποιο από τα 2ο, 8ο και 13ο Σύνταγμα έμεινε στο Μπελογκράντσικ, από το βήμα 6 εμφανίζονται ως «Δεξιά φάλαγγα» και «Φρουρά Μπελογκράντσικ». Οι βουλγαρικές μονάδες που ήρθαν από το Μπελογκράντσικ δείχνονται ως εφεδρεία μέσα στην πόλη και στις 17 Ιουλ. να μετακινούνται στον δυτικό τομέα· οι πηγές λένε μόνο ότι ο Μαρίνοφ μετέφερε δυνάμεις από τον νότο στον απειλούμενο τομέα, όχι ποιες. Οι θέσεις του 1ου τάγματος πολιτοφυλακής (Μάνοφ) και του τάγματος του Ρούσε μέσα στην άμυνα δεν είναι γνωστές· το δεύτερο σχεδιάστηκε στον βορρά, όπου αντεπιτέθηκε. Η σύνθεση του αποσπάσματος της εξόδου (8–9 Ιουλ.) δεν δίνεται πέρα από «δύο τάγματα και μία πυροβολαρχία». Ως «τάγματα πολιτοφυλακής» αποδίδονται οι βουλγαρικές «опълченски дружини». Το στρατηγείο της Στρατιάς του Τίμοκ σχεδιάστηκε στο Ζάγετσαρ και από τις 7 Ιουλ. στην Κούλα (φωτογραφία του επιτελείου στην Κούλα, Ιούλιος 1913, sr.wiki)· στα βήματα της πολιορκίας παραλείπεται. Οι διαδρομές Μπελογκράντσικ – Βιδίνιο (δεξιά φάλαγγα, ιππικό, υποχώρηση της βουλγαρικής φρουράς) και η πορεία της αριστερής φάλαγγας ως τη Βόινιτσα είναι σχηματικές. Δυνάμεις: η Στρατιά του Τίμοκ είχε 20.719 άνδρες και 103 πυροβόλα την 1η Ιουλ. π.η.· γύρω από το Βιδίνιο 21 τάγματα και 54 πυροβόλα (σερβική αφήγηση· bg/ru.wiki: 16–21 τάγματα Γ΄ κλήσης, 54 πυροβόλα με έξι ταχυβόλες και οβιδοβόλες πυροβολαρχίες)· ο πίνακας της en.wiki δίνει 8.500 χωρίς πηγή και βουλγαρικά δημοσιεύματα 32.000. Φρουρά: 4.200 άνδρες και 52 πυροβόλα (σερβική αφήγηση, bg/en.wiki) ή 5.727 (otbrana.com, desant.net, ru.wiki). Κατά το bulgarianartillery.it, τον Ιούνιο έμεναν για την άμυνα του φρουρίου 6 πυροβόλα 57 χλστ., 6 των 9 λιβρών, 6 κοντά των 24 λιβρών, 4 όλμοι 6 ιντσών και 4 πολυβόλα. Το 31ο Σύνταγμα είναι όπως στην αναφορά του Μαρίνοφ· άλλη, μη επιβεβαιωμένη απαρίθμηση της φρουράς δίνει «5 τάγματα πολιτοφυλακής, 1 συμπληρωματικό τάγμα, 1 τάγμα του 17ου Ντοροστόλ και 2 λόχους του 33ου Σβίστοφ». Απώλειες: η αναφορά του Μαρίνοφ (2 αξιωματικοί και 43 οπλίτες νεκροί, 1 και 327 τραυματίες, 20 και 50 κλονισμένοι, 23 αγνοούμενοι, μαζί με τις εξόδους) διαφέρει από τους 84 νεκρούς και τραυματίες του Ντάρβινγκοφ (en.wiki, κάρτα μάχης). Σερβικές απώλειες: 70 στη Βόινιτσα, περίπου 130 στη Μπέλα Ράντα· σύνολο άγνωστο. Η ρουμανική στρατιά (αφοπλισμός πολιτοφυλάκων κοντά στο Λομ, αξιωματικοί από το Καλαφάτ στις 18 Ιουλ.) αναφέρεται στα κείμενα αλλά δεν σχεδιάζεται. Η ενέδρα της Βόινιτσας: niebg.net (19 νεκροί, 1 επιζών), otbrana.com και desant.net γράφουν «Бойница»· η σερβική αφήγηση έχει «Војница», που ταιριάζει με τον δρόμο Κούλας – Βιδινίου."
+}

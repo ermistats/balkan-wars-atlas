@@ -1,0 +1,3512 @@
+{
+ "id": "arnissa",
+ "title_el": "Όστροβο: οι μάχες της Βεγορίτιδας και ο δρόμος για τη Φλώρινα",
+ "subtitle_el": "Δυτική Μακεδονία · 1–7 Νοεμβρίου 1912",
+ "cover_el": "Μετά τη Θεσσαλονίκη, ο διάδοχος Κωνσταντίνος έστρεψε τέσσερις μεραρχίες και το ιππικό δυτικά, μέσω της Έδεσσας, για να ανοίξει τον δρόμο που είχε κλείσει η ήττα του Σόροβιτς. Στη λεκάνη του Οστρόβου (Άρνισσας), ανάμεσα στο Βέρμιο και τον Βόρα, οθωμανικές οπισθοφυλακές κράτησαν τα υψώματα δύο μέρες, ενώ νοτιότερα η 5η Μεραρχία έσπασε την αντίσταση στον Κόμανο. Στις 5 Νοεμβρίου οι εύζωνοι μπήκαν στο Όστροβο και στις 7 το ιππικό στη Φλώρινα· το Μοναστήρι όμως το είχαν ήδη πάρει οι Σέρβοι.",
+ "war": 1,
+ "event_ids": [
+  "w1_arnissa",
+  "w1_florina"
+ ],
+ "card_id": "w1_arnissa",
+ "site": "arnissa",
+ "sides": [
+  {
+   "key": "greek",
+   "name_el": "Στρατιά Θεσσαλίας",
+   "commander_el": "Διάδοχος Κωνσταντίνος"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Οθωμανικές οπισθοφυλακές της Στρατιάς του Βαρδάρη",
+   "commander_el": "Ζεκί πασάς (αρχηγός της Στρατιάς του Βαρδάρη)"
+  }
+ ],
+ "places": [
+  {
+   "id": "skydra",
+   "name_el": "Σκύδρα (Βαρτικόπ)",
+   "kind": "town",
+   "lon": 22.1519,
+   "lat": 40.7672,
+   "src": "el.wiki"
+  },
+  {
+   "id": "edessa",
+   "name_el": "Έδεσσα (Βοδενά)",
+   "kind": "town",
+   "lon": 22.05,
+   "lat": 40.8,
+   "src": "el.wiki"
+  },
+  {
+   "id": "flamouria",
+   "name_el": "Φλαμουριά (Πόδος)",
+   "kind": "village",
+   "lon": 22.0128,
+   "lat": 40.7525,
+   "src": "el.wiki"
+  },
+  {
+   "id": "agras",
+   "name_el": "Άγρας (Βλάδοβο)",
+   "kind": "village",
+   "lon": 22.0036,
+   "lat": 40.8055,
+   "src": "el.wiki / wikidata"
+  },
+  {
+   "id": "agras_station",
+   "name_el": "Σταθμός Βλάδοβου",
+   "kind": "rail",
+   "lon": 21.9809,
+   "lat": 40.8098,
+   "src": "wikidata"
+  },
+  {
+   "id": "karydia",
+   "name_el": "Καρυδιά (Τέχοβο)",
+   "kind": "village",
+   "lon": 21.9567,
+   "lat": 40.845,
+   "src": "el.wiki"
+  },
+  {
+   "id": "agia_paraskevi",
+   "name_el": "Θέση Αγία Παρασκευή",
+   "kind": "hill",
+   "lon": 21.9503,
+   "lat": 40.8407,
+   "src": "wikidata (ναός Αγίας Παρασκευής δίπλα στην Καρυδιά)· ταύτιση της θέσης κατ' εκτίμηση",
+   "approx": true
+  },
+  {
+   "id": "nisi",
+   "name_el": "Νησί",
+   "kind": "village",
+   "lon": 21.9324,
+   "lat": 40.8228,
+   "src": "el.wiki / wikidata"
+  },
+  {
+   "id": "vryta",
+   "name_el": "Βρυτά",
+   "kind": "village",
+   "lon": 21.9155,
+   "lat": 40.7988,
+   "src": "wikidata"
+  },
+  {
+   "id": "patima",
+   "name_el": "Πατετσίν (Πάτημα)",
+   "kind": "village",
+   "lon": 21.933,
+   "lat": 40.85,
+   "src": "wikidata (συντεταγμένες χαμηλής ακρίβειας)",
+   "approx": true
+  },
+  {
+   "id": "panagitsa",
+   "name_el": "Όσλοβο (Παναγίτσα)",
+   "kind": "village",
+   "lon": 21.8488,
+   "lat": 40.8515,
+   "src": "el.wiki / wikidata"
+  },
+  {
+   "id": "zervi",
+   "name_el": "Ζέρβη",
+   "kind": "village",
+   "lon": 21.8194,
+   "lat": 40.8569,
+   "src": "el.wiki / wikidata"
+  },
+  {
+   "id": "tsegani",
+   "name_el": "Τσέγανη (Άγιος Αθανάσιος)",
+   "kind": "village",
+   "lon": 21.7678,
+   "lat": 40.8386,
+   "src": "el.wiki"
+  },
+  {
+   "id": "xanthogeia",
+   "name_el": "Ροσίλοβο (Ξανθόγεια)",
+   "kind": "village",
+   "lon": 21.8565,
+   "lat": 40.8056,
+   "src": "el.wiki / wikidata"
+  },
+  {
+   "id": "drosia",
+   "name_el": "Δρούσκα (Δροσιά)",
+   "kind": "village",
+   "lon": 21.8708,
+   "lat": 40.7964,
+   "src": "el.wiki / wikidata"
+  },
+  {
+   "id": "arnissa",
+   "name_el": "Άρνισσα (Όστροβο)",
+   "kind": "town",
+   "lon": 21.8333,
+   "lat": 40.8,
+   "src": "el.wiki"
+  },
+  {
+   "id": "arnissa_station",
+   "name_el": "Σταθμός Οστρόβου",
+   "kind": "rail",
+   "lon": 21.835,
+   "lat": 40.7981,
+   "src": "wikidata"
+  },
+  {
+   "id": "heights_se",
+   "name_el": "Υψώματα ΝΑ του Οστρόβου",
+   "kind": "hill",
+   "lon": 21.852,
+   "lat": 40.785,
+   "src": "εκτίμηση από την περιγραφή: ανάμεσα στην Άρνισσα, τη Δροσιά και την όχθη της λίμνης",
+   "approx": true
+  },
+  {
+   "id": "peraia",
+   "name_el": "Κότσανα (Περαία)",
+   "kind": "village",
+   "lon": 21.822,
+   "lat": 40.738,
+   "src": "el.wiki / wikidata"
+  },
+  {
+   "id": "pyrgoi",
+   "name_el": "Κατράνιτσα (Πύργοι)",
+   "kind": "village",
+   "lon": 21.8339,
+   "lat": 40.6697,
+   "src": "el.wiki"
+  },
+  {
+   "id": "kato_grammatiko",
+   "name_el": "Κάτω Γραμματικό",
+   "kind": "village",
+   "lon": 21.8917,
+   "lat": 40.7069,
+   "src": "wikidata"
+  },
+  {
+   "id": "maniaki",
+   "name_el": "Κολάρτσα (Μανιάκι)",
+   "kind": "village",
+   "lon": 21.7749,
+   "lat": 40.6918,
+   "src": "wikidata"
+  },
+  {
+   "id": "vegora",
+   "name_el": "Βέγορα (γέφυρα)",
+   "kind": "bridge",
+   "lon": 21.7161,
+   "lat": 40.6811,
+   "src": "wikidata (χωριό Βέγορα· η γέφυρα δεν έχει δική της καταχώριση)",
+   "approx": true
+  },
+  {
+   "id": "amyntaio",
+   "name_el": "Σόροβιτς (Αμύνταιο)",
+   "kind": "town",
+   "lon": 21.6797,
+   "lat": 40.6897,
+   "src": "el.wiki"
+  },
+  {
+   "id": "kelli",
+   "name_el": "Γκορνίτσοβο (Κέλλη)",
+   "kind": "village",
+   "lon": 21.6889,
+   "lat": 40.7867,
+   "src": "el.wiki / wikidata"
+  },
+  {
+   "id": "kirli_derven",
+   "name_el": "Στενά Κλειδιού (Κιρλί Δερβέν)",
+   "kind": "pass",
+   "lon": 21.6293,
+   "lat": 40.7474,
+   "src": "wikidata"
+  },
+  {
+   "id": "xino_nero",
+   "name_el": "Εξί Σου (Ξινό Νερό)",
+   "kind": "village",
+   "lon": 21.6233,
+   "lat": 40.6892,
+   "src": "el.wiki"
+  },
+  {
+   "id": "sotiras",
+   "name_el": "Σώτερ (Σωτήρας)",
+   "kind": "village",
+   "lon": 21.6652,
+   "lat": 40.674,
+   "src": "wikidata"
+  },
+  {
+   "id": "vevi",
+   "name_el": "Μπάνιτσα (Βεύη)",
+   "kind": "village",
+   "lon": 21.6167,
+   "lat": 40.7667,
+   "src": "el.wiki"
+  },
+  {
+   "id": "vevi_station",
+   "name_el": "Σταθμός Μπάνιτσας",
+   "kind": "rail",
+   "lon": 21.5675,
+   "lat": 40.7738,
+   "src": "wikidata"
+  },
+  {
+   "id": "florina",
+   "name_el": "Φλώρινα",
+   "kind": "town",
+   "lon": 21.4089,
+   "lat": 40.7828,
+   "src": "el.wiki"
+  },
+  {
+   "id": "florina_station",
+   "name_el": "Σταθμός Φλώρινας",
+   "kind": "rail",
+   "lon": 21.4154,
+   "lat": 40.7821,
+   "src": "wikidata"
+  },
+  {
+   "id": "pisoderi",
+   "name_el": "Πισοδέρι",
+   "kind": "village",
+   "lon": 21.248,
+   "lat": 40.7871,
+   "src": "osm"
+  },
+  {
+   "id": "filotas",
+   "name_el": "Τσαλτζιλάρ (Φιλώτας)",
+   "kind": "village",
+   "lon": 21.7075,
+   "lat": 40.6247,
+   "src": "wikidata"
+  },
+  {
+   "id": "ptolemaida",
+   "name_el": "Καϊλάρια (Πτολεμαΐδα)",
+   "kind": "town",
+   "lon": 21.6786,
+   "lat": 40.5147,
+   "src": "wikidata"
+  },
+  {
+   "id": "komanos",
+   "name_el": "Κόμανος",
+   "kind": "village",
+   "lon": 21.7631,
+   "lat": 40.455,
+   "src": "wikidata"
+  },
+  {
+   "id": "mavropigi",
+   "name_el": "Μαυροπηγή",
+   "kind": "village",
+   "lon": 21.7342,
+   "lat": 40.4497,
+   "src": "wikidata"
+  },
+  {
+   "id": "kozani",
+   "name_el": "Κοζάνη",
+   "kind": "town",
+   "lon": 21.789,
+   "lat": 40.3007,
+   "src": "el.wiki"
+  },
+  {
+   "id": "lake_vegoritida",
+   "name_el": "Λίμνη Οστρόβου (Βεγορίτιδα)",
+   "kind": "lake",
+   "lon": 21.7892,
+   "lat": 40.7606,
+   "src": "el.wiki"
+  },
+  {
+   "id": "lake_petron",
+   "name_el": "Λίμνη Πετρών",
+   "kind": "lake",
+   "lon": 21.6994,
+   "lat": 40.7269,
+   "src": "el.wiki"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-11-01",
+   "time_el": "απόγευμα",
+   "title_el": "Στροφή προς τα δυτικά",
+   "text_el": "Μετά την παράδοση της Θεσσαλονίκης, στις 30 Οκτωβρίου η 1η, η 3η, η 4η και η 6η Μεραρχία με το 1ο Σύνταγμα Ιππικού ξεκίνησαν δυτικά υπό τον διάδοχο Κωνσταντίνο. Ύστερα από τριήμερη πορεία 90 χιλιομέτρων στη βροχή, το απόγευμα της 1ης Νοεμβρίου η 1η Μεραρχία και το Γενικό Στρατηγείο έφτασαν στη Σκύδρα, η 3η στην Έδεσσα, η 4η στη Φλαμουριά (Πόδος) και η 6η με το ιππικό στα υψώματα του Βλάδοβου (Άγρας). Απέναντι, τμήματα της οθωμανικής 18ης Μεραρχίας και μιας εφεδρικής, περίπου 13.000 άνδρες κατά τις ελληνικές πηγές, κρατούσαν τον Άγρα, την Αγία Παρασκευή του Τεχόβου, το Νησί και, με τον κύριο όγκο, τα υψώματα της Δροσιάς και του Ροσίλοβου. Νότια, η 5η Μεραρχία ανασυντασσόταν στην Κοζάνη.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο (Διάδοχος)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "skydra",
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "skydra",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "edessa",
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "flamouria",
+     "status": "holding"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.022,
+     "lat": 40.813,
+     "status": "holding"
+    },
+    {
+     "id": "gr_cav1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 22.03,
+     "lat": 40.802,
+     "status": "holding"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kozani",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fwd",
+     "side": "turkish",
+     "name_el": "Οθωμ. προφυλακές",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "agras",
+     "status": "holding"
+    },
+    {
+     "id": "tr_north",
+     "side": "turkish",
+     "name_el": "Βόρειο οθωμ. απόσπασμα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "agia_paraskevi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_18div",
+     "side": "turkish",
+     "name_el": "18η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arnissa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bns",
+     "side": "turkish",
+     "name_el": "Τάγματα Δροσιάς–Ροσίλοβου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.862,
+     "lat": 40.801,
+     "status": "holding"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Οθωμ. πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 21.847,
+     "lat": 40.797,
+     "status": "holding"
+    },
+    {
+     "id": "tr_kelli",
+     "side": "turkish",
+     "name_el": "Φρουρά Γκορνιτσόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kelli",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kleidi",
+     "side": "turkish",
+     "name_el": "Φρουρά Κιρλί Δερβέν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kirli_derven",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kailar",
+     "side": "turkish",
+     "name_el": "Οθωμ. δυνάμεις Καϊλαρίων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "ptolemaida",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_3div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "skydra",
+      "edessa"
+     ]
+    },
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "skydra",
+      "flamouria"
+     ]
+    },
+    {
+     "unit": "gr_6div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.05,
+       40.8
+      ],
+      [
+       22.022,
+       40.813
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.9503,
+       40.8407
+      ],
+      [
+       21.9324,
+       40.8228
+      ],
+      [
+       21.985,
+       40.8
+      ],
+      [
+       22.0036,
+       40.8055
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       21.846,
+       40.813
+      ],
+      [
+       21.8565,
+       40.8056
+      ],
+      [
+       21.8708,
+       40.7964
+      ],
+      [
+       21.858,
+       40.789
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "skydra",
+     "edessa",
+     "flamouria",
+     "kozani"
+    ],
+    "turkish": [
+     "agras",
+     "agia_paraskevi",
+     "nisi",
+     "vryta",
+     "panagitsa",
+     "zervi",
+     "tsegani",
+     "xanthogeia",
+     "drosia",
+     "arnissa",
+     "kelli",
+     "kirli_derven",
+     "amyntaio",
+     "ptolemaida",
+     "komanos"
+    ]
+   },
+   "hot": [
+    "agras"
+   ],
+   "frame": [
+    "skydra",
+    "edessa",
+    "agras",
+    "karydia",
+    "arnissa",
+    "kelli",
+    "kato_grammatiko",
+    "komanos",
+    "kozani"
+   ]
+  },
+  {
+   "date_os": "1912-11-02",
+   "time_el": "ημέρα",
+   "title_el": "Ο Άγρας (Βλάδοβο)",
+   "text_el": "Στις 2 Νοεμβρίου η 6η Μεραρχία του συνταγματάρχη Κωνσταντίνου Μηλιώτη-Κομνηνού, με το 1ο Σύνταγμα Ευζώνων μπροστά, απέκρουσε τις οθωμανικές επιθέσεις στα υψώματα του Βλάδοβου και έδιωξε τις προφυλακές από τον Άγρα· αυτές τραβήχτηκαν δυτικά, προς το Νησί. Η 3η Μεραρχία του υποστράτηγου Κωνσταντίνου Δαμιανού ξεκίνησε από την Έδεσσα για το Τέχοβο (Καρυδιά) και η 4η του υποστράτηγου Κωνσταντίνου Μοσχόπουλου ανέβηκε από τη Φλαμουριά στις πλαγιές του Βερμίου, προς το Κάτω Γραμματικό. Την ίδια μέρα το Γενικό Στρατηγείο διέλυσε το Τμήμα Στρατιάς Κοζάνης: ο συνταγματάρχης Στέφανος Γεννάδης κράτησε τη διοίκηση της 5ης Μεραρχίας, με διαταγή να βαδίσει βόρεια, προς τα Καϊλάρια. Από την Αθήνα ζητούσαν να επισπευσθεί η προέλαση προς το Μοναστήρι.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο (Διάδοχος)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "skydra",
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "skydra",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 22.003,
+     "lat": 40.832,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.958,
+     "lat": 40.728,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "agras",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_evz1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.988,
+     "lat": 40.812,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_cav1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 22.022,
+     "lat": 40.8,
+     "status": "holding"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kozani",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fwd",
+     "side": "turkish",
+     "name_el": "Οθωμ. προφυλακές",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "nisi",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_north",
+     "side": "turkish",
+     "name_el": "Βόρειο οθωμ. απόσπασμα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "agia_paraskevi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_18div",
+     "side": "turkish",
+     "name_el": "18η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arnissa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bns",
+     "side": "turkish",
+     "name_el": "Τάγματα Δροσιάς–Ροσίλοβου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.862,
+     "lat": 40.801,
+     "status": "holding"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Οθωμ. πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 21.847,
+     "lat": 40.797,
+     "status": "holding"
+    },
+    {
+     "id": "tr_kelli",
+     "side": "turkish",
+     "name_el": "Φρουρά Γκορνιτσόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kelli",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kleidi",
+     "side": "turkish",
+     "name_el": "Φρουρά Κιρλί Δερβέν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kirli_derven",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kailar",
+     "side": "turkish",
+     "name_el": "Οθωμ. δυνάμεις Καϊλαρίων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "ptolemaida",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_evz1",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       22.022,
+       40.813
+      ],
+      [
+       22.0036,
+       40.8055
+      ],
+      [
+       21.988,
+       40.812
+      ]
+     ]
+    },
+    {
+     "unit": "tr_fwd",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "agras",
+      "nisi"
+     ]
+    },
+    {
+     "unit": "gr_3div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "edessa",
+      "karydia"
+     ]
+    },
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "flamouria",
+      "kato_grammatiko"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.9503,
+       40.8407
+      ],
+      [
+       21.9324,
+       40.8228
+      ],
+      [
+       21.9155,
+       40.7988
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       21.846,
+       40.813
+      ],
+      [
+       21.8565,
+       40.8056
+      ],
+      [
+       21.8708,
+       40.7964
+      ],
+      [
+       21.858,
+       40.789
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "skydra",
+     "edessa",
+     "flamouria",
+     "kozani",
+     "agras",
+     "agras_station"
+    ],
+    "turkish": [
+     "agia_paraskevi",
+     "nisi",
+     "vryta",
+     "panagitsa",
+     "zervi",
+     "tsegani",
+     "xanthogeia",
+     "drosia",
+     "arnissa",
+     "kelli",
+     "kirli_derven",
+     "amyntaio",
+     "ptolemaida",
+     "komanos"
+    ]
+   },
+   "hot": [
+    "agras"
+   ],
+   "frame": [
+    "edessa",
+    "agras",
+    "karydia",
+    "nisi",
+    "vryta",
+    "flamouria",
+    "kato_grammatiko",
+    "arnissa"
+   ]
+  },
+  {
+   "date_os": "1912-11-03",
+   "time_el": "ημέρα",
+   "title_el": "Η γραμμή Τέχοβο – Βλάδοβο – Γραμματικό",
+   "text_el": "Ως τις 3 Νοεμβρίου οι τρεις μεραρχίες είχαν απλωθεί σε μέτωπο περίπου 15 χιλιομέτρων με κατεύθυνση δυτικά: δεξιά η 3η στο Τέχοβο (Καρυδιά), στο κέντρο η 6η στο Βλάδοβο, αριστερά η 4η στο Κάτω Γραμματικό, με στόχο τη νοτιοδυτική άκρη της λίμνης. Η 3η καθάρισε τα γύρω υψώματα, ανάμεσά τους τη θέση Αγία Παρασκευή, ενώ οι Οθωμανοί κρατούσαν πιο πίσω το Νησί και το Όσλοβο (Παναγίτσα). Η 4η, αφού απέκρουσε μικρές αντιστάσεις γύρω από το Γραμματικό, συγκρούστηκε με οθωμανική οπισθοφυλακή στην Κατράνιτσα (Πύργοι), νοτιοανατολικά της λίμνης. Η 1η Μεραρχία προχώρησε ως τον Άγρα, σε εφεδρεία. Ο κύριος όγκος των Οθωμανών, τρία πλήρη τάγματα, περίμενε οχυρωμένος στα υψώματα της Δροσιάς και του Ροσίλοβου (Ξανθόγεια), ανατολικά του Οστρόβου.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο (Διάδοχος)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "skydra",
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "agras",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "karydia",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "agras_station",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.962,
+     "lat": 40.806,
+     "status": "holding"
+    },
+    {
+     "id": "gr_cav1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.99,
+     "lat": 40.797,
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.865,
+     "lat": 40.69,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.773,
+     "lat": 40.395,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_north",
+     "side": "turkish",
+     "name_el": "Βόρειο οθωμ. απόσπασμα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.885,
+     "lat": 40.85,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_fwd",
+     "side": "turkish",
+     "name_el": "Οθωμ. προφυλακές",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "nisi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kat",
+     "side": "turkish",
+     "name_el": "Οπισθοφυλακή Κατράνιτσας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "pyrgoi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_18div",
+     "side": "turkish",
+     "name_el": "18η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arnissa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bns",
+     "side": "turkish",
+     "name_el": "Τάγματα Δροσιάς–Ροσίλοβου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.862,
+     "lat": 40.801,
+     "status": "holding"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Οθωμ. πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 21.847,
+     "lat": 40.797,
+     "status": "holding"
+    },
+    {
+     "id": "tr_kelli",
+     "side": "turkish",
+     "name_el": "Φρουρά Γκορνιτσόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kelli",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kleidi",
+     "side": "turkish",
+     "name_el": "Φρουρά Κιρλί Δερβέν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kirli_derven",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kailar",
+     "side": "turkish",
+     "name_el": "Οθωμ. δυνάμεις Καϊλαρίων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "ptolemaida",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_3div",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "karydia",
+      "agia_paraskevi"
+     ]
+    },
+    {
+     "unit": "tr_north",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.9503,
+       40.8407
+      ],
+      [
+       21.885,
+       40.85
+      ]
+     ]
+    },
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "kato_grammatiko",
+      "pyrgoi"
+     ]
+    },
+    {
+     "unit": "gr_1div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "skydra",
+      "edessa",
+      "agras"
+     ]
+    },
+    {
+     "unit": "gr_5div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       21.789,
+       40.3007
+      ],
+      [
+       21.773,
+       40.395
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       21.9567,
+       40.845
+      ],
+      [
+       21.9503,
+       40.8407
+      ],
+      [
+       21.97,
+       40.812
+      ],
+      [
+       21.9809,
+       40.8098
+      ],
+      [
+       21.93,
+       40.75
+      ],
+      [
+       21.8917,
+       40.7069
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.8488,
+       40.8515
+      ],
+      [
+       21.9324,
+       40.8228
+      ],
+      [
+       21.9155,
+       40.7988
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       21.846,
+       40.813
+      ],
+      [
+       21.8565,
+       40.8056
+      ],
+      [
+       21.8708,
+       40.7964
+      ],
+      [
+       21.858,
+       40.789
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "skydra",
+     "edessa",
+     "flamouria",
+     "kozani",
+     "agras",
+     "agras_station",
+     "karydia",
+     "agia_paraskevi",
+     "kato_grammatiko"
+    ],
+    "turkish": [
+     "nisi",
+     "vryta",
+     "panagitsa",
+     "zervi",
+     "tsegani",
+     "xanthogeia",
+     "drosia",
+     "arnissa",
+     "kelli",
+     "kirli_derven",
+     "amyntaio",
+     "ptolemaida",
+     "komanos",
+     "peraia",
+     "pyrgoi"
+    ]
+   },
+   "hot": [
+    "karydia",
+    "pyrgoi"
+   ],
+   "frame": [
+    "karydia",
+    "agras",
+    "nisi",
+    "panagitsa",
+    "arnissa",
+    "kato_grammatiko",
+    "pyrgoi"
+   ]
+  },
+  {
+   "date_os": "1912-11-04",
+   "time": "12:00",
+   "title_el": "Ο Κόμανος και η Μαυροπηγή",
+   "text_el": "Νοτιότερα, η 5η Μεραρχία του Γεννάδη βάδισε από την Κοζάνη προς τα Καϊλάρια. Το μεσημέρι της 3ης Νοεμβρίου ο ουλαμός ιππικού της εμπροσθοφυλακής μπήκε στον Κόμανο, αλλά γύρισε πίσω όταν έφτασαν ισχυρές οθωμανικές δυνάμεις από τα Καϊλάρια. Στις 16:00 το 22ο Σύνταγμα, μαζί με το 23ο, επιτέθηκε στη Μαυροπηγή και στον Κόμανο ως το βράδυ, χωρίς αποτέλεσμα. Τα ξημερώματα της 4ης η μάχη ξανάρχισε. Το 23ο είχε βαριές απώλειες και ο διοικητής του τραυματίστηκε σοβαρά· ο Γεννάδης έριξε δύο εφεδρικά τάγματα και οι εύζωνοι του 4ου Τάγματος όρμησαν με τη λόγχη. Ως το μεσημέρι πάρθηκαν και τα δύο χωριά και οι Οθωμανοί έφυγαν αφήνοντας δύο πυροβόλα. Οι Έλληνες είχαν 352 νεκρούς και τραυματίες, κυρίως από το 23ο.",
+   "units": [
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.762,
+     "lat": 40.428,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_22",
+     "side": "greek",
+     "name_el": "22ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.736,
+     "lat": 40.441,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_23",
+     "side": "greek",
+     "name_el": "23ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.762,
+     "lat": 40.445,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_evz4",
+     "side": "greek",
+     "name_el": "4ο Τάγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.776,
+     "lat": 40.449,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_kailar",
+     "side": "turkish",
+     "name_el": "Οθωμ. δυνάμεις Καϊλαρίων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.74,
+     "lat": 40.47,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο (Διάδοχος)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "edessa",
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "agras",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "karydia",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "agras_station",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_evz1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.945,
+     "lat": 40.802,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_cav1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.975,
+     "lat": 40.797,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.865,
+     "lat": 40.69,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_north",
+     "side": "turkish",
+     "name_el": "Βόρειο οθωμ. απόσπασμα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "panagitsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_fwd",
+     "side": "turkish",
+     "name_el": "Οθωμ. προφυλακές",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "nisi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kat",
+     "side": "turkish",
+     "name_el": "Οπισθοφυλακή Κατράνιτσας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "pyrgoi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_18div",
+     "side": "turkish",
+     "name_el": "18η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arnissa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bns",
+     "side": "turkish",
+     "name_el": "Τάγματα Δροσιάς–Ροσίλοβου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.862,
+     "lat": 40.801,
+     "status": "holding"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Οθωμ. πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 21.847,
+     "lat": 40.797,
+     "status": "holding"
+    },
+    {
+     "id": "tr_kelli",
+     "side": "turkish",
+     "name_el": "Φρουρά Γκορνιτσόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kelli",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kleidi",
+     "side": "turkish",
+     "name_el": "Φρουρά Κιρλί Δερβέν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kirli_derven",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_22",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       21.745,
+       40.425
+      ],
+      [
+       21.7342,
+       40.4497
+      ]
+     ]
+    },
+    {
+     "unit": "gr_23",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       21.765,
+       40.425
+      ],
+      [
+       21.7631,
+       40.455
+      ]
+     ]
+    },
+    {
+     "unit": "gr_evz4",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       21.782,
+       40.43
+      ],
+      [
+       21.77,
+       40.457
+      ]
+     ]
+    },
+    {
+     "unit": "tr_kailar",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "komanos",
+      "ptolemaida"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.722,
+       40.452
+      ],
+      [
+       21.7342,
+       40.4497
+      ],
+      [
+       21.7631,
+       40.455
+      ],
+      [
+       21.775,
+       40.46
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "skydra",
+     "edessa",
+     "flamouria",
+     "kozani",
+     "agras",
+     "agras_station",
+     "karydia",
+     "agia_paraskevi",
+     "kato_grammatiko",
+     "mavropigi",
+     "komanos"
+    ],
+    "turkish": [
+     "nisi",
+     "vryta",
+     "panagitsa",
+     "zervi",
+     "tsegani",
+     "xanthogeia",
+     "drosia",
+     "arnissa",
+     "kelli",
+     "kirli_derven",
+     "amyntaio",
+     "ptolemaida",
+     "peraia",
+     "pyrgoi"
+    ]
+   },
+   "hot": [
+    "komanos",
+    "mavropigi"
+   ],
+   "frame": [
+    "kozani",
+    "mavropigi",
+    "komanos",
+    "ptolemaida"
+   ]
+  },
+  {
+   "date_os": "1912-11-04",
+   "time_el": "πρωί – βράδυ",
+   "title_el": "Τα υψώματα νοτιοανατολικά του Οστρόβου",
+   "text_el": "Την ίδια μέρα η 6η Μεραρχία κινήθηκε από το Βλάδοβο προς το Όστροβο πάνω στην αμαξιτή οδό, με εμπροσθοφυλακή το 18ο Σύνταγμα, τρεις ημιλαρχίες ιππικού και το 1ο Σύνταγμα Ευζώνων. Οι συγκρούσεις άρχισαν το πρωί και κράτησαν ως το βράδυ. Το απόγευμα η εμπροσθοφυλακή έφτασε στη γραμμή υψωμάτων νοτιοανατολικά της κωμόπολης, δέχτηκε αντεπιθέσεις και πυρά πυροβολικού και υποχώρησε εν μέρει· με ενισχύσεις της μεραρχίας ανέκτησε τις θέσεις της. Νοτιότερα η 4η Μεραρχία κατέλαβε το απόγευμα τα Κότσανα (Περαία) και την Κατράνιτσα και προώθησε τμήματα στα ίδια υψώματα, σε απόσταση βολής από τις οθωμανικές θέσεις. Μια περίπολος ιππικού που αναζητούσε επαφή με τους Σέρβους έπεσε σε ενέδρα στη θέση Μπόφτσα και σκοτώθηκαν δύο ιππείς.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο (Διάδοχος)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "edessa",
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "agras",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "vryta",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_18",
+     "side": "greek",
+     "name_el": "18ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "heights_se",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_evz1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.874,
+     "lat": 40.789,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_cav1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.895,
+     "lat": 40.79,
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.84,
+     "lat": 40.742,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "karydia",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "komanos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_18div",
+     "side": "turkish",
+     "name_el": "18η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arnissa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bns",
+     "side": "turkish",
+     "name_el": "Τάγματα Δροσιάς–Ροσίλοβου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.862,
+     "lat": 40.799,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Οθωμ. πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 21.847,
+     "lat": 40.797,
+     "status": "firing"
+    },
+    {
+     "id": "tr_fwd",
+     "side": "turkish",
+     "name_el": "Οθωμ. προφυλακές",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "nisi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_north",
+     "side": "turkish",
+     "name_el": "Βόρειο οθωμ. απόσπασμα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "panagitsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kat",
+     "side": "turkish",
+     "name_el": "Οπισθοφυλακή Κατράνιτσας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.8,
+     "lat": 40.69,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_kelli",
+     "side": "turkish",
+     "name_el": "Φρουρά Γκορνιτσόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kelli",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kleidi",
+     "side": "turkish",
+     "name_el": "Φρουρά Κιρλί Δερβέν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kirli_derven",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kailar",
+     "side": "turkish",
+     "name_el": "Οθωμ. δυνάμεις Καϊλαρίων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "ptolemaida",
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_6div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "agras_station",
+      "vryta"
+     ]
+    },
+    {
+     "unit": "gr_18",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "vryta",
+      "heights_se"
+     ]
+    },
+    {
+     "unit": "gr_evz1",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       21.9155,
+       40.7988
+      ],
+      [
+       21.874,
+       40.789
+      ]
+     ]
+    },
+    {
+     "unit": "tr_bns",
+     "side": "turkish",
+     "kind": "sortie",
+     "path": [
+      [
+       21.862,
+       40.801
+      ],
+      [
+       21.857,
+       40.789
+      ]
+     ]
+    },
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "kato_grammatiko",
+      "peraia"
+     ]
+    },
+    {
+     "unit": "tr_kat",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.8339,
+       40.6697
+      ],
+      [
+       21.8,
+       40.69
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       21.826,
+       40.738
+      ],
+      [
+       21.845,
+       40.765
+      ],
+      [
+       21.852,
+       40.785
+      ],
+      [
+       21.875,
+       40.789
+      ],
+      [
+       21.89,
+       40.795
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       21.846,
+       40.813
+      ],
+      [
+       21.8565,
+       40.8056
+      ],
+      [
+       21.8708,
+       40.7964
+      ],
+      [
+       21.858,
+       40.793
+      ],
+      [
+       21.845,
+       40.792
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "skydra",
+     "edessa",
+     "flamouria",
+     "kozani",
+     "agras",
+     "agras_station",
+     "karydia",
+     "agia_paraskevi",
+     "kato_grammatiko",
+     "mavropigi",
+     "komanos",
+     "vryta",
+     "heights_se",
+     "peraia",
+     "pyrgoi"
+    ],
+    "turkish": [
+     "nisi",
+     "panagitsa",
+     "zervi",
+     "tsegani",
+     "xanthogeia",
+     "drosia",
+     "arnissa",
+     "kelli",
+     "kirli_derven",
+     "amyntaio",
+     "ptolemaida"
+    ]
+   },
+   "hot": [
+    "heights_se",
+    "drosia"
+   ],
+   "frame": [
+    "vryta",
+    "drosia",
+    "xanthogeia",
+    "arnissa",
+    "heights_se",
+    "peraia",
+    "pyrgoi",
+    "kato_grammatiko"
+   ]
+  },
+  {
+   "date_os": "1912-11-04",
+   "time_el": "ημέρα και νύχτα 4/5 Νοεμβρίου",
+   "title_el": "Το Νησί και η νυχτερινή έφοδος",
+   "text_el": "Στη βόρεια πτέρυγα, η 3η Μεραρχία πήρε διαταγή να προχωρήσει από το Τέχοβο προς το Όσλοβο (Παναγίτσα) και τη Ζέρβη. Στο Νησί, στον δρόμο για το Όστροβο, συνάντησε ισχυρή αντίσταση και σφοδρά πυρά· συμπτύχθηκε και έστειλε μόνο αναγνωριστικά τμήματα ως το βλαχοχώρι Πατετσίν (Πάτημα). Στο κέντρο, μετά το σκοτάδι, το 1ο Σύνταγμα Ευζώνων επιχείρησε νυχτερινή έφοδο στα υψώματα της Δροσιάς και του Ροσίλοβου. Τα τρία οθωμανικά τάγματα αντέδρασαν λυσσωδώς και η έφοδος δεν πέτυχε. Το Γενικό Στρατηγείο παρακολουθούσε από την Έδεσσα και η 1η Μεραρχία έμενε σε εφεδρεία στον Άγρα. Τη νύχτα οι Έλληνες κρατούσαν τα υψώματα νοτιοανατολικά της κωμόπολης και οι Οθωμανοί τα ανατολικά και βορειοανατολικά.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο (Διάδοχος)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "edessa",
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "agras",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.948,
+     "lat": 40.836,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_3rec",
+     "side": "greek",
+     "name_el": "Αναγνωρ. τμήματα 3ης",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "patima",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "vryta",
+     "status": "holding"
+    },
+    {
+     "id": "gr_18",
+     "side": "greek",
+     "name_el": "18ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "heights_se",
+     "status": "holding"
+    },
+    {
+     "id": "gr_evz1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.868,
+     "lat": 40.792,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_cav1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.895,
+     "lat": 40.79,
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.84,
+     "lat": 40.742,
+     "status": "holding"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "komanos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_18div",
+     "side": "turkish",
+     "name_el": "18η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "arnissa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bns",
+     "side": "turkish",
+     "name_el": "Τάγματα Δροσιάς–Ροσίλοβου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.862,
+     "lat": 40.801,
+     "status": "holding"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Οθωμ. πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 21.847,
+     "lat": 40.797,
+     "status": "firing"
+    },
+    {
+     "id": "tr_fwd",
+     "side": "turkish",
+     "name_el": "Οθωμ. προφυλακές",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "nisi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_north",
+     "side": "turkish",
+     "name_el": "Βόρειο οθωμ. απόσπασμα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "panagitsa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kat",
+     "side": "turkish",
+     "name_el": "Οπισθοφυλακή Κατράνιτσας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "maniaki",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_kelli",
+     "side": "turkish",
+     "name_el": "Φρουρά Γκορνιτσόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kelli",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kleidi",
+     "side": "turkish",
+     "name_el": "Φρουρά Κιρλί Δερβέν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kirli_derven",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_3div",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       21.9567,
+       40.845
+      ],
+      [
+       21.938,
+       40.83
+      ]
+     ]
+    },
+    {
+     "unit": "gr_3rec",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "karydia",
+      "patima"
+     ]
+    },
+    {
+     "unit": "gr_evz1",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       21.874,
+       40.789
+      ],
+      [
+       21.864,
+       40.799
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       21.826,
+       40.738
+      ],
+      [
+       21.845,
+       40.765
+      ],
+      [
+       21.852,
+       40.785
+      ],
+      [
+       21.875,
+       40.789
+      ],
+      [
+       21.89,
+       40.795
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.8488,
+       40.8515
+      ],
+      [
+       21.9324,
+       40.8228
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       21.846,
+       40.813
+      ],
+      [
+       21.8565,
+       40.8056
+      ],
+      [
+       21.8708,
+       40.7964
+      ],
+      [
+       21.858,
+       40.793
+      ],
+      [
+       21.845,
+       40.792
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "skydra",
+     "edessa",
+     "flamouria",
+     "kozani",
+     "agras",
+     "agras_station",
+     "karydia",
+     "agia_paraskevi",
+     "kato_grammatiko",
+     "mavropigi",
+     "komanos",
+     "vryta",
+     "heights_se",
+     "peraia",
+     "pyrgoi"
+    ],
+    "turkish": [
+     "nisi",
+     "panagitsa",
+     "zervi",
+     "tsegani",
+     "xanthogeia",
+     "drosia",
+     "arnissa",
+     "kelli",
+     "kirli_derven",
+     "amyntaio",
+     "ptolemaida"
+    ]
+   },
+   "hot": [
+    "nisi",
+    "drosia"
+   ],
+   "frame": [
+    "karydia",
+    "patima",
+    "panagitsa",
+    "nisi",
+    "xanthogeia",
+    "drosia",
+    "arnissa",
+    "heights_se"
+   ]
+  },
+  {
+   "date_os": "1912-11-05",
+   "time_el": "πρωί – μεσημέρι",
+   "title_el": "Οι εύζωνοι στο Όστροβο",
+   "text_el": "Το πρωί της 5ης Νοεμβρίου η επίθεση γενικεύτηκε. Οι Οθωμανοί άρχισαν να συμπτύσσονται βορειοδυτικά, προς τα στενά του Γκορνιτσόβου, και ως το μεσημέρι οι Έλληνες είχαν επικρατήσει. Το 1ο Σύνταγμα Ευζώνων, με τους οκτώ λόχους του, μπήκε πρώτο στο Όστροβο και η 6η Μεραρχία κατέλαβε την κωμόπολη. Η μάχη κόστισε τρεις νεκρούς, τον Ιωάννη Αλεξανδρόπουλο, τον Ανδρέα Καρατζά και τον Βασίλειο Ντεντάκη, και δεκάδες τραυματίες. Βόρεια, η 3η Μεραρχία εξουδετέρωσε τις θέσεις γύρω από τη Ζέρβη και στράφηκε προς την Τσέγανη (Άγιο Αθανάσιο). Νότια της λίμνης η 4η έφτασε το βράδυ στην Κολάρτσα (Μανιάκι), ενώ η 5η, περνώντας από τα Καϊλάρια που είχαν εγκαταλείψει οι Οθωμανοί, προχώρησε ως το Τσαλτζιλάρ (Φιλώτας).",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο (Διάδοχος)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "edessa",
+     "status": "holding"
+    },
+    {
+     "id": "gr_1div",
+     "side": "greek",
+     "name_el": "1η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "agras",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_evz1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "arnissa",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.846,
+     "lat": 40.799,
+     "status": "holding"
+    },
+    {
+     "id": "gr_18",
+     "side": "greek",
+     "name_el": "18ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "xanthogeia",
+     "status": "holding"
+    },
+    {
+     "id": "gr_cav1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.858,
+     "lat": 40.786,
+     "status": "holding"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "zervi",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "maniaki",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "filotas",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_18div",
+     "side": "turkish",
+     "name_el": "18η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.735,
+     "lat": 40.8,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_bns",
+     "side": "turkish",
+     "name_el": "Τάγματα Δροσιάς–Ροσίλοβου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.775,
+     "lat": 40.818,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Οθωμ. πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 21.79,
+     "lat": 40.822,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_north",
+     "side": "turkish",
+     "name_el": "Βόρειο οθωμ. απόσπασμα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "tsegani",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_kat",
+     "side": "turkish",
+     "name_el": "Οπισθοφυλακή Κατράνιτσας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "vegora",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_kelli",
+     "side": "turkish",
+     "name_el": "Φρουρά Γκορνιτσόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kelli",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kleidi",
+     "side": "turkish",
+     "name_el": "Φρουρά Κιρλί Δερβέν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kirli_derven",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_evz1",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       21.868,
+       40.792
+      ],
+      [
+       21.8333,
+       40.8
+      ]
+     ]
+    },
+    {
+     "unit": "gr_18",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "heights_se",
+      "drosia",
+      "xanthogeia"
+     ]
+    },
+    {
+     "unit": "tr_18div",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.8333,
+       40.8
+      ],
+      [
+       21.805,
+       40.818
+      ],
+      [
+       21.765,
+       40.814
+      ],
+      [
+       21.735,
+       40.8
+      ]
+     ]
+    },
+    {
+     "unit": "gr_3div",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "karydia",
+      "patima",
+      "panagitsa",
+      "zervi"
+     ]
+    },
+    {
+     "unit": "tr_north",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "zervi",
+      "tsegani"
+     ]
+    },
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       21.822,
+       40.738
+      ],
+      [
+       21.83,
+       40.71
+      ],
+      [
+       21.8,
+       40.695
+      ],
+      [
+       21.7749,
+       40.6918
+      ]
+     ]
+    },
+    {
+     "unit": "gr_5div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "komanos",
+      "ptolemaida",
+      "filotas"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       21.8194,
+       40.8569
+      ],
+      [
+       21.8333,
+       40.8
+      ],
+      [
+       21.822,
+       40.738
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "skydra",
+     "edessa",
+     "flamouria",
+     "kozani",
+     "agras",
+     "agras_station",
+     "karydia",
+     "agia_paraskevi",
+     "kato_grammatiko",
+     "mavropigi",
+     "komanos",
+     "vryta",
+     "heights_se",
+     "peraia",
+     "pyrgoi",
+     "nisi",
+     "patima",
+     "panagitsa",
+     "zervi",
+     "xanthogeia",
+     "drosia",
+     "arnissa",
+     "arnissa_station",
+     "maniaki",
+     "ptolemaida",
+     "filotas"
+    ],
+    "turkish": [
+     "tsegani",
+     "kelli",
+     "kirli_derven",
+     "amyntaio",
+     "vegora",
+     "vevi"
+    ]
+   },
+   "hot": [
+    "arnissa"
+   ],
+   "frame": [
+    "zervi",
+    "tsegani",
+    "arnissa",
+    "drosia",
+    "peraia",
+    "maniaki",
+    "filotas"
+   ]
+  },
+  {
+   "date_os": "1912-11-06",
+   "time": "13:00",
+   "title_el": "Η γέφυρα της Βέγορας και το Σόροβιτς",
+   "text_el": "Το πρωί της 6ης Νοεμβρίου το Γενικό Στρατηγείο μεταφέρθηκε στον σταθμό του Οστρόβου. Στις 07:00 η 4η Μεραρχία ξεκίνησε από την Κολάρτσα κατά μήκος της λίμνης. Το ιππικό της πήρε ύστερα από σκληρή μάχη τη γέφυρα της Βέγορας και πριν από το μεσημέρι η μεραρχία συγκεντρώθηκε στα υψώματα ανάμεσα στη Βέγορα και το Αμύνταιο· ιππείς της 4ης και της 5ης έδιωξαν μια οθωμανική έφιππη περίπολο. Στη 13:00 η 4η μπήκε στο Σόροβιτς (Αμύνταιο), που είχε χαθεί μετά τις 24 Οκτωβρίου. Βόρεια της λίμνης η 6η Μεραρχία βάδιζε προς το Γκορνίτσοβο (Κέλλη) με εμπροσθοφυλακή το 1ο Σύνταγμα Ιππικού. Το μεσημέρι, ανατολικά του χωριού, οι ιππείς δέχτηκαν επίθεση από οθωμανικό τμήμα και η μεραρχία έριξε στη μάχη το 17ο Σύνταγμα.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο (Διάδοχος)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "arnissa_station",
+     "status": "holding"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.735,
+     "lat": 40.812,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_cav1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.703,
+     "lat": 40.789,
+     "status": "holding"
+    },
+    {
+     "id": "gr_17",
+     "side": "greek",
+     "name_el": "17ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.715,
+     "lat": 40.796,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_evz1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.75,
+     "lat": 40.818,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "tsegani",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "amyntaio",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_4cav",
+     "side": "greek",
+     "name_el": "Ιππικό 4ης Μεραρχίας",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "at": "vegora",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.69,
+     "lat": 40.648,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_kelli",
+     "side": "turkish",
+     "name_el": "Φρουρά Γκορνιτσόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kelli",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_18div",
+     "side": "turkish",
+     "name_el": "18η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.655,
+     "lat": 40.775,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_kat",
+     "side": "turkish",
+     "name_el": "Οπισθοφυλακή Κατράνιτσας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.655,
+     "lat": 40.715,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_kleidi",
+     "side": "turkish",
+     "name_el": "Φρουρά Κιρλί Δερβέν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kirli_derven",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "maniaki",
+      "vegora",
+      "amyntaio"
+     ]
+    },
+    {
+     "unit": "gr_4cav",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       21.7749,
+       40.6918
+      ],
+      [
+       21.7161,
+       40.6811
+      ]
+     ]
+    },
+    {
+     "unit": "tr_kat",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.7161,
+       40.6811
+      ],
+      [
+       21.6797,
+       40.6897
+      ],
+      [
+       21.655,
+       40.715
+      ]
+     ]
+    },
+    {
+     "unit": "gr_6div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       21.8333,
+       40.8
+      ],
+      [
+       21.805,
+       40.818
+      ],
+      [
+       21.765,
+       40.814
+      ],
+      [
+       21.735,
+       40.812
+      ]
+     ]
+    },
+    {
+     "unit": "gr_17",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       21.735,
+       40.805
+      ],
+      [
+       21.6889,
+       40.7867
+      ]
+     ]
+    },
+    {
+     "unit": "tr_kelli",
+     "side": "turkish",
+     "kind": "sortie",
+     "path": [
+      [
+       21.6889,
+       40.7867
+      ],
+      [
+       21.703,
+       40.789
+      ]
+     ]
+    },
+    {
+     "unit": "gr_3div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "zervi",
+      "tsegani"
+     ]
+    },
+    {
+     "unit": "gr_5div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       21.7075,
+       40.6247
+      ],
+      [
+       21.69,
+       40.648
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "skydra",
+     "edessa",
+     "flamouria",
+     "kozani",
+     "agras",
+     "agras_station",
+     "karydia",
+     "agia_paraskevi",
+     "kato_grammatiko",
+     "mavropigi",
+     "komanos",
+     "vryta",
+     "heights_se",
+     "peraia",
+     "pyrgoi",
+     "nisi",
+     "patima",
+     "panagitsa",
+     "zervi",
+     "xanthogeia",
+     "drosia",
+     "arnissa",
+     "arnissa_station",
+     "maniaki",
+     "ptolemaida",
+     "filotas",
+     "tsegani",
+     "vegora",
+     "amyntaio"
+    ],
+    "turkish": [
+     "kelli",
+     "kirli_derven",
+     "vevi",
+     "xino_nero",
+     "sotiras"
+    ]
+   },
+   "hot": [
+    "vegora",
+    "kelli"
+   ],
+   "frame": [
+    "arnissa_station",
+    "tsegani",
+    "kelli",
+    "kirli_derven",
+    "amyntaio",
+    "vegora",
+    "maniaki",
+    "filotas"
+   ]
+  },
+  {
+   "date_os": "1912-11-06",
+   "time": "14:30",
+   "title_el": "Η στενωπός του Κιρλί Δερβέν",
+   "text_el": "Από το Αμύνταιο η 4η Μεραρχία έστειλε τμήματα προς τη στενωπό του Κλειδιού (Κιρλί Δερβέν). Στις 14:30 οθωμανικά πολυβόλα άνοιξαν πυρ από τα υψώματα γύρω από το στενό. Η μεραρχία επιτέθηκε με δύο τάγματα στην πρώτη γραμμή και δύο πυροβολαρχίες σε υποστήριξη· οι Οθωμανοί αντιστάθηκαν λίγο και τραβήχτηκαν στο εσωτερικό της στενωπού. Στις 15:00 η κεφαλή της 5ης Μεραρχίας, που είχε ξεκινήσει στις 11:00 στον δρόμο Πτολεμαΐδας–Βεύης, έφτασε στη διακλάδωση προς το Αμύνταιο και δέχτηκε αραιά πυρά πυροβολικού· το βράδυ συγκεντρώθηκε στο Ξινό Νερό και στον Σωτήρα. Στο Γκορνίτσοβο το 17ο Σύνταγμα έτρεψε τους Οθωμανούς σε φυγή προς τα δυτικά και ως το βράδυ η 6η Μεραρχία εγκαταστάθηκε στο χωριό.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο (Διάδοχος)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "arnissa_station",
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "amyntaio",
+     "status": "holding"
+    },
+    {
+     "id": "gr_4bns",
+     "side": "greek",
+     "name_el": "Δύο τάγματα 4ης",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.641,
+     "lat": 40.737,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_4art",
+     "side": "greek",
+     "name_el": "Πυροβολικό 4ης Μεραρχίας",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 21.662,
+     "lat": 40.712,
+     "status": "firing"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "xino_nero",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "kelli",
+     "status": "holding"
+    },
+    {
+     "id": "gr_17",
+     "side": "greek",
+     "name_el": "17ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.676,
+     "lat": 40.784,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_cav1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.668,
+     "lat": 40.79,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_evz1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ευζώνων",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.7,
+     "lat": 40.795,
+     "status": "holding"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.735,
+     "lat": 40.818,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_kleidi",
+     "side": "turkish",
+     "name_el": "Φρουρά Κιρλί Δερβέν",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.624,
+     "lat": 40.757,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_kelli",
+     "side": "turkish",
+     "name_el": "Φρουρά Γκορνιτσόβου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.648,
+     "lat": 40.776,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_18div",
+     "side": "turkish",
+     "name_el": "18η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "vevi",
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_4bns",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "amyntaio",
+      "kirli_derven"
+     ]
+    },
+    {
+     "unit": "tr_kleidi",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.6293,
+       40.7474
+      ],
+      [
+       21.624,
+       40.757
+      ]
+     ]
+    },
+    {
+     "unit": "gr_5div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       21.69,
+       40.648
+      ],
+      [
+       21.665,
+       40.672
+      ],
+      [
+       21.6233,
+       40.6892
+      ]
+     ]
+    },
+    {
+     "unit": "gr_17",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       21.703,
+       40.79
+      ],
+      [
+       21.6889,
+       40.7867
+      ],
+      [
+       21.676,
+       40.784
+      ]
+     ]
+    },
+    {
+     "unit": "tr_kelli",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.6889,
+       40.7867
+      ],
+      [
+       21.648,
+       40.776
+      ]
+     ]
+    },
+    {
+     "unit": "gr_3div",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       21.7678,
+       40.8386
+      ],
+      [
+       21.735,
+       40.818
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.612,
+       40.752
+      ],
+      [
+       21.624,
+       40.757
+      ],
+      [
+       21.64,
+       40.758
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "skydra",
+     "edessa",
+     "flamouria",
+     "kozani",
+     "agras",
+     "agras_station",
+     "karydia",
+     "agia_paraskevi",
+     "kato_grammatiko",
+     "mavropigi",
+     "komanos",
+     "vryta",
+     "heights_se",
+     "peraia",
+     "pyrgoi",
+     "nisi",
+     "patima",
+     "panagitsa",
+     "zervi",
+     "xanthogeia",
+     "drosia",
+     "arnissa",
+     "arnissa_station",
+     "maniaki",
+     "ptolemaida",
+     "filotas",
+     "tsegani",
+     "vegora",
+     "amyntaio",
+     "kelli",
+     "xino_nero",
+     "sotiras"
+    ],
+    "turkish": [
+     "kirli_derven",
+     "vevi",
+     "vevi_station",
+     "florina"
+    ]
+   },
+   "hot": [
+    "kirli_derven",
+    "kelli"
+   ],
+   "frame": [
+    "kelli",
+    "kirli_derven",
+    "amyntaio",
+    "xino_nero",
+    "sotiras",
+    "vevi",
+    "lake_petron"
+   ]
+  },
+  {
+   "date_os": "1912-11-07",
+   "time": "14:30",
+   "title_el": "Μπάνιτσα και Φλώρινα",
+   "text_el": "Στις 7 Νοεμβρίου οι μεραρχίες συγκεντρώθηκαν στη Μπάνιτσα (Βεύη). Από την προηγουμένη πρόκριτοι της Φλώρινας είχαν ζητήσει από τον Γεννάδη στο Αμύνταιο να μπει ο ελληνικός στρατός, αφού το Μοναστήρι είχε πέσει στους Σέρβους. Το 1ο Σύνταγμα Ιππικού πέρασε από τον σταθμό της Μπάνιτσας και γύρω στις 11:00 πήρε τον σταθμό της Φλώρινας με 100 αιχμαλώτους, 12 ατμομηχανές και 300 βαγόνια. Το μεσημέρι ο επίλαρχος Ιωάννης Άρτης δέχτηκε την παράδοση από τον μητροπολίτη, τον μουφτή και τον ραβίνο, και στις 14:30 μπήκε το σύνταγμα του αντισυνταγματάρχη Ζαχαρακόπουλου. Περίπου 1.300 Οθωμανοί στρατιώτες αιχμαλωτίστηκαν στην πόλη· άλλη πηγή γράφει 3.000 αιχμαλώτους και 22 πυροβόλα. Το ιππικό καταδίωξε μια οθωμανική φάλαγγα από το Μοναστήρι ως το Πισοδέρι.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Γενικό Στρατηγείο (Διάδοχος)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "vevi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_3div",
+     "side": "greek",
+     "name_el": "3η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.628,
+     "lat": 40.781,
+     "status": "holding"
+    },
+    {
+     "id": "gr_6div",
+     "side": "greek",
+     "name_el": "6η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.632,
+     "lat": 40.766,
+     "status": "holding"
+    },
+    {
+     "id": "gr_4div",
+     "side": "greek",
+     "name_el": "4η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.606,
+     "lat": 40.757,
+     "status": "holding"
+    },
+    {
+     "id": "gr_5div",
+     "side": "greek",
+     "name_el": "5η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.627,
+     "lat": 40.742,
+     "status": "holding"
+    },
+    {
+     "id": "gr_artis",
+     "side": "greek",
+     "name_el": "Ίλη Άρτη",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "at": "florina",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_cav1",
+     "side": "greek",
+     "name_el": "1ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.355,
+     "lat": 40.786,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_florina",
+     "side": "turkish",
+     "name_el": "Φρουρά Φλώρινας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "florina",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_monastir",
+     "side": "turkish",
+     "name_el": "Φάλαγγα από το Μοναστήρι",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 21.32,
+     "lat": 40.79,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_18div",
+     "side": "turkish",
+     "name_el": "18η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.29,
+     "lat": 40.783,
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_artis",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "vevi_station",
+      "florina_station",
+      "florina"
+     ]
+    },
+    {
+     "unit": "gr_cav1",
+     "side": "greek",
+     "kind": "pursuit",
+     "via": [
+      "florina",
+      "pisoderi"
+     ]
+    },
+    {
+     "unit": "tr_monastir",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.39,
+       40.84
+      ],
+      [
+       21.37,
+       40.8
+      ],
+      [
+       21.32,
+       40.79
+      ],
+      [
+       21.248,
+       40.7871
+      ]
+     ]
+    },
+    {
+     "unit": "tr_18div",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.4089,
+       40.7828
+      ],
+      [
+       21.29,
+       40.783
+      ]
+     ]
+    },
+    {
+     "unit": "gr_4div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "amyntaio",
+      "kirli_derven",
+      "vevi"
+     ]
+    },
+    {
+     "unit": "gr_6div",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "kelli",
+      "vevi"
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "skydra",
+     "edessa",
+     "flamouria",
+     "kozani",
+     "agras",
+     "agras_station",
+     "karydia",
+     "agia_paraskevi",
+     "kato_grammatiko",
+     "mavropigi",
+     "komanos",
+     "vryta",
+     "heights_se",
+     "peraia",
+     "pyrgoi",
+     "nisi",
+     "patima",
+     "panagitsa",
+     "zervi",
+     "xanthogeia",
+     "drosia",
+     "arnissa",
+     "arnissa_station",
+     "maniaki",
+     "ptolemaida",
+     "filotas",
+     "tsegani",
+     "vegora",
+     "amyntaio",
+     "kelli",
+     "xino_nero",
+     "sotiras",
+     "florina",
+     "florina_station",
+     "vevi",
+     "vevi_station",
+     "kirli_derven"
+    ],
+    "turkish": [
+     "pisoderi"
+    ]
+   },
+   "hot": [
+    "florina"
+   ],
+   "frame": [
+    "florina",
+    "florina_station",
+    "vevi_station",
+    "vevi",
+    "kirli_derven",
+    "kelli",
+    "pisoderi"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Ι. Παπαλαζάρου, Η μάχη του Οστρόβου (4–5 Νοε. 1912), μέρος Α΄ (κατά τις εκδόσεις ΓΕΣ/ΔΙΣ 1987–1988 και τον Σπ. Μελά): διάταξη μεραρχιών 1–5 Νοεμβρίου, οθωμανικές θέσεις, εμπροσθοφυλακή της 6ης",
+   "url": "https://averoph.wordpress.com/2012/11/07/%CE%B7-%CE%BC%CE%B1%CF%87%CE%B7-%CF%84%CE%BF%CF%85-%CE%BF%CF%83%CF%84%CF%81%CE%BF%CE%B2%CE%BF%CF%85-4-5-%CE%BD%CE%BF%CE%B5-1912-%CE%BC%CE%AD%CF%81%CE%BF%CF%82-%CE%B1/"
+  },
+  {
+   "title": "Η μάχη του Οστρόβου, μέρος Β΄ (ονόματα των τριών νεκρών κατά το ΓΕΣ)",
+   "url": "https://averoph.wordpress.com/2012/11/08/η-μαχη-του-οστροβου-4-5-νοε-1912-μέρος-b/"
+  },
+  {
+   "title": "Η μάχη του Οστρόβου (Άρνισσας), florinapress.gr (οθωμανικές δυνάμεις: πέντε ενισχυμένα τάγματα και μία πυροβολαρχία· είσοδος ως το μεσημέρι της 5ης)",
+   "url": "https://florinapress.gr/koinwnia/31759/"
+  },
+  {
+   "title": "Για την πατρίδα, kimintenia.com (ίδια αφήγηση, με την Κατράνιτσα στις 3 Νοεμβρίου)",
+   "url": "https://kimintenia.com/2020/11/15/1644/"
+  },
+  {
+   "title": "Μάχη Κομάνου και Μαυροπηγής, 3–4 Νοεμβρίου 1912 (maxesditikismakedonias.gr, κατά ΓΕΣ 1987 και ημερολόγιο Ι. Φραγκίσκου)",
+   "url": "https://maxesditikismakedonias.gr/simeio-machon/24-machi-komanou-kai-mavropigis/"
+  },
+  {
+   "title": "Απελευθέρωση του Γκορνιτσόβου, 6 Νοεμβρίου 1912 (maxesditikismakedonias.gr)",
+   "url": "https://maxesditikismakedonias.gr/simeio-machon/apeleftherosi-gkornitsovou/"
+  },
+  {
+   "title": "Απελευθέρωση της Φλώρινας, 7 Νοεμβρίου 1912 (maxesditikismakedonias.gr: ώρες, αιχμάλωτοι, τροχαίο υλικό)",
+   "url": "https://maxesditikismakedonias.gr/en/simeio-machon/27-apeleftherosi-florinas/"
+  },
+  {
+   "title": "Έτσι απελευθερώθηκε το Αμύνταιο (lefteria.blogspot.com: ώρες της 6ης Νοεμβρίου για την 4η και την 5η Μεραρχία)",
+   "url": "http://lefteria.blogspot.com/2016/11/1912-100.html"
+  },
+  {
+   "title": "Ε. Ιωαννίδης, η απελευθέρωση του Αμυνταίου (stoxos.gr)",
+   "url": "https://www.stoxos.gr/2026/11/12-13-1912.html"
+  },
+  {
+   "title": "Α΄ Βαλκανικός Πόλεμος, μέρος Γ΄ (greekworldhistory.blogspot.com: ομάδες της Στρατιάς, κινήσεις 3 Νοεμβρίου, παράδοση της Φλώρινας)",
+   "url": "http://greekworldhistory.blogspot.com/2013/10/3-1912.html"
+  },
+  {
+   "title": "Α΄ Βαλκανικός Πόλεμος (Προεδρία της Δημοκρατίας: 4ο Τάγμα Ευζώνων στον Κόμανο, 1ο Σύνταγμα Ευζώνων στην Άρνισσα)",
+   "url": "https://www.presidency.gr/a-valkanikos-polemos/"
+  },
+  {
+   "title": "A. J. Cassavetti, Hellas and the Balkan Wars (1914), κεφ. X (ημερομηνίες ν.η.: 16–20 Νοεμβρίου)",
+   "url": "https://archive.org/stream/cu31924028258824/cu31924028258824_djvu.txt"
+  },
+  {
+   "title": "W. H. Crawfurd Price, The Balkan Cockpit (1915), κεφ. XVI",
+   "url": "https://archive.org/stream/balkancockpitpol00pricuoft/balkancockpitpol00pricuoft_djvu.txt"
+  },
+  {
+   "title": "Άρνισσα (ελληνική Βικιπαίδεια)",
+   "url": "https://el.wikipedia.org/wiki/Άρνισσα"
+  },
+  {
+   "title": "Order of battle of the Hellenic Army in the First Balkan War (σύνθεση μεραρχιών)",
+   "url": "https://en.wikipedia.org/wiki/Order_of_battle_of_the_Hellenic_Army_in_the_First_Balkan_War"
+  },
+  {
+   "title": "Battle of Sorovich (αγγλική Βικιπαίδεια, επακόλουθα)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Sorovich"
+  },
+  {
+   "title": "Vardar Army (αγγλική Βικιπαίδεια, ομάδες κατά Erickson)",
+   "url": "https://en.wikipedia.org/wiki/Vardar_Army"
+  },
+  {
+   "title": "Manastır Muharebesi (τουρκική Βικιπαίδεια)",
+   "url": "https://tr.wikipedia.org/wiki/Manastır_Muharebesi"
+  },
+  {
+   "title": "Wikidata (συντεταγμένες χωριών και σταθμών)",
+   "url": "https://query.wikidata.org/"
+  }
+ ],
+ "date_notes": "Η ημερομηνία του events.json για το w1_arnissa (5 Νοεμβρίου π.η.) είναι η μέρα της εισόδου στο Όστροβο και συμφωνεί με όλες τις πηγές (Παπαλαζάρου κατά ΓΕΣ, florinapress, maxesditikismakedonias, Cassavetti: κατάληψη στις 18 Νοεμβρίου ν.η.). Η ελληνική Βικιπαίδεια (Άρνισσα) δίνει συγκρούσεις στις 3 και 4 Νοεμβρίου· οι τοπικές πηγές κατά ΓΕΣ δίνουν τη μάχη στις 4–5 Νοεμβρίου, με προηγούμενη σύγκρουση στον Άγρα στις 2, και ο Cassavetti βάζει τη γραμμή Τέχοβο–Βλάδοβο στις 16 Νοεμβρίου ν.η. (3 π.η.) και τη «σκληρή μάχη» στο Όστροβο στις 17 ν.η. (4 π.η.). Το w1_florina (7 Νοεμβρίου) συμφωνεί· η ρωσική Βικιπαίδεια γράφει 6/19 Νοεμβρίου, προφανές λάθος. Διαφωνίες μέσα στις πηγές: (α) Κατράνιτσα: συμπλοκή της 4ης με οπισθοφυλακή στις 3 Νοεμβρίου κατά τον Cassavetti (16 ν.η.) και το kimintenia, κατάληψη Κοτσάνων και Κατράνιτσας το απόγευμα της 4ης κατά τον Παπαλαζάρου· η ιστορία δείχνει τη συμπλοκή στις 3 και την κατάληψη στις 4. (β) Θέσεις της 5ης Νοεμβρίου: η 4η στην Κολάρτσα (Παπαλαζάρου, maxesditikismakedonias: «γραμμή Σόροβιτς–Κολάρτσα») ή στο «Novigrad, στη ΝΔ γωνία της λίμνης» (Cassavetti)· η 3η προς την Τσέγανη (Παπαλαζάρου) ή στρατοπεδευμένη στο «Batatsin» (Πάτημα, Cassavetti)· η 5η στο Τσαλτζιλάρ (Παπαλαζάρου) ή στο Ναλμπάνκιοϊ (Cassavetti). Ακολουθήθηκαν οι ελληνικές πηγές. (γ) Κόμανος: η αναλυτική περιγραφή του maxesditikismakedonias δίνει την κατάληψη το μεσημέρι της 4ης, η σύντομη «τις πρώτες πρωινές ώρες»· ακολουθήθηκε η αναλυτική. (δ) Γενικό Στρατηγείο: Σκύδρα την 1η Νοεμβρίου, Έδεσσα (Βοδενά) τις επόμενες μέρες (ο Cassavetti γράφει ότι έμεινε εκεί «τις δύο τελευταίες μέρες» πριν από τις 6), σταθμός Οστρόβου το πρωί της 6ης· στη Μπάνιτσα στις 7 κατά τον Cassavetti, στις 8 κατά το maxesditikismakedonias. (ε) Φλώρινα: εμπροσθοφυλακή στις 13:30 (maxesditikismakedonias) ή γύρω στο μεσημέρι με τον επίλαρχο Άρτη και είσοδος του συντάγματος στις 14:30 (greekworldhistory). (στ) Η σελίδα του maxesditikismakedonias για το Γκορνίτσοβο γράφει στη σύντομη περιγραφή «6 Οκτωβρίου», ενώ το κείμενο και ο τίτλος δίνουν 6 Νοεμβρίου.",
+ "notes": "Τα χωριά, οι σταθμοί, οι λίμνες και το Κιρλί Δερβέν έχουν συντεταγμένες από Wikidata/ελληνική Βικιπαίδεια (Πισοδέρι: OSM). Προσεγγιστικά (approx): τα «υψώματα ΝΑ του Οστρόβου» (καμία πηγή δεν δίνει όνομα ή υψόμετρο· τοποθετήθηκαν ανάμεσα στην Άρνισσα, τη Δροσιά και την όχθη), η θέση Αγία Παρασκευή (ταυτίστηκε με τον ναό της Αγίας Παρασκευής δίπλα στην Καρυδιά), το Πάτημα (συντεταγμένες χαμηλής ακρίβειας) και η γέφυρα της Βέγορας (στο χωριό). Η θέση Μπόφτσα της ενέδρας δεν εντοπίστηκε και αναφέρεται μόνο στο κείμενο. Οθωμανική πλευρά: σχηματική. Οι ελληνικές πηγές μιλούν για την 18η Μεραρχία Μοναστηρίου και μία εφεδρική «από την Κοζάνη», περίπου 13.000 άνδρες στη λεκάνη (Παπαλαζάρου) ή πέντε ενισχυμένα τάγματα και μία πυροβολαρχία (florinapress)· ο κύριος όγκος, τρία πλήρη τάγματα, στα υψώματα Δροσιάς, Ξανθογείων και ανατολικά της Άρνισσας, με άλλες δυνάμεις στις διαβάσεις Γκορνιτσόβου και Μπάνιτσας. Ο Erickson (μέσω της αγγλικής Βικιπαίδειας, Vardar Army) δίνει στις 12 Νοεμβρίου ν.η. μια «Νοτιοανατολική Ομάδα» με την 17η Μεραρχία και την Εφεδρική Μεραρχία Μοναστηρίου· δεν βρέθηκε πηγή που να ταιριάζει τις δύο αριθμήσεις. Τα σύμβολα «Οθωμ. προφυλακές», «Βόρειο οθωμ. απόσπασμα», «Οπισθοφυλακή Κατράνιτσας», «Φρουρά Γκορνιτσόβου», «Φρουρά Κιρλί Δερβέν» και «Οθωμ. δυνάμεις Καϊλαρίων» είναι ονομασίες της ιστορίας για τμήματα που οι πηγές περιγράφουν μόνο με τη θέση τους· διοικητής δεν αναφέρεται για καμία, και ο Ζεκί πασάς δίνεται ως αρχηγός της Στρατιάς του Βαρδάρη, στην οποία ανήκαν. Οι αριθμοί του Cassavetti για τον Κόμανο (λιγότεροι από 8.000 Έλληνες απέναντι σε περίπου 15.000 Οθωμανούς, δύο πυροβολαρχίες η κάθε πλευρά) δεν επιβεβαιώνονται αλλού. Ειδήσεις εφημερίδων του Νοεμβρίου 1912 για «20.000 Τούρκους» και «800 νεκρούς» στο «Βλάδοβο» δεν χρησιμοποιήθηκαν. Ελληνική πλευρά: οι θέσεις των μεραρχιών ακολουθούν τα ονόματα χωριών των πηγών· οι θέσεις των συνταγμάτων μέσα στη μάχη (18ο, 1ο Ευζώνων, 17ο, 22ο, 23ο, 4ο Τάγμα Ευζώνων, τα δύο τάγματα και οι δύο πυροβολαρχίες της 4ης στο Κλειδί) είναι σχηματικές. Η 1η Μεραρχία έμεινε σε εφεδρεία (Σκύδρα, μετά Άγρας) και δεν φαίνεται μετά τις 5 Νοεμβρίου. Το 4ο Τάγμα Ευζώνων στον Κόμανο αναφέρεται από την Προεδρία της Δημοκρατίας· ο Cassavetti μιλά για τους εύζωνους της φάλαγγας Γεννάδη και την έφοδο με τη λόγχη στις 17 Νοεμβρίου ν.η. Η εμπροσθοφυλακή της 5ης στις 6 Νοεμβρίου ήταν κατά το lefteria/stoxos «το 13ο Σύνταγμα και μία πεδινή πυροβολαρχία»· ο αριθμός του συντάγματος δεν ταιριάζει με τη γνωστή σύνθεση της 5ης (16ο, 22ο, 23ο) και παραλείφθηκε από το κείμενο. Το 17ο Σύνταγμα στο Γκορνίτσοβο ανήκε στην 6η Μεραρχία (αγγλική Βικιπαίδεια), αν και η σύντομη περιγραφή του maxesditikismakedonias το γράφει στην 5η. Η διαδρομή της 6ης από το Όστροβο στο Γκορνίτσοβο σχεδιάστηκε βόρεια της λίμνης (Cassavetti: «η 3η και η 6η συνέχισαν δυτικά, βόρεια της λίμνης»). Αιχμάλωτοι στη Φλώρινα: περίπου 100 στον σταθμό και 1.300 στην πόλη, και άλλοι 200 στις 8 Νοεμβρίου (maxesditikismakedonias), ή 3.000 με 22 πυροβόλα (Cassavetti, που υιοθετεί και η κάρτα). Οθωμανικές απώλειες στο Όστροβο και στον Κόμανο δεν βρέθηκαν. Την επομένη (8 Νοεμβρίου) ο διάδοχος μπήκε στη Φλώρινα με δύο συντάγματα της 4ης Μεραρχίας· η ιστορία σταματά στις 7, όπως και οι πηγές για τη μάχη."
+}

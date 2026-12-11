@@ -224,9 +224,10 @@ def main():
     src = args[0] if args else J('history', 'battle_stories', 'src')
     files = [f for f in sorted(glob.glob(os.path.join(src, '*.json'))) if os.path.basename(f)[:-5] not in skip]
     # by date, first war then second
-    order = ['sarantaporo', 'kumanovo', 'kirk_kilisse', 'giannitsa', 'lule_burgas', 'sorovich', 'monastir', 'catalca', 'kaliakra',
-             'elli', 'scutari', 'lemnos', 'bizani', 'gallipoli', 'adrianople', 'bregalnica', 'kilkis_lachanas', 'doiran', 'knjazevac',
-             'kalimantsi', 'kresna']
+    order = ['montenegro_opening', 'sarantaporo', 'kumanovo', 'kirk_kilisse', 'kardzhali_merhamli', 'katerini', 'giannitsa',
+             'lule_burgas', 'nicopolis', 'prilep', 'sorovich', 'pente_pigadia', 'arnissa', 'monastir', 'catalca', 'kaliakra', 'lesbos',
+             'chios', 'driskos', 'elli', 'scutari', 'lemnos', 'bizani', 'gallipoli', 'adrianople', 'pangaion', 'bregalnica',
+             'kilkis_lachanas', 'doiran', 'knjazevac', 'sidirokastro', 'kalimantsi', 'kresna', 'vidin']
     files.sort(key=lambda f: order.index(os.path.basename(f)[:-5]) if os.path.basename(f)[:-5] in order else 99)
     stories, bad = [], 0
     for f in files:

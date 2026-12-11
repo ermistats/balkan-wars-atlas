@@ -1,0 +1,6172 @@
+{
+ "id": "prilep",
+ "title_el": "Περλεπές: τα περάσματα της Μπαμπούνας",
+ "subtitle_el": "Μπαμπούνα – Περλεπές – Αλίντσι · 15–24 Οκτωβρίου 1912",
+ "cover_el": "Στις 19–24 Οκτωβρίου 1912 η σερβική 1η Στρατιά, κατεβαίνοντας από τα Βελεσά, βρήκε το οθωμανικό V Σώμα του Καρά Σαΐτ πασά οχυρωμένο στα χιονισμένα περάσματα της Μπαμπούνας, στο Πρίσαντ και στο Πλέτβαρ. Μετά από δύο μέρες μάχης στο Κρστετς, στη Μπόρουλα και στον Μούκος, οι Μεραρχίες Μοράβα Ι και Δρίνου Ι έσπασαν την άμυνα και στις 23 Οκτωβρίου μπήκαν στον Περλεπέ· την επομένη έδιωξαν το V Σώμα από τη ράχη του Αλίντσι. Η Στρατιά του Βαρδάρη δεν πρόλαβε να συνέλθει πριν από τη μάχη του Μοναστηριού.",
+ "war": 1,
+ "event_ids": [
+  "w1_prilep"
+ ],
+ "card_id": "w1_prilep",
+ "site": "prilep",
+ "sides": [
+  {
+   "key": "serbian",
+   "name_el": "Σερβική 1η Στρατιά",
+   "commander_el": "Διάδοχος Αλέξανδρος (επιτελάρχης Πέταρ Μπόγιοβιτς)"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Οθωμανικό V Σώμα (Στρατιά του Βαρδάρη)",
+   "commander_el": "Ζεκί πασάς (Στρατιά)· Καρά Σαΐτ πασάς (V Σώμα)"
+  }
+ ],
+ "places": [
+  {
+   "id": "skopje",
+   "name_el": "Σκόπια",
+   "kind": "town",
+   "lon": 21.4317,
+   "lat": 41.9961,
+   "src": "osm"
+  },
+  {
+   "id": "katlanovo",
+   "name_el": "Κατλάνοβο",
+   "kind": "village",
+   "lon": 21.6809,
+   "lat": 41.8921,
+   "src": "osm"
+  },
+  {
+   "id": "sveti_nikole",
+   "name_el": "Σβέτι Νίκολε",
+   "kind": "town",
+   "lon": 21.9421,
+   "lat": 41.8647,
+   "src": "osm"
+  },
+  {
+   "id": "veles",
+   "name_el": "Βελεσά",
+   "kind": "town",
+   "lon": 21.7753,
+   "lat": 41.7153,
+   "src": "wikidata"
+  },
+  {
+   "id": "orizari",
+   "name_el": "Γκόρνο Ορίζαρι (Τσελτίκ)",
+   "kind": "village",
+   "lon": 21.7336,
+   "lat": 41.6858,
+   "src": "wikidata"
+  },
+  {
+   "id": "novo_selo",
+   "name_el": "Νόβο Σέλο",
+   "kind": "village",
+   "lon": 21.6492,
+   "lat": 41.6033,
+   "src": "wikidata"
+  },
+  {
+   "id": "izvor",
+   "name_el": "Ίζβορ",
+   "kind": "village",
+   "lon": 21.6986,
+   "lat": 41.5531,
+   "src": "wikidata"
+  },
+  {
+   "id": "han_babuna",
+   "name_el": "Χάνι της Μπαμπούνας",
+   "kind": "village",
+   "lon": 21.666,
+   "lat": 41.508,
+   "src": "εκτίμηση: 2 χλμ. βορειοανατολικά του Στέπαντσι, στον δρόμο Βελεσών–Περλεπέ (JNA)",
+   "approx": true
+  },
+  {
+   "id": "stepanci",
+   "name_el": "Στέπαντσι",
+   "kind": "village",
+   "lon": 21.6506,
+   "lat": 41.4947,
+   "src": "wikidata"
+  },
+  {
+   "id": "svinjska_glava",
+   "name_el": "Σβίνσκα Γκλάβα (932)",
+   "kind": "hill",
+   "lon": 21.6356,
+   "lat": 41.4575,
+   "src": "geonames"
+  },
+  {
+   "id": "avdi_han",
+   "name_el": "Χάνι του Αβδή πασά",
+   "kind": "village",
+   "lon": 21.624,
+   "lat": 41.457,
+   "src": "εκτίμηση: στον δρόμο, ανάμεσα στον Μάλι Μούκος και τη Σβίνσκα Γκλάβα, βόρεια του περάσματος Πρίσαντ (JNA)",
+   "approx": true
+  },
+  {
+   "id": "mali_mukos",
+   "name_el": "Ύψ. 1200 (Μάλι Μούκος)",
+   "kind": "hill",
+   "lon": 21.6169,
+   "lat": 41.465,
+   "src": "geonames (Mali Mukos, 1.231 μ.)"
+  },
+  {
+   "id": "mukos",
+   "name_el": "Μούκος (ύψ. 1445)",
+   "kind": "mountain",
+   "lon": 21.5839,
+   "lat": 41.4703,
+   "src": "geonames (ράχη Mukos)· η κορυφή 1445 της JNA πάνω στη ράχη, θέση κατά προσέγγιση",
+   "approx": true
+  },
+  {
+   "id": "prisad_pass",
+   "name_el": "Πέρασμα και φυλάκιο Πρίσαντ",
+   "kind": "pass",
+   "lon": 21.6136,
+   "lat": 41.44,
+   "src": "geonames"
+  },
+  {
+   "id": "prisad",
+   "name_el": "Πρίσαντ",
+   "kind": "village",
+   "lon": 21.6056,
+   "lat": 41.4158,
+   "src": "geonames"
+  },
+  {
+   "id": "drenovci",
+   "name_el": "Ντρένοβτσι",
+   "kind": "village",
+   "lon": 21.5442,
+   "lat": 41.4686,
+   "src": "wikidata"
+  },
+  {
+   "id": "gabrovnik",
+   "name_el": "Γκάμπροβνικ",
+   "kind": "village",
+   "lon": 21.4956,
+   "lat": 41.5264,
+   "src": "wikidata"
+  },
+  {
+   "id": "nebregovo",
+   "name_el": "Νεμπρέγκοβο",
+   "kind": "village",
+   "lon": 21.5583,
+   "lat": 41.4494,
+   "src": "wikidata"
+  },
+  {
+   "id": "senokos",
+   "name_el": "Σένοκος",
+   "kind": "village",
+   "lon": 21.47,
+   "lat": 41.4133,
+   "src": "wikidata"
+  },
+  {
+   "id": "mali_mramorani",
+   "name_el": "Μάλο Μραμόρανι",
+   "kind": "village",
+   "lon": 21.4872,
+   "lat": 41.4142,
+   "src": "wikidata"
+  },
+  {
+   "id": "mazuciste",
+   "name_el": "Μαζούτσιστε",
+   "kind": "village",
+   "lon": 21.4986,
+   "lat": 41.385,
+   "src": "wikidata"
+  },
+  {
+   "id": "borula",
+   "name_el": "Μπόρουλα (1436)",
+   "kind": "hill",
+   "lon": 21.635,
+   "lat": 41.4244,
+   "src": "geonames"
+  },
+  {
+   "id": "viorila",
+   "name_el": "Βιόριλα (1501)",
+   "kind": "hill",
+   "lon": 21.6714,
+   "lat": 41.4308,
+   "src": "geonames (Viorino)"
+  },
+  {
+   "id": "krstec",
+   "name_el": "Κρστετς",
+   "kind": "village",
+   "lon": 21.6711,
+   "lat": 41.4044,
+   "src": "geonames"
+  },
+  {
+   "id": "h1475",
+   "name_el": "Ύψ. 1475",
+   "kind": "hill",
+   "lon": 21.6658,
+   "lat": 41.4178,
+   "src": "εκτίμηση: οροπέδιο δίπλα στο Κρστετς (JNA)· geonames Krstečka Borula",
+   "approx": true
+  },
+  {
+   "id": "kozjak",
+   "name_el": "Κόζιακ (1745)",
+   "kind": "mountain",
+   "lon": 21.6906,
+   "lat": 41.3925,
+   "src": "geonames"
+  },
+  {
+   "id": "oreovec",
+   "name_el": "Ορέοβετς",
+   "kind": "village",
+   "lon": 21.635,
+   "lat": 41.3881,
+   "src": "wikidata"
+  },
+  {
+   "id": "leniste",
+   "name_el": "Λενίστε",
+   "kind": "village",
+   "lon": 21.6231,
+   "lat": 41.3603,
+   "src": "wikidata"
+  },
+  {
+   "id": "pletvar",
+   "name_el": "Πέρασμα Πλέτβαρ",
+   "kind": "pass",
+   "lon": 21.6508,
+   "lat": 41.3697,
+   "src": "geonames"
+  },
+  {
+   "id": "nikodin",
+   "name_el": "Νικόντιν",
+   "kind": "village",
+   "lon": 21.7297,
+   "lat": 41.4433,
+   "src": "wikidata"
+  },
+  {
+   "id": "rakle",
+   "name_el": "Ράκλε",
+   "kind": "village",
+   "lon": 21.7489,
+   "lat": 41.4219,
+   "src": "wikidata"
+  },
+  {
+   "id": "trojaci",
+   "name_el": "Τρόγιατσι",
+   "kind": "village",
+   "lon": 21.7397,
+   "lat": 41.3725,
+   "src": "wikidata"
+  },
+  {
+   "id": "crvenica",
+   "name_el": "Τσρβένιτσα (1244)",
+   "kind": "hill",
+   "lon": 21.5894,
+   "lat": 41.4228,
+   "src": "geonames"
+  },
+  {
+   "id": "jedinak",
+   "name_el": "Γέντινακ (1303)",
+   "kind": "hill",
+   "lon": 21.5706,
+   "lat": 41.4119,
+   "src": "geonames (Edinak)"
+  },
+  {
+   "id": "gladno_pole",
+   "name_el": "Γκλάντνο Πόλε",
+   "kind": "hill",
+   "lon": 21.5983,
+   "lat": 41.3919,
+   "src": "geonames"
+  },
+  {
+   "id": "pesterica",
+   "name_el": "ρ. Πεστέριτσα",
+   "kind": "river",
+   "lon": 21.6286,
+   "lat": 41.3931,
+   "src": "geonames"
+  },
+  {
+   "id": "treskavec",
+   "name_el": "Μονή Τρεσκάβετς (Ζλάτοβρχ)",
+   "kind": "hill",
+   "lon": 21.5383,
+   "lat": 41.404,
+   "src": "en.wiki"
+  },
+  {
+   "id": "markovi_kuli",
+   "name_el": "Πύργοι του Μάρκου (Μάρκοβι Κούλι)",
+   "kind": "fort",
+   "lon": 21.5385,
+   "lat": 41.3616,
+   "src": "en.wiki"
+  },
+  {
+   "id": "prilep",
+   "name_el": "Περλεπές (Πρίλεπ)",
+   "kind": "town",
+   "lon": 21.5528,
+   "lat": 41.3444,
+   "src": "en.wiki"
+  },
+  {
+   "id": "selce",
+   "name_el": "Σέλτσε",
+   "kind": "village",
+   "lon": 21.5731,
+   "lat": 41.3256,
+   "src": "wikidata"
+  },
+  {
+   "id": "volkovo",
+   "name_el": "Βόλκοβο",
+   "kind": "village",
+   "lon": 21.5681,
+   "lat": 41.3017,
+   "src": "wikidata"
+  },
+  {
+   "id": "prilepec",
+   "name_el": "Πρίλεπετς",
+   "kind": "village",
+   "lon": 21.5856,
+   "lat": 41.2956,
+   "src": "wikidata"
+  },
+  {
+   "id": "cumovo",
+   "name_el": "Τσούμοβο",
+   "kind": "village",
+   "lon": 21.5694,
+   "lat": 41.2822,
+   "src": "wikidata"
+  },
+  {
+   "id": "staro_lagovo",
+   "name_el": "Στάρο Λάγκοβο",
+   "kind": "village",
+   "lon": 21.5356,
+   "lat": 41.2947,
+   "src": "wikidata"
+  },
+  {
+   "id": "berovci",
+   "name_el": "Μπέροβτσι",
+   "kind": "village",
+   "lon": 21.4964,
+   "lat": 41.2975,
+   "src": "wikidata"
+  },
+  {
+   "id": "galicani",
+   "name_el": "Γκαλίτσανι",
+   "kind": "village",
+   "lon": 21.4783,
+   "lat": 41.305,
+   "src": "wikidata"
+  },
+  {
+   "id": "kadino_selo",
+   "name_el": "Κάντινο Σέλο",
+   "kind": "village",
+   "lon": 21.4597,
+   "lat": 41.3067,
+   "src": "wikidata"
+  },
+  {
+   "id": "veselcani",
+   "name_el": "Βεσέλτσανι",
+   "kind": "village",
+   "lon": 21.4417,
+   "lat": 41.2722,
+   "src": "wikidata"
+  },
+  {
+   "id": "cepigovo",
+   "name_el": "Τσεπίγκοβο",
+   "kind": "village",
+   "lon": 21.3956,
+   "lat": 41.2478,
+   "src": "wikidata"
+  },
+  {
+   "id": "beravica",
+   "name_el": "ρ. Μπεράβιτσα",
+   "kind": "river",
+   "lon": 21.505,
+   "lat": 41.283,
+   "src": "εκτίμηση: το ρέμα μπροστά από τη ράχη του Αλίντσι, από τη Στάβιτσα προς το Τσεπίγκοβο (JNA)",
+   "approx": true
+  },
+  {
+   "id": "kobel",
+   "name_el": "Κόμπελ",
+   "kind": "hill",
+   "lon": 21.4906,
+   "lat": 41.2733,
+   "src": "geonames"
+  },
+  {
+   "id": "omet",
+   "name_el": "Όμετ (ύψ. 717)",
+   "kind": "hill",
+   "lon": 21.479,
+   "lat": 41.274,
+   "src": "εκτίμηση: δυτικά του Κόμπελ, στο διάσελο του δρόμου (JNA)· τοπωνύμιο Омец στη mk.wiki (Алинци)",
+   "approx": true
+  },
+  {
+   "id": "galamnik",
+   "name_el": "Γκάλαμνικ (ύψ. 769)",
+   "kind": "hill",
+   "lon": 21.499,
+   "lat": 41.266,
+   "src": "εκτίμηση: ανάμεσα στο Κόμπελ και στο Τσουτσούλινο (JNA)· τοπωνύμιο Галабник στη mk.wiki (Алинци)",
+   "approx": true
+  },
+  {
+   "id": "cuculino",
+   "name_el": "Τσουτσούλινο (ύψ. 835)",
+   "kind": "hill",
+   "lon": 21.5078,
+   "lat": 41.2592,
+   "src": "geonames"
+  },
+  {
+   "id": "siskovac",
+   "name_el": "Σίσκοβατς (ύψ. 736)",
+   "kind": "hill",
+   "lon": 21.462,
+   "lat": 41.271,
+   "src": "εκτίμηση: δυτικά του Όμετ, όπου η ράχη κατεβαίνει προς τον Εριγώνα (JNA)",
+   "approx": true
+  },
+  {
+   "id": "alinci",
+   "name_el": "Αλίντσι",
+   "kind": "village",
+   "lon": 21.4808,
+   "lat": 41.2589,
+   "src": "mk.wiki"
+  },
+  {
+   "id": "ruvci",
+   "name_el": "Μάλο Ρούβτσι",
+   "kind": "village",
+   "lon": 21.5161,
+   "lat": 41.2619,
+   "src": "wikidata"
+  },
+  {
+   "id": "seleverci",
+   "name_el": "Σελέβερτσι",
+   "kind": "village",
+   "lon": 21.4819,
+   "lat": 41.2406,
+   "src": "wikidata"
+  },
+  {
+   "id": "erekovci",
+   "name_el": "Ερέκοβτσι",
+   "kind": "village",
+   "lon": 21.4831,
+   "lat": 41.2128,
+   "src": "mk.wiki"
+  },
+  {
+   "id": "topolcani",
+   "name_el": "Τοπόλτσανι",
+   "kind": "village",
+   "lon": 21.4314,
+   "lat": 41.2283,
+   "src": "mk.wiki"
+  },
+  {
+   "id": "crna_bridge",
+   "name_el": "Γέφυρα του Εριγώνα (Τοπόλτσανι)",
+   "kind": "bridge",
+   "lon": 21.424,
+   "lat": 41.226,
+   "src": "εκτίμηση: το χωριό βρίσκεται στην αριστερή όχθη του Εριγώνα (mk.wiki)· γέφυρα κατά JNA",
+   "approx": true
+  },
+  {
+   "id": "stavica",
+   "name_el": "Στάβιτσα",
+   "kind": "village",
+   "lon": 21.5678,
+   "lat": 41.26,
+   "src": "geonames"
+  },
+  {
+   "id": "marul",
+   "name_el": "Μάρουλ",
+   "kind": "village",
+   "lon": 21.5481,
+   "lat": 41.2289,
+   "src": "wikidata"
+  },
+  {
+   "id": "kanatlarci",
+   "name_el": "Κανατλάρτσι",
+   "kind": "village",
+   "lon": 21.5033,
+   "lat": 41.2103,
+   "src": "wikidata"
+  },
+  {
+   "id": "bitola",
+   "name_el": "Μοναστήρι (Μπίτολα)",
+   "kind": "town",
+   "lon": 21.3347,
+   "lat": 41.0319,
+   "src": "en.wiki"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-10-15",
+   "time_el": "15–17 Οκτωβρίου",
+   "title_el": "Από τα Σκόπια και τα Βελεσά στη Μπαμπούνα",
+   "text_el": "Μετά το Κουμάνοβο η Στρατιά του Βαρδάρη υποχώρησε σε αταξία προς τα Σκόπια και τα Βελεσά. Στις 14 Οκτωβρίου ο Ζεκί πασάς διέταξε το V Σώμα του Καρά Σαΐτ πασά να κρατήσει με λίγους άνδρες τα Βελεσά και να οχυρώσει τα περάσματα Πρίσαντ και Πλέτβαρ της Μπαμπούνας. Στις 15 Οκτωβρίου, γύρω στις 15:00, οι οπισθοφυλακές πέρασαν τον Αξιό και ανατίναξαν τις γέφυρες· το βράδυ η σερβική Μεραρχία Ιππικού μπήκε στα Βελεσά και στις 21:30 το επιτελείο του Ζεκί έφτασε στο Ίζβορ. Ο Αλή Ριζά πασάς αποφάσισε ότι η κρίσιμη μάχη θα δινόταν στο Μοναστήρι, και στις 17 Οκτωβρίου το VI Σώμα έφυγε προς τα εκεί. Η σερβική 1η Στρατιά κατέβαινε από τα Σκόπια· ο διάδοχος Αλέξανδρος, άρρωστος, τη διοικούσε από το τηλέφωνο.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "katlanovo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού (Αρσένιος)",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "sr_mor1",
+     "side": "serbian",
+     "name_el": "Μερ. Μοράβα Ι (Γκόικοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.665,
+     "lat": 41.872,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_dri1",
+     "side": "serbian",
+     "name_el": "Μερ. Δρίνου Ι (Γιούρισιτς Στουρμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.62,
+     "lat": 41.955,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5c",
+     "side": "turkish",
+     "name_el": "Στρατηγείο V Σώματος (Καρά Σαΐτ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_15d",
+     "side": "turkish",
+     "name_el": "15η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "prisad_pass",
+     "status": "holding"
+    },
+    {
+     "id": "tr_13d",
+     "side": "turkish",
+     "name_el": "13η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "pletvar",
+     "status": "holding"
+    },
+    {
+     "id": "tr_rear",
+     "side": "turkish",
+     "name_el": "Οπισθοφυλακή",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "orizari",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_6c",
+     "side": "turkish",
+     "name_el": "VI Σώμα",
+     "type": "infantry",
+     "echelon": "corps",
+     "lon": 21.42,
+     "lat": 41.15,
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "sveti_nikole",
+      "veles"
+     ]
+    },
+    {
+     "unit": "sr_mor1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.4317,
+       41.9961
+      ],
+      [
+       21.6809,
+       41.8921
+      ],
+      [
+       21.665,
+       41.872
+      ]
+     ]
+    },
+    {
+     "unit": "sr_dri1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.681,
+       42.048
+      ],
+      [
+       21.62,
+       41.955
+      ]
+     ]
+    },
+    {
+     "unit": "tr_15d",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "veles",
+      "izvor",
+      "han_babuna",
+      "avdi_han",
+      "prisad_pass"
+     ]
+    },
+    {
+     "unit": "tr_13d",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.8,
+       41.69
+      ],
+      [
+       21.72,
+       41.47
+      ],
+      [
+       21.6508,
+       41.3697
+      ]
+     ]
+    },
+    {
+     "unit": "tr_6c",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.5528,
+       41.3444
+      ],
+      [
+       21.4808,
+       41.2589
+      ],
+      [
+       21.42,
+       41.15
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "pletvar",
+      "kozjak",
+      "krstec",
+      "borula",
+      "prisad_pass",
+      "mali_mukos",
+      "mukos"
+     ]
+    }
+   ],
+   "hot": [
+    "veles"
+   ],
+   "frame": [
+    "skopje",
+    "katlanovo",
+    "veles",
+    "prilep",
+    "pletvar"
+   ],
+   "held": {
+    "serbian": [
+     "skopje",
+     "katlanovo",
+     "sveti_nikole",
+     "veles"
+    ],
+    "turkish": [
+     "izvor",
+     "han_babuna",
+     "avdi_han",
+     "prisad_pass",
+     "prisad",
+     "mali_mukos",
+     "mukos",
+     "borula",
+     "krstec",
+     "kozjak",
+     "pletvar",
+     "oreovec",
+     "leniste",
+     "prilep",
+     "markovi_kuli"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-19",
+   "time": "12:00",
+   "time_el": "18–19 Οκτωβρίου",
+   "title_el": "Η γραμμή της Μπαμπούνας και η πρώτη επαφή",
+   "text_el": "Το V Σώμα πιάστηκε σε μέτωπο δέκα χιλιομέτρων στη ράχη της Μπαμπούνας: Πλέτβαρ–Κόζιακ–Κρστετς–φυλάκιο Πρίσαντ–Μούκος. Η 13η Μεραρχία κρατούσε με δύο τάγματα του 38ου Συντάγματος το Πλέτβαρ και το Κρστετς, με εφεδρεία στη Λενίστε· η 15η έβαλε το 44ο Σύνταγμα με δύο πυροβολαρχίες στον δρόμο, στο Χάνι του Αβδή πασά, και το 43ο στο Πρίσαντ. Στο αριστερό, η ταξιαρχία ιππικού του Μεχμέτ Αλή πασά και το 39ο Σύνταγμα στάθηκαν στο Σένοκος και στο Μάλο Μραμόρανι· στον Περλεπέ έμεινε εφεδρεία το 5ο Σύνταγμα Κυνηγών με το 26ο Ιππικού. Στις 19 Οκτωβρίου, στις 5 το πρωί, η σερβική Μεραρχία Ιππικού ξεκίνησε από το Ίζβορ. Το 4ο Σύνταγμα Ιππικού έπεσε πάνω στο 44ο και ανέβηκε στις πλαγιές του Μάλι Μούκος· το μεσημέρι ο κύριος όγκος σταμάτησε στο Χάνι της Μπαμπούνας.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού (Αρσένιος)",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "han_babuna",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.625,
+     "lat": 41.478,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_mor1",
+     "side": "serbian",
+     "name_el": "Μερ. Μοράβα Ι (Γκόικοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.705,
+     "lat": 41.54,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_dri1",
+     "side": "serbian",
+     "name_el": "Μερ. Δρίνου Ι (Γιούρισιτς Στουρμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "novo_selo",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5c",
+     "side": "turkish",
+     "name_el": "Στρατηγείο V Σώματος (Καρά Σαΐτ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5rr",
+     "side": "turkish",
+     "name_el": "5ο Σύνταγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_26cav",
+     "side": "turkish",
+     "name_el": "26ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_13d",
+     "side": "turkish",
+     "name_el": "13η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "leniste",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_38p",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Πλέτβαρ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "pletvar",
+     "status": "holding"
+    },
+    {
+     "id": "tr_38k",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Κρστετς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "krstec",
+     "status": "holding"
+    },
+    {
+     "id": "tr_44",
+     "side": "turkish",
+     "name_el": "44ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "avdi_han",
+     "status": "holding"
+    },
+    {
+     "id": "tr_43",
+     "side": "turkish",
+     "name_el": "43ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prisad",
+     "status": "holding"
+    },
+    {
+     "id": "tr_45_1",
+     "side": "turkish",
+     "name_el": "1ο Τάγμα 45ου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.59,
+     "lat": 41.437,
+     "status": "holding"
+    },
+    {
+     "id": "tr_45",
+     "side": "turkish",
+     "name_el": "45ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.598,
+     "lat": 41.402,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_15rb",
+     "side": "turkish",
+     "name_el": "15ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.59,
+     "lat": 41.406,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_mehmed",
+     "side": "turkish",
+     "name_el": "Ταξ. Ιππικού (Μεχμέτ Αλή πασάς)",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "at": "senokos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_39",
+     "side": "turkish",
+     "name_el": "39ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mali_mramorani",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "izvor",
+      "han_babuna"
+     ]
+    },
+    {
+     "unit": "sr_cav4",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.666,
+       41.508
+      ],
+      [
+       21.6506,
+       41.4947
+      ],
+      [
+       21.625,
+       41.478
+      ]
+     ]
+    },
+    {
+     "unit": "sr_mor1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.7753,
+       41.7153
+      ],
+      [
+       21.705,
+       41.54
+      ]
+     ]
+    },
+    {
+     "unit": "sr_dri1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.7,
+       41.66
+      ],
+      [
+       21.6492,
+       41.6033
+      ]
+     ]
+    },
+    {
+     "unit": "tr_mehmed",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "prilep",
+      "mazuciste",
+      "senokos"
+     ]
+    },
+    {
+     "unit": "tr_39",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "prilep",
+      "mali_mramorani"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "pletvar",
+      "kozjak",
+      "viorila",
+      "borula",
+      "avdi_han",
+      "mali_mukos",
+      "mukos"
+     ]
+    }
+   ],
+   "hot": [
+    "avdi_han"
+   ],
+   "frame": [
+    "izvor",
+    "han_babuna",
+    "mukos",
+    "senokos",
+    "pletvar",
+    "prilep",
+    "nikodin"
+   ],
+   "held": {
+    "serbian": [
+     "veles",
+     "izvor",
+     "novo_selo",
+     "han_babuna",
+     "stepanci"
+    ],
+    "turkish": [
+     "svinjska_glava",
+     "avdi_han",
+     "mali_mukos",
+     "mukos",
+     "prisad_pass",
+     "prisad",
+     "borula",
+     "viorila",
+     "krstec",
+     "kozjak",
+     "pletvar",
+     "oreovec",
+     "leniste",
+     "nebregovo",
+     "senokos",
+     "mali_mramorani",
+     "mazuciste",
+     "prilep",
+     "markovi_kuli",
+     "treskavec",
+     "crvenica",
+     "jedinak",
+     "gladno_pole"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-20",
+   "time": "16:00",
+   "time_el": "20 Οκτωβρίου, χιονοθύελλα",
+   "title_el": "Χιονοθύελλα στον Μούκος",
+   "text_el": "Στις 20 Οκτωβρίου χιονοθύελλα σάρωσε τη Μπαμπούνα. Ένα τάγμα του 44ου, ξεπαγιασμένο, κατέβηκε από το ύψωμα 1200 του Μούκος, και το 4ο Σύνταγμα Ιππικού με τους τσέτνικ του βοεβόδα Βουκ πήρε τη ράχη· οι Οθωμανοί όμως γύρισαν και τους έδιωξαν ως το Ντρένοβτσι. Στο Χάνι της Μπαμπούνας ο πρίγκιπας Αρσένιος και ο συνταγματάρχης Γκόικοβιτς της Μοράβα Ι συμφώνησαν: το ιππικό, με το 2ο Σύνταγμα Πεζικού, θα τύλιγε το οθωμανικό δεξιό. Η Μεραρχία Ιππικού ξεκίνησε στις 08:00 και έφτασε στις 16:00 στο Νικόντιν· η εμπροσθοφυλακή της, ένα τάγμα, μια ίλη και μια ορειβατική πυροβολαρχία, έφτασε ως το φυλάκιο του Πλέτβαρ και στάθηκε δυτικά του Τρόγιατσι. Η Μοράβα Ι έμεινε νηστική στις πλαγιές πάνω από το Ίζβορ, η Δρίνος Ι έφτασε στο Ίζβορ, και στις 23:30 ο Γκόικοβιτς υπέγραψε τη διαταγή επίθεσης.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού (Αρσένιος)",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "nikodin",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "nikodin",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav_adv",
+     "side": "serbian",
+     "name_el": "Εμπροσθοφυλακή Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 21.722,
+     "lat": 41.378,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "drenovci",
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_chet",
+     "side": "serbian",
+     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "drenovci",
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_mor1",
+     "side": "serbian",
+     "name_el": "Μερ. Μοράβα Ι (Γκόικοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.705,
+     "lat": 41.54,
+     "status": "holding"
+    },
+    {
+     "id": "sr_dri1",
+     "side": "serbian",
+     "name_el": "Μερ. Δρίνου Ι (Γιούρισιτς Στουρμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "izvor",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5c",
+     "side": "turkish",
+     "name_el": "Στρατηγείο V Σώματος (Καρά Σαΐτ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5rr",
+     "side": "turkish",
+     "name_el": "5ο Σύνταγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_26cav",
+     "side": "turkish",
+     "name_el": "26ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_13d",
+     "side": "turkish",
+     "name_el": "13η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "leniste",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_38p",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Πλέτβαρ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "pletvar",
+     "status": "holding"
+    },
+    {
+     "id": "tr_38k",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Κρστετς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "krstec",
+     "status": "holding"
+    },
+    {
+     "id": "tr_44",
+     "side": "turkish",
+     "name_el": "44ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "avdi_han",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_43",
+     "side": "turkish",
+     "name_el": "43ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prisad",
+     "status": "holding"
+    },
+    {
+     "id": "tr_45_1",
+     "side": "turkish",
+     "name_el": "1ο Τάγμα 45ου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.59,
+     "lat": 41.437,
+     "status": "holding"
+    },
+    {
+     "id": "tr_45",
+     "side": "turkish",
+     "name_el": "45ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.598,
+     "lat": 41.402,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_15rb",
+     "side": "turkish",
+     "name_el": "15ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.59,
+     "lat": 41.406,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_mehmed",
+     "side": "turkish",
+     "name_el": "Ταξ. Ιππικού (Μεχμέτ Αλή πασάς)",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "at": "senokos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_39",
+     "side": "turkish",
+     "name_el": "39ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mali_mramorani",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_cav4",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.625,
+       41.478
+      ],
+      [
+       21.6169,
+       41.465
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav4",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.6169,
+       41.465
+      ],
+      [
+       21.585,
+       41.482
+      ],
+      [
+       21.5442,
+       41.4686
+      ]
+     ]
+    },
+    {
+     "unit": "tr_44",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "avdi_han",
+      "mali_mukos"
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "han_babuna",
+      "nikodin"
+     ]
+    },
+    {
+     "unit": "sr_cav_adv",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.7297,
+       41.4433
+      ],
+      [
+       21.7489,
+       41.4219
+      ],
+      [
+       21.722,
+       41.378
+      ]
+     ]
+    },
+    {
+     "unit": "sr_dri1",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "novo_selo",
+      "izvor"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "pletvar",
+      "kozjak",
+      "viorila",
+      "borula",
+      "avdi_han",
+      "mali_mukos",
+      "mukos"
+     ]
+    }
+   ],
+   "hot": [
+    "mali_mukos"
+   ],
+   "frame": [
+    "izvor",
+    "drenovci",
+    "mukos",
+    "nikodin",
+    "trojaci",
+    "pletvar",
+    "prilep"
+   ],
+   "held": {
+    "serbian": [
+     "veles",
+     "izvor",
+     "novo_selo",
+     "han_babuna",
+     "stepanci",
+     "nikodin",
+     "rakle",
+     "drenovci"
+    ],
+    "turkish": [
+     "svinjska_glava",
+     "avdi_han",
+     "mali_mukos",
+     "mukos",
+     "prisad_pass",
+     "prisad",
+     "borula",
+     "viorila",
+     "krstec",
+     "kozjak",
+     "pletvar",
+     "oreovec",
+     "leniste",
+     "nebregovo",
+     "senokos",
+     "mali_mramorani",
+     "mazuciste",
+     "prilep",
+     "markovi_kuli",
+     "treskavec",
+     "crvenica",
+     "jedinak",
+     "gladno_pole"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-21",
+   "time": "15:00",
+   "time_el": "21 Οκτωβρίου, πρωί – απόγευμα",
+   "title_el": "Η επίθεση σε όλο το μέτωπο της Μπαμπούνας",
+   "text_el": "Στις 21 Οκτωβρίου η μάχη άναψε σε όλο το μέτωπο, από το Πλέτβαρ ως το Ντρένοβτσι. Η δεξιά φάλαγγα της Μοράβα Ι, το 3ο και το 16ο Σύνταγμα, ανέβηκε από το Στέπαντσι στις πλαγιές της Σβίνσκα Γκλάβα· τα υποζύγια γκρεμίζονταν και μια οθωμανική ορειβατική πυροβολαρχία έβαλλε από τον Μούκος. Το 1ο Σύνταγμα, με μια πυροβολαρχία και δύο λόχους σκαπανέων, χτύπησε στον δρόμο προς το φυλάκιο του Πρίσαντ και πήρε υψώματα μπροστά στον Μάλι Μούκος. Δυτικά, το 4ο Σύνταγμα Ιππικού προχώρησε από το Ντρένοβτσι, αλλά η πυροβολαρχία του Μεχμέτ Αλή και ένα τάγμα χωροφυλακής το έδιωξαν ως το Γκάμπροβνικ, με έξι νεκρούς και πάνω από 40 άλογα χαμένα. Ανατολικά η Μεραρχία Ιππικού έφτασε το μεσημέρι στο φαράγγι του Πλέτβαρ· στις 15:00 η πυροβολαρχία της έβαλε από 7–8 χιλιόμετρα χωρίς αποτέλεσμα.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r3",
+     "side": "serbian",
+     "name_el": "3ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.627,
+     "lat": 41.472,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_r16",
+     "side": "serbian",
+     "name_el": "16ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.62,
+     "lat": 41.477,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_chet",
+     "side": "serbian",
+     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 21.613,
+     "lat": 41.48,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r1",
+     "side": "serbian",
+     "name_el": "1ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.623,
+     "lat": 41.466,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_mor1",
+     "side": "serbian",
+     "name_el": "Μερ. Μοράβα Ι (Γκόικοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.632,
+     "lat": 41.474,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_mor_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Μοράβα Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.635,
+     "lat": 41.477,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_cav4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "gabrovnik",
+     "status": "withdrawing"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.7,
+     "lat": 41.435,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού (Αρσένιος)",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "trojaci",
+     "status": "firing"
+    },
+    {
+     "id": "sr_cav_adv",
+     "side": "serbian",
+     "name_el": "Εμπροσθοφυλακή Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 21.668,
+     "lat": 41.372,
+     "status": "holding"
+    },
+    {
+     "id": "sr_dri1",
+     "side": "serbian",
+     "name_el": "Μερ. Δρίνου Ι (Γιούρισιτς Στουρμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "han_babuna",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5c",
+     "side": "turkish",
+     "name_el": "Στρατηγείο V Σώματος (Καρά Σαΐτ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5rr",
+     "side": "turkish",
+     "name_el": "5ο Σύνταγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_26cav",
+     "side": "turkish",
+     "name_el": "26ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_13d",
+     "side": "turkish",
+     "name_el": "13η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "leniste",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_38p",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Πλέτβαρ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "pletvar",
+     "status": "holding"
+    },
+    {
+     "id": "tr_38k",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Κρστετς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "krstec",
+     "status": "holding"
+    },
+    {
+     "id": "tr_44",
+     "side": "turkish",
+     "name_el": "44ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "avdi_han",
+     "status": "holding"
+    },
+    {
+     "id": "tr_43",
+     "side": "turkish",
+     "name_el": "43ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prisad",
+     "status": "holding"
+    },
+    {
+     "id": "tr_45_1",
+     "side": "turkish",
+     "name_el": "1ο Τάγμα 45ου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.59,
+     "lat": 41.437,
+     "status": "holding"
+    },
+    {
+     "id": "tr_45",
+     "side": "turkish",
+     "name_el": "45ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.598,
+     "lat": 41.402,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_15rb",
+     "side": "turkish",
+     "name_el": "15ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.59,
+     "lat": 41.406,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_mehmed",
+     "side": "turkish",
+     "name_el": "Ταξ. Ιππικού (Μεχμέτ Αλή πασάς)",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "lon": 21.515,
+     "lat": 41.452,
+     "status": "firing"
+    },
+    {
+     "id": "tr_gend",
+     "side": "turkish",
+     "name_el": "Τάγμα χωροφυλακής",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.525,
+     "lat": 41.492,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_39",
+     "side": "turkish",
+     "name_el": "39ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mali_mramorani",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_r3",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.666,
+       41.508
+      ],
+      [
+       21.6506,
+       41.4947
+      ],
+      [
+       21.638,
+       41.468
+      ],
+      [
+       21.627,
+       41.472
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r16",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.6506,
+       41.4947
+      ],
+      [
+       21.635,
+       41.483
+      ],
+      [
+       21.62,
+       41.477
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r1",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.655,
+       41.5
+      ],
+      [
+       21.632,
+       41.474
+      ],
+      [
+       21.623,
+       41.466
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav4",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.5442,
+       41.4686
+      ],
+      [
+       21.572,
+       41.473
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav4",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.572,
+       41.473
+      ],
+      [
+       21.5442,
+       41.4686
+      ],
+      [
+       21.4956,
+       41.5264
+      ]
+     ]
+    },
+    {
+     "unit": "tr_gend",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       21.47,
+       41.53
+      ],
+      [
+       21.525,
+       41.492
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "nikodin",
+      "rakle",
+      "trojaci"
+     ]
+    },
+    {
+     "unit": "sr_cav_adv",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.722,
+       41.378
+      ],
+      [
+       21.668,
+       41.372
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r2",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.7297,
+       41.4433
+      ],
+      [
+       21.7,
+       41.435
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "pletvar",
+      "kozjak",
+      "viorila",
+      "borula",
+      "avdi_han",
+      "mali_mukos",
+      "mukos"
+     ]
+    }
+   ],
+   "hot": [
+    "svinjska_glava",
+    "mukos"
+   ],
+   "frame": [
+    "han_babuna",
+    "gabrovnik",
+    "drenovci",
+    "pletvar",
+    "trojaci",
+    "prisad",
+    "senokos"
+   ],
+   "held": {
+    "serbian": [
+     "veles",
+     "izvor",
+     "novo_selo",
+     "han_babuna",
+     "stepanci",
+     "svinjska_glava",
+     "nikodin",
+     "rakle",
+     "trojaci",
+     "gabrovnik"
+    ],
+    "turkish": [
+     "avdi_han",
+     "mali_mukos",
+     "mukos",
+     "prisad_pass",
+     "prisad",
+     "borula",
+     "viorila",
+     "krstec",
+     "kozjak",
+     "pletvar",
+     "oreovec",
+     "leniste",
+     "nebregovo",
+     "senokos",
+     "mali_mramorani",
+     "mazuciste",
+     "prilep",
+     "markovi_kuli",
+     "treskavec",
+     "crvenica",
+     "jedinak",
+     "gladno_pole"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-21",
+   "time_el": "21 Οκτωβρίου, απόγευμα – νύχτα",
+   "title_el": "Το 2ο Σύνταγμα παίρνει το Κρστετς",
+   "text_el": "Το κέρδος της μέρας ήρθε στο σερβικό αριστερό. Το 2ο Σύνταγμα της Μοράβα Ι, που ακολουθούσε το ιππικό, σκαρφάλωσε σε χιονισμένες, απόκρημνες πλαγιές και πήρε τη Βιόριλα, πιάνοντας 17 αιχμαλώτους. Διέλυσε έναν οθωμανικό λόχο στη θέση Μπέλοτο, και το τάγμα του 38ου που κρατούσε το Κρστετς υποχώρησε στο Ορέοβετς· οι Σέρβοι διανυκτέρευσαν στο χωριό. Η 13η Μεραρχία έστειλε αμέσως στο Ορέοβετς ένα τάγμα κυνηγών και δύο πυροβόλα. Το 2ο Τάγμα του 2ου Συντάγματος, με μια ορειβατική πυροβολαρχία, κινήθηκε προς το Κόζιακ (1.745 μ.). Στον Μούκος το 3ο Σύνταγμα βρέθηκε το βράδυ σε διάσελο βορειοανατολικά του υψώματος 1201. Πίσω πλησίαζε η Δρίνος Ι: το 6ο και το 17ο Σύνταγμα διανυκτέρευσαν στο Στέπαντσι, το 4ο και το 5ο στον δρόμο, πίσω από το 1ο.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "krstec",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r2_2",
+     "side": "serbian",
+     "name_el": "2ο Τάγμα 2ου Συντ.",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.703,
+     "lat": 41.4,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού (Αρσένιος)",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "trojaci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_mor_cav",
+     "side": "serbian",
+     "name_el": "Μοραβικό Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "trojaci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav_adv",
+     "side": "serbian",
+     "name_el": "Εμπροσθοφυλακή Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 21.668,
+     "lat": 41.372,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r3",
+     "side": "serbian",
+     "name_el": "3ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.627,
+     "lat": 41.472,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r16",
+     "side": "serbian",
+     "name_el": "16ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.62,
+     "lat": 41.477,
+     "status": "holding"
+    },
+    {
+     "id": "sr_chet",
+     "side": "serbian",
+     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 21.613,
+     "lat": 41.48,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r1",
+     "side": "serbian",
+     "name_el": "1ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.623,
+     "lat": 41.466,
+     "status": "holding"
+    },
+    {
+     "id": "sr_mor1",
+     "side": "serbian",
+     "name_el": "Μερ. Μοράβα Ι (Γκόικοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.632,
+     "lat": 41.474,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_mor_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Μοράβα Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.635,
+     "lat": 41.477,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_cav4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "gabrovnik",
+     "status": "holding"
+    },
+    {
+     "id": "sr_dri1",
+     "side": "serbian",
+     "name_el": "Μερ. Δρίνου Ι (Γιούρισιτς Στουρμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "han_babuna",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r6",
+     "side": "serbian",
+     "name_el": "6ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "stepanci",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_r17",
+     "side": "serbian",
+     "name_el": "17ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.645,
+     "lat": 41.502,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_r4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.646,
+     "lat": 41.489,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_r5",
+     "side": "serbian",
+     "name_el": "5ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.64,
+     "lat": 41.483,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5c",
+     "side": "turkish",
+     "name_el": "Στρατηγείο V Σώματος (Καρά Σαΐτ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5rr",
+     "side": "turkish",
+     "name_el": "5ο Σύνταγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_26cav",
+     "side": "turkish",
+     "name_el": "26ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_13d",
+     "side": "turkish",
+     "name_el": "13η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "leniste",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_38p",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Πλέτβαρ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "pletvar",
+     "status": "holding"
+    },
+    {
+     "id": "tr_38k",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Κρστετς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "oreovec",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_5rr1",
+     "side": "turkish",
+     "name_el": "1ο Τάγμα 5ου Συντ. Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.638,
+     "lat": 41.384,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_44",
+     "side": "turkish",
+     "name_el": "44ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "avdi_han",
+     "status": "holding"
+    },
+    {
+     "id": "tr_43",
+     "side": "turkish",
+     "name_el": "43ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prisad",
+     "status": "holding"
+    },
+    {
+     "id": "tr_45_1",
+     "side": "turkish",
+     "name_el": "1ο Τάγμα 45ου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.59,
+     "lat": 41.437,
+     "status": "holding"
+    },
+    {
+     "id": "tr_45",
+     "side": "turkish",
+     "name_el": "45ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.598,
+     "lat": 41.402,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_15rb",
+     "side": "turkish",
+     "name_el": "15ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.59,
+     "lat": 41.406,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_mehmed",
+     "side": "turkish",
+     "name_el": "Ταξ. Ιππικού (Μεχμέτ Αλή πασάς)",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "lon": 21.515,
+     "lat": 41.452,
+     "status": "holding"
+    },
+    {
+     "id": "tr_39",
+     "side": "turkish",
+     "name_el": "39ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mali_mramorani",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_r2",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.7,
+       41.435
+      ],
+      [
+       21.6714,
+       41.4308
+      ],
+      [
+       21.6711,
+       41.4044
+      ]
+     ]
+    },
+    {
+     "unit": "tr_38k",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "krstec",
+      "oreovec"
+     ]
+    },
+    {
+     "unit": "tr_5rr1",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       21.6231,
+       41.3603
+      ],
+      [
+       21.638,
+       41.384
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r2_2",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.7397,
+       41.3725
+      ],
+      [
+       21.703,
+       41.4
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r6",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "han_babuna",
+      "stepanci"
+     ]
+    },
+    {
+     "unit": "sr_r4",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.666,
+       41.508
+      ],
+      [
+       21.646,
+       41.489
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "pletvar",
+      "oreovec",
+      "borula",
+      "avdi_han",
+      "mali_mukos",
+      "mukos"
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "front",
+     "via": [
+      "viorila",
+      "krstec"
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.638,
+       41.468
+      ],
+      [
+       21.627,
+       41.472
+      ],
+      [
+       21.62,
+       41.477
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "viorila",
+    "krstec"
+   ],
+   "frame": [
+    "stepanci",
+    "mukos",
+    "viorila",
+    "krstec",
+    "kozjak",
+    "oreovec",
+    "trojaci",
+    "pletvar"
+   ],
+   "held": {
+    "serbian": [
+     "veles",
+     "izvor",
+     "novo_selo",
+     "han_babuna",
+     "stepanci",
+     "svinjska_glava",
+     "nikodin",
+     "rakle",
+     "trojaci",
+     "gabrovnik",
+     "viorila",
+     "krstec"
+    ],
+    "turkish": [
+     "avdi_han",
+     "mali_mukos",
+     "mukos",
+     "prisad_pass",
+     "prisad",
+     "borula",
+     "pletvar",
+     "oreovec",
+     "leniste",
+     "nebregovo",
+     "senokos",
+     "mali_mramorani",
+     "mazuciste",
+     "prilep",
+     "markovi_kuli",
+     "treskavec",
+     "crvenica",
+     "jedinak",
+     "gladno_pole"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-22",
+   "time": "06:00",
+   "time_el": "νύχτα 21/22 – αυγή 22 Οκτωβρίου",
+   "title_el": "Νυχτερινή ανασύνταξη: το 44ο φεύγει από τον Μούκος",
+   "text_el": "Ο Ζεκί πασάς διέταξε νυχτερινή αντεπίθεση για να ξαναπαρθεί το Κρστετς. Ολόκληρο το 44ο Σύνταγμα άφησε το ύψωμα 1200 και πέρασε στη ράχη της Μπόρουλα, ανατολικά του φυλακίου Πρίσαντ, για να χτυπήσει το Κρστετς από τα δυτικά, ενώ δυνάμεις της 13ης Μεραρχίας θα ανέβαιναν από το Ορέοβετς. Ο διοικητής του 44ου προειδοποίησε ότι, αν αφήσει το 1200, ανοίγει ο δρόμος για τον Περλεπέ. Δύο λόχοι του 15ου Τάγματος Κυνηγών ανέλαβαν το ύψωμα, αλλά μπερδεύτηκαν με το 44ο και έφυγαν μαζί του· το 1ο Τάγμα του 45ου έπιασε το φυλάκιο του Πρίσαντ. Από σερβικής πλευράς ο στρατηγός Γιούρισιτς Στουρμ της Δρίνου Ι ανέλαβε την επίθεση στο Πρίσαντ, με το 4ο Σύνταγμα ως εφεδρεία, και ο συνταγματάρχης Μπαϊρακτάρεβιτς τη δεξιά ομάδα τεσσάρων συνταγμάτων. Την αυγή σερβικά τμήματα ανέβηκαν αμαχητί στο 1200.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "krstec",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r2_2",
+     "side": "serbian",
+     "name_el": "2ο Τάγμα 2ου Συντ.",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kozjak",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού (Αρσένιος)",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "trojaci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_mor_cav",
+     "side": "serbian",
+     "name_el": "Μοραβικό Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "trojaci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav_adv",
+     "side": "serbian",
+     "name_el": "Εμπροσθοφυλακή Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 21.668,
+     "lat": 41.372,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r1",
+     "side": "serbian",
+     "name_el": "1ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mali_mukos",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r3",
+     "side": "serbian",
+     "name_el": "3ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.627,
+     "lat": 41.472,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r16",
+     "side": "serbian",
+     "name_el": "16ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.62,
+     "lat": 41.477,
+     "status": "holding"
+    },
+    {
+     "id": "sr_chet",
+     "side": "serbian",
+     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 21.613,
+     "lat": 41.48,
+     "status": "holding"
+    },
+    {
+     "id": "sr_mor1",
+     "side": "serbian",
+     "name_el": "Μερ. Μοράβα Ι (Γκόικοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.632,
+     "lat": 41.474,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_mor_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Μοράβα Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.635,
+     "lat": 41.477,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_dri1",
+     "side": "serbian",
+     "name_el": "Μερ. Δρίνου Ι (Γιούρισιτς Στουρμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.638,
+     "lat": 41.47,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r5",
+     "side": "serbian",
+     "name_el": "5ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.633,
+     "lat": 41.467,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.642,
+     "lat": 41.479,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_dri_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Δρίνου Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.646,
+     "lat": 41.488,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_r6",
+     "side": "serbian",
+     "name_el": "6ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "stepanci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r17",
+     "side": "serbian",
+     "name_el": "17ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.645,
+     "lat": 41.502,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "gabrovnik",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5c",
+     "side": "turkish",
+     "name_el": "Στρατηγείο V Σώματος (Καρά Σαΐτ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5rr",
+     "side": "turkish",
+     "name_el": "5ο Σύνταγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_26cav",
+     "side": "turkish",
+     "name_el": "26ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_13d",
+     "side": "turkish",
+     "name_el": "13η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "leniste",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_38p",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Πλέτβαρ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "pletvar",
+     "status": "holding"
+    },
+    {
+     "id": "tr_38k",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Κρστετς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "oreovec",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5rr1",
+     "side": "turkish",
+     "name_el": "1ο Τάγμα 5ου Συντ. Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.638,
+     "lat": 41.384,
+     "status": "holding"
+    },
+    {
+     "id": "tr_44",
+     "side": "turkish",
+     "name_el": "44ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "borula",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_45_1",
+     "side": "turkish",
+     "name_el": "1ο Τάγμα 45ου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "prisad_pass",
+     "status": "holding"
+    },
+    {
+     "id": "tr_15rb",
+     "side": "turkish",
+     "name_el": "15ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.608,
+     "lat": 41.443,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_43",
+     "side": "turkish",
+     "name_el": "43ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prisad",
+     "status": "holding"
+    },
+    {
+     "id": "tr_45",
+     "side": "turkish",
+     "name_el": "45ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.598,
+     "lat": 41.402,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_mehmed",
+     "side": "turkish",
+     "name_el": "Ταξ. Ιππικού (Μεχμέτ Αλή πασάς)",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "lon": 21.515,
+     "lat": 41.452,
+     "status": "holding"
+    },
+    {
+     "id": "tr_39",
+     "side": "turkish",
+     "name_el": "39ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mali_mramorani",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_44",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "mali_mukos",
+      "avdi_han",
+      "borula"
+     ]
+    },
+    {
+     "unit": "tr_15rb",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.6169,
+       41.465
+      ],
+      [
+       21.608,
+       41.443
+      ]
+     ]
+    },
+    {
+     "unit": "tr_45_1",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       21.59,
+       41.437
+      ],
+      [
+       21.6136,
+       41.44
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.623,
+       41.466
+      ],
+      [
+       21.6169,
+       41.465
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r5",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.64,
+       41.483
+      ],
+      [
+       21.633,
+       41.467
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "pletvar",
+      "oreovec",
+      "borula",
+      "prisad_pass",
+      "mukos"
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "front",
+     "via": [
+      "viorila",
+      "krstec"
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.638,
+       41.468
+      ],
+      [
+       21.6169,
+       41.465
+      ],
+      [
+       21.62,
+       41.477
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "mali_mukos",
+    "borula"
+   ],
+   "frame": [
+    "stepanci",
+    "mukos",
+    "borula",
+    "krstec",
+    "oreovec",
+    "prisad",
+    "han_babuna"
+   ],
+   "held": {
+    "serbian": [
+     "veles",
+     "izvor",
+     "novo_selo",
+     "han_babuna",
+     "stepanci",
+     "svinjska_glava",
+     "nikodin",
+     "rakle",
+     "trojaci",
+     "gabrovnik",
+     "viorila",
+     "krstec",
+     "mali_mukos"
+    ],
+    "turkish": [
+     "avdi_han",
+     "mukos",
+     "prisad_pass",
+     "prisad",
+     "borula",
+     "pletvar",
+     "oreovec",
+     "leniste",
+     "nebregovo",
+     "senokos",
+     "mali_mramorani",
+     "mazuciste",
+     "prilep",
+     "markovi_kuli",
+     "treskavec",
+     "crvenica",
+     "jedinak",
+     "gladno_pole"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-22",
+   "time": "10:00",
+   "time_el": "10:00–12:00, 22 Οκτωβρίου",
+   "title_el": "Η οθωμανική αντεπίθεση στο Κρστετς",
+   "text_el": "Γύρω στις 10:00 η αντεπίθεση έπεσε στο Κρστετς. Από το Ορέοβετς ανέβηκαν ένα τάγμα του 38ου, το 1ο Τάγμα του 5ου Συντάγματος Κυνηγών, ένας λόχος πολυβόλων και δύο πυροβόλα, και έσπρωξαν το προκεχωρημένο σερβικό τάγμα από το χωριό προς το ύψωμα 1475. Το μεσημέρι ήρθαν το 13ο Τάγμα Κυνηγών, δύο λόχοι του 37ου και άλλα δύο πυροβόλα, σχεδόν ένα σύνταγμα με μια πυροβολαρχία. Από βορρά και δύση το 44ο απειλούσε τα νώτα του 2ου Συντάγματος, και ύστερα από δύο ώρες η μάχη έγινε σώμα με σώμα. Στο στενό οροπέδιο του 1475 το 4ο Τάγμα του ταγματάρχη Σίμα Τσένιτς, κάτω από τα πυρά δύο πυροβολαρχιών, κράτησε τη θέση με χειροβομβίδες. Από το Κόζιακ ένα τάγμα και η ορειβατική πυροβολαρχία χτυπούσαν τους επιτιθέμενους από το πλάι.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.676,
+     "lat": 41.42,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r2_4",
+     "side": "serbian",
+     "name_el": "4ο Τάγμα 2ου Συντ. (Τσένιτς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "h1475",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r2_2",
+     "side": "serbian",
+     "name_el": "2ο Τάγμα 2ου Συντ.",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kozjak",
+     "status": "firing"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού (Αρσένιος)",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "trojaci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_mor_cav",
+     "side": "serbian",
+     "name_el": "Μοραβικό Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "trojaci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav_adv",
+     "side": "serbian",
+     "name_el": "Εμπροσθοφυλακή Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 21.668,
+     "lat": 41.372,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r1",
+     "side": "serbian",
+     "name_el": "1ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mali_mukos",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r3",
+     "side": "serbian",
+     "name_el": "3ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.627,
+     "lat": 41.472,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r16",
+     "side": "serbian",
+     "name_el": "16ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.62,
+     "lat": 41.477,
+     "status": "holding"
+    },
+    {
+     "id": "sr_chet",
+     "side": "serbian",
+     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 21.613,
+     "lat": 41.48,
+     "status": "holding"
+    },
+    {
+     "id": "sr_mor1",
+     "side": "serbian",
+     "name_el": "Μερ. Μοράβα Ι (Γκόικοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.632,
+     "lat": 41.474,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_mor_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Μοράβα Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.63,
+     "lat": 41.468,
+     "status": "firing"
+    },
+    {
+     "id": "sr_dri1",
+     "side": "serbian",
+     "name_el": "Μερ. Δρίνου Ι (Γιούρισιτς Στουρμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.638,
+     "lat": 41.47,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r5",
+     "side": "serbian",
+     "name_el": "5ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.633,
+     "lat": 41.467,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.642,
+     "lat": 41.479,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_dri_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Δρίνου Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.646,
+     "lat": 41.488,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_r6",
+     "side": "serbian",
+     "name_el": "6ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "stepanci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r17",
+     "side": "serbian",
+     "name_el": "17ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.645,
+     "lat": 41.502,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.578,
+     "lat": 41.48,
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5c",
+     "side": "turkish",
+     "name_el": "Στρατηγείο V Σώματος (Καρά Σαΐτ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5rr",
+     "side": "turkish",
+     "name_el": "5ο Σύνταγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_26cav",
+     "side": "turkish",
+     "name_el": "26ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_13d",
+     "side": "turkish",
+     "name_el": "13η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "leniste",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_38p",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Πλέτβαρ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "pletvar",
+     "status": "holding"
+    },
+    {
+     "id": "tr_38k",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Κρστετς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "krstec",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_5rr1",
+     "side": "turkish",
+     "name_el": "1ο Τάγμα 5ου Συντ. Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.662,
+     "lat": 41.404,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_13rb",
+     "side": "turkish",
+     "name_el": "13ο Τάγμα Κυνηγών και λόχοι 37ου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.652,
+     "lat": 41.397,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_44",
+     "side": "turkish",
+     "name_el": "44ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.652,
+     "lat": 41.423,
+     "status": "attacking"
+    },
+    {
+     "id": "tr_art",
+     "side": "turkish",
+     "name_el": "Οθωμανικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 21.612,
+     "lat": 41.421,
+     "status": "firing"
+    },
+    {
+     "id": "tr_45_1",
+     "side": "turkish",
+     "name_el": "1ο Τάγμα 45ου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "prisad_pass",
+     "status": "holding"
+    },
+    {
+     "id": "tr_15rb",
+     "side": "turkish",
+     "name_el": "15ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.608,
+     "lat": 41.443,
+     "status": "holding"
+    },
+    {
+     "id": "tr_43",
+     "side": "turkish",
+     "name_el": "43ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prisad",
+     "status": "holding"
+    },
+    {
+     "id": "tr_45",
+     "side": "turkish",
+     "name_el": "45ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.598,
+     "lat": 41.402,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_mehmed",
+     "side": "turkish",
+     "name_el": "Ταξ. Ιππικού (Μεχμέτ Αλή πασάς)",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "lon": 21.515,
+     "lat": 41.452,
+     "status": "holding"
+    },
+    {
+     "id": "tr_39",
+     "side": "turkish",
+     "name_el": "39ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mali_mramorani",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_38k",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "oreovec",
+      "krstec"
+     ]
+    },
+    {
+     "unit": "tr_5rr1",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       21.638,
+       41.384
+      ],
+      [
+       21.655,
+       41.395
+      ],
+      [
+       21.662,
+       41.404
+      ]
+     ]
+    },
+    {
+     "unit": "tr_13rb",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       21.6231,
+       41.3603
+      ],
+      [
+       21.63,
+       41.383
+      ],
+      [
+       21.652,
+       41.397
+      ]
+     ]
+    },
+    {
+     "unit": "tr_44",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       21.635,
+       41.4244
+      ],
+      [
+       21.652,
+       41.423
+      ],
+      [
+       21.664,
+       41.421
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r2",
+     "side": "serbian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.6711,
+       41.4044
+      ],
+      [
+       21.668,
+       41.414
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "pletvar",
+      "oreovec",
+      "krstec",
+      "borula",
+      "prisad_pass",
+      "mukos"
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "front",
+     "via": [
+      "kozjak",
+      "h1475",
+      "viorila"
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.638,
+       41.468
+      ],
+      [
+       21.6169,
+       41.465
+      ],
+      [
+       21.62,
+       41.477
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "krstec",
+    "h1475"
+   ],
+   "frame": [
+    "borula",
+    "viorila",
+    "krstec",
+    "h1475",
+    "kozjak",
+    "oreovec",
+    "leniste"
+   ],
+   "held": {
+    "serbian": [
+     "veles",
+     "izvor",
+     "novo_selo",
+     "han_babuna",
+     "stepanci",
+     "svinjska_glava",
+     "nikodin",
+     "rakle",
+     "trojaci",
+     "gabrovnik",
+     "viorila",
+     "mali_mukos",
+     "h1475",
+     "kozjak"
+    ],
+    "turkish": [
+     "avdi_han",
+     "mukos",
+     "prisad_pass",
+     "prisad",
+     "borula",
+     "pletvar",
+     "oreovec",
+     "leniste",
+     "nebregovo",
+     "senokos",
+     "mali_mramorani",
+     "mazuciste",
+     "prilep",
+     "markovi_kuli",
+     "treskavec",
+     "crvenica",
+     "jedinak",
+     "gladno_pole",
+     "krstec"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-22",
+   "time": "14:00",
+   "time_el": "14:00–16:00 και βράδυ, 22 Οκτωβρίου",
+   "title_el": "Μπόρουλα και Πρίσαντ: το στενό σπάει",
+   "text_el": "Στο κέντρο το 5ο Σύνταγμα χτύπησε από τη ρεματιά της Στουντένιτσας τη νοτιοανατολική Μπόρουλα, με δύο πυροβολαρχίες της Μοράβα να βάλλουν από το φαράγγι βόρεια του Χανιού του Αβδή πασά. Γύρω στις 14:00 πλευρικά πυρά του 44ου έριξαν λόχους πίσω στη ρεματιά, αλλά η εφεδρεία αποκατέστησε τη γραμμή. Το 1ο Τάγμα του 5ου Κυνηγών άφησε χωρίς διαταγή την πτέρυγά του στο Κρστετς, και το 44ο, ακάλυπτο, σύμπτυξε. Το 4ο Σύνταγμα χτύπησε στον δρόμο και έτρεψε σε φυγή το 1ο Τάγμα του 45ου: το στενό και το φυλάκιο του Πρίσαντ έπεσαν. Δεξιά, το 3ο και το 16ο έφτασαν βόρεια του υψώματος 1445· στις 16:00 σίγησαν τα πυρά. Το 6ο και το 17ο πέρασαν από το κενό ανάμεσα στη 15η Μεραρχία και τον Μεχμέτ Αλή και το βράδυ κατέβηκαν στο Νεμπρέγκοβο.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r5",
+     "side": "serbian",
+     "name_el": "5ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "borula",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_r4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prisad_pass",
+     "status": "attacking"
+    },
+    {
+     "id": "sr_mor_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Μοράβα Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.63,
+     "lat": 41.468,
+     "status": "firing"
+    },
+    {
+     "id": "sr_dri1",
+     "side": "serbian",
+     "name_el": "Μερ. Δρίνου Ι (Γιούρισιτς Στουρμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.632,
+     "lat": 41.462,
+     "status": "holding"
+    },
+    {
+     "id": "sr_mor1",
+     "side": "serbian",
+     "name_el": "Μερ. Μοράβα Ι (Γκόικοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.632,
+     "lat": 41.474,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_dri_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Δρίνου Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.64,
+     "lat": 41.48,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_r1",
+     "side": "serbian",
+     "name_el": "1ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mali_mukos",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r3",
+     "side": "serbian",
+     "name_el": "3ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.59,
+     "lat": 41.478,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r16",
+     "side": "serbian",
+     "name_el": "16ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.598,
+     "lat": 41.481,
+     "status": "holding"
+    },
+    {
+     "id": "sr_chet",
+     "side": "serbian",
+     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "lon": 21.603,
+     "lat": 41.485,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r6",
+     "side": "serbian",
+     "name_el": "6ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "nebregovo",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r17",
+     "side": "serbian",
+     "name_el": "17ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.566,
+     "lat": 41.456,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.676,
+     "lat": 41.42,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r2_4",
+     "side": "serbian",
+     "name_el": "4ο Τάγμα 2ου Συντ. (Τσένιτς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "h1475",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r2_2",
+     "side": "serbian",
+     "name_el": "2ο Τάγμα 2ου Συντ.",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "kozjak",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού (Αρσένιος)",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "trojaci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_mor_cav",
+     "side": "serbian",
+     "name_el": "Μοραβικό Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "trojaci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav_adv",
+     "side": "serbian",
+     "name_el": "Εμπροσθοφυλακή Μερ. Ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 21.668,
+     "lat": 41.372,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.585,
+     "lat": 41.525,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5c",
+     "side": "turkish",
+     "name_el": "Στρατηγείο V Σώματος (Καρά Σαΐτ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5rr",
+     "side": "turkish",
+     "name_el": "5ο Σύνταγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_26cav",
+     "side": "turkish",
+     "name_el": "26ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_13d",
+     "side": "turkish",
+     "name_el": "13η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "leniste",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_38p",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Πλέτβαρ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "pletvar",
+     "status": "holding"
+    },
+    {
+     "id": "tr_44",
+     "side": "turkish",
+     "name_el": "44ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.627,
+     "lat": 41.415,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_45_1",
+     "side": "turkish",
+     "name_el": "1ο Τάγμα 45ου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "prisad",
+     "status": "routed"
+    },
+    {
+     "id": "tr_15rb",
+     "side": "turkish",
+     "name_el": "15ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "mukos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_43",
+     "side": "turkish",
+     "name_el": "43ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prisad",
+     "status": "holding"
+    },
+    {
+     "id": "tr_45",
+     "side": "turkish",
+     "name_el": "45ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.598,
+     "lat": 41.402,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_38k",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Κρστετς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "krstec",
+     "status": "holding"
+    },
+    {
+     "id": "tr_13rb",
+     "side": "turkish",
+     "name_el": "13ο Τάγμα Κυνηγών και λόχοι 37ου",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.652,
+     "lat": 41.397,
+     "status": "holding"
+    },
+    {
+     "id": "tr_5rr1",
+     "side": "turkish",
+     "name_el": "1ο Τάγμα 5ου Συντ. Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "oreovec",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_art",
+     "side": "turkish",
+     "name_el": "Οθωμανικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 21.612,
+     "lat": 41.421,
+     "status": "firing"
+    },
+    {
+     "id": "tr_mehmed",
+     "side": "turkish",
+     "name_el": "Ταξ. Ιππικού (Μεχμέτ Αλή πασάς)",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "lon": 21.515,
+     "lat": 41.452,
+     "status": "holding"
+    },
+    {
+     "id": "tr_39",
+     "side": "turkish",
+     "name_el": "39ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mali_mramorani",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_r5",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.633,
+       41.467
+      ],
+      [
+       21.64,
+       41.446
+      ],
+      [
+       21.635,
+       41.4244
+      ]
+     ]
+    },
+    {
+     "unit": "tr_44",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.645,
+       41.425
+      ],
+      [
+       21.627,
+       41.415
+      ]
+     ]
+    },
+    {
+     "unit": "tr_5rr1",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.662,
+       41.404
+      ],
+      [
+       21.635,
+       41.3881
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r4",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.642,
+       41.479
+      ],
+      [
+       21.624,
+       41.457
+      ],
+      [
+       21.6136,
+       41.44
+      ]
+     ]
+    },
+    {
+     "unit": "tr_45_1",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "prisad_pass",
+      "prisad"
+     ]
+    },
+    {
+     "unit": "sr_r3",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.627,
+       41.472
+      ],
+      [
+       21.605,
+       41.476
+      ],
+      [
+       21.59,
+       41.478
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r6",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.6506,
+       41.4947
+      ],
+      [
+       21.615,
+       41.49
+      ],
+      [
+       21.585,
+       41.461
+      ],
+      [
+       21.5583,
+       41.4494
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r17",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.645,
+       41.502
+      ],
+      [
+       21.61,
+       41.494
+      ],
+      [
+       21.581,
+       41.466
+      ],
+      [
+       21.566,
+       41.456
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.6508,
+       41.3697
+      ],
+      [
+       21.6711,
+       41.4044
+      ],
+      [
+       21.627,
+       41.415
+      ],
+      [
+       21.6056,
+       41.4158
+      ],
+      [
+       21.5839,
+       41.4703
+      ]
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.6906,
+       41.3925
+      ],
+      [
+       21.6658,
+       41.4178
+      ],
+      [
+       21.635,
+       41.4244
+      ],
+      [
+       21.6136,
+       41.44
+      ],
+      [
+       21.6169,
+       41.465
+      ],
+      [
+       21.59,
+       41.478
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "prisad_pass",
+    "borula"
+   ],
+   "frame": [
+    "stepanci",
+    "mukos",
+    "nebregovo",
+    "borula",
+    "krstec",
+    "prisad",
+    "avdi_han"
+   ],
+   "held": {
+    "serbian": [
+     "veles",
+     "izvor",
+     "novo_selo",
+     "han_babuna",
+     "stepanci",
+     "svinjska_glava",
+     "nikodin",
+     "rakle",
+     "trojaci",
+     "gabrovnik",
+     "viorila",
+     "mali_mukos",
+     "h1475",
+     "kozjak",
+     "prisad_pass",
+     "avdi_han",
+     "borula",
+     "nebregovo",
+     "drenovci"
+    ],
+    "turkish": [
+     "mukos",
+     "prisad",
+     "pletvar",
+     "oreovec",
+     "leniste",
+     "senokos",
+     "mali_mramorani",
+     "mazuciste",
+     "prilep",
+     "markovi_kuli",
+     "treskavec",
+     "crvenica",
+     "jedinak",
+     "gladno_pole",
+     "krstec"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-23",
+   "time": "09:00",
+   "time_el": "06:00–13:00, 23 Οκτωβρίου",
+   "title_el": "Γκλάντνο Πόλε: η άμυνα καταρρέει",
+   "text_el": "Τη νύχτα ο Καρά Σαΐτ πασάς διέταξε σύμπτυξη, απόφαση που κανονικά ανήκε στον διοικητή της στρατιάς. Την αυγή το 17ο Σύνταγμα στεκόταν στο διάσελο ανάμεσα στην Τσρβένιτσα και τον Γέντινακ. Στις 06:00 το 45ο Σύνταγμα το χτύπησε από το Γκλάντνο Πόλε, αλλά ως τις 09:00 σταμάτησε, γιατί το 4ο Σύνταγμα, που κατέβαινε τον δρόμο από τις 07:00, εμφανίστηκε στο πλευρό του. Στις 09:30 δύο πυροβολαρχίες της Μοράβα έριχναν βολιδοφόρα στις φάλαγγες, και η σύμπτυξη έγινε άτακτη φυγή. Στις 10:00 οι Οθωμανοί άφησαν το Πλέτβαρ προς τη Λενίστε, και το 17ο καταδίωξε ως την τελευταία ράχη πριν από την πόλη. Το 2ο Σύνταγμα κατέβηκε στο Ορέοβετς· στο Κρστετς είχε χάσει 53 νεκρούς, 150 τραυματίες και πολλούς από κρυοπαγήματα.",
+   "units": [
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r17",
+     "side": "serbian",
+     "name_el": "17ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.572,
+     "lat": 41.386,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_r6",
+     "side": "serbian",
+     "name_el": "6ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.576,
+     "lat": 41.415,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.58,
+     "lat": 41.372,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r5",
+     "side": "serbian",
+     "name_el": "5ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.59,
+     "lat": 41.379,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_mor_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Μοράβα Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "at": "prisad",
+     "status": "firing"
+    },
+    {
+     "id": "sr_dri_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Δρίνου Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.61,
+     "lat": 41.425,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_dri1",
+     "side": "serbian",
+     "name_el": "Μερ. Δρίνου Ι (Γιούρισιτς Στουρμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "prisad",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "oreovec",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r1",
+     "side": "serbian",
+     "name_el": "1ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mali_mukos",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r3",
+     "side": "serbian",
+     "name_el": "3ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.59,
+     "lat": 41.478,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r16",
+     "side": "serbian",
+     "name_el": "16ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.598,
+     "lat": 41.481,
+     "status": "holding"
+    },
+    {
+     "id": "sr_mor1",
+     "side": "serbian",
+     "name_el": "Μερ. Μοράβα Ι (Γκόικοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.625,
+     "lat": 41.455,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού (Αρσένιος)",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "pletvar",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_mor_cav",
+     "side": "serbian",
+     "name_el": "Μοραβικό Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "leniste",
+     "status": "advancing"
+    },
+    {
+     "id": "sr_cav4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "nikodin",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Στρατηγείο Ζεκί πασά",
+     "type": "hq",
+     "echelon": "army",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5c",
+     "side": "turkish",
+     "name_el": "Στρατηγείο V Σώματος (Καρά Σαΐτ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5rr",
+     "side": "turkish",
+     "name_el": "5ο Σύνταγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_26cav",
+     "side": "turkish",
+     "name_el": "26ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_45",
+     "side": "turkish",
+     "name_el": "45ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.566,
+     "lat": 41.36,
+     "status": "routed"
+    },
+    {
+     "id": "tr_43",
+     "side": "turkish",
+     "name_el": "43ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.556,
+     "lat": 41.356,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_44",
+     "side": "turkish",
+     "name_el": "44ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.548,
+     "lat": 41.352,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_15rb",
+     "side": "turkish",
+     "name_el": "15ο Τάγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.56,
+     "lat": 41.37,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_13d",
+     "side": "turkish",
+     "name_el": "13η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "leniste",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_38p",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Πλέτβαρ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "leniste",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_38k",
+     "side": "turkish",
+     "name_el": "Τάγμα 38ου (Κρστετς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 21.632,
+     "lat": 41.37,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_mehmed",
+     "side": "turkish",
+     "name_el": "Ταξ. Ιππικού (Μεχμέτ Αλή πασάς)",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "lon": 21.515,
+     "lat": 41.452,
+     "status": "holding"
+    },
+    {
+     "id": "tr_39",
+     "side": "turkish",
+     "name_el": "39ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mali_mramorani",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_r17",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.5583,
+       41.4494
+      ],
+      [
+       21.58,
+       41.417
+      ],
+      [
+       21.572,
+       41.386
+      ]
+     ]
+    },
+    {
+     "unit": "tr_45",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       21.5983,
+       41.3919
+      ],
+      [
+       21.585,
+       41.41
+      ]
+     ]
+    },
+    {
+     "unit": "tr_45",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.5983,
+       41.3919
+      ],
+      [
+       21.566,
+       41.36
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r4",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.6136,
+       41.44
+      ],
+      [
+       21.6056,
+       41.4158
+      ],
+      [
+       21.592,
+       41.392
+      ],
+      [
+       21.58,
+       41.372
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r5",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.635,
+       41.4244
+      ],
+      [
+       21.61,
+       41.4
+      ],
+      [
+       21.59,
+       41.379
+      ]
+     ]
+    },
+    {
+     "unit": "tr_43",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.6056,
+       41.4158
+      ],
+      [
+       21.556,
+       41.356
+      ]
+     ]
+    },
+    {
+     "unit": "tr_38p",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "pletvar",
+      "leniste"
+     ]
+    },
+    {
+     "unit": "tr_38k",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.6711,
+       41.4044
+      ],
+      [
+       21.635,
+       41.3881
+      ],
+      [
+       21.632,
+       41.37
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r2",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.676,
+       41.42
+      ],
+      [
+       21.6711,
+       41.4044
+      ],
+      [
+       21.635,
+       41.3881
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "trojaci",
+      "pletvar"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.635,
+       41.3881
+      ],
+      [
+       21.59,
+       41.379
+      ],
+      [
+       21.572,
+       41.386
+      ],
+      [
+       21.5706,
+       41.4119
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "gladno_pole",
+    "crvenica"
+   ],
+   "frame": [
+    "nebregovo",
+    "crvenica",
+    "jedinak",
+    "gladno_pole",
+    "pletvar",
+    "leniste",
+    "prilep",
+    "krstec"
+   ],
+   "held": {
+    "serbian": [
+     "veles",
+     "izvor",
+     "novo_selo",
+     "han_babuna",
+     "stepanci",
+     "svinjska_glava",
+     "nikodin",
+     "rakle",
+     "trojaci",
+     "gabrovnik",
+     "viorila",
+     "mali_mukos",
+     "h1475",
+     "kozjak",
+     "prisad_pass",
+     "avdi_han",
+     "borula",
+     "nebregovo",
+     "drenovci",
+     "mukos",
+     "prisad",
+     "krstec",
+     "oreovec",
+     "crvenica",
+     "jedinak",
+     "gladno_pole",
+     "pesterica",
+     "pletvar"
+    ],
+    "turkish": [
+     "leniste",
+     "prilep",
+     "markovi_kuli",
+     "treskavec",
+     "mazuciste",
+     "senokos",
+     "mali_mramorani"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-23",
+   "time": "13:30",
+   "time_el": "13:30 – βράδυ, 23 Οκτωβρίου",
+   "title_el": "Οι Σέρβοι στον Περλεπέ",
+   "text_el": "Γύρω στις 13:30 το Μοραβικό Σύνταγμα Ιππικού, εμπροσθοφυλακή της Μεραρχίας Ιππικού που είχε περάσει από το Πλέτβαρ, μπήκε πρώτο στον Περλεπέ, όπου οι κάτοικοι το υποδέχτηκαν με γιορτές. Η πυροβολαρχία του ιππικού χτυπούσε τα τμήματα κάλυψης της 13ης Μεραρχίας στα υψώματα ανατολικά της πόλης. Ο Ζεκί πασάς είχε ορίσει θέση κάλυψης από τη μονή Τρεσκάβετς ως τους Πύργους του Μάρκου· πίσω της το V Σώμα σύμπτυξε σε δύο φάλαγγες στο Αλίντσι, 15 χιλιόμετρα νότια. Το απόσπασμα του Μεχμέτ Αλή έφυγε τελευταίο, μετά τις 15:00, μέσω Μαζούτσιστε προς το Γκαλίτσανι. Στις 15:30 το 1ο, το 3ο και το 16ο Σύνταγμα κατέβηκαν από τον Μούκος στον δρόμο, και στις 17:00 δύο τάγματα του 17ου κατέλαβαν την πόλη. Οι σκοποί του ιππικού στάθηκαν στη γραμμή Κάντινο Σέλο–Μπέροβτσι–Λάγκοβο.",
+   "units": [
+    {
+     "id": "sr_mor_cav",
+     "side": "serbian",
+     "name_el": "Μοραβικό Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.512,
+     "lat": 41.303,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού (Αρσένιος)",
+     "type": "cavalry",
+     "echelon": "division",
+     "lon": 21.552,
+     "lat": 41.333,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r17",
+     "side": "serbian",
+     "name_el": "17ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.578,
+     "lat": 41.37,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_r5",
+     "side": "serbian",
+     "name_el": "5ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.587,
+     "lat": 41.376,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.57,
+     "lat": 41.366,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_r6",
+     "side": "serbian",
+     "name_el": "6ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.58,
+     "lat": 41.382,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_dri1",
+     "side": "serbian",
+     "name_el": "Μερ. Δρίνου Ι (Γιούρισιτς Στουρμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.585,
+     "lat": 41.388,
+     "status": "holding"
+    },
+    {
+     "id": "sr_dri_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Δρίνου Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.592,
+     "lat": 41.385,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_r1",
+     "side": "serbian",
+     "name_el": "1ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.62,
+     "lat": 41.392,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_r3",
+     "side": "serbian",
+     "name_el": "3ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "pesterica",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_r16",
+     "side": "serbian",
+     "name_el": "16ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.616,
+     "lat": 41.399,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_mor1",
+     "side": "serbian",
+     "name_el": "Μερ. Μοράβα Ι (Γκόικοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.612,
+     "lat": 41.405,
+     "status": "holding"
+    },
+    {
+     "id": "sr_mor_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Μοράβα Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.604,
+     "lat": 41.4,
+     "status": "reserve"
+    },
+    {
+     "id": "sr_hq",
+     "side": "serbian",
+     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "type": "hq",
+     "echelon": "army",
+     "at": "veles",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cover",
+     "side": "turkish",
+     "name_el": "Τμήματα κάλυψης",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "markovi_kuli",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_5c",
+     "side": "turkish",
+     "name_el": "Στρατηγείο V Σώματος (Καρά Σαΐτ)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "topolcani",
+     "status": "holding"
+    },
+    {
+     "id": "tr_43",
+     "side": "turkish",
+     "name_el": "43ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "kobel",
+     "status": "holding"
+    },
+    {
+     "id": "tr_44",
+     "side": "turkish",
+     "name_el": "44ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "omet",
+     "status": "holding"
+    },
+    {
+     "id": "tr_45",
+     "side": "turkish",
+     "name_el": "45ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.47,
+     "lat": 41.263,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_13d",
+     "side": "turkish",
+     "name_el": "13η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "cuculino",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mehmed",
+     "side": "turkish",
+     "name_el": "Ταξ. Ιππικού (Μεχμέτ Αλή πασάς)",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "at": "galicani",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5rr",
+     "side": "turkish",
+     "name_el": "5ο Σύνταγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "topolcani",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_26cav",
+     "side": "turkish",
+     "name_el": "26ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "topolcani",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_mor_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.6231,
+       41.3603
+      ],
+      [
+       21.5528,
+       41.3444
+      ],
+      [
+       21.512,
+       41.303
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.6508,
+       41.3697
+      ],
+      [
+       21.6231,
+       41.3603
+      ],
+      [
+       21.552,
+       41.333
+      ]
+     ]
+    },
+    {
+     "unit": "tr_13d",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.6231,
+       41.3603
+      ],
+      [
+       21.6,
+       41.33
+      ],
+      [
+       21.5731,
+       41.3256
+      ],
+      [
+       21.5694,
+       41.2822
+      ],
+      [
+       21.5078,
+       41.2592
+      ]
+     ]
+    },
+    {
+     "unit": "tr_44",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.548,
+       41.352
+      ],
+      [
+       21.5528,
+       41.3444
+      ],
+      [
+       21.52,
+       41.3
+      ],
+      [
+       21.479,
+       41.274
+      ]
+     ]
+    },
+    {
+     "unit": "tr_mehmed",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.515,
+       41.452
+      ],
+      [
+       21.4986,
+       41.385
+      ],
+      [
+       21.4783,
+       41.305
+      ]
+     ]
+    },
+    {
+     "unit": "tr_cover",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.5383,
+       41.404
+      ],
+      [
+       21.5385,
+       41.3616
+      ],
+      [
+       21.505,
+       41.3
+      ],
+      [
+       21.4808,
+       41.2589
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r17",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.572,
+       41.386
+      ],
+      [
+       21.5528,
+       41.3444
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.6169,
+       41.465
+      ],
+      [
+       21.6136,
+       41.44
+      ],
+      [
+       21.62,
+       41.392
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "cuculino",
+      "galamnik",
+      "kobel",
+      "omet",
+      "siskovac"
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "front",
+     "via": [
+      "kadino_selo",
+      "berovci",
+      "staro_lagovo"
+     ]
+    }
+   ],
+   "hot": [
+    "prilep"
+   ],
+   "frame": [
+    "prisad",
+    "pletvar",
+    "leniste",
+    "prilep",
+    "treskavec",
+    "mazuciste",
+    "galicani",
+    "alinci"
+   ],
+   "held": {
+    "serbian": [
+     "veles",
+     "izvor",
+     "han_babuna",
+     "stepanci",
+     "svinjska_glava",
+     "nikodin",
+     "rakle",
+     "trojaci",
+     "viorila",
+     "krstec",
+     "h1475",
+     "kozjak",
+     "mali_mukos",
+     "mukos",
+     "prisad_pass",
+     "avdi_han",
+     "borula",
+     "prisad",
+     "nebregovo",
+     "drenovci",
+     "oreovec",
+     "crvenica",
+     "jedinak",
+     "gladno_pole",
+     "pesterica",
+     "pletvar",
+     "leniste",
+     "prilep",
+     "markovi_kuli",
+     "treskavec",
+     "selce",
+     "kadino_selo",
+     "berovci",
+     "staro_lagovo"
+    ],
+    "turkish": [
+     "galicani",
+     "veselcani",
+     "omet",
+     "kobel",
+     "galamnik",
+     "cuculino",
+     "siskovac",
+     "alinci",
+     "ruvci",
+     "seleverci",
+     "topolcani",
+     "crna_bridge",
+     "erekovci",
+     "cepigovo",
+     "stavica",
+     "marul",
+     "kanatlarci",
+     "bitola"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-24",
+   "time": "11:00",
+   "time_el": "06:00–12:00, 24 Οκτωβρίου",
+   "title_el": "Η ράχη του Αλίντσι",
+   "text_el": "Το V Σώμα, 18.172 άνδρες με 27 πυροβόλα, πιάστηκε στη ράχη του Αλίντσι, πίσω από τις βαλτώδεις όχθες της Μπεράβιτσας. Δυτικά του δρόμου στάθηκε η 15η Μεραρχία (περίπου 6.500 άνδρες, 17 πυροβόλα), ανατολικά η 13η (6.303, 10 πυροβόλα), στο Γκαλίτσανι η ταξιαρχία ιππικού και στο Τοπόλτσανι η εφεδρεία. Ο Αλή Ριζά πασάς, μετά από μια επιτυχία κατά των Ελλήνων στο Σόροβιτς, ζητούσε μάλιστα αντεπίθεση. Το σερβικό ιππικό δεν είχε κάνει αναγνώριση. Στις 08:30 οκτώ συντάγματα και πέντε μοίρες πυροβολικού παρέλασαν μέσα από την πόλη. Γύρω στις 11:00 οι οθωμανικές πυροβολαρχίες χτύπησαν από 4 χιλιόμετρα τη Δρίνο Ι στον κάμπο· τα σκευοφόρα του 4ου Συντάγματος έφυγαν πανικόβλητα. Το 6ο και το 17ο όρμησαν με δική τους πρωτοβουλία προς το Όμετ και το Τσουτσούλινο· η Μοράβα Ι ανοίχτηκε δεξιά.",
+   "units": [
+    {
+     "id": "sr_dri1",
+     "side": "serbian",
+     "name_el": "Μερ. Δρίνου Ι (Γιούρισιτς Στουρμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.535,
+     "lat": 41.325,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r6",
+     "side": "serbian",
+     "name_el": "6ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.488,
+     "lat": 41.287,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_r17",
+     "side": "serbian",
+     "name_el": "17ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.503,
+     "lat": 41.278,
+     "status": "attacking"
+    },
+    {
+     "id": "sr_r4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.52,
+     "lat": 41.312,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r5",
+     "side": "serbian",
+     "name_el": "5ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.545,
+     "lat": 41.335,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_dri_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Δρίνου Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.51,
+     "lat": 41.3,
+     "status": "firing"
+    },
+    {
+     "id": "sr_mor1",
+     "side": "serbian",
+     "name_el": "Μερ. Μοράβα Ι (Γκόικοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "lon": 21.52,
+     "lat": 41.345,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.495,
+     "lat": 41.325,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r1",
+     "side": "serbian",
+     "name_el": "1ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.48,
+     "lat": 41.33,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r3",
+     "side": "serbian",
+     "name_el": "3ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.515,
+     "lat": 41.34,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_r16",
+     "side": "serbian",
+     "name_el": "16ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "prilep",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_mor_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Μοράβα Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.548,
+     "lat": 41.346,
+     "status": "advancing"
+    },
+    {
+     "id": "sr_mor_cav",
+     "side": "serbian",
+     "name_el": "Μοραβικό Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.5,
+     "lat": 41.348,
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού (Αρσένιος)",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "selce",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.578,
+     "lat": 41.289,
+     "status": "firing"
+    },
+    {
+     "id": "tr_5c",
+     "side": "turkish",
+     "name_el": "Στρατηγείο V Σώματος (Καρά Σαΐτ)",
+     "type": "hq",
+     "echelon": "corps",
+     "lon": 21.486,
+     "lat": 41.254,
+     "status": "holding"
+    },
+    {
+     "id": "tr_44",
+     "side": "turkish",
+     "name_el": "44ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "omet",
+     "status": "holding"
+    },
+    {
+     "id": "tr_43",
+     "side": "turkish",
+     "name_el": "43ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "kobel",
+     "status": "holding"
+    },
+    {
+     "id": "tr_45",
+     "side": "turkish",
+     "name_el": "45ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.47,
+     "lat": 41.263,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_13d",
+     "side": "turkish",
+     "name_el": "13η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "cuculino",
+     "status": "holding"
+    },
+    {
+     "id": "tr_art",
+     "side": "turkish",
+     "name_el": "Οθωμανικές πυροβολαρχίες",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 21.492,
+     "lat": 41.27,
+     "status": "firing"
+    },
+    {
+     "id": "tr_mehmed",
+     "side": "turkish",
+     "name_el": "Ταξ. Ιππικού (Μεχμέτ Αλή πασάς)",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "at": "galicani",
+     "status": "holding"
+    },
+    {
+     "id": "tr_5rr",
+     "side": "turkish",
+     "name_el": "5ο Σύνταγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "topolcani",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_26cav",
+     "side": "turkish",
+     "name_el": "26ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "topolcani",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_r6",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.515,
+       41.312
+      ],
+      [
+       21.488,
+       41.287
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r17",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.527,
+       41.306
+      ],
+      [
+       21.506,
+       41.284
+      ],
+      [
+       21.503,
+       41.278
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r2",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.5385,
+       41.3616
+      ],
+      [
+       21.51,
+       41.335
+      ],
+      [
+       21.495,
+       41.325
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r1",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.4986,
+       41.385
+      ],
+      [
+       21.48,
+       41.33
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav",
+     "side": "serbian",
+     "kind": "advance",
+     "via": [
+      "prilep",
+      "selce"
+     ]
+    },
+    {
+     "unit": "sr_cav2",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.5528,
+       41.3444
+      ],
+      [
+       21.5681,
+       41.3017
+      ],
+      [
+       21.578,
+       41.289
+      ]
+     ]
+    },
+    {
+     "unit": "tr_5c",
+     "side": "turkish",
+     "kind": "advance",
+     "path": [
+      [
+       21.4314,
+       41.2283
+      ],
+      [
+       21.486,
+       41.254
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "cuculino",
+      "galamnik",
+      "kobel",
+      "omet",
+      "siskovac"
+     ]
+    },
+    {
+     "side": "serbian",
+     "kind": "front",
+     "path": [
+      [
+       21.48,
+       41.33
+      ],
+      [
+       21.488,
+       41.287
+      ],
+      [
+       21.503,
+       41.278
+      ],
+      [
+       21.578,
+       41.289
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "kobel",
+    "beravica"
+   ],
+   "frame": [
+    "prilep",
+    "markovi_kuli",
+    "mazuciste",
+    "galicani",
+    "veselcani",
+    "alinci",
+    "cuculino",
+    "selce",
+    "topolcani"
+   ],
+   "held": {
+    "serbian": [
+     "prilep",
+     "markovi_kuli",
+     "treskavec",
+     "mazuciste",
+     "selce",
+     "volkovo",
+     "prilepec",
+     "cumovo",
+     "staro_lagovo",
+     "berovci",
+     "kadino_selo",
+     "leniste",
+     "pletvar",
+     "gladno_pole",
+     "jedinak",
+     "crvenica",
+     "pesterica",
+     "oreovec"
+    ],
+    "turkish": [
+     "galicani",
+     "veselcani",
+     "omet",
+     "kobel",
+     "galamnik",
+     "cuculino",
+     "siskovac",
+     "alinci",
+     "ruvci",
+     "seleverci",
+     "topolcani",
+     "crna_bridge",
+     "erekovci",
+     "cepigovo",
+     "stavica",
+     "marul",
+     "kanatlarci",
+     "bitola"
+    ]
+   }
+  },
+  {
+   "date_os": "1912-10-24",
+   "time": "15:00",
+   "time_el": "14:00 – νύχτα, 24 Οκτωβρίου",
+   "title_el": "Το V Σώμα πέρα από τον Εριγώνα",
+   "text_el": "Γύρω στις 14:00 η 3η Μοίρα πυροβολικού της Δρίνου προωθήθηκε και χτύπησε το Όμετ, το Κόμπελ, το Γκάλαμνικ και το Τσουτσούλινο. Στις 14:30 το 45ο οθωμανικό Σύνταγμα διαλύθηκε. Στις 15:00 το 6ο πήρε το Όμετ σώμα με σώμα, το 4ο το Κόμπελ και το 17ο το Γκάλαμνικ, ενώ το 44ο εγκατέλειψε τη θέση του χωρίς διαταγή· η Μοράβα Ι πέρασε την Μπεράβιτσα. Στις 15:30 η 13η Μεραρχία άρχισε οργανωμένη σύμπτυξη μέσω Σελέβερτσι και Ερέκοβτσι προς τη γέφυρα του Εριγώνα, καλυμμένη ως το σούρουπο από το 5ο Σύνταγμα Κυνηγών στο Αλίντσι. Οι Σέρβοι είχαν 142 νεκρούς, 1.255 τραυματίες και 151 αγνοούμενους, σχεδόν όλους στη Δρίνο Ι· οι Οθωμανοί άφησαν 250 νεκρούς, ένα πολυβόλο και τρία πυροβόλα. Τη νύχτα χιόνισε, και το V Σώμα πέρασε τον Εριγώνα προς το Μοναστήρι.",
+   "units": [
+    {
+     "id": "sr_r6",
+     "side": "serbian",
+     "name_el": "6ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "siskovac",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r4",
+     "side": "serbian",
+     "name_el": "4ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "seleverci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r17",
+     "side": "serbian",
+     "name_el": "17ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "ruvci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r5",
+     "side": "serbian",
+     "name_el": "5ο Σύνταγμα (Δρίνου Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "alinci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_dri1",
+     "side": "serbian",
+     "name_el": "Μερ. Δρίνου Ι (Γιούρισιτς Στουρμ)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "berovci",
+     "status": "holding"
+    },
+    {
+     "id": "sr_dri_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Δρίνου Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.494,
+     "lat": 41.283,
+     "status": "firing"
+    },
+    {
+     "id": "sr_r2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "veselcani",
+     "status": "holding"
+    },
+    {
+     "id": "sr_r3",
+     "side": "serbian",
+     "name_el": "3ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.462,
+     "lat": 41.288,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r1",
+     "side": "serbian",
+     "name_el": "1ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.443,
+     "lat": 41.264,
+     "status": "holding"
+    },
+    {
+     "id": "sr_r16",
+     "side": "serbian",
+     "name_el": "16ο Σύνταγμα (Μοράβα Ι)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "berovci",
+     "status": "reserve"
+    },
+    {
+     "id": "sr_mor_art",
+     "side": "serbian",
+     "name_el": "Πυροβολικό Μοράβα Ι",
+     "type": "artillery",
+     "echelon": "regiment",
+     "lon": 21.49,
+     "lat": 41.292,
+     "status": "firing"
+    },
+    {
+     "id": "sr_mor1",
+     "side": "serbian",
+     "name_el": "Μερ. Μοράβα Ι (Γκόικοβιτς)",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "galicani",
+     "status": "holding"
+    },
+    {
+     "id": "sr_mor_cav",
+     "side": "serbian",
+     "name_el": "Μοραβικό Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "at": "kadino_selo",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav",
+     "side": "serbian",
+     "name_el": "Μεραρχία Ιππικού (Αρσένιος)",
+     "type": "cavalry",
+     "echelon": "division",
+     "at": "marul",
+     "status": "holding"
+    },
+    {
+     "id": "sr_cav2",
+     "side": "serbian",
+     "name_el": "2ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.525,
+     "lat": 41.22,
+     "status": "holding"
+    },
+    {
+     "id": "tr_13d",
+     "side": "turkish",
+     "name_el": "13η Μεραρχία",
+     "type": "infantry",
+     "echelon": "division",
+     "at": "crna_bridge",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_5rr",
+     "side": "turkish",
+     "name_el": "5ο Σύνταγμα Κυνηγών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.447,
+     "lat": 41.233,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_43",
+     "side": "turkish",
+     "name_el": "43ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.42,
+     "lat": 41.2,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_44",
+     "side": "turkish",
+     "name_el": "44ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.41,
+     "lat": 41.185,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_45",
+     "side": "turkish",
+     "name_el": "45ο Σύνταγμα (15η Μερ.)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 21.4,
+     "lat": 41.17,
+     "status": "routed"
+    },
+    {
+     "id": "tr_mehmed",
+     "side": "turkish",
+     "name_el": "Ταξ. Ιππικού (Μεχμέτ Αλή πασάς)",
+     "type": "cavalry",
+     "echelon": "brigade",
+     "at": "cepigovo",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_5c",
+     "side": "turkish",
+     "name_el": "Στρατηγείο V Σώματος (Καρά Σαΐτ)",
+     "type": "hq",
+     "echelon": "corps",
+     "lon": 21.39,
+     "lat": 41.15,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_26cav",
+     "side": "turkish",
+     "name_el": "26ο Σύνταγμα Ιππικού",
+     "type": "cavalry",
+     "echelon": "regiment",
+     "lon": 21.38,
+     "lat": 41.14,
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "sr_r6",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.488,
+       41.287
+      ],
+      [
+       21.479,
+       41.274
+      ],
+      [
+       21.462,
+       41.271
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r4",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.495,
+       41.284
+      ],
+      [
+       21.4906,
+       41.2733
+      ],
+      [
+       21.4819,
+       41.2406
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r17",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.503,
+       41.278
+      ],
+      [
+       21.499,
+       41.266
+      ],
+      [
+       21.5161,
+       41.2619
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r5",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.52,
+       41.312
+      ],
+      [
+       21.4808,
+       41.2589
+      ]
+     ]
+    },
+    {
+     "unit": "sr_r2",
+     "side": "serbian",
+     "kind": "attack",
+     "path": [
+      [
+       21.495,
+       41.325
+      ],
+      [
+       21.47,
+       41.3
+      ],
+      [
+       21.4417,
+       41.2722
+      ]
+     ]
+    },
+    {
+     "unit": "sr_cav2",
+     "side": "serbian",
+     "kind": "advance",
+     "path": [
+      [
+       21.578,
+       41.289
+      ],
+      [
+       21.5678,
+       41.26
+      ],
+      [
+       21.5481,
+       41.2289
+      ],
+      [
+       21.4831,
+       41.2128
+      ]
+     ]
+    },
+    {
+     "unit": "tr_13d",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "cuculino",
+      "seleverci",
+      "erekovci",
+      "crna_bridge"
+     ]
+    },
+    {
+     "unit": "tr_45",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.47,
+       41.263
+      ],
+      [
+       21.4314,
+       41.2283
+      ],
+      [
+       21.4,
+       41.17
+      ]
+     ]
+    },
+    {
+     "unit": "tr_44",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.479,
+       41.274
+      ],
+      [
+       21.44,
+       41.236
+      ],
+      [
+       21.41,
+       41.185
+      ]
+     ]
+    },
+    {
+     "unit": "tr_mehmed",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "galicani",
+      "veselcani",
+      "cepigovo"
+     ]
+    },
+    {
+     "unit": "tr_5c",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       21.486,
+       41.254
+      ],
+      [
+       21.424,
+       41.226
+      ],
+      [
+       21.3347,
+       41.0319
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "serbian",
+     "kind": "front",
+     "via": [
+      "veselcani",
+      "siskovac",
+      "omet",
+      "alinci",
+      "ruvci",
+      "marul"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       21.3956,
+       41.2478
+      ],
+      [
+       21.424,
+       41.226
+      ],
+      [
+       21.45,
+       41.2
+      ]
+     ]
+    }
+   ],
+   "hot": [
+    "omet",
+    "alinci"
+   ],
+   "frame": [
+    "prilep",
+    "galicani",
+    "cepigovo",
+    "topolcani",
+    "marul",
+    "bitola"
+   ],
+   "held": {
+    "serbian": [
+     "prilep",
+     "markovi_kuli",
+     "treskavec",
+     "mazuciste",
+     "selce",
+     "volkovo",
+     "prilepec",
+     "cumovo",
+     "staro_lagovo",
+     "berovci",
+     "kadino_selo",
+     "leniste",
+     "pletvar",
+     "gladno_pole",
+     "jedinak",
+     "crvenica",
+     "pesterica",
+     "oreovec",
+     "galicani",
+     "veselcani",
+     "omet",
+     "kobel",
+     "galamnik",
+     "cuculino",
+     "siskovac",
+     "alinci",
+     "ruvci",
+     "seleverci",
+     "stavica",
+     "marul",
+     "kanatlarci"
+    ],
+    "turkish": [
+     "topolcani",
+     "crna_bridge",
+     "cepigovo",
+     "bitola"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  {
+   "title": "Први балкански рат 1912–1913, књ. 1 (Историјски институт ЈНА, 1959), στο velikirat.rs: Положај турске Вардарске армије (υποχώρηση από τα Βελεσά, 25–30 Οκτωβρίου ν.η.)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/polozaj-turske-vardarske-armije-i-procena-bitoljske-operacijske-zone/"
+  },
+  {
+   "title": "Ίδιο: Напредовање српске Прве армије (οθωμανική διάταξη στη Μπαμπούνα, 29 Οκτωβρίου – 2 Νοεμβρίου ν.η.)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/napredovanje-srpske-prve-armije/"
+  },
+  {
+   "title": "Ίδιο: Борбе на Бабуни 3 и 4 новембра (ώρες, συντάγματα, τάγματα, υψώματα)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/borbe-na-babuni-3-i-4-novembra/"
+  },
+  {
+   "title": "Ίδιο: Ослобођење Прилепа (5 Νοεμβρίου ν.η.)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/oslobodjenje-prilepa/"
+  },
+  {
+   "title": "Ίδιο: Закључак о борбама на Бабуни (απώλειες V Σώματος)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/zakljucak-o-borbama-na-babuni/"
+  },
+  {
+   "title": "Ίδιο: Подилажење српских трупа алиначким положајима (δυνάμεις και διάταξη στο Αλίντσι)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/podilazenje-srpskih-trupa-alinackim-polozajima/"
+  },
+  {
+   "title": "Ίδιο: Сламање турског отпора на алиначким положајима (6 Νοεμβρίου ν.η., απώλειες)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/slamanje-turskog-otpora-na-alinackim-polozajima/"
+  },
+  {
+   "title": "Ίδιο: Закључак о боју код Алинаца (οθωμανικές απώλειες)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/zakljucak-o-boju-kod-alinaca/"
+  },
+  {
+   "title": "Wikipedia: Battle of Prilep (κατά Hall 2000)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Prilep"
+  },
+  {
+   "title": "Википедија: Прилепска битка (κατά Erickson 2003 και τη βουλγαρική επίσημη ιστορία, τ. VI)",
+   "url": "https://sr.wikipedia.org/wiki/Прилепска_битка"
+  },
+  {
+   "title": "Уикипедия: Битка при Прилеп",
+   "url": "https://bg.wikipedia.org/wiki/Битка_при_Прилеп"
+  },
+  {
+   "title": "Vikipedi: Pirlepe Muharebesi",
+   "url": "https://tr.wikipedia.org/wiki/Pirlepe_Muharebesi"
+  },
+  {
+   "title": "Википедија: Битка кај Прилеп (1912)",
+   "url": "https://mk.wikipedia.org/wiki/Битка_кај_Прилеп_(1912)"
+  },
+  {
+   "title": "Wikipedia: Vardar Army (διάταξη μάχης κατά Erickson)",
+   "url": "https://en.wikipedia.org/wiki/Vardar_Army"
+  },
+  {
+   "title": "GeoNames: υψώματα, περάσματα και ρέματα της Μπαμπούνας και του Αλίντσι (Mukos, Mali Mukos, Prisad, Borula, Viorino, Kozjak, Edinak, Crvenica, Kobel, Cuculino κ.ά.)",
+   "url": "https://www.geonames.org/search.html?q=Mukos&country=MK"
+  },
+  {
+   "title": "Wikidata: συντεταγμένες χωριών γύρω από τον Περλεπέ",
+   "url": "https://query.wikidata.org/"
+  },
+  {
+   "title": "Wikipedia: Markovi Kuli",
+   "url": "https://en.wikipedia.org/wiki/Markovi_Kuli"
+  },
+  {
+   "title": "Wikipedia: Treskavec Monastery",
+   "url": "https://en.wikipedia.org/wiki/Treskavec_Monastery"
+  },
+  {
+   "title": "Википедија: Алинци (Прилепско), Ерековци, Тополчани",
+   "url": "https://mk.wikipedia.org/wiki/Алинци_(Прилепско)"
+  }
+ ],
+ "date_notes": "Το events.json (w1_prilep) δίνει 20–24 Οκτωβρίου π.η., όπως ο τυπωμένος χάρτης (20-24/10). Η κύρια πηγή εδώ, η επίσημη ιστορία του Ιστορικού Ινστιτούτου του Γιουγκοσλαβικού Λαϊκού Στρατού (JNA, 1959) στο velikirat.rs, γράφει σε νέο ημερολόγιο: πρώτη επαφή στο φυλάκιο Πρίσαντ 1 Νοεμβρίου ν.η. (19 π.η.)· μάχη στον Μούκος 2 Νοεμβρίου ν.η. (20 π.η.)· μάχη της Μπαμπούνας 3–4 Νοεμβρίου ν.η. (21–22 π.η.)· είσοδος στον Περλεπέ 5 Νοεμβρίου ν.η. (23 π.η.) στις 13:30· μάχη του Αλίντσι 6 Νοεμβρίου ν.η. (24 π.η.). Έτσι το εύρος 20–24 Οκτωβρίου του events.json συμφωνεί με την JNA, και η ιστορία ξεκινά νωρίτερα (15 Οκτωβρίου) μόνο για την προσέγγιση. Διαφορά με την en.wiki και τον Hall (και την κάρτα w1_prilep): εκεί η μάχη είναι 3–5 Νοεμβρίου ν.η. (21–23 π.η.) και η μάχη «νότια του Περλεπέ, στον δρόμο του Μοναστηριού» τοποθετείται στις 5 Νοεμβρίου ν.η. (23 π.η.)· κατά την JNA στις 23 π.η. οι Σέρβοι μπήκαν στην πόλη χωρίς μάχη και η μάχη νότια της πόλης είναι το Αλίντσι στις 24 π.η. Η ιστορία ακολουθεί την JNA. Η bg.wiki (π.η.) συμφωνεί με την JNA (Κρστετς 22, Περλεπές 23, Αλίντσι 24 Οκτωβρίου)· η sr.wiki δίνει 3–6 Νοεμβρίου ν.η. Βελεσά: κατά την JNA η σερβική Μεραρχία Ιππικού μπήκε στα Βελεσά τη νύχτα της 28ης Οκτωβρίου ν.η. = 15 Οκτωβρίου π.η.· το events.json (w1_veles) δίνει 17 Οκτωβρίου (χάρτης) και history_date 14 Οκτωβρίου π.η. Το 17 Οκτωβρίου π.η. (30 ν.η.) είναι η μέρα που η JNA ορίζει την κάθοδο της 1ης Στρατιάς προς Κατλάνοβο–Βελεσά. Μικρή ασυνέπεια μέσα στην JNA: μια σελίδα βάζει την αναχώρηση της Μεραρχίας Ιππικού από τα Βελεσά την 1η Νοεμβρίου ν.η. στις 09:30, άλλη τη διανυκτέρευση στο Ίζβορ στις 31 Οκτωβρίου και την επαφή στο Πρίσαντ την 1η Νοεμβρίου· εδώ ακολουθείται η δεύτερη. Η σελίδα «Закључак о борбама на Бабуни» γράφει «31 Νοεμβρίου», προφανές λάθος.",
+ "notes": "Η αφήγηση στηρίζεται στην επίσημη σερβική ιστορία (Први балкански рат, κν. 1, Ιστορικό Ινστιτούτο JNA, 1959) όπως δημοσιεύεται στο velikirat.rs, με τις ώρες και τα συντάγματα όπως εκεί· τα wiki (en, sr, bg, tr, mk) είναι σύντομα και δεν δίνουν μονάδες κάτω από μεραρχία. Ταυτίσεις: το «ύψωμα 1200/1201» της JNA ταυτίζεται με τον Μάλι Μούκος της GeoNames (1.231 μ.) και το «1445» με την κύρια ράχη Μούκος· το φυλάκιο (καραούλι) του Πρίσαντ με το πέρασμα Πρίσαντ της GeoNames· το «Κόζιακ, τριγων. 1745» με το Kozjak 1.745 μ. της GeoNames· η «Βιόριλα» με το Viorino (1.501 μ.). Το τάγμα κυνηγών που η 13η Μεραρχία έστειλε στο Ορέοβετς στις 21 Οκτωβρίου δεν κατονομάζεται· σχεδιάζεται ως το 1ο Τάγμα του 5ου Συντάγματος Κυνηγών, που η JNA βρίσκει εκεί το επόμενο πρωί. Το ποιο σερβικό τμήμα ανέβηκε στο 1200 την αυγή της 22ας δεν λέγεται ρητά· σχεδιάζεται το 1ο Σύνταγμα, που η JNA βάζει στο 1200 την ίδια μέρα. Κατά προσέγγιση (approx) είναι: το Χάνι της Μπαμπούνας (2 χλμ. βορειοανατολικά του Στέπαντσι), το Χάνι του Αβδή πασά, το οροπέδιο 1475, τα υψώματα Όμετ, Γκάλαμνικ και Σίσκοβατς (τα δύο πρώτα υπάρχουν ως τοπωνύμια στην περιοχή του Αλίντσι κατά τη mk.wiki), το ρέμα Μπεράβιτσα και η γέφυρα του Εριγώνα στο Τοπόλτσανι. Δεν εντοπίστηκαν και δεν σχεδιάζονται: Μπέλοτο, Λιούτα, Στένε, Κούκουλι, Πρβένιτσα, Τσάβα, Νεβροκόπ (θέσεις οθωμανικών πυροβολαρχιών), Στουντένιτσα, Μπίστριτσα (εφεδρεία της 15ης Μεραρχίας, σχεδιάζεται νότια του Πρίσαντ), Μπέγκο Λιβάντα, Κάρα Κάμεν, Βέσλετς, Κομάρτσανι, Γκαλιτσάνσκα Ρούντινα, Τσρνι Κάμεν. Σχηματικές θέσεις μονάδων: η Δρίνος Ι στο βήμα 1 (το «Γκορούμπιντσι» της JNA δεν εντοπίστηκε)· οι διαδρομές της δεξιάς φάλαγγας της Μοράβα Ι και του 6ου και 17ου Συντάγματος μέσα από το κενό του Μούκος· το απόσπασμα του Μεχμέτ Αλή, που σχεδιάζεται μπροστά από το Σένοκος επειδή η πυροβολαρχία του χτύπησε το ιππικό στο Ντρένοβτσι· οι οθωμανικές πυροβολαρχίες της 22ας (σχεδιάζονται ανάμεσα στην Τσρβένιτσα και τη Μπόρουλα)· η θέση του 4ου Συντάγματος «ανάμεσα στο Κούκουλι και το Γκλάντνο Πόλε, 3 χλμ. βορειοανατολικά του Περλεπέ»· οι θέσεις των σερβικών συνταγμάτων στον κάμπο στις 11:00 της 24ης· οι οθωμανικές θέσεις μετά τη διάβαση του Εριγώνα. Το βέλος της υποχώρησης προς το Μοναστήρι δείχνει μόνο κατεύθυνση. Πύργοι του Μάρκου: καμία πηγή δεν περιγράφει μάχη στο φρούριο. Η JNA το αναφέρει ως άκρο της θέσης κάλυψης (μονή Τρεσκάβετς–«Μάρκοβ γκραντ») που όρισε ο Ζεκί στις 23 Οκτωβρίου, και ως θέση του 2ου Συντάγματος το πρωί της 24ης. Η JNA γράφει ότι η θέση αυτή ήταν «νότια του Περλεπέ», ενώ η μονή Τρεσκάβετς είναι 8 χλμ. βόρεια της πόλης· σχεδιάζεται στις πραγματικές θέσεις των δύο σημείων. Αριθμοί: η JNA δίνει το V Σώμα στο Αλίντσι 18.172 άνδρες (1.033 ιππείς) και 27 πυροβόλα· για τη Μπαμπούνα δεν δίνει δυνάμεις. Απώλειες κατά JNA: V Σώμα στη Μπαμπούνα 600–1.000 και ένα ορειβατικό πυροβόλο· στο Αλίντσι 250 νεκροί, περίπου 500 τραυματίες, ένα πολυβόλο, δύο ταχυβόλα και ένα ορειβατικό πυροβόλο. Σερβικές: 2ο Σύνταγμα στο Κρστετς 53 νεκροί και 150 τραυματίες· αριστερή φάλαγγα της Δρίνου στο Πρίσαντ 26 νεκροί και 192 τραυματίες· 17ο Σύνταγμα 4 νεκροί και 18 τραυματίες· στο Αλίντσι 142 νεκροί, 1.255 τραυματίες και 151 αγνοούμενοι (Μοράβα Ι μόνο 18 τραυματίες). Η κάρτα w1_prilep (Hall) δίνει για όλη τη μάχη περίπου 2.000 σερβικές απώλειες και 300 νεκρούς, 900 τραυματίες και 152 αιχμαλώτους Οθωμανούς. Ο Καρά Σαΐτ πασάς είναι ο «Σαΐτ πασάς» της JNA. Οι τσέτνικ του βοεβόδα Βουκ (λοχαγός Βόιν Πόποβιτς) και του Βασίλιε Τρμπιτς είναι οι «μακεδονικοί εθελοντικοί λόχοι» της JNA. Η Μεραρχία Δούναβη Ι (φρουρά στο Ιστίπ, απόσπασμα στο Κριβολάκ και στο Δεμίρ Καπού) και η Τίμοκ ΙΙ (Βελεσά) δεν σχεδιάζονται."
+}

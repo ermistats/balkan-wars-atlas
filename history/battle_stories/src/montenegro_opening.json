@@ -1,0 +1,4526 @@
+{
+ "id": "montenegro_opening",
+ "title_el": "Ντέτσιτς – Τούζι: το Μαυροβούνιο ανοίγει τον πόλεμο",
+ "subtitle_el": "Μαυροβούνιο, Σαντζάκι και βόρεια Αλβανία · 25 Σεπτεμβρίου – 11 Οκτωβρίου 1912",
+ "cover_el": "Στις 25 Σεπτεμβρίου 1912 το Μαυροβούνιο κήρυξε πρώτο τον πόλεμο και επιτέθηκε σε τρία μέτωπα. Στο Τούζι το Απόσπασμα Ζέτας πήρε με έφοδο το Ντέτσιτς και σε έξι μέρες ανάγκασε τη φρουρά σε παράδοση· στον βορρά το Ανατολικό Απόσπασμα πήρε το Μόικοβατς, το Μπιέλο Πόλιε και το Μπεράνε· δυτικά της λίμνης το Παράλιο Απόσπασμα έφτασε μπροστά στο Ταραμπός. Οι γρήγορες νίκες ακολουθήθηκαν όμως από στάση και αργή πορεία, και όταν οι Μαυροβούνιοι στάθηκαν μπροστά στη Σκόδρα η φρουρά της είχε σχεδόν διπλασιαστεί.",
+ "war": 1,
+ "event_ids": [
+  "w1_podgorica"
+ ],
+ "card_id": "w1_podgorica",
+ "site": "decic",
+ "sides": [
+  {
+   "key": "montenegrin",
+   "name_el": "Μαυροβουνιανός στρατός",
+   "commander_el": "Βασιλιάς Νικόλαος· διάδοχος Δανίλος (Ζέτα), Μίταρ Μαρτίνοβιτς (Παράλια), Γιάνκο Βούκοτιτς (Ανατολικό)"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Οθωμανικό Σώμα Σκόδρας και φρουρές του Σαντζακιού",
+   "commander_el": "Χασάν Ριζά· αντισυνταγματάρχης Χαμίτ μπέης (Τούζι)"
+  }
+ ],
+ "places": [
+  {
+   "id": "podgorica",
+   "name_el": "Ποντγκόριτσα",
+   "kind": "town",
+   "lon": 19.2621,
+   "lat": 42.4415,
+   "src": "osm (Photon)"
+  },
+  {
+   "id": "gorica",
+   "name_el": "Λόφος Γκόριτσα (130 μ.)",
+   "kind": "hill",
+   "lon": 19.2727,
+   "lat": 42.4488,
+   "src": "osm (Gorica, peak)"
+  },
+  {
+   "id": "gradina",
+   "name_el": "Γκράντινα (πυροβολείο)",
+   "kind": "hill",
+   "lon": 19.3,
+   "lat": 42.44,
+   "src": "εκτίμηση από τη Durham («στο ύψωμα αριστερά» από τη Γκόριτσα)",
+   "approx": true
+  },
+  {
+   "id": "fundina",
+   "name_el": "Φούντινα",
+   "kind": "village",
+   "lon": 19.3654,
+   "lat": 42.4506,
+   "src": "osm (Fundina)"
+  },
+  {
+   "id": "pikalj",
+   "name_el": "Πίκαλ",
+   "kind": "village",
+   "lon": 19.3786,
+   "lat": 42.4047,
+   "src": "osm (Pikalj)"
+  },
+  {
+   "id": "gurec",
+   "name_el": "Γκούρετς",
+   "kind": "village",
+   "lon": 19.3862,
+   "lat": 42.3873,
+   "src": "osm (Gurec / Gurreci· το «Курец» του JNA)"
+  },
+  {
+   "id": "dinosa",
+   "name_el": "Ντίνοσα",
+   "kind": "village",
+   "lon": 19.3428,
+   "lat": 42.4119,
+   "src": "osm (Dinoša)"
+  },
+  {
+   "id": "cijevna",
+   "name_el": "π. Τσιέβνα",
+   "kind": "river",
+   "lon": 19.3243,
+   "lat": 42.4021,
+   "src": "osm (Cijevna)"
+  },
+  {
+   "id": "planinica",
+   "name_el": "Πλανίνιτσα",
+   "kind": "hill",
+   "lon": 19.347,
+   "lat": 42.386,
+   "src": "εκτίμηση: βόρεια πλαγιά του Ντέτσιτς (Durham, JNA)",
+   "approx": true
+  },
+  {
+   "id": "decic",
+   "name_el": "Ντέτσιτς",
+   "kind": "mountain",
+   "lon": 19.3461,
+   "lat": 42.3761,
+   "src": "geonames (Dečić, mountain)"
+  },
+  {
+   "id": "djelevik",
+   "name_el": "Τζέλεβικ",
+   "kind": "hill",
+   "lon": 19.362,
+   "lat": 42.379,
+   "src": "εκτίμηση: ανατολικά του Ντέτσιτς, στον δρόμο της αριστερής φάλαγγας από το Γκούρετς",
+   "approx": true
+  },
+  {
+   "id": "milesi",
+   "name_el": "Μίλιες",
+   "kind": "village",
+   "lon": 19.3245,
+   "lat": 42.3906,
+   "src": "osm (Donji Milješ)"
+  },
+  {
+   "id": "rogami",
+   "name_el": "Ρόγκαμι",
+   "kind": "village",
+   "lon": 19.311,
+   "lat": 42.393,
+   "src": "osm (Rogami)"
+  },
+  {
+   "id": "rz_bridge",
+   "name_el": "Συνοριακή γέφυρα του Τσιέβνα",
+   "kind": "bridge",
+   "lon": 19.2992,
+   "lat": 42.3962,
+   "src": "osm (γέφυρα του M-4 στον Τσιέβνα· η παλιά γέφυρα εκεί κοντά)",
+   "approx": true
+  },
+  {
+   "id": "sipcanik",
+   "name_el": "Σιπτσάνικ",
+   "kind": "hill",
+   "lon": 19.3186,
+   "lat": 42.3733,
+   "src": "osm (Šipčanička gora, 135 μ.)"
+  },
+  {
+   "id": "tuzi",
+   "name_el": "Τούζι",
+   "kind": "town",
+   "lon": 19.3301,
+   "lat": 42.3662,
+   "src": "osm (Tuzi)"
+  },
+  {
+   "id": "vranj",
+   "name_el": "Βράνι",
+   "kind": "village",
+   "lon": 19.2978,
+   "lat": 42.3258,
+   "src": "osm (Vranj)"
+  },
+  {
+   "id": "vladne",
+   "name_el": "Βλάντνε",
+   "kind": "village",
+   "lon": 19.2863,
+   "lat": 42.3423,
+   "src": "osm (Vladne)"
+  },
+  {
+   "id": "hum",
+   "name_el": "Χουμ (276 μ.)",
+   "kind": "hill",
+   "lon": 19.3444,
+   "lat": 42.3149,
+   "src": "osm (Hum, peak)"
+  },
+  {
+   "id": "podhum",
+   "name_el": "Ποντχούμ",
+   "kind": "village",
+   "lon": 19.3372,
+   "lat": 42.3083,
+   "src": "osm (Podhum)"
+  },
+  {
+   "id": "plavnica",
+   "name_el": "Πλάβνιτσα",
+   "kind": "village",
+   "lon": 19.2007,
+   "lat": 42.2724,
+   "src": "osm (Plavnica)"
+  },
+  {
+   "id": "lake",
+   "name_el": "Λίμνη της Σκόδρας",
+   "kind": "lake",
+   "lon": 19.3,
+   "lat": 42.2,
+   "src": "osm",
+   "approx": true
+  },
+  {
+   "id": "hani_hotit",
+   "name_el": "Χάνι Χότιτ",
+   "kind": "village",
+   "lon": 19.4206,
+   "lat": 42.3304,
+   "src": "osm (Hani i Hotit)"
+  },
+  {
+   "id": "vir_kastratit",
+   "name_el": "Βιρ Καστράτιτ",
+   "kind": "village",
+   "lon": 19.408,
+   "lat": 42.272,
+   "src": "εκτίμηση: ακτή της λίμνης δυτικά της Μπάιζα (Durham, JNA «Кастратски Вирови»)",
+   "approx": true
+  },
+  {
+   "id": "ivanaj",
+   "name_el": "Ιβάναϊ",
+   "kind": "village",
+   "lon": 19.4326,
+   "lat": 42.2815,
+   "src": "osm (Ivanaj)"
+  },
+  {
+   "id": "koplik",
+   "name_el": "Κόπλικ",
+   "kind": "town",
+   "lon": 19.4372,
+   "lat": 42.2113,
+   "src": "osm (Koplik)"
+  },
+  {
+   "id": "podgora",
+   "name_el": "Ποντγκόρα",
+   "kind": "village",
+   "lon": 19.4816,
+   "lat": 42.2137,
+   "src": "osm (Podgora, Koplik i Sipërm)"
+  },
+  {
+   "id": "rrjoll",
+   "name_el": "π. Ριόλι",
+   "kind": "river",
+   "lon": 19.481,
+   "lat": 42.1714,
+   "src": "osm (Përroi Rrjollit)"
+  },
+  {
+   "id": "grude",
+   "name_el": "Γκρούντα",
+   "kind": "village",
+   "lon": 19.4965,
+   "lat": 42.1632,
+   "src": "osm (Grudë-Fushë)"
+  },
+  {
+   "id": "gruemire",
+   "name_el": "Γκρουεμίρ",
+   "kind": "village",
+   "lon": 19.5178,
+   "lat": 42.1592,
+   "src": "osm (Gruemirë)"
+  },
+  {
+   "id": "linaj",
+   "name_el": "Λίναϊ",
+   "kind": "village",
+   "lon": 19.5412,
+   "lat": 42.1726,
+   "src": "osm (Linaj)"
+  },
+  {
+   "id": "maranaj",
+   "name_el": "Μαράναϊ (1.576 μ.)",
+   "kind": "mountain",
+   "lon": 19.5971,
+   "lat": 42.1913,
+   "src": "osm (Maja Maranajt)"
+  },
+  {
+   "id": "shtoj",
+   "name_el": "Στόι",
+   "kind": "village",
+   "lon": 19.507,
+   "lat": 42.1046,
+   "src": "osm (Shtoj i Ri)"
+  },
+  {
+   "id": "golem",
+   "name_el": "Γκόλεμ",
+   "kind": "village",
+   "lon": 19.5247,
+   "lat": 42.092,
+   "src": "osm (Golem)"
+  },
+  {
+   "id": "bardanjolt_v",
+   "name_el": "Μεγάλο Μπαρντάνιολτ",
+   "kind": "hill",
+   "lon": 19.5731,
+   "lat": 42.0871,
+   "src": "osm (ύψωμα 158 μ. ανατολικά του Bardhaj· ταύτιση εκτίμηση)",
+   "approx": true
+  },
+  {
+   "id": "shkoder",
+   "name_el": "Σκόδρα",
+   "kind": "town",
+   "lon": 19.5121,
+   "lat": 42.0681,
+   "src": "osm (Photon)"
+  },
+  {
+   "id": "bushat",
+   "name_el": "Μπούσατ",
+   "kind": "village",
+   "lon": 19.5346,
+   "lat": 41.9596,
+   "src": "osm (Bushat)"
+  },
+  {
+   "id": "lezhe",
+   "name_el": "Λέζε (Αλέσιο)",
+   "kind": "town",
+   "lon": 19.6434,
+   "lat": 41.7817,
+   "src": "osm (Lezhë)"
+  },
+  {
+   "id": "stari_bar",
+   "name_el": "Παλαιό Αντίβαρι",
+   "kind": "town",
+   "lon": 19.1338,
+   "lat": 42.0939,
+   "src": "osm (Stari Bar, Nominatim)"
+  },
+  {
+   "id": "pecurice",
+   "name_el": "Πετσούριτσε",
+   "kind": "village",
+   "lon": 19.1724,
+   "lat": 42.0303,
+   "src": "osm (Pečurice, Nominatim)"
+  },
+  {
+   "id": "pincici",
+   "name_el": "Πίντσιτσι",
+   "kind": "village",
+   "lon": 19.1963,
+   "lat": 42.1402,
+   "src": "osm (Pinčići)"
+  },
+  {
+   "id": "tejani",
+   "name_el": "Τεγιάνι",
+   "kind": "village",
+   "lon": 19.2436,
+   "lat": 42.1029,
+   "src": "osm (Tejani, Nominatim)"
+  },
+  {
+   "id": "klezna",
+   "name_el": "Κλέζνα",
+   "kind": "village",
+   "lon": 19.2806,
+   "lat": 41.9859,
+   "src": "osm (Donja Klezna)"
+  },
+  {
+   "id": "svrzigace",
+   "name_el": "Σβρζιγκάτσε",
+   "kind": "village",
+   "lon": 19.2758,
+   "lat": 42.0156,
+   "src": "osm (Svrzigaće)"
+  },
+  {
+   "id": "sas",
+   "name_el": "Σας",
+   "kind": "village",
+   "lon": 19.3175,
+   "lat": 41.9935,
+   "src": "osm (Šas)"
+  },
+  {
+   "id": "kravari",
+   "name_el": "Κράβαρι",
+   "kind": "village",
+   "lon": 19.358,
+   "lat": 42.0499,
+   "src": "osm (Kravari / Stegvaši)"
+  },
+  {
+   "id": "sukobin",
+   "name_el": "Σούκομπιν",
+   "kind": "village",
+   "lon": 19.3621,
+   "lat": 42.012,
+   "src": "osm (Sukobin)"
+  },
+  {
+   "id": "arbnez",
+   "name_el": "Άρμπνεζ",
+   "kind": "village",
+   "lon": 19.3442,
+   "lat": 42.0767,
+   "src": "osm (Arbnež)"
+  },
+  {
+   "id": "samagari",
+   "name_el": "Σαμάγκαρι (746 μ.)",
+   "kind": "hill",
+   "lon": 19.3549,
+   "lat": 42.0628,
+   "src": "osm (Samagari, peak)"
+  },
+  {
+   "id": "stegvas",
+   "name_el": "Σκοπιά Στέγκβας (480 μ.)",
+   "kind": "hill",
+   "lon": 19.3744,
+   "lat": 42.0644,
+   "src": "osm (Stegvaši, tower)"
+  },
+  {
+   "id": "ckla",
+   "name_el": "Τσκλα",
+   "kind": "village",
+   "lon": 19.3712,
+   "lat": 42.0833,
+   "src": "osm (Ckla)"
+  },
+  {
+   "id": "zogaj",
+   "name_el": "Ζόγκαϊ",
+   "kind": "village",
+   "lon": 19.4001,
+   "lat": 42.071,
+   "src": "osm (Zogaj)"
+  },
+  {
+   "id": "dramosh",
+   "name_el": "Ντράμος",
+   "kind": "village",
+   "lon": 19.4229,
+   "lat": 42.0468,
+   "src": "osm (Dramosh)"
+  },
+  {
+   "id": "oblika",
+   "name_el": "Όμπλικα",
+   "kind": "village",
+   "lon": 19.4417,
+   "lat": 42.0164,
+   "src": "osm (Oblikë)"
+  },
+  {
+   "id": "muriqan",
+   "name_el": "Μουρίκαν",
+   "kind": "village",
+   "lon": 19.4003,
+   "lat": 42.0157,
+   "src": "osm (Muriqan)"
+  },
+  {
+   "id": "muricanska",
+   "name_el": "Μουριτσάνσκα Γκλάβιτσα",
+   "kind": "hill",
+   "lon": 19.408,
+   "lat": 42.027,
+   "src": "εκτίμηση: ράχη βορειοανατολικά του Μουρίκαν (JNA)",
+   "approx": true
+  },
+  {
+   "id": "tarabosh",
+   "name_el": "Ταραμπός (593 μ.)",
+   "kind": "hill",
+   "lon": 19.4498,
+   "lat": 42.0465,
+   "src": "osm (Maja Taraboshit)"
+  },
+  {
+   "id": "shiroka",
+   "name_el": "Σιρόκα",
+   "kind": "village",
+   "lon": 19.4575,
+   "lat": 42.059,
+   "src": "osm (Shirokë)"
+  },
+  {
+   "id": "brdica",
+   "name_el": "Μπρντίτσα",
+   "kind": "hill",
+   "lon": 19.4969,
+   "lat": 42.0156,
+   "src": "osm (Maja Kalasë Bërdicës)"
+  },
+  {
+   "id": "fraskanjel",
+   "name_el": "Φρασκάνιελ",
+   "kind": "village",
+   "lon": 19.3791,
+   "lat": 41.9681,
+   "src": "osm (Fraskanjel)"
+  },
+  {
+   "id": "belaj",
+   "name_el": "Μπέλαϊ",
+   "kind": "village",
+   "lon": 19.3886,
+   "lat": 41.9701,
+   "src": "osm (Belaj)"
+  },
+  {
+   "id": "luarze",
+   "name_el": "Λουάρζα",
+   "kind": "village",
+   "lon": 19.3857,
+   "lat": 41.9224,
+   "src": "osm (Luarzë)"
+  },
+  {
+   "id": "lake_s",
+   "name_el": "Λίμνη της Σκόδρας (νότιο άκρο)",
+   "kind": "lake",
+   "lon": 19.388,
+   "lat": 42.092,
+   "src": "εκτίμηση",
+   "approx": true
+  },
+  {
+   "id": "kolasin",
+   "name_el": "Κολάσιν",
+   "kind": "town",
+   "lon": 19.5218,
+   "lat": 42.8238,
+   "src": "osm (Kolašin)"
+  },
+  {
+   "id": "stitarica",
+   "name_el": "Στιτάριτσα",
+   "kind": "village",
+   "lon": 19.5297,
+   "lat": 42.9204,
+   "src": "osm (Štitarica)"
+  },
+  {
+   "id": "vagani",
+   "name_el": "Βάγκανι",
+   "kind": "village",
+   "lon": 19.6956,
+   "lat": 42.9374,
+   "src": "osm (Vagani Kaljića)"
+  },
+  {
+   "id": "mucnica",
+   "name_el": "Μούτσνιτσα (1.809 μ.)",
+   "kind": "mountain",
+   "lon": 19.6515,
+   "lat": 42.9471,
+   "src": "osm (Mučnica, peak)"
+  },
+  {
+   "id": "rakita",
+   "name_el": "Ρακίτα",
+   "kind": "village",
+   "lon": 19.6635,
+   "lat": 42.9697,
+   "src": "osm (Gornja Rakita)"
+  },
+  {
+   "id": "ravna_rijeka",
+   "name_el": "Ράβνα Ριέκα",
+   "kind": "village",
+   "lon": 19.7273,
+   "lat": 42.9897,
+   "src": "osm (Ravna Rijeka)"
+  },
+  {
+   "id": "podbisce",
+   "name_el": "Ποντμπίσιε",
+   "kind": "village",
+   "lon": 19.5776,
+   "lat": 42.9488,
+   "src": "osm (Podbišće, κάμπινγκ με το όνομα του χωριού)",
+   "approx": true
+  },
+  {
+   "id": "mojkovac",
+   "name_el": "Μόικοβατς",
+   "kind": "town",
+   "lon": 19.58,
+   "lat": 42.9625,
+   "src": "osm (Mojkovac)"
+  },
+  {
+   "id": "ulosevina",
+   "name_el": "Ουλόσεβινα",
+   "kind": "hill",
+   "lon": 19.5826,
+   "lat": 42.9798,
+   "src": "osm (Uloševina)"
+  },
+  {
+   "id": "medeno_guvno",
+   "name_el": "Μέντενο Γκούβνο",
+   "kind": "village",
+   "lon": 19.6314,
+   "lat": 42.9538,
+   "src": "osm (Medeno guvno)"
+  },
+  {
+   "id": "razvrsje",
+   "name_el": "Ραζβρσιε (1.232 μ.)",
+   "kind": "hill",
+   "lon": 19.6259,
+   "lat": 42.9693,
+   "src": "osm (Razvršje, peak)"
+  },
+  {
+   "id": "rogov_krs",
+   "name_el": "Ρόγκοφ Κρς",
+   "kind": "hill",
+   "lon": 19.6391,
+   "lat": 42.9873,
+   "src": "osm (Rogov krš)"
+  },
+  {
+   "id": "lepenac",
+   "name_el": "Λεπένατς",
+   "kind": "village",
+   "lon": 19.5914,
+   "lat": 43.0006,
+   "src": "osm (Lepenac)"
+  },
+  {
+   "id": "zari",
+   "name_el": "Ζάρι",
+   "kind": "village",
+   "lon": 19.6302,
+   "lat": 43.0055,
+   "src": "osm (Žari)"
+  },
+  {
+   "id": "jabucka",
+   "name_el": "Γιαμπούτσνα",
+   "kind": "hill",
+   "lon": 19.6769,
+   "lat": 43.0182,
+   "src": "osm (Jabučka gora)"
+  },
+  {
+   "id": "muminov_krs",
+   "name_el": "Μουμίνοφ Κρς (1.182 μ.)",
+   "kind": "hill",
+   "lon": 19.7103,
+   "lat": 43.0014,
+   "src": "osm (Muminov krš)"
+  },
+  {
+   "id": "sahovici",
+   "name_el": "Σάχοβιτσι (Τομάσεβο)",
+   "kind": "village",
+   "lon": 19.6387,
+   "lat": 43.069,
+   "src": "osm (Tomaševo)"
+  },
+  {
+   "id": "krusevo",
+   "name_el": "Κρούσεβο",
+   "kind": "village",
+   "lon": 19.7395,
+   "lat": 43.0016,
+   "src": "osm (Kruševo)"
+  },
+  {
+   "id": "kisjelica",
+   "name_el": "Κισιέλιτσα",
+   "kind": "village",
+   "lon": 19.7383,
+   "lat": 42.9952,
+   "src": "osm (Kisjelica)"
+  },
+  {
+   "id": "zaton",
+   "name_el": "Ζάτον",
+   "kind": "village",
+   "lon": 19.7815,
+   "lat": 43.0023,
+   "src": "osm (Zaton)"
+  },
+  {
+   "id": "obrov",
+   "name_el": "Οβρόβ",
+   "kind": "hill",
+   "lon": 19.7554,
+   "lat": 43.0262,
+   "src": "osm (Obrov)"
+  },
+  {
+   "id": "bijelo_polje",
+   "name_el": "Μπιέλο Πόλιε",
+   "kind": "town",
+   "lon": 19.7474,
+   "lat": 43.0342,
+   "src": "osm (Bijelo Polje)"
+  },
+  {
+   "id": "lozna",
+   "name_el": "Λόζνα",
+   "kind": "village",
+   "lon": 19.8782,
+   "lat": 42.9554,
+   "src": "osm (Lozna)"
+  },
+  {
+   "id": "bioca",
+   "name_el": "Μπιότσα",
+   "kind": "village",
+   "lon": 19.858,
+   "lat": 42.9331,
+   "src": "osm (Bioča)"
+  },
+  {
+   "id": "podgradje",
+   "name_el": "Ποντγκράτζε",
+   "kind": "village",
+   "lon": 19.8717,
+   "lat": 42.9163,
+   "src": "osm (Podgrađe)"
+  },
+  {
+   "id": "ljesnica",
+   "name_el": "π. Λιέσνιτσα",
+   "kind": "river",
+   "lon": 19.8975,
+   "lat": 42.9207,
+   "src": "osm (Lješnica)"
+  },
+  {
+   "id": "tivran",
+   "name_el": "Τίβραν",
+   "kind": "hill",
+   "lon": 19.868,
+   "lat": 42.886,
+   "src": "εκτίμηση: ύψωμα βόρεια του Μπεράνε, δυτικά της Γεγιέβιτσας (JNA)",
+   "approx": true
+  },
+  {
+   "id": "jejevica",
+   "name_el": "Γεγιέβιτσα",
+   "kind": "hill",
+   "lon": 19.893,
+   "lat": 42.8721,
+   "src": "osm (Jejevica, peak)"
+  },
+  {
+   "id": "jasikovac",
+   "name_el": "Γιασίκοβατς",
+   "kind": "fort",
+   "lon": 19.8799,
+   "lat": 42.8507,
+   "src": "osm (Jasikovac, peak)"
+  },
+  {
+   "id": "budimlja",
+   "name_el": "Μπούντιμλια",
+   "kind": "village",
+   "lon": 19.8892,
+   "lat": 42.8665,
+   "src": "osm (Budimlja)"
+  },
+  {
+   "id": "berane",
+   "name_el": "Μπεράνε",
+   "kind": "town",
+   "lon": 19.8729,
+   "lat": 42.8436,
+   "src": "osm (Berane)"
+  },
+  {
+   "id": "bukovac",
+   "name_el": "Μπούκοβατς (972 μ.)",
+   "kind": "hill",
+   "lon": 19.8998,
+   "lat": 42.826,
+   "src": "osm (Bukovac, peak)"
+  },
+  {
+   "id": "dapsice",
+   "name_el": "Ντάπσιτσε",
+   "kind": "village",
+   "lon": 19.9207,
+   "lat": 42.8466,
+   "src": "osm (Dapsiće)"
+  },
+  {
+   "id": "rozaje",
+   "name_el": "Ροζάγε",
+   "kind": "town",
+   "lon": 20.168,
+   "lat": 42.8433,
+   "src": "osm (Rožaje)"
+  },
+  {
+   "id": "andrijevica",
+   "name_el": "Αντρίγεβιτσα",
+   "kind": "town",
+   "lon": 19.7918,
+   "lat": 42.734,
+   "src": "osm (Andrijevica)"
+  },
+  {
+   "id": "murino",
+   "name_el": "Μούρινο",
+   "kind": "village",
+   "lon": 19.8858,
+   "lat": 42.6619,
+   "src": "osm (Murino)"
+  },
+  {
+   "id": "greben",
+   "name_el": "Γκρέμπεν",
+   "kind": "mountain",
+   "lon": 19.8095,
+   "lat": 42.5936,
+   "src": "osm (Katun Greben· κορυφή 2.196 μ. εκεί κοντά)",
+   "approx": true
+  },
+  {
+   "id": "visitor",
+   "name_el": "Βισίτορ (2.210 μ.)",
+   "kind": "mountain",
+   "lon": 19.875,
+   "lat": 42.608,
+   "src": "osm (Visitorske livade / lazi· κορυφή εκτίμηση)",
+   "approx": true
+  },
+  {
+   "id": "plav",
+   "name_el": "Πλαβ",
+   "kind": "town",
+   "lon": 19.9442,
+   "lat": 42.5969,
+   "src": "osm (Plav)"
+  },
+  {
+   "id": "gusinje",
+   "name_el": "Γκούσινιε",
+   "kind": "town",
+   "lon": 19.8333,
+   "lat": 42.5638,
+   "src": "osm (Gusinje)"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-09-25",
+   "time": "19:00",
+   "time_el": "25 Σεπτεμβρίου 1912, βράδυ",
+   "title_el": "Η κήρυξη του πολέμου: τρία αποσπάσματα στα σύνορα",
+   "text_el": "Στις 25 Σεπτεμβρίου 1912 το Μαυροβούνιο κήρυξε πρώτο τον πόλεμο στην Οθωμανική Αυτοκρατορία. Ο στρατός του χωρίστηκε σε τρία αποσπάσματα. Το Απόσπασμα Ζέτας του διαδόχου Δανίλου, 21 τάγματα με περίπου 40 πυροβόλα, στάθηκε μπροστά στην Ποντγκόριτσα. Απέναντί του ο αντισυνταγματάρχης Χαμίτ μπέης κρατούσε την οχυρή περιοχή του Τούζι με το 72ο Σύνταγμα, δύο τάγματα ρεντίφ, 17 πυροβόλα και περίπου 2.000 Αλβανούς εθελοντές. Γύρω από το Αντίβαρι συγκεντρώθηκε το Παράλιο Απόσπασμα του Μίταρ Μαρτίνοβιτς, 15 τάγματα και 34 πυροβόλα, με στόχο το Ταραμπός. Το Ανατολικό Απόσπασμα του Γιάνκο Βούκοτιτς, 24 τάγματα και 32 πυροβόλα, κατέβηκε ως το βράδυ από το Κολάσιν στη Στιτάριτσα· δύο τάγματα έφτασαν στις 19:00 στα Βάγκανι. Τη νύχτα η αριστερή φάλαγγα της Ζέτας ξεκίνησε από τη Φούντινα.",
+   "units": [
+    {
+     "id": "me_zeta_hq",
+     "side": "montenegrin",
+     "name_el": "Δανίλος (Απόσπ. Ζέτας)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "podgorica",
+     "status": "holding"
+    },
+    {
+     "id": "me_bjelop",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Μπιελοπάβλιτς",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "fundina",
+     "status": "advancing"
+    },
+    {
+     "id": "me_mjes",
+     "side": "montenegrin",
+     "name_el": "Μικτή Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "fundina",
+     "status": "advancing"
+    },
+    {
+     "id": "me_niksic",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Νίκσιτς (Γιόβοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.3,
+     "lat": 42.428,
+     "status": "holding"
+    },
+    {
+     "id": "me_zetska",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Ζέτας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.262,
+     "lat": 42.352,
+     "status": "holding"
+    },
+    {
+     "id": "me_vucedol",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βούτσεντολ",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "podgorica",
+     "status": "reserve"
+    },
+    {
+     "id": "me_art_g",
+     "side": "montenegrin",
+     "name_el": "Πυροβόλα Γκράντινας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "gradina",
+     "status": "holding"
+    },
+    {
+     "id": "me_malsor",
+     "side": "montenegrin",
+     "name_el": "Χότι και Γκρούντα",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "dinosa",
+     "status": "holding"
+    },
+    {
+     "id": "me_coastal_hq",
+     "side": "montenegrin",
+     "name_el": "Μαρτίνοβιτς (Παράλιο Απόσπ.)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "pecurice",
+     "status": "holding"
+    },
+    {
+     "id": "me_katun",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Κατούνι",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "pecurice",
+     "status": "holding"
+    },
+    {
+     "id": "me_crmnica",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Τσρμνίτσας–Παραλίων",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "klezna",
+     "status": "holding"
+    },
+    {
+     "id": "me_rijeka",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Ριέκας–Λιέσανι",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "pincici",
+     "status": "holding"
+    },
+    {
+     "id": "me_east_hq",
+     "side": "montenegrin",
+     "name_el": "Βούκοτιτς (Ανατ. Απόσπ.)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "stitarica",
+     "status": "advancing"
+    },
+    {
+     "id": "me_durm",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Ντουρμίτορ (Άτζιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "stitarica",
+     "status": "advancing"
+    },
+    {
+     "id": "me_kol_lip",
+     "side": "montenegrin",
+     "name_el": "Τ. Λίποβο–Α. Μόρατσας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "stitarica",
+     "status": "advancing"
+    },
+    {
+     "id": "me_kol_pr",
+     "side": "montenegrin",
+     "name_el": "Φάλαγγα Βούισιτς",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "stitarica",
+     "status": "advancing"
+    },
+    {
+     "id": "me_kol_dm",
+     "side": "montenegrin",
+     "name_el": "Τ. Κολάσιν–Κ. Μόρατσας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vagani",
+     "status": "advancing"
+    },
+    {
+     "id": "me_vas",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βασόγεβιτς (Βέσοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "murino",
+     "status": "holding"
+    },
+    {
+     "id": "me_vas_vol",
+     "side": "montenegrin",
+     "name_el": "Εθελοντές Βασόγεβιτς",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "bukovac",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hamid",
+     "side": "turkish",
+     "name_el": "Χαμίτ μπέης (72ο Σύνταγμα)",
+     "type": "hq",
+     "echelon": "regiment",
+     "at": "tuzi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_planinica",
+     "side": "turkish",
+     "name_el": "Τάγμα 3/72 (Πλανίνιτσα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "planinica",
+     "status": "holding"
+    },
+    {
+     "id": "tr_decic",
+     "side": "turkish",
+     "name_el": "Λόχοι 1/72–2/72 (Ντέτσιτς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "decic",
+     "status": "holding"
+    },
+    {
+     "id": "tr_rogami",
+     "side": "turkish",
+     "name_el": "Λόχοι 2/72 (Ρόγκαμι)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "rogami",
+     "status": "holding"
+    },
+    {
+     "id": "tr_vranj",
+     "side": "turkish",
+     "name_el": "Λόχοι 2/71 (Βράνι)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vranj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hum",
+     "side": "turkish",
+     "name_el": "Λόχος Χουμ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "hum",
+     "status": "holding"
+    },
+    {
+     "id": "tr_reserve",
+     "side": "turkish",
+     "name_el": "Εφεδρεία Σιπτσάνικ (ρεντίφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "sipcanik",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_albanians",
+     "side": "turkish",
+     "name_el": "Αλβανοί εθελοντές",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "tuzi",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Χασάν Ριζά (Σώμα Σκόδρας)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "shkoder",
+     "status": "holding"
+    },
+    {
+     "id": "tr_sadedin",
+     "side": "turkish",
+     "name_el": "Απόσπασμα Όμπλικας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "shkoder",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_tarabosh",
+     "side": "turkish",
+     "name_el": "Φρουρά Ταραμπός",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tarabosh",
+     "status": "holding"
+    },
+    {
+     "id": "tr_brdica",
+     "side": "turkish",
+     "name_el": "Φρουρά Μπρντίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "brdica",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mojkovac",
+     "side": "turkish",
+     "name_el": "Φρουρά Μόικοβατς",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "mojkovac",
+     "status": "holding"
+    },
+    {
+     "id": "tr_sahovici",
+     "side": "turkish",
+     "name_el": "Φρουρά Σάχοβιτσι",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "sahovici",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bijelo",
+     "side": "turkish",
+     "name_el": "Φρουρά Μπιέλο Πόλιε",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "bijelo_polje",
+     "status": "holding"
+    },
+    {
+     "id": "tr_berane",
+     "side": "turkish",
+     "name_el": "Νιζάμ Μπεράνε",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "berane",
+     "status": "holding"
+    },
+    {
+     "id": "tr_jasikovac",
+     "side": "turkish",
+     "name_el": "Οχυρό Γιασίκοβατς",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "jasikovac",
+     "status": "holding"
+    },
+    {
+     "id": "tr_plav",
+     "side": "turkish",
+     "name_el": "Φρουρές Πλαβ–Γκούσινιε",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "plav",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "me_kol_dm",
+     "side": "montenegrin",
+     "kind": "advance",
+     "path": [
+      [
+       19.5218,
+       42.8238
+      ],
+      [
+       19.62,
+       42.87
+      ],
+      [
+       19.6956,
+       42.9374
+      ]
+     ]
+    },
+    {
+     "unit": "me_durm",
+     "side": "montenegrin",
+     "kind": "advance",
+     "via": [
+      "kolasin",
+      "stitarica"
+     ]
+    },
+    {
+     "unit": "me_bjelop",
+     "side": "montenegrin",
+     "kind": "advance",
+     "via": [
+      "fundina",
+      "pikalj"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "rz_bridge",
+      "rogami",
+      "milesi",
+      "planinica",
+      "decic",
+      "djelevik"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.452,
+       42.061
+      ],
+      [
+       19.447,
+       42.053
+      ],
+      [
+       19.4498,
+       42.0465
+      ],
+      [
+       19.455,
+       42.037
+      ],
+      [
+       19.465,
+       42.025
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "podgorica",
+     "gorica",
+     "gradina",
+     "fundina",
+     "plavnica",
+     "stari_bar",
+     "pecurice",
+     "pincici",
+     "tejani",
+     "klezna",
+     "kolasin",
+     "stitarica",
+     "podbisce",
+     "bukovac",
+     "andrijevica",
+     "murino"
+    ],
+    "turkish": [
+     "planinica",
+     "decic",
+     "djelevik",
+     "milesi",
+     "rogami",
+     "rz_bridge",
+     "sipcanik",
+     "tuzi",
+     "vranj",
+     "vladne",
+     "hum",
+     "shkoder",
+     "zogaj",
+     "dramosh",
+     "oblika",
+     "muriqan",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "belaj",
+     "luarze",
+     "mojkovac",
+     "ulosevina",
+     "sahovici",
+     "obrov",
+     "bijelo_polje",
+     "tivran",
+     "jejevica",
+     "jasikovac",
+     "budimlja",
+     "berane",
+     "rozaje",
+     "greben",
+     "visitor",
+     "plav",
+     "gusinje"
+    ]
+   },
+   "hot": [
+    "decic",
+    "tuzi"
+   ],
+   "frame": [
+    "stari_bar",
+    "klezna",
+    "tarabosh",
+    "shkoder",
+    "podgorica",
+    "tuzi",
+    "kolasin",
+    "bijelo_polje",
+    "berane",
+    "plav"
+   ]
+  },
+  {
+   "date_os": "1912-09-26",
+   "time": "08:00",
+   "time_el": "νύχτα 25/26 – 12:00, 26 Σεπτεμβρίου",
+   "title_el": "Η πρώτη βολή από τη Γκράντινα",
+   "text_el": "Η αριστερή φάλαγγα, η Ταξιαρχία Μπιελοπάβλιτς μπροστά και η Μικτή πίσω της, προχώρησε αργά μέσα στο σκοτάδι· ως το χάραμα μόνο τα τάγματα Μαρτίνιτσι–Μπράγιοβιτς και Πέτρους έφτασαν στον Τσιέβνα. Ο διοικητής της, ταξίαρχος Μπλάζο Μπόσκοβιτς, σκοτώθηκε εκείνη τη νύχτα σε συνθήκες που δεν ξεκαθαρίστηκαν ποτέ, και η φάλαγγα σταμάτησε. Στις 8 το πρωί, με τον βασιλιά Νικόλαο πάνω στη Γκόριτσα, ο πρίγκιπας Πέτρος έριξε την πρώτη βολή του πολέμου από το βαρύ πυροβόλο της Γκράντινας. Το βλήμα έπεσε στο στρατόπεδο της Πλανίνιτσας, στην πλαγιά του Ντέτσιτς. Λίγο αργότερα ανατινάχτηκαν τα πυρομαχικά και οι τρεις λόχοι του 3ου Τάγματος του 72ου έφυγαν προς το Τούζι. Το μεσημέρι το τάγμα Τρέμπιεσα της Ταξιαρχίας Νίκσιτς έπιασε την Πλανίνιτσα.",
+   "units": [
+    {
+     "id": "me_zeta_hq",
+     "side": "montenegrin",
+     "name_el": "Δανίλος (Απόσπ. Ζέτας)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "podgorica",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_g",
+     "side": "montenegrin",
+     "name_el": "Πυροβόλα Γκράντινας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "gradina",
+     "status": "firing"
+    },
+    {
+     "id": "me_bjelop",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Μπιελοπάβλιτς",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "pikalj",
+     "status": "holding"
+    },
+    {
+     "id": "me_mjes",
+     "side": "montenegrin",
+     "name_el": "Μικτή Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.372,
+     "lat": 42.428,
+     "status": "holding"
+    },
+    {
+     "id": "me_niksic",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Νίκσιτς (Γιόβοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.335,
+     "lat": 42.405,
+     "status": "holding"
+    },
+    {
+     "id": "me_trebjesa",
+     "side": "montenegrin",
+     "name_el": "Τάγμα Τρέμπιεσα",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "planinica",
+     "status": "attacking"
+    },
+    {
+     "id": "me_zetska",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Ζέτας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.262,
+     "lat": 42.352,
+     "status": "holding"
+    },
+    {
+     "id": "me_vucedol",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βούτσεντολ",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "podgorica",
+     "status": "reserve"
+    },
+    {
+     "id": "me_malsor",
+     "side": "montenegrin",
+     "name_el": "Χότι και Γκρούντα",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "dinosa",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hamid",
+     "side": "turkish",
+     "name_el": "Χαμίτ μπέης (72ο Σύνταγμα)",
+     "type": "hq",
+     "echelon": "regiment",
+     "at": "tuzi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_planinica",
+     "side": "turkish",
+     "name_el": "Τάγμα 3/72 (Πλανίνιτσα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 19.338,
+     "lat": 42.372,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_decic",
+     "side": "turkish",
+     "name_el": "Λόχοι 1/72–2/72 (Ντέτσιτς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "decic",
+     "status": "holding"
+    },
+    {
+     "id": "tr_rogami",
+     "side": "turkish",
+     "name_el": "Λόχοι 2/72 (Ρόγκαμι)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "rogami",
+     "status": "holding"
+    },
+    {
+     "id": "tr_vranj",
+     "side": "turkish",
+     "name_el": "Λόχοι 2/71 (Βράνι)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vranj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hum",
+     "side": "turkish",
+     "name_el": "Λόχος Χουμ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "hum",
+     "status": "holding"
+    },
+    {
+     "id": "tr_reserve",
+     "side": "turkish",
+     "name_el": "Εφεδρεία Σιπτσάνικ (ρεντίφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "sipcanik",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_albanians",
+     "side": "turkish",
+     "name_el": "Αλβανοί εθελοντές",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "tuzi",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "me_bjelop",
+     "side": "montenegrin",
+     "kind": "advance",
+     "via": [
+      "fundina",
+      "pikalj"
+     ]
+    },
+    {
+     "unit": "me_trebjesa",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.335,
+       42.405
+      ],
+      [
+       19.347,
+       42.386
+      ]
+     ]
+    },
+    {
+     "unit": "tr_planinica",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       19.347,
+       42.386
+      ],
+      [
+       19.338,
+       42.372
+      ],
+      [
+       19.3301,
+       42.3662
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "rz_bridge",
+      "rogami",
+      "milesi",
+      "planinica",
+      "decic",
+      "djelevik"
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "podgorica",
+     "gorica",
+     "gradina",
+     "fundina",
+     "pikalj",
+     "planinica",
+     "plavnica",
+     "stari_bar",
+     "pecurice",
+     "pincici",
+     "tejani",
+     "klezna",
+     "kolasin",
+     "stitarica",
+     "podbisce",
+     "bukovac",
+     "andrijevica",
+     "murino"
+    ],
+    "turkish": [
+     "decic",
+     "djelevik",
+     "milesi",
+     "rogami",
+     "rz_bridge",
+     "sipcanik",
+     "tuzi",
+     "vranj",
+     "vladne",
+     "hum",
+     "shkoder",
+     "zogaj",
+     "dramosh",
+     "oblika",
+     "muriqan",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "belaj",
+     "luarze",
+     "mojkovac",
+     "ulosevina",
+     "sahovici",
+     "obrov",
+     "bijelo_polje",
+     "tivran",
+     "jejevica",
+     "jasikovac",
+     "budimlja",
+     "berane",
+     "rozaje",
+     "greben",
+     "visitor",
+     "plav",
+     "gusinje"
+    ]
+   },
+   "hot": [
+    "gradina",
+    "planinica"
+   ],
+   "frame": [
+    "gorica",
+    "gradina",
+    "fundina",
+    "pikalj",
+    "planinica",
+    "decic",
+    "tuzi",
+    "vranj",
+    "rogami"
+   ]
+  },
+  {
+   "date_os": "1912-09-26",
+   "time": "12:00",
+   "time_el": "06:00 – βράδυ, 26 Σεπτεμβρίου",
+   "title_el": "Μόικοβατς: πέντε φάλαγγες πάνω από τον Τάρα",
+   "text_el": "Στις 6 το πρωί της 26ης Σεπτεμβρίου ο Βούκοτιτς κάλεσε τη φρουρά του Μόικοβατς, περίπου τρία τάγματα νιζάμ και βασιβουζούκων χωρίς πυροβολικό, να παραδοθεί μέσα σε δέκα λεπτά· δεν πήρε απάντηση. Στις 10:00 άνοιξαν πυρ τα πυροβόλα από το Ποντμπίσιε. Τα τάγματα Κολάσιν και Κάτω Μόρατσας κατέβηκαν από τα Βάγκανι και, ύστερα από πολύωρη μάχη στη Ρακίτα, βγήκαν στη Ράβνα Ριέκα. Η φάλαγγα Λίποβο–Άνω Μόρατσας πήρε το Μέντενο Γκούβνο και το Ραζβρσιε, στα νώτα της φρουράς. Οι Οθωμανοί άφησαν τον στρατώνα για την Ουλόσεβινα· στις 12:00 τους χτύπησε η Ταξιαρχία Ντουρμίτορ του Γιόκο Άτζιτς και τους έδιωξε πέρα από τη Λεπένιτσα. Ως το βράδυ κρατούσαν τη γραμμή Μουμίνοφ Κρς–Πάλε–Λιέσκα. Οι Μαυροβούνιοι είχαν 5 νεκρούς και 15 τραυματίες.",
+   "units": [
+    {
+     "id": "me_east_hq",
+     "side": "montenegrin",
+     "name_el": "Βούκοτιτς (Ανατ. Απόσπ.)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "podbisce",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_e",
+     "side": "montenegrin",
+     "name_el": "Πυροβολικό Ανατ. Απόσπ.",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "podbisce",
+     "status": "firing"
+    },
+    {
+     "id": "me_kol_dm",
+     "side": "montenegrin",
+     "name_el": "Τ. Κολάσιν–Κ. Μόρατσας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "ravna_rijeka",
+     "status": "advancing"
+    },
+    {
+     "id": "me_kol_lip",
+     "side": "montenegrin",
+     "name_el": "Τ. Λίποβο–Α. Μόρατσας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "rogov_krs",
+     "status": "advancing"
+    },
+    {
+     "id": "me_durm",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Ντουρμίτορ (Άτζιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "lepenac",
+     "status": "attacking"
+    },
+    {
+     "id": "me_uskoci",
+     "side": "montenegrin",
+     "name_el": "Τάγμα Ουσκότσι (Ματάνοβιτς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "mojkovac",
+     "status": "reserve"
+    },
+    {
+     "id": "me_kol_pr",
+     "side": "montenegrin",
+     "name_el": "Φάλαγγα Βούισιτς",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 19.585,
+     "lat": 43.03,
+     "status": "advancing"
+    },
+    {
+     "id": "me_vas",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βασόγεβιτς (Βέσοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "greben",
+     "status": "holding"
+    },
+    {
+     "id": "tr_mojkovac",
+     "side": "turkish",
+     "name_el": "Φρουρά Μόικοβατς",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "zari",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_bijelo",
+     "side": "turkish",
+     "name_el": "Φρουρά Μπιέλο Πόλιε",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "muminov_krs",
+     "status": "holding"
+    },
+    {
+     "id": "tr_sahovici",
+     "side": "turkish",
+     "name_el": "Φρουρά Σάχοβιτσι",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "sahovici",
+     "status": "holding"
+    },
+    {
+     "id": "tr_plav",
+     "side": "turkish",
+     "name_el": "Φρουρές Πλαβ–Γκούσινιε",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "plav",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "me_kol_dm",
+     "side": "montenegrin",
+     "kind": "attack",
+     "via": [
+      "vagani",
+      "rakita",
+      "ravna_rijeka"
+     ]
+    },
+    {
+     "unit": "me_kol_lip",
+     "side": "montenegrin",
+     "kind": "attack",
+     "via": [
+      "stitarica",
+      "medeno_guvno",
+      "razvrsje",
+      "rogov_krs"
+     ]
+    },
+    {
+     "unit": "me_durm",
+     "side": "montenegrin",
+     "kind": "attack",
+     "via": [
+      "podbisce",
+      "mojkovac",
+      "ulosevina",
+      "lepenac"
+     ]
+    },
+    {
+     "unit": "me_kol_pr",
+     "side": "montenegrin",
+     "kind": "advance",
+     "path": [
+      [
+       19.555,
+       42.975
+      ],
+      [
+       19.57,
+       43.01
+      ],
+      [
+       19.585,
+       43.03
+      ]
+     ]
+    },
+    {
+     "unit": "tr_mojkovac",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "mojkovac",
+      "ulosevina",
+      "zari"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "zari",
+      "jabucka",
+      "muminov_krs"
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "podgorica",
+     "gorica",
+     "gradina",
+     "fundina",
+     "pikalj",
+     "planinica",
+     "plavnica",
+     "stari_bar",
+     "pecurice",
+     "pincici",
+     "tejani",
+     "klezna",
+     "kolasin",
+     "stitarica",
+     "vagani",
+     "mucnica",
+     "rakita",
+     "ravna_rijeka",
+     "podbisce",
+     "mojkovac",
+     "ulosevina",
+     "medeno_guvno",
+     "razvrsje",
+     "rogov_krs",
+     "lepenac",
+     "bukovac",
+     "andrijevica",
+     "murino",
+     "greben"
+    ],
+    "turkish": [
+     "decic",
+     "djelevik",
+     "milesi",
+     "rogami",
+     "rz_bridge",
+     "sipcanik",
+     "tuzi",
+     "vranj",
+     "vladne",
+     "hum",
+     "shkoder",
+     "zogaj",
+     "dramosh",
+     "oblika",
+     "muriqan",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "belaj",
+     "luarze",
+     "zari",
+     "jabucka",
+     "muminov_krs",
+     "sahovici",
+     "obrov",
+     "bijelo_polje",
+     "tivran",
+     "jejevica",
+     "jasikovac",
+     "budimlja",
+     "berane",
+     "rozaje",
+     "visitor",
+     "plav",
+     "gusinje"
+    ]
+   },
+   "hot": [
+    "mojkovac",
+    "ulosevina"
+   ],
+   "frame": [
+    "stitarica",
+    "vagani",
+    "podbisce",
+    "mojkovac",
+    "ulosevina",
+    "rogov_krs",
+    "lepenac",
+    "ravna_rijeka",
+    "zari",
+    "muminov_krs"
+   ]
+  },
+  {
+   "date_os": "1912-09-27",
+   "time": "08:30",
+   "time_el": "06:00–09:00, 27 Σεπτεμβρίου",
+   "title_el": "Η έφοδος στο Ντέτσιτς",
+   "text_el": "Η προπαρασκευή του πυροβολικού είχε οριστεί από τις 6 ως τις 12 το μεσημέρι της 27ης Σεπτεμβρίου, αλλά το πεζικό δεν περίμενε. Λίγο μετά τις πρώτες ομοβροντίες η Ταξιαρχία Μπιελοπάβλιτς, με μια ταχυβόλο ορειβατική πυροβολαρχία, όρμησε στο Ντέτσιτς και η Μικτή Ταξιαρχία στο Τζέλεβικ· μαζί τους ανέβαιναν οι Μαλσόροι της Γκρούντα. Στις 07:45 η Έντιθ Ντάραμ άκουγε από την Ποντγκόριτσα αδιάκοπο τουφεκίδι στις πλαγιές. Στα οχυρώματα, όπου κρατούσαν πέντε λόχοι του 72ου με τέσσερα ορειβατικά πυροβόλα, η μάχη έγινε σώμα με σώμα. Γύρω στις 08:30, καθώς ένα σύννεφο κάθιζε στην κορυφή, η αντίσταση έσπασε. Ως τις 09:00 το ύψωμα ήταν μαυροβουνιανό με τα τέσσερα πυροβόλα του· κάποιοι υπερασπιστές πήδηξαν από τους βράχους. Από το Σιπτσάνικ τα οθωμανικά πυροβόλα έβαλλαν μέσα στην ομίχλη.",
+   "units": [
+    {
+     "id": "me_zeta_hq",
+     "side": "montenegrin",
+     "name_el": "Δανίλος (Απόσπ. Ζέτας)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "podgorica",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_g",
+     "side": "montenegrin",
+     "name_el": "Πυροβόλα Γκράντινας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "gradina",
+     "status": "firing"
+    },
+    {
+     "id": "me_bjelop",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Μπιελοπάβλιτς",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "decic",
+     "status": "attacking"
+    },
+    {
+     "id": "me_mjes",
+     "side": "montenegrin",
+     "name_el": "Μικτή Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "djelevik",
+     "status": "attacking"
+    },
+    {
+     "id": "me_malsor",
+     "side": "montenegrin",
+     "name_el": "Χότι και Γκρούντα",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 19.352,
+     "lat": 42.381,
+     "status": "attacking"
+    },
+    {
+     "id": "me_niksic",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Νίκσιτς (Γιόβοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.335,
+     "lat": 42.405,
+     "status": "holding"
+    },
+    {
+     "id": "me_trebjesa",
+     "side": "montenegrin",
+     "name_el": "Τάγμα Τρέμπιεσα",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "planinica",
+     "status": "holding"
+    },
+    {
+     "id": "me_zetska",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Ζέτας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.262,
+     "lat": 42.352,
+     "status": "holding"
+    },
+    {
+     "id": "me_vucedol",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βούτσεντολ",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "podgorica",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_hamid",
+     "side": "turkish",
+     "name_el": "Χαμίτ μπέης (72ο Σύνταγμα)",
+     "type": "hq",
+     "echelon": "regiment",
+     "at": "tuzi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_decic",
+     "side": "turkish",
+     "name_el": "Λόχοι 1/72–2/72 (Ντέτσιτς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 19.338,
+     "lat": 42.37,
+     "status": "routed"
+    },
+    {
+     "id": "tr_planinica",
+     "side": "turkish",
+     "name_el": "Τάγμα 3/72 (Πλανίνιτσα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "tuzi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_reserve",
+     "side": "turkish",
+     "name_el": "Εφεδρεία Σιπτσάνικ (ρεντίφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "sipcanik",
+     "status": "firing"
+    },
+    {
+     "id": "tr_rogami",
+     "side": "turkish",
+     "name_el": "Λόχοι 2/72 (Ρόγκαμι)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "rogami",
+     "status": "holding"
+    },
+    {
+     "id": "tr_vranj",
+     "side": "turkish",
+     "name_el": "Λόχοι 2/71 (Βράνι)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vranj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hum",
+     "side": "turkish",
+     "name_el": "Λόχος Χουμ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "hum",
+     "status": "holding"
+    },
+    {
+     "id": "tr_albanians",
+     "side": "turkish",
+     "name_el": "Αλβανοί εθελοντές",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "tuzi",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "me_bjelop",
+     "side": "montenegrin",
+     "kind": "attack",
+     "via": [
+      "pikalj",
+      "gurec",
+      "decic"
+     ]
+    },
+    {
+     "unit": "me_mjes",
+     "side": "montenegrin",
+     "kind": "attack",
+     "via": [
+      "gurec",
+      "djelevik"
+     ]
+    },
+    {
+     "unit": "me_malsor",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.3428,
+       42.4119
+      ],
+      [
+       19.352,
+       42.392
+      ],
+      [
+       19.352,
+       42.381
+      ]
+     ]
+    },
+    {
+     "unit": "tr_decic",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       19.3461,
+       42.3761
+      ],
+      [
+       19.338,
+       42.37
+      ],
+      [
+       19.3301,
+       42.3662
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "rz_bridge",
+      "rogami",
+      "milesi"
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "podgorica",
+     "gorica",
+     "gradina",
+     "fundina",
+     "pikalj",
+     "gurec",
+     "dinosa",
+     "planinica",
+     "decic",
+     "djelevik",
+     "plavnica",
+     "stari_bar",
+     "pecurice",
+     "pincici",
+     "tejani",
+     "klezna",
+     "kolasin",
+     "stitarica",
+     "vagani",
+     "mucnica",
+     "rakita",
+     "ravna_rijeka",
+     "podbisce",
+     "mojkovac",
+     "ulosevina",
+     "medeno_guvno",
+     "razvrsje",
+     "rogov_krs",
+     "lepenac",
+     "bukovac",
+     "andrijevica",
+     "murino",
+     "greben"
+    ],
+    "turkish": [
+     "milesi",
+     "rogami",
+     "rz_bridge",
+     "sipcanik",
+     "tuzi",
+     "vranj",
+     "vladne",
+     "hum",
+     "shkoder",
+     "zogaj",
+     "dramosh",
+     "oblika",
+     "muriqan",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "belaj",
+     "luarze",
+     "zari",
+     "jabucka",
+     "muminov_krs",
+     "sahovici",
+     "obrov",
+     "bijelo_polje",
+     "tivran",
+     "jejevica",
+     "jasikovac",
+     "budimlja",
+     "berane",
+     "rozaje",
+     "visitor",
+     "plav",
+     "gusinje"
+    ]
+   },
+   "hot": [
+    "decic",
+    "djelevik"
+   ],
+   "frame": [
+    "gradina",
+    "pikalj",
+    "gurec",
+    "decic",
+    "djelevik",
+    "milesi",
+    "tuzi",
+    "sipcanik"
+   ]
+  },
+  {
+   "date_os": "1912-09-28",
+   "time": "07:00",
+   "time_el": "27 Σεπτ. απόγευμα – 28 Σεπτ. 21:00",
+   "title_el": "Αντεπίθεση, Μίλιες και Ρόγκαμι",
+   "text_el": "Αργότερα την ίδια μέρα η οθωμανική εφεδρεία βγήκε από το Τούζι και αντεπιτέθηκε στο Ντέτσιτς· αποκρούστηκε και καταδιώχθηκε ως τις πλαγιές πάνω από την πόλη, όπου σταμάτησε η αριστερή φάλαγγα. Οι εθελοντές της Χότι και της Γκρούντα πήραν το Μίλιες, αλλά τα πυρά του ίδιου του μαυροβουνιανού πυροβολικού τούς ανάγκασαν να το αφήσουν. Στις 7 το πρωί της 28ης το τάγμα Ζούπας της Ταξιαρχίας Νίκσιτς πήρε το Ρόγκαμι και το τάγμα Νίκσιτς το Μίλιες· πιάστηκαν περίπου 60 στρατιώτες και δύο ορειβατικά πυροβόλα. Η επίθεση της Ταξιαρχίας Ζέτας στο Βράνι ακυρώθηκε, όμως ένας λόχος του τάγματος Λούκοβο δεν ειδοποιήθηκε και έμεινε υπό πυρ από τις 08:00 ως τις 21:00. Στην Ποντγκόριτσα έφταναν 297 τραυματίες. Τη νύχτα ο Χασάν Ριζά διέταξε το 72ο να υποχωρήσει· ο Χαμίτ μπέης δεν κινήθηκε.",
+   "units": [
+    {
+     "id": "me_zeta_hq",
+     "side": "montenegrin",
+     "name_el": "Δανίλος (Απόσπ. Ζέτας)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "podgorica",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_g",
+     "side": "montenegrin",
+     "name_el": "Πυροβόλα Γκράντινας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "gradina",
+     "status": "firing"
+    },
+    {
+     "id": "me_bjelop",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Μπιελοπάβλιτς",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.341,
+     "lat": 42.377,
+     "status": "holding"
+    },
+    {
+     "id": "me_mjes",
+     "side": "montenegrin",
+     "name_el": "Μικτή Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "djelevik",
+     "status": "holding"
+    },
+    {
+     "id": "me_malsor",
+     "side": "montenegrin",
+     "name_el": "Χότι και Γκρούντα",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 19.336,
+     "lat": 42.4,
+     "status": "withdrawing"
+    },
+    {
+     "id": "me_niksic",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Νίκσιτς (Γιόβοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "milesi",
+     "status": "attacking"
+    },
+    {
+     "id": "me_zupa",
+     "side": "montenegrin",
+     "name_el": "Τάγμα Ζούπας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "rogami",
+     "status": "attacking"
+    },
+    {
+     "id": "me_trebjesa",
+     "side": "montenegrin",
+     "name_el": "Τάγμα Τρέμπιεσα",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "planinica",
+     "status": "holding"
+    },
+    {
+     "id": "me_zetska",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Ζέτας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.278,
+     "lat": 42.336,
+     "status": "holding"
+    },
+    {
+     "id": "me_vucedol",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βούτσεντολ",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "podgorica",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_hamid",
+     "side": "turkish",
+     "name_el": "Χαμίτ μπέης (72ο Σύνταγμα)",
+     "type": "hq",
+     "echelon": "regiment",
+     "at": "tuzi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_reserve",
+     "side": "turkish",
+     "name_el": "Εφεδρεία Σιπτσάνικ (ρεντίφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "sipcanik",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_rogami",
+     "side": "turkish",
+     "name_el": "Λόχοι 2/72 (Ρόγκαμι)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 19.316,
+     "lat": 42.381,
+     "status": "routed"
+    },
+    {
+     "id": "tr_decic",
+     "side": "turkish",
+     "name_el": "Λόχοι 1/72–2/72 (Ντέτσιτς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "tuzi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_planinica",
+     "side": "turkish",
+     "name_el": "Τάγμα 3/72 (Πλανίνιτσα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "tuzi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_vranj",
+     "side": "turkish",
+     "name_el": "Λόχοι 2/71 (Βράνι)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vranj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hum",
+     "side": "turkish",
+     "name_el": "Λόχος Χουμ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "hum",
+     "status": "holding"
+    },
+    {
+     "id": "tr_albanians",
+     "side": "turkish",
+     "name_el": "Αλβανοί εθελοντές",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "tuzi",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_reserve",
+     "side": "turkish",
+     "kind": "sortie",
+     "path": [
+      [
+       19.3301,
+       42.3662
+      ],
+      [
+       19.338,
+       42.372
+      ],
+      [
+       19.3461,
+       42.3761
+      ]
+     ]
+    },
+    {
+     "unit": "me_bjelop",
+     "side": "montenegrin",
+     "kind": "pursuit",
+     "path": [
+      [
+       19.3461,
+       42.3761
+      ],
+      [
+       19.341,
+       42.377
+      ]
+     ]
+    },
+    {
+     "unit": "me_malsor",
+     "side": "montenegrin",
+     "kind": "attack",
+     "via": [
+      "dinosa",
+      "milesi"
+     ]
+    },
+    {
+     "unit": "me_niksic",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.335,
+       42.405
+      ],
+      [
+       19.3245,
+       42.3906
+      ]
+     ]
+    },
+    {
+     "unit": "me_zupa",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.3,
+       42.405
+      ],
+      [
+       19.311,
+       42.393
+      ]
+     ]
+    },
+    {
+     "unit": "tr_rogami",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       19.311,
+       42.393
+      ],
+      [
+       19.316,
+       42.381
+      ],
+      [
+       19.3186,
+       42.3733
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "montenegrin",
+     "kind": "front",
+     "via": [
+      "rz_bridge",
+      "rogami",
+      "milesi",
+      "decic",
+      "djelevik"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "vranj",
+      "sipcanik",
+      "tuzi",
+      "hum"
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "podgorica",
+     "gorica",
+     "gradina",
+     "fundina",
+     "pikalj",
+     "gurec",
+     "dinosa",
+     "planinica",
+     "decic",
+     "djelevik",
+     "milesi",
+     "rogami",
+     "rz_bridge",
+     "plavnica",
+     "stari_bar",
+     "pecurice",
+     "pincici",
+     "tejani",
+     "klezna",
+     "kolasin",
+     "stitarica",
+     "vagani",
+     "mucnica",
+     "rakita",
+     "ravna_rijeka",
+     "podbisce",
+     "mojkovac",
+     "ulosevina",
+     "medeno_guvno",
+     "razvrsje",
+     "rogov_krs",
+     "lepenac",
+     "bukovac",
+     "andrijevica",
+     "murino",
+     "greben"
+    ],
+    "turkish": [
+     "sipcanik",
+     "tuzi",
+     "vranj",
+     "vladne",
+     "hum",
+     "shkoder",
+     "zogaj",
+     "dramosh",
+     "oblika",
+     "muriqan",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "belaj",
+     "luarze",
+     "zari",
+     "jabucka",
+     "muminov_krs",
+     "sahovici",
+     "obrov",
+     "bijelo_polje",
+     "tivran",
+     "jejevica",
+     "jasikovac",
+     "budimlja",
+     "berane",
+     "rozaje",
+     "visitor",
+     "plav",
+     "gusinje"
+    ]
+   },
+   "hot": [
+    "rogami",
+    "milesi"
+   ],
+   "frame": [
+    "rz_bridge",
+    "rogami",
+    "milesi",
+    "decic",
+    "djelevik",
+    "tuzi",
+    "vranj",
+    "sipcanik",
+    "dinosa"
+   ]
+  },
+  {
+   "date_os": "1912-09-28",
+   "time": "12:00",
+   "time_el": "26–28 Σεπτεμβρίου",
+   "title_el": "Το Παράλιο Απόσπασμα: Σαμάγκαρι και Ζόγκαϊ",
+   "text_el": "Στις 26 Σεπτεμβρίου το Παράλιο Απόσπασμα πέρασε τα σύνορα σε τρεις φάλαγγες: από την Κλέζνα, από το Πετσούριτσε προς τα Κράβαρι και από το Πίντσιτσι προς το Σαμάγκαρι (746 μ.). Τα συνοριακά φυλάκια υποχώρησαν. Στις 20:00 ο ταγματάρχης Σαντεντίν μπέης πέρασε τον Μπογιάνα στην Όμπλικα με τρία τάγματα. Στις 28 Σεπτεμβρίου, κατά το μεσημέρι, η εμπροσθοφυλακή του έφτασε στο Ζόγκαϊ· τα πολυβόλα του, το Ταραμπός και οι κανονιοφόροι της λίμνης χτύπησαν το Σαμάγκαρι. Τα τάγματα της Ταξιαρχίας Ριέκας–Λιέσανι, χωρίς διαταγή, όρμησαν τρέχοντας πάνω από δύο χιλιόμετρα προς τη σκοπιά του Στέγκβας. Η μάχη σώμα με σώμα κράτησε ως το βράδυ· ο Σαντεντίν σκοτώθηκε και οι Οθωμανοί γύρισαν στο Ταραμπός και στην Όμπλικα. Η ταξιαρχία όμως έχασε το ένα τέταρτο των ανδρών της.",
+   "units": [
+    {
+     "id": "me_coastal_hq",
+     "side": "montenegrin",
+     "name_el": "Μαρτίνοβιτς (Παράλιο Απόσπ.)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "pecurice",
+     "status": "holding"
+    },
+    {
+     "id": "me_crmnica",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Τσρμνίτσας–Παραλίων",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "sukobin",
+     "status": "holding"
+    },
+    {
+     "id": "me_katun",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Κατούνι",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "svrzigace",
+     "status": "holding"
+    },
+    {
+     "id": "me_rijeka",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Ριέκας–Λιέσανι",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "stegvas",
+     "status": "attacking"
+    },
+    {
+     "id": "me_art_c",
+     "side": "montenegrin",
+     "name_el": "Πυροβολικό Παραλίων",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "samagari",
+     "status": "firing"
+    },
+    {
+     "id": "me_bjelog",
+     "side": "montenegrin",
+     "name_el": "Τάγμα Μπιελογκόρσκι",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "fraskanjel",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Χασάν Ριζά (Σώμα Σκόδρας)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "shkoder",
+     "status": "holding"
+    },
+    {
+     "id": "tr_sadedin",
+     "side": "turkish",
+     "name_el": "Απόσπασμα Όμπλικας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "dramosh",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_tar_vol",
+     "side": "turkish",
+     "name_el": "Εθελοντές Ταραμπός",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 19.41,
+     "lat": 42.06,
+     "status": "routed"
+    },
+    {
+     "id": "tr_monitors",
+     "side": "turkish",
+     "name_el": "Κανονιοφόροι λίμνης",
+     "type": "ship",
+     "echelon": "group",
+     "at": "lake_s",
+     "status": "firing"
+    },
+    {
+     "id": "tr_tarabosh",
+     "side": "turkish",
+     "name_el": "Φρουρά Ταραμπός",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tarabosh",
+     "status": "firing"
+    },
+    {
+     "id": "tr_brdica",
+     "side": "turkish",
+     "name_el": "Φρουρά Μπρντίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "brdica",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "me_crmnica",
+     "side": "montenegrin",
+     "kind": "advance",
+     "via": [
+      "klezna",
+      "sas",
+      "sukobin"
+     ]
+    },
+    {
+     "unit": "me_katun",
+     "side": "montenegrin",
+     "kind": "advance",
+     "via": [
+      "pecurice",
+      "svrzigace",
+      "kravari"
+     ]
+    },
+    {
+     "unit": "me_rijeka",
+     "side": "montenegrin",
+     "kind": "advance",
+     "via": [
+      "pincici",
+      "tejani",
+      "samagari"
+     ]
+    },
+    {
+     "unit": "tr_sadedin",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "oblika",
+      "dramosh",
+      "stegvas"
+     ]
+    },
+    {
+     "unit": "me_rijeka",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.3549,
+       42.0628
+      ],
+      [
+       19.3744,
+       42.0644
+      ],
+      [
+       19.392,
+       42.058
+      ]
+     ]
+    },
+    {
+     "unit": "tr_tar_vol",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       19.39,
+       42.062
+      ],
+      [
+       19.41,
+       42.06
+      ],
+      [
+       19.4498,
+       42.0465
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "montenegrin",
+     "kind": "front",
+     "via": [
+      "sukobin",
+      "kravari",
+      "samagari",
+      "ckla"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.452,
+       42.061
+      ],
+      [
+       19.447,
+       42.053
+      ],
+      [
+       19.4498,
+       42.0465
+      ],
+      [
+       19.455,
+       42.037
+      ],
+      [
+       19.465,
+       42.025
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "podgorica",
+     "gorica",
+     "gradina",
+     "fundina",
+     "pikalj",
+     "gurec",
+     "dinosa",
+     "planinica",
+     "decic",
+     "djelevik",
+     "milesi",
+     "rogami",
+     "rz_bridge",
+     "plavnica",
+     "stari_bar",
+     "pecurice",
+     "pincici",
+     "tejani",
+     "klezna",
+     "svrzigace",
+     "sas",
+     "kravari",
+     "sukobin",
+     "arbnez",
+     "samagari",
+     "ckla",
+     "fraskanjel",
+     "kolasin",
+     "stitarica",
+     "vagani",
+     "mucnica",
+     "rakita",
+     "ravna_rijeka",
+     "podbisce",
+     "mojkovac",
+     "ulosevina",
+     "medeno_guvno",
+     "razvrsje",
+     "rogov_krs",
+     "lepenac",
+     "bukovac",
+     "andrijevica",
+     "murino",
+     "greben"
+    ],
+    "turkish": [
+     "sipcanik",
+     "tuzi",
+     "vranj",
+     "vladne",
+     "hum",
+     "shkoder",
+     "zogaj",
+     "dramosh",
+     "oblika",
+     "muriqan",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "belaj",
+     "luarze",
+     "zari",
+     "jabucka",
+     "muminov_krs",
+     "sahovici",
+     "obrov",
+     "bijelo_polje",
+     "tivran",
+     "jejevica",
+     "jasikovac",
+     "budimlja",
+     "berane",
+     "rozaje",
+     "visitor",
+     "plav",
+     "gusinje"
+    ]
+   },
+   "hot": [
+    "stegvas",
+    "samagari"
+   ],
+   "frame": [
+    "pincici",
+    "pecurice",
+    "klezna",
+    "sas",
+    "sukobin",
+    "samagari",
+    "ckla",
+    "zogaj",
+    "tarabosh",
+    "oblika"
+   ]
+  },
+  {
+   "date_os": "1912-09-28",
+   "time": "16:00",
+   "time_el": "27–28 Σεπτεμβρίου",
+   "title_el": "Μπιέλο Πόλιε: η διάβαση του Λιμ",
+   "text_el": "Στις 27 Σεπτεμβρίου η εμπροσθοφυλακή του Βούκοτιτς, το τάγμα Ουσκότσι του Μίλε Ματάνοβιτς, πήρε γύρω στις 14:00 το Μουμίνοφ Κρς. Τα τάγματα Λίποβο και Άνω Μόρατσας πολέμησαν όλη μέρα στον άξονα Ζάρι–Πάλε–Γιαμπούτσνα, και η φάλαγγα του Βούισιτς πήρε τον στρατώνα του Σάχοβιτσι. Τη νύχτα 15 πολίτες του Μπιέλο Πόλιε πρότειναν γραπτά παράδοση. Στις 28 όμως η φάλαγγα ξεκίνησε μέσα στην ομίχλη στις 10:00 και δέχτηκε πυρά από την πόλη και από πυροβόλα στο Οβρόβ. Τα τάγματα Κολάσιν και Κάτω Μόρατσας, με μισό τάγμα Ντρόμπνιακ, πέρασαν τον Λιμ με το νερό ως τη μέση και πήραν το Οβρόβ. Γύρω στις 16:00 η πόλη έπεσε· η φρουρά έφυγε πέρα από τον Λιμ προς το Μπίχορ. Οι Μαυροβούνιοι είχαν 24 νεκρούς και 85 τραυματίες.",
+   "units": [
+    {
+     "id": "me_east_hq",
+     "side": "montenegrin",
+     "name_el": "Βούκοτιτς (Ανατ. Απόσπ.)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "krusevo",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_e",
+     "side": "montenegrin",
+     "name_el": "Πυροβολικό Ανατ. Απόσπ.",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "kisjelica",
+     "status": "firing"
+    },
+    {
+     "id": "me_uskoci",
+     "side": "montenegrin",
+     "name_el": "Τάγμα Ουσκότσι (Ματάνοβιτς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "bijelo_polje",
+     "status": "attacking"
+    },
+    {
+     "id": "me_durm",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Ντουρμίτορ (Άτζιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.738,
+     "lat": 43.028,
+     "status": "attacking"
+    },
+    {
+     "id": "me_kol_lip",
+     "side": "montenegrin",
+     "name_el": "Τ. Λίποβο–Α. Μόρατσας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 19.733,
+     "lat": 43.038,
+     "status": "attacking"
+    },
+    {
+     "id": "me_kol_pr",
+     "side": "montenegrin",
+     "name_el": "Φάλαγγα Βούισιτς",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 19.735,
+     "lat": 43.047,
+     "status": "advancing"
+    },
+    {
+     "id": "me_kol_dm",
+     "side": "montenegrin",
+     "name_el": "Τ. Κολάσιν–Κ. Μόρατσας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "obrov",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_bijelo",
+     "side": "turkish",
+     "name_el": "Φρουρά Μπιέλο Πόλιε",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 19.785,
+     "lat": 43.045,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_mojkovac",
+     "side": "turkish",
+     "name_el": "Φρουρά Μόικοβατς",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 19.79,
+     "lat": 43.03,
+     "status": "routed"
+    },
+    {
+     "id": "tr_sahovici",
+     "side": "turkish",
+     "name_el": "Φρουρά Σάχοβιτσι",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 19.665,
+     "lat": 43.105,
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "me_uskoci",
+     "side": "montenegrin",
+     "kind": "attack",
+     "via": [
+      "rogov_krs",
+      "muminov_krs",
+      "krusevo",
+      "bijelo_polje"
+     ]
+    },
+    {
+     "unit": "me_kol_lip",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.6302,
+       43.0055
+      ],
+      [
+       19.6769,
+       43.0182
+      ],
+      [
+       19.733,
+       43.038
+      ]
+     ]
+    },
+    {
+     "unit": "me_kol_pr",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.6,
+       43.035
+      ],
+      [
+       19.6387,
+       43.069
+      ],
+      [
+       19.735,
+       43.047
+      ]
+     ]
+    },
+    {
+     "unit": "me_kol_dm",
+     "side": "montenegrin",
+     "kind": "attack",
+     "via": [
+      "kisjelica",
+      "zaton",
+      "obrov"
+     ]
+    },
+    {
+     "unit": "tr_bijelo",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       19.7474,
+       43.0342
+      ],
+      [
+       19.785,
+       43.045
+      ],
+      [
+       19.83,
+       43.03
+      ]
+     ]
+    },
+    {
+     "unit": "tr_sahovici",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       19.6387,
+       43.069
+      ],
+      [
+       19.665,
+       43.105
+      ],
+      [
+       19.7,
+       43.14
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "montenegrin": [
+     "podgorica",
+     "gorica",
+     "gradina",
+     "fundina",
+     "pikalj",
+     "gurec",
+     "dinosa",
+     "planinica",
+     "decic",
+     "djelevik",
+     "milesi",
+     "rogami",
+     "rz_bridge",
+     "plavnica",
+     "stari_bar",
+     "pecurice",
+     "pincici",
+     "tejani",
+     "klezna",
+     "svrzigace",
+     "sas",
+     "kravari",
+     "sukobin",
+     "arbnez",
+     "samagari",
+     "ckla",
+     "fraskanjel",
+     "kolasin",
+     "stitarica",
+     "vagani",
+     "mucnica",
+     "rakita",
+     "ravna_rijeka",
+     "podbisce",
+     "mojkovac",
+     "ulosevina",
+     "medeno_guvno",
+     "razvrsje",
+     "rogov_krs",
+     "lepenac",
+     "zari",
+     "jabucka",
+     "muminov_krs",
+     "sahovici",
+     "krusevo",
+     "kisjelica",
+     "zaton",
+     "obrov",
+     "bijelo_polje",
+     "bukovac",
+     "andrijevica",
+     "murino",
+     "greben"
+    ],
+    "turkish": [
+     "sipcanik",
+     "tuzi",
+     "vranj",
+     "vladne",
+     "hum",
+     "shkoder",
+     "zogaj",
+     "dramosh",
+     "oblika",
+     "muriqan",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "belaj",
+     "luarze",
+     "tivran",
+     "jejevica",
+     "jasikovac",
+     "budimlja",
+     "berane",
+     "rozaje",
+     "visitor",
+     "plav",
+     "gusinje"
+    ]
+   },
+   "hot": [
+    "obrov",
+    "bijelo_polje"
+   ],
+   "frame": [
+    "rogov_krs",
+    "zari",
+    "sahovici",
+    "muminov_krs",
+    "krusevo",
+    "kisjelica",
+    "zaton",
+    "obrov",
+    "bijelo_polje"
+   ]
+  },
+  {
+   "date_os": "1912-10-01",
+   "time": "17:30",
+   "time_el": "29 Σεπτ. – 1 Οκτ., 07:00–17:30",
+   "title_el": "Η παράδοση του Τούζι",
+   "text_el": "Στις 30 Σεπτεμβρίου, σε ανακωχή, ο Δανίλος κάλεσε το Τούζι να παραδοθεί. Ο Χαμίτ μπέης ζήτησε 48 ώρες, πήρε 24 και αρνήθηκε· στις 16:00 η ανακωχή έληξε και τα πυροβόλα του Σιπτσάνικ έβαλλαν μισή νύχτα. Την 1η Οκτωβρίου, γύρω στις 07:00, ύστερα από σύντομη προπαρασκευή, η Ταξιαρχία Ζέτας πήρε με μία ορμή το Βράνι και αιχμαλώτισε τους περισσότερους υπερασπιστές. Τα μαυροβουνιανά πυροβόλα χτυπούσαν το Σιπτσάνικ και το Τούζι από έξι σημεία, και από την κορυφή του Ντέτσιτς. Βγήκαν παρλαμεντάριοι με λευκή σημαία και προσφέρθηκε παράδοση χωρίς όρους. Στις 17:30 ο Οθωμανός διοικητής έφτασε πεζός στη συνοριακή γέφυρα του Τσιέβνα και έδωσε το ξίφος του στον Δανίλο, που του το επέστρεψε. Παραδόθηκε και ο λόχος του Χουμ.",
+   "units": [
+    {
+     "id": "me_zeta_hq",
+     "side": "montenegrin",
+     "name_el": "Δανίλος (Απόσπ. Ζέτας)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "rz_bridge",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_g",
+     "side": "montenegrin",
+     "name_el": "Πυροβόλα Γκράντινας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "gradina",
+     "status": "firing"
+    },
+    {
+     "id": "me_art_d",
+     "side": "montenegrin",
+     "name_el": "Πυροβόλα στο Ντέτσιτς",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "decic",
+     "status": "firing"
+    },
+    {
+     "id": "me_zetska",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Ζέτας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "vranj",
+     "status": "attacking"
+    },
+    {
+     "id": "me_bjelop",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Μπιελοπάβλιτς",
+     "type": "infantry",
+     "echelon": "brigade",
+     "lon": 19.341,
+     "lat": 42.377,
+     "status": "holding"
+    },
+    {
+     "id": "me_mjes",
+     "side": "montenegrin",
+     "name_el": "Μικτή Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "djelevik",
+     "status": "holding"
+    },
+    {
+     "id": "me_niksic",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Νίκσιτς (Γιόβοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "milesi",
+     "status": "holding"
+    },
+    {
+     "id": "me_zupa",
+     "side": "montenegrin",
+     "name_el": "Τάγμα Ζούπας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "rogami",
+     "status": "holding"
+    },
+    {
+     "id": "me_malsor",
+     "side": "montenegrin",
+     "name_el": "Χότι και Γκρούντα",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "dinosa",
+     "status": "holding"
+    },
+    {
+     "id": "me_vucedol",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βούτσεντολ",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "podgorica",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_hamid",
+     "side": "turkish",
+     "name_el": "Χαμίτ μπέης (72ο Σύνταγμα)",
+     "type": "hq",
+     "echelon": "regiment",
+     "at": "tuzi",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_reserve",
+     "side": "turkish",
+     "name_el": "Εφεδρεία Σιπτσάνικ (ρεντίφ)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "sipcanik",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_decic",
+     "side": "turkish",
+     "name_el": "Λόχοι 1/72–2/72 (Ντέτσιτς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "tuzi",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_planinica",
+     "side": "turkish",
+     "name_el": "Τάγμα 3/72 (Πλανίνιτσα)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "tuzi",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_rogami",
+     "side": "turkish",
+     "name_el": "Λόχοι 2/72 (Ρόγκαμι)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "sipcanik",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_vranj",
+     "side": "turkish",
+     "name_el": "Λόχοι 2/71 (Βράνι)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "vranj",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_hum",
+     "side": "turkish",
+     "name_el": "Λόχος Χουμ",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "hum",
+     "status": "surrendered"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "me_zetska",
+     "side": "montenegrin",
+     "kind": "attack",
+     "path": [
+      [
+       19.272,
+       42.334
+      ],
+      [
+       19.2978,
+       42.3258
+      ]
+     ]
+    },
+    {
+     "unit": "tr_vranj",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "vranj",
+      "tuzi"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "montenegrin",
+     "kind": "siege",
+     "via": [
+      "rz_bridge",
+      "rogami",
+      "milesi",
+      "decic",
+      "djelevik"
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "podgorica",
+     "gorica",
+     "gradina",
+     "fundina",
+     "pikalj",
+     "gurec",
+     "dinosa",
+     "planinica",
+     "decic",
+     "djelevik",
+     "milesi",
+     "rogami",
+     "rz_bridge",
+     "sipcanik",
+     "tuzi",
+     "vranj",
+     "vladne",
+     "hum",
+     "plavnica",
+     "stari_bar",
+     "pecurice",
+     "pincici",
+     "tejani",
+     "klezna",
+     "svrzigace",
+     "sas",
+     "kravari",
+     "sukobin",
+     "arbnez",
+     "samagari",
+     "ckla",
+     "fraskanjel",
+     "kolasin",
+     "stitarica",
+     "vagani",
+     "mucnica",
+     "rakita",
+     "ravna_rijeka",
+     "podbisce",
+     "mojkovac",
+     "ulosevina",
+     "medeno_guvno",
+     "razvrsje",
+     "rogov_krs",
+     "lepenac",
+     "zari",
+     "jabucka",
+     "muminov_krs",
+     "sahovici",
+     "krusevo",
+     "kisjelica",
+     "zaton",
+     "obrov",
+     "bijelo_polje",
+     "bukovac",
+     "andrijevica",
+     "murino",
+     "greben"
+    ],
+    "turkish": [
+     "shkoder",
+     "zogaj",
+     "dramosh",
+     "oblika",
+     "muriqan",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "belaj",
+     "luarze",
+     "tivran",
+     "jejevica",
+     "jasikovac",
+     "budimlja",
+     "berane",
+     "rozaje",
+     "visitor",
+     "plav",
+     "gusinje"
+    ]
+   },
+   "hot": [
+    "vranj",
+    "tuzi",
+    "rz_bridge"
+   ],
+   "frame": [
+    "rz_bridge",
+    "rogami",
+    "decic",
+    "tuzi",
+    "sipcanik",
+    "vranj",
+    "vladne",
+    "hum"
+   ]
+  },
+  {
+   "date_os": "1912-10-03",
+   "time": "16:00",
+   "time_el": "29 Σεπτεμβρίου – 3 Οκτωβρίου",
+   "title_el": "Μπεράνε: Τίβραν και Γεγιέβιτσα",
+   "text_el": "Έξι εθελοντικά τάγματα των Βασόγεβιτς πολιορκούσαν το Μπεράνε, όπου η φρουρά είχε φτάσει τους 6.000: τρία τάγματα νιζάμ με τέσσερα πυροβόλα στη Γεγιέβιτσα, βασιβουζούκοι στο Τίβραν, 12 πυροβόλα στο Γιασίκοβατς. Στις 29 Σεπτεμβρίου μια έξοδος προς το Μπούκοβατς αποκρούστηκε· στις 17:00 η ταξιαρχία του Βέσοβιτς πήρε το Βισίτορ, πάνω από το Πλαβ. Στις 30 περίπου 3.000 Αλβανοί από τη Ρούγκοβα και το Ίστοκ μπήκαν στην πόλη από τον δρόμο του Ροζάγε, καίγοντας το Ντάπσιτσε. Ο Βούκοτιτς κατέβηκε από το Μπιέλο Πόλιε. Στις 2 Οκτωβρίου, στις 16:00, η Ταξιαρχία Ντουρμίτορ χτύπησε τη Γεγιέβιτσα και τα τάγματα Κάτω Μόρατσας και Λίποβο το Τίβραν· σε 45 λεπτά οι θέσεις έπεσαν. Γύρω στις 22:00 η φρουρά άρχισε να φεύγει προς το Ροζάγε. Στις 3 Οκτωβρίου οι εθελοντές μπήκαν στην πόλη.",
+   "units": [
+    {
+     "id": "me_east_hq",
+     "side": "montenegrin",
+     "name_el": "Βούκοτιτς (Ανατ. Απόσπ.)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "podgradje",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_e",
+     "side": "montenegrin",
+     "name_el": "Πυροβολικό Ανατ. Απόσπ.",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "podgradje",
+     "status": "firing"
+    },
+    {
+     "id": "me_durm",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Ντουρμίτορ (Άτζιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "jejevica",
+     "status": "attacking"
+    },
+    {
+     "id": "me_uskoci",
+     "side": "montenegrin",
+     "name_el": "Τάγμα Ουσκότσι (Ματάνοβιτς)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "podgradje",
+     "status": "reserve"
+    },
+    {
+     "id": "me_kol_dm",
+     "side": "montenegrin",
+     "name_el": "Τ. Κολάσιν–Κ. Μόρατσας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "tivran",
+     "status": "attacking"
+    },
+    {
+     "id": "me_kol_lip",
+     "side": "montenegrin",
+     "name_el": "Τ. Λίποβο–Α. Μόρατσας",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 19.862,
+     "lat": 42.892,
+     "status": "attacking"
+    },
+    {
+     "id": "me_left_b",
+     "side": "montenegrin",
+     "name_el": "Ομάδα Μεντένιτσα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 19.905,
+     "lat": 42.895,
+     "status": "advancing"
+    },
+    {
+     "id": "me_vas_vol",
+     "side": "montenegrin",
+     "name_el": "Εθελοντές Βασόγεβιτς",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "berane",
+     "status": "attacking"
+    },
+    {
+     "id": "me_vas",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βασόγεβιτς (Βέσοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "visitor",
+     "status": "holding"
+    },
+    {
+     "id": "tr_berane",
+     "side": "turkish",
+     "name_el": "Νιζάμ Μπεράνε",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 19.975,
+     "lat": 42.838,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_tivran",
+     "side": "turkish",
+     "name_el": "Βασιβουζούκοι Τίβραν",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 19.93,
+     "lat": 42.85,
+     "status": "routed"
+    },
+    {
+     "id": "tr_rugova",
+     "side": "turkish",
+     "name_el": "Αλβανοί Ρούγκοβας–Ίστοκ",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 20.0,
+     "lat": 42.83,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_jasikovac",
+     "side": "turkish",
+     "name_el": "Οχυρό Γιασίκοβατς",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "jasikovac",
+     "status": "routed"
+    },
+    {
+     "id": "tr_plav",
+     "side": "turkish",
+     "name_el": "Φρουρές Πλαβ–Γκούσινιε",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "plav",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_rugova",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       20.168,
+       42.8433
+      ],
+      [
+       20.03,
+       42.82
+      ],
+      [
+       19.9207,
+       42.8466
+      ],
+      [
+       19.8729,
+       42.8436
+      ]
+     ]
+    },
+    {
+     "unit": "me_durm",
+     "side": "montenegrin",
+     "kind": "advance",
+     "via": [
+      "lozna",
+      "bioca",
+      "podgradje"
+     ]
+    },
+    {
+     "unit": "me_durm",
+     "side": "montenegrin",
+     "kind": "attack",
+     "via": [
+      "podgradje",
+      "jejevica"
+     ]
+    },
+    {
+     "unit": "me_kol_dm",
+     "side": "montenegrin",
+     "kind": "attack",
+     "via": [
+      "podgradje",
+      "tivran"
+     ]
+    },
+    {
+     "unit": "me_left_b",
+     "side": "montenegrin",
+     "kind": "advance",
+     "path": [
+      [
+       19.9,
+       42.935
+      ],
+      [
+       19.8975,
+       42.9207
+      ],
+      [
+       19.905,
+       42.895
+      ]
+     ]
+    },
+    {
+     "unit": "me_vas",
+     "side": "montenegrin",
+     "kind": "attack",
+     "via": [
+      "murino",
+      "visitor"
+     ]
+    },
+    {
+     "unit": "tr_berane",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       19.893,
+       42.8721
+      ],
+      [
+       19.9207,
+       42.8466
+      ],
+      [
+       19.975,
+       42.838
+      ],
+      [
+       20.06,
+       42.83
+      ]
+     ]
+    },
+    {
+     "unit": "me_vas_vol",
+     "side": "montenegrin",
+     "kind": "pursuit",
+     "path": [
+      [
+       19.8998,
+       42.826
+      ],
+      [
+       19.93,
+       42.84
+      ],
+      [
+       19.96,
+       42.838
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "montenegrin": [
+     "podgorica",
+     "gorica",
+     "gradina",
+     "fundina",
+     "pikalj",
+     "gurec",
+     "dinosa",
+     "planinica",
+     "decic",
+     "djelevik",
+     "milesi",
+     "rogami",
+     "rz_bridge",
+     "sipcanik",
+     "tuzi",
+     "vranj",
+     "vladne",
+     "hum",
+     "plavnica",
+     "stari_bar",
+     "pecurice",
+     "pincici",
+     "tejani",
+     "klezna",
+     "svrzigace",
+     "sas",
+     "kravari",
+     "sukobin",
+     "arbnez",
+     "samagari",
+     "ckla",
+     "fraskanjel",
+     "kolasin",
+     "stitarica",
+     "vagani",
+     "mucnica",
+     "rakita",
+     "ravna_rijeka",
+     "podbisce",
+     "mojkovac",
+     "ulosevina",
+     "medeno_guvno",
+     "razvrsje",
+     "rogov_krs",
+     "lepenac",
+     "zari",
+     "jabucka",
+     "muminov_krs",
+     "sahovici",
+     "krusevo",
+     "kisjelica",
+     "zaton",
+     "obrov",
+     "bijelo_polje",
+     "lozna",
+     "bioca",
+     "podgradje",
+     "tivran",
+     "jejevica",
+     "jasikovac",
+     "budimlja",
+     "berane",
+     "bukovac",
+     "andrijevica",
+     "murino",
+     "greben",
+     "visitor"
+    ],
+    "turkish": [
+     "shkoder",
+     "zogaj",
+     "dramosh",
+     "oblika",
+     "muriqan",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "belaj",
+     "luarze",
+     "rozaje",
+     "plav",
+     "gusinje"
+    ]
+   },
+   "hot": [
+    "jejevica",
+    "tivran",
+    "berane"
+   ],
+   "frame": [
+    "lozna",
+    "bioca",
+    "podgradje",
+    "jejevica",
+    "berane",
+    "bukovac",
+    "dapsice",
+    "andrijevica",
+    "visitor"
+   ]
+  },
+  {
+   "date_os": "1912-10-11",
+   "time_el": "5–11 Οκτωβρίου",
+   "title_el": "Μπροστά στη Σκόδρα",
+   "text_el": "Μετά το Τούζι το Απόσπασμα Ζέτας έμεινε τέσσερις μέρες στον Τσιέβνα, στάση που η σερβική επίσημη ιστορία επικρίνει αυστηρά. Στις 5 Οκτωβρίου η Μικτή Ταξιαρχία ξεκίνησε μπροστά, από τον στενό δρόμο Ποντχούμ–Χάνι Χότιτ· τα πεδινά πυροβόλα πέρασαν με βάρκες στο Βιρ Καστράτιτ και τα βαριά από την Πλάβνιτσα στη Γκρούντα. Ως τις 8 Οκτωβρίου οι ταξιαρχίες στάθηκαν, χωρίς να βρουν εχθρό, στη γραμμή Ριόλι–Γκρούντα–Λίναϊ–Μαράναϊ. Το Παράλιο Απόσπασμα έστησε ως τις 9 Οκτωβρίου τα πυροβόλα του στη Μουριτσάνσκα Γκλάβιτσα, απέναντι στο Ταραμπός, και το τάγμα Μπιελογκόρσκι ξαναπήρε το Μπέλαϊ πέρα από τον Μπογιάνα. Στα βόρεια ο Βέσοβιτς είχε μπει στις 6–7 Οκτωβρίου στο Πλαβ και στο Γκούσινιε. Στο μεταξύ έφτασαν στη Σκόδρα περίπου 8.000 Οθωμανοί και η φρουρά ανέβηκε στους 18.000. Η πολιορκία άρχιζε.",
+   "units": [
+    {
+     "id": "me_zeta_hq",
+     "side": "montenegrin",
+     "name_el": "Δανίλος (Απόσπ. Ζέτας)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "koplik",
+     "status": "holding"
+    },
+    {
+     "id": "me_mjes",
+     "side": "montenegrin",
+     "name_el": "Μικτή Ταξιαρχία",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "grude",
+     "status": "holding"
+    },
+    {
+     "id": "me_zetska",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Ζέτας",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "rrjoll",
+     "status": "holding"
+    },
+    {
+     "id": "me_bjelop",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Μπιελοπάβλιτς",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "podgora",
+     "status": "holding"
+    },
+    {
+     "id": "me_niksic",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Νίκσιτς (Γιόβοβιτς)",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "linaj",
+     "status": "holding"
+    },
+    {
+     "id": "me_vucedol",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Βούτσεντολ",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "maranaj",
+     "status": "holding"
+    },
+    {
+     "id": "me_malsor",
+     "side": "montenegrin",
+     "name_el": "Χότι και Γκρούντα",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "koplik",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_heavy",
+     "side": "montenegrin",
+     "name_el": "Βαριό πυροβολικό Ζέτας",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "grude",
+     "status": "reserve"
+    },
+    {
+     "id": "me_coastal_hq",
+     "side": "montenegrin",
+     "name_el": "Μαρτίνοβιτς (Παράλιο Απόσπ.)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "kravari",
+     "status": "holding"
+    },
+    {
+     "id": "me_art_c",
+     "side": "montenegrin",
+     "name_el": "Πυροβολικό Παραλίων",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "muricanska",
+     "status": "firing"
+    },
+    {
+     "id": "me_katun",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Κατούνι",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "muricanska",
+     "status": "holding"
+    },
+    {
+     "id": "me_crmnica",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Τσρμνίτσας–Παραλίων",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "kravari",
+     "status": "holding"
+    },
+    {
+     "id": "me_rijeka",
+     "side": "montenegrin",
+     "name_el": "Ταξ. Ριέκας–Λιέσανι",
+     "type": "infantry",
+     "echelon": "brigade",
+     "at": "ckla",
+     "status": "holding"
+    },
+    {
+     "id": "me_bjelog",
+     "side": "montenegrin",
+     "name_el": "Τάγμα Μπιελογκόρσκι",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "belaj",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Χασάν Ριζά (Σώμα Σκόδρας)",
+     "type": "hq",
+     "echelon": "corps",
+     "at": "shkoder",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_reinf",
+     "side": "turkish",
+     "name_el": "Ενισχύσεις (~8.000)",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "shkoder",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_tarabosh",
+     "side": "turkish",
+     "name_el": "Φρουρά Ταραμπός",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "tarabosh",
+     "status": "firing"
+    },
+    {
+     "id": "tr_sadedin",
+     "side": "turkish",
+     "name_el": "Απόσπασμα Όμπλικας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "oblika",
+     "status": "holding"
+    },
+    {
+     "id": "tr_brdica",
+     "side": "turkish",
+     "name_el": "Φρουρά Μπρντίτσας",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "brdica",
+     "status": "holding"
+    },
+    {
+     "id": "tr_shtoj",
+     "side": "turkish",
+     "name_el": "Τομέας Στόι",
+     "type": "fort",
+     "echelon": "group",
+     "at": "shtoj",
+     "status": "holding"
+    },
+    {
+     "id": "tr_kiri",
+     "side": "turkish",
+     "name_el": "Τομέας Κίρι",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "bardanjolt_v",
+     "status": "holding"
+    },
+    {
+     "id": "tr_monitors",
+     "side": "turkish",
+     "name_el": "Κανονιοφόροι λίμνης",
+     "type": "ship",
+     "echelon": "group",
+     "at": "lake_s",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "me_mjes",
+     "side": "montenegrin",
+     "kind": "advance",
+     "via": [
+      "tuzi",
+      "podhum",
+      "hani_hotit",
+      "ivanaj",
+      "koplik",
+      "grude"
+     ]
+    },
+    {
+     "unit": "me_niksic",
+     "side": "montenegrin",
+     "kind": "advance",
+     "via": [
+      "koplik",
+      "podgora",
+      "linaj"
+     ]
+    },
+    {
+     "unit": "me_vucedol",
+     "side": "montenegrin",
+     "kind": "advance",
+     "via": [
+      "podgora",
+      "maranaj"
+     ]
+    },
+    {
+     "unit": "me_art_heavy",
+     "side": "montenegrin",
+     "kind": "advance",
+     "path": [
+      [
+       19.2007,
+       42.2724
+      ],
+      [
+       19.33,
+       42.21
+      ],
+      [
+       19.4965,
+       42.1632
+      ]
+     ]
+    },
+    {
+     "unit": "me_bjelog",
+     "side": "montenegrin",
+     "kind": "attack",
+     "via": [
+      "fraskanjel",
+      "belaj",
+      "luarze"
+     ]
+    },
+    {
+     "unit": "tr_reinf",
+     "side": "turkish",
+     "kind": "advance",
+     "via": [
+      "lezhe",
+      "bushat",
+      "shkoder"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "montenegrin",
+     "kind": "front",
+     "via": [
+      "rrjoll",
+      "grude",
+      "linaj",
+      "maranaj"
+     ]
+    },
+    {
+     "side": "montenegrin",
+     "kind": "front",
+     "via": [
+      "muricanska",
+      "kravari",
+      "samagari",
+      "ckla"
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.452,
+       42.061
+      ],
+      [
+       19.447,
+       42.053
+      ],
+      [
+       19.4498,
+       42.0465
+      ],
+      [
+       19.455,
+       42.037
+      ],
+      [
+       19.465,
+       42.025
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.47,
+       42.022
+      ],
+      [
+       19.4969,
+       42.0156
+      ],
+      [
+       19.5146,
+       42.0135
+      ],
+      [
+       19.53,
+       42.018
+      ],
+      [
+       19.548,
+       42.0279
+      ],
+      [
+       19.56,
+       42.04
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "path": [
+      [
+       19.484,
+       42.099
+      ],
+      [
+       19.507,
+       42.1046
+      ],
+      [
+       19.5247,
+       42.092
+      ],
+      [
+       19.537,
+       42.092
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "montenegrin": [
+     "podgorica",
+     "gorica",
+     "gradina",
+     "fundina",
+     "pikalj",
+     "gurec",
+     "dinosa",
+     "planinica",
+     "decic",
+     "djelevik",
+     "milesi",
+     "rogami",
+     "rz_bridge",
+     "sipcanik",
+     "tuzi",
+     "vranj",
+     "vladne",
+     "hum",
+     "podhum",
+     "plavnica",
+     "hani_hotit",
+     "vir_kastratit",
+     "ivanaj",
+     "koplik",
+     "podgora",
+     "grude",
+     "gruemire",
+     "linaj",
+     "maranaj",
+     "stari_bar",
+     "pecurice",
+     "pincici",
+     "tejani",
+     "klezna",
+     "svrzigace",
+     "sas",
+     "kravari",
+     "sukobin",
+     "arbnez",
+     "samagari",
+     "ckla",
+     "muriqan",
+     "muricanska",
+     "fraskanjel",
+     "belaj",
+     "luarze",
+     "kolasin",
+     "stitarica",
+     "vagani",
+     "mucnica",
+     "rakita",
+     "ravna_rijeka",
+     "podbisce",
+     "mojkovac",
+     "ulosevina",
+     "medeno_guvno",
+     "razvrsje",
+     "rogov_krs",
+     "lepenac",
+     "zari",
+     "jabucka",
+     "muminov_krs",
+     "sahovici",
+     "krusevo",
+     "kisjelica",
+     "zaton",
+     "obrov",
+     "bijelo_polje",
+     "lozna",
+     "bioca",
+     "podgradje",
+     "tivran",
+     "jejevica",
+     "jasikovac",
+     "budimlja",
+     "berane",
+     "bukovac",
+     "andrijevica",
+     "murino",
+     "greben",
+     "visitor",
+     "plav",
+     "gusinje"
+    ],
+    "turkish": [
+     "shtoj",
+     "golem",
+     "bardanjolt_v",
+     "shkoder",
+     "bushat",
+     "lezhe",
+     "zogaj",
+     "dramosh",
+     "oblika",
+     "tarabosh",
+     "shiroka",
+     "brdica",
+     "rozaje"
+    ]
+   },
+   "hot": [
+    "shkoder",
+    "tarabosh"
+   ],
+   "frame": [
+    "hani_hotit",
+    "koplik",
+    "maranaj",
+    "grude",
+    "shtoj",
+    "shkoder",
+    "tarabosh",
+    "muricanska",
+    "samagari",
+    "belaj"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Историјски институт ЈНА, Први балкански рат 1912–1913, књ. 3 (velikirat.rs): Напад Зетског одреда на утврђени рејон Тузи (σύνθεση ταξιαρχιών, οθωμανικοί λόχοι ανά ύψωμα, ώρες, ν.η.)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/napad-zetskog-odreda-na-utvrdjeni-rejon-tuzi/"
+  },
+  {
+   "title": "Ibid.: Закључак о нападу на Тузи (δυνάμεις, κριτική, τετραήμερη ανάπαυση)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/zakljucak-o-napadu-na-tuzi/"
+  },
+  {
+   "title": "Ibid.: Наступање Зетског одреда ка Скадру (πορεία 18–24 Οκτ. ν.η.)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/nastupanje-zetskog-odreda-ka-skadru/"
+  },
+  {
+   "title": "Ibid.: Наступање Приморског одреда ка Тарабошу (φάλαγγες, Σαμάγκαρι, Σαντεντίν μπέης, οθωμανικές δυνάμεις Ταραμπός/Μπρντίτσας)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/nastupanje-primorskog-odreda-ka-tarabosu/"
+  },
+  {
+   "title": "Ibid.: Закључак о наступању према Тарабошу",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/zakljucak-o-nastupanju-prema-tarabosu/"
+  },
+  {
+   "title": "Ibid.: Систем одбране и распоред турских снага у Скадру (τομείς, 18.000 στις 22 Οκτ. ν.η.)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/sistem-odbrane-i-raspored-turskih-snaga-u-skadru/"
+  },
+  {
+   "title": "Ibid.: План дејства Источног одреда (σύνθεση, 24 τάγματα, 32 πυροβόλα)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/operacije-crnogorskog-istocnog-odreda/plan-dejstva-istocnog-odreda/"
+  },
+  {
+   "title": "Ibid.: Овлађивање рејоном Мојковца",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/operacije-crnogorskog-istocnog-odreda/ovladjivanje-rejonom-mojkovca/"
+  },
+  {
+   "title": "Ibid.: Ослобођење Бијелог Поља",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/operacije-crnogorskog-istocnog-odreda/oslobodenje-bijelog-polja/"
+  },
+  {
+   "title": "Ibid.: Ослобођење Берана",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/operacije-crnogorskog-istocnog-odreda/oslobodjenje-berana/"
+  },
+  {
+   "title": "Ibid.: Борбе Васојевићке бригаде до 14 октобра (Γκρέμπεν, Βισίτορ)",
+   "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/operacije-crnogorskog-istocnog-odreda/borbe-vasojevicke-brigade-do-14-oktobra/"
+  },
+  {
+   "title": "M. E. Durham, The Struggle for Scutari (1914), archive.org (ημερολόγιο από την Ποντγκόριτσα, ν.η.: πρώτη βολή, Ντέτσιτς, Ρόγκαμι, Τούζι, τραυματίες)",
+   "url": "https://archive.org/stream/struggleforscuta00durhuoft/struggleforscuta00durhuoft_djvu.txt"
+  },
+  {
+   "title": "Battle of Tuzi, en.wikipedia (φάλαγγες, οθωμανικά συντάγματα, αιχμάλωτοι και πυροβόλα)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tuzi"
+  },
+  {
+   "title": "Scutari Corps, en.wikipedia (οθωμανική διάταξη μάχης, 19 Οκτ. 1912)",
+   "url": "https://en.wikipedia.org/wiki/Scutari_Corps"
+  },
+  {
+   "title": "İpek Detachment, en.wikipedia",
+   "url": "https://en.wikipedia.org/wiki/%C4%B0pek_Detachment"
+  },
+  {
+   "title": "Опсада Скадра (1912—1913), sr.wikipedia",
+   "url": "https://sr.wikipedia.org/wiki/Опсада_Скадра_(1912—1913)"
+  },
+  {
+   "title": "İşkodra Kuşatması, tr.wikipedia (Μπεράνε, οθωμανική σκοπιά)",
+   "url": "https://tr.wikipedia.org/wiki/İşkodra_Kuşatması"
+  },
+  {
+   "title": "Rrethimi i Shkodrës (1912-13), sq.wikipedia (Ντέτσιτς, Μαλσόροι, Κόντρατς/Ζόγκαϊ)",
+   "url": "https://sq.wikipedia.org/wiki/Rrethimi_i_Shkodrës_(1912-13)"
+  },
+  {
+   "title": "Erster Balkankrieg, de.wikipedia (ημερομηνία κήρυξης π.η./ν.η.)",
+   "url": "https://de.wikipedia.org/wiki/Erster_Balkankrieg"
+  },
+  {
+   "title": "GeoNames: Dečić (mountain)",
+   "url": "https://www.geonames.org/search.html?q=Decic&country=ME"
+  },
+  {
+   "title": "OpenStreetMap (Photon, Nominatim, Overpass): χωριά, υψώματα, γέφυρες",
+   "url": "https://www.openstreetmap.org/#map=10/42.5/19.5"
+  }
+ ],
+ "date_notes": "Ημερομηνίες βημάτων π.η. Η σερβική επίσημη ιστορία (Ιστορικό Ινστιτούτο JNA, Први балкански рат, τ. 3, στο velikirat.rs) και η Durham χρησιμοποιούν το νέο ημερολόγιο· εδώ μετατράπηκαν σε π.η. (−13 ημέρες). (1) Το events.json δίνει για το w1_podgorica date_os 23 Σεπτ. 1912 (η ημερομηνία του χάρτη «23-9-12» = 6 Οκτ. ν.η.). Καμία πηγή δεν τη στηρίζει: κήρυξη του πολέμου 25 Σεπτ. π.η. = 8 Οκτ. ν.η. (de.wiki «25. September jul. / 8. Oktober», tr/sq/en.wiki, JNA), πρώτη βολή στις 08:00 της 26 Σεπτ. π.η. = 9 Οκτ. ν.η. (Durham, JNA). Η tr.wiki γράφει ότι προκεχωρημένα τμήματα πέρασαν τα σύνορα δύο ώρες μετά την κήρυξη· κατά το JNA η κύρια επίθεση άρχισε στις 26 π.η. Το βήμα 1 χρονολογείται 25 Σεπτ., το βήμα 2 26 Σεπτ. (2) Ντέτσιτς: 10 Οκτ. ν.η. = 27 Σεπτ. π.η. (JNA, κάρτα, Durham)· η sq.wiki γράφει ότι το Ντέτσιτς έπεσε «την επομένη» της κήρυξης. (3) Ρόγκαμι: 11 Οκτ. ν.η., 07:00 (Durham) = 28 Σεπτ. π.η. (4) Κάλεσμα σε παράδοση: κατά το JNA η επίθεση ανεστάλη τη νύχτα 12/13 Οκτ. ν.η. και η ανακωχή κράτησε ως τις 16:00 της 13 Οκτ. ν.η. (29–30 Σεπτ. π.η.)· η Durham βάζει το κάλεσμα στις 13 Οκτ. ν.η. (30 Σεπτ. π.η.). (5) Παράδοση του Τούζι: «предвече 14 октобра» (JNA) και 17:30 της 14 Οκτ. ν.η. (Durham) = 1 Οκτ. π.η., όπως η κάρτα· η en.wiki δίνει 14–15 Οκτ. (ν.η.). (6) Ανατολικό Απόσπασμα: Μόικοβατς 9 Οκτ. ν.η. = 26 Σεπτ. π.η.· Μουμίνοφ Κρς και Σάχοβιτσι 10 Οκτ. ν.η. = 27 Σεπτ.· Μπιέλο Πόλιε περίπου στις 16:00 της 11 Οκτ. ν.η. = 28 Σεπτ. π.η. (JNA), ενώ η Durham γράφει 12 Οκτ. ν.η. (29 Σεπτ. π.η.)· Γκρέμπεν 9 Οκτ. ν.η., Βισίτορ 17:00 της 12 Οκτ. ν.η. = 29 Σεπτ. π.η.· Τίβραν και Γεγιέβιτσα 16:00 της 15 Οκτ. ν.η. = 2 Οκτ. π.η.· είσοδος στο Μπεράνε 16 Οκτ. ν.η. = 3 Οκτ. π.η. (JNA, Durham, και το κείμενο του w1_peja στο events.json)· Πλαβ και Γκούσινιε 19–20 Οκτ. ν.η. = 6–7 Οκτ. π.η. (w1_peja). (7) Παράλιο Απόσπασμα: διάβαση 9 Οκτ. ν.η. = 26 Σεπτ. π.η.· μάχη Σαμάγκαρι–Στέγκβας 11 Οκτ. ν.η. = 28 Σεπτ. π.η. (JNA)· η sq.wiki δίνει την ίδια μέρα σύγκρουση «στο Κόντρατς» και οθωμανική νίκη ύστερα από έξι ώρες, η Durham (χωρίς ημερομηνία) νυχτερινή ενέδρα στο Ζόγκαϊ· Μπέλαϊ και Λουάρζα 19 Οκτ. ν.η. = 6 Οκτ. π.η.· πυροβόλα στη Μουριτσάνσκα Γκλάβιτσα έτοιμα 22 Οκτ. ν.η. = 9 Οκτ. π.η.· η Durham γράφει ότι το Ταραμπός σίγησε στις 24 Οκτ. ν.η. = 11 Οκτ. π.η. (8) Πορεία της Ζέτας: 18–21 Οκτ. ν.η. = 5–8 Οκτ. π.η.· τα βαριά πυροβόλα συγκεντρώθηκαν στη Γκρούντα στις 23 Οκτ. ν.η. = 10 Οκτ. π.η.· οι ταξιαρχίες έμειναν στη γραμμή ως τις 24 Οκτ. ν.η. = 11 Οκτ. π.η. Η κάρτα λέει ότι η Ζέτα «έφτασε στη Σκόδρα στις 15 Οκτωβρίου (π.η.)»· κατά το JNA στάθηκε μπροστά στις θέσεις της Σκόδρας ήδη στις 8 Οκτ. π.η. και επιτέθηκε μετά τις 11. Η ιστορία σταματά στις 11 Οκτ. π.η.· η πολιορκία (w1_scutari_siege_start, 15 Οκτ. π.η.) συνεχίζεται στην ιστορία scutari, που αρχίζει με τις εφόδους της 14–16 Οκτ. π.η.",
+ "notes": "Οι μονάδες, οι ώρες και οι αριθμοί προέρχονται κυρίως από τη σερβική επίσημη ιστορία (JNA, τ. 3, velikirat.rs) και από το ημερολόγιο της Durham στην Ποντγκόριτσα. Συντεταγμένες: χωριά, κορυφές και ποτάμια από το OpenStreetMap (Photon, Nominatim, Overpass)· το Ντέτσιτς από το GeoNames (βουνό Dečić, 1,3 χλμ. βορειοανατολικά του Τούζι). Κατά προσέγγιση (approx): η Γκράντινα (το πυροβολείο από όπου ρίχτηκε η πρώτη βολή, «στο ύψωμα αριστερά» από τη Γκόριτσα κατά τη Durham), η Πλανίνιτσα («στην πλαγιά του Ντέτσιτς») και το Τζέλεβικ (το δεύτερο ύψωμα της αριστερής φάλαγγας) δεν βρέθηκαν σε τοπωνυμικά ευρετήρια· η συνοριακή γέφυρα του Τσιέβνα (Ржанички мост, «Urzhanitzki Most» της Durham) μπήκε στη σημερινή γέφυρα του δρόμου Ποντγκόριτσας–Τούζι· το Τίβραν τοποθετήθηκε βόρεια του Μπεράνε, δυτικά της Γεγιέβιτσας, από τη διάταξη της επίθεσης στο JNA· το Βιρ Καστράτιτ στην ακτή της λίμνης δυτικά της Μπάιζα· η Μουριτσάνσκα Γκλάβιτσα στη ράχη βορειοανατολικά του Μουρίκαν· το Γκρέμπεν και το Βισίτορ από τα γειτονικά τοπωνύμια του OSM· το Ποντμπίσιε από κάμπινγκ με το όνομα του χωριού. Σχηματικά: η αφετηρία της Ταξιαρχίας Ζέτας στην πεδιάδα δυτικά του Βράνι, των Μαλσόρων στη Ντίνοσα και της Ταξιαρχίας Νίκσιτς βόρεια του Μίλιες· η νυχτερινή θέση της φάλαγγας Βούισιτς στις ανατολικές πλαγιές του Μπουρένι· η οθωμανική γραμμή Μουμίνοφ Κρς–Πάλε–Λιέσκα (το Πάλε και η Λιέσκα δεν βρέθηκαν, η γραμμή περνά από το Ζάρι και τη Γιαμπούτσνα)· οι θέσεις των φαλάγγων στις παρυφές του Μπιέλο Πόλιε· η «Ομάδα Μεντένιτσα» του αριστερού πλευρού στο Μπεράνε, που προχώρησε κατά μήκος της Λιέσνιτσας και πήρε το Αντρόβιτσι (η σύνθεσή της δεν δίνεται)· τα βέλη των οθωμανικών υποχωρήσεων προς το Μπίχορ, το Μπρόνταρεβο και το Ροζάγε· το βέλος των 8.000 ενισχύσεων από τον νότο (το JNA λέει μόνο ότι έφτασαν στη Σκόδρα 17–22 Οκτ. ν.η.· οι μονάδες της διάταξης μάχης του Σώματος Σκόδρας είναι από τη νότια και κεντρική Αλβανία). Οι οθωμανικές οχυρωμένες γραμμές της Σκόδρας είναι ίδιες με της ιστορίας scutari. Ασάφειες: ο θάνατος του Μπλάζο Μπόσκοβιτς (JNA: «погинуо», σκοτώθηκε· Durham: η επίσημη εκδοχή μίλησε για αυτοκτονία, ενώ ψιθυριζόταν δολοφονία· sr.wiki: απλώς αντικαταστάθηκε από τον Δανίλο στη διοίκηση του αποσπάσματος)· το JNA ονομάζει ως αντικαταστάτη του τον Βελίσα Λάζοβιτς, που κατά την en.wiki οδηγούσε τη δεξιά φάλαγγα· το μικρό όνομα του Μεντένιτσα (Μίλος ή Γιόβο) διαφέρει από σελίδα σε σελίδα· σε ποια ταξιαρχία ανήκε το τάγμα Λούκοβο. Δυνάμεις: Απόσπασμα Ζέτας 21 τάγματα και 40 πυροβόλα (περίπου 15.000 κατά την κάρτα), Παράλιο 15 τάγματα (περίπου 8.000) και 34 πυροβόλα, Ανατολικό 24 τάγματα, 32 πυροβόλα, περίπου 12.600 άνδρες (JNA). Φρουρά του Τούζι: «κοντά στους 6.000» μαζί με τους εθελοντές, 17 πυροβόλα, 4 πολυβόλα (JNA)· 5.000–6.000 τακτικοί και 2.000 άτακτοι (en.wiki)· 3.750 (en.wiki, πολιορκία της Σκόδρας). Αιχμάλωτοι: περίπου 5.000 σε πέντε μέρες μαζί με τα συνοριακά φυλάκια (Durham), 3.000 (sq.wiki)· πυροβόλα 8–12 (en.wiki, κάρτα), ενώ το JNA αναφέρει χωριστά 4 στο Ντέτσιτς και 2 στο Ρόγκαμι. Η τύχη των Αλβανών εθελοντών της φρουράς μετά την παράδοση δεν αναφέρεται, γι' αυτό λείπουν από το βήμα 8. Ο Οθωμανός που παρέδωσε το ξίφος στη γέφυρα είναι για τη Durham «ο Τούρκος πασάς»· κατά το JNA διοικητής της φρουράς ήταν ο αντισυνταγματάρχης Χαμίτ μπέης του 72ου Συντάγματος. Η μάχη Σαμάγκαρι–Στέγκβας δίνεται κατά το JNA (αντεπίθεση της ταξιαρχίας, θάνατος του Σαντεντίν, υποχώρηση των Οθωμανών, αλλά απώλεια του ενός τετάρτου της ταξιαρχίας και μισού τάγματος Λιέσανι)· η sq.wiki τη θεωρεί οθωμανική νίκη και η Durham ενέδρα με βαριές μαυροβουνιανές απώλειες. Το Απόσπασμα Πρεκοτάρσκι (τάγμα Γιέζερο–Σάρανι, ένα εθελοντικό τάγμα, δύο ορειβατικά πυροβόλα), που πέρασε τον Τάρα στο Πρέντσανι–Βάσκοβο στις 26 Σεπτ. π.η. και σταμάτησε με διαταγή του βασιλιά στις 28, δεν απεικονίζεται. Μετά την πτώση του Μπιέλο Πόλιε ο βασιλιάς απαγόρευσε κάθε προέλαση «ούτε βήμα πιο πέρα» στο Σαντζάκι, από φόβο για την Αυστροουγγαρία. Το held αφήνει έξω τα χωριά της Κράινα και της Άνα ε Μάλιτ στο βήμα 1, επειδή η ακριβής γραμμή των συνόρων του 1912 εκεί δεν είναι σαφής, καθώς και το Στέγκβας μετά τη μάχη και το Ζόγκαϊ ως το βήμα 10 (το Ζόγκαϊ το πήραν οι Μαυροβούνιοι στις 13 Οκτ. π.η. κατά την sq.wiki, στην ιστορία scutari)."
+}

@@ -1,0 +1,1821 @@
+{
+ "id": "pangaion",
+ "title_el": "Νιγρίτα και Παγγαίο: οι συγκρούσεις των συμμάχων",
+ "subtitle_el": "Ανατολική Μακεδονία · Φεβρουάριος–Μάιος 1913",
+ "cover_el": "Από τον Φεβρουάριο ως τον Μάιο του 1913, ενώ ακόμη πολεμούσαν μαζί τους Οθωμανούς, Έλληνες και Βούλγαροι συγκρούστηκαν πάνω σε μια αόριστη γραμμή επαφής από τη Νιγρίτα ως το Παγγαίο. Η βουλγαρική επίθεση στη Νιγρίτα αποκρούστηκε, αλλά στη μάχη στον Αγγίτη, στις 9 Μαΐου, η 7η Μεραρχία απωθήθηκε στις βόρειες πλαγιές του Παγγαίου. Οι συγκρούσεις έσπρωξαν την Ελλάδα στη συμμαχία με τη Σερβία και χάραξαν τη γραμμή από την οποία ξεκίνησε τον Ιούνιο ο Β΄ Βαλκανικός Πόλεμος.",
+ "war": 1,
+ "event_ids": [
+  "w1_greek_bulgarian_clashes"
+ ],
+ "card_id": "w1_greek_bulgarian_clashes",
+ "site": "voultsista",
+ "sides": [
+  {
+   "key": "greek",
+   "name_el": "Ελληνικές φρουρές και 7η Μεραρχία",
+   "commander_el": "Συνταγματάρχης Ναπολέων Σωτήλης (7η Μεραρχία)"
+  },
+  {
+   "key": "bulgarian",
+   "name_el": "Βουλγαρικά τμήματα και 2η Στρατιά",
+   "commander_el": "Στρατηγός Νικόλα Ιβάνοφ (2η Στρατιά, από τον Μάιο)"
+  }
+ ],
+ "places": [
+  {
+   "id": "nigrita",
+   "name_el": "Νιγρίτα",
+   "kind": "town",
+   "lon": 23.5006,
+   "lat": 40.9076,
+   "src": "el.wiki"
+  },
+  {
+   "id": "fytoki",
+   "name_el": "Φυτόκι (Ανθή)",
+   "kind": "village",
+   "lon": 23.5064,
+   "lat": 40.9439,
+   "src": "el.wiki"
+  },
+  {
+   "id": "dimitritsi",
+   "name_el": "Δημητρίτσι",
+   "kind": "village",
+   "lon": 23.4133,
+   "lat": 40.985,
+   "src": "el.wiki"
+  },
+  {
+   "id": "orliako_bridge",
+   "name_el": "Γέφυρα Ορλιάκου (Στρυμόνας)",
+   "kind": "bridge",
+   "lon": 23.3623,
+   "lat": 41.0404,
+   "src": "osm (Στρυμόνας ανατολικά του Στρυμονικού· geonames: Στρυμονικό 41.041/23.315)",
+   "approx": true
+  },
+  {
+   "id": "sochos",
+   "name_el": "Σοχός",
+   "kind": "town",
+   "lon": 23.3542,
+   "lat": 40.8164,
+   "src": "wikidata"
+  },
+  {
+   "id": "serres",
+   "name_el": "Σέρρες",
+   "kind": "town",
+   "lon": 23.5475,
+   "lat": 41.085,
+   "src": "geonames"
+  },
+  {
+   "id": "lake_achinos",
+   "name_el": "Λίμνη Αχινού (Τάχινος)",
+   "kind": "lake",
+   "lon": 23.73,
+   "lat": 40.885,
+   "src": "εκτίμηση: αποξηραμένη λίμνη ανάμεσα στο χωριό Αχινός (geonames 40.921/23.656) και τον Μύρκινο (bg.wiki)",
+   "approx": true
+  },
+  {
+   "id": "myrkinos",
+   "name_el": "Δοξαμπός (Μύρκινος)",
+   "kind": "village",
+   "lon": 23.8183,
+   "lat": 40.9008,
+   "src": "bg.wiki"
+  },
+  {
+   "id": "dimitra",
+   "name_el": "Τσεπέλτζε (Δήμητρα)",
+   "kind": "village",
+   "lon": 23.8687,
+   "lat": 40.981,
+   "src": "bg.wiki"
+  },
+  {
+   "id": "angista",
+   "name_el": "Αγγίστα",
+   "kind": "village",
+   "lon": 23.9631,
+   "lat": 40.9753,
+   "src": "geonames"
+  },
+  {
+   "id": "angista_station",
+   "name_el": "Σταθμός Αγγίστας",
+   "kind": "rail",
+   "lon": 23.9389,
+   "lat": 41.005,
+   "src": "geonames"
+  },
+  {
+   "id": "vulcista_bridge",
+   "name_el": "Γέφυρα Βουλτσίστας (Αγγίτης)",
+   "kind": "bridge",
+   "lon": 23.895,
+   "lat": 40.969,
+   "src": "εκτίμηση: στον Αγγίτη, ανάμεσα στον σταθμό Αγγίστας και τις εκβολές του (geonames 40.903/23.811), νότια της Δήμητρας",
+   "approx": true
+  },
+  {
+   "id": "kucuk_bridge",
+   "name_el": "Γέφυρα Κιουτσούκ Κιοπρού (Αγγίτης)",
+   "kind": "bridge",
+   "lon": 23.866,
+   "lat": 40.951,
+   "src": "εκτίμηση: στον Αγγίτη νότια του σταθμού Τσεπέλτζε (Δήμητρα), κατά bg.wiki «Бой при Ангиста»",
+   "approx": true
+  },
+  {
+   "id": "voultsista",
+   "name_el": "Βουλτσίστα (Δόμηρος)",
+   "kind": "village",
+   "lon": 23.9237,
+   "lat": 40.9469,
+   "src": "bg.wiki"
+  },
+  {
+   "id": "rodolivos",
+   "name_el": "Ροδολίβος",
+   "kind": "town",
+   "lon": 23.967,
+   "lat": 40.917,
+   "src": "en.wiki"
+  },
+  {
+   "id": "isar",
+   "name_el": "Ύψωμα Ισάρ",
+   "kind": "hill",
+   "lon": 23.948,
+   "lat": 40.911,
+   "src": "εκτίμηση: άκρο της βουλγαρικής γραμμής «από το Ισάρ ως τον Δοξαμπό» (bg.wiki), στις βόρειες πλαγιές του Παγγαίου βόρεια του Σέμαλτου",
+   "approx": true
+  },
+  {
+   "id": "mikro_souli",
+   "name_el": "Σέμαλτο (Μικρό Σούλι)",
+   "kind": "village",
+   "lon": 23.9442,
+   "lat": 40.8894,
+   "src": "bg.wiki"
+  },
+  {
+   "id": "palaiokomi",
+   "name_el": "Πρόβιστα (Παλαιοκώμη)",
+   "kind": "village",
+   "lon": 23.9017,
+   "lat": 40.8714,
+   "src": "bg.wiki"
+  },
+  {
+   "id": "pangaion",
+   "name_el": "Παγγαίο",
+   "kind": "mountain",
+   "lon": 24.0917,
+   "lat": 40.9139,
+   "src": "geonames"
+  },
+  {
+   "id": "palaiochori",
+   "name_el": "Παλαιοχώρι",
+   "kind": "village",
+   "lon": 24.1775,
+   "lat": 40.9433,
+   "src": "geonames"
+  },
+  {
+   "id": "pravista",
+   "name_el": "Πράβιστα (Ελευθερούπολη)",
+   "kind": "town",
+   "lon": 24.2514,
+   "lat": 40.9139,
+   "src": "geonames"
+  },
+  {
+   "id": "exochi",
+   "name_el": "Τόβλιανη (Εξοχή)",
+   "kind": "village",
+   "lon": 24.2381,
+   "lat": 40.8797,
+   "src": "geonames"
+  },
+  {
+   "id": "leftera",
+   "name_el": "Λευτέρα (Ελευθερές)",
+   "kind": "village",
+   "lon": 24.2544,
+   "lat": 40.8467,
+   "src": "geonames"
+  },
+  {
+   "id": "eleftheres_bay",
+   "name_el": "Όρμος Ελευθερών",
+   "kind": "sea",
+   "lon": 24.32,
+   "lat": 40.8356,
+   "src": "geonames"
+  },
+  {
+   "id": "moustheni",
+   "name_el": "Μουσθένη",
+   "kind": "village",
+   "lon": 24.1128,
+   "lat": 40.8625,
+   "src": "geonames"
+  },
+  {
+   "id": "podochori",
+   "name_el": "Ποδγκόριανη (Ποδοχώρι)",
+   "kind": "village",
+   "lon": 24.0247,
+   "lat": 40.8311,
+   "src": "geonames"
+  },
+  {
+   "id": "orfani",
+   "name_el": "Ορφάνι",
+   "kind": "village",
+   "lon": 23.9511,
+   "lat": 40.7758,
+   "src": "geonames"
+  },
+  {
+   "id": "strymon_mouth",
+   "name_el": "Τσάγεζι (εκβολές Στρυμόνα)",
+   "kind": "river",
+   "lon": 23.8489,
+   "lat": 40.7858,
+   "src": "en.wiki (εκβολές Στρυμόνα)· ταύτιση του Τσάγεζι (Çayağzı, «στόμιο ποταμού») με τις εκβολές",
+   "approx": true
+  },
+  {
+   "id": "kavala",
+   "name_el": "Καβάλα",
+   "kind": "town",
+   "lon": 24.4069,
+   "lat": 40.9397,
+   "src": "geonames"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1913-02-19",
+   "time_el": "μέσα Φεβρουαρίου",
+   "title_el": "Μια γραμμή χωρίς συμφωνία",
+   "text_el": "Τον Φεβρουάριο του 1913, ενώ ο πόλεμος με τους Οθωμανούς συνεχιζόταν στην Ήπειρο και στη Θράκη, Έλληνες και Βούλγαροι μοιράζονταν την Ανατολική Μακεδονία χωρίς συμφωνημένη γραμμή. Οι Βούλγαροι κρατούσαν τις Σέρρες, την Καβάλα, την Πράβιστα (Ελευθερούπολη) και τον σιδηρόδρομο Σερρών–Δράμας, που περνούσε από την Αγγίστα. Οι Έλληνες κρατούσαν τη Νιγρίτα, στη δεξιά όχθη του Στρυμόνα, τις εκβολές του στο Τσάγεζι, το Ορφάνι και θέσεις στο Παγγαίο ως τη Βουλτσίστα (Δόμηρο). Μέσα στη Νιγρίτα έμενε όμως και ένας βουλγαρικός λόχος, και ο ανεφοδιασμός του γινόταν αφορμή για συνεχείς διαφορές. Στις 19 Φεβρουαρίου ο πρίγκιπας Νικόλαος, στρατιωτικός διοικητής της Θεσσαλονίκης, ζήτησε από τον Βούλγαρο στρατηγό Χεσάπτσιεφ να μη στέλνει πια στρατό σε περιοχές που είχαν πρώτοι καταλάβει οι Έλληνες.",
+   "units": [
+    {
+     "id": "gr_nigrita",
+     "side": "greek",
+     "name_el": "Φρουρά Νιγρίτας (807 τυφ.)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "nigrita",
+     "status": "holding"
+    },
+    {
+     "id": "gr_strymon",
+     "side": "greek",
+     "name_el": "Φυλάκια κάτω Στρυμόνα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "strymon_mouth",
+     "status": "holding"
+    },
+    {
+     "id": "gr_pangaion_w",
+     "side": "greek",
+     "name_el": "Προφυλακές βόρειου Παγγαίου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "voultsista",
+     "status": "holding"
+    },
+    {
+     "id": "bg_nig_coy",
+     "side": "bulgarian",
+     "name_el": "Βουλγ. λόχος Νιγρίτας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "nigrita",
+     "status": "holding"
+    },
+    {
+     "id": "bg_serres",
+     "side": "bulgarian",
+     "name_el": "Βουλγαρική φρουρά Σερρών",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "serres",
+     "status": "holding"
+    },
+    {
+     "id": "bg_angista",
+     "side": "bulgarian",
+     "name_el": "Βουλγ. φυλάκια Αγγίτη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "angista_station",
+     "status": "holding"
+    },
+    {
+     "id": "bg_pravista",
+     "side": "bulgarian",
+     "name_el": "Βουλγ. φυλάκιο Πράβιστας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "pravista",
+     "status": "holding"
+    },
+    {
+     "id": "bg_kavala",
+     "side": "bulgarian",
+     "name_el": "Βουλγαρική φρουρά Καβάλας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kavala",
+     "status": "holding"
+    }
+   ],
+   "moves": [],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "nigrita",
+      "lake_achinos",
+      "myrkinos",
+      "voultsista",
+      "rodolivos",
+      "pangaion"
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "nigrita",
+     "strymon_mouth",
+     "orfani",
+     "podochori",
+     "voultsista",
+     "rodolivos",
+     "mikro_souli",
+     "palaiokomi"
+    ],
+    "bulgarian": [
+     "serres",
+     "angista",
+     "angista_station",
+     "dimitra",
+     "pravista",
+     "kavala"
+    ]
+   },
+   "hot": [
+    "nigrita"
+   ],
+   "frame": [
+    "serres",
+    "nigrita",
+    "lake_achinos",
+    "strymon_mouth",
+    "voultsista",
+    "angista",
+    "pangaion",
+    "pravista",
+    "kavala"
+   ]
+  },
+  {
+   "date_os": "1913-02-20",
+   "time_el": "πρωί ως βράδυ",
+   "title_el": "Η επίθεση στη Νιγρίτα",
+   "text_el": "Το πρωί της 20ής Φεβρουαρίου ο Έλληνας φρούραρχος της Νιγρίτας έμαθε ότι πλησίαζαν βουλγαρικά στρατεύματα. Η φάλαγγα, με 868 τυφέκια, 66 ιππείς, δύο πυροβόλα και δύο πολυβόλα, πήρε θέσεις έξω από την πόλη, προς το Φυτόκι (Ανθή), και άνοιξε πυρ. Την ίδια ώρα ο βουλγαρικός λόχος μέσα στη Νιγρίτα χτύπησε τους Έλληνες, αλλά γρήγορα εξουδετερώθηκε και οι άνδρες του πιάστηκαν αιχμάλωτοι. Η ελληνική φρουρά είχε 807 τυφέκια, χωρίς ιππικό και πυροβολικό, και μόνο τα 507 μπήκαν στη μάχη. Αιφνιδιασμένοι, οι υπερασπιστές κράτησαν όλη τη μέρα και είχαν 14 νεκρούς και 26 τραυματίες.",
+   "units": [
+    {
+     "id": "gr_nigrita",
+     "side": "greek",
+     "name_el": "Φρουρά Νιγρίτας (807 τυφ.)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "nigrita",
+     "status": "holding"
+    },
+    {
+     "id": "bg_nig_coy",
+     "side": "bulgarian",
+     "name_el": "Βουλγ. λόχος Νιγρίτας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "nigrita",
+     "status": "surrendered"
+    },
+    {
+     "id": "bg_nig_col",
+     "side": "bulgarian",
+     "name_el": "Βουλγ. φάλαγγα (868 τυφ.)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.5035,
+     "lat": 40.9285,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_nig_cav",
+     "side": "bulgarian",
+     "name_el": "Ιππικό (66 ιππείς)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 23.522,
+     "lat": 40.934,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_nig_art",
+     "side": "bulgarian",
+     "name_el": "2 πυροβόλα, 2 πολυβόλα",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 23.5045,
+     "lat": 40.9395,
+     "status": "firing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_nig_col",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "dimitritsi",
+      "fytoki"
+     ]
+    },
+    {
+     "unit": "bg_nig_col",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       23.5064,
+       40.9439
+      ],
+      [
+       23.5035,
+       40.9285
+      ],
+      [
+       23.5006,
+       40.9076
+      ]
+     ]
+    },
+    {
+     "unit": "bg_nig_cav",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       23.515,
+       40.955
+      ],
+      [
+       23.522,
+       40.934
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "nigrita",
+     "strymon_mouth",
+     "orfani",
+     "podochori",
+     "voultsista",
+     "rodolivos",
+     "mikro_souli",
+     "palaiokomi"
+    ],
+    "bulgarian": [
+     "fytoki",
+     "serres",
+     "angista",
+     "angista_station",
+     "dimitra",
+     "pravista",
+     "kavala"
+    ]
+   },
+   "hot": [
+    "nigrita"
+   ],
+   "frame": [
+    "dimitritsi",
+    "fytoki",
+    "nigrita"
+   ]
+  },
+  {
+   "date_os": "1913-02-22",
+   "time_el": "21–24 Φεβρουαρίου",
+   "title_el": "Αντεπίθεση και βουλγαρική αποχώρηση",
+   "text_el": "Στις 21 Φεβρουαρίου οι Βούλγαροι, ενισχυμένοι με δύο ακόμη πυροβόλα, ξαναχτύπησαν, αλλά η φρουρά κράτησε τις θέσεις της. Την τρίτη μέρα, στις 22, οι Έλληνες αντεπιτέθηκαν κατά των βουλγαρικών θέσεων προς το Φυτόκι· έφτασαν ενισχύσεις και η μάχη σταμάτησε. Στις 24 Φεβρουαρίου η φάλαγγα αποσύρθηκε προς τον Στρυμόνα μέσα από το Δημητρίτσι και πήρε μαζί της οκτώ προκρίτους, ανάμεσά τους τον ιερέα Δημήτριο και τον δάσκαλο Καπετάνο. Τα πτώματά τους, με τραύματα από ξιφολόγχη, τα έβγαλε ο Στρυμόνας στις 25 και 31 Μαρτίου και στις 2 Απριλίου. Οι δύο κυβερνήσεις υποσχέθηκαν έρευνα. Οι βουλγαρικές πηγές παρουσιάζουν το επεισόδιο αντίστροφα, ως ελληνική επίθεση με εκατοντάδες νεκρούς και τραυματίες.",
+   "units": [
+    {
+     "id": "gr_nigrita",
+     "side": "greek",
+     "name_el": "Φρουρά Νιγρίτας (807 τυφ.)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 23.504,
+     "lat": 40.924,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_nig_reinf",
+     "side": "greek",
+     "name_el": "Ενισχύσεις Νιγρίτας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 23.493,
+     "lat": 40.9,
+     "status": "advancing"
+    },
+    {
+     "id": "bg_nig_col",
+     "side": "bulgarian",
+     "name_el": "Βουλγ. φάλαγγα (868 τυφ.)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "dimitritsi",
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_nig_cav",
+     "side": "bulgarian",
+     "name_el": "Ιππικό (66 ιππείς)",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 23.43,
+     "lat": 40.995,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_nig_art",
+     "side": "bulgarian",
+     "name_el": "2 πυροβόλα, 2 πολυβόλα",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 23.455,
+     "lat": 40.968,
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_nigrita",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "nigrita",
+      "fytoki"
+     ]
+    },
+    {
+     "unit": "gr_nig_reinf",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "sochos",
+      "nigrita"
+     ]
+    },
+    {
+     "unit": "bg_nig_col",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "via": [
+      "fytoki",
+      "dimitritsi",
+      "orliako_bridge"
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "nigrita",
+     "fytoki",
+     "sochos",
+     "strymon_mouth",
+     "orfani",
+     "podochori",
+     "voultsista",
+     "rodolivos",
+     "mikro_souli",
+     "palaiokomi"
+    ],
+    "bulgarian": [
+     "serres",
+     "angista",
+     "angista_station",
+     "dimitra",
+     "pravista",
+     "kavala"
+    ]
+   },
+   "hot": [
+    "fytoki",
+    "dimitritsi"
+   ],
+   "frame": [
+    "orliako_bridge",
+    "dimitritsi",
+    "fytoki",
+    "nigrita",
+    "sochos"
+   ]
+  },
+  {
+   "date_os": "1913-04-27",
+   "time_el": "21–27 Απριλίου",
+   "title_el": "Αψιμαχίες γύρω από το Παγγαίο",
+   "text_el": "Τον Απρίλιο ελληνικά τμήματα αποβιβάστηκαν στον όρμο των Ελευθερών και έδιωξαν τους Βουλγάρους από την Πράβιστα. Οι Βούλγαροι έστησαν φυλάκια κολλητά στα ελληνικά, και οι Έλληνες, φοβούμενοι επίθεση στο Παλαιοχώρι, ενίσχυσαν τις προφυλακές τους. Τη νύχτα 21/22 Απριλίου ένας βουλγαρικός λόχος που κινήθηκε προς το Παλαιοχώρι κυκλώθηκε και αιχμαλωτίστηκε. Στις 25 και 26 Απριλίου ακολούθησαν αψιμαχίες για τη γέφυρα της Βουλτσίστας στον Αγγίτη, στη βόρεια πλευρά του βουνού. Στις 27 η μάχη απλώθηκε σε όλο το μέτωπο από την Τόβλιανη (Εξοχή) ως τη Λευτέρα (Ελευθερές), με 30 Έλληνες νεκρούς και 43 τραυματίες, ώσπου σταμάτησε με κοινή συμφωνία. Μικτή στρατιωτική επιτροπή χάραξε τότε προφορικά μια γραμμή ανάμεσα στους δύο στρατούς.",
+   "units": [
+    {
+     "id": "gr_leftera",
+     "side": "greek",
+     "name_el": "Απόσπασμα Λευτέρας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "leftera",
+     "status": "holding"
+    },
+    {
+     "id": "gr_pravista",
+     "side": "greek",
+     "name_el": "Φυλάκιο Πράβιστας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "pravista",
+     "status": "holding"
+    },
+    {
+     "id": "gr_paliohora",
+     "side": "greek",
+     "name_el": "Φυλάκιο Παλαιοχωρίου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "palaiochori",
+     "status": "holding"
+    },
+    {
+     "id": "gr_pangaion_w",
+     "side": "greek",
+     "name_el": "Προφυλακές βόρειου Παγγαίου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "voultsista",
+     "status": "holding"
+    },
+    {
+     "id": "bg_pravista",
+     "side": "bulgarian",
+     "name_el": "Βουλγ. φυλάκιο Πράβιστας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 24.292,
+     "lat": 40.935,
+     "status": "withdrawing"
+    },
+    {
+     "id": "bg_coy_pal",
+     "side": "bulgarian",
+     "name_el": "Βουλγ. λόχος (Παλαιοχώρι)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 24.178,
+     "lat": 40.955,
+     "status": "surrendered"
+    },
+    {
+     "id": "bg_outposts_e",
+     "side": "bulgarian",
+     "name_el": "Βουλγ. φυλάκια ανατ. Παγγαίου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 24.285,
+     "lat": 40.885,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_angista",
+     "side": "bulgarian",
+     "name_el": "Βουλγ. φυλάκια Αγγίτη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "vulcista_bridge",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_kavala",
+     "side": "bulgarian",
+     "name_el": "Βουλγαρική φρουρά Καβάλας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kavala",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_leftera",
+     "side": "greek",
+     "kind": "landing",
+     "via": [
+      "eleftheres_bay",
+      "leftera"
+     ]
+    },
+    {
+     "unit": "gr_pravista",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "leftera",
+      "exochi",
+      "pravista"
+     ]
+    },
+    {
+     "unit": "bg_pravista",
+     "side": "bulgarian",
+     "kind": "withdrawal",
+     "path": [
+      [
+       24.2514,
+       40.9139
+      ],
+      [
+       24.292,
+       40.935
+      ]
+     ]
+    },
+    {
+     "unit": "bg_coy_pal",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       24.172,
+       40.975
+      ],
+      [
+       24.178,
+       40.955
+      ]
+     ]
+    },
+    {
+     "unit": "bg_outposts_e",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       24.285,
+       40.885
+      ],
+      [
+       24.264,
+       40.872
+      ],
+      [
+       24.248,
+       40.862
+      ]
+     ]
+    },
+    {
+     "unit": "bg_angista",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       23.9389,
+       41.005
+      ],
+      [
+       23.895,
+       40.969
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "myrkinos",
+      "voultsista",
+      "rodolivos",
+      "pangaion",
+      "palaiochori",
+      "pravista",
+      "exochi",
+      "leftera"
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "nigrita",
+     "fytoki",
+     "strymon_mouth",
+     "orfani",
+     "podochori",
+     "moustheni",
+     "myrkinos",
+     "voultsista",
+     "rodolivos",
+     "mikro_souli",
+     "palaiokomi",
+     "palaiochori",
+     "pravista",
+     "leftera"
+    ],
+    "bulgarian": [
+     "serres",
+     "angista",
+     "angista_station",
+     "dimitra",
+     "kavala"
+    ]
+   },
+   "hot": [
+    "palaiochori",
+    "vulcista_bridge",
+    "exochi"
+   ],
+   "frame": [
+    "vulcista_bridge",
+    "voultsista",
+    "pangaion",
+    "palaiochori",
+    "pravista",
+    "exochi",
+    "leftera",
+    "eleftheres_bay"
+   ]
+  },
+  {
+   "date_os": "1913-05-08",
+   "time_el": "νύχτα 6/7 – 8 Μαΐου",
+   "title_el": "Οι Βούλγαροι περνούν τη γραμμή",
+   "text_el": "Στις αρχές Μαΐου η βουλγαρική 2η Στρατιά του στρατηγού Ιβάνοφ, με έδρα τις Σέρρες, ανέπτυξε τα τμήματά της από το Ορφάνι ως τη Δοϊράνη. Τη νύχτα 6/7 Μαΐου βουλγαρικά τμήματα με πυροβολικό πέρασαν τη συμφωνημένη γραμμή στον δρόμο της Βουλτσίστας (Δόμηρος). Στις 7 έφτασε διαταγή του Σαββόφ: να πιαστεί η αριστερή όχθη του Αγγίτη και να καλυφθεί ο σιδηρόδρομος Σερρών–Δράμας. Στις 8 Μαΐου άναψαν πυροβολισμοί στις γέφυρες Βουλτσίστας και Κιουτσούκ Κιοπρού, νότια του σταθμού Τσεπέλτζε (Δήμητρα), και ο διοικητής της Ταξιαρχίας Σερρών αρνήθηκε να αποσύρει το φυλάκιό του. Εκεί βρίσκονταν ένα σύνταγμά της, το 7ο Συμπληρωματικό Σύνταγμα και πυροβολικό. Απέναντι στέκονταν έξι τάγματα της 7ης Μεραρχίας, δύο συντάγματα «άκαπνα», που δεν είχαν δει ακόμη μάχη.",
+   "units": [
+    {
+     "id": "gr_pangaion_w",
+     "side": "greek",
+     "name_el": "Προφυλακές βόρειου Παγγαίου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "voultsista",
+     "status": "holding"
+    },
+    {
+     "id": "gr_7d_left",
+     "side": "greek",
+     "name_el": "7η Μερ.: αριστερό σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 23.903,
+     "lat": 40.936,
+     "status": "holding"
+    },
+    {
+     "id": "gr_7d_right",
+     "side": "greek",
+     "name_el": "7η Μερ.: δεξί σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 23.94,
+     "lat": 40.93,
+     "status": "holding"
+    },
+    {
+     "id": "bg_serres_rgt",
+     "side": "bulgarian",
+     "name_el": "Σύνταγμα Ταξ. Σερρών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "vulcista_bridge",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_7repl",
+     "side": "bulgarian",
+     "name_el": "7ο Συμπληρωματικό Σύντ.",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "kucuk_bridge",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_art",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό (7ο Σύντ. Πυρ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "dimitra",
+     "status": "firing"
+    },
+    {
+     "id": "bg_angista",
+     "side": "bulgarian",
+     "name_el": "Βουλγ. φυλάκια Αγγίτη",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "angista_station",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_serres_rgt",
+     "side": "bulgarian",
+     "kind": "advance",
+     "via": [
+      "angista_station",
+      "vulcista_bridge"
+     ]
+    },
+    {
+     "unit": "bg_7repl",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       23.8687,
+       40.981
+      ],
+      [
+       23.866,
+       40.951
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "myrkinos",
+      "voultsista",
+      "rodolivos"
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "myrkinos",
+     "voultsista",
+     "rodolivos",
+     "mikro_souli",
+     "palaiokomi",
+     "strymon_mouth",
+     "orfani"
+    ],
+    "bulgarian": [
+     "angista",
+     "angista_station",
+     "dimitra",
+     "vulcista_bridge",
+     "kucuk_bridge"
+    ]
+   },
+   "hot": [
+    "vulcista_bridge",
+    "kucuk_bridge"
+   ],
+   "frame": [
+    "dimitra",
+    "angista_station",
+    "angista",
+    "vulcista_bridge",
+    "kucuk_bridge",
+    "voultsista",
+    "rodolivos",
+    "mikro_souli",
+    "myrkinos"
+   ]
+  },
+  {
+   "date_os": "1913-05-09",
+   "time_el": "ξημερώματα ως μεσάνυχτα",
+   "title_el": "Η μάχη στον Αγγίτη",
+   "text_el": "Τα ξημερώματα της 9ης Μαΐου τα ελληνικά συντάγματα επιτέθηκαν προς τις γέφυρες του Αγγίτη· ο Τράπμαν γράφει, αντίθετα, ότι οι Βούλγαροι όρμησαν πρώτοι στις ελληνικές προφυλακές. Και οι δύο πλευρές έβαλαν με πυροβολικό. Τη μάχη έκρινε το βουλγαρικό 42ο Σύνταγμα του Τίλιου Κόλεφ, που περνούσε από την Αγγίστα πηγαίνοντας από την Καβάλα στη νέα του θέση και χτύπησε το ελληνικό πλευρό. Οι Έλληνες έφεραν τρίτο σύνταγμα και μια πυροβολαρχία, αλλά απωθήθηκαν αρκετά χιλιόμετρα νότια, προς το Σέμαλτο (Μικρό Σούλι). Ως τα μεσάνυχτα οι Βούλγαροι έφτασαν στη γραμμή από το ύψωμα Ισάρ ως τον Δοξαμπό (Μύρκινο), στη λίμνη Αχινού. Για τους πολλούς τραυματίες στάλθηκε πλωτό νοσοκομείο στο Τσάγεζι, στις εκβολές του Στρυμόνα.",
+   "units": [
+    {
+     "id": "gr_7d_left",
+     "side": "greek",
+     "name_el": "7η Μερ.: αριστερό σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 23.915,
+     "lat": 40.905,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_7d_right",
+     "side": "greek",
+     "name_el": "7η Μερ.: δεξί σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 23.952,
+     "lat": 40.899,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_7d_third",
+     "side": "greek",
+     "name_el": "7η Μερ.: τρίτο σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "mikro_souli",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_battery",
+     "side": "greek",
+     "name_el": "Ελληνική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 23.932,
+     "lat": 40.894,
+     "status": "firing"
+    },
+    {
+     "id": "gr_hship",
+     "side": "greek",
+     "name_el": "Πλωτό νοσοκομείο",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "strymon_mouth",
+     "status": "holding"
+    },
+    {
+     "id": "bg_serres_rgt",
+     "side": "bulgarian",
+     "name_el": "Σύνταγμα Ταξ. Σερρών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "voultsista",
+     "status": "attacking"
+    },
+    {
+     "id": "bg_7repl",
+     "side": "bulgarian",
+     "name_el": "7ο Συμπληρωματικό Σύντ.",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 23.835,
+     "lat": 40.913,
+     "status": "attacking"
+    },
+    {
+     "id": "bg_art",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό (7ο Σύντ. Πυρ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 23.89,
+     "lat": 40.962,
+     "status": "firing"
+    },
+    {
+     "id": "bg_42",
+     "side": "bulgarian",
+     "name_el": "42ο Σύνταγμα (Κόλεφ)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 23.955,
+     "lat": 40.928,
+     "status": "attacking"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_7d_left",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       23.903,
+       40.936
+      ],
+      [
+       23.88,
+       40.955
+      ]
+     ]
+    },
+    {
+     "unit": "gr_7d_right",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       23.94,
+       40.93
+      ],
+      [
+       23.902,
+       40.963
+      ]
+     ]
+    },
+    {
+     "unit": "bg_42",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       23.9631,
+       40.9753
+      ],
+      [
+       23.962,
+       40.948
+      ],
+      [
+       23.955,
+       40.928
+      ]
+     ]
+    },
+    {
+     "unit": "gr_7d_right",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       23.94,
+       40.93
+      ],
+      [
+       23.952,
+       40.899
+      ]
+     ]
+    },
+    {
+     "unit": "gr_7d_left",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       23.903,
+       40.936
+      ],
+      [
+       23.915,
+       40.905
+      ]
+     ]
+    },
+    {
+     "unit": "bg_serres_rgt",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       23.895,
+       40.969
+      ],
+      [
+       23.9237,
+       40.9469
+      ],
+      [
+       23.94,
+       40.918
+      ]
+     ]
+    },
+    {
+     "unit": "bg_7repl",
+     "side": "bulgarian",
+     "kind": "attack",
+     "path": [
+      [
+       23.866,
+       40.951
+      ],
+      [
+       23.835,
+       40.913
+      ],
+      [
+       23.8183,
+       40.9008
+      ]
+     ]
+    },
+    {
+     "unit": "gr_7d_third",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       23.9511,
+       40.7758
+      ],
+      [
+       23.94,
+       40.83
+      ],
+      [
+       23.9442,
+       40.8894
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "myrkinos",
+      "isar"
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "mikro_souli",
+     "palaiokomi",
+     "strymon_mouth",
+     "orfani"
+    ],
+    "bulgarian": [
+     "angista",
+     "angista_station",
+     "dimitra",
+     "vulcista_bridge",
+     "kucuk_bridge",
+     "voultsista",
+     "myrkinos",
+     "isar"
+    ]
+   },
+   "hot": [
+    "voultsista",
+    "isar"
+   ],
+   "frame": [
+    "dimitra",
+    "angista",
+    "voultsista",
+    "myrkinos",
+    "isar",
+    "mikro_souli",
+    "palaiokomi",
+    "strymon_mouth"
+   ]
+  },
+  {
+   "date_os": "1913-05-10",
+   "time_el": "10 Μαΐου",
+   "title_el": "Σύμπτυξη στην Πρόβιστα",
+   "text_el": "Στις 10 Μαΐου ο Βούλγαρος πρωθυπουργός Ιβάν Γκέσοφ διέταξε τον Σαββόφ να σταματήσει τις επιχειρήσεις, φοβούμενος ότι Έλληνες και Σέρβοι θα έβρισκαν αφορμή για πόλεμο. Την ίδια μέρα τα ελληνικά συντάγματα, με διαταγή να αποφύγουν νέα αιματοχυσία όσο γίνονταν διαβήματα στη Σόφια, συμπτύχθηκαν στην Πρόβιστα (Παλαιοκώμη). Η Ταξιαρχία Σερρών σταμάτησε σε ορεινές θέσεις και ο σιδηρόδρομος των Σερρών έμεινε ασφαλής πίσω της· οι Έλληνες κράτησαν περίπου το μισό Παγγαίο. Οι απώλειες αμφισβητούνται: κατά τα βουλγαρικά στοιχεία 28 Βούλγαροι νεκροί, 130 τραυματίες και 10 αγνοούμενοι, απέναντι σε 107 νεκρούς και 550 τραυματίες Έλληνες· ο Τράπμαν υπολόγιζε περίπου 1.000 Έλληνες και 1.800 Βουλγάρους. Οι Έλληνες αιχμάλωτοι οδηγήθηκαν στις Σέρρες για καταναγκαστικά έργα.",
+   "units": [
+    {
+     "id": "gr_7d_left",
+     "side": "greek",
+     "name_el": "7η Μερ.: αριστερό σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 23.892,
+     "lat": 40.876,
+     "status": "holding"
+    },
+    {
+     "id": "gr_7d_right",
+     "side": "greek",
+     "name_el": "7η Μερ.: δεξί σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 23.918,
+     "lat": 40.873,
+     "status": "holding"
+    },
+    {
+     "id": "gr_7d_third",
+     "side": "greek",
+     "name_el": "7η Μερ.: τρίτο σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 23.905,
+     "lat": 40.862,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_battery",
+     "side": "greek",
+     "name_el": "Ελληνική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 23.9,
+     "lat": 40.868,
+     "status": "holding"
+    },
+    {
+     "id": "bg_serres_rgt",
+     "side": "bulgarian",
+     "name_el": "Σύνταγμα Ταξ. Σερρών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "isar",
+     "status": "holding"
+    },
+    {
+     "id": "bg_7repl",
+     "side": "bulgarian",
+     "name_el": "7ο Συμπληρωματικό Σύντ.",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "myrkinos",
+     "status": "holding"
+    },
+    {
+     "id": "bg_art",
+     "side": "bulgarian",
+     "name_el": "Πυροβολικό (7ο Σύντ. Πυρ.)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "voultsista",
+     "status": "holding"
+    },
+    {
+     "id": "bg_42",
+     "side": "bulgarian",
+     "name_el": "42ο Σύνταγμα (Κόλεφ)",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "angista",
+     "status": "reserve"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_7d_left",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       23.915,
+       40.905
+      ],
+      [
+       23.892,
+       40.876
+      ]
+     ]
+    },
+    {
+     "unit": "gr_7d_right",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       23.952,
+       40.899
+      ],
+      [
+       23.9442,
+       40.8894
+      ],
+      [
+       23.918,
+       40.873
+      ]
+     ]
+    },
+    {
+     "unit": "gr_7d_third",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       23.9442,
+       40.8894
+      ],
+      [
+       23.905,
+       40.862
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "myrkinos",
+      "isar"
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       23.86,
+       40.88
+      ],
+      [
+       23.9017,
+       40.8714
+      ],
+      [
+       23.95,
+       40.875
+      ],
+      [
+       24.0917,
+       40.9139
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "palaiokomi",
+     "strymon_mouth",
+     "orfani"
+    ],
+    "bulgarian": [
+     "angista",
+     "angista_station",
+     "dimitra",
+     "vulcista_bridge",
+     "kucuk_bridge",
+     "voultsista",
+     "myrkinos",
+     "isar"
+    ]
+   },
+   "hot": [
+    "palaiokomi"
+   ],
+   "frame": [
+    "myrkinos",
+    "voultsista",
+    "rodolivos",
+    "isar",
+    "mikro_souli",
+    "palaiokomi",
+    "angista"
+   ]
+  },
+  {
+   "date_os": "1913-05-17",
+   "time_el": "10–17 Μαΐου",
+   "title_el": "Η νέα γραμμή επαφής",
+   "text_el": "Τις επόμενες μέρες οι Βούλγαροι συνέχισαν να «διεισδύουν». Μια φάλαγγα κατέβηκε από την κοιλάδα του Ιλιτζέ ως τη Μουσθένη, στη νότια πλευρά του Παγγαίου, και απείλησε τον δρόμο ανεφοδιασμού του αποσπάσματος της Λευτέρας από το Τσάγεζι· πιάστηκαν και άλλα επίκαιρα σημεία. Η προώθηση σταμάτησε στις 17 Μαΐου, ύστερα από ελληνικές διαμαρτυρίες, και την επομένη ο Έλληνας διοικητής της Λευτέρας πληροφορήθηκε ότι οι Βούλγαροι απλώς διόρθωναν το μέτωπό τους. Στις 19 Μαΐου η Ελλάδα υπέγραψε συμμαχία με τη Σερβία. Η νέα γραμμή κράτησε ως τη νύχτα 16/17 Ιουνίου, όταν η Ταξιαρχία Σερρών και η 11η Μεραρχία χτύπησαν τα δύο περίπου ελληνικά τάγματα του Παγγαίου στη Λευτέρα και στην Πράβιστα και άνοιξαν τον Β΄ Βαλκανικό Πόλεμο.",
+   "units": [
+    {
+     "id": "gr_nigrita",
+     "side": "greek",
+     "name_el": "Φρουρά Νιγρίτας (807 τυφ.)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "nigrita",
+     "status": "holding"
+    },
+    {
+     "id": "gr_strymon",
+     "side": "greek",
+     "name_el": "Φυλάκια κάτω Στρυμόνα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "strymon_mouth",
+     "status": "holding"
+    },
+    {
+     "id": "gr_7d_left",
+     "side": "greek",
+     "name_el": "7η Μερ.: αριστερό σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "palaiokomi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_7d_right",
+     "side": "greek",
+     "name_el": "7η Μερ.: δεξί σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 23.99,
+     "lat": 40.872,
+     "status": "holding"
+    },
+    {
+     "id": "gr_7d_third",
+     "side": "greek",
+     "name_el": "7η Μερ.: τρίτο σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "podochori",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_paliohora",
+     "side": "greek",
+     "name_el": "Φυλάκιο Παλαιοχωρίου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "palaiochori",
+     "status": "holding"
+    },
+    {
+     "id": "gr_pravista",
+     "side": "greek",
+     "name_el": "Φυλάκιο Πράβιστας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "pravista",
+     "status": "holding"
+    },
+    {
+     "id": "gr_leftera",
+     "side": "greek",
+     "name_el": "Απόσπασμα Λευτέρας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "leftera",
+     "status": "holding"
+    },
+    {
+     "id": "bg_2army",
+     "side": "bulgarian",
+     "name_el": "2η Στρατιά (Ιβάνοφ)",
+     "type": "hq",
+     "echelon": "army",
+     "at": "serres",
+     "status": "holding"
+    },
+    {
+     "id": "bg_serres_rgt",
+     "side": "bulgarian",
+     "name_el": "Σύνταγμα Ταξ. Σερρών",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "isar",
+     "status": "holding"
+    },
+    {
+     "id": "bg_7repl",
+     "side": "bulgarian",
+     "name_el": "7ο Συμπληρωματικό Σύντ.",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "myrkinos",
+     "status": "holding"
+    },
+    {
+     "id": "bg_mous_col",
+     "side": "bulgarian",
+     "name_el": "Βουλγ. φάλαγγα Μουσθένης",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "moustheni",
+     "status": "advancing"
+    },
+    {
+     "id": "bg_outposts_e",
+     "side": "bulgarian",
+     "name_el": "Βουλγ. φυλάκια ανατ. Παγγαίου",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 24.285,
+     "lat": 40.885,
+     "status": "holding"
+    },
+    {
+     "id": "bg_kavala",
+     "side": "bulgarian",
+     "name_el": "Βουλγαρική φρουρά Καβάλας",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kavala",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "bg_mous_col",
+     "side": "bulgarian",
+     "kind": "advance",
+     "path": [
+      [
+       24.135,
+       40.912
+      ],
+      [
+       24.125,
+       40.885
+      ],
+      [
+       24.1128,
+       40.8625
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       23.5006,
+       40.9076
+      ],
+      [
+       23.73,
+       40.885
+      ],
+      [
+       23.86,
+       40.88
+      ],
+      [
+       23.9017,
+       40.8714
+      ],
+      [
+       23.95,
+       40.875
+      ],
+      [
+       24.0917,
+       40.9139
+      ]
+     ]
+    },
+    {
+     "side": "greek",
+     "kind": "front",
+     "via": [
+      "palaiochori",
+      "pravista",
+      "exochi",
+      "leftera"
+     ]
+    },
+    {
+     "side": "bulgarian",
+     "kind": "front",
+     "via": [
+      "myrkinos",
+      "isar"
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "nigrita",
+     "fytoki",
+     "sochos",
+     "strymon_mouth",
+     "orfani",
+     "podochori",
+     "palaiokomi",
+     "palaiochori",
+     "pravista",
+     "leftera"
+    ],
+    "bulgarian": [
+     "serres",
+     "angista",
+     "angista_station",
+     "dimitra",
+     "voultsista",
+     "myrkinos",
+     "isar",
+     "moustheni",
+     "kavala"
+    ]
+   },
+   "hot": [
+    "moustheni"
+   ],
+   "frame": [
+    "serres",
+    "nigrita",
+    "lake_achinos",
+    "strymon_mouth",
+    "palaiokomi",
+    "pangaion",
+    "moustheni",
+    "pravista",
+    "leftera",
+    "kavala"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Crawfurd Price, The Balkan Cockpit (1915): Νιγρίτα (5–7 Μαρτίου ν.η.), Παγγαίο (Μάιος ν.η.), γραμμή της μικτής επιτροπής",
+   "url": "https://archive.org/stream/balkancockpitpol00pricuoft/balkancockpitpol00pricuoft_djvu.txt"
+  },
+  {
+   "title": "A. H. Trapmann, The Greeks Triumphant (1915): η γραμμή των ελληνικών φυλακίων και η σύγκρουση στον Αγγίτη",
+   "url": "https://archive.org/stream/greekstriumphan00trap/greekstriumphan00trap_djvu.txt"
+  },
+  {
+   "title": "Уикипедия: Бой при Ангиста (9–10 май 1913)",
+   "url": "https://bg.wikipedia.org/wiki/Бой_при_Ангиста"
+  },
+  {
+   "title": "Уикипедия: Междусъюзническа война",
+   "url": "https://bg.wikipedia.org/wiki/Междусъюзническа_война"
+  },
+  {
+   "title": "БГ Наука: Военните действия срещу Гърция през 1913 г.",
+   "url": "https://nauka.bg/voennite-deistviya-sreshtu-garciya-1913-110-godini-mejdusayuznicheskata/"
+  },
+  {
+   "title": "Отбрана: Горещото българско лято на 1913 г.",
+   "url": "https://www.otbrana.com/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8_5777"
+  },
+  {
+   "title": "Στρατιωτική Ιστορία (stratistoria): Β΄ Βαλκανικός πόλεμος, με βάση την ιστορία ΓΕΣ/ΔΙΣ",
+   "url": "https://stratistoria.wordpress.com/1901-1950/1912-1913-valkanikoi-polemoi/b-valkanikos/"
+  },
+  {
+   "title": "ΓΕΣ, Βαλκανικοί Πόλεμοι 1912–1913 (συνοπτική ιστορία, archive.org)",
+   "url": "https://archive.org/details/u-1912-1913"
+  },
+  {
+   "title": "Ιστορικά Δρώμενα: Β΄ Βαλκανικός Πόλεμος (16/29 Ιουνίου–18/31 Ιουλίου 1913)",
+   "url": "https://www.istorikadromena.gr/index.php/blog/istorika-arthra/elliniki-istoria/1830/69-16-29-18-31-1913"
+  },
+  {
+   "title": "Ιστορία Ελληνική και Παγκόσμια: Β΄ Βαλκανικός Πόλεμος 1913 (Μέρος Α΄)",
+   "url": "http://greekworldhistory.blogspot.com/2013/10/1913-1914_18.html"
+  },
+  {
+   "title": "Cognosco Team: Β΄ Βαλκανικός πόλεμος (διάταξη των στρατών)",
+   "url": "https://cognoscoteam.gr/archives/26973"
+  },
+  {
+   "title": "New York Times, 23 και 25 Μαΐου 1913 (ν.η.), αναδημοσίευση στο WWI Diary",
+   "url": "https://wwidiary.blogspot.com/2013/05/greek-bulgar-battle.html"
+  },
+  {
+   "title": "New York Times, 25 Μαΐου 1913: Bulgars and Greeks resume fighting",
+   "url": "https://wwidiary.blogspot.com/2013/05/bulgars-and-greeks-resume-fighting.html"
+  },
+  {
+   "title": "Wikipedia: Napoleon Sotilis",
+   "url": "https://en.wikipedia.org/wiki/Napoleon_Sotilis"
+  },
+  {
+   "title": "Wikipedia: Second Balkan War order of battle: Bulgarian Army",
+   "url": "https://en.wikipedia.org/wiki/Second_Balkan_War_order_of_battle:_Bulgarian_Army"
+  },
+  {
+   "title": "Wikipedia: List of former toponyms in Kavala Prefecture (Τόβλιανη = Εξοχή, Λευτέρα = Ελευθερές)",
+   "url": "https://en.wikipedia.org/wiki/List_of_former_toponyms_in_Kavala_Prefecture"
+  },
+  {
+   "title": "Уикипедия: Вълчища (дем Амфиполи), Провища, Семалто, Доксамбос, Чепелджа (παλιά τοπωνύμια και συντεταγμένες)",
+   "url": "https://bg.wikipedia.org/wiki/Вълчища_(дем_Амфиполи)"
+  },
+  {
+   "title": "Βικιπαίδεια: Νιγρίτα, Ανθή Σερρών (Φυτόκι), Δημητρίτσι",
+   "url": "https://el.wikipedia.org/wiki/Νιγρίτα"
+  },
+  {
+   "title": "GeoNames: οικισμοί του Δήμου Παγγαίου και της Αμφίπολης",
+   "url": "https://www.geonames.org/search.html?q=Pangaio&country=GR"
+  }
+ ],
+ "date_notes": "Ο Price γράφει με το νέο ημερολόγιο. Νιγρίτα: η επιστολή του πρίγκιπα Νικολάου στις 4 Μαρτίου ν.η. = 19 Φεβρουαρίου π.η.· η επίθεση στις 5 Μαρτίου ν.η. = 20 Φεβρουαρίου π.η., όπως και στη βουλγαρική Βικιπαίδεια· οι ελληνικές συνόψεις (stratistoria, cognoscoteam) δίνουν 19 Φεβρουαρίου. Ο Price συνδέει την επίθεση με την είδηση της πτώσης των Ιωαννίνων, που έπεσαν στις 21 Φεβρουαρίου π.η., άρα μία μέρα αργότερα. Τα πτώματα των ομήρων: 7, 13 και 15 Απριλίου ν.η. = 25 και 31 Μαρτίου και 2 Απριλίου π.η. Παγγαίο, τέλη Απριλίου: Price 4/5, 8–9 και 10 Μαΐου ν.η. = 21/22, 25–26 και 27 Απριλίου π.η., ίδιες ημερομηνίες με τη «ελληνική εκδοχή» της bg.wiki· εφημερίδα της 13ης Μαΐου ν.η. αναφέρει ότι η μάχη στη γραμμή Αγγίστας–Ελευθερών σταμάτησε «το Σάββατο» (10 Μαΐου ν.η.). Κύρια σύγκρουση: το events.json (w1_greek_bulgarian_clashes) δίνει 8–10 Μαΐου π.η.· η bg.wiki δίνει τη μάχη της Αγγίστας 9–10 Μαΐου π.η. (22–23 ν.η.)· ο Price δίνει βουλγαρική προώθηση τη νύχτα 19/20 Μαΐου ν.η. (6/7 π.η.), δύο μέρες μάχης και σύμπτυξη στην Πρόβιστα στις 23 Μαΐου ν.η. (10 π.η.)· οι NYT (23 Μαΐου ν.η.) αναφέρουν βουλγαρική προέλαση με πυροβολικό στις 20 Μαΐου ν.η. (7 π.η.). Η ιστορία ακολουθεί 6/7–10 Μαΐου, σε συμφωνία με το events.json. Οι ελληνικές συνόψεις της ιστορίας του ΓΕΣ (stratistoria, istorikadromena: «10/23 – 17/30 Μαΐου») ονομάζουν «σπουδαιότερη συμπλοκή» το διάστημα 10–17 Μαΐου π.η., που στον Price είναι η δεύτερη φάση (διείσδυση ως τη Μουσθένη, τέλος 30 Μαΐου ν.η. = 17 Μαΐου π.η.)· εδώ αποδίδεται στο βήμα 8. Η κάρτα μάχης γράφει ότι στις 10 Μαΐου οι Έλληνες συμπτύχθηκαν «προς το Πράβι»: ο Price γράφει «Provista» για τον Μάιο και «Pravista» για τον Ιούνιο· η Πρόβιστα είναι η σημερινή Παλαιοκώμη, στις βορειοδυτικές πλαγιές, και ταιριάζει με τη μάχη στον Αγγίτη.",
+ "notes": "Σχηματικά: (1) Η γραμμή επαφής του Φεβρουαρίου και του Απριλίου χαράσσεται από την περιγραφή του Trapmann (φυλάκια από τις Ελευθερές κατά μήκος των βόρειων πλαγιών του Παγγαίου, νότια των Σερρών, ως τη Νιγρίτα, με τη λίμνη Αχινού στη μέση) και από τον Price («οι Έλληνες κατέλαβαν πρώτοι την περιοχή του Παγγαίου»)· η προφορική γραμμή της μικτής επιτροπής δεν περιγράφεται σε καμία πηγή. (2) Οι γέφυρες Βουλτσίστας και Κιουτσούκ Κιοπρού, το ύψωμα Ισάρ και η λίμνη Αχινού (αποξηράνθηκε το 1932) τοποθετούνται κατ' εκτίμηση. Η «Kolcak» του Price δεν ταυτίστηκε· ίσως είναι η γέφυρα Κιουτσούκ Κιοπρού. Η «κοιλάδα του Ιλιτζέ» δεν ταυτίστηκε, και το βέλος προς τη Μουσθένη είναι σχηματικό. Το Τσάγεζι ταυτίζεται με τις εκβολές του Στρυμόνα από το όνομα (Çayağzı). (3) Στη Νιγρίτα η θέση της βουλγαρικής φάλαγγας «προς το Φυτόκι» συνάγεται από την κατεύθυνση της ελληνικής αντεπίθεσης· η διαδρομή προσέγγισης και αποχώρησης μέσω Δημητριτσίου και γέφυρας Ορλιάκου συνάγεται από την αποχώρηση και τον φόνο των ομήρων σε γέφυρα του Στρυμόνα· η προέλευση των ελληνικών ενισχύσεων από τον Σοχό είναι σχηματική. (4) Καμία πηγή δεν δίνει τους αριθμούς των ελληνικών συνταγμάτων στον Αγγίτη: ο Trapmann γράφει έξι τάγματα της 7ης Μεραρχίας, ο Price και η bg.wiki δύο συντάγματα και ένα τρίτο με πυροβολαρχία· γι' αυτό ονομάζονται «αριστερό», «δεξί» και «τρίτο», με σχηματικές θέσεις. Δεν είναι γνωστό ποιο σύνταγμα (67ο ή 68ο) της Ταξιαρχίας Σερρών πολέμησε. (5) Τα βουλγαρικά φυλάκια ανατολικά της γραμμής Τόβλιανης–Λευτέρας, προς την Καβάλα, και η αφετηρία του λόχου που κινήθηκε προς το Παλαιοχώρι είναι σχηματικά. (6) Δυνάμεις και απώλειες στον Αγγίτη διαφέρουν πολύ: ο Trapmann γράφει για 30.000 Βουλγάρους, περίπου 1.000 Έλληνες και 1.800 Βουλγάρους νεκρούς και τραυματίες· η bg.wiki (βουλγαρικά στοιχεία) 28 νεκρούς, 130 τραυματίες και 10 αγνοούμενους Βουλγάρους και 107 νεκρούς και 550 τραυματίες Έλληνες· οι NYT έναν λοχαγό και 250 Έλληνες νεκρούς ή τραυματίες. Για το ποιος επιτέθηκε πρώτος στις 9 Μαΐου οι ελληνικές και οι βουλγαρικές πηγές διαφωνούν. Ο Σωτήλης διοικούσε την 7η Μεραρχία από τον Οκτώβριο του 1912· πουθενά δεν αναφέρεται ως παρών στη μάχη."
+}

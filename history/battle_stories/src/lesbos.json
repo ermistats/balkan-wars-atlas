@@ -1,0 +1,3228 @@
+{
+ "id": "lesbos",
+ "title_el": "Λέσβος: από τη Μυτιλήνη στον Κλαπάδο",
+ "subtitle_el": "Λέσβος · 8 Νοεμβρίου – 8 Δεκεμβρίου 1912",
+ "cover_el": "Στις 8 Νοεμβρίου 1912 ο στόλος του Κουντουριώτη πήρε αμαχητί τη Μυτιλήνη, αλλά η οθωμανική φρουρά του Αμπντούλ Γκανί αποσύρθηκε οπλισμένη στα βουνά της βορειοδυτικής Λέσβου. Ακολούθησε ένας μήνας επιδρομών και φόβου, ώσπου ο Συρμακέζης, με ενισχύσεις από την Αθήνα, προχώρησε με δύο φάλαγγες και σε τέσσερις μέρες μάχης γύρω από τον Κλαπάδο ανάγκασε τη φρουρά να παραδοθεί στις 8 Δεκεμβρίου. Το νησί κερδήθηκε χάρη στην κυριαρχία στη θάλασσα: οι Έλληνες αποβίβαζαν και ενίσχυαν κατά βούληση, ενώ οι Οθωμανοί έμειναν χωρίς καμία βοήθεια.",
+ "war": 1,
+ "event_ids": [
+  "w1_lesbos_landing"
+ ],
+ "card_id": "w1_lesbos_landing",
+ "site": "klapados",
+ "sides": [
+  {
+   "key": "greek",
+   "name_el": "Ελληνικός Στόλος και Απόσπασμα Λέσβου",
+   "commander_el": "Υποναύαρχος Παύλος Κουντουριώτης · Αντισυνταγματάρχης Απολλόδωρος Συρμακέζης"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Οθωμανική φρουρά της Λέσβου",
+   "commander_el": "Ταγματάρχης Αμπντούλ Γκανί"
+  }
+ ],
+ "places": [
+  {
+   "id": "moudros",
+   "name_el": "Μούδρος",
+   "kind": "town",
+   "lon": 25.2667,
+   "lat": 39.8667,
+   "src": "en.wiki"
+  },
+  {
+   "id": "mytilene",
+   "name_el": "Μυτιλήνη",
+   "kind": "town",
+   "lon": 26.5548,
+   "lat": 39.1037,
+   "src": "osm"
+  },
+  {
+   "id": "petroskala",
+   "name_el": "Πετρόσκαλα",
+   "kind": "village",
+   "lon": 26.5608,
+   "lat": 39.1046,
+   "src": "osm (Τελωνείο Μυτιλήνης); the landing stage stood 'near the present customs house' (lesvospost.com)",
+   "approx": true
+  },
+  {
+   "id": "epano_skala",
+   "name_el": "Επάνω Σκάλα",
+   "kind": "village",
+   "lon": 26.5545,
+   "lat": 39.1124,
+   "src": "osm"
+  },
+  {
+   "id": "anchorage",
+   "name_el": "Αγκυροβόλιο του στόλου",
+   "kind": "sea",
+   "lon": 26.58,
+   "lat": 39.102,
+   "src": "estimate: off the harbour of Mytilene, where the fleet anchored (in.gr, stoxos.gr)",
+   "approx": true
+  },
+  {
+   "id": "lambou_myloi",
+   "name_el": "Λάμπου Μύλοι",
+   "kind": "village",
+   "lon": 26.4046,
+   "lat": 39.1441,
+   "src": "osm"
+  },
+  {
+   "id": "moria",
+   "name_el": "Μόρια",
+   "kind": "village",
+   "lon": 26.517,
+   "lat": 39.1321,
+   "src": "osm"
+  },
+  {
+   "id": "pamfila",
+   "name_el": "Πάμφιλα",
+   "kind": "village",
+   "lon": 26.5215,
+   "lat": 39.1569,
+   "src": "osm"
+  },
+  {
+   "id": "thermi",
+   "name_el": "Θερμή",
+   "kind": "village",
+   "lon": 26.4848,
+   "lat": 39.1798,
+   "src": "osm (Λουτρόπολη Θερμής)"
+  },
+  {
+   "id": "pigi",
+   "name_el": "Πηγή",
+   "kind": "village",
+   "lon": 26.4181,
+   "lat": 39.1822,
+   "src": "osm"
+  },
+  {
+   "id": "komi",
+   "name_el": "Κώμη",
+   "kind": "village",
+   "lon": 26.4064,
+   "lat": 39.1837,
+   "src": "osm"
+  },
+  {
+   "id": "saitari",
+   "name_el": "Σαϊτάρι",
+   "kind": "hill",
+   "lon": 26.385,
+   "lat": 39.2,
+   "src": "estimate: 'just past Komi' on the road to Agia Paraskevi (stonisi.gr)",
+   "approx": true
+  },
+  {
+   "id": "kamenos_dasos",
+   "name_el": "Καμένο Δάσος (Αλυγαρόκαμπος)",
+   "kind": "pass",
+   "lon": 26.354,
+   "lat": 39.168,
+   "src": "estimate: on the Lambou Myloi–Kalloni road, halfway to Mesa (stonisi.gr)",
+   "approx": true
+  },
+  {
+   "id": "mesa",
+   "name_el": "Μέσα",
+   "kind": "village",
+   "lon": 26.3026,
+   "lat": 39.1922,
+   "src": "osm"
+  },
+  {
+   "id": "agia_paraskevi",
+   "name_el": "Αγία Παρασκευή",
+   "kind": "town",
+   "lon": 26.2721,
+   "lat": 39.2475,
+   "src": "osm"
+  },
+  {
+   "id": "napi",
+   "name_el": "Νάπη",
+   "kind": "village",
+   "lon": 26.2866,
+   "lat": 39.2702,
+   "src": "osm"
+  },
+  {
+   "id": "katsaras",
+   "name_el": "Ύψωμα Κατσαράς",
+   "kind": "hill",
+   "lon": 26.255,
+   "lat": 39.214,
+   "src": "estimate: between Mesa and Arisvi on the road to Kalloni (stonisi.gr: the left column fought there before entering Arisvi)",
+   "approx": true
+  },
+  {
+   "id": "arisvi",
+   "name_el": "Αρίσβη",
+   "kind": "village",
+   "lon": 26.218,
+   "lat": 39.2303,
+   "src": "osm"
+  },
+  {
+   "id": "palaiokastro",
+   "name_el": "Παλαιόκαστρο",
+   "kind": "hill",
+   "lon": 26.218,
+   "lat": 39.2348,
+   "src": "estimate: '500 m north of Arisvi' (stonisi.gr), from osm Arisvi",
+   "approx": true
+  },
+  {
+   "id": "kalloni",
+   "name_el": "Καλλονή",
+   "kind": "town",
+   "lon": 26.2072,
+   "lat": 39.233,
+   "src": "osm"
+  },
+  {
+   "id": "dafia",
+   "name_el": "Δάφια",
+   "kind": "village",
+   "lon": 26.1993,
+   "lat": 39.2413,
+   "src": "osm"
+  },
+  {
+   "id": "leimonos",
+   "name_el": "Μονή Λειμώνος",
+   "kind": "village",
+   "lon": 26.1724,
+   "lat": 39.248,
+   "src": "osm"
+  },
+  {
+   "id": "tyrannidi",
+   "name_el": "Τυραννίδι",
+   "kind": "hill",
+   "lon": 26.1724,
+   "lat": 39.2552,
+   "src": "estimate: the memorial hill '800 m north of the Leimonos monastery' (lesvospost.com, lesvosnews.net), from osm Leimonos",
+   "approx": true
+  },
+  {
+   "id": "parthenis",
+   "name_el": "Ύψωμα Παρθένης",
+   "kind": "hill",
+   "lon": 26.171,
+   "lat": 39.262,
+   "src": "estimate: east end of the 1.5 km Greek line of 5 Dec, north of Tyrannidi (stonisi.gr)",
+   "approx": true
+  },
+  {
+   "id": "oxeia_petra",
+   "name_el": "Οξεία Πέτρα",
+   "kind": "hill",
+   "lon": 26.152,
+   "lat": 39.256,
+   "src": "estimate: summit near Filia, left (south) of the Kalloni–Filia road (stonisi.gr, kalloninews.gr)",
+   "approx": true
+  },
+  {
+   "id": "palaiofilia",
+   "name_el": "Παλαιοφίλια (Ερυμοπύλαια)",
+   "kind": "hill",
+   "lon": 26.16,
+   "lat": 39.27,
+   "src": "estimate: heights north of the Kalloni–Filia road between Filia and Klapados (stonisi.gr)",
+   "approx": true
+  },
+  {
+   "id": "skoteino",
+   "name_el": "Σκοτεινοβούνι",
+   "kind": "mountain",
+   "lon": 26.18,
+   "lat": 39.279,
+   "src": "estimate: west of Klapados, at the far end of the line from Petsofas (lesvosnews.net), its north slope in view of the bay of Petra (Paritsis)",
+   "approx": true
+  },
+  {
+   "id": "petsofas",
+   "name_el": "Πετσοφάς",
+   "kind": "hill",
+   "lon": 26.2078,
+   "lat": 39.253,
+   "src": "osm"
+  },
+  {
+   "id": "klapados",
+   "name_el": "Κλαπάδος",
+   "kind": "village",
+   "lon": 26.1959,
+   "lat": 39.2847,
+   "src": "osm"
+  },
+  {
+   "id": "filia",
+   "name_el": "Φίλια",
+   "kind": "village",
+   "lon": 26.141,
+   "lat": 39.262,
+   "src": "osm"
+  },
+  {
+   "id": "stypsi",
+   "name_el": "Στύψη",
+   "kind": "village",
+   "lon": 26.2204,
+   "lat": 39.3108,
+   "src": "osm"
+  },
+  {
+   "id": "lafionas",
+   "name_el": "Λαφιώνας",
+   "kind": "village",
+   "lon": 26.1785,
+   "lat": 39.3027,
+   "src": "osm"
+  },
+  {
+   "id": "petra",
+   "name_el": "Πέτρα",
+   "kind": "village",
+   "lon": 26.1756,
+   "lat": 39.3274,
+   "src": "osm"
+  },
+  {
+   "id": "petra_bay",
+   "name_el": "Όρμος της Πέτρας",
+   "kind": "sea",
+   "lon": 26.16,
+   "lat": 39.333,
+   "src": "estimate: about 1.3 km off Petra (osm)",
+   "approx": true
+  },
+  {
+   "id": "molyvos",
+   "name_el": "Μόλυβος (Μήθυμνα)",
+   "kind": "town",
+   "lon": 26.1737,
+   "lat": 39.3685,
+   "src": "osm"
+  },
+  {
+   "id": "mantamados",
+   "name_el": "Μανταμάδος",
+   "kind": "village",
+   "lon": 26.3359,
+   "lat": 39.3113,
+   "src": "osm"
+  },
+  {
+   "id": "kapi",
+   "name_el": "Κάπη",
+   "kind": "village",
+   "lon": 26.3111,
+   "lat": 39.3338,
+   "src": "osm"
+  },
+  {
+   "id": "kleio",
+   "name_el": "Κλειώ",
+   "kind": "village",
+   "lon": 26.3214,
+   "lat": 39.3464,
+   "src": "osm"
+  },
+  {
+   "id": "parakoila",
+   "name_el": "Παράκοιλα",
+   "kind": "village",
+   "lon": 26.1406,
+   "lat": 39.1701,
+   "src": "osm"
+  },
+  {
+   "id": "sigri",
+   "name_el": "Σίγρι",
+   "kind": "village",
+   "lon": 25.8521,
+   "lat": 39.2115,
+   "src": "osm"
+  },
+  {
+   "id": "eresos",
+   "name_el": "Ερεσός",
+   "kind": "village",
+   "lon": 25.9337,
+   "lat": 39.17,
+   "src": "osm"
+  },
+  {
+   "id": "mesotopos",
+   "name_el": "Μεσότοπος",
+   "kind": "village",
+   "lon": 26.003,
+   "lat": 39.1325,
+   "src": "osm"
+  },
+  {
+   "id": "agra",
+   "name_el": "Άγρα",
+   "kind": "village",
+   "lon": 26.0601,
+   "lat": 39.1577,
+   "src": "osm"
+  },
+  {
+   "id": "plomari",
+   "name_el": "Πλωμάρι",
+   "kind": "town",
+   "lon": 26.3684,
+   "lat": 38.9754,
+   "src": "osm"
+  },
+  {
+   "id": "agiasos",
+   "name_el": "Αγιάσος",
+   "kind": "village",
+   "lon": 26.3721,
+   "lat": 39.0832,
+   "src": "osm"
+  },
+  {
+   "id": "polichnitos",
+   "name_el": "Πολιχνίτος",
+   "kind": "village",
+   "lon": 26.1824,
+   "lat": 39.0804,
+   "src": "osm"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-11-08",
+   "time": "07:00",
+   "title_el": "Ο στόλος μπροστά στη Μυτιλήνη",
+   "text_el": "Το βράδυ της 7ης Νοεμβρίου μοίρα του στόλου έφυγε από τον Μούδρο. Στις 7 το πρωί της 8ης, γιορτή των Ταξιαρχών, βρισκόταν έξω από τη Μυτιλήνη: η ναυαρχίδα «Αβέρωφ» του υποναυάρχου Κουντουριώτη, τα θωρηκτά «Ύδρα», «Σπέτσαι» και «Ψαρά», τα αντιτορπιλικά «Ιέραξ», «Νίκη» και «Ασπίς», τα τορπιλοβόλα 12 και 14, το «Κανάρης» και το «Πέλοψ». Στα πλοία περίμεναν 1.096 έφεδροι του ταγματάρχη Μανουσάκη και 300 πεζοναύτες του υποπλοιάρχου Κωνσταντίνου Μελά. Ο Βασίλειος Καραμούζης βγήκε με λευκή σημαία στο Κουμερκάκι και παρέδωσε τελεσίγραφο: παράδοση της πόλης σε τρεις ώρες. Ο φρούραρχος, ταγματάρχης Αμπντούλ Γκανί, είχε στην πόλη περίπου 400 άνδρες· άλλοι λόχοι εφέδρων φύλαγαν τον Μόλυβο, τα Παράκοιλα και το Σίγρι, και στον Κλαπάδο υπήρχε οχυρωμένο στρατόπεδο από τον πόλεμο του 1911.",
+   "units": [
+    {
+     "id": "gr_averof",
+     "side": "greek",
+     "name_el": "«Αβέρωφ» (Κουντουριώτης)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.58,
+     "lat": 39.102,
+     "status": "holding"
+    },
+    {
+     "id": "gr_hydra",
+     "side": "greek",
+     "name_el": "«Ύδρα»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.586,
+     "lat": 39.097,
+     "status": "holding"
+    },
+    {
+     "id": "gr_spetsai",
+     "side": "greek",
+     "name_el": "«Σπέτσαι»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.588,
+     "lat": 39.105,
+     "status": "holding"
+    },
+    {
+     "id": "gr_psara",
+     "side": "greek",
+     "name_el": "«Ψαρά»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.571,
+     "lat": 39.119,
+     "status": "holding"
+    },
+    {
+     "id": "gr_dd",
+     "side": "greek",
+     "name_el": "Αντιτορπιλικά",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 26.594,
+     "lat": 39.101,
+     "status": "holding"
+    },
+    {
+     "id": "gr_tb",
+     "side": "greek",
+     "name_el": "Τορπιλοβόλα 12 και 14",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 26.576,
+     "lat": 39.095,
+     "status": "holding"
+    },
+    {
+     "id": "gr_kanaris",
+     "side": "greek",
+     "name_el": "«Κανάρης»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.592,
+     "lat": 39.109,
+     "status": "holding"
+    },
+    {
+     "id": "gr_pelops",
+     "side": "greek",
+     "name_el": "«Πέλοψ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.583,
+     "lat": 39.11,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_man",
+     "side": "greek",
+     "name_el": "Τάγμα Μανουσάκη",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.585,
+     "lat": 39.113,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_melas",
+     "side": "greek",
+     "name_el": "Άγημα Μελά (πεζοναύτες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.578,
+     "lat": 39.107,
+     "status": "reserve"
+    },
+    {
+     "id": "tr_gani",
+     "side": "turkish",
+     "name_el": "Αμπντούλ Γκανί",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "mytilene",
+     "status": "holding"
+    },
+    {
+     "id": "tr_reg",
+     "side": "turkish",
+     "name_el": "Τάγμα τακτικών (Β΄/18ο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "mytilene",
+     "status": "holding"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Λόχοι εφέδρων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "molyvos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_camp",
+     "side": "turkish",
+     "name_el": "Στρατόπεδο Κλαπάδου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "klapados",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_averof",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       25.2667,
+       39.8667
+      ],
+      [
+       25.9,
+       39.55
+      ],
+      [
+       26.2,
+       39.43
+      ],
+      [
+       26.45,
+       39.41
+      ],
+      [
+       26.62,
+       39.24
+      ],
+      [
+       26.58,
+       39.102
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [],
+    "turkish": [
+     "mytilene",
+     "petroskala",
+     "epano_skala",
+     "moria",
+     "thermi",
+     "lambou_myloi",
+     "plomari",
+     "agiasos",
+     "polichnitos",
+     "kalloni",
+     "klapados",
+     "petra",
+     "molyvos",
+     "mantamados",
+     "parakoila",
+     "sigri",
+     "eresos"
+    ]
+   },
+   "hot": [
+    "anchorage",
+    "mytilene"
+   ],
+   "frame": [
+    "mytilene",
+    "anchorage",
+    "thermi",
+    "plomari",
+    "molyvos",
+    "klapados"
+   ]
+  },
+  {
+   "date_os": "1912-11-08",
+   "time": "12:30",
+   "time_el": "10:30–14:00",
+   "title_el": "Η φρουρά φεύγει, ο στρατός αποβιβάζεται",
+   "text_el": "Στις 8 το πρωί ο βαλής Εκρέμ μπέης κάλεσε σύσκεψη. Ο μητροπολίτης Κύριλλος, οι πρόκριτοι και οι πρόξενοι ήθελαν παράδοση· ο Γκανί δήλωσε ότι είχε διαταγή να αντισταθεί. Γύρω στις 10:30 αντιπροσωπεία ανέβηκε στο «Αβέρωφ» με τρεις προτάσεις: προθεσμία 24 ωρών, μεταφορά του στρατού στη Μικρά Ασία ή αποχώρησή του στο εσωτερικό. Ο Κουντουριώτης δέχτηκε μόνο την τρίτη και έδωσε μία ώρα ακόμη. Η φρουρά βγήκε από την πόλη και πήρε τον δρόμο προς την Καλλονή και τον Κλαπάδο. Στις 12:30 άρχισε η απόβαση με μαούνες στην Πετρόσκαλα, στην προκυμαία και στην Επάνω Σκάλα, ενώ το «Ψαρά» σημάδευε την τουρκική συνοικία. Τα δημόσια κτίρια πιάστηκαν χωρίς αίμα και στις 14:00 η ελληνική σημαία υψώθηκε στο Διοικητήριο, με 21 κανονιοβολισμούς.",
+   "units": [
+    {
+     "id": "gr_averof",
+     "side": "greek",
+     "name_el": "«Αβέρωφ» (Κουντουριώτης)",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.58,
+     "lat": 39.102,
+     "status": "holding"
+    },
+    {
+     "id": "gr_hydra",
+     "side": "greek",
+     "name_el": "«Ύδρα»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.586,
+     "lat": 39.097,
+     "status": "holding"
+    },
+    {
+     "id": "gr_spetsai",
+     "side": "greek",
+     "name_el": "«Σπέτσαι»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.588,
+     "lat": 39.105,
+     "status": "holding"
+    },
+    {
+     "id": "gr_psara",
+     "side": "greek",
+     "name_el": "«Ψαρά»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.571,
+     "lat": 39.119,
+     "status": "firing"
+    },
+    {
+     "id": "gr_dd",
+     "side": "greek",
+     "name_el": "Αντιτορπιλικά",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 26.594,
+     "lat": 39.101,
+     "status": "holding"
+    },
+    {
+     "id": "gr_tb",
+     "side": "greek",
+     "name_el": "Τορπιλοβόλα 12 και 14",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 26.576,
+     "lat": 39.095,
+     "status": "holding"
+    },
+    {
+     "id": "gr_kanaris",
+     "side": "greek",
+     "name_el": "«Κανάρης»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.592,
+     "lat": 39.109,
+     "status": "holding"
+    },
+    {
+     "id": "gr_pelops",
+     "side": "greek",
+     "name_el": "«Πέλοψ»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.583,
+     "lat": 39.11,
+     "status": "holding"
+    },
+    {
+     "id": "gr_man",
+     "side": "greek",
+     "name_el": "Τάγμα Μανουσάκη",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "mytilene",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_melas",
+     "side": "greek",
+     "name_el": "Άγημα Μελά (πεζοναύτες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "epano_skala",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_gani",
+     "side": "turkish",
+     "name_el": "Αμπντούλ Γκανί",
+     "type": "hq",
+     "echelon": "detachment",
+     "lon": 26.425,
+     "lat": 39.138,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_reg",
+     "side": "turkish",
+     "name_el": "Τάγμα τακτικών (Β΄/18ο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "lambou_myloi",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Λόχοι εφέδρων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "molyvos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_camp",
+     "side": "turkish",
+     "name_el": "Στρατόπεδο Κλαπάδου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "klapados",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_man",
+     "side": "greek",
+     "kind": "landing",
+     "path": [
+      [
+       26.583,
+       39.11
+      ],
+      [
+       26.5608,
+       39.1046
+      ],
+      [
+       26.5548,
+       39.1037
+      ]
+     ]
+    },
+    {
+     "unit": "gr_melas",
+     "side": "greek",
+     "kind": "landing",
+     "path": [
+      [
+       26.578,
+       39.107
+      ],
+      [
+       26.566,
+       39.117
+      ],
+      [
+       26.5545,
+       39.1124
+      ]
+     ]
+    },
+    {
+     "unit": "tr_reg",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "mytilene",
+      "lambou_myloi",
+      "kalloni",
+      "klapados"
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "mytilene",
+     "petroskala",
+     "epano_skala"
+    ],
+    "turkish": [
+     "moria",
+     "thermi",
+     "plomari",
+     "agiasos",
+     "polichnitos",
+     "kalloni",
+     "klapados",
+     "petra",
+     "molyvos",
+     "mantamados",
+     "parakoila",
+     "sigri",
+     "eresos"
+    ]
+   },
+   "hot": [
+    "petroskala",
+    "mytilene"
+   ],
+   "frame": [
+    "mytilene",
+    "anchorage",
+    "petroskala",
+    "epano_skala",
+    "lambou_myloi",
+    "kalloni",
+    "klapados"
+   ]
+  },
+  {
+   "date_os": "1912-11-21",
+   "time_el": "9–26 Νοεμβρίου",
+   "title_el": "Τα «φόβια»: το νησί μοιρασμένο",
+   "text_el": "Το βράδυ της 8ης Νοεμβρίου ο Κουντουριώτης έφυγε με τα μεγάλα πλοία και άφησε στη Μυτιλήνη δύο αντιτορπιλικά και ελαφρά σκάφη. Με περίπου 1.400 άνδρες, ο Μανουσάκης και ο Μελάς κράτησαν το νοτιοανατολικό νησί: το Πλωμάρι πέρασε σε ελληνικά χέρια στις 10 Νοεμβρίου, ο Πολιχνίτος στις 12, η Γέρα στις 15, και η ζώνη έφτασε ως τη Θερμή. Οι Οθωμανοί κράτησαν τη γραμμή Παράκοιλα–Λεπέτυμνος με φυλάκια στην Αρίσβη, την Αγία Παρασκευή και τη Νάπη. Στις 9 Νοεμβρίου, μόλις έφυγε το τορπιλοβόλο 14, χωροφύλακες και φενταήδες λεηλάτησαν την Πέτρα. Στις 21 Νοεμβρίου 500 τακτικοί και άτακτοι έπιασαν την Κάπη και την Κλειώ και απείλησαν τον Μανταμάδο. Οι ένοπλες ομάδες των Λεσβίων απάντησαν: ο Λαγίδης βγήκε νύχτα στην Ερεσό, πέρασε στον Μεσότοπο και με τον Στεφάνου πήρε την Άγρα.",
+   "units": [
+    {
+     "id": "gr_man",
+     "side": "greek",
+     "name_el": "Τάγμα Μανουσάκη",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "mytilene",
+     "status": "holding"
+    },
+    {
+     "id": "gr_melas",
+     "side": "greek",
+     "name_el": "Άγημα Μελά (πεζοναύτες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "epano_skala",
+     "status": "holding"
+    },
+    {
+     "id": "gr_dd",
+     "side": "greek",
+     "name_el": "Αντιτορπιλικά",
+     "type": "fleet",
+     "echelon": "group",
+     "lon": 26.58,
+     "lat": 39.102,
+     "status": "holding"
+    },
+    {
+     "id": "gr_tb",
+     "side": "greek",
+     "name_el": "Τορπιλοβόλα 12 και 14",
+     "type": "fleet",
+     "echelon": "group",
+     "at": "petra_bay",
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_bands",
+     "side": "greek",
+     "name_el": "Ένοπλες ομάδες Λεσβίων",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "agra",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_gani",
+     "side": "turkish",
+     "name_el": "Αμπντούλ Γκανί",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "klapados",
+     "status": "holding"
+    },
+    {
+     "id": "tr_reg",
+     "side": "turkish",
+     "name_el": "Τάγμα τακτικών (Β΄/18ο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.196,
+     "lat": 39.279,
+     "status": "holding"
+    },
+    {
+     "id": "tr_camp",
+     "side": "turkish",
+     "name_el": "Στρατόπεδο Κλαπάδου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "klapados",
+     "status": "holding"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Λόχοι εφέδρων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "parakoila",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cov_s",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Καλλονής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "arisvi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cov_n",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Αγ. Παρασκευής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "agia_paraskevi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gend",
+     "side": "turkish",
+     "name_el": "Χωροφυλακή",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "petra",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_irr",
+     "side": "turkish",
+     "name_el": "Άτακτοι (φενταήδες)",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "kapi",
+     "status": "attacking"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_irr",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "kapi",
+      "mantamados"
+     ]
+    },
+    {
+     "unit": "gr_bands",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "eresos",
+      "mesotopos",
+      "agra"
+     ]
+    },
+    {
+     "unit": "tr_gend",
+     "side": "turkish",
+     "kind": "attack",
+     "via": [
+      "lafionas",
+      "petra"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "via": [
+      "parakoila",
+      "arisvi",
+      "agia_paraskevi",
+      "napi",
+      "kapi"
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "mytilene",
+     "petroskala",
+     "epano_skala",
+     "moria",
+     "pamfila",
+     "thermi",
+     "plomari",
+     "agiasos",
+     "polichnitos",
+     "mesotopos",
+     "agra"
+    ],
+    "turkish": [
+     "kalloni",
+     "arisvi",
+     "agia_paraskevi",
+     "napi",
+     "dafia",
+     "filia",
+     "klapados",
+     "stypsi",
+     "lafionas",
+     "petra",
+     "molyvos",
+     "kapi",
+     "kleio",
+     "parakoila",
+     "sigri"
+    ]
+   },
+   "hot": [
+    "petra",
+    "mantamados",
+    "agra"
+   ],
+   "frame": [
+    "sigri",
+    "eresos",
+    "mytilene",
+    "plomari",
+    "molyvos",
+    "mantamados"
+   ]
+  },
+  {
+   "date_os": "1912-12-02",
+   "time_el": "28 Νοεμβρίου – 2 Δεκεμβρίου",
+   "title_el": "Ενισχύσεις και δύο φάλαγγες",
+   "text_el": "Από τις 28 Νοεμβρίου ως την 1η Δεκεμβρίου έφτασαν στη Μυτιλήνη ενισχύσεις: το Β΄ Τάγμα του 19ου Συντάγματος του ταγματάρχη Παυλόπουλου (21 αξιωματικοί, 1.038 οπλίτες), η Λεσβιακή Φάλαγγα με 210 Λέσβιους μετανάστες της Αμερικής, λόχος 165 ανδρών του 7ου Συντάγματος, πεζοναύτες και ορειβατική πυροβολαρχία με έξι πυροβόλα Κρουπ. Τη διοίκηση ανέλαβε ο αντισυνταγματάρχης Απολλόδωρος Συρμακέζης, με 3.175 άνδρες και 8 πυροβόλα. Η αριστερή φάλαγγα του Μανουσάκη, με την πυροβολαρχία και τη Φάλαγγα, συγκεντρώθηκε στους Λάμπου Μύλους· η δεξιά, με το τάγμα Παυλόπουλου, το άγημα του Μελά, 94 ναύτες και δύο ναυτικά πυροβόλα, στη Θερμή. Στις 2 Δεκεμβρίου η «Αρκαδία» βομβάρδισε το λιμάνι του Μολύβου. Περίπου 2.000 Οθωμανοί περίμεναν στον Κλαπάδο, με φυλάκια στη Φίλια, τη Δάφια, την Κάπη και την Κλειώ.",
+   "units": [
+    {
+     "id": "gr_syrm",
+     "side": "greek",
+     "name_el": "Συρμακέζης (διοίκηση)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "mytilene",
+     "status": "holding"
+    },
+    {
+     "id": "gr_man",
+     "side": "greek",
+     "name_el": "Τάγμα Μανουσάκη",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "lambou_myloi",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_bty",
+     "side": "greek",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.398,
+     "lat": 39.14,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_phal",
+     "side": "greek",
+     "name_el": "Λεσβιακή Φάλαγγα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.41,
+     "lat": 39.139,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_bands",
+     "side": "greek",
+     "name_el": "Ένοπλες ομάδες Λεσβίων",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 26.4,
+     "lat": 39.149,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_pav",
+     "side": "greek",
+     "name_el": "Β΄/19ο Τάγμα (Παυλόπουλος)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "thermi",
+     "status": "reserve"
+    },
+    {
+     "id": "gr_melas",
+     "side": "greek",
+     "name_el": "Άγημα Μελά (πεζοναύτες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.478,
+     "lat": 39.184,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_navgun",
+     "side": "greek",
+     "name_el": "Ναυτικά πυροβόλα (2)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.49,
+     "lat": 39.184,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_kanaris",
+     "side": "greek",
+     "name_el": "«Κανάρης»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.58,
+     "lat": 39.102,
+     "status": "holding"
+    },
+    {
+     "id": "gr_arkadia",
+     "side": "greek",
+     "name_el": "«Αρκαδία»",
+     "type": "ship",
+     "echelon": "ship",
+     "lon": 26.172,
+     "lat": 39.379,
+     "status": "firing"
+    },
+    {
+     "id": "tr_gani",
+     "side": "turkish",
+     "name_el": "Αμπντούλ Γκανί",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "klapados",
+     "status": "holding"
+    },
+    {
+     "id": "tr_reg",
+     "side": "turkish",
+     "name_el": "Τάγμα τακτικών (Β΄/18ο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.196,
+     "lat": 39.279,
+     "status": "holding"
+    },
+    {
+     "id": "tr_camp",
+     "side": "turkish",
+     "name_el": "Στρατόπεδο Κλαπάδου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "klapados",
+     "status": "holding"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Λόχοι εφέδρων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "filia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cov_s",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Καλλονής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kamenos_dasos",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cov_n",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Αγ. Παρασκευής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "saitari",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gend",
+     "side": "turkish",
+     "name_el": "Χωροφυλακή",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lafionas",
+     "status": "holding"
+    },
+    {
+     "id": "tr_irr",
+     "side": "turkish",
+     "name_el": "Άτακτοι (φενταήδες)",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "kapi",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_man",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "mytilene",
+      "lambou_myloi"
+     ]
+    },
+    {
+     "unit": "gr_pav",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "mytilene",
+      "moria",
+      "thermi"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "oxeia_petra",
+      "palaiofilia",
+      "skoteino",
+      "klapados"
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "mytilene",
+     "moria",
+     "pamfila",
+     "thermi",
+     "lambou_myloi",
+     "plomari",
+     "agiasos",
+     "polichnitos",
+     "mesotopos",
+     "agra"
+    ],
+    "turkish": [
+     "kalloni",
+     "arisvi",
+     "agia_paraskevi",
+     "napi",
+     "dafia",
+     "filia",
+     "oxeia_petra",
+     "palaiofilia",
+     "skoteino",
+     "klapados",
+     "stypsi",
+     "lafionas",
+     "petra",
+     "molyvos",
+     "kapi",
+     "kleio",
+     "parakoila",
+     "sigri"
+    ]
+   },
+   "hot": [
+    "lambou_myloi",
+    "thermi"
+   ],
+   "frame": [
+    "mytilene",
+    "thermi",
+    "lambou_myloi",
+    "kalloni",
+    "klapados",
+    "molyvos",
+    "kapi"
+   ]
+  },
+  {
+   "date_os": "1912-12-03",
+   "time_el": "πρωί ως βράδυ",
+   "title_el": "Οι πρώτες συγκρούσεις",
+   "text_el": "Το πρωί της 3ης Δεκεμβρίου οι δύο φάλαγγες ξεκίνησαν, με προπορεία προσκόπων. Η αριστερή προχώρησε στον δρόμο της Καλλονής και συγκρούστηκε με οθωμανικό τμήμα κάλυψης στον Αλυγαρόκαμπο, στο Καμένο Δάσος. Η δεξιά πέρασε από την Πηγή και την Κώμη και αμέσως μετά πολέμησε στο Σαϊτάρι· εκεί σκοτώθηκε ο ναύτης Σ. Βάτης, ο πρώτος Έλληνας νεκρός της εκστρατείας. Ως το βράδυ η αριστερή φάλαγγα έφτασε στα Μέσα και η δεξιά στους μύλους λίγο πριν από την Αγία Παρασκευή, όπου διανυκτέρευσαν. Την ίδια μέρα επιτροπή με τον αρχιμανδρίτη Κυπριανό, τον πρώην δήμαρχο Καβέτσο, τον μουφτή της Μυτιλήνης και δύο Τούρκους προκρίτους πήγε στην Καλλονή να πείσει τον Γκανί να παραδοθεί. Εκείνος αρνήθηκε.",
+   "units": [
+    {
+     "id": "gr_syrm",
+     "side": "greek",
+     "name_el": "Συρμακέζης (διοίκηση)",
+     "type": "hq",
+     "echelon": "detachment",
+     "lon": 26.31,
+     "lat": 39.188,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_man",
+     "side": "greek",
+     "name_el": "Τάγμα Μανουσάκη",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "mesa",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_bty",
+     "side": "greek",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.312,
+     "lat": 39.184,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_phal",
+     "side": "greek",
+     "name_el": "Λεσβιακή Φάλαγγα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.318,
+     "lat": 39.19,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_bands",
+     "side": "greek",
+     "name_el": "Ένοπλες ομάδες Λεσβίων",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 26.296,
+     "lat": 39.197,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_pav",
+     "side": "greek",
+     "name_el": "Β΄/19ο Τάγμα (Παυλόπουλος)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.292,
+     "lat": 39.236,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_melas",
+     "side": "greek",
+     "name_el": "Άγημα Μελά (πεζοναύτες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.299,
+     "lat": 39.232,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_navgun",
+     "side": "greek",
+     "name_el": "Ναυτικά πυροβόλα (2)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.305,
+     "lat": 39.229,
+     "status": "advancing"
+    },
+    {
+     "id": "tr_gani",
+     "side": "turkish",
+     "name_el": "Αμπντούλ Γκανί",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "kalloni",
+     "status": "holding"
+    },
+    {
+     "id": "tr_reg",
+     "side": "turkish",
+     "name_el": "Τάγμα τακτικών (Β΄/18ο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.196,
+     "lat": 39.279,
+     "status": "holding"
+    },
+    {
+     "id": "tr_camp",
+     "side": "turkish",
+     "name_el": "Στρατόπεδο Κλαπάδου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "klapados",
+     "status": "holding"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Λόχοι εφέδρων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "filia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cov_s",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Καλλονής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "katsaras",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_cov_n",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Αγ. Παρασκευής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.279,
+     "lat": 39.243,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_gend",
+     "side": "turkish",
+     "name_el": "Χωροφυλακή",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lafionas",
+     "status": "holding"
+    },
+    {
+     "id": "tr_irr",
+     "side": "turkish",
+     "name_el": "Άτακτοι (φενταήδες)",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "kapi",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_man",
+     "side": "greek",
+     "kind": "attack",
+     "via": [
+      "lambou_myloi",
+      "kamenos_dasos",
+      "mesa"
+     ]
+    },
+    {
+     "unit": "gr_pav",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       26.4848,
+       39.1798
+      ],
+      [
+       26.4181,
+       39.1822
+      ],
+      [
+       26.4064,
+       39.1837
+      ],
+      [
+       26.385,
+       39.2
+      ],
+      [
+       26.292,
+       39.236
+      ]
+     ]
+    },
+    {
+     "unit": "tr_cov_s",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "kamenos_dasos",
+      "katsaras"
+     ]
+    },
+    {
+     "unit": "tr_cov_n",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       26.385,
+       39.2
+      ],
+      [
+       26.279,
+       39.243
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "lambou_myloi",
+     "kamenos_dasos",
+     "mesa",
+     "thermi",
+     "pigi",
+     "komi",
+     "saitari"
+    ],
+    "turkish": [
+     "katsaras",
+     "arisvi",
+     "kalloni",
+     "agia_paraskevi",
+     "napi",
+     "dafia",
+     "filia",
+     "klapados"
+    ]
+   },
+   "hot": [
+    "kamenos_dasos",
+    "saitari"
+   ],
+   "frame": [
+    "lambou_myloi",
+    "thermi",
+    "komi",
+    "saitari",
+    "kamenos_dasos",
+    "mesa",
+    "agia_paraskevi",
+    "kalloni"
+   ]
+  },
+  {
+   "date_os": "1912-12-04",
+   "time": "10:00",
+   "title_el": "Αγία Παρασκευή, Αρίσβη, Καλλονή",
+   "text_el": "Στις 4 Δεκεμβρίου, γύρω στις 10:00, η δεξιά φάλαγγα μπήκε στην Αγία Παρασκευή. Έπειτα έστριψε νοτιοδυτικά και χτύπησε οθωμανικό τμήμα στο Παλαιόκαστρο, 500 μέτρα βόρεια της Αρίσβης· το καθάρισε και διανυκτέρευσε εκεί σε κύκλο. Η αριστερή φάλαγγα συγκρούστηκε με τους Οθωμανούς στο ύψωμα Κατσαράς, ελευθέρωσε την Αρίσβη και την Καλλονή και στρατοπέδευσε βορειοδυτικά της Δάφιας. Τα οθωμανικά τμήματα κάλυψης σύρθηκαν στα υψώματα πέρα από το Τυραννίδι και προς τον Πετσοφά, και ο Γκανί γύρισε στο στρατόπεδο του Κλαπάδου. Το βράδυ ο Συρμακέζης έδωσε διαταγές: η αριστερή φάλαγγα θα κινούνταν από το μεσημέρι της 5ης, η δεξιά από το πρωί της 6ης. Ζήτησε επίσης να μαζευτούν χωρίς επεισόδια τα όπλα των Τούρκων της Δάφιας.",
+   "units": [
+    {
+     "id": "gr_syrm",
+     "side": "greek",
+     "name_el": "Συρμακέζης (διοίκηση)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "kalloni",
+     "status": "holding"
+    },
+    {
+     "id": "gr_man",
+     "side": "greek",
+     "name_el": "Τάγμα Μανουσάκη",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.192,
+     "lat": 39.247,
+     "status": "holding"
+    },
+    {
+     "id": "gr_bty",
+     "side": "greek",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.197,
+     "lat": 39.245,
+     "status": "holding"
+    },
+    {
+     "id": "gr_phal",
+     "side": "greek",
+     "name_el": "Λεσβιακή Φάλαγγα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "dafia",
+     "status": "holding"
+    },
+    {
+     "id": "gr_bands",
+     "side": "greek",
+     "name_el": "Ένοπλες ομάδες Λεσβίων",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 26.188,
+     "lat": 39.244,
+     "status": "holding"
+    },
+    {
+     "id": "gr_pav",
+     "side": "greek",
+     "name_el": "Β΄/19ο Τάγμα (Παυλόπουλος)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "palaiokastro",
+     "status": "holding"
+    },
+    {
+     "id": "gr_melas",
+     "side": "greek",
+     "name_el": "Άγημα Μελά (πεζοναύτες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.224,
+     "lat": 39.237,
+     "status": "holding"
+    },
+    {
+     "id": "gr_navgun",
+     "side": "greek",
+     "name_el": "Ναυτικά πυροβόλα (2)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "arisvi",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gani",
+     "side": "turkish",
+     "name_el": "Αμπντούλ Γκανί",
+     "type": "hq",
+     "echelon": "detachment",
+     "lon": 26.199,
+     "lat": 39.282,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_reg",
+     "side": "turkish",
+     "name_el": "Τάγμα τακτικών (Β΄/18ο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.196,
+     "lat": 39.279,
+     "status": "holding"
+    },
+    {
+     "id": "tr_camp",
+     "side": "turkish",
+     "name_el": "Στρατόπεδο Κλαπάδου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "klapados",
+     "status": "holding"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Λόχοι εφέδρων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "palaiofilia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cov_s",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Καλλονής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.186,
+     "lat": 39.266,
+     "status": "holding"
+    },
+    {
+     "id": "tr_cov_n",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Αγ. Παρασκευής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.206,
+     "lat": 39.262,
+     "status": "holding"
+    },
+    {
+     "id": "tr_gend",
+     "side": "turkish",
+     "name_el": "Χωροφυλακή",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lafionas",
+     "status": "holding"
+    },
+    {
+     "id": "tr_irr",
+     "side": "turkish",
+     "name_el": "Άτακτοι (φενταήδες)",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "kapi",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_pav",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       26.292,
+       39.236
+      ],
+      [
+       26.2721,
+       39.2475
+      ],
+      [
+       26.24,
+       39.24
+      ],
+      [
+       26.218,
+       39.2348
+      ]
+     ]
+    },
+    {
+     "unit": "gr_man",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       26.3026,
+       39.1922
+      ],
+      [
+       26.255,
+       39.214
+      ],
+      [
+       26.218,
+       39.2303
+      ],
+      [
+       26.2072,
+       39.233
+      ],
+      [
+       26.192,
+       39.247
+      ]
+     ]
+    },
+    {
+     "unit": "tr_cov_s",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       26.255,
+       39.214
+      ],
+      [
+       26.2072,
+       39.233
+      ],
+      [
+       26.19,
+       39.252
+      ],
+      [
+       26.186,
+       39.266
+      ]
+     ]
+    },
+    {
+     "unit": "tr_cov_n",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       26.279,
+       39.243
+      ],
+      [
+       26.218,
+       39.2348
+      ],
+      [
+       26.2078,
+       39.253
+      ],
+      [
+       26.206,
+       39.262
+      ]
+     ]
+    },
+    {
+     "unit": "tr_gani",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "kalloni",
+      "petsofas",
+      "klapados"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "oxeia_petra",
+      "palaiofilia",
+      "skoteino",
+      "klapados"
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "mesa",
+     "katsaras",
+     "agia_paraskevi",
+     "palaiokastro",
+     "arisvi",
+     "kalloni",
+     "dafia"
+    ],
+    "turkish": [
+     "filia",
+     "oxeia_petra",
+     "palaiofilia",
+     "skoteino",
+     "klapados",
+     "stypsi",
+     "lafionas",
+     "petra"
+    ]
+   },
+   "hot": [
+    "agia_paraskevi",
+    "palaiokastro",
+    "kalloni"
+   ],
+   "frame": [
+    "mesa",
+    "agia_paraskevi",
+    "arisvi",
+    "kalloni",
+    "dafia",
+    "palaiokastro",
+    "petsofas",
+    "klapados",
+    "tyrannidi"
+   ]
+  },
+  {
+   "date_os": "1912-12-05",
+   "time": "16:30",
+   "title_el": "Ενέδρα κάτω από το Τυραννίδι",
+   "text_el": "Το μεσημέρι της 5ης Δεκεμβρίου η αριστερή φάλαγγα έφυγε από τη Δάφια. Στη διχάλα της μονής Λειμώνος έστριψε μέσα από την κοιλάδα για να κυκλώσει τις θέσεις και ανέβηκε εφ' ενός ζυγού: μπροστά οδηγοί από τους ενόπλους, η εμπροσθοφυλακή, ο 3ος, ο 2ος, ο 4ος και ο 1ος λόχος. Οι γιατροί έμειναν στο μοναστήρι και η Λεσβιακή Φάλαγγα φύλαγε το πλευρό. Γύρω στις 16:30 η φάλαγγα ξαναβγήκε στον αμαξιτό δρόμο, 800 μέτρα βορειοδυτικά του Τυραννιδίου, και δέχτηκε αιφνιδιαστικά πυρά από τα υψώματα βόρεια και βορειοανατολικά. Οι λόχοι πιάστηκαν σε γραμμή 1,5 χιλιομέτρου, από τους πρόποδες της Οξείας Πέτρας ως το ύψωμα Παρθένης. Τη νύχτα η πυροβολαρχία στήθηκε πίσω από τον Παρθένη και ο 3ος λόχος έπιασε υψώματα κοντά στην Οξεία Πέτρα.",
+   "units": [
+    {
+     "id": "gr_syrm",
+     "side": "greek",
+     "name_el": "Συρμακέζης (διοίκηση)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "kalloni",
+     "status": "holding"
+    },
+    {
+     "id": "gr_man",
+     "side": "greek",
+     "name_el": "Τάγμα Μανουσάκη",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.164,
+     "lat": 39.2605,
+     "status": "holding"
+    },
+    {
+     "id": "gr_man_c3",
+     "side": "greek",
+     "name_el": "3ος Λόχος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.156,
+     "lat": 39.2595,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_man_c4",
+     "side": "greek",
+     "name_el": "4ος Λόχος (Τσάκαλος)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.168,
+     "lat": 39.2615,
+     "status": "holding"
+    },
+    {
+     "id": "gr_bty",
+     "side": "greek",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.172,
+     "lat": 39.2585,
+     "status": "firing"
+    },
+    {
+     "id": "gr_phal",
+     "side": "greek",
+     "name_el": "Λεσβιακή Φάλαγγα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.18,
+     "lat": 39.2595,
+     "status": "holding"
+    },
+    {
+     "id": "gr_bands",
+     "side": "greek",
+     "name_el": "Ένοπλες ομάδες Λεσβίων",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 26.159,
+     "lat": 39.257,
+     "status": "holding"
+    },
+    {
+     "id": "gr_pav",
+     "side": "greek",
+     "name_el": "Β΄/19ο Τάγμα (Παυλόπουλος)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "palaiokastro",
+     "status": "holding"
+    },
+    {
+     "id": "gr_melas",
+     "side": "greek",
+     "name_el": "Άγημα Μελά (πεζοναύτες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.224,
+     "lat": 39.237,
+     "status": "holding"
+    },
+    {
+     "id": "gr_navgun",
+     "side": "greek",
+     "name_el": "Ναυτικά πυροβόλα (2)",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "arisvi",
+     "status": "holding"
+    },
+    {
+     "id": "gr_arkadia",
+     "side": "greek",
+     "name_el": "«Αρκαδία»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "petra_bay",
+     "status": "firing"
+    },
+    {
+     "id": "tr_gani",
+     "side": "turkish",
+     "name_el": "Αμπντούλ Γκανί",
+     "type": "hq",
+     "echelon": "detachment",
+     "lon": 26.199,
+     "lat": 39.282,
+     "status": "holding"
+    },
+    {
+     "id": "tr_reg",
+     "side": "turkish",
+     "name_el": "Τάγμα τακτικών (Β΄/18ο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.196,
+     "lat": 39.279,
+     "status": "holding"
+    },
+    {
+     "id": "tr_camp",
+     "side": "turkish",
+     "name_el": "Στρατόπεδο Κλαπάδου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "klapados",
+     "status": "holding"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Λόχοι εφέδρων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "palaiofilia",
+     "status": "firing"
+    },
+    {
+     "id": "tr_cov_s",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Καλλονής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.186,
+     "lat": 39.266,
+     "status": "firing"
+    },
+    {
+     "id": "tr_cov_n",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Αγ. Παρασκευής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.206,
+     "lat": 39.262,
+     "status": "holding"
+    },
+    {
+     "id": "tr_gend",
+     "side": "turkish",
+     "name_el": "Χωροφυλακή",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lafionas",
+     "status": "holding"
+    },
+    {
+     "id": "tr_irr",
+     "side": "turkish",
+     "name_el": "Άτακτοι (φενταήδες)",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "kapi",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_man",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       26.192,
+       39.247
+      ],
+      [
+       26.185,
+       39.246
+      ],
+      [
+       26.1724,
+       39.248
+      ],
+      [
+       26.165,
+       39.253
+      ],
+      [
+       26.164,
+       39.2605
+      ]
+     ]
+    },
+    {
+     "unit": "gr_bty",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       26.197,
+       39.245
+      ],
+      [
+       26.185,
+       39.246
+      ],
+      [
+       26.178,
+       39.252
+      ],
+      [
+       26.172,
+       39.2585
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       26.155,
+       39.258
+      ],
+      [
+       26.163,
+       39.26
+      ],
+      [
+       26.171,
+       39.262
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "fortified",
+     "via": [
+      "oxeia_petra",
+      "palaiofilia",
+      "skoteino",
+      "klapados"
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "kalloni",
+     "dafia",
+     "arisvi",
+     "palaiokastro",
+     "agia_paraskevi",
+     "leimonos",
+     "tyrannidi",
+     "parthenis"
+    ],
+    "turkish": [
+     "oxeia_petra",
+     "palaiofilia",
+     "skoteino",
+     "klapados",
+     "filia",
+     "stypsi",
+     "lafionas",
+     "petra"
+    ]
+   },
+   "hot": [
+    "tyrannidi",
+    "parthenis"
+   ],
+   "frame": [
+    "dafia",
+    "leimonos",
+    "tyrannidi",
+    "oxeia_petra",
+    "palaiofilia",
+    "klapados",
+    "filia",
+    "petsofas",
+    "petra_bay"
+   ]
+  },
+  {
+   "date_os": "1912-12-06",
+   "time": "12:00",
+   "time_el": "μεσημέρι ως τη νύχτα 6/7 Δεκεμβρίου",
+   "title_el": "Παλαιοφίλια, Πετσοφάς, Οξεία Πέτρα",
+   "text_el": "Ανήμερα του Αγίου Νικολάου η μάχη φούντωσε, με την πυροβολαρχία πίσω από τον Παρθένη και τα πλοία να βάλλουν από τον όρμο της Πέτρας. Το μεσημέρι ο 3ος λόχος κατέλαβε τα υψώματα Παλαιοφίλια (Ερυμοπύλαια) και η οθωμανική γραμμή κλονίστηκε. Μια οθωμανική αντεπίθεση από τα ανατολικά, που ζητούσε να σωπάσει τα πυροβόλα, αποκρούστηκε από τη Λεσβιακή Φάλαγγα. Δεξιά, το τάγμα Παυλόπουλου και το άγημα του Μελά ξεκίνησαν από το Παλαιόκαστρο, ανέβηκαν από τον Πετσοφά, επιτέθηκαν το μεσημέρι και ως το βράδυ έφτασαν στις παρυφές του Κλαπάδου. Στις 21:00 ο 4ος λόχος του λοχαγού Τσάκαλου συγκεντρώθηκε στη μονή Λειμώνος και, ύστερα από πέντε ώρες νυχτερινής πορείας, πήρε την κορυφή της Οξείας Πέτρας πάνω από τη Φίλια.",
+   "units": [
+    {
+     "id": "gr_syrm",
+     "side": "greek",
+     "name_el": "Συρμακέζης (διοίκηση)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "petsofas",
+     "status": "holding"
+    },
+    {
+     "id": "gr_man",
+     "side": "greek",
+     "name_el": "Τάγμα Μανουσάκη",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.164,
+     "lat": 39.2605,
+     "status": "holding"
+    },
+    {
+     "id": "gr_man_c3",
+     "side": "greek",
+     "name_el": "3ος Λόχος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "palaiofilia",
+     "status": "holding"
+    },
+    {
+     "id": "gr_man_c4",
+     "side": "greek",
+     "name_el": "4ος Λόχος (Τσάκαλος)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "oxeia_petra",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_bty",
+     "side": "greek",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.172,
+     "lat": 39.2585,
+     "status": "firing"
+    },
+    {
+     "id": "gr_phal",
+     "side": "greek",
+     "name_el": "Λεσβιακή Φάλαγγα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.18,
+     "lat": 39.2595,
+     "status": "holding"
+    },
+    {
+     "id": "gr_bands",
+     "side": "greek",
+     "name_el": "Ένοπλες ομάδες Λεσβίων",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 26.159,
+     "lat": 39.257,
+     "status": "holding"
+    },
+    {
+     "id": "gr_pav",
+     "side": "greek",
+     "name_el": "Β΄/19ο Τάγμα (Παυλόπουλος)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.193,
+     "lat": 39.276,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_melas",
+     "side": "greek",
+     "name_el": "Άγημα Μελά (πεζοναύτες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.203,
+     "lat": 39.278,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_navgun",
+     "side": "greek",
+     "name_el": "Ναυτικά πυροβόλα (2)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.206,
+     "lat": 39.257,
+     "status": "firing"
+    },
+    {
+     "id": "gr_arkadia",
+     "side": "greek",
+     "name_el": "«Αρκαδία»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "petra_bay",
+     "status": "firing"
+    },
+    {
+     "id": "tr_gani",
+     "side": "turkish",
+     "name_el": "Αμπντούλ Γκανί",
+     "type": "hq",
+     "echelon": "detachment",
+     "lon": 26.199,
+     "lat": 39.284,
+     "status": "holding"
+    },
+    {
+     "id": "tr_reg",
+     "side": "turkish",
+     "name_el": "Τάγμα τακτικών (Β΄/18ο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.196,
+     "lat": 39.281,
+     "status": "holding"
+    },
+    {
+     "id": "tr_camp",
+     "side": "turkish",
+     "name_el": "Στρατόπεδο Κλαπάδου",
+     "type": "fort",
+     "echelon": "fort",
+     "at": "klapados",
+     "status": "besieged"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Λόχοι εφέδρων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "skoteino",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cov_s",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Καλλονής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.188,
+     "lat": 39.274,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_cov_n",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Αγ. Παρασκευής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.204,
+     "lat": 39.285,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_gend",
+     "side": "turkish",
+     "name_el": "Χωροφυλακή",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lafionas",
+     "status": "holding"
+    },
+    {
+     "id": "tr_irr",
+     "side": "turkish",
+     "name_el": "Άτακτοι (φενταήδες)",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "kapi",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_man_c3",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       26.156,
+       39.2595
+      ],
+      [
+       26.157,
+       39.265
+      ],
+      [
+       26.16,
+       39.27
+      ]
+     ]
+    },
+    {
+     "unit": "gr_man_c4",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       26.1724,
+       39.248
+      ],
+      [
+       26.161,
+       39.25
+      ],
+      [
+       26.15,
+       39.251
+      ],
+      [
+       26.152,
+       39.256
+      ]
+     ]
+    },
+    {
+     "unit": "gr_pav",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       26.218,
+       39.2348
+      ],
+      [
+       26.2078,
+       39.253
+      ],
+      [
+       26.199,
+       39.266
+      ],
+      [
+       26.193,
+       39.276
+      ]
+     ]
+    },
+    {
+     "unit": "gr_melas",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       26.224,
+       39.237
+      ],
+      [
+       26.211,
+       39.255
+      ],
+      [
+       26.207,
+       39.268
+      ],
+      [
+       26.203,
+       39.278
+      ]
+     ]
+    },
+    {
+     "unit": "tr_cov_s",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       26.186,
+       39.266
+      ],
+      [
+       26.183,
+       39.261
+      ]
+     ]
+    },
+    {
+     "unit": "tr_res",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "palaiofilia",
+      "skoteino"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       26.152,
+       39.256
+      ],
+      [
+       26.16,
+       39.27
+      ],
+      [
+       26.176,
+       39.27
+      ],
+      [
+       26.193,
+       39.276
+      ],
+      [
+       26.205,
+       39.279
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       26.18,
+       39.279
+      ],
+      [
+       26.188,
+       39.281
+      ],
+      [
+       26.1959,
+       39.2847
+      ],
+      [
+       26.208,
+       39.287
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "oxeia_petra",
+     "palaiofilia",
+     "parthenis",
+     "tyrannidi",
+     "leimonos",
+     "petsofas",
+     "dafia",
+     "kalloni",
+     "arisvi",
+     "palaiokastro"
+    ],
+    "turkish": [
+     "klapados",
+     "stypsi",
+     "lafionas",
+     "petra"
+    ]
+   },
+   "hot": [
+    "palaiofilia",
+    "oxeia_petra",
+    "petsofas"
+   ],
+   "frame": [
+    "filia",
+    "oxeia_petra",
+    "palaiofilia",
+    "skoteino",
+    "klapados",
+    "petsofas",
+    "leimonos",
+    "palaiokastro"
+   ]
+  },
+  {
+   "date_os": "1912-12-07",
+   "time": "14:25",
+   "time_el": "13:00 – 00:30",
+   "title_el": "Συνάντηση, έφοδος, αίτηση παράδοσης",
+   "text_el": "Τη νύχτα στο οθωμανικό στρατόπεδο επικράτησε αναστάτωση: άλλοι αξιωματικοί ήθελαν παράδοση, άλλοι αντίσταση, και πολλοί λιποτακτούσαν. Το πρωί τα πλοία από τον όρμο της Πέτρας χτύπησαν το Σκοτεινοβούνι από τον βορρά. Οι Οθωμανοί ζήτησαν συνάντηση και γύρω στη 13:00 ο Συρμακέζης με τον επιτελάρχη λοχαγό Βερνάρδο είδαν τον Γκανί και τον Κεμάλ αγά στον δρόμο κάτω από τον Κλαπάδο, χωρίς αποτέλεσμα. Στις 14:25 διατάχθηκε πυρ σε όλο το μέτωπο, με πυροβόλα και πολυβόλα Μαξίμ. Το τάγμα Παυλόπουλου ανέβηκε προς την κορυφή του Σκοτεινοβουνίου και γύρω στις 15:00 ο Κλαπάδος έπεσε. Στις 22:00 ο ανθυπολοχαγός Κεμάλ ζήτησε κατάπαυση του πυρός και μισή ώρα μετά τα μεσάνυχτα έφερε αίτηση παράδοσης με τις υπογραφές όλων των αξιωματικών.",
+   "units": [
+    {
+     "id": "gr_syrm",
+     "side": "greek",
+     "name_el": "Συρμακέζης (διοίκηση)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "petsofas",
+     "status": "holding"
+    },
+    {
+     "id": "gr_man",
+     "side": "greek",
+     "name_el": "Τάγμα Μανουσάκη",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.17,
+     "lat": 39.268,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_man_c3",
+     "side": "greek",
+     "name_el": "3ος Λόχος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "palaiofilia",
+     "status": "holding"
+    },
+    {
+     "id": "gr_man_c4",
+     "side": "greek",
+     "name_el": "4ος Λόχος (Τσάκαλος)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "oxeia_petra",
+     "status": "holding"
+    },
+    {
+     "id": "gr_bty",
+     "side": "greek",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.172,
+     "lat": 39.2585,
+     "status": "firing"
+    },
+    {
+     "id": "gr_phal",
+     "side": "greek",
+     "name_el": "Λεσβιακή Φάλαγγα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.18,
+     "lat": 39.2595,
+     "status": "holding"
+    },
+    {
+     "id": "gr_bands",
+     "side": "greek",
+     "name_el": "Ένοπλες ομάδες Λεσβίων",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 26.166,
+     "lat": 39.264,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_pav",
+     "side": "greek",
+     "name_el": "Β΄/19ο Τάγμα (Παυλόπουλος)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "skoteino",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_melas",
+     "side": "greek",
+     "name_el": "Άγημα Μελά (πεζοναύτες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "klapados",
+     "status": "attacking"
+    },
+    {
+     "id": "gr_navgun",
+     "side": "greek",
+     "name_el": "Ναυτικά πυροβόλα (2)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.206,
+     "lat": 39.257,
+     "status": "firing"
+    },
+    {
+     "id": "gr_arkadia",
+     "side": "greek",
+     "name_el": "«Αρκαδία»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "petra_bay",
+     "status": "firing"
+    },
+    {
+     "id": "tr_gani",
+     "side": "turkish",
+     "name_el": "Αμπντούλ Γκανί",
+     "type": "hq",
+     "echelon": "detachment",
+     "lon": 26.2,
+     "lat": 39.293,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_reg",
+     "side": "turkish",
+     "name_el": "Τάγμα τακτικών (Β΄/18ο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.206,
+     "lat": 39.296,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Λόχοι εφέδρων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.191,
+     "lat": 39.293,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_cov_s",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Καλλονής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.196,
+     "lat": 39.296,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_cov_n",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Αγ. Παρασκευής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.21,
+     "lat": 39.291,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_gend",
+     "side": "turkish",
+     "name_el": "Χωροφυλακή",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "lafionas",
+     "status": "holding"
+    },
+    {
+     "id": "tr_irr",
+     "side": "turkish",
+     "name_el": "Άτακτοι (φενταήδες)",
+     "type": "irregulars",
+     "echelon": "group",
+     "at": "kapi",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_pav",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       26.193,
+       39.276
+      ],
+      [
+       26.186,
+       39.277
+      ],
+      [
+       26.18,
+       39.279
+      ]
+     ]
+    },
+    {
+     "unit": "gr_melas",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       26.203,
+       39.278
+      ],
+      [
+       26.1959,
+       39.2847
+      ]
+     ]
+    },
+    {
+     "unit": "tr_reg",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       26.196,
+       39.281
+      ],
+      [
+       26.206,
+       39.296
+      ],
+      [
+       26.214,
+       39.304
+      ]
+     ]
+    },
+    {
+     "unit": "tr_res",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       26.18,
+       39.279
+      ],
+      [
+       26.191,
+       39.293
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       26.152,
+       39.256
+      ],
+      [
+       26.16,
+       39.27
+      ],
+      [
+       26.18,
+       39.279
+      ],
+      [
+       26.188,
+       39.286
+      ],
+      [
+       26.1959,
+       39.2847
+      ],
+      [
+       26.21,
+       39.285
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "klapados",
+     "skoteino",
+     "palaiofilia",
+     "oxeia_petra",
+     "petsofas",
+     "parthenis",
+     "tyrannidi",
+     "leimonos",
+     "dafia"
+    ],
+    "turkish": [
+     "stypsi",
+     "lafionas",
+     "petra"
+    ]
+   },
+   "hot": [
+    "klapados",
+    "skoteino"
+   ],
+   "frame": [
+    "filia",
+    "oxeia_petra",
+    "skoteino",
+    "klapados",
+    "petsofas",
+    "stypsi",
+    "lafionas",
+    "petra_bay"
+   ]
+  },
+  {
+   "date_os": "1912-12-08",
+   "time": "08:00",
+   "title_el": "Η παράδοση στον Πετσοφά",
+   "text_el": "Στις 08:00 της 8ης Δεκεμβρίου ο υπαξιωματικός Τζάνες του αγήματος, με τέσσερις ναύτες και λευκή σημαία, συνάντησε τους απεσταλμένους στη βρύση της Βίγλας, και στον Πετσοφά υπογράφηκε το πρωτόκολλο: για τους Οθωμανούς ο μουλαζίμ Κεμάλ και ο γιατρός του τάγματος, για τους Έλληνες ο Βερνάρδος και ο Μελάς. Η παράδοση ήταν χωρίς όρους. Από το μεσημέρι οι Οθωμανοί παρέδωσαν τα όπλα στον Κλαπάδο, 1.800 με 2.000 άνδρες. Άλλοι 205, χωροφύλακες και άτακτοι, κατέβηκαν με λευκή σημαία στην παραλία της Πέτρας και παραδόθηκαν στον κυβερνήτη της «Αρκαδίας». Περίπου 1.500 αιχμάλωτοι στάλθηκαν από τον Μόλυβο στον Πειραιά. Οι Έλληνες είχαν 9 νεκρούς και 81 τραυματίες. Ως τις 24 Δεκεμβρίου ελευθερώθηκε και το τελευταίο χωριό.",
+   "units": [
+    {
+     "id": "gr_syrm",
+     "side": "greek",
+     "name_el": "Συρμακέζης (διοίκηση)",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "petsofas",
+     "status": "holding"
+    },
+    {
+     "id": "gr_man",
+     "side": "greek",
+     "name_el": "Τάγμα Μανουσάκη",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.176,
+     "lat": 39.274,
+     "status": "holding"
+    },
+    {
+     "id": "gr_man_c3",
+     "side": "greek",
+     "name_el": "3ος Λόχος",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "palaiofilia",
+     "status": "holding"
+    },
+    {
+     "id": "gr_man_c4",
+     "side": "greek",
+     "name_el": "4ος Λόχος (Τσάκαλος)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "oxeia_petra",
+     "status": "holding"
+    },
+    {
+     "id": "gr_bty",
+     "side": "greek",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.172,
+     "lat": 39.2585,
+     "status": "holding"
+    },
+    {
+     "id": "gr_phal",
+     "side": "greek",
+     "name_el": "Λεσβιακή Φάλαγγα",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.18,
+     "lat": 39.2595,
+     "status": "holding"
+    },
+    {
+     "id": "gr_bands",
+     "side": "greek",
+     "name_el": "Ένοπλες ομάδες Λεσβίων",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 26.166,
+     "lat": 39.264,
+     "status": "holding"
+    },
+    {
+     "id": "gr_pav",
+     "side": "greek",
+     "name_el": "Β΄/19ο Τάγμα (Παυλόπουλος)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "at": "skoteino",
+     "status": "holding"
+    },
+    {
+     "id": "gr_melas",
+     "side": "greek",
+     "name_el": "Άγημα Μελά (πεζοναύτες)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "klapados",
+     "status": "holding"
+    },
+    {
+     "id": "gr_navgun",
+     "side": "greek",
+     "name_el": "Ναυτικά πυροβόλα (2)",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 26.206,
+     "lat": 39.257,
+     "status": "holding"
+    },
+    {
+     "id": "gr_arkadia",
+     "side": "greek",
+     "name_el": "«Αρκαδία»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "petra_bay",
+     "status": "holding"
+    },
+    {
+     "id": "tr_gani",
+     "side": "turkish",
+     "name_el": "Αμπντούλ Γκανί",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "klapados",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_reg",
+     "side": "turkish",
+     "name_el": "Τάγμα τακτικών (Β΄/18ο)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 26.199,
+     "lat": 39.287,
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_res",
+     "side": "turkish",
+     "name_el": "Λόχοι εφέδρων",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.192,
+     "lat": 39.287,
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_cov_s",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Καλλονής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.195,
+     "lat": 39.29,
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_cov_n",
+     "side": "turkish",
+     "name_el": "Τμήμα κάλυψης Αγ. Παρασκευής",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 26.201,
+     "lat": 39.282,
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_gend",
+     "side": "turkish",
+     "name_el": "Χωροφυλακή",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "petra",
+     "status": "surrendered"
+    },
+    {
+     "id": "tr_irr",
+     "side": "turkish",
+     "name_el": "Άτακτοι (φενταήδες)",
+     "type": "irregulars",
+     "echelon": "group",
+     "lon": 26.173,
+     "lat": 39.323,
+     "status": "surrendered"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_gend",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "lafionas",
+      "petra"
+     ]
+    },
+    {
+     "unit": "tr_reg",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       26.206,
+       39.296
+      ],
+      [
+       26.199,
+       39.287
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "klapados",
+     "skoteino",
+     "petsofas",
+     "palaiofilia",
+     "oxeia_petra",
+     "filia",
+     "tyrannidi",
+     "parthenis",
+     "leimonos",
+     "dafia",
+     "kalloni",
+     "stypsi",
+     "lafionas",
+     "petra"
+    ],
+    "turkish": []
+   },
+   "hot": [
+    "petsofas",
+    "klapados",
+    "petra"
+   ],
+   "frame": [
+    "klapados",
+    "petsofas",
+    "stypsi",
+    "lafionas",
+    "petra",
+    "petra_bay",
+    "filia",
+    "kalloni"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Lesbos (1912) (en.wikipedia; after Hall, Erickson, Kargakos and the Hellenic Army General Staff's Επίτομη Ιστορία)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Lesbos_(1912)"
+  },
+  {
+   "title": "Απελευθέρωση της Λέσβου (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/Απελευθέρωση_της_Λέσβου"
+  },
+  {
+   "title": "110 χρόνια από τη μάχη του Κλαπάδου (stonisi.gr): forces, columns, companies and day-by-day times",
+   "url": "https://www.stonisi.gr/post/48938/110-xronia-apo-th-maxh-toy-klapadoy"
+  },
+  {
+   "title": "8 Δεκέμβρη, η απελευθέρωση της Λέσβου (lesvosnews.net)",
+   "url": "https://www.lesvosnews.net/articles/news-categories/afieromata/8-dekembri-i-apeleytherosi-tis-lesboy"
+  },
+  {
+   "title": "Μ. Μπεκιάρης, Τα «φόβια» της Λέσβου 1912 (lesvosnews.net; from the ΓΕΣ/ΔΙΣ Balkan Wars archive)",
+   "url": "https://www.lesvosnews.net/articles/news-categories/taxidi-sto-hthes/ta-fobia-tis-lesboy-1912"
+  },
+  {
+   "title": "113 χρόνια από τη μάχη του Κλαπάδου (lesvosnews.net)",
+   "url": "https://www.lesvosnews.net/articles/news-categories/istorikes-selides/113-hronia-apo-ti-mahi-toy-klapadoy-1912-2014"
+  },
+  {
+   "title": "Ιστορικό της μάχης του Κλαπάδου Στύψης Λέσβου (lesvospost.com; after Σ. Αναγνώστου, stipsi.gr, lesvosoldies.gr)",
+   "url": "https://www.lesvospost.com/2019/12/8-1912.html"
+  },
+  {
+   "title": "Ελευθέρια Λέσβου 1912 (nealesvou.gr; Α. Καλαργαλής, with Ν. Παρίτσης's eyewitness report of 7–8 December)",
+   "url": "https://nealesvou.gr/eleftheria-lesvou-1912/"
+  },
+  {
+   "title": "8 Νοεμβρίου 1912: το «Αβέρωφ» μπαίνει στο λιμάνι (stoxos.gr)",
+   "url": "https://www.stoxos.gr/2021/11/8-1912.html?m=1"
+  },
+  {
+   "title": "Απ' τα ψηλά: Η Μάχη του Κλαπάδου (blog chronology)",
+   "url": "http://onthehights.blogspot.com/2011/02/blog-post_25.html"
+  },
+  {
+   "title": "Α. Φραγκούλης, Η απελευθέρωση της Λέσβου (emprosnet.gr)",
+   "url": "https://www.emprosnet.gr/apopseis-all/i-apeleftherosi-tis-lesvou-8-11-1912-202211280758"
+  },
+  {
+   "title": "8 Δεκεμβρίου 1912: Η Λέσβος αποτινάσσει τον οθωμανικό ζυγό (in.gr)",
+   "url": "https://www.in.gr/2020/12/08/stories/8-dekemvriou-1912-lesvos-apotinassei-ton-othomaniko-zygo/"
+  },
+  {
+   "title": "8 Δεκεμβρίου 1912: απελευθέρωση της Λέσβου (cna.gr)",
+   "url": "https://www.cna.gr/stories/8-dekemvrioy-1912-apeleytherosi-tis-lesvoy/"
+  },
+  {
+   "title": "Ύψωμα «Τυραννίδι» (ecoschools.gr)",
+   "url": "https://www.ecoschools.gr/school-news/2026/upsoma-tyrannidi-edo-sfragistike-eleytheria-tis-lesvoy"
+  },
+  {
+   "title": "Hellenic Army General Staff, liberation of Lesbos",
+   "url": "https://army.gr/en/?p=38921"
+  },
+  {
+   "title": "Hellenic Navy, Battleship G. Averof history",
+   "url": "https://averof.hellenicnavy.gr/en/?p=8034"
+  },
+  {
+   "title": "OpenStreetMap Nominatim (coordinates)",
+   "url": "https://nominatim.openstreetmap.org/"
+  }
+ ],
+ "date_notes": "Landing: events.json w1_lesbos_landing has date_os 1912-11-07 (the printed '7-11-12') and history_date_os 1912-11-08. The story follows 8 Nov OS (21 Nov NS) for the arrival and landing: en.wiki ('21 November [O.S. 8 November]', 07:00), lesvosnews.net, stoxos.gr, in.gr, cna.gr, the Hellenic Army page and the Navy page; the fleet left Moudros on the evening of 7 Nov (lesvospost.com), so the printed 7 Nov is the sailing day. en.wiki's own sailing date '7 November [O.S. 20 November]' is internally inconsistent; the Navy page says the ships sailed on the morning of 8 Nov. Times on 8 Nov: arrival 07:00 (stoxos.gr, lesvosnews.net, en.wiki); ultimatum 'within three hours' (stoxos.gr) or 'two hours' (el.wiki); delegation on Averof about 10:30 (stoxos.gr); landing 12:30 (official account) or 13:30 (newspaper Λέσβος); flag at 14:00 (army.gr). Plomari: taken 10 Nov (lesvosnews.net, in.gr, cna.gr); en.wiki says the naval infantry on Makedonia could not land at Plomari on 10 Nov because of the sea and went on to Chios. Kountouriotis left on the evening of 8 Nov, for Chios (stoxos.gr) or Thessaloniki (lesvosnews 'φόβια'). Reinforcements 28 Nov–1 Dec and Syrmakezis's command from 1 Dec (en.wiki 14 Dec NS; stonisi.gr); el.wiki has the advance begin on 30 Nov (the Lesbian Phalanx entered Pamfila that day); the onthehights chronology has the columns at Lambou Myloi and Thermi on 2 Dec and moving on 3 Dec, as en.wiki (16 Dec NS) and stonisi.gr. Day-by-day fighting follows stonisi.gr (3, 4, 5, 6 Dec) and Paritsis (7–8 Dec). Battle dates elsewhere: '5–8 Dec' (in.gr, cna.gr, lesvosnews 113), '6–8 Dec' (el.wiki), '6–7 Dec' (emprosnet). Skoteinovouni: the onthehights blog and lesvosnews.net put its capture at 14:00 on 6 Dec; Paritsis has the Pavlopoulos battalion advancing on its summit on 7 Dec after the ships shelled it, so step 8 leaves it out of 'held' and step 9 gives it to the Greeks. Klapados village: right column at its outskirts by the evening of 6 Dec (stonisi.gr); taken about 15:00 on 7 Dec (Paritsis); 'edge of the village' on the evening of 7 Dec (lesvosnews.net). Parley on 7 Dec: 11:00 (blog), about 13:00 (Paritsis, stonisi.gr); fire resumed 14:00 (en.wiki, blog), 14:25 (Paritsis), 14:30 (stonisi.gr); emprosnet puts the white flag at about 14:00. Request: 22:00 (en.wiki, blog, stonisi.gr), signed letter at 00:30 (stonisi.gr). Surrender signed 08:00 on 8 Dec OS = 21 Dec NS (en.wiki, stonisi.gr, blog, lesvosnews.net); the battle card's numbers note says Krassas gives 6 Dec OS; events.json's result reads 'resistance ended 6–8 Dec OS'. Place of signing: Petsofas (most sources) or Tyrannidi (some lesvosnews/ecoschools texts); Paritsis has the envoys meet at the spring of Vigla. The last villages: Antissa on 18 Dec (stonisi.gr), Anemotia on 24 Dec (lesvosnews 113).",
+ "notes": "Forces. Greek: Manousakis's reservist battalion 1,096 men (stoxos.gr, lesvosnews.net; en.wiki: 15 officers and 1,019 men, raised in Athens and joined on the way) and Melas's 300 marines (same); en.wiki and the card give about 1,600 at first, el.wiki 1,400. Reinforcements (stonisi.gr, lesvosnews.net): II/19th Battalion under Major Pavlopoulos (21 officers, 1,038 men), the Lesbian Phalanx (210; el.wiki: 37th company of the 7th depot regiment under Lt Periklis Dritsas), a 165-man company of the 7th Regiment's depot (not drawn separately; its place in the columns is not given), marines, 94 sailors with two naval guns, a mountain battery of six 75 mm Krupp guns; total 3,175 and 8 guns, 300 marines on police duty (en.wiki, stonisi.gr). Column composition after stonisi.gr: left (Manousakis's battalion, the battery, the Phalanx in reserve), right (Pavlopoulos, Melas, sailors, naval guns). Ottoman: 3,600 of whom 1,600 regulars, II/18th Infantry battalion (en.wiki); 1,314 = 650 regulars + 514 reservists of the Mytilene, Molyvos, Parakoila and Sigri companies + 150 gendarmes (stonisi.gr); about 2,000 (lesvospost, lesvosnews, Krassas); 1,500 regulars, 1,800 reservists and 700 irregulars (emprosnet). Prisoners 1,800–2,000 (Paritsis), about 1,500 (el.wiki, lesvosnews), 1,330 to Piraeus (stonisi.gr). Greek dead: 9 (1 officer, 8 men) and 81 wounded (en.wiki, stonisi.gr); 1 officer, 16 men, 4 sailors and a monk of Leimonos (lesvospost, lesvosnews); 15 incl. Sub-Lt Menoudakos (el.wiki). Turkish sources via stonisi.gr: 29 dead, 32 wounded. Syrmakezis: Apollodoros, lieutenant-colonel (stonisi.gr, el.wiki, the bust on Tyrannidi); 'Apostolos' in the blog and one lesvosnews text; 'colonel' in en.wiki and the card. Placements. The four Ottoman reserve companies are drawn as one unit: at Molyvos (en.wiki puts the garrison HQ there) in steps 1–2, on the Parakoila end of the November line in step 3, at the Filia outpost in steps 4–5 and on the western heights from step 6; which company held which post is not known. The cover detachments on the Kalloni–Lambou Myloi and Agia Paraskevi–Komi–Pigi roads (stonisi.gr) are drawn at the November outposts of Arisvi and Agia Paraskevi (lesvosnews 'φόβια') before they move forward. Gendarmes are drawn at Lafionas between Petra and Klapados in December; the irregulars at Kapi, where 500 men gathered on 21 Nov, until the 205 who surrendered at Petra on 8 Dec (Paritsis). The Ottoman retreat route from Mytilene follows the main road by Lambou Myloi and Kalloni (schematic). In step 2 the withdrawing column is drawn near Lambou Myloi at about 14:00. Approximate places: Kamenos Dasos/Alygarokampos and Saitari (no gazetteer entry; placed on the named roads), Katsaras, Palaiokastro (500 m N of Arisvi), Tyrannidi (800 m N of Leimonos), Parthenis, Oxeia Petra, Palaiofilia and Skoteinovouni (from the descriptions: the left column regained the road 800 m NW of Tyrannidi and lined 1.5 km from the foot of Oxeia Petra to Parthenis under fire from the N and NE; Oxeia Petra lies left of the Kalloni–Filia road and is the summit near Filia; the fighting ran from Petsofas to Skoteinovouni, whose north slope the ships off Petra could reach). The 'mills before Agia Paraskevi' of 3 Dec are drawn 3 km south-east of the village. Company positions within the left column (3rd and 4th drawn apart, the 1st and 2nd as the battalion) and the HQ positions (Mesa 3 Dec, Kalloni 4–5 Dec, Petsofas 6–8 Dec) are schematic; Syrmakezis received an envoy at Kalloni on 5 Dec (blog) and met Gani on the road below Klapados on 7 Dec (Paritsis). Ships: the ships off Petra are drawn as Arkadia (its captain Chatzikyriakos took the surrender at Petra on 8 Dec; it shelled Molyvos on 2 Dec); other vessels there are not named. Torpedo boat 14 was at Petra on 9 Nov and left at night. Ship spacing off Mytilene is widened so the symbols can be told apart. The fleet's track from Moudros round the north of Lesbos is schematic. The Ottoman fortified line Oxeia Petra–Palaiofilia–Skoteinovouni–Klapados stands for the camp works of 1911 (stonisi.gr) and is schematic. The November front Parakoila–Arisvi–Agia Paraskevi–Napi–Kapi follows the line Parakoila–Lepetymnos with outposts at Napi, Agia Paraskevi and Arisvi (lesvosnews 'φόβια'); it stops at Kapi rather than the Lepetymnos summit. Mantamados (seized by its people on 22 Nov and then encircled) and Eresos are left out of 'held' in step 3."
+}

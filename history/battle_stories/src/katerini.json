@@ -1,0 +1,1857 @@
+{
+ "id": "katerini",
+ "title_el": "Κατερίνη: η μάχη στο Κολοκούρι και η απελευθέρωση",
+ "subtitle_el": "Πιερία · 13–19 Οκτωβρίου 1912",
+ "cover_el": "Ενώ ο κύριος όγκος του ελληνικού στρατού στρεφόταν από την Κοζάνη προς τη Βέροια, η 7η Μεραρχία πέρασε αμαχητί τα στενά της Πέτρας, ανάμεσα στον Όλυμπο και στα Πιέρια, και κατέβηκε στον κάμπο της Πιερίας. Στις 15 Οκτωβρίου 1912 έπεσε σε οθωμανική ενέδρα στο Κολοκούρι, όπου σκοτώθηκε ο αντισυνταγματάρχης Δημήτριος Σβορώνος, και το επόμενο πρωί μπήκε χωρίς μάχη στην Κατερίνη. Η πόλη και η ακτή της έδωσαν στον στρατό τον παραλιακό δρόμο και θαλάσσιο ανεφοδιασμό, και η μεραρχία συνέχισε προς τον Αλιάκμονα, τη Γιδά και τη Θεσσαλονίκη.",
+ "war": 1,
+ "event_ids": [
+  "w1_petra",
+  "w1_katerini"
+ ],
+ "card_id": "w1_katerini",
+ "site": "kolokouri",
+ "sides": [
+  {
+   "key": "greek",
+   "name_el": "7η Μεραρχία",
+   "commander_el": "Συνταγματάρχης Κλεομένης Κλεομένους"
+  },
+  {
+   "key": "turkish",
+   "name_el": "Οθωμανικό απόσπασμα Κατερίνης",
+   "commander_el": "Συνταγματάρχης Σουκρού μπέης"
+  }
+ ],
+ "places": [
+  {
+   "id": "meluna",
+   "name_el": "Μελούνα",
+   "kind": "pass",
+   "lon": 22.2511,
+   "lat": 39.8498,
+   "src": "osm"
+  },
+  {
+   "id": "elassona",
+   "name_el": "Ελασσόνα",
+   "kind": "town",
+   "lon": 22.1886,
+   "lat": 39.8947,
+   "src": "el.wiki"
+  },
+  {
+   "id": "servia",
+   "name_el": "Σέρβια",
+   "kind": "town",
+   "lon": 21.999,
+   "lat": 40.1846,
+   "src": "osm"
+  },
+  {
+   "id": "olympus",
+   "name_el": "Όλυμπος",
+   "kind": "mountain",
+   "lon": 22.35,
+   "lat": 40.0833,
+   "src": "el.wiki"
+  },
+  {
+   "id": "pythio",
+   "name_el": "Πύθιο",
+   "kind": "village",
+   "lon": 22.2325,
+   "lat": 40.0654,
+   "src": "osm"
+  },
+  {
+   "id": "agios_dimitrios",
+   "name_el": "Άγιος Δημήτριος",
+   "kind": "village",
+   "lon": 22.2314,
+   "lat": 40.1558,
+   "src": "el.wiki"
+  },
+  {
+   "id": "petra_pass",
+   "name_el": "Στενά Πέτρας",
+   "kind": "pass",
+   "lon": 22.245,
+   "lat": 40.185,
+   "src": "εκτίμηση: ανάμεσα στον Άγιο Δημήτριο, που η el.wiki τοποθετεί «στα Στενά της Πέτρας», και στο χωριό Πέτρα (el.wiki)",
+   "approx": true
+  },
+  {
+   "id": "petra",
+   "name_el": "Πέτρα",
+   "kind": "village",
+   "lon": 22.2622,
+   "lat": 40.2131,
+   "src": "el.wiki"
+  },
+  {
+   "id": "petra_monastery",
+   "name_el": "Μονή Πέτρας",
+   "kind": "village",
+   "lon": 22.3202,
+   "lat": 40.1981,
+   "src": "osm"
+  },
+  {
+   "id": "karakoli",
+   "name_el": "Καρακόλι Πέτρας (φυλάκιο)",
+   "kind": "camp",
+   "lon": 22.318,
+   "lat": 40.21,
+   "src": "εκτίμηση: «βόρεια της Μονής Πέτρας» (odelalis.gr)· Μονή Πέτρας (osm), Φωτεινά (el.wiki)",
+   "approx": true
+  },
+  {
+   "id": "lofos",
+   "name_el": "Ζιάζιακος (Λόφος)",
+   "kind": "village",
+   "lon": 22.3806,
+   "lat": 40.2442,
+   "src": "el.wiki"
+  },
+  {
+   "id": "neokaisareia",
+   "name_el": "Νεοκαισάρεια",
+   "kind": "village",
+   "lon": 22.4247,
+   "lat": 40.2664,
+   "src": "el.wiki"
+  },
+  {
+   "id": "paliouria",
+   "name_el": "Παλιούρια ΒΔ του Κολοκουρίου",
+   "kind": "hill",
+   "lon": 22.455,
+   "lat": 40.2755,
+   "src": "εκτίμηση από την περιγραφή: πυκνό δάσος με παλιούρια βορειοδυτικά του χωριού, νότια του ρέματος Πέλεκα (Orthodoxia, odelalis.gr· ρέμα: osm)",
+   "approx": true
+  },
+  {
+   "id": "kolokouri",
+   "name_el": "Κολοκούρι (Σβορώνος)",
+   "kind": "village",
+   "lon": 22.4636,
+   "lat": 40.2683,
+   "src": "el.wiki"
+  },
+  {
+   "id": "pelekas",
+   "name_el": "Ρέμα Πέλεκα",
+   "kind": "river",
+   "lon": 22.4775,
+   "lat": 40.278,
+   "src": "osm"
+  },
+  {
+   "id": "kislas",
+   "name_el": "Κισλάς (στρατώνας)",
+   "kind": "camp",
+   "lon": 22.4995,
+   "lat": 40.2722,
+   "src": "εκτίμηση: σημερινό δημοτικό πάρκο στη δυτική πλευρά της πόλης (Orthodoxia· osm, στάσεις «Πάρκο»)",
+   "approx": true
+  },
+  {
+   "id": "katerini",
+   "name_el": "Κατερίνη",
+   "kind": "town",
+   "lon": 22.5084,
+   "lat": 40.2711,
+   "src": "el.wiki"
+  },
+  {
+   "id": "skala_katerinis",
+   "name_el": "Σκάλα Κατερίνης",
+   "kind": "village",
+   "lon": 22.5963,
+   "lat": 40.2677,
+   "src": "el.wiki (Παραλία Κατερίνης)"
+  },
+  {
+   "id": "korinos",
+   "name_el": "Κορινός",
+   "kind": "village",
+   "lon": 22.588,
+   "lat": 40.3155,
+   "src": "osm"
+  },
+  {
+   "id": "kitros",
+   "name_el": "Κίτρος",
+   "kind": "village",
+   "lon": 22.5777,
+   "lat": 40.3744,
+   "src": "osm"
+  },
+  {
+   "id": "eleftherochori",
+   "name_el": "Ελευθεροχώρι",
+   "kind": "village",
+   "lon": 22.5762,
+   "lat": 40.4381,
+   "src": "osm (Παλαιό Ελευθεροχώρι)"
+  },
+  {
+   "id": "skala_eleftherochoriou",
+   "name_el": "Σκάλα Ελευθεροχωρίου",
+   "kind": "sea",
+   "lon": 22.61,
+   "lat": 40.44,
+   "src": "εκτίμηση: ανοιχτά της ακτής ανατολικά του Παλαιού Ελευθεροχωρίου, κοντά στη Μεθώνη (osm)",
+   "approx": true
+  },
+  {
+   "id": "aiginio",
+   "name_el": "Λιμπάνοβο (Αιγίνιο)",
+   "kind": "village",
+   "lon": 22.5414,
+   "lat": 40.5022,
+   "src": "osm"
+  },
+  {
+   "id": "niseli_bridge",
+   "name_el": "Γέφυρα Νησελίου (Αλιάκμονας)",
+   "kind": "bridge",
+   "lon": 22.456,
+   "lat": 40.586,
+   "src": "εκτίμηση: κοίτη του Αλιάκμονα νότια του Νησελίου (osm)",
+   "approx": true
+  },
+  {
+   "id": "niseli",
+   "name_el": "Νησέλι",
+   "kind": "village",
+   "lon": 22.4603,
+   "lat": 40.5944,
+   "src": "geonames"
+  },
+  {
+   "id": "gida",
+   "name_el": "Γιδάς (Αλεξάνδρεια)",
+   "kind": "town",
+   "lon": 22.4449,
+   "lat": 40.628,
+   "src": "osm"
+  },
+  {
+   "id": "plati",
+   "name_el": "Πλατύ (σταθμός)",
+   "kind": "rail",
+   "lon": 22.535,
+   "lat": 40.6424,
+   "src": "el.wiki"
+  },
+  {
+   "id": "thessaloniki",
+   "name_el": "Θεσσαλονίκη (λιμάνι)",
+   "kind": "town",
+   "lon": 22.9353,
+   "lat": 40.6403,
+   "src": "osm"
+  }
+ ],
+ "steps": [
+  {
+   "date_os": "1912-10-13",
+   "time_el": "9–13 Οκτωβρίου· νύχτα 13/14",
+   "title_el": "Από την Ελασσόνα προς τα στενά της Πέτρας",
+   "text_el": "Η 7η Μεραρχία του συνταγματάρχη πυροβολικού Κλεομένη Κλεομένους, με το 19ο, το 20ό και το 21ο Σύνταγμα, μία μοίρα πεδινού πυροβολικού και μία μοίρα πολυβόλων, είχε μείνει εφεδρεία στη Λάρισα. Στις 9 Οκτωβρίου, ενώ οι άλλες μεραρχίες πολεμούσαν στο Σαραντάπορο, στάθμευε νότια της Μελούνας. Στις 13 Οκτωβρίου, με τον κύριο όγκο του στρατού συγκεντρωμένο στα Σέρβια και στην Κοζάνη, πήρε στην Ελασσόνα διαταγή να βαδίσει στην Κατερίνη από τα στενά της Πέτρας, ανάμεσα στον Όλυμπο και στα Πιέρια. Ξεκίνησε νύχτα και ύστερα από 11 ώρες πορείας έφτασε στη Φουσκίνα, στην αρχή της στενωπού. Στην Κατερίνη ο συνταγματάρχης Σουκρού μπέης είχε περίπου 2.000 άνδρες: τέσσερα τάγματα, μία ορειβατική πυροβολαρχία και μία ίλη ιππικού.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Στρατηγείο 7ης Μερ. (Κλεομένους)",
+     "type": "hq",
+     "echelon": "division",
+     "at": "pythio",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_20",
+     "side": "greek",
+     "name_el": "20ό Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.233,
+     "lat": 40.11,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_mg",
+     "side": "greek",
+     "name_el": "Μοίρα Πολυβόλων",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.2325,
+     "lat": 40.09,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_19",
+     "side": "greek",
+     "name_el": "19ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.226,
+     "lat": 40.042,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_art",
+     "side": "greek",
+     "name_el": "Μοίρα Πυροβολικού",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.218,
+     "lat": 40.018,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_21",
+     "side": "greek",
+     "name_el": "21ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.206,
+     "lat": 39.97,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_eng",
+     "side": "greek",
+     "name_el": "Μηχανικό Μεραρχίας",
+     "type": "engineers",
+     "echelon": "detachment",
+     "lon": 22.199,
+     "lat": 39.94,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_army",
+     "side": "greek",
+     "name_el": "Στρατιά Θεσσαλίας (κύριος όγκος)",
+     "type": "infantry",
+     "echelon": "army",
+     "at": "servia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Σουκρού μπέης",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "katerini",
+     "status": "holding"
+    },
+    {
+     "id": "tr_inf",
+     "side": "turkish",
+     "name_el": "Πεζικό (4 τάγματα)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "katerini",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "kislas",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cav",
+     "side": "turkish",
+     "name_el": "Ίλη ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "at": "kislas",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bosn",
+     "side": "turkish",
+     "name_el": "Βόσνιοι έποικοι",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "karakoli",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_21",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.2511,
+       39.8498
+      ],
+      [
+       22.1886,
+       39.8947
+      ],
+      [
+       22.206,
+       39.97
+      ]
+     ]
+    },
+    {
+     "unit": "gr_20",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.1886,
+       39.8947
+      ],
+      [
+       22.2325,
+       40.0654
+      ],
+      [
+       22.233,
+       40.11
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "meluna",
+     "elassona",
+     "servia",
+     "pythio"
+    ],
+    "turkish": [
+     "karakoli",
+     "lofos",
+     "neokaisareia",
+     "kolokouri",
+     "katerini",
+     "kislas",
+     "korinos",
+     "kitros"
+    ]
+   },
+   "hot": [
+    "elassona",
+    "petra_pass"
+   ],
+   "frame": [
+    "servia",
+    "elassona",
+    "meluna",
+    "olympus",
+    "petra_pass",
+    "karakoli",
+    "katerini"
+   ]
+  },
+  {
+   "date_os": "1912-10-15",
+   "time": "08:00",
+   "time_el": "14 Οκτωβρίου – 15 Οκτωβρίου, 08:00",
+   "title_el": "Μέσα από τα στενά, ως το καρακόλι της Πέτρας",
+   "text_el": "Την Κυριακή 14 Οκτωβρίου οι φάλαγγες ξεκίνησαν από τη Φουσκίνα και το απόγευμα τα συντάγματα μπήκαν στα στενά της Πέτρας, πλάι στον Άγιο Δημήτριο και στο χωριό Πέτρα. Οι Οθωμανοί δεν τα υπερασπίστηκαν, αν και, κατά τον ανταποκριτή Κρόφορντ Πράις, μια πολύ μικρή δύναμη θα μπορούσε να τα κρατήσει. Αντίσταση πρόβαλαν μόνο λίγοι Βόσνιοι έποικοι της Κατερίνης στην έξοδο των στενών, και έφτασαν πληροφορίες ότι στη θέση Ταχνίτσα περίμενε οθωμανικό πυροβόλο. Το πρωί της Δευτέρας 15 Οκτωβρίου, στον σταθμό της Πέτρας, ο μέραρχος εξέδωσε τη διαταγή επιχειρήσεων από το καρακόλι βόρεια της Μονής Πέτρας, με ώρα εκκίνησης τις 8 το πρωί. Την εμπροσθοφυλακή έδινε το 20ό Σύνταγμα του αντισυνταγματάρχη Δημητρίου Σβορώνου.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Στρατηγείο 7ης Μερ. (Κλεομένους)",
+     "type": "hq",
+     "echelon": "division",
+     "at": "karakoli",
+     "status": "holding"
+    },
+    {
+     "id": "gr_20_adv",
+     "side": "greek",
+     "name_el": "Εμπροσθοφυλακή 20ού",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.348,
+     "lat": 40.23,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_20",
+     "side": "greek",
+     "name_el": "20ό Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.333,
+     "lat": 40.22,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_mg",
+     "side": "greek",
+     "name_el": "Μοίρα Πολυβόλων",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.306,
+     "lat": 40.204,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_19",
+     "side": "greek",
+     "name_el": "19ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "petra_monastery",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_art",
+     "side": "greek",
+     "name_el": "Μοίρα Πυροβολικού",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.29,
+     "lat": 40.208,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_21",
+     "side": "greek",
+     "name_el": "21ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "petra",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_eng",
+     "side": "greek",
+     "name_el": "Μηχανικό Μεραρχίας",
+     "type": "engineers",
+     "echelon": "detachment",
+     "at": "petra_pass",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_bosn",
+     "side": "turkish",
+     "name_el": "Βόσνιοι έποικοι",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "lofos",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.37,
+     "lat": 40.239,
+     "status": "holding"
+    },
+    {
+     "id": "tr_inf",
+     "side": "turkish",
+     "name_el": "Πεζικό (4 τάγματα)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "paliouria",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cav",
+     "side": "turkish",
+     "name_el": "Ίλη ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "at": "neokaisareia",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Σουκρού μπέης",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "katerini",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_20",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.2314,
+       40.1558
+      ],
+      [
+       22.245,
+       40.185
+      ],
+      [
+       22.2622,
+       40.2131
+      ],
+      [
+       22.3202,
+       40.1981
+      ],
+      [
+       22.318,
+       40.21
+      ],
+      [
+       22.333,
+       40.22
+      ]
+     ]
+    },
+    {
+     "unit": "tr_bosn",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "karakoli",
+      "lofos"
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "elassona",
+     "pythio",
+     "agios_dimitrios",
+     "petra_pass",
+     "petra",
+     "petra_monastery",
+     "karakoli"
+    ],
+    "turkish": [
+     "lofos",
+     "neokaisareia",
+     "kolokouri",
+     "paliouria",
+     "katerini",
+     "kislas",
+     "kitros"
+    ]
+   },
+   "hot": [
+    "petra_pass",
+    "karakoli"
+   ],
+   "frame": [
+    "agios_dimitrios",
+    "petra_pass",
+    "petra",
+    "petra_monastery",
+    "karakoli",
+    "lofos",
+    "neokaisareia",
+    "kolokouri",
+    "katerini"
+   ]
+  },
+  {
+   "date_os": "1912-10-15",
+   "time": "14:00",
+   "title_el": "Η ενέδρα στα παλιούρια του Κολοκουρίου",
+   "text_el": "Η πορεία από τον Ζιάζιακο (Λόφο) και τη Νεοκαισάρεια έγινε χωρίς εμπόδια. Γύρω στις 2 το μεσημέρι, καθώς η εμπροσθοφυλακή του 20ού Συντάγματος πλησίαζε το Κολοκούρι, τον σημερινό Σβορώνο, δέχτηκε ξαφνικά σφοδρά πυρά από τα βορειοδυτικά του χωριού. Οι Οθωμανοί ήταν κρυμμένοι σε πυκνό δάσος από παλιούρια, και το έδαφος δεν είχε αναγνωριστεί. Ένας λόχος πανικοβλήθηκε και άρχισε να υποχωρεί. Ο διοικητής του συντάγματος, αντισυνταγματάρχης Δημήτριος Σβορώνος, γεννημένος το 1859 στα Σβορωνάτα της Κεφαλονιάς, όρμησε έφιππος μπροστά να συγκρατήσει τους άνδρες. Οι Οθωμανοί αναγνώρισαν τα γαλόνια του και έστρεψαν πάνω του τα πυρά. Βαριά τραυματισμένος, συνέχισε από τη σέλα να οδηγεί την επίθεση ώσπου ξεψύχησε. Οι στρατιώτες του, Κερκυραίοι και Ζακυνθινοί οι περισσότεροι, εφόρμησαν με αλαλαγμούς.",
+   "units": [
+    {
+     "id": "gr_20_adv",
+     "side": "greek",
+     "name_el": "Εμπροσθοφυλακή 20ού",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.456,
+     "lat": 40.268,
+     "status": "withdrawing"
+    },
+    {
+     "id": "gr_20",
+     "side": "greek",
+     "name_el": "20ό Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.448,
+     "lat": 40.269,
+     "status": "attacking"
+    },
+    {
+     "id": "gr_mg",
+     "side": "greek",
+     "name_el": "Μοίρα Πολυβόλων",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.44,
+     "lat": 40.2665,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Στρατηγείο 7ης Μερ. (Κλεομένους)",
+     "type": "hq",
+     "echelon": "division",
+     "lon": 22.43,
+     "lat": 40.266,
+     "status": "holding"
+    },
+    {
+     "id": "gr_19",
+     "side": "greek",
+     "name_el": "19ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "neokaisareia",
+     "status": "advancing"
+    },
+    {
+     "id": "gr_art",
+     "side": "greek",
+     "name_el": "Μοίρα Πυροβολικού",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.405,
+     "lat": 40.258,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_21",
+     "side": "greek",
+     "name_el": "21ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.39,
+     "lat": 40.25,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_eng",
+     "side": "greek",
+     "name_el": "Μηχανικό Μεραρχίας",
+     "type": "engineers",
+     "echelon": "detachment",
+     "at": "lofos",
+     "status": "advancing"
+    },
+    {
+     "id": "tr_inf",
+     "side": "turkish",
+     "name_el": "Πεζικό (4 τάγματα)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "paliouria",
+     "status": "firing"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.47,
+     "lat": 40.283,
+     "status": "holding"
+    },
+    {
+     "id": "tr_cav",
+     "side": "turkish",
+     "name_el": "Ίλη ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "at": "pelekas",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Σουκρού μπέης",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "katerini",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_19",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "lofos",
+      "neokaisareia"
+     ]
+    },
+    {
+     "unit": "tr_inf",
+     "side": "turkish",
+     "kind": "attack",
+     "path": [
+      [
+       22.455,
+       40.2755
+      ],
+      [
+       22.457,
+       40.2695
+      ]
+     ]
+    },
+    {
+     "unit": "gr_20_adv",
+     "side": "greek",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.46,
+       40.2688
+      ],
+      [
+       22.452,
+       40.2668
+      ]
+     ]
+    },
+    {
+     "unit": "gr_20",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       22.448,
+       40.269
+      ],
+      [
+       22.454,
+       40.2745
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       22.447,
+       40.279
+      ],
+      [
+       22.455,
+       40.2765
+      ],
+      [
+       22.462,
+       40.2748
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "elassona",
+     "pythio",
+     "agios_dimitrios",
+     "petra_pass",
+     "petra",
+     "petra_monastery",
+     "karakoli",
+     "lofos",
+     "neokaisareia"
+    ],
+    "turkish": [
+     "paliouria",
+     "pelekas",
+     "katerini",
+     "kislas",
+     "kitros"
+    ]
+   },
+   "hot": [
+    "paliouria",
+    "kolokouri"
+   ],
+   "frame": [
+    "lofos",
+    "neokaisareia",
+    "paliouria",
+    "kolokouri",
+    "pelekas",
+    "katerini"
+   ]
+  },
+  {
+   "date_os": "1912-10-15",
+   "time": "17:30",
+   "title_el": "Πίσω από τον Πέλεκα",
+   "text_el": "Η μάχη στα παλιούρια κράτησε τρεισήμισι ώρες. Γύρω στις 5:30 το απόγευμα οι Οθωμανοί εγκατέλειψαν το χωριό και το δάσος και τραβήχτηκαν πέρα από το ρέμα του Πέλεκα, προς την Κατερίνη, απ' όπου συνέχισαν να βάλλουν ώσπου η νύχτα σταμάτησε τις βολές. Τα ελληνικά τμήματα διανυκτέρευσαν γύρω από το Κολοκούρι και τη Νεοκαισάρεια. Η επίσημη έκθεση ανέφερε δύο αξιωματικούς νεκρούς, τον Σβορώνο και τον υπολοχαγό Δημήτριο Νίκα, τρεις αξιωματικούς τραυματίες, ανάμεσά τους τον ταγματάρχη Καΐρη, και 10 έως 16 τραυματίες οπλίτες. Τοπικές πηγές ονομάζουν και άλλους νεκρούς: τον λοχία Θωμά Βίγκο, τον 17χρονο Κρητικό εθελοντή Κονταξάκη, τον Γεώργιο Βασίλα, τον Αντώνιο Σαράντη και τον Τρύφωνα Γιαννουλάκη. Σκοτώθηκαν επίσης τρεις γυναίκες του χωριού από τους Οθωμανούς που αποχωρούσαν.",
+   "units": [
+    {
+     "id": "gr_20",
+     "side": "greek",
+     "name_el": "20ό Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "kolokouri",
+     "status": "holding"
+    },
+    {
+     "id": "gr_mg",
+     "side": "greek",
+     "name_el": "Μοίρα Πολυβόλων",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.456,
+     "lat": 40.272,
+     "status": "holding"
+    },
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Στρατηγείο 7ης Μερ. (Κλεομένους)",
+     "type": "hq",
+     "echelon": "division",
+     "at": "neokaisareia",
+     "status": "holding"
+    },
+    {
+     "id": "gr_19",
+     "side": "greek",
+     "name_el": "19ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.44,
+     "lat": 40.266,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_21",
+     "side": "greek",
+     "name_el": "21ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.42,
+     "lat": 40.263,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_art",
+     "side": "greek",
+     "name_el": "Μοίρα Πυροβολικού",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.43,
+     "lat": 40.262,
+     "status": "holding"
+    },
+    {
+     "id": "gr_eng",
+     "side": "greek",
+     "name_el": "Μηχανικό Μεραρχίας",
+     "type": "engineers",
+     "echelon": "detachment",
+     "at": "neokaisareia",
+     "status": "reserve"
+    },
+    {
+     "id": "tr_inf",
+     "side": "turkish",
+     "name_el": "Πεζικό (4 τάγματα)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.484,
+     "lat": 40.28,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.492,
+     "lat": 40.277,
+     "status": "firing"
+    },
+    {
+     "id": "tr_cav",
+     "side": "turkish",
+     "name_el": "Ίλη ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "at": "katerini",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Σουκρού μπέης",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "katerini",
+     "status": "holding"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_20",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       22.452,
+       40.269
+      ],
+      [
+       22.456,
+       40.276
+      ]
+     ]
+    },
+    {
+     "unit": "tr_inf",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "path": [
+      [
+       22.456,
+       40.276
+      ],
+      [
+       22.47,
+       40.28
+      ],
+      [
+       22.484,
+       40.28
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "side": "greek",
+     "kind": "front",
+     "path": [
+      [
+       22.448,
+       40.28
+      ],
+      [
+       22.458,
+       40.277
+      ],
+      [
+       22.466,
+       40.27
+      ]
+     ]
+    },
+    {
+     "side": "turkish",
+     "kind": "front",
+     "path": [
+      [
+       22.47,
+       40.281
+      ],
+      [
+       22.479,
+       40.2805
+      ],
+      [
+       22.486,
+       40.2755
+      ],
+      [
+       22.493,
+       40.268
+      ]
+     ]
+    }
+   ],
+   "held": {
+    "greek": [
+     "elassona",
+     "pythio",
+     "agios_dimitrios",
+     "petra_pass",
+     "petra",
+     "petra_monastery",
+     "karakoli",
+     "lofos",
+     "neokaisareia",
+     "kolokouri",
+     "paliouria"
+    ],
+    "turkish": [
+     "pelekas",
+     "katerini",
+     "kislas",
+     "korinos",
+     "kitros"
+    ]
+   },
+   "hot": [
+    "pelekas",
+    "kolokouri"
+   ],
+   "frame": [
+    "neokaisareia",
+    "paliouria",
+    "kolokouri",
+    "pelekas",
+    "kislas",
+    "katerini"
+   ]
+  },
+  {
+   "date_os": "1912-10-16",
+   "time": "06:00",
+   "time_el": "03:00–06:00",
+   "title_el": "Η διαταγή της αυγής",
+   "text_el": "Μέσα στη νύχτα το οθωμανικό απόσπασμα και πολλοί μουσουλμάνοι κάτοικοι εγκατέλειψαν την Κατερίνη και πήραν τον δρόμο για το Κίτρος. Στις 3 τα ξημερώματα της 16ης Οκτωβρίου έφτασε διαταγή του Γενικού Στρατηγείου: η μεραρχία να επισπεύσει την προέλαση και να πιάσει τις διαβάσεις του Αλιάκμονα προς το Νησέλι και τη Γιδά. Δύο ώρες αργότερα ο μέραρχος έδωσε στο Κολοκούρι νέα διαταγή: το 21ο Σύνταγμα ευθεία στην Κατερίνη με ένα τάγμα, με δεύτερο τάγμα πιο πίσω και δεξιά· το 20ό βορειοανατολικά της πόλης, με το μηχανικό πίσω του· το 19ο πίσω από το επιτελείο, στη διάθεση του μεράρχου. Το πυροβολικό πήρε θέση στα υψώματα του Κολοκουρίου. Ώρα επίθεσης: 6 το πρωί.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Στρατηγείο 7ης Μερ. (Κλεομένους)",
+     "type": "hq",
+     "echelon": "division",
+     "at": "kolokouri",
+     "status": "holding"
+    },
+    {
+     "id": "gr_21",
+     "side": "greek",
+     "name_el": "21ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.488,
+     "lat": 40.27,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_21_r",
+     "side": "greek",
+     "name_el": "Τάγμα 21ου (δεξιά)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.482,
+     "lat": 40.26,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_20",
+     "side": "greek",
+     "name_el": "20ό Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.495,
+     "lat": 40.287,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_eng",
+     "side": "greek",
+     "name_el": "Μηχανικό Μεραρχίας",
+     "type": "engineers",
+     "echelon": "detachment",
+     "lon": 22.485,
+     "lat": 40.284,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_19",
+     "side": "greek",
+     "name_el": "19ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.456,
+     "lat": 40.267,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_mg",
+     "side": "greek",
+     "name_el": "Μοίρα Πολυβόλων",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.458,
+     "lat": 40.264,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_art",
+     "side": "greek",
+     "name_el": "Μοίρα Πυροβολικού",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "kolokouri",
+     "status": "holding"
+    },
+    {
+     "id": "tr_inf",
+     "side": "turkish",
+     "name_el": "Πεζικό (4 τάγματα)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "lon": 22.58,
+     "lat": 40.345,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "korinos",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_cav",
+     "side": "turkish",
+     "name_el": "Ίλη ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 22.55,
+     "lat": 40.295,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Σουκρού μπέης",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "kitros",
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_inf",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "katerini",
+      "korinos",
+      "kitros"
+     ]
+    },
+    {
+     "unit": "gr_21",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       22.4636,
+       40.2683
+      ],
+      [
+       22.488,
+       40.27
+      ]
+     ]
+    },
+    {
+     "unit": "gr_21_r",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.465,
+       40.263
+      ],
+      [
+       22.482,
+       40.26
+      ]
+     ]
+    },
+    {
+     "unit": "gr_20",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.47,
+       40.273
+      ],
+      [
+       22.48,
+       40.285
+      ],
+      [
+       22.495,
+       40.287
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "elassona",
+     "pythio",
+     "agios_dimitrios",
+     "petra_pass",
+     "petra",
+     "petra_monastery",
+     "karakoli",
+     "lofos",
+     "neokaisareia",
+     "kolokouri",
+     "paliouria",
+     "pelekas"
+    ],
+    "turkish": [
+     "korinos",
+     "kitros",
+     "eleftherochori"
+    ]
+   },
+   "hot": [
+    "kolokouri",
+    "katerini"
+   ],
+   "frame": [
+    "neokaisareia",
+    "kolokouri",
+    "pelekas",
+    "katerini",
+    "korinos",
+    "kitros"
+   ]
+  },
+  {
+   "date_os": "1912-10-16",
+   "time": "07:30",
+   "title_el": "Η είσοδος στην Κατερίνη",
+   "text_el": "Στις 7:30 το πρωί της Τρίτης 16 Οκτωβρίου τα ελληνικά τμήματα μπήκαν χωρίς μάχη στην Κατερίνη, από τους σημερινούς δρόμους 7ης Μεραρχίας και Μεγάλου Αλεξάνδρου. Οι κάτοικοι τα υποδέχτηκαν με σημαίες και με το «Χριστός Ανέστη». Στον Κισλά, τον τουρκικό στρατώνα όπου είναι σήμερα το δημοτικό πάρκο, τα περίμενε αντιπροσωπεία με επικεφαλής τον επίσκοπο Παρθένιο Βαρδάκα. Μαζί μπήκαν και οι πρόσκοποι του Μαζαράκη. Ένας λόχος με σημαία και σάλπιγγες διέσχισε την πόλη και ακολούθησε δοξολογία στον ναό της Αναλήψεως, παρόντος του δημάρχου Μουχαρέμ Ρουστέμ. Ο στρατός παρέδωσε τη διοίκηση στον Γεώργιο Λαναρίδη από το Λιβάδι και συνέχισε την καταδίωξη προς το Κίτρος.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Στρατηγείο 7ης Μερ. (Κλεομένους)",
+     "type": "hq",
+     "echelon": "division",
+     "at": "kislas",
+     "status": "holding"
+    },
+    {
+     "id": "gr_21",
+     "side": "greek",
+     "name_el": "21ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "katerini",
+     "status": "holding"
+    },
+    {
+     "id": "gr_21_r",
+     "side": "greek",
+     "name_el": "Τάγμα 21ου (δεξιά)",
+     "type": "infantry",
+     "echelon": "battalion",
+     "lon": 22.505,
+     "lat": 40.262,
+     "status": "holding"
+    },
+    {
+     "id": "gr_scouts",
+     "side": "greek",
+     "name_el": "Πρόσκοποι (Μαζαράκης)",
+     "type": "irregulars",
+     "echelon": "detachment",
+     "at": "katerini",
+     "status": "holding"
+    },
+    {
+     "id": "gr_20",
+     "side": "greek",
+     "name_el": "20ό Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.53,
+     "lat": 40.292,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_eng",
+     "side": "greek",
+     "name_el": "Μηχανικό Μεραρχίας",
+     "type": "engineers",
+     "echelon": "detachment",
+     "lon": 22.52,
+     "lat": 40.288,
+     "status": "advancing"
+    },
+    {
+     "id": "gr_19",
+     "side": "greek",
+     "name_el": "19ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "lon": 22.488,
+     "lat": 40.27,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_mg",
+     "side": "greek",
+     "name_el": "Μοίρα Πολυβόλων",
+     "type": "infantry",
+     "echelon": "group",
+     "lon": 22.49,
+     "lat": 40.2675,
+     "status": "reserve"
+    },
+    {
+     "id": "gr_art",
+     "side": "greek",
+     "name_el": "Μοίρα Πυροβολικού",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "kolokouri",
+     "status": "holding"
+    },
+    {
+     "id": "tr_inf",
+     "side": "turkish",
+     "name_el": "Πεζικό (4 τάγματα)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "kitros",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "lon": 22.58,
+     "lat": 40.355,
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_cav",
+     "side": "turkish",
+     "name_el": "Ίλη ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "at": "korinos",
+     "status": "withdrawing"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Σουκρού μπέης",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "kitros",
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "gr_21",
+     "side": "greek",
+     "kind": "advance",
+     "path": [
+      [
+       22.488,
+       40.27
+      ],
+      [
+       22.4995,
+       40.2722
+      ],
+      [
+       22.5084,
+       40.2711
+      ]
+     ]
+    },
+    {
+     "unit": "gr_20",
+     "side": "greek",
+     "kind": "pursuit",
+     "path": [
+      [
+       22.53,
+       40.292
+      ],
+      [
+       22.588,
+       40.3155
+      ],
+      [
+       22.5777,
+       40.3744
+      ]
+     ]
+    },
+    {
+     "unit": "tr_inf",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "korinos",
+      "kitros"
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "elassona",
+     "pythio",
+     "agios_dimitrios",
+     "petra_pass",
+     "petra",
+     "petra_monastery",
+     "karakoli",
+     "lofos",
+     "neokaisareia",
+     "kolokouri",
+     "paliouria",
+     "pelekas",
+     "kislas",
+     "katerini"
+    ],
+    "turkish": [
+     "kitros",
+     "eleftherochori"
+    ]
+   },
+   "hot": [
+    "katerini",
+    "kislas"
+   ],
+   "frame": [
+    "kolokouri",
+    "kislas",
+    "katerini",
+    "skala_katerinis",
+    "korinos"
+   ]
+  },
+  {
+   "date_os": "1912-10-18",
+   "time_el": "17–19 Οκτωβρίου· τορπιλισμός 18 Οκτωβρίου, 23:35",
+   "title_el": "Στο Κίτρος, στον Αλιάκμονα και στη θάλασσα",
+   "text_el": "Η μεραρχία προχώρησε βόρεια μέσα από τον παραλιακό κάμπο. Το βράδυ της 17ης Οκτωβρίου βρισκόταν στην περιοχή της Πύδνας και του Κίτρους· κατά τον Πράις, την ίδια μέρα έφτασε στη γέφυρα του Νησελίου στον Αλιάκμονα. Το απόσπασμα της Κατερίνης, τέσσερα τάγματα και μία πυροβολαρχία, είχε ήδη περάσει τον Αλιάκμονα και ενωθεί με τις δυνάμεις του Χασάν Ταχσίν πασά. Στη θάλασσα οι τορπιλοβόλοι 11 και 15 καθάρισαν τον Θερμαϊκό από ιστιοφόρα και κάλυψαν το μεταγωγικό «Σφακτηρία», που αποβίβασε πολεμοφόδια και στρατό στο Ελευθεροχώρι, τον νέο θαλάσσιο δρόμο ανεφοδιασμού. Στις 9:20 το βράδυ της 18ης η τορπιλοβόλος 11 του Βότση έφυγε από εκεί και στις 23:35 τορπίλισε το «Φετχί Μπουλέντ» στο λιμάνι της Θεσσαλονίκης. Στις 19 Οκτωβρίου η μεραρχία στρατοπέδευσε στη Γιδά.",
+   "units": [
+    {
+     "id": "gr_hq",
+     "side": "greek",
+     "name_el": "Στρατηγείο 7ης Μερ. (Κλεομένους)",
+     "type": "hq",
+     "echelon": "division",
+     "at": "gida",
+     "status": "holding"
+    },
+    {
+     "id": "gr_20",
+     "side": "greek",
+     "name_el": "20ό Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "gida",
+     "status": "holding"
+    },
+    {
+     "id": "gr_mg",
+     "side": "greek",
+     "name_el": "Μοίρα Πολυβόλων",
+     "type": "infantry",
+     "echelon": "group",
+     "at": "gida",
+     "status": "holding"
+    },
+    {
+     "id": "gr_19",
+     "side": "greek",
+     "name_el": "19ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "niseli",
+     "status": "holding"
+    },
+    {
+     "id": "gr_art",
+     "side": "greek",
+     "name_el": "Μοίρα Πυροβολικού",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "niseli",
+     "status": "holding"
+    },
+    {
+     "id": "gr_21",
+     "side": "greek",
+     "name_el": "21ο Σύνταγμα",
+     "type": "infantry",
+     "echelon": "regiment",
+     "at": "niseli_bridge",
+     "status": "holding"
+    },
+    {
+     "id": "gr_eng",
+     "side": "greek",
+     "name_el": "Μηχανικό Μεραρχίας",
+     "type": "engineers",
+     "echelon": "detachment",
+     "at": "niseli_bridge",
+     "status": "holding"
+    },
+    {
+     "id": "gr_sfakt",
+     "side": "greek",
+     "name_el": "Μεταγωγικό «Σφακτηρία»",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "skala_eleftherochoriou",
+     "status": "holding"
+    },
+    {
+     "id": "gr_t15",
+     "side": "greek",
+     "name_el": "Τορπιλοβόλος 15",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "skala_eleftherochoriou",
+     "status": "holding"
+    },
+    {
+     "id": "gr_t11",
+     "side": "greek",
+     "name_el": "Τορπιλοβόλος 11 (Βότσης)",
+     "type": "ship",
+     "echelon": "ship",
+     "at": "skala_eleftherochoriou",
+     "status": "attacking"
+    },
+    {
+     "id": "tr_inf",
+     "side": "turkish",
+     "name_el": "Πεζικό (4 τάγματα)",
+     "type": "infantry",
+     "echelon": "detachment",
+     "at": "plati",
+     "status": "holding"
+    },
+    {
+     "id": "tr_bty",
+     "side": "turkish",
+     "name_el": "Ορειβατική πυροβολαρχία",
+     "type": "artillery",
+     "echelon": "group",
+     "at": "plati",
+     "status": "holding"
+    },
+    {
+     "id": "tr_hq",
+     "side": "turkish",
+     "name_el": "Σουκρού μπέης",
+     "type": "hq",
+     "echelon": "detachment",
+     "at": "plati",
+     "status": "holding"
+    },
+    {
+     "id": "tr_cav",
+     "side": "turkish",
+     "name_el": "Ίλη ιππικού",
+     "type": "cavalry",
+     "echelon": "detachment",
+     "lon": 22.49,
+     "lat": 40.64,
+     "status": "withdrawing"
+    }
+   ],
+   "moves": [
+    {
+     "unit": "tr_inf",
+     "side": "turkish",
+     "kind": "withdrawal",
+     "via": [
+      "kitros",
+      "aiginio",
+      "niseli_bridge",
+      "gida",
+      "plati"
+     ]
+    },
+    {
+     "unit": "gr_20",
+     "side": "greek",
+     "kind": "advance",
+     "via": [
+      "katerini",
+      "korinos",
+      "kitros",
+      "aiginio",
+      "niseli_bridge",
+      "gida"
+     ]
+    },
+    {
+     "unit": "gr_sfakt",
+     "side": "greek",
+     "kind": "landing",
+     "path": [
+      [
+       22.7,
+       40.37
+      ],
+      [
+       22.61,
+       40.44
+      ]
+     ]
+    },
+    {
+     "unit": "gr_t11",
+     "side": "greek",
+     "kind": "attack",
+     "path": [
+      [
+       22.61,
+       40.44
+      ],
+      [
+       22.76,
+       40.52
+      ],
+      [
+       22.925,
+       40.632
+      ]
+     ]
+    }
+   ],
+   "lines": [],
+   "held": {
+    "greek": [
+     "katerini",
+     "kislas",
+     "kolokouri",
+     "skala_katerinis",
+     "korinos",
+     "kitros",
+     "eleftherochori",
+     "niseli_bridge",
+     "niseli",
+     "gida"
+    ],
+    "turkish": [
+     "plati",
+     "thessaloniki"
+    ]
+   },
+   "hot": [
+    "niseli_bridge",
+    "skala_eleftherochoriou"
+   ],
+   "frame": [
+    "katerini",
+    "kitros",
+    "eleftherochori",
+    "niseli_bridge",
+    "gida",
+    "plati",
+    "thessaloniki"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "«110 χρόνια ελεύθερη Κατερίνη» (Πρακτορείο Ορθοδοξία· αφήγηση κατά Κορομπίλη: 14:00 ενέδρα, 17:30 σύμπτυξη, 03:00 διαταγή, 07:30 είσοδος, νεκροί)",
+   "url": "https://www.orthodoxianewsagency.gr/epikairotita/110-xronia-eleytheri-katerini/"
+  },
+  {
+   "title": "«Η μάχη στο Κολοκούρι (15.10.1912) και η απελευθέρωση της (Αι)Κατερίνης (16.10.1912)» (Ο Ντελάλης· σύνθεση 7ης Μεραρχίας, οθωμανικές δυνάμεις, διαταγές 15 και 16 Οκτωβρίου, επίσημη έκθεση απωλειών)",
+   "url": "https://odelalis.gr/i-machi-sto-kolokoyri-15-10-1912-kai-i-apeleytherosi-tis-ai-katerinis-16-10-1912/"
+  },
+  {
+   "title": "«Η απελευθέρωση Λιτοχώρου, Κατερίνης (16 Οκτωβρίου 1912)» (katerini365, από την Ιστορική Συλλογή Βαλκανικών Πολέμων· πορεία Ελασσόνα–Φουσκίνα–Πέτρα, τηλεγράφημα Δαγκλή)",
+   "url": "http://katerini365.blogspot.com/2015/10/16-1912.html"
+  },
+  {
+   "title": "«16 Οκτωβρίου 1912: η απελευθέρωση του Λιτόχωρου και της Κατερίνης» (Ελεύθερος Κόσμος)",
+   "url": "https://elkosmos.gr/16-oktovriou-1912-i-apeleftherosi-tou-litochorou-kai-tis-katerinis"
+  },
+  {
+   "title": "«Αντισυνταγματάρχης Δημήτριος Σβορώνος» (Εκκλησιαστικά Νέα Θεσσαλίας)",
+   "url": "https://www.ekklhsiastikaneathessalias.gr/%CE%B1%CE%BD%CF%84%CE%B9%CF%83%CF%85%CE%BD%CF%84%CE%B1%CE%B3%CE%BC%CE%B1%CF%84%CE%AC%CF%81%CF%87%CE%B7%CF%82-%CE%B4%CE%B7%CE%BC%CE%AE%CF%84%CF%81%CE%B9%CE%BF%CF%82-%CF%83%CE%B2%CE%BF%CF%81%CF%8E%CE%BD/"
+  },
+  {
+   "title": "Σβορώνος Πιερίας (Δήμος Κατερίνης· όνομα Κολοκούρι ως το 1953, μνημείο)",
+   "url": "https://katerini.gr/?page_id=16435"
+  },
+  {
+   "title": "Σβορώνος Πιερίας (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/Σβορώνος_Πιερίας"
+  },
+  {
+   "title": "Κατερίνη (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/Κατερίνη"
+  },
+  {
+   "title": "Order of battle of the Hellenic Army in the First Balkan War (en.wikipedia· 7th Division: 19th, 20th, 21st Regiments, III/3 artillery, machine guns)",
+   "url": "https://en.wikipedia.org/wiki/Order_of_battle_of_the_Hellenic_Army_in_the_First_Balkan_War"
+  },
+  {
+   "title": "Battle of Yenidje (en.wikipedia· Kolokouri delaying action, 7th Division at Gida 18–20 Oct OS)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Yenidje"
+  },
+  {
+   "title": "ΓΕΣ, Συνοπτική στρατιωτική ιστορία: Βαλκανικοί Πόλεμοι 1912–1913 (archive.org· VII Μεραρχία στα στενά Πέτρας 13 Οκτ., στην Πύδνα το βράδυ της 17ης)",
+   "url": "https://archive.org/details/u-1912-1913"
+  },
+  {
+   "title": "Crawfurd Price, The Balkan Cockpit (1915), κεφ. IX (archive.org· στενά Πέτρας, Βόσνιοι έποικοι, 4 τάγματα και 1 πυροβολαρχία από την Κατερίνη, γέφυρα Νησελίου 30 Οκτ. ν.η.)",
+   "url": "https://archive.org/stream/balkancockpitpol00pricuoft/balkancockpitpol00pricuoft_djvu.txt"
+  },
+  {
+   "title": "A. J. B. Wace / Cassavetti, Hellas and the Balkan Wars (1914) (archive.org· αψιμαχία 28 Οκτ. ν.η., μεταφορά με πλοία, Ελευθεροχώρι, αναφορά Βότση)",
+   "url": "https://archive.org/stream/cu31924028258824/cu31924028258824_djvu.txt"
+  },
+  {
+   "title": "Β. Νικόλτσιος, Ο Νικόλαος Βότσης και η βύθιση του «Φετχί Μπουλέντ» (navalhistory.gr· τορπιλοβόλοι 11 και 15, «Σφακτηρία», απόβαση στο Ελευθεροχώρι)",
+   "url": "https://www.navalhistory.gr/?p=22437"
+  },
+  {
+   "title": "Το τορπιλοβόλο 11 στη Θεσσαλονίκη (navalhistory.gr· αναχώρηση από το Ελευθεροχώρι 21:20, 18 Οκτ. 1912)",
+   "url": "https://www.navalhistory.gr/?p=30817"
+  },
+  {
+   "title": "GeoNames: Niséli (Imathia)",
+   "url": "https://www.geonames.org/search.html?q=Niseli&country=GR"
+  }
+ ],
+ "date_notes": "Το w1_petra του events.json (11 Οκτ. π.η.) είναι νωρίτερα από κάθε πηγή για τη διάβαση: η συνοπτική ιστορία του ΓΕΣ έχει την 7η Μεραρχία να κινείται από τα στενά της Πέτρας στις 13 Οκτ.· οι τοπικές αφηγήσεις (katerini365, odelalis, από την Ιστορική Συλλογή Βαλκανικών Πολέμων) δίνουν διαταγή στην Ελασσόνα στις 13 Οκτ., 11ωρη νυχτερινή πορεία ως τη Φουσκίνα, τα στενά την Κυριακή 14 Οκτ. και διαταγή επιχειρήσεων στο καρακόλι της Πέτρας το πρωί της Δευτέρας 15 Οκτ.· ο Πράις δίνει τη διάβαση πριν από τις 27 Οκτ. ν.η. (14 π.η.). Η αφήγηση βάζει τη διάβαση στις 14 Οκτ. και το events.json μένει ως έχει. Ο odelalis αναφέρει επίσης ότι στις 9 Οκτ. η μεραρχία, νότια της Μελούνας, στράφηκε προς τη Φουσκίνα· κρατήθηκαν και τα δύο (βήμα 1). Το w1_katerini (15 Οκτ. π.η.) συμπίπτει με τη μάχη στο Κολοκούρι (Κασσαβέτης: αψιμαχία 28 Οκτ. ν.η. = 15 π.η.)· η είσοδος έγινε στις 07:30 της Τρίτης 16 Οκτ. (Ορθοδοξία, odelalis· η ημέρα της εβδομάδας συμφωνεί), ημέρα που γιορτάζει η πόλη· το τηλεγράφημα του Δαγκλή (17 Οκτ., 18:00) γράφει «Καταλήφθη την 16ην μετά τρίωρον μάχην». Το kapa-news βάζει τη μάχη το πρωί της 15ης και δεν ακολουθείται. Μετά την Κατερίνη: το ΓΕΣ έχει την 7η στην Πύδνα το βράδυ της 17ης, ο Πράις στη γέφυρα του Νησελίου στις 30 Οκτ. ν.η. (17 π.η.), η en.wiki (Γιαννιτσά) την έχει να προχωρεί προς τη Γιδά στις 18 και να στρατοπεδεύει εκεί στις 19 Οκτ.· το βήμα 7 καλύπτει 17–19 Οκτ. Αναχώρηση του Βότση από το Ελευθεροχώρι: 21:20 (navalhistory p=30817) ή 21:00 (έκθεσή του, στον Κασσαβέτη)· τορπίλες στις 23:35 (έκθεση) ή περίπου 23:20 (navalhistory)· το κείμενο κρατά 21:20 και 23:35.",
+ "notes": "Πηγές για τη μάχη είναι τοπικές ελληνικές αφηγήσεις που στηρίζονται στο ιστορικό του συντάγματος (Κ. Κορομπίλης) και στην επίσημη ιστορία (Ορθοδοξία, odelalis.gr, katerini365)· από αυτές είναι οι ώρες 14:00, 17:30, 03:00, περίπου 05:00, 06:00 και 07:30. Ελληνικά τμήματα: 7η Μεραρχία με τρία συντάγματα (19ο, 20ό, 21ο), μία μοίρα πεδινού πυροβολικού (ΙΙΙ/3 κατά την en.wiki) και μοίρα πολυβόλων (odelalis, en.wiki)· οι αριθμοί των ταγμάτων δεν δίνονται, γι' αυτό το δεύτερο τάγμα του 21ου εμφανίζεται ως «Τάγμα 21ου (δεξιά)». Ότι η εμπροσθοφυλακή ήταν από το 20ό συνάγεται από το ότι λόχος του δέχτηκε πρώτος τα πυρά. Οθωμανικά τμήματα: περίπου 2.000 άνδρες, τέσσερα τάγματα, μία ορειβατική πυροβολαρχία και μία ίλη ιππικού υπό τον συνταγματάρχη Σουκρού μπέη (odelalis, γραφή «Σουκρή»)· ο Πράις δίνει τέσσερα τάγματα και μία πυροβολαρχία από την Κατερίνη· οι 15.000 του katerini365 δεν ακολουθούνται. Τα τέσσερα τάγματα σχεδιάζονται ως μία μονάδα, γιατί δεν ταυτίζονται. Σχηματικά: η Φουσκίνα (αρχή της στενωπού) και η Ταχνίτσα (έξοδος, όπου αναφέρθηκε πυροβόλο) δεν εντοπίστηκαν· η πορεία σχεδιάζεται στον δρόμο Ελασσόνα–Πύθιο–Άγιος Δημήτριος–Πέτρα και η οθωμανική πυροβολαρχία κοντά στον Ζιάζιακο (Λόφο). Οι Βόσνιοι έποικοι (Πράις: «στην έξοδο του περάσματος») τοποθετούνται στο καρακόλι βόρεια της Μονής Πέτρας, που είναι κι αυτό κατά προσέγγιση. Οι θέσεις των συνταγμάτων, του πυροβολικού, των πολυβόλων και του μηχανικού είναι σχηματικές, εκτός από τις κατευθύνσεις της διαταγής της 16ης· σχηματικές είναι και οι θέσεις του οθωμανικού ιππικού. Τα παλιούρια ΒΔ του Κολοκουρίου είναι κατά προσέγγιση· η γραμμή του Πέλεκα ακολουθεί το ρέμα (osm). Τα «υψώματα του Κολοκουρίου» του πυροβολικού σχεδιάζονται στο χωριό. Βήμα 7: η διαδρομή Κατερίνη–Κορινός–Κίτρος–Λιμπάνοβο–γέφυρα Νησελίου–Γιδάς είναι σχηματική (ονομάζονται μόνο Πύδνα/Κίτρος, γέφυρα Νησελίου και Γιδάς)· η «Πύδνα» του ΓΕΣ θεωρείται η περιοχή του Κίτρους· το Ελευθεροχώρι είναι το σημερινό Παλαιό Ελευθεροχώρι και το σημείο αποβίβασης είναι κατά προσέγγιση· η γέφυρα τοποθετείται στον Αλιάκμονα νότια του Νησελίου. Η οθωμανική υποχώρηση στο Πλατύ είναι σχηματική (Πράις: τα τμήματα της Κατερίνης ενίσχυσαν τον Χασάν Ταχσίν κοντά στη Βέροια· en.wiki: οι Οθωμανοί ενίσχυσαν τη σιδηροδρομική γραμμή σε Πλατύ και Γιδά). Ο Κασσαβέτης γράφει ότι η μισή μεραρχία ήρθε με πλοία, ενώ οι τοπικές πηγές βάζουν και τα τρία συντάγματα στο Κολοκούρι· η αφήγηση δείχνει μόνο την αποβίβαση «πολεμοφοδίων και στρατού» από τη «Σφακτηρία» στο Ελευθεροχώρι (navalhistory.gr). Το απόσπασμα Ευζώνων Κωνσταντινόπουλου δεν εμφανίζεται: καμία πηγή δεν το βάζει στον δρόμο Πέτρας–Κατερίνης. Απώλειες: επίσημη έκθεση 2 αξιωματικοί νεκροί, 3 αξιωματικοί και 10 οπλίτες τραυματίες (odelalis)· το katerini365 δίνει 16 τραυματίες και αλλού 5 νεκρούς· ο Νίκας είναι υπολοχαγός στις τοπικές πηγές (el.wiki: αντισυνταγματάρχης). Το kapa-news, που αναφέρει τον Ματθαιόπουλο, δεν ακολουθείται. Δεν βρέθηκαν: οθωμανικές απώλειες, η ελληνική δύναμη σε άνδρες, η ακριβής ημέρα που το Λιτόχωρο και η ακτή νότια της Κατερίνης πέρασαν σε ελληνικά χέρια (η τορπιλοβόλος 11 ξεκίνησε «από το Λιτόχωρο» το πρωί της 18ης)."
+}
