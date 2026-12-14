@@ -142,6 +142,7 @@ function startTour(id, idx = 0){
     if (!isNarrow() && TOUR.saved.sideOff && typeof setSide === 'function') setSide(true);
   }
   TOUR.cur = t; TOUR.on = true; TOUR.lastKey = '';
+  if (typeof visitTour === 'function') visitTour(t);
   document.body.classList.add('touring');
   if (isNarrow() && typeof setSheet === 'function') setSheet('peek');
   ensureTourCard();

@@ -125,7 +125,7 @@ function openPlace(key, fly = true){
 const INFO = {stack: [], cur: null};
 function showInfo(fn, {key} = {}){
   if (INFO.cur && INFO.cur.key === key && key) INFO.cur.fn = fn;
-  else { if (INFO.cur) INFO.stack.push(INFO.cur); INFO.cur = {fn, key}; if (INFO.stack.length > 40) INFO.stack.shift(); }
+  else { if (INFO.cur) INFO.stack.push(INFO.cur); INFO.cur = {fn, key}; if (INFO.stack.length > 40) INFO.stack.shift(); if (typeof visitPage === 'function') visitPage(key); }
   paintInfo(); setTab('info');
   $('#pane-info').scrollTop = 0;
 }
