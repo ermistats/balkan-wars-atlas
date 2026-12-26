@@ -1,4 +1,4 @@
-"""terrain_build.py (3.27): the ground of each battle story in 3D. For the region of the map a story shows (all its
+"""terrain_build.py: the ground of each battle story in 3D. For the region of the map a story shows (all its
 steps' frames, with a margin), an elevation grid laid out on the map's own pixels: each grid point is taken back from
 the map to lon/lat through the story's own fit (battle_build.make_proj, the same that placed the story on the map, so
 the ground lines up with the drawing), and its height read from the open Terrain Tiles (AWS Open Data, terrarium PNGs:
@@ -8,7 +8,6 @@ Out: history/terrain/<story id>.png (heights as 16 bit in red and green: v = rou
 history/terrain/index.json ({id: {rect, nx, ny, mpp, min, max}}; rect in map px, mpp metres per map px).
 The downloaded tiles are kept in a cache folder outside the repository (--cache DIR, default %TEMP%/terrarium).
 Usage: python tools/terrain_build.py [--only id,id] [--cache DIR]"""
-import io
 import json
 import math
 import os

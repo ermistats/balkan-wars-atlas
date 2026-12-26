@@ -1,74 +1,93 @@
-"""bake_check.py (3.22): find baked squares that came out wrong (a shot taken before Chrome had drawn the map: paper only,
-   or a layer missing). Each square is compared, blurred to its broad colours, with the same place in a coarser level
-   of the same set, which is drawn from other shots; a square far from it is listed.
-   python tools/bake_check.py <squares dir> <focus|-> <coarse squares dir> <coarse level> [levels]
-     e.g. tools/bake_check.py tiles_dig_plain_deep - tiles_dig_plain/main 1 0,-1
-          tools/bake_check.py tiles_dig/main - tiles_dig/main 5 1,2,3,4
-   Prints one line per suspect square, "L i j score", and writes them to <squares dir>/suspects.json."""
+"""bake_check.py: find baked squares that came out wrong: when Chrome runs out of memory for its raster tiles it leaves
+   some out (bare paper, or land without its colour in part of a square).
+   Every place on the map is drawn at up to seven zoom levels, each from its own shot, so the levels vote: the map is cut
+   into cells of 64 map px, each level gives the cell's median colour (names and lines hardly move a median), and a square
+   is flagged when enough of its cells differ from the middle value of all levels.
+   python tools/bake_check.py <far squares dir> [<near squares dir>] [--list <out.json>]
+   Prints one line per suspect square, "folder L i j share", worst first."""
 import json, os, sys
-from PIL import Image, ImageFilter, ImageStat
+from concurrent.futures import ProcessPoolExecutor
+import numpy as np
+from PIL import Image
 
-G = 8          # compare on a G x G grid of mean colours
-
-
-def grid(im):
-    return list(im.convert('RGB').resize((G, G), Image.BOX).get_flattened_data()) if hasattr(Image.Image, 'get_flattened_data') else list(im.convert('RGB').resize((G, G), Image.BOX).getdata())
-
-
-def score(fim, coarse, CL, L, i, j, cache, tile=256):
-    """How far square (L, i, j) of image fim is from the same place in level CL of the squares folder coarse:
-       above 18 it is suspect; None when that place has no coarse square."""
-    span, cspan = tile * 2 ** L, tile * 2 ** CL
-    x0, y0 = i * span, j * span
-    ci, cj = x0 // cspan, y0 // cspan
-    key = (coarse, CL, ci, cj)
-    if key not in cache:
-        p = os.path.join(coarse, str(CL), f'{ci}_{cj}.webp')
-        cache[key] = Image.open(p).convert('RGB') if os.path.exists(p) else None
-    c = cache[key]
-    if c is None:
-        return None
-    px = c.width / cspan
-    box = (int((x0 - ci * cspan) * px), int((y0 - cj * cspan) * px), int((x0 - ci * cspan + span) * px), int((y0 - cj * cspan + span) * px))
-    if box[2] - box[0] < 2:
-        return None
-    fim = fim.convert('RGB')
-    a = grid(fim.filter(ImageFilter.BoxBlur(6)))
-    cb = c.crop(box)
-    b = grid(cb)
-    # a shot taken before anything was drawn: bare paper, flat, where the coarse level has lines or names
-    fs, cs = ImageStat.Stat(fim.convert('L')).stddev[0], ImageStat.Stat(cb.convert('L')).stddev[0]
-    if fs < 4.5 and cs > 9:
-        # plus how far its colour is from the coarse place: an open sea under a big name is flat too, but sea-coloured
-        mf, mc = ImageStat.Stat(fim).mean, ImageStat.Stat(cb).mean
-        return 50 + cs + sum(abs(x - y) for x, y in zip(mf, mc))
-    # a missing colour layer turns the land colours and the sea into bare paper: colour lost against the coarse
-    # level, cell by cell (names and lines add dark strokes, not colour, so they hardly count)
-    loss = sorted(max(0, (max(q) - min(q)) - (max(p) - min(p))) for p, q in zip(a, b))
-    # the sea is pale and less coloured than the paper: lost sea shows as lost blue (blue minus red)
-    blue = sorted(max(0, (q[2] - q[0]) - (p[2] - p[0])) for p, q in zip(a, b))
-    return max(sum(loss[-G * 2:]), sum(blue[-G * 2:]) * .6) / (G * 2)   # the worst quarter of the cells: a block missing in part of a square counts
+CELL = 64            # map px
+FAR_OFF = 13         # a cell differs: some channel this far (0..255) from the levels' middle value
+# a square is suspect when this share of its cells differ: more where it has few cells (a big letter can fill one) and at
+# the farthest levels, where names cover much of the ground
+SHARE = {-1: .75, 0: .3, 1: .15, 2: .1, 3: .1, 4: .35, 5: .35}
 
 
-def main(sq, coarse, CL, levels):
-    cache, out = {}, []
-    for L in levels:
-        d = os.path.join(sq, str(L))
-        if not os.path.isdir(d):
-            continue
-        for fn in os.listdir(d):
-            if not fn.endswith('.webp'):
-                continue
-            i, j = map(int, fn[:-5].split('_'))
-            sc = score(Image.open(os.path.join(d, fn)), coarse, CL, L, i, j, cache)
-            if sc is not None and sc > 18:
-                out.append((L, i, j, round(sc, 1)))
+def cells(im, L):
+    """The square's median colours, one per cell: an array [rows, cols, rgb]."""
+    a = np.asarray(im.convert('RGB'))
+    n = 256 * 2 ** L // CELL if L >= 0 else 2          # cells per side (level -1: 2, level 5: 128)
+    c = a.shape[0] // n
+    st = max(1, c // 32)                               # a few hundred samples a cell are plenty
+    a = a[:n * c, :n * c].reshape(n, c, n, c, 3)[:, ::st, :, ::st]
+    return np.median(a, axis=(1, 3)).astype(np.int16)
+
+
+def read(job):
+    path, L, i, j = job
+    with Image.open(path) as im:
+        return L, i, j, cells(im, L)
+
+
+def squares(d):
+    for L in os.listdir(d):
+        if os.path.isdir(os.path.join(d, L)):
+            for fn in os.listdir(os.path.join(d, L)):
+                if fn.endswith('.webp'):
+                    i, j = map(int, fn[:-5].split('_'))
+                    yield os.path.join(d, L, fn), int(L), i, j
+
+
+def vote(dirs):
+    """The cells of every level on one grid, and their middle value: ({level: grid}, middle, (x0, y0) in cells)."""
+    jobs = [q for d in dirs for q in squares(d)]
+    with ProcessPoolExecutor(max_workers=min(10, os.cpu_count() or 1)) as ex:
+        got = list(ex.map(read, jobs, chunksize=32))
+    ext = [(i * v.shape[0], j * v.shape[0], (i + 1) * v.shape[0], (j + 1) * v.shape[0]) for L, i, j, v in got]
+    x0, y0 = min(e[0] for e in ext), min(e[1] for e in ext)
+    w, h = max(e[2] for e in ext) - x0, max(e[3] for e in ext) - y0
+    grids = {}
+    for L, i, j, v in got:
+        g = grids.setdefault(L, np.full((h, w, 3), np.nan, np.float32))
+        n = v.shape[0]
+        g[j * n - y0:(j + 1) * n - y0, i * n - x0:(i + 1) * n - x0] = v
+    import warnings
+    with warnings.catch_warnings():
+        warnings.simplefilter('ignore')               # places no level covers
+        mid = np.nanmedian(np.stack(list(grids.values())), axis=0)
+    return got, mid, (x0, y0)
+
+
+def share(v, mid, i, j, org):
+    """The share of the square's cells that differ from the middle value."""
+    n = v.shape[0]
+    x, y = i * n - org[0], j * n - org[1]
+    m = mid[y:y + n, x:x + n]
+    return float((np.abs(v[:m.shape[0], :m.shape[1]] - m).max(axis=2) > FAR_OFF).mean())
+
+
+def main(argv):
+    listing = None
+    if '--list' in argv:
+        k = argv.index('--list'); listing = argv[k + 1]; del argv[k:k + 2]
+    got, mid, org = vote(argv)
+    out = []
+    for L, i, j, v in got:
+        s = share(v, mid, i, j, org)
+        if s >= SHARE.get(L, .1):
+            out.append((L, i, j, round(s, 2)))
     out.sort(key=lambda t: -t[3])
-    for t in out:
-        print(*t)
-    json.dump(out, open(os.path.join(sq, 'suspects.json'), 'w'))
-    print(f'{len(out)} suspects')
+    for L, i, j, s in out:
+        print(argv[0] if L > 0 else argv[-1], L, i, j, s)
+    if listing:
+        with open(listing, 'w') as f:
+            json.dump(out, f)
+    print(f'{len(out)} suspects of {len(got)} squares')
 
 
 if __name__ == '__main__':
-    main(sys.argv[1], sys.argv[3], int(sys.argv[4]), [int(x) for x in (sys.argv[5] if len(sys.argv) > 5 else '0,-1').split(',')])
+    main(sys.argv[1:])

@@ -1,4 +1,4 @@
-"""perfcheck_blank.py (3.20): from a perfcheck report, the share of the map's on-screen area that shows the bare
+"""perfcheck_blank.py: from a perfcheck report, the share of the map's on-screen area that shows the bare
 backdrop (nothing painted) in each screenshot. Usage: python tools/perfcheck_blank.py <out dir>"""
 import json
 import os
