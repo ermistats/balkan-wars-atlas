@@ -1,12 +1,11 @@
 # 1. From photographs to one flat map
 
-**Problem.** The source is a printed school wall map hanging from a roller. It curls at the bottom, waves
-in the middle, and exists for this project only as 25 drone photographs: some of the whole sheet, some of parts, several
-upside down, many with a shadow across them. The smallest lettering, the dates beside the towns, cannot be read
-in the shot that shows everything. No single photograph is good enough to trace.
+The source is a printed school wall map hanging from a roller. It curls at the bottom and waves in the middle, and all there is
+of it are 25 drone photographs: some of the whole sheet, some of parts, several upside down, many with a shadow across them.
+The dates beside the towns cannot be read in the shot that shows everything.
 
-**Result.** One image of 12400 x 9447 pixels, about 117 megapixels, in which every date is sharp. Its pixel grid is the
-coordinate system of everything that came after, up to the browser.
+This step merges ten of the photographs into one image of 12400 x 9447 pixels in which every date is sharp. Its pixel grid is
+the coordinate system of everything after it, up to the browser.
 
 Code: [`pipeline/01_align.py`](../pipeline/01_align.py), [`pipeline/02_fuse.py`](../pipeline/02_fuse.py).
 
@@ -47,9 +46,20 @@ do not.
 The obvious merge is a weighted average. It fails here: two photographs that agree to within one pixel still blur a letter
 whose stroke is two pixels wide. So each spot takes its pixels from a single photograph, the one with the best weight:
 
+```math
+w = \Big(\frac{E}{10}+\varepsilon\Big)^{6}\,(s+\varepsilon)\;e\;(q+\varepsilon),\qquad \varepsilon = 10^{-3}
 ```
-weight = sharpness^6 * shadow * distance to the photo's edge * local correlation with the reference
+
+```math
+E = G_6 * \big((G_{0.8}-G_{2.5}) * I\big)^2,\quad
+s = \Big[\frac{L/\tilde L-0.75}{0.15}\Big]_0^1,\quad
+e = \Big[\frac{d}{50}-0.3\Big]_0^1,\quad
+q = \Big(\Big[\frac{\min(\rho_{1/4},\rho_{1/2})-0.6}{0.3}\Big]_0^1\Big)^3
 ```
+
+$`G_\sigma`$ is a Gaussian, $`I`$ the photograph, $`L`$ its brightness relative to the reference and $`\tilde L`$ the median of that,
+$`d`$ the distance to the photograph's edge, $`\rho`$ the local correlation with the reference at two sizes, and $`[\cdot]_0^1`$ a
+clamp to 0..1. In words:
 
 - **Sharpness** is band-pass energy (difference of Gaussians, 0.8 and 2.5 px). The sixth power turns a small lead into a
   clear win.
@@ -57,7 +67,7 @@ weight = sharpness^6 * shadow * distance to the photo's edge * local correlation
 - **Local correlation** (normalised, on 1/4 and 1/2 size) is the guard against sharp but wrong: a doubled or displaced
   patch has plenty of energy and correlates badly.
 
-The label map is feathered by about 10 px, and each photograph first gets a low-frequency gain map that brings its light to
+The winner is $`\arg\max_k\,(G_3 * w_k)`$. The label map is feathered by about 10 px, and each photograph first gets a low-frequency gain map that brings its light to
 the reference's.
 
 The whole merge runs twice. The second pass uses the first result as its reference, which is sharper than any single frame

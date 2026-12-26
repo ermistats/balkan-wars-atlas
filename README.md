@@ -21,7 +21,7 @@ cd balkan-wars-atlas
 python serve.py
 ```
 
-Open <http://localhost:8771>. Python 3 is all it needs. A current Chrome, Edge, Firefox or Safari will do.
+Open <http://localhost:8771>. Python 3 is all it needs. Tested in Chrome; the 3D view needs WebGL 2.
 
 Address options: `?touch=1` large controls for a touch screen, `?perf` frame times on screen.
 
@@ -61,30 +61,31 @@ flowchart LR
   N --> L
 ```
 
-| Chapter | The problem in it |
+| Chapter | Contents |
 |---|---|
-| [1. From photographs to one flat map](docs/01-photos-to-map.md) | ten photographs of a sheet that is not flat, without blurring a two-pixel stroke |
-| [2. Reading the print](docs/02-reading-the-print.md) | telling letters from rivers, with a classifier that makes its own training data |
-| [3. Projection](docs/03-projection.md) | putting real coordinates on a map whose towns were moved to fit their names |
-| [4. Rendering](docs/04-rendering.md) | 627,000 path points at 60 frames per second, on the fifth attempt |
-| [5. Baking](docs/05-baking.md) | finding the bad ones among 24,794 pictures nobody will look at |
-| [6. Battlefields in 3D](docs/06-battlefields-in-3d.md) | WebGL 2 terrain with forts that sit on the slope |
-| [7. Data model](docs/07-data-model.md) | dates in two calendars, and sources that disagree |
-| [8. A battle, step by step](docs/08-battle-stories.md) | 37 labelled units in one view, and ground nobody drew |
-| [9. Decisions](docs/09-decisions.md) | what was chosen, against what, and why |
+| [0. Architecture](docs/00-architecture.md) | state, paint order, one frame, start-up, addresses, modules |
+| [1. From photographs to one flat map](docs/01-photos-to-map.md) | homographies, mesh flow for a sheet that is not flat, winner-takes-all fusion |
+| [2. Reading the print](docs/02-reading-the-print.md) | separating letters from lines with a self-labelled random forest; tracing in CIELAB |
+| [3. Projection](docs/03-projection.md) | Lambert conic fit, local correction, a similarity per battlefield, the numerical inverse |
+| [4. Rendering](docs/04-rendering.md) | five versions of the drawing code, canvas squares, level of detail, frame times |
+| [5. Baking](docs/05-baking.md) | 24,794 squares from headless Chrome, and a vote between zoom levels that finds the bad ones |
+| [6. Battlefields in 3D](docs/06-battlefields-in-3d.md) | elevation grids, WebGL 2 terrain, forts placed in the vertex shader |
+| [7. Data model](docs/07-data-model.md) | files, dates in two calendars, sources that disagree, territorial stages |
+| [8. A battle, step by step](docs/08-battle-stories.md) | source and built files, symbol layout, shading the ground each side holds |
+| [9. Decisions](docs/09-decisions.md) | alternatives that were rejected, and known limits |
 
-## Three details worth a look
+## Some numbers
 
-**The levels vote.** The map's squares are screenshots, and some come out wrong. Every place is drawn at up to seven zoom
-levels, each from its own screenshot, so the median of the levels tells which square is lying. No reference
-picture needed. [`tools/bake_check.py`](tools/bake_check.py)
+| | |
+|---|---|
+| Merged print | 12400 x 9447 px from 10 of 25 photographs |
+| Projection error at 321 control points | median 56 px, about 7 km; mostly the print's own distortion |
+| First view | 134 requests, 3.6 MB; ready in 1.5 s from a local server |
+| Dragging the map, CPU slowed 4x, 2x screen | 17 ms per frame (median), 0% of the view unpainted |
+| Terrain | 34 grids, 70,250 to 348,000 points each |
+| JavaScript | 7,669 lines in 23 files, no dependencies |
 
-**The hole detector.** "Sometimes parts of the map disappear" is hard to debug. Paint the background magenta, take a
-screenshot in the middle of a drag, count magenta pixels. [`tools/blankcheck.mjs`](tools/blankcheck.mjs)
-
-**Territory as paint.** A new front line is a brush stroke over the previous map, clipped to the coast and taken only from the
-state that held it. Overlaps and gaps cannot happen, and the difference of two maps is the list of what changed hands.
-[`pipeline/stages/engine.py`](pipeline/stages/engine.py)
+Chapters 4 and 5 say how these are measured. Known limits are listed in [chapter 9](docs/09-decisions.md).
 
 ## Repository
 

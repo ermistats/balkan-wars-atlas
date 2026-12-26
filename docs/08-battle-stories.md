@@ -35,7 +35,7 @@ positions around its dot. Greedy, deterministic, under a frame.
 **Movement.** A unit is one element for the whole battle, so it glides from its place in one step to that in the next. Arrows
 draw themselves along their path and stop at the edge of the symbol they reach.
 
-## Whose ground is it?
+## Shading the ground each side holds
 
 No source gives a polygon of the ground a division held. What is known is points: where units stood, where lines ran, where an
 attack started. So the shading is a Voronoi diagram of those points, cut off at a distance:
@@ -47,7 +47,15 @@ attack started. So the shading is a Voronoi diagram of those points, cut off at 
    an empty valley.
 4. Sea and lakes are cut out with the exact coast.
 
-It is computed in the browser for each step. When a unit in the data moves, the shading follows.
+For a cell at $`x`$, with $`s`$ the samples of side $`k`$ and $`w,h`$ the step's frame:
+
+```math
+k^*(x)=\arg\min_k\min_{s\in k}|x-s|,\qquad
+\alpha(x)\propto\Big[\frac{R-d(x)}{0.45R}\Big]_0^1,\qquad R=\big[0.3\max(w,h)\big]_{26}^{220}
+```
+
+where $`d(x)`$ is the distance to that nearest sample. The search is exhaustive, cells times samples: 17 ms for the busiest step,
+88 ms with the CPU slowed four times. The other steps' shading is computed in idle time.
 
 ## A unit's card
 

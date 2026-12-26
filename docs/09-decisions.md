@@ -24,4 +24,6 @@ What was chosen, against what, and why. The history of the repository has the de
 - The rivers of eastern Thrace and around Prilep are drawn in pieces, because the print's lines there are broken by lettering.
 - A few towns sit up to 270 px from where a projection would put them. That is the print; their neighbours are shifted too.
 - The close levels exist only for the main map. Around it the finest far level is enlarged.
+- The 3D view drops to about 15 frames per second on a CPU slowed four times ([chapter 6](06-battlefields-in-3d.md)).
+- Only Chrome is tested automatically.
 - `labels.json` has gaps in its ids where names of the print's inset maps were removed.

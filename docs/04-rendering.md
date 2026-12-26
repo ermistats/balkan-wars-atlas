@@ -1,18 +1,16 @@
 # 4. Rendering: five attempts at a smooth map
 
-**Problem.** The map is vector data: about 13,400 shapes, 1,460 pieces of lettering and 627,000 path points in the last live
-version. A browser draws that beautifully once. Moving it at 60 frames per second, on a weak laptop or a Retina screen, is
-another matter.
+The map is vector data: about 13,400 shapes, 1,460 pieces of lettering and 627,000 path points in the last version that was
+drawn live. A browser draws that well once. It does not move it at 60 frames per second on a weak laptop or a Retina screen.
 
-**Result.** The map that never changes is drawn ahead of time into 24,794 image squares. At run time a single canvas shows
-them, and only what depends on the date, the war or the reader is live SVG on top. A pan costs about 17 ms per frame with the
-CPU slowed four times, and no frame shows a hole.
+So the part of the map that never changes is drawn ahead of time into 24,794 image squares. At run time one canvas shows them,
+and only what depends on the date, the war or the reader is live SVG on top. It took five versions to get there.
 
 Code: [`ui/js/map.js`](../ui/js/map.js) (`bkDraw`), [`ui/js/carto.js`](../ui/js/carto.js),
 [`ui/js/chunks.js`](../ui/js/chunks.js), [`tools/perfcheck.mjs`](../tools/perfcheck.mjs),
 [`tools/blankcheck.mjs`](../tools/blankcheck.mjs).
 
-## The road there
+## The five versions
 
 | Version | Idea | Why it was not enough |
 |---|---|---|
@@ -46,11 +44,15 @@ every frame that moves:
       paint the squares that are decoded and in view
 ```
 
+At level $`L`$ the square $`(i,j)`$ covers $`[\,256\cdot2^L i,\;256\cdot2^L(i+1))`$ in x and the same in y with $`j`$. The level is
+$`L=\mathrm{round}(\log_2 1/S)`$, so a square is shown at $`2^LS\in[2^{-1/2},2^{1/2}]`$ of its own size.
+
 - **Coarse to fine.** The coarsest level covers the world in a handful of squares, is fetched whole and is always there. So a
   frame can be soft, never empty.
 - **No seams.** Square edges are rounded to device pixels before the size is computed, so neighbours share an edge exactly.
 - **Requests that no longer matter are aborted.** A fast flight over the map does not leave a queue behind it.
-- **Decoding off the main thread** with `createImageBitmap`, and a least-recently-used cache of 220 squares.
+- **Decoding off the main thread** with `createImageBitmap`, and a least-recently-used cache of 220 squares: at 512 x 512 x 4
+  bytes that bounds the decoded pictures at 231 MB. The first view holds 50.
 - **A failed request is retried** after a wait that doubles from 0.6 to 20 s; only a 404 is final. One dropped request used to
   leave a soft patch until the page was reloaded.
 
@@ -84,6 +86,19 @@ cost dozens of them. Glyph layout costs about 0.2 ms a name, so names are update
 
 ## Measuring
 
+`perfcheck.mjs`, 1000 x 620 at 2x, CPU slowed four times, headless Chrome on a desktop machine. Milliseconds between frames:
+
+| Scenario | Median | 90% | Worst | View left unpainted |
+|---|---|---|---|---|
+| drag, whole map | 17 | 46 | 250 | 0% |
+| zoom in | 17 | 53 | 143 | 0% |
+| drag, close up | 17 | 44 | 112 | 0% |
+| fast zoom out | 17 | 138 | 230 | 0% |
+| long drag, middle scale | 24 | 46 | 127 | 0% |
+
+The worst frames are the ones in which the drawn window moves or names are laid out again. Issuing the squares' draw calls
+takes 0.1 ms at full speed; the rest of a frame is the live SVG.
+
 - `node tools/perfcheck.mjs` drives Chrome through pans, zooms and jumps with `--dpr 2 --cpu 4` as a stand-in for a Retina
   laptop, and records frame times.
 - **Blank detection.** The view's background is painted magenta, a colour the map never uses. Any magenta in a screenshot is a
@@ -94,5 +109,4 @@ cost dozens of them. Glyph layout costs about 0.2 ms a name, so names are update
 
 ## Loading
 
-All data together is 8 MB of JSON and GeoJSON, 1.7 MB compressed; the squares and terrain grids are fetched as they are
-needed. The page draws the map as soon as the squares' index and the vectors are there; the cross-reference index over all texts is built in idle time.
+Sizes and start times are in [chapter 0](00-architecture.md). Squares and terrain grids are fetched as they are needed.

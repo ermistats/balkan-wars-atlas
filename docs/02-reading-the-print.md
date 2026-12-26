@@ -1,11 +1,11 @@
 # 2. Reading the print
 
-**Problem.** Lettering, rivers, borders, hatching and the armies' routes are all dark ink on tinted paper. Names run at any angle, are spread over half a country, and are crossed by lines. There is no training data for
-a Greek school map like this one.
+Lettering, rivers, borders, hatching and the armies' routes are all dark ink on tinted paper. Names run at any angle, are spread
+over half a country, and are crossed by lines. There is no training data for a Greek school map like this one.
 
-**Result.** The full sheet gave 803 names and dates. This atlas uses the main map: 495 of them, plus 135 added for ground
-the print does not cover. The vector layers, with that added ground, hold 136 coastlines, 95 land areas, 14 borders, 974
-rivers and streams, 316 towns and 96 pieces of army route.
+The full sheet gave 803 names and dates. This atlas uses the main map: 495 of them, plus 135 added for ground the print does
+not cover. The vector layers, with that added ground, hold 136 coastlines, 95 land areas, 14 borders, 974 rivers and streams,
+316 towns and 96 pieces of army route.
 
 Code: [`pipeline/03_find_text.py`](../pipeline/03_find_text.py) to
 [`pipeline/15_dashed_lines.py`](../pipeline/15_dashed_lines.py).
@@ -78,9 +78,8 @@ dot inside*, since otherwise the letter "o" passes for a capital city. The neare
 wrong side of the word. [`pipeline/check_towns.py`](../pipeline/check_towns.py) finds those by asking geography: it fits an
 affine map to each town's 14 nearest neighbours and lists the dots that sit far from where their town should be.
 
-## Checked, not trusted
+## Corrections
 
 Every layer was compared with the print and corrected. The files in `vectors/` are the corrected ones; the scripts give the
-raw layers. Where the print itself is
-wrong, the event's page gives both dates: beside Imbros it has 18-11-12, while the naval records say 18 October, most likely
+raw layers. Where the print itself is wrong, the event's page gives both dates: beside Imbros it has 18-11-12, while the naval records say 18 October, most likely
 a slip for the month.
