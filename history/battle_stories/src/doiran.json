@@ -1,8 +1,8 @@
 {
  "id": "doiran",
- "title_el": "Δοϊράνη: η καταδίωξη ως τη Στρώμνιτσα",
- "subtitle_el": "Λίμνη Δοϊράνη – Μπέλες – Στρώμνιτσα · 22 Ιουνίου – 4 Ιουλίου 1913",
- "cover_el": "Δύο μέρες μετά το Κιλκίς, η 3η και η 10η Μεραρχία χτύπησαν στη Δοϊράνη τη βουλγαρική δύναμη που κάλυπτε την υποχώρηση, και στις 23 Ιουνίου πήραν την πόλη και τον σταθμό της, τη μεγάλη αποθήκη του βουλγαρικού στρατού. Η καταδίωξη πέρασε τα περάσματα του Μπέλες, έφερε τους Έλληνες στη Στρώμνιτσα, όπου έπιασαν άλλα 33 πυροβόλα, και τους έστρεψε, με τους Σέρβους πια στα αριστερά τους, προς τον Στρυμόνα και τα στενά της Κρέσνας.",
+ "title_en": "Doiran: the pursuit to Strumica",
+ "subtitle_en": "Lake Doiran – Belasica – Strumica · 22 June – 4 July 1913",
+ "cover_en": "Two days after Kilkis, the 3rd and 10th Divisions attacked at Doiran the Bulgarian force covering the retreat, and on 23 June they took the town and its station, the great depot of the Bulgarian army. The pursuit crossed the passes of Belasica, brought the Greeks to Strumica, where they captured another 33 guns, and turned them, with the Serbs now on their left, towards the Struma and the Kresna defile.",
  "war": 2,
  "event_ids": [
   "w2_doiran",
@@ -13,28 +13,28 @@
  "sides": [
   {
    "key": "greek",
-   "name_el": "Ελληνικός Στρατός",
-   "commander_el": "Βασιλιάς Κωνσταντίνος"
+   "name_en": "Greek Army",
+   "commander_en": "King Constantine"
   },
   {
    "key": "bulgarian",
-   "name_el": "2η βουλγαρική Στρατιά",
-   "commander_el": "Στρατηγός Νικόλα Ιβάνοφ"
+   "name_en": "2nd Bulgarian Army",
+   "commander_en": "General Nikola Ivanov"
   }
  ],
  "places": [
   {
    "id": "kalinovo",
-   "name_el": "Υψώματα Καλίνοβου",
+   "name_en": "Kalinovo heights",
    "kind": "hill",
    "lon": 22.6769,
    "lat": 41.0863,
-   "src": "wikidata (χωριό Σουλτογιανναίικα)",
+   "src": "wikidata (village of Soultogiannaiika)",
    "approx": true
   },
   {
    "id": "metamorfosi",
-   "name_el": "Μεταμόρφωση (Τσιντεμλί)",
+   "name_en": "Metamorfosi (Tsidemli)",
    "kind": "village",
    "lon": 22.6609,
    "lat": 41.118,
@@ -42,7 +42,7 @@
   },
   {
    "id": "korona",
-   "name_el": "Κορώνα (Κρασταλί)",
+   "name_en": "Korona (Krastali)",
    "kind": "village",
    "lon": 22.6675,
    "lat": 41.1625,
@@ -50,42 +50,43 @@
   },
   {
    "id": "hisar",
-   "name_el": "Ύψωμα Χισάρ",
+   "name_en": "Hisar Height",
    "kind": "hill",
    "lon": 22.697,
    "lat": 41.158,
-   "src": "εκτίμηση από bg.wiki και el.wiki (νοτιοδυτικά της πόλης)",
+   "src": "estimate from bg.wiki and el.wiki (south-west of the town)",
    "approx": true
   },
   {
    "id": "h420",
-   "name_el": "Ύψωμα 420",
+   "name_en": "Height 420",
    "kind": "hill",
    "lon": 22.733,
    "lat": 41.152,
-   "src": "εκτίμηση από el.wiki (κέντρο της θέσης νότια της λίμνης)",
+   "src": "estimate from el.wiki (centre of the position south of the lake)",
    "approx": true
   },
   {
    "id": "star_dojran",
-   "name_el": "Δοϊράνη",
+   "name_en": "Doiran",
    "kind": "town",
    "lon": 22.7247,
    "lat": 41.1792,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 540
   },
   {
    "id": "doiran_station",
-   "name_el": "Σταθμός Δοϊράνης",
+   "name_en": "Doiran station",
    "kind": "rail",
    "lon": 22.7611,
    "lat": 41.1778,
-   "src": "wikidata (χωριό Δοϊράνη)",
+   "src": "wikidata (village of Doiran)",
    "approx": true
   },
   {
    "id": "lake_doiran",
-   "name_el": "Λίμνη Δοϊράνη",
+   "name_en": "Lake Doiran",
    "kind": "lake",
    "lon": 22.7714,
    "lat": 41.2197,
@@ -93,7 +94,7 @@
   },
   {
    "id": "cherso",
-   "name_el": "Χέρσο (Χίρσοβα)",
+   "name_en": "Cherso (Chirsova)",
    "kind": "village",
    "lon": 22.7805,
    "lat": 41.0889,
@@ -101,7 +102,7 @@
   },
   {
    "id": "kalindria",
-   "name_el": "Καλίνδρια (Κιλιντίρ)",
+   "name_en": "Kalindria (Kilindir)",
    "kind": "village",
    "lon": 22.7906,
    "lat": 41.1142,
@@ -109,7 +110,7 @@
   },
   {
    "id": "metalliko",
-   "name_el": "Μεταλλικό (Γιάνες)",
+   "name_en": "Metalliko (Gianes)",
    "kind": "village",
    "lon": 22.8167,
    "lat": 41.0167,
@@ -117,7 +118,7 @@
   },
   {
    "id": "koromilia",
-   "name_el": "Κορομηλιά (Ιρικλί)",
+   "name_en": "Koromilia (Irikli)",
    "kind": "village",
    "lon": 22.8544,
    "lat": 41.0761,
@@ -125,7 +126,7 @@
   },
   {
    "id": "terpyllos",
-   "name_el": "Τέρπυλλος (Κουρκούτ)",
+   "name_en": "Terpyllos (Kourkout)",
    "kind": "village",
    "lon": 22.9547,
    "lat": 41.0383,
@@ -133,7 +134,7 @@
   },
   {
    "id": "drosato",
-   "name_el": "Δροσάτο (Πατάρος)",
+   "name_en": "Drosato (Pataros)",
    "kind": "village",
    "lon": 22.7996,
    "lat": 41.1666,
@@ -141,7 +142,7 @@
   },
   {
    "id": "amaranta",
-   "name_el": "Αμάραντα (Σούρλοβο)",
+   "name_en": "Amaranta (Sourlovo)",
    "kind": "village",
    "lon": 22.8151,
    "lat": 41.1893,
@@ -149,7 +150,7 @@
   },
   {
    "id": "antigoneia",
-   "name_el": "Αντιγόνεια (Μοράρτσι)",
+   "name_en": "Antigoneia (Morartsi)",
    "kind": "village",
    "lon": 22.8767,
    "lat": 41.1289,
@@ -157,7 +158,7 @@
   },
   {
    "id": "mylochori",
-   "name_el": "Μυλοχώρι (Αλεξία)",
+   "name_en": "Mylochori (Alexia)",
    "kind": "village",
    "lon": 22.8971,
    "lat": 41.1151,
@@ -165,7 +166,7 @@
   },
   {
    "id": "kentriko",
-   "name_el": "Κεντρικό (Σνέφτσε)",
+   "name_en": "Kentriko (Sneftse)",
    "kind": "village",
    "lon": 22.8947,
    "lat": 41.1656,
@@ -173,33 +174,33 @@
   },
   {
    "id": "sourmena",
-   "name_el": "Άνω Σούρμενα (Γκόρμπασοβο)",
+   "name_en": "Ano Sourmena (Gorbasovo)",
    "kind": "village",
    "lon": 22.8436,
    "lat": 41.2653,
-   "src": "bg.wiki (το χωριό του 1913 ήταν ψηλότερα στην πλαγιά)",
+   "src": "bg.wiki (the village of 1913 stood higher up the slope)",
    "approx": true
   },
   {
    "id": "h1063",
-   "name_el": "Κορυφή 1063 (Μπέλες)",
+   "name_en": "Summit 1063 (Belasica)",
    "kind": "hill",
    "lon": 22.775,
    "lat": 41.322,
-   "src": "εκτίμηση από Price",
+   "src": "estimate from Price",
    "approx": true
   },
   {
    "id": "belasica",
-   "name_el": "Μπέλες (Κερκίνη)",
+   "name_en": "Belasica (Kerkini)",
    "kind": "mountain",
    "lon": 22.9275,
    "lat": 41.3386,
-   "src": "en.wiki (κορυφή Τούμπα)"
+   "src": "en.wiki (Tumba peak)"
   },
   {
    "id": "bogdanci",
-   "name_el": "Μπογδάντσα",
+   "name_en": "Bogdanci",
    "kind": "town",
    "lon": 22.5728,
    "lat": 41.2031,
@@ -207,7 +208,7 @@
   },
   {
    "id": "furka",
-   "name_el": "Φούρκα",
+   "name_en": "Furka",
    "kind": "village",
    "lon": 22.6133,
    "lat": 41.2406,
@@ -215,7 +216,7 @@
   },
   {
    "id": "dedeli",
-   "name_el": "Ντέντελι",
+   "name_en": "Dedeli",
    "kind": "village",
    "lon": 22.6047,
    "lat": 41.2842,
@@ -223,7 +224,7 @@
   },
   {
    "id": "tatarli",
-   "name_el": "Τάταρλι",
+   "name_en": "Tatarli",
    "kind": "village",
    "lon": 22.6322,
    "lat": 41.3047,
@@ -231,16 +232,16 @@
   },
   {
    "id": "kajali",
-   "name_el": "Καγιαλή",
+   "name_en": "Kajali",
    "kind": "village",
    "lon": 22.64,
    "lat": 41.326,
-   "src": "εκτίμηση από Price (ανάμεσα σε Τάταρλι και Όρμανλι)",
+   "src": "estimate from Price (between Tatarli and Ormanli)",
    "approx": true
   },
   {
    "id": "ormanli",
-   "name_el": "Όρμανλι",
+   "name_en": "Ormanli",
    "kind": "village",
    "lon": 22.6492,
    "lat": 41.3469,
@@ -248,7 +249,7 @@
   },
   {
    "id": "valandovo",
-   "name_el": "Βαλάντοβο",
+   "name_en": "Valandovo",
    "kind": "town",
    "lon": 22.5611,
    "lat": 41.3169,
@@ -256,7 +257,7 @@
   },
   {
    "id": "rabrovo",
-   "name_el": "Ράμπροβο",
+   "name_en": "Rabrovo",
    "kind": "village",
    "lon": 22.5789,
    "lat": 41.3214,
@@ -264,16 +265,16 @@
   },
   {
    "id": "h350",
-   "name_el": "Ύψωμα 350",
+   "name_en": "Height 350",
    "kind": "hill",
    "lon": 22.58,
    "lat": 41.338,
-   "src": "εκτίμηση από Price (στον κεντρικό δρόμο)",
+   "src": "estimate from Price (on the main road)",
    "approx": true
   },
   {
    "id": "zlesevo",
-   "name_el": "Ζλέσεβο",
+   "name_en": "Zleševo",
    "kind": "village",
    "lon": 22.5739,
    "lat": 41.3542,
@@ -281,7 +282,7 @@
   },
   {
    "id": "kosturino",
-   "name_el": "Κωστουρίνο",
+   "name_en": "Kosturino",
    "kind": "village",
    "lon": 22.6094,
    "lat": 41.3572,
@@ -289,7 +290,7 @@
   },
   {
    "id": "popcevo",
-   "name_el": "Πόπτσεβο",
+   "name_en": "Popčevo",
    "kind": "village",
    "lon": 22.5883,
    "lat": 41.4172,
@@ -297,15 +298,16 @@
   },
   {
    "id": "strumica",
-   "name_el": "Στρώμνιτσα",
+   "name_en": "Strumica",
    "kind": "town",
    "lon": 22.6431,
    "lat": 41.4375,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 537
   },
   {
    "id": "kuklis",
-   "name_el": "Κούκλις",
+   "name_en": "Kuklis",
    "kind": "village",
    "lon": 22.6653,
    "lat": 41.4053,
@@ -313,7 +315,7 @@
   },
   {
    "id": "bansko",
-   "name_el": "Μπάνσκο",
+   "name_en": "Bansko",
    "kind": "village",
    "lon": 22.7436,
    "lat": 41.3838,
@@ -321,7 +323,7 @@
   },
   {
    "id": "gabrovo",
-   "name_el": "Γκάμπροβο",
+   "name_en": "Gabrovo",
    "kind": "village",
    "lon": 22.7953,
    "lat": 41.3764,
@@ -329,7 +331,7 @@
   },
   {
    "id": "hamzali",
-   "name_el": "Χαμζαλή",
+   "name_en": "Hamzali",
    "kind": "village",
    "lon": 22.7417,
    "lat": 41.4906,
@@ -337,7 +339,7 @@
   },
   {
    "id": "radovis",
-   "name_el": "Ραδοβίστα",
+   "name_en": "Radoviš",
    "kind": "town",
    "lon": 22.4644,
    "lat": 41.6381,
@@ -345,7 +347,7 @@
   },
   {
    "id": "novo_selo",
-   "name_el": "Νόβο Σέλο",
+   "name_en": "Novo Selo",
    "kind": "village",
    "lon": 22.88,
    "lat": 41.4128,
@@ -353,7 +355,7 @@
   },
   {
    "id": "klyuch",
-   "name_el": "Κλιούτς (Κλειδί)",
+   "name_en": "Klyuch (Kleidi)",
    "kind": "village",
    "lon": 23.0175,
    "lat": 41.3622,
@@ -361,15 +363,16 @@
   },
   {
    "id": "petrich",
-   "name_el": "Πετρίτσι",
+   "name_en": "Petrich",
    "kind": "town",
    "lon": 23.2069,
    "lat": 41.3981,
-   "src": "en.wiki"
+   "src": "en.wiki",
+   "label_id": 538
   },
   {
    "id": "marikostinovo",
-   "name_el": "Μαρικοστίνοβο",
+   "name_en": "Marikostinovo",
    "kind": "village",
    "lon": 23.3428,
    "lat": 41.4308,
@@ -377,7 +380,7 @@
   },
   {
    "id": "starchevo",
-   "name_el": "Στάρτσεβο",
+   "name_en": "Startsevo",
    "kind": "village",
    "lon": 23.236,
    "lat": 41.472,
@@ -385,7 +388,7 @@
   },
   {
    "id": "levunovo",
-   "name_el": "Λιβούνοβο",
+   "name_en": "Livunovo",
    "kind": "village",
    "lon": 23.3069,
    "lat": 41.4856,
@@ -393,7 +396,7 @@
   },
   {
    "id": "melnik",
-   "name_el": "Μελένικο",
+   "name_en": "Melnik",
    "kind": "town",
    "lon": 23.391,
    "lat": 41.5228,
@@ -401,7 +404,7 @@
   },
   {
    "id": "rupel",
-   "name_el": "Ρούπελ",
+   "name_en": "Rupel",
    "kind": "pass",
    "lon": 23.3725,
    "lat": 41.3455,
@@ -409,15 +412,16 @@
   },
   {
    "id": "sidirokastro",
-   "name_el": "Σιδηρόκαστρο",
+   "name_en": "Sidirokastro",
    "kind": "town",
    "lon": 23.3883,
    "lat": 41.2336,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 550
   },
   {
    "id": "ratevo",
-   "name_el": "Ράτεβο",
+   "name_en": "Ratevo",
    "kind": "village",
    "lon": 22.8506,
    "lat": 41.6764,
@@ -425,7 +429,7 @@
   },
   {
    "id": "berovo",
-   "name_el": "Μπέροβο",
+   "name_en": "Berovo",
    "kind": "town",
    "lon": 22.8564,
    "lat": 41.7078,
@@ -433,7 +437,7 @@
   },
   {
    "id": "pehcevo",
-   "name_el": "Πέχτσεβο",
+   "name_en": "Pehčevo",
    "kind": "town",
    "lon": 22.8906,
    "lat": 41.7592,
@@ -441,24 +445,25 @@
   },
   {
    "id": "kresna",
-   "name_el": "Κρέσνα",
+   "name_en": "Kresna",
    "kind": "village",
    "lon": 23.1608,
    "lat": 41.7202,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 508
   }
  ],
  "steps": [
   {
    "date_os": "1913-06-22",
-   "time_el": "πρωί",
-   "title_el": "Πέντε φάλαγγες προς τη λίμνη",
-   "text_el": "Μετά τη νίκη στο Κιλκίς–Λαχανά, το πρωί της 22ας Ιουνίου ο Κωνσταντίνος έστειλε πέντε μεραρχίες βόρεια, προς τη Δοϊράνη, τον κόμβο ανεφοδιασμού των Βουλγάρων πάνω στη σιδηροδρομική γραμμή. Η 10η ξεκίνησε από το Καλίνοβο μέσω Κορώνας (Κρασταλί), για να υπερφαλαγγίσει την πόλη από τα δυτικά. Η 3η ακολούθησε τη γραμμή μέσω Μεταλλικού προς την Καλίνδρια. Η 5η κινήθηκε από την Κορομηλιά προς το Δροσάτο, η 4η και η 2η πιο ανατολικά, προς το Μπέλες. Νότια της λίμνης κρατούσε οχυρωμένη θέση η 3η Ταξιαρχία της 3ης βουλγαρικής Μεραρχίας του συνταγματάρχη Καβαρναλίεφ. Από τη Στρώμνιτσα έσπευδε να την ενισχύσει η 2η Ταξιαρχία της 6ης Μεραρχίας.",
+   "time_en": "morning",
+   "title_en": "Five columns towards the lake",
+   "text_en": "After the victory at Kilkis–Lachanas, on the morning of 22 June Constantine sent five divisions north, towards Doiran, the Bulgarians' supply hub on the railway line. The 10th set out from Kalinovo by way of Korona (Krastali), to outflank the town from the west. The 3rd followed the line by way of Metalliko towards Kalindria. The 5th moved from Koromilia towards Drosato, the 4th and 2nd further east, towards Belasica. South of the lake a fortified position was held by the 3rd Brigade of the 3rd Bulgarian Division under Colonel Kavarnaliev. From Strumica the 2nd Brigade of the 6th Division was hurrying to reinforce it.",
    "units": [
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kalinovo",
@@ -467,7 +472,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "metalliko",
@@ -476,7 +481,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "koromilia",
@@ -485,7 +490,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "koromilia",
@@ -494,7 +499,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "terpyllos",
@@ -503,7 +508,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "hisar",
@@ -512,7 +517,7 @@
     {
      "id": "bg_art",
      "side": "bulgarian",
-     "name_el": "Βουλγαρικό πυροβολικό",
+     "name_en": "Bulgarian artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "h420",
@@ -521,7 +526,7 @@
     {
      "id": "bg_2_6",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 6ης Μερ.",
+     "name_en": "2nd Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kosturino",
@@ -537,7 +542,7 @@
       "kalinovo",
       "korona"
      ],
-     "desc_el": "Το πρωί της 22ας Ιουνίου η 10η Μεραρχία ξεκινά από τα υψώματα του Καλίνοβου προς την Κορώνα (Κρασταλί), για να υπερφαλαγγίσει τη Δοϊράνη από τα δυτικά."
+     "desc_en": "On the morning of 22 June the 10th Division sets out from the Kalinovo heights towards Korona (Krastali), to outflank Doiran from the west."
     },
     {
      "unit": "gr_3div",
@@ -547,7 +552,7 @@
       "metalliko",
       "cherso"
      ],
-     "desc_el": "Η 3η Μεραρχία ακολουθεί τη σιδηροδρομική γραμμή από το Μεταλλικό βόρεια, μέσω Χέρσου, προς την Καλίνδρια."
+     "desc_en": "The 3rd Division follows the railway line north from Metalliko, by way of Cherso, towards Kalindria."
     },
     {
      "unit": "gr_5div",
@@ -563,7 +568,7 @@
        41.13
       ]
      ],
-     "desc_el": "Η 5η Μεραρχία κινείται από την Κορομηλιά βόρεια, προς την κατεύθυνση του Δροσάτου."
+     "desc_en": "The 5th Division moves north from Koromilia, in the direction of Drosato."
     },
     {
      "unit": "gr_4div",
@@ -573,7 +578,7 @@
       "koromilia",
       "antigoneia"
      ],
-     "desc_el": "Η 4η Μεραρχία βγαίνει από την Κορομηλιά βορειοανατολικά, μέσω Αντιγόνειας, προς το Μπέλες."
+     "desc_en": "The 4th Division moves out of Koromilia north-east, by way of Antigoneia, towards Belasica."
     },
     {
      "unit": "gr_2div",
@@ -583,7 +588,7 @@
       "terpyllos",
       "mylochori"
      ],
-     "desc_el": "Η 2η Μεραρχία προχωρά από την Τέρπυλλο ως το Μυλοχώρι, στην ανατολική άκρη της προέλασης προς το Μπέλες."
+     "desc_en": "The 2nd Division advances from Terpyllos as far as Mylochori, at the eastern end of the advance towards Belasica."
     },
     {
      "unit": "bg_2_6",
@@ -593,7 +598,7 @@
       "kosturino",
       "furka"
      ],
-     "desc_el": "Η 2η Ταξιαρχία της 6ης Μεραρχίας κατεβαίνει από τη Στρώμνιτσα μέσω Κωστουρίνου προς τη Φούρκα, για να ενισχύσει τον Καβαρναλίεφ."
+     "desc_en": "The 2nd Brigade of the 6th Division comes down from Strumica by way of Kosturino towards Furka, to reinforce Kavarnaliev."
     }
    ],
    "lines": [
@@ -644,14 +649,14 @@
   },
   {
    "date_os": "1913-06-22",
-   "time_el": "ημέρα και απόγευμα",
-   "title_el": "Η 10η Μεραρχία στο ύψωμα Χισάρ",
-   "text_el": "Πρώτη έφτασε μπροστά στη Δοϊράνη η 10η Μεραρχία του Παρασκευόπουλου, με οκτώ τάγματα ευζώνων. Χτύπησε το ύψωμα Χισάρ, νοτιοδυτικά της πόλης, και έδιωξε από εκεί τα τμήματα του Καβαρναλίεφ. Η προέλασή της σταμάτησε όμως όταν έφτασαν βιαστικά από τη Στρώμνιτσα δύο τάγματα και μια ταχυβόλος πυροβολαρχία της 6ης βουλγαρικής Μεραρχίας. Το απόγευμα το Στρατηγείο έδωσε το σχέδιο για την επομένη: η 3η Μεραρχία θα χτυπούσε κατά μέτωπο, κατά μήκος της σιδηροδρομικής γραμμής, τον σταθμό της Δοϊράνης· η 10η θα επιτίθετο από τα δυτικά, προς το ύψωμα 420· η 5η θα προχωρούσε ανατολικότερα, προς Δροσάτο και Αμάραντα, έτοιμη να βοηθήσει.",
+   "time_en": "day and afternoon",
+   "title_en": "The 10th Division on Hisar Height",
+   "text_en": "The first to arrive before Doiran was Paraskevopoulos's 10th Division, with eight Evzone battalions. It attacked Hisar Height, south-west of the town, and drove Kavarnaliev's troops from it. Its advance stopped, however, when two battalions and a quick-firing battery of the Bulgarian 6th Division arrived in haste from Strumica. In the afternoon General Headquarters issued the plan for the next day: the 3rd Division would attack Doiran station frontally, along the railway line; the 10th would attack from the west, towards Height 420; the 5th would advance further east, towards Drosato and Amaranta, ready to assist.",
    "units": [
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "hisar",
@@ -660,7 +665,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "cherso",
@@ -669,7 +674,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.835,
@@ -679,7 +684,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "antigoneia",
@@ -688,7 +693,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "mylochori",
@@ -697,7 +702,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "h420",
@@ -706,7 +711,7 @@
     {
      "id": "bg_art",
      "side": "bulgarian",
-     "name_el": "Βουλγαρικό πυροβολικό",
+     "name_en": "Bulgarian artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.745,
@@ -716,7 +721,7 @@
     {
      "id": "bg_6_adv",
      "side": "bulgarian",
-     "name_el": "Εμπροσθοφ. 6ης Μερ.",
+     "name_en": "6th Div. advance units",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.703,
@@ -726,7 +731,7 @@
     {
      "id": "bg_2_6",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 6ης Μερ.",
+     "name_en": "2nd Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "furka",
@@ -742,7 +747,7 @@
       "korona",
       "hisar"
      ],
-     "desc_el": "Πρώτη μπροστά στη Δοϊράνη, η 10η Μεραρχία χτυπά από την Κορώνα το ύψωμα Χισάρ, νοτιοδυτικά της πόλης, και διώχνει από εκεί τα τμήματα του Καβαρναλίεφ."
+     "desc_en": "First to arrive before Doiran, the 10th Division attacks Hisar Height, south-west of the town, from Korona and drives Kavarnaliev's troops from it."
     },
     {
      "unit": "bg_3_3",
@@ -752,7 +757,7 @@
       "hisar",
       "h420"
      ],
-     "desc_el": "Τα τμήματα του Καβαρναλίεφ χάνουν το Χισάρ και συμπτύσσονται στην κύρια θέση γύρω από το ύψωμα 420."
+     "desc_en": "Kavarnaliev's troops lose Hisar and fall back to the main position around Height 420."
     },
     {
      "unit": "bg_6_adv",
@@ -772,7 +777,7 @@
        41.178
       ]
      ],
-     "desc_el": "Δύο τάγματα και μια ταχυβόλος πυροβολαρχία της 6ης Μεραρχίας φτάνουν με ταχυπορεία από τη Στρώμνιτσα μέσω Φούρκας και σταματούν την προέλαση της 10ης."
+     "desc_en": "Two battalions and a quick-firing battery of the 6th Division arrive by forced march from Strumica by way of Furka and halt the advance of the 10th."
     },
     {
      "unit": "gr_2div",
@@ -782,7 +787,7 @@
       "mylochori",
       "kentriko"
      ],
-     "desc_el": "Η 2η Μεραρχία συνεχίζει από το Μυλοχώρι βόρεια ως το Κεντρικό, ανατολικά της Δοϊράνης."
+     "desc_en": "The 2nd Division continues from Mylochori north as far as Kentriko, east of Doiran."
     }
    ],
    "lines": [
@@ -843,14 +848,14 @@
   },
   {
    "date_os": "1913-06-23",
-   "time_el": "πρωί",
-   "title_el": "Καθήλωση και βουλγαρική αντεπίθεση",
-   "text_el": "Το πρωί της 23ης Ιουνίου η 10η Μεραρχία επιτέθηκε στα υψώματα νοτιοδυτικά της Δοϊράνης, αλλά καθηλώθηκε κάτω από σφοδρά πυρά τυφεκίων και πυροβολικού. Η 3η Μεραρχία συνάντησε τους Βουλγάρους στην Καλίνδρια και καθυστέρησε, γιατί το πυροβολικό τους, καλά στημένο στα υψώματα νότια της πόλης, χτυπούσε την προέλασή της· έτσι οι Βούλγαροι συγκέντρωσαν τα πυρά τους στη 10η. Μέσα στη μέρα έφτασε η 2η Ταξιαρχία της 6ης Μεραρχίας και, για να ανακουφίσει τον Καβαρναλίεφ, χτύπησε το ελληνικό αριστερό από τη Μεταμόρφωση (Τσιντεμλί) προς το Χισάρ. Χωρίς πυροβολικό στο τραχύ έδαφος, έφτασε ως τους πρόποδες του υψώματος και ανάγκασε τους Έλληνες να στρέψουν εκεί σημαντικές δυνάμεις.",
+   "time_en": "morning",
+   "title_en": "Pinned down and a Bulgarian counter-attack",
+   "text_en": "On the morning of 23 June the 10th Division attacked the heights south-west of Doiran, but was pinned down under heavy rifle and artillery fire. The 3rd Division met the Bulgarians at Kalindria and was delayed, because their artillery, well sited on the heights south of the town, was hitting its advance; so the Bulgarians concentrated their fire on the 10th. During the day the 2nd Brigade of the 6th Division arrived and, to relieve Kavarnaliev, attacked the Greek left from Metamorfosi (Tsidemli) towards Hisar. Without artillery in the rough terrain, it reached the foot of the height and forced the Greeks to turn considerable forces that way.",
    "units": [
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.708,
@@ -860,7 +865,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kalindria",
@@ -869,7 +874,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.815,
@@ -879,7 +884,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.86,
@@ -889,7 +894,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kentriko",
@@ -898,7 +903,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "h420",
@@ -907,7 +912,7 @@
     {
      "id": "bg_art",
      "side": "bulgarian",
-     "name_el": "Βουλγαρικό πυροβολικό",
+     "name_en": "Bulgarian artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.745,
@@ -917,7 +922,7 @@
     {
      "id": "bg_6_adv",
      "side": "bulgarian",
-     "name_el": "Εμπροσθοφ. 6ης Μερ.",
+     "name_en": "6th Div. advance units",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.703,
@@ -927,7 +932,7 @@
     {
      "id": "bg_2_6",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 6ης Μερ.",
+     "name_en": "2nd Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "metamorfosi",
@@ -953,7 +958,7 @@
        41.172
       ]
      ],
-     "desc_el": "Το πρωί της 23ης Ιουνίου η 10η Μεραρχία επιτίθεται από το Χισάρ στα υψώματα νοτιοδυτικά της Δοϊράνης, αλλά καθηλώνεται κάτω από σφοδρά πυρά τυφεκίων και πυροβολικού."
+     "desc_en": "On the morning of 23 June the 10th Division attacks from Hisar the heights south-west of Doiran, but is pinned down under heavy rifle and artillery fire."
     },
     {
      "unit": "gr_3div",
@@ -963,7 +968,7 @@
       "cherso",
       "kalindria"
      ],
-     "desc_el": "Η 3η Μεραρχία προχωρά από το Χέρσο στην Καλίνδρια, όπου συναντά τους Βουλγάρους και καθυστερεί κάτω από τα πυρά του πυροβολικού τους."
+     "desc_en": "The 3rd Division advances from Cherso to Kalindria, where it meets the Bulgarians and is delayed under their artillery fire."
     },
     {
      "unit": "bg_2_6",
@@ -983,7 +988,7 @@
        41.118
       ]
      ],
-     "desc_el": "Μέσα στη μέρα η 2η Ταξιαρχία της 6ης Μεραρχίας φτάνει από τη Φούρκα και αναπτύσσεται στη Μεταμόρφωση (Τσιντεμλί), απέναντι στο ελληνικό αριστερό."
+     "desc_en": "During the day the 2nd Brigade of the 6th Division arrives from Furka and deploys at Metamorfosi (Tsidemli), opposite the Greek left."
     },
     {
      "unit": "bg_2_6",
@@ -993,7 +998,7 @@
       "metamorfosi",
       "hisar"
      ],
-     "desc_el": "Για να ανακουφίσει τον Καβαρναλίεφ, η ταξιαρχία χτυπά από τη Μεταμόρφωση προς το Χισάρ· χωρίς πυροβολικό στο τραχύ έδαφος φτάνει ως τους πρόποδες του υψώματος."
+     "desc_en": "To relieve Kavarnaliev, the brigade attacks from Metamorfosi towards Hisar; without artillery in the rough terrain it reaches the foot of the height."
     }
    ],
    "lines": [
@@ -1065,13 +1070,13 @@
   {
    "date_os": "1913-06-23",
    "time": "10:00",
-   "title_el": "Η έφοδος στον σταθμό",
-   "text_el": "Στις 10 το πρωί η 3η Μεραρχία του Δαμιανού εξόρμησε κατά μήκος της σιδηροδρομικής γραμμής προς τον σταθμό της Δοϊράνης, όπου ήταν οι αποθήκες του βουλγαρικού στρατού. Στα δεξιά της έφτασε η 5η Μεραρχία και απείλησε το Δροσάτο (Πατάρος), πίσω από το βουλγαρικό αριστερό, ενώ η 10η πίεζε από τα δυτικά. Ο Καβαρναλίεφ έριξε στη μάχη την τελευταία του εφεδρεία και οδήγησε ο ίδιος την αντεπίθεση· τραυματίστηκε στο πόδι και πέθανε από αιμορραγία λίγες ώρες αργότερα. Μετά από σύντομο αλλά σκληρό αγώνα οι εύζωνοι πήραν τον σταθμό. Οι Βούλγαροι, με βαριές απώλειες και φοβούμενοι περικύκλωση, άρχισαν να συμπτύσσονται βόρεια· η δεξιά τους πτέρυγα, στα δυτικά, άντεξε ως το βράδυ.",
+   "title_en": "The assault on the station",
+   "text_en": "At 10 in the morning Damianos's 3rd Division charged along the railway line towards Doiran station, where the depots of the Bulgarian army were. On its right the 5th Division arrived and threatened Drosato (Pataros), behind the Bulgarian left, while the 10th pressed from the west. Kavarnaliev threw his last reserve into the fight and led the counter-attack himself; he was wounded in the leg and died of loss of blood a few hours later. After a short but hard fight the Evzones took the station. The Bulgarians, with heavy losses and fearing encirclement, began to fall back north; their right wing, in the west, held out until evening.",
    "units": [
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.772,
@@ -1081,7 +1086,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "drosato",
@@ -1090,7 +1095,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.712,
@@ -1100,7 +1105,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.85,
@@ -1110,7 +1115,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kentriko",
@@ -1119,7 +1124,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "h420",
@@ -1128,7 +1133,7 @@
     {
      "id": "bg_art",
      "side": "bulgarian",
-     "name_el": "Βουλγαρικό πυροβολικό",
+     "name_en": "Bulgarian artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.745,
@@ -1138,7 +1143,7 @@
     {
      "id": "bg_6_adv",
      "side": "bulgarian",
-     "name_el": "Εμπροσθοφ. 6ης Μερ.",
+     "name_en": "6th Div. advance units",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.703,
@@ -1148,7 +1153,7 @@
     {
      "id": "bg_2_6",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 6ης Μερ.",
+     "name_en": "2nd Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.675,
@@ -1175,7 +1180,7 @@
        41.1778
       ]
      ],
-     "desc_el": "Στις 10 το πρωί η 3η Μεραρχία εξορμά κατά μήκος της σιδηροδρομικής γραμμής προς τον σταθμό της Δοϊράνης· μετά από σύντομο, σκληρό αγώνα οι εύζωνοι παίρνουν τον σταθμό."
+     "desc_en": "At 10 in the morning the 3rd Division charges along the railway line towards Doiran station; after a short, hard fight the Evzones take the station."
     },
     {
      "unit": "gr_5div",
@@ -1191,7 +1196,7 @@
        41.1666
       ]
      ],
-     "desc_el": "Η 5η Μεραρχία φτάνει στα δεξιά της 3ης και απειλεί το Δροσάτο (Πατάρος), πίσω από το βουλγαρικό αριστερό."
+     "desc_en": "The 5th Division arrives on the right of the 3rd and threatens Drosato (Pataros), behind the Bulgarian left."
     },
     {
      "unit": "gr_10div",
@@ -1207,7 +1212,7 @@
        41.1792
       ]
      ],
-     "desc_el": "Η 10η Μεραρχία συνεχίζει να πιέζει από τα δυτικά, από το Χισάρ προς τη Δοϊράνη· η βουλγαρική δεξιά πτέρυγα αντέχει ως το βράδυ."
+     "desc_en": "The 10th Division continues to press from the west, from Hisar towards Doiran; the Bulgarian right wing holds out until evening."
     },
     {
      "unit": "bg_3_3",
@@ -1217,7 +1222,7 @@
       "h420",
       "star_dojran"
      ],
-     "desc_el": "Μετά την αποτυχημένη αντεπίθεση, όπου τραυματίζεται θανάσιμα ο Καβαρναλίεφ, η ταξιαρχία αρχίζει να συμπτύσσεται από το ύψωμα 420 προς τη Δοϊράνη."
+     "desc_en": "After the failed counter-attack, in which Kavarnaliev is mortally wounded, the brigade begins to fall back from Height 420 towards Doiran."
     },
     {
      "unit": "gr_4div",
@@ -1233,7 +1238,7 @@
        41.195
       ]
      ],
-     "desc_el": "Η 4η Μεραρχία προχωρά βόρεια, ανατολικά της λίμνης, προς την Αμάραντα (Σούρλοβο)."
+     "desc_en": "The 4th Division advances north, east of the lake, towards Amaranta (Sourlovo)."
     }
    ],
    "lines": [
@@ -1300,14 +1305,14 @@
   },
   {
    "date_os": "1913-06-23",
-   "time_el": "βράδυ",
-   "title_el": "Η Δοϊράνη ελεύθερη",
-   "text_el": "Το βράδυ οι Βούλγαροι πήραν διαταγή να υποχωρήσουν προς βορρά. Η 3η Μεραρχία μπήκε στη Δοϊράνη και ως τη νύχτα κατέλαβε τα υψώματα πάνω από την πόλη. Η υποχώρηση έγινε άτακτη· αρκετοί Βούλγαροι πνίγηκαν στη λίμνη προσπαθώντας να ξεφύγουν. Οι Έλληνες βρήκαν δώδεκα πυροβόλα ακόμη γεμάτα, έναν λόχο πολυβόλων και εκατοντάδες τόνους τρόφιμα στον σταθμό. Φεύγοντας, οι Βούλγαροι πήραν ομήρους τον μητροπολίτη Πολυανής Φώτιο και περίπου 30 προκρίτους και έκαψαν τη μητρόπολη με τα αρχεία της. Στα δυτικά ένα βουλγαρικό τάγμα κράτησε την Μπογδάντσα ως το βράδυ. Οι ελληνικές απώλειες ήταν 1.007: 146 της 3ης Μεραρχίας και 861 της 10ης.",
+   "time_en": "evening",
+   "title_en": "Doiran free",
+   "text_en": "In the evening the Bulgarians were ordered to retreat northwards. The 3rd Division entered Doiran and by nightfall had occupied the heights above the town. The retreat became disorderly; several Bulgarians drowned in the lake trying to escape. The Greeks found twelve guns still loaded, a machine-gun company and hundreds of tons of food at the station. On leaving, the Bulgarians took as hostages Metropolitan Fotios of Polyani and about 30 notables and burned the metropolitan's palace with its archives. In the west a Bulgarian battalion held Bogdanci until evening. Greek losses were 1,007: 146 of the 3rd Division and 861 of the 10th.",
    "units": [
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.713,
@@ -1317,7 +1322,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.705,
@@ -1327,7 +1332,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "doiran_station",
@@ -1336,7 +1341,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.835,
@@ -1346,7 +1351,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.87,
@@ -1356,7 +1361,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.7,
@@ -1366,7 +1371,7 @@
     {
      "id": "bg_2_6",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 6ης Μερ.",
+     "name_en": "2nd Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "furka",
@@ -1375,7 +1380,7 @@
     {
      "id": "bg_rear",
      "side": "bulgarian",
-     "name_el": "Τάγμα οπισθοφυλακής",
+     "name_en": "Rearguard battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "bogdanci",
@@ -1401,7 +1406,7 @@
        41.205
       ]
      ],
-     "desc_el": "Το βράδυ της 23ης Ιουνίου η 3η Μεραρχία μπαίνει στη Δοϊράνη και ως τη νύχτα καταλαμβάνει τα υψώματα πάνω από την πόλη."
+     "desc_en": "On the evening of 23 June the 3rd Division enters Doiran and by nightfall occupies the heights above the town."
     },
     {
      "unit": "bg_3_3",
@@ -1421,7 +1426,7 @@
        41.2956
       ]
      ],
-     "desc_el": "Με διαταγή του βραδιού η ταξιαρχία υποχωρεί άτακτα βόρεια, κατά μήκος της λίμνης, προς το Τάταρλι· αρκετοί άνδρες πνίγονται προσπαθώντας να ξεφύγουν."
+     "desc_en": "On an order given in the evening the brigade retreats in disorder north, along the lake, towards Tatarli; several men drown trying to escape."
     },
     {
      "unit": "bg_2_6",
@@ -1441,7 +1446,7 @@
        41.2842
       ]
      ],
-     "desc_el": "Η 2η Ταξιαρχία της 6ης Μεραρχίας αφήνει τις θέσεις δυτικά της πόλης και τραβά βόρεια μέσω Φούρκας στο Ντέντελι."
+     "desc_en": "The 2nd Brigade of the 6th Division leaves the positions west of the town and makes north by way of Furka to Dedeli."
     },
     {
      "unit": "bg_rear",
@@ -1451,7 +1456,7 @@
       "bogdanci",
       "valandovo"
      ],
-     "desc_el": "Το τάγμα που κράτησε την Μπογδάντσα ως το βράδυ παίρνει διαταγή και αποσύρεται βόρεια στο Βαλάντοβο."
+     "desc_en": "The battalion that held Bogdanci until evening receives orders and withdraws north to Valandovo."
     },
     {
      "unit": "gr_4div",
@@ -1467,7 +1472,7 @@
        41.235
       ]
      ],
-     "desc_el": "Η 4η Μεραρχία συνεχίζει από την Αμάραντα προς το Γκόρμπασοβο (Σούρμενα), στην πλαγιά του Μπέλες."
+     "desc_en": "The 4th Division continues from Amaranta towards Gorbasovo (Sourmena), on the slope of Belasica."
     }
    ],
    "lines": [
@@ -1526,14 +1531,14 @@
   },
   {
    "date_os": "1913-06-24",
-   "time_el": "όλη η μέρα",
-   "title_el": "Στους πρόποδες του Μπέλες",
-   "text_el": "Στις 24 Ιουνίου η καταδίωξη συνεχίστηκε προς τα περάσματα του Μπέλες, μέσα σε καύσωνα και σε απότομο έδαφος. Η 3η Μεραρχία, στον κεντρικό δρόμο προς τη Στρώμνιτσα, χτύπησε τις βουλγαρικές προφυλακές στο Ράμπροβο· είχε μόνο τρεις πυροβολαρχίες σε θέση, αλλά με εφόδους λόγχης έφτασε ως το βράδυ στο ύψωμα 350. Η 5η, μέσω Τάταρλι, χτύπησε το Όρμανλι και διανυκτέρευσε στο Καγιαλή. Ανατολικά η 2η Μεραρχία ανέβηκε στην κορυφή 1063 και η 4η στο Γκόρμπασοβο (Σούρμενα), στην πλαγιά του Μπέλες. Οι Βούλγαροι είχαν οχυρώσει τη γραμμή Ζλέσεβο–Κωστουρίνο. Από το Ιστίπ, βουλγαρικές φάλαγγες υποχωρούσαν μέσω Ραδοβίστας και Στρώμνιτσας προς το Πετρίτσι. Ο βασιλιάς εγκατέστησε το Στρατηγείο στον σταθμό της Δοϊράνης.",
+   "time_en": "all day",
+   "title_en": "At the foot of Belasica",
+   "text_en": "On 24 June the pursuit continued towards the passes of Belasica, in a heatwave and over steep ground. The 3rd Division, on the main road to Strumica, attacked the Bulgarian outposts at Rabrovo; it had only three batteries in position, but with bayonet charges it reached Height 350 by evening. The 5th, by way of Tatarli, attacked Ormanli and bivouacked at Kajali. In the east the 2nd Division climbed to Summit 1063 and the 4th to Gorbasovo (Sourmena), on the slope of Belasica. The Bulgarians had fortified the Zleševo–Kosturino line. From Štip, Bulgarian columns were retreating by way of Radoviš and Strumica towards Petrich. The King established General Headquarters at Doiran station.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Κωνσταντίνος)",
+     "name_en": "GHQ (Constantine)",
      "type": "hq",
      "echelon": "army",
      "at": "doiran_station",
@@ -1542,7 +1547,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "h350",
@@ -1551,7 +1556,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kajali",
@@ -1560,7 +1565,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "valandovo",
@@ -1569,7 +1574,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "h1063",
@@ -1578,7 +1583,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "sourmena",
@@ -1587,7 +1592,7 @@
     {
      "id": "bg_2_6",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 6ης Μερ.",
+     "name_en": "2nd Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kosturino",
@@ -1596,7 +1601,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "zlesevo",
@@ -1605,7 +1610,7 @@
     {
      "id": "bg_column",
      "side": "bulgarian",
-     "name_el": "Βουλγαρική φάλαγγα",
+     "name_en": "Bulgarian column",
      "type": "infantry",
      "echelon": "detachment",
      "at": "strumica",
@@ -1624,7 +1629,7 @@
       "rabrovo",
       "h350"
      ],
-     "desc_el": "Στις 24 Ιουνίου η 3η Μεραρχία ακολουθεί τον δρόμο της Στρώμνιτσας μέσω Φούρκας και Ντέντελι, χτυπά τις προφυλακές στο Ράμπροβο και με εφόδους λόγχης φτάνει το βράδυ στο ύψωμα 350."
+     "desc_en": "On 24 June the 3rd Division follows the Strumica road by way of Furka and Dedeli, attacks the outposts at Rabrovo and with bayonet charges reaches Height 350 in the evening."
     },
     {
      "unit": "gr_5div",
@@ -1652,7 +1657,7 @@
        41.3469
       ]
      ],
-     "desc_el": "Η 5η Μεραρχία προχωρά μέσω Τάταρλι, χτυπά το Όρμανλι και διανυκτερεύει στο Καγιαλή."
+     "desc_en": "The 5th Division advances by way of Tatarli, attacks Ormanli and bivouacs at Kajali."
     },
     {
      "unit": "gr_10div",
@@ -1663,7 +1668,7 @@
       "bogdanci",
       "valandovo"
      ],
-     "desc_el": "Η 10η Μεραρχία κινείται από το Χισάρ μέσω Μπογδάντσας και ανεβαίνει βόρεια ως το Βαλάντοβο."
+     "desc_en": "The 10th Division moves from Hisar by way of Bogdanci and goes up north as far as Valandovo."
     },
     {
      "unit": "gr_2div",
@@ -1683,7 +1688,7 @@
        41.322
       ]
      ],
-     "desc_el": "Ανατολικά, η 2η Μεραρχία ανεβαίνει στο Μπέλες ως την κορυφή 1063, μέσα σε καύσωνα και σε απότομο έδαφος."
+     "desc_en": "In the east, the 2nd Division climbs Belasica as far as Summit 1063, in a heatwave and over steep ground."
     },
     {
      "unit": "gr_4div",
@@ -1699,7 +1704,7 @@
        41.2653
       ]
      ],
-     "desc_el": "Η 4η Μεραρχία φτάνει στο Γκόρμπασοβο (Σούρμενα), στην πλαγιά του Μπέλες."
+     "desc_en": "The 4th Division reaches Gorbasovo (Sourmena), on the slope of Belasica."
     },
     {
      "unit": "bg_column",
@@ -1709,7 +1714,7 @@
       "radovis",
       "strumica"
      ],
-     "desc_el": "Βουλγαρικές φάλαγγες από το Ιστίπ υποχωρούν νότια μέσω Ραδοβίστας προς τη Στρώμνιτσα, με κατεύθυνση το Πετρίτσι."
+     "desc_en": "Bulgarian columns from Štip retreat south by way of Radoviš towards Strumica, heading for Petrich."
     }
    ],
    "lines": [
@@ -1776,14 +1781,14 @@
   },
   {
    "date_os": "1913-06-25",
-   "time_el": "όλη η μέρα",
-   "title_el": "Κωστουρίνο και η φάλαγγα του Γκάμπροβο",
-   "text_el": "Τη νύχτα τα ελληνικά πυροβόλα ανέβηκαν στις θέσεις τους και στις 25 Ιουνίου το πεζικό χτύπησε τα χαρακώματα του Ζλέσεβο. Τα βρήκε άδεια: οι Βούλγαροι, με το 35ο Σύνταγμα στα υψώματα του Κωστουρίνου, είχαν ήδη αρχίσει να υποχωρούν προς τη Στρώμνιτσα, αφήνοντας εννέα πυροβόλα. Μια περίπολος ιππικού ανέφερε βουλγαρική φάλαγγα στην κοιλάδα κάτω από το Γκάμπροβο. Η 4η Μεραρχία έστειλε από το Γκόρμπασοβο, πάνω από το Μπέλες, πεζικό με ορειβατικό πυροβολικό και αιχμαλώτισε 24 πυροβόλα και περίπου 400 άμαξες. Το βράδυ η 2η κατέβηκε στο Μπάνσκο, η 5η στο Κούκλις και η 10η έφτασε στο Πόπτσεβο, όπου οι Βούλγαροι είχαν ανατινάξει τη γέφυρα.",
+   "time_en": "all day",
+   "title_en": "Kosturino and the Gabrovo column",
+   "text_en": "During the night the Greek guns went up to their positions and on 25 June the infantry attacked the trenches of Zleševo. It found them empty: the Bulgarians, with the 35th Regiment on the Kosturino heights, had already begun to retreat towards Strumica, leaving nine guns behind. A cavalry patrol reported a Bulgarian column in the valley below Gabrovo. The 4th Division sent infantry with mountain artillery from Gorbasovo, over Belasica, and captured 24 guns and about 400 wagons. In the evening the 2nd came down to Bansko, the 5th to Kuklis and the 10th reached Popčevo, where the Bulgarians had blown up the bridge.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Κωνσταντίνος)",
+     "name_en": "GHQ (Constantine)",
      "type": "hq",
      "echelon": "army",
      "at": "doiran_station",
@@ -1792,7 +1797,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "zlesevo",
@@ -1801,7 +1806,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kuklis",
@@ -1810,7 +1815,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "popcevo",
@@ -1819,7 +1824,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "bansko",
@@ -1828,7 +1833,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "gabrovo",
@@ -1837,7 +1842,7 @@
     {
      "id": "bg_2_6",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 6ης Μερ.",
+     "name_en": "2nd Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.625,
@@ -1847,7 +1852,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.62,
@@ -1857,7 +1862,7 @@
     {
      "id": "bg_column",
      "side": "bulgarian",
-     "name_el": "Βουλγαρική φάλαγγα",
+     "name_en": "Bulgarian column",
      "type": "infantry",
      "echelon": "detachment",
      "at": "gabrovo",
@@ -1873,7 +1878,7 @@
       "h350",
       "zlesevo"
      ],
-     "desc_el": "Στις 25 Ιουνίου η 3η Μεραρχία χτυπά από το ύψωμα 350 τα χαρακώματα του Ζλέσεβο· τα βρίσκει άδεια, με εννέα εγκαταλειμμένα πυροβόλα."
+     "desc_en": "On 25 June the 3rd Division attacks the trenches of Zleševo from Height 350; it finds them empty, with nine abandoned guns."
     },
     {
      "unit": "gr_5div",
@@ -1884,7 +1889,7 @@
       "ormanli",
       "kuklis"
      ],
-     "desc_el": "Η 5η Μεραρχία προχωρά από το Καγιαλή μέσω Όρμανλι και το βράδυ κατεβαίνει στο Κούκλις."
+     "desc_en": "The 5th Division advances from Kajali by way of Ormanli and in the evening comes down to Kuklis."
     },
     {
      "unit": "gr_10div",
@@ -1895,7 +1900,7 @@
       "zlesevo",
       "popcevo"
      ],
-     "desc_el": "Η 10η Μεραρχία προχωρά από το Βαλάντοβο μέσω Ζλέσεβο και το βράδυ φτάνει στο Πόπτσεβο, όπου οι Βούλγαροι έχουν ανατινάξει τη γέφυρα."
+     "desc_en": "The 10th Division advances from Valandovo by way of Zleševo and in the evening reaches Popčevo, where the Bulgarians have blown up the bridge."
     },
     {
      "unit": "gr_2div",
@@ -1905,7 +1910,7 @@
       "h1063",
       "bansko"
      ],
-     "desc_el": "Το βράδυ της 25ης Ιουνίου η 2η Μεραρχία κατεβαίνει από την κορυφή 1063 στο Μπάνσκο, στην κοιλάδα της Στρώμνιτσας."
+     "desc_en": "On the evening of 25 June the 2nd Division comes down from Summit 1063 to Bansko, in the Strumica valley."
     },
     {
      "unit": "gr_4div",
@@ -1925,7 +1930,7 @@
        41.3764
       ]
      ],
-     "desc_el": "Από το Γκόρμπασοβο η 4η Μεραρχία στέλνει πάνω από το Μπέλες πεζικό με ορειβατικό πυροβολικό στο Γκάμπροβο· αιχμαλωτίζει 24 πυροβόλα και περίπου 400 άμαξες."
+     "desc_en": "From Gorbasovo the 4th Division sends infantry with mountain artillery over Belasica to Gabrovo; it captures 24 guns and about 400 wagons."
     },
     {
      "unit": "bg_2_6",
@@ -1935,7 +1940,7 @@
       "kosturino",
       "strumica"
      ],
-     "desc_el": "Η ταξιαρχία, με το 35ο Σύνταγμα στα υψώματα του Κωστουρίνου, εγκαταλείπει τη γραμμή και υποχωρεί προς τη Στρώμνιτσα."
+     "desc_en": "The brigade, with the 35th Regiment on the Kosturino heights, abandons the line and retreats towards Strumica."
     },
     {
      "unit": "bg_column",
@@ -1945,7 +1950,7 @@
       "strumica",
       "gabrovo"
      ],
-     "desc_el": "Η φάλαγγα κινείται από τη Στρώμνιτσα ανατολικά, στην κοιλάδα κάτω από το Γκάμπροβο, όπου την εντοπίζει ελληνική περίπολος ιππικού."
+     "desc_en": "The column moves east from Strumica, in the valley below Gabrovo, where a Greek cavalry patrol spots it."
     }
    ],
    "lines": [
@@ -2000,14 +2005,14 @@
   },
   {
    "date_os": "1913-06-26",
-   "time_el": "όλη η μέρα",
-   "title_el": "Η είσοδος στη Στρώμνιτσα",
-   "text_el": "Στις 26 Ιουνίου το πεζικό της 3ης Μεραρχίας μπήκε στη Στρώμνιτσα. Το πυροβολικό της 10ης καθυστέρησε δύο μέρες στη γκρεμισμένη γέφυρα του Πόπτσεβο, και η παγίδα στην κοιλάδα πέτυχε μόνο εν μέρει: οι Έλληνες είχαν πάρει 33 πυροβόλα, εννέα στο Ζλέσεβο και 24 στο Γκάμπροβο, και 400 άμαξες, αλλά ο κύριος όγκος των Βουλγάρων ξέφυγε. Το 36ο βουλγαρικό Σύνταγμα πολέμησε ως οπισθοφυλακή στη Στρώμνιτσα και στο Χαμζαλή και τράβηξε βόρεια, προς το Μπέροβο· άλλες φάλαγγες υποχώρησαν ανατολικά, προς το Πετρίτσι. Την ίδια μέρα οι Σέρβοι έμπαιναν στη Ραδοβίστα. Στις 27 Ιουνίου ο Κωνσταντίνος έγινε δεκτός θριαμβευτικά στη Δοϊράνη.",
+   "time_en": "all day",
+   "title_en": "The entry into Strumica",
+   "text_en": "On 26 June the infantry of the 3rd Division entered Strumica. The artillery of the 10th was delayed two days at the wrecked bridge of Popčevo, and the trap in the valley succeeded only in part: the Greeks had taken 33 guns, nine at Zleševo and 24 at Gabrovo, and 400 wagons, but the main body of the Bulgarians escaped. The 36th Bulgarian Regiment fought as rearguard at Strumica and Hamzali and made north, towards Berovo; other columns retreated east, towards Petrich. On the same day the Serbs were entering Radoviš. On 27 June Constantine was given a triumphal reception at Doiran.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Κωνσταντίνος)",
+     "name_en": "GHQ (Constantine)",
      "type": "hq",
      "echelon": "army",
      "at": "doiran_station",
@@ -2016,7 +2021,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "strumica",
@@ -2025,7 +2030,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "popcevo",
@@ -2034,7 +2039,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kuklis",
@@ -2043,7 +2048,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "bansko",
@@ -2052,7 +2057,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "gabrovo",
@@ -2061,7 +2066,7 @@
     {
      "id": "bg_2_6",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 6ης Μερ.",
+     "name_en": "2nd Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "hamzali",
@@ -2070,7 +2075,7 @@
     {
      "id": "bg_column",
      "side": "bulgarian",
-     "name_el": "Βουλγαρική φάλαγγα",
+     "name_en": "Bulgarian column",
      "type": "infantry",
      "echelon": "detachment",
      "at": "novo_selo",
@@ -2087,7 +2092,7 @@
       "popcevo",
       "strumica"
      ],
-     "desc_el": "Στις 26 Ιουνίου το πεζικό της 3ης Μεραρχίας προχωρά από το Ζλέσεβο μέσω Πόπτσεβο και μπαίνει στη Στρώμνιτσα."
+     "desc_en": "On 26 June the infantry of the 3rd Division advances from Zleševo by way of Popčevo and enters Strumica."
     },
     {
      "unit": "bg_2_6",
@@ -2107,7 +2112,7 @@
        41.58
       ]
      ],
-     "desc_el": "Το 36ο Σύνταγμα πολεμά ως οπισθοφυλακή στη Στρώμνιτσα και στο Χαμζαλή και τραβά βόρεια, προς το Μπέροβο."
+     "desc_en": "The 36th Regiment fights as rearguard at Strumica and Hamzali and makes north, towards Berovo."
     },
     {
      "unit": "bg_column",
@@ -2118,7 +2123,7 @@
       "novo_selo",
       "klyuch"
      ],
-     "desc_el": "Ο κύριος όγκος της φάλαγγας ξεφεύγει ανατολικά, μέσω Νόβο Σέλο και των στενών του Κλειδιού, προς το Πετρίτσι."
+     "desc_en": "The main body of the column escapes east, by way of Novo Selo and the Klyuch pass, towards Petrich."
     }
    ],
    "lines": [
@@ -2167,14 +2172,14 @@
   },
   {
    "date_os": "1913-07-04",
-   "time_el": "27 Ιουνίου – 4 Ιουλίου",
-   "title_el": "Από τη Στρώμνιτσα προς την Κρέσνα",
-   "text_el": "Μετά τη Στρώμνιτσα ο στρατός χωρίστηκε. Η 3η και η 10η Μεραρχία πέρασαν τα βουνά μέσω Χαμζαλή προς το Μπέροβο, για να συνδεθούν με τους Σέρβους· η επαφή έγινε γύρω στις 28 Ιουνίου. Η 2η, η 4η και η 5η ακολούθησαν την κοιλάδα του ποταμού Στρώμνιτσα, από τα στενά του Κλειδιού, και στις 28 Ιουνίου ο κύριος όγκος έφτασε στο Πετρίτσι. Δεξιά, η 1η και η 6η είχαν πάρει το Σιδηρόκαστρο στις 27 Ιουνίου και πέρασαν το Ρούπελ. Από τη Δοϊράνη ως το Πετρίτσι πιάστηκαν περίπου 50 αξιωματικοί και 2.500 στρατιώτες. Στις 4 Ιουλίου η 1η βρισκόταν στο Λιβούνοβο, η 2η στο Στάρτσεβο, η 5η στο Μαρικοστίνοβο και η 6η στο Μελένικο. Μπροστά τους άνοιγαν τα στενά της Κρέσνας.",
+   "time_en": "27 June – 4 July",
+   "title_en": "From Strumica towards Kresna",
+   "text_en": "After Strumica the army split up. The 3rd and 10th Divisions crossed the mountains by way of Hamzali towards Berovo, to link up with the Serbs; contact was made around 28 June. The 2nd, 4th and 5th followed the valley of the Strumica river, from the Klyuch pass, and on 28 June the main body reached Petrich. On the right, the 1st and 6th had taken Sidirokastro on 27 June and passed through Rupel. Between Doiran and Petrich about 50 officers and 2,500 soldiers were captured. On 4 July the 1st was at Livunovo, the 2nd at Startsevo, the 5th at Marikostinovo and the 6th at Melnik. Before them opened the Kresna defile.",
    "units": [
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "berovo",
@@ -2183,7 +2188,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "ratevo",
@@ -2192,7 +2197,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "starchevo",
@@ -2201,7 +2206,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "petrich",
@@ -2210,7 +2215,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "marikostinovo",
@@ -2219,7 +2224,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "levunovo",
@@ -2228,7 +2233,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "melnik",
@@ -2237,7 +2242,7 @@
     {
      "id": "bg_2_6",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 6ης Μερ.",
+     "name_en": "2nd Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "pehcevo",
@@ -2246,7 +2251,7 @@
     {
      "id": "bg_2army",
      "side": "bulgarian",
-     "name_el": "2η Στρατιά (κύρια δύναμη)",
+     "name_en": "2nd Army (main body)",
      "type": "infantry",
      "echelon": "army",
      "lon": 23.2,
@@ -2264,7 +2269,7 @@
       "hamzali",
       "berovo"
      ],
-     "desc_el": "Μετά τη Στρώμνιτσα η 10η Μεραρχία περνά τα βουνά μέσω Χαμζαλή ως το Μπέροβο· γύρω στις 28 Ιουνίου έρχεται σε επαφή με τους Σέρβους."
+     "desc_en": "After Strumica the 10th Division crosses the mountains by way of Hamzali as far as Berovo; around 28 June it makes contact with the Serbs."
     },
     {
      "unit": "gr_3div",
@@ -2274,7 +2279,7 @@
       "hamzali",
       "ratevo"
      ],
-     "desc_el": "Η 3η Μεραρχία ακολουθεί μέσω Χαμζαλή και προχωρά ως το Ράτεβο, κοντά στο Μπέροβο."
+     "desc_en": "The 3rd Division follows by way of Hamzali and advances as far as Ratevo, near Berovo."
     },
     {
      "unit": "gr_2div",
@@ -2287,7 +2292,7 @@
       "petrich",
       "starchevo"
      ],
-     "desc_el": "Η 2η Μεραρχία ακολουθεί την κοιλάδα της Στρώμνιτσας από το Μπάνσκο, περνά τα στενά του Κλειδιού και το Πετρίτσι και στις 4 Ιουλίου βρίσκεται στο Στάρτσεβο."
+     "desc_en": "The 2nd Division follows the Strumica valley from Bansko, passes through the Klyuch defile and Petrich and on 4 July is at Startsevo."
     },
     {
      "unit": "gr_5div",
@@ -2315,7 +2320,7 @@
        41.4308
       ]
      ],
-     "desc_el": "Η 5η Μεραρχία κατεβαίνει από το Κούκλις στην κοιλάδα, περνά το Κλειδί και το Πετρίτσι και στις 4 Ιουλίου βρίσκεται στο Μαρικοστίνοβο."
+     "desc_en": "The 5th Division comes down from Kuklis into the valley, passes Klyuch and Petrich and on 4 July is at Marikostinovo."
     },
     {
      "unit": "gr_4div",
@@ -2339,7 +2344,7 @@
        41.3981
       ]
      ],
-     "desc_el": "Η 4η Μεραρχία κατεβαίνει από το Γκάμπροβο στα στενά του Κλειδιού και στις 28 Ιουνίου φτάνει με τον κύριο όγκο στο Πετρίτσι."
+     "desc_en": "The 4th Division comes down from Gabrovo to the Klyuch pass and on 28 June reaches Petrich with the main body."
     },
     {
      "unit": "gr_1div",
@@ -2350,7 +2355,7 @@
       "rupel",
       "levunovo"
      ],
-     "desc_el": "Μετά το Σιδηρόκαστρο (27 Ιουνίου) η 1η Μεραρχία περνά το Ρούπελ και ανεβαίνει τον Στρυμόνα· στις 4 Ιουλίου βρίσκεται στο Λιβούνοβο."
+     "desc_en": "After Sidirokastro (27 June) the 1st Division passes through Rupel and goes up the Struma; on 4 July it is at Livunovo."
     },
     {
      "unit": "gr_6div",
@@ -2361,7 +2366,7 @@
       "marikostinovo",
       "melnik"
      ],
-     "desc_el": "Η 6η Μεραρχία περνά το Ρούπελ, προχωρά μέσω Μαρικοστίνοβου και στις 4 Ιουλίου βρίσκεται στο Μελένικο."
+     "desc_en": "The 6th Division passes through Rupel, advances by way of Marikostinovo and on 4 July is at Melnik."
     },
     {
      "unit": "bg_2_6",
@@ -2371,7 +2376,7 @@
       "berovo",
       "pehcevo"
      ],
-     "desc_el": "Πιεσμένη από τη 10η Μεραρχία, η ταξιαρχία υποχωρεί από το Μπέροβο βόρεια στο Πέχτσεβο."
+     "desc_en": "Pressed by the 10th Division, the brigade retreats from Berovo north to Pehčevo."
     },
     {
      "unit": "bg_2army",
@@ -2391,7 +2396,7 @@
        41.7202
       ]
      ],
-     "desc_el": "Ο κύριος όγκος της 2ης Στρατιάς τραβά βόρεια κατά μήκος του Στρυμόνα, προς τα στενά της Κρέσνας."
+     "desc_en": "The main body of the 2nd Army makes north along the Struma, towards the Kresna defile."
     }
    ],
    "lines": [
@@ -2446,27 +2451,27 @@
  ],
  "sources": [
   {
-   "title": "Βικιπαίδεια: Μάχη της Δοϊράνης (1913)",
-   "url": "https://el.wikipedia.org/wiki/Μάχη_της_Δοϊράνης_(1913)"
+   "title": "Greek Wikipedia: Battle of Dojran (1913)",
+   "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%AC%CF%87%CE%B7_%CF%84%CE%B7%CF%82_%CE%94%CE%BF%CF%8A%CF%81%CE%AC%CE%BD%CE%B7%CF%82_(1913)"
   },
   {
    "title": "Wikipedia: Battle of Doiran (1913)",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Doiran_(1913)"
   },
   {
-   "title": "Уикипедия: Битка при Дойран (1913), κατά Α. Христов (1946)",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Дойран_(1913)"
+   "title": "Bulgarian Wikipedia: Battle of Dojran (1913), after A. Hristov (1946)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%94%D0%BE%D0%B9%D1%80%D0%B0%D0%BD_(1913)"
   },
   {
-   "title": "Уикипедия: Битка при Калиново",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Калиново"
+   "title": "Uikipediya: Bitka pri Kalinovo",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D0%BE"
   },
   {
    "title": "Wikipedia: Konstantin Kavarnaliev",
    "url": "https://en.wikipedia.org/wiki/Konstantin_Kavarnaliev"
   },
   {
-   "title": "Crawfurd Price, The Balkan Cockpit (1915), κεφάλαια «The Capture of Doiran» και «Strumnitza and Demir Hissar»",
+   "title": "Crawfurd Price, The Balkan Cockpit (1915), chapters \"The Capture of Doiran\" and \"Strumnitza and Demir Hissar\"",
    "url": "https://archive.org/stream/balkancockpitpol00pricuoft/balkancockpitpol00pricuoft_djvu.txt"
   },
   {
@@ -2474,163 +2479,161 @@
    "url": "https://archive.org/stream/greekstriumphan00trap/greekstriumphan00trap_djvu.txt"
   },
   {
-   "title": "ΓΕΣ, Βαλκανικοί Πόλεμοι 1912–1913 (συνοπτική στρατιωτική ιστορία, κείμενο OCR)",
+   "title": "Hellenic Army General Staff, The Balkan Wars 1912–1913 (concise military history, OCR text)",
    "url": "https://archive.org/details/u-1912-1913"
   },
   {
-   "title": "Στρατιωτική Ιστορία (stratistoria): Β΄ Βαλκανικός πόλεμος (16 Ιουν–21 Ιουλ 1913)",
+   "title": "Military History (stratistoria): Second Balkan War (16 June–21 July 1913)",
    "url": "https://stratistoria.wordpress.com/1901-1950/1912-1913-valkanikoi-polemoi/b-valkanikos/"
   },
   {
-   "title": "Βικιπαίδεια: Β΄ Βαλκανικός Πόλεμος (χρονολόγιο)",
-   "url": "https://el.wikipedia.org/wiki/Β΄_Βαλκανικός_Πόλεμος"
+   "title": "Greek Wikipedia: Second Balkan War (chronology)",
+   "url": "https://el.wikipedia.org/wiki/%CE%92%CE%84_%CE%92%CE%B1%CE%BB%CE%BA%CE%B1%CE%BD%CE%B9%CE%BA%CF%8C%CF%82_%CE%A0%CF%8C%CE%BB%CE%B5%CE%BC%CE%BF%CF%82"
   },
   {
    "title": "Wikipedia: Second Balkan War order of battle: Bulgarian Army",
    "url": "https://en.wikipedia.org/wiki/Second_Balkan_War_order_of_battle:_Bulgarian_Army"
   },
   {
-   "title": "Уикипедия: 35-и пехотен врачански полк και 36-и пехотен козлодуйски полк",
-   "url": "https://bg.wikipedia.org/wiki/Тридесет_и_пети_пехотен_врачански_полк"
+   "title": "Bulgarian Wikipedia: 35th Vratsa Infantry Regiment and 36th Kozloduy Infantry Regiment",
+   "url": "https://bg.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%B4%D0%B5%D1%81%D0%B5%D1%82_%D0%B8_%D0%BF%D0%B5%D1%82%D0%B8_%D0%BF%D0%B5%D1%85%D0%BE%D1%82%D0%B5%D0%BD_%D0%B2%D1%80%D0%B0%D1%87%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BB%D0%BA"
   },
   {
-   "title": "Уикипедия: Кукуш (дем), Пеония (дем), Дойран (дем): παλιά και νέα τοπωνύμια",
-   "url": "https://bg.wikipedia.org/wiki/Кукуш_(дем)"
+   "title": "Bulgarian Wikipedia: Kukush (municipality), Paeonia (municipality), Dojran (municipality): old and new place names",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9A%D1%83%D0%BA%D1%83%D1%88_(%D0%B4%D0%B5%D0%BC)"
   },
   {
-   "title": "Уикипедия: Горно Горбасово (Άνω Σούρμενα)",
-   "url": "https://bg.wikipedia.org/wiki/Горно_Горбасово"
+   "title": "Bulgarian Wikipedia: Gorno Gorbasovo (Ano Sourmena)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%BD%D0%BE_%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%81%D0%BE%D0%B2%D0%BE"
   },
   {
-   "title": "Уикипедия: Ливуново (στρατηγείο του Κωνσταντίνου το 1913)",
-   "url": "https://bg.wikipedia.org/wiki/Ливуново"
+   "title": "Bulgarian Wikipedia: Livunovo (Constantine's headquarters in 1913)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B2%D1%83%D0%BD%D0%BE%D0%B2%D0%BE"
   },
   {
-   "title": "Википедија: Општина Дојран (χωριά)",
-   "url": "https://mk.wikipedia.org/wiki/Општина_Дојран"
+   "title": "Macedonian Wikipedia: Dojran Municipality (villages)",
+   "url": "https://mk.wikipedia.org/wiki/%D0%9E%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B0_%D0%94%D0%BE%D1%98%D1%80%D0%B0%D0%BD"
   },
   {
-   "title": "Wikidata (συντεταγμένες οικισμών)",
+   "title": "Wikidata (coordinates of settlements)",
    "url": "https://query.wikidata.org/"
   }
  ],
- "date_notes": "Η μάχη δόθηκε στις 22–23 Ιουνίου π.η. (5–6 Ιουλίου ν.η.). Η Δοϊράνη έπεσε το βράδυ της 23ης Ιουνίου κατά την ελληνική Βικιπαίδεια, το χρονολόγιο του Β΄ Βαλκανικού, το stratistoria (ΓΕΣ), τη συνοπτική ιστορία του ΓΕΣ, τον Price («βράδυ 6 Ιουλίου» ν.η.) και τον Trapmann. Το w2_doiran στο events.json έχει date_os 22 Ιουνίου (ανάγνωση της τυπωμένης ετικέτας «2?-6-13»), αλλά ήδη σημειώνει history_date_os 23 Ιουνίου· η ιστορία ακολουθεί την 23η. Η αγγλική Βικιπαίδεια (Hooton) γράφει «βράδυ 5 Ιουλίου» ν.η., δηλαδή 22 Ιουνίου π.η. Η βουλγαρική Βικιπαίδεια βάζει την πρώτη επίθεση της 10ης Μεραρχίας στο Χισάρ στις 22 Ιουνίου· η ελληνική περιγράφει την καθήλωσή της το πρωί της 23ης· η ιστορία κρατά και τα δύο. Ο Price έχει ταξιαρχία της 6ης Μεραρχίας στη Δοϊράνη ήδη από τις 4 Ιουλίου ν.η. (21 Ιουνίου π.η.), ενώ η βουλγαρική Βικιπαίδεια την φέρνει στις 22–23 Ιουνίου. Κωστουρίνο: 25 Ιουνίου (χρονολόγιο ελληνικής Βικιπαίδειας, stratistoria· Price 8 Ιουλίου ν.η.). Στρώμνιτσα: 26 Ιουνίου (χρονολόγιο ελληνικής Βικιπαίδειας· Price 9 Ιουλίου ν.η.)· στη συνοπτική ιστορία του ΓΕΣ η ημερομηνία διαβάζεται 25 Ιουνίου, αλλά είναι δυσανάγνωστη. r_w2_serb_greek_junction (28 Ιουνίου, τοποθετημένο στη Στρώμνιτσα): η ημερομηνία (11 Ιουλίου ν.η.) στηρίζεται στην αγγλική Βικιπαίδεια, αλλά καμία πηγή δεν δίνει τον τόπο της επαφής· η Στρώμνιτσα είχε ήδη καταληφθεί στις 26 Ιουνίου και, κατά τον Price, η 3η και η 10η στάλθηκαν μέσω Χαμζαλή–Μπέροβο για τη σύνδεση με τους Σέρβους. Πετρίτσι: ο κύριος όγκος έφτασε στις 11 Ιουλίου ν.η. = 28 Ιουνίου π.η. (Trapmann). Οι θέσεις της 4ης Ιουλίου είναι του Price (17 Ιουλίου ν.η.). Καμία ημερομηνία του events.json δεν άλλαξε.",
- "notes": "Ο κορμός της αφήγησης είναι ο Price (διαταγές της 22ας Ιουνίου, πορείες κάθε μεραρχίας, λάφυρα), ελεγμένος με την ελληνική και τη βουλγαρική Βικιπαίδεια, τη συνοπτική ιστορία του ΓΕΣ και το stratistoria. Ταυτίσεις παλιών ονομάτων (καταλόγοι οικισμών της βουλγαρικής Βικιπαίδειας): Κρασταλί = Κορώνα, Τσιντεμλί = Μεταμόρφωση, Πατάρος (Pateros του Price, «Ποτερές» της ελληνικής Βικιπαίδειας) = Δροσάτο, Σούρλοβο = Αμάραντα, Ιρικλί = Κορομηλιά, Κιλιντίρ = Καλίνδρια, Γιάνες = Μεταλλικό, Αλεξία = Μυλοχώρι, Σνέφτσε = Κεντρικό, Γκόρμπασοβο (Gorbac-basi του Price) = Άνω Σούρμενα. Η Moravtza του Price ταυτίστηκε πιθανολογικά με το Μοράρτσι (Αντιγόνεια). Δεν ταυτίστηκαν και δεν σχεδιάστηκαν: το Doldzeli (χωριό περίπου ένα μίλι νοτιοδυτικά της λίμνης, κατεστραμμένο στον Α΄ Παγκόσμιο), το Gidementi (στόχος της 2ης Μεραρχίας) και το Giurgievo (θέση της 4ης στις 4 Ιουλίου· η 4η σχεδιάζεται στο Πετρίτσι). Το «Hamzali» της διαταγής της 10ης Μεραρχίας είναι μάλλον το Κουρταμζάλι βορειοδυτικά της λίμνης, όχι το Χαμζαλή της Στρώμνιτσας. Κατά προσέγγιση: το ύψωμα Χισάρ και το ύψωμα 420 (καμία πηγή δεν δίνει συντεταγμένες· τοποθετήθηκαν νοτιοδυτικά και νότια της πόλης, όπως τα περιγράφουν η βουλγαρική και η ελληνική Βικιπαίδεια), ο σταθμός (στο χωριό Δοϊράνη), το ύψωμα 350, το Καγιαλή, η κορυφή 1063 και τα Υψώματα Καλίνοβου. Σχηματικά: η διαδρομή της 2ης Ταξιαρχίας της 6ης Μεραρχίας από τη Φούρκα ως τη Μεταμόρφωση (η πηγή λέει μόνο ότι επιτέθηκε «από την κατεύθυνση του Τσιντεμλί»), η πορεία της 10ης Μεραρχίας μέσω Μπογδάντσας και Βαλάντοβου στις 24 Ιουνίου (ο Price τη βρίσκει μόνο στο Πόπτσεβο στις 25), οι ενδιάμεσες θέσεις της 2ης και της 4ης στις 22–23 Ιουνίου, η θέση της βουλγαρικής φάλαγγας και η θέση της κύριας δύναμης της 2ης Στρατιάς στις 4 Ιουλίου, καθώς και όλες οι γραμμές μετώπου. Η 3η Ταξιαρχία της 3ης Μεραρχίας είχε κατά τη βουλγαρική διάταξη μάχης το 41ο και το 42ο Σύνταγμα· η αγγλική Βικιπαίδεια για τον Καβαρναλίεφ γράφει 32ο και 42ο, περίπου 3.000 άνδρες πεζικού απέναντι σε 42.000 Έλληνες (μία μόνο πηγή, δεν χρησιμοποιήθηκε στο κείμενο). Η 2η Ταξιαρχία της 6ης Μεραρχίας είχε το 35ο και το 36ο Σύνταγμα· οι σελίδες των συνταγμάτων δίνουν το 35ο στο Κωστουρίνο και το 36ο στη Στρώμνιτσα και στο Χαμζαλή. Απώλειες: 146 της 3ης και 861 της 10ης Μεραρχίας (106 νεκροί, 755 τραυματίες) κατά την ελληνική Βικιπαίδεια· η αγγλική διαβάζει το ίδιο σύνολο 1.007 ως 252 νεκρούς και 755 τραυματίες. Οι βουλγαρικές απώλειες δίνονται μόνο ως «βαριές» ή «το μισό της δύναμης». Λάφυρα στην κοιλάδα της Στρώμνιτσας: 33 πυροβόλα (9 + 24) και 400 άμαξες κατά τον Price· ο Trapmann γράφει «καμιά εικοσαριά» πυροβόλα, 2.000 αιχμαλώτους και 4.000 κάρα. Ο Price αναφέρει ότι οι φάλαγγες που υποχωρούσαν από το Ιστίπ ήταν η 4η βουλγαρική Στρατιά του Κοβάτσεφ· στο κείμενο γράφεται γενικά «βουλγαρικές φάλαγγες». Η συνοπτική ιστορία του ΓΕΣ δίνει ως γραμμή που έφτασε ο στρατός ως τις 29 Ιουνίου «Πιπέροβο – Χαμζαλή – Λιασνίτσα – Πρεπίτσενο – Μαρεκοστίνοβο»· από αυτά ταυτίστηκαν μόνο το Χαμζαλή και το Μαρικοστίνοβο, και η γραμμή δεν σχεδιάστηκε. Η δεξιά πτέρυγα (1η, 6η, 7η Μεραρχία) και το Σιδηρόκαστρο εμφανίζονται μόνο στο τελευταίο βήμα, ως συνέχεια προς την ιστορία της Κρέσνας. Σχετικά γεγονότα που δεν συνδέθηκαν: w2_sidirokastro (27 Ιουνίου) και r_w2_gevgelija_retaken (20 Ιουνίου, στην ιστορία Κιλκίς–Λαχανά).",
  "roster": {
   "gr_10div": {
-   "full_el": "10η Μεραρχία Πεζικού",
-   "parent_el": "Τμήμα Στρατιάς Αριστερού υπό τον Υποστράτηγο Κωνσταντίνο Δαμιανό (3η και 10η Μεραρχία), από τις 22 Ιουνίου",
-   "commander_el": "Συνταγματάρχης Λεωνίδας Παρασκευόπουλος",
-   "strength_el": "8 τάγματα ευζώνων",
-   "origin_el": "Συγκροτήθηκε τον Μάρτιο του 1913 από ανεξάρτητα τμήματα ευζώνων και μονάδες του εσωτερικού. Στη μάχη του Κιλκίς ξαναπήρε τη Γευγελή και τα υψώματα του Καλίνοβου, από όπου ξεκίνησε στις 22 Ιουνίου.",
-   "role_el": "Πρώτη έφτασε μπροστά στη Δοϊράνη και πήρε το ύψωμα Χισάρ· στις 23 Ιουνίου καθηλώθηκε δυτικά της πόλης και είχε 861 νεκρούς και τραυματίες (106 νεκρούς, 755 τραυματίες). Μετά τη Στρώμνιτσα πέρασε στο Μπέροβο και ήρθε σε επαφή με τους Σέρβους."
+   "full_en": "10th Infantry Division",
+   "parent_en": "Left Army Section under Major General Konstantinos Damianos (3rd and 10th Divisions), from 22 June",
+   "commander_en": "Colonel Leonidas Paraskevopoulos",
+   "strength_en": "8 Evzone battalions",
+   "origin_en": "Formed in March 1913 from independent Evzone units and units from the interior. In the battle of Kilkis it retook Gevgelija and the Kalinovo heights, from where it set out on 22 June.",
+   "role_en": "It was the first to arrive before Doiran and took Hisar Height; on 23 June it was pinned down west of the town and had 861 killed and wounded (106 killed, 755 wounded). After Strumica it passed to Berovo and made contact with the Serbs."
   },
   "gr_3div": {
-   "full_el": "3η Μεραρχία Πεζικού",
-   "parent_el": "Τμήμα Στρατιάς Αριστερού υπό τον Υποστράτηγο Κωνσταντίνο Δαμιανό (3η και 10η Μεραρχία), από τις 22 Ιουνίου",
-   "commander_el": "Υποστράτηγος Κωνσταντίνος Δαμιανός",
-   "strength_el": "3 συντάγματα πεζικού (κατά τη σύνθεση του 1912 το 6ο, το 10ο και το 12ο)",
-   "origin_el": "Μεραρχία με έδρα στην ειρήνη το Μεσολόγγι. Μετά τη νίκη του Κιλκίς ξεκίνησε από το Μεταλλικό· από τις 22 Ιουνίου ο Δαμιανός διοικούσε την αριστερή ομάδα, με την 3η και τη 10η Μεραρχία.",
-   "role_el": "Στις 10 το πρωί της 23ης Ιουνίου πήρε με έφοδο τον σταθμό της Δοϊράνης και το βράδυ μπήκε στην πόλη, με 146 νεκρούς και τραυματίες. Στις 26 Ιουνίου μπήκε στη Στρώμνιτσα και ύστερα προχώρησε μέσω Χαμζαλή προς το Μπέροβο."
+   "full_en": "3rd Infantry Division",
+   "parent_en": "Left Army Section under Major General Konstantinos Damianos (3rd and 10th Divisions), from 22 June",
+   "commander_en": "Major General Konstantinos Damianos",
+   "strength_en": "3 infantry regiments (in the 1912 composition the 6th, 10th and 12th)",
+   "origin_en": "A division based in peacetime at Missolonghi. After the victory of Kilkis it set out from Metalliko; from 22 June Damianos commanded the left group, with the 3rd and 10th Divisions.",
+   "role_en": "At 10 in the morning of 23 June it took Doiran station by assault and in the evening entered the town, with 146 killed and wounded. On 26 June it entered Strumica and then advanced by way of Hamzali towards Berovo."
   },
   "gr_5div": {
-   "full_el": "5η Μεραρχία Πεζικού",
-   "parent_el": "Ομάδα Κέντρου υπό τον αρχιστράτηγο (1η, 2η, 4η, 5η και 6η Μεραρχία και Ταξιαρχία Ιππικού)",
-   "commander_el": "Συνταγματάρχης Στέφανος Γεννάδης",
-   "strength_el": "Στο Κιλκίς το 16ο και το 22ο Σύνταγμα και δύο τάγματα του 23ου· εκεί είχε χάσει 2.123 άνδρες",
-   "origin_el": "Συγκροτήθηκε τον Σεπτέμβριο του 1912 στα Φάρσαλα. Στη μάχη του Κιλκίς είχε τις βαρύτερες απώλειες, 2.123 άνδρες· ξεκίνησε από την Κορομηλιά.",
-   "role_el": "Στις 23 Ιουνίου απείλησε το Δροσάτο, πίσω από το βουλγαρικό αριστερό, και στήριξε την 3η. Προχώρησε μέσω Τάταρλι, Όρμανλι και Κούκλις και στις 4 Ιουλίου βρισκόταν στο Μαρικοστίνοβο."
+   "full_en": "5th Infantry Division",
+   "parent_en": "Centre Group under the Commander-in-Chief (1st, 2nd, 4th, 5th and 6th Divisions and the Cavalry Brigade)",
+   "commander_en": "Colonel Stefanos Gennadis",
+   "strength_en": "At Kilkis the 16th and 22nd Regiments and two battalions of the 23rd; it had lost 2,123 men there",
+   "origin_en": "Formed in September 1912 at Farsala. In the battle of Kilkis it had the heaviest losses, 2,123 men; it set out from Koromilia.",
+   "role_en": "On 23 June it threatened Drosato, behind the Bulgarian left, and supported the 3rd. It advanced by way of Tatarli, Ormanli and Kuklis and on 4 July was at Marikostinovo."
   },
   "gr_4div": {
-   "full_el": "4η Μεραρχία Πεζικού",
-   "parent_el": "Ομάδα Κέντρου υπό τον αρχιστράτηγο (1η, 2η, 4η, 5η και 6η Μεραρχία και Ταξιαρχία Ιππικού)",
-   "commander_el": "Υποστράτηγος Κωνσταντίνος Μοσχόπουλος",
-   "strength_el": "3 συντάγματα πεζικού (κατά τη σύνθεση του 1912 το 8ο, το 9ο και το 11ο)",
-   "origin_el": "Συγκροτήθηκε το 1912 στο Ναύπλιο. Μετά τη μάχη του Κιλκίς ξεκίνησε από την Κορομηλιά προς το Μπέλες.",
-   "role_el": "Ανέβηκε ανατολικά της λίμνης ως το Γκόρμπασοβο, στην πλαγιά του Μπέλες. Στις 25 Ιουνίου έστειλε πεζικό με ορειβατικό πυροβολικό πάνω από το βουνό στο Γκάμπροβο και αιχμαλώτισε 24 πυροβόλα και περίπου 400 άμαξες."
+   "full_en": "4th Infantry Division",
+   "parent_en": "Centre Group under the Commander-in-Chief (1st, 2nd, 4th, 5th and 6th Divisions and the Cavalry Brigade)",
+   "commander_en": "Major General Konstantinos Moschopoulos",
+   "strength_en": "3 infantry regiments (in the 1912 composition the 8th, 9th and 11th)",
+   "origin_en": "Formed in 1912 at Nafplio. After the battle of Kilkis it set out from Koromilia towards Belasica.",
+   "role_en": "It went up east of the lake as far as Gorbasovo, on the slope of Belasica. On 25 June it sent infantry with mountain artillery over the mountain to Gabrovo and captured 24 guns and about 400 wagons."
   },
   "gr_2div": {
-   "full_el": "2η Μεραρχία Πεζικού",
-   "parent_el": "Ομάδα Κέντρου υπό τον αρχιστράτηγο (1η, 2η, 4η, 5η και 6η Μεραρχία και Ταξιαρχία Ιππικού)",
-   "commander_el": "Υποστράτηγος Κωνσταντίνος Καλλάρης",
-   "strength_el": "3 συντάγματα πεζικού (κατά τη σύνθεση του 1912 το 1ο, το 3ο και το 7ο)",
-   "origin_el": "Μεραρχία με έδρα την Αθήνα. Με τη νυχτερινή της επίθεση έκρινε τη μάχη του Κιλκίς και ξεκίνησε από την Τέρπυλλο.",
-   "role_el": "Κινήθηκε στην ανατολική άκρη της προέλασης, ανέβηκε στο Μπέλες ως την κορυφή 1063 και κατέβηκε στο Μπάνσκο. Από τα στενά του Κλειδιού έφτασε στο Πετρίτσι και στις 4 Ιουλίου βρισκόταν στο Στάρτσεβο."
+   "full_en": "2nd Infantry Division",
+   "parent_en": "Centre Group under the Commander-in-Chief (1st, 2nd, 4th, 5th and 6th Divisions and the Cavalry Brigade)",
+   "commander_en": "Major General Konstantinos Kallaris",
+   "strength_en": "3 infantry regiments (in the 1912 composition the 1st, 3rd and 7th)",
+   "origin_en": "A division based in Athens. With its night attack it decided the battle of Kilkis, and it set out from Terpyllos.",
+   "role_en": "It moved at the eastern end of the advance, climbed Belasica as far as Summit 1063 and came down to Bansko. By way of the Klyuch pass it reached Petrich and on 4 July was at Startsevo."
   },
   "bg_3_3": {
-   "full_el": "3η Ταξιαρχία της 3ης Βαλκανικής Μεραρχίας Πεζικού",
-   "parent_el": "3η Βαλκανική Μεραρχία, 2η Στρατιά",
-   "commander_el": "Συνταγματάρχης Κονσταντίν Καβαρναλίεφ",
-   "strength_el": "2 συντάγματα (κατά τη βουλγαρική διάταξη μάχης το 41ο και το 42ο)",
-   "origin_el": "Μετά τη μάχη του Κιλκίς υποχώρησε από τα υψώματα του Καλίνοβου και πήρε διαταγή να πιάσει θέση νότια της Δοϊράνης, για να καλύψει τον δρόμο Δοϊράνης–Στρώμνιτσας.",
-   "role_el": "Κράτησε την οχυρωμένη θέση γύρω από το ύψωμα 420. Στις 23 Ιουνίου ο Καβαρναλίεφ οδήγησε ο ίδιος την τελευταία αντεπίθεση, τραυματίστηκε στο πόδι και πέθανε από αιμορραγία (προήχθη μετά θάνατον σε υποστράτηγο)· η ταξιαρχία υποχώρησε άτακτα βόρεια."
+   "full_en": "3rd Brigade of the 3rd Balkan Infantry Division",
+   "parent_en": "3rd Balkan Division, 2nd Army",
+   "commander_en": "Colonel Konstantin Kavarnaliev",
+   "strength_en": "2 regiments (according to the Bulgarian order of battle the 41st and 42nd)",
+   "origin_en": "After the battle of Kilkis it retreated from the Kalinovo heights and was ordered to take up a position south of Doiran, to cover the Doiran–Strumica road.",
+   "role_en": "It held the fortified position around Height 420. On 23 June Kavarnaliev himself led the last counter-attack, was wounded in the leg and died of loss of blood (he was posthumously promoted to Major General); the brigade retreated north in disorder."
   },
   "bg_art": {
-   "full_el": "Πυροβολικό της βουλγαρικής θέσης νότια της Δοϊράνης",
-   "parent_el": "3η Ταξιαρχία της 3ης Μεραρχίας, με τμήματα της 6ης Μεραρχίας",
-   "strength_el": "Κατά την ελληνική πλευρά 10 πεδινές πυροβολαρχίες σε όλη τη θέση",
-   "origin_el": "Πυροβολικό της 3ης Ταξιαρχίας της 3ης Μεραρχίας, που υποχώρησε από τα υψώματα του Καλίνοβου, και των τμημάτων της 6ης Μεραρχίας που ήρθαν από τη Στρώμνιτσα με μια ταχυβόλο πυροβολαρχία.",
-   "role_el": "Στημένο στα υψώματα νότια της πόλης, καθυστέρησε την 3η Μεραρχία στην Καλίνδρια και συγκέντρωσε τα πυρά του στη 10η. Στην υποχώρηση έμειναν πίσω δώδεκα πυροβόλα ακόμη γεμάτα."
+   "full_en": "Artillery of the Bulgarian position south of Doiran",
+   "parent_en": "3rd Brigade of the 3rd Division, with units of the 6th Division",
+   "strength_en": "According to the Greek side, 10 field batteries in the whole position",
+   "origin_en": "The artillery of the 3rd Brigade of the 3rd Division, which retreated from the Kalinovo heights, and of the units of the 6th Division that came from Strumica with a quick-firing battery.",
+   "role_en": "Sited on the heights south of the town, it delayed the 3rd Division at Kalindria and concentrated its fire on the 10th. In the retreat twelve guns were left behind, still loaded."
   },
   "bg_2_6": {
-   "full_el": "2η Ταξιαρχία της 6ης Μεραρχίας Πεζικού (Βιδινίου)",
-   "parent_el": "6η Μεραρχία, εφεδρεία του βουλγαρικού στρατού",
-   "commander_el": "Συνταγματάρχης Χρίστο Πάκοφ",
-   "strength_el": "35ο Σύνταγμα (Βράτσας) και 36ο Σύνταγμα (Κοζλοντούι)",
-   "origin_el": "Βρισκόταν πίσω από το σερβικό μέτωπο, στην περιοχή Σούσεβο–Ζλέεβο κοντά στο Ιστίπ· στις 19 Ιουνίου πήρε διαταγή να κινηθεί μέσω Στρώμνιτσας προς τη Δοϊράνη.",
-   "role_el": "Στις 23 Ιουνίου χτύπησε από τη Μεταμόρφωση το ελληνικό αριστερό και καθυστέρησε την προέλαση. Ύστερα το 35ο Σύνταγμα κράτησε το Κωστουρίνο και το 36ο ήταν οπισθοφυλακή στη Στρώμνιτσα και στο Χαμζαλή· η ταξιαρχία υποχώρησε μέσω Μπέροβο στο Πέχτσεβο."
+   "full_en": "2nd Brigade of the 6th (Vidin) Infantry Division",
+   "parent_en": "6th Division, reserve of the Bulgarian army",
+   "commander_en": "Colonel Hristo Pakov",
+   "strength_en": "35th Regiment (Vratsa) and 36th Regiment (Kozloduy)",
+   "origin_en": "It was behind the Serbian front, in the Sushevo–Zleovo area near Štip; on 19 June it was ordered to move by way of Strumica towards Doiran.",
+   "role_en": "On 23 June it attacked the Greek left from Metamorfosi and delayed the advance. Later the 35th Regiment held Kosturino and the 36th was rearguard at Strumica and Hamzali; the brigade retreated by way of Berovo to Pehčevo."
   },
   "bg_6_adv": {
-   "full_el": "Δύο τάγματα και μια ταχυβόλος πυροβολαρχία της 6ης Μεραρχίας",
-   "parent_el": "6η Μεραρχία (Βιδινίου)",
-   "strength_el": "2 τάγματα, 1 ταχυβόλος πυροβολαρχία",
-   "origin_el": "Ήρθαν με ταχυπορεία από τη Στρώμνιτσα στις 22 Ιουνίου, πριν από την υπόλοιπη ταξιαρχία.",
-   "role_el": "Σταμάτησαν την προέλαση της 10ης Μεραρχίας μετά την πτώση του Χισάρ."
+   "full_en": "Two battalions and a quick-firing battery of the 6th Division",
+   "parent_en": "6th (Vidin) Division",
+   "strength_en": "2 battalions, 1 quick-firing battery",
+   "origin_en": "They came by forced march from Strumica on 22 June, ahead of the rest of the brigade.",
+   "role_en": "They halted the advance of the 10th Division after the fall of Hisar."
   },
   "bg_rear": {
-   "full_el": "Τάγμα της 2ης Ταξιαρχίας της 6ης Μεραρχίας",
-   "parent_el": "2η Ταξιαρχία της 6ης Μεραρχίας",
-   "strength_el": "1 τάγμα",
-   "origin_el": "Τάγμα της 2ης Ταξιαρχίας της 6ης Μεραρχίας, που ήρθε από την περιοχή του Ιστίπ μέσω Στρώμνιτσας.",
-   "role_el": "Αφέθηκε στη Μπογδάντσα για να καλύψει το δυτικό πλευρό. Απέκρουσε αντάρτες στην αριστερή όχθη του Αξιού, κράτησε ως το βράδυ απέναντι σε τακτικά ελληνικά τμήματα και αποσύρθηκε βόρεια με διαταγή."
+   "full_en": "Battalion of the 2nd Brigade of the 6th Division",
+   "parent_en": "2nd Brigade of the 6th Division",
+   "strength_en": "1 battalion",
+   "origin_en": "A battalion of the 2nd Brigade of the 6th Division, which came from the Štip area by way of Strumica.",
+   "role_en": "Left at Bogdanci to cover the western flank. It repulsed irregulars on the left bank of the Vardar, held out until evening against regular Greek troops and withdrew north on orders."
   },
   "gr_hq": {
-   "full_el": "Γενικό Στρατηγείο του ελληνικού στρατού",
-   "parent_el": "Ελληνική κυβέρνηση του πρωθυπουργού Ελευθερίου Βενιζέλου",
-   "commander_el": "Αρχιστράτηγος ο βασιλιάς Κωνσταντίνος· επιτελάρχης ο Συνταγματάρχης Βίκτωρ Δούσμανης",
-   "strength_el": "8 μεραρχίες και 1 ταξιαρχία ιππικού· στην αρχή του πολέμου 117.861 άνδρες και 176 πυροβόλα, πριν από τις απώλειες του Κιλκίς–Λαχανά (περίπου 9.000 κατά την ελληνική επίσημη ιστορία)",
-   "origin_el": "Μετά τη νίκη του Κιλκίς–Λαχανά ακολούθησε την προέλαση προς βορρά.",
-   "role_el": "Το απόγευμα της 22ας Ιουνίου έδωσε το σχέδιο της επίθεσης στη Δοϊράνη. Στις 24 Ιουνίου εγκαταστάθηκε στον σταθμό της Δοϊράνης και στις 27 ο βασιλιάς έγινε δεκτός θριαμβευτικά στην πόλη."
+   "full_en": "General Headquarters of the Greek army",
+   "parent_en": "Greek government of Prime Minister Eleftherios Venizelos",
+   "commander_en": "Commander-in-Chief King Constantine; Chief of Staff Colonel Viktor Dousmanis",
+   "strength_en": "8 divisions and 1 cavalry brigade; at the start of the war 117,861 men and 176 guns, before the losses of Kilkis–Lachanas (about 9,000 according to the Greek official history)",
+   "origin_en": "After the victory of Kilkis–Lachanas it followed the advance northwards.",
+   "role_en": "On the afternoon of 22 June it issued the plan of attack on Doiran. On 24 June it established itself at Doiran station and on the 27th the King was given a triumphal reception in the town."
   },
   "bg_column": {
-   "full_el": "Βουλγαρικές φάλαγγες από το Ιστίπ",
-   "strength_el": "Κατά τον Πράις, σχεδόν όλο το πυροβολικό και οι άμαξες μιας μεραρχίας: 24 πυροβόλα και περίπου 400 άμαξες",
-   "origin_el": "Υποχωρούσαν από την περιοχή του Ιστίπ μέσω Ραδοβίστας και Στρώμνιτσας προς το Πετρίτσι.",
-   "role_el": "Στις 25 Ιουνίου, στην κοιλάδα κάτω από το Γκάμπροβο, η 4η Μεραρχία τους πήρε 24 πυροβόλα και περίπου 400 άμαξες. Ο κύριος όγκος ξέφυγε μέσω Νόβο Σέλο και των στενών του Κλειδιού."
+   "full_en": "Bulgarian columns from Štip",
+   "strength_en": "According to Price, almost all the artillery and wagons of a division: 24 guns and about 400 wagons",
+   "origin_en": "They were retreating from the Štip area by way of Radoviš and Strumica towards Petrich.",
+   "role_en": "On 25 June, in the valley below Gabrovo, the 4th Division took from them 24 guns and about 400 wagons. The main body escaped by way of Novo Selo and the Klyuch pass."
   },
   "gr_1div": {
-   "full_el": "1η Μεραρχία Πεζικού",
-   "parent_el": "Τμήμα Στρατιάς Μανουσογιαννάκη (1η, 6η και 7η Μεραρχία)",
-   "commander_el": "Υποστράτηγος Εμμανουήλ Μανουσογιαννάκης",
-   "strength_el": "2ο, 4ο και 5ο Σύνταγμα Πεζικού",
-   "origin_el": "Μετά τον Λαχανά ανήκε στο τμήμα στρατιάς του Μανουσογιαννάκη (1η, 6η και 7η Μεραρχία)· στις 27 Ιουνίου πήρε με την 6η το Σιδηρόκαστρο.",
-   "role_el": "Πέρασε το Ρούπελ και ανέβηκε τον Στρυμόνα· στις 4 Ιουλίου βρισκόταν στο Λιβούνοβο, μπροστά στα στενά της Κρέσνας."
+   "full_en": "1st Infantry Division",
+   "parent_en": "Manousogiannakis's Army Section (1st, 6th and 7th Divisions)",
+   "commander_en": "Major General Emmanouil Manousogiannakis",
+   "strength_en": "2nd, 4th and 5th Infantry Regiments",
+   "origin_en": "After Lachanas it belonged to Manousogiannakis's army section (1st, 6th and 7th Divisions); on 27 June it took Sidirokastro with the 6th.",
+   "role_en": "It passed through Rupel and went up the Struma; on 4 July it was at Livunovo, in front of the Kresna defile."
   },
   "gr_6div": {
-   "full_el": "6η Μεραρχία Πεζικού",
-   "parent_el": "Τμήμα Στρατιάς Μανουσογιαννάκη (1η, 6η και 7η Μεραρχία)",
-   "commander_el": "Συνταγματάρχης Νικόλαος Δελαγραμμάτικας",
-   "strength_el": "1ο Σύνταγμα Ευζώνων, 17ο και 18ο Σύνταγμα",
-   "origin_el": "Μετά τον Λαχανά ανήκε στο τμήμα στρατιάς του Μανουσογιαννάκη· στις 27 Ιουνίου πέρασε τον Στρυμόνα στο Σιδηρόκαστρο.",
-   "role_el": "Πέρασε το Ρούπελ και την Κούλα και στις 4 Ιουλίου βρισκόταν στο Μελένικο."
+   "full_en": "6th Infantry Division",
+   "parent_en": "Manousogiannakis's Army Section (1st, 6th and 7th Divisions)",
+   "commander_en": "Colonel Nikolaos Delagrammatikas",
+   "strength_en": "1st Evzone Regiment, 17th and 18th Regiments",
+   "origin_en": "After Lachanas it belonged to Manousogiannakis's army section; on 27 June it crossed the Struma at Sidirokastro.",
+   "role_en": "It passed through Rupel and Kula and on 4 July was at Melnik."
   },
   "bg_2army": {
-   "full_el": "2η Στρατιά",
-   "parent_el": "Γενικό Στρατηγείο του βουλγαρικού στρατού (αρχιστράτηγος ο τσάρος Φερδινάνδος· βοηθός αρχιστράτηγου τις μέρες αυτές ο στρατηγός Ράντκο Δημητρίεφ)",
-   "commander_el": "Αντιστράτηγος Νικόλα Ιβάνοφ",
-   "strength_el": "Στην αρχή του πολέμου 75.076 άνδρες με 175 πυροβόλα (βουλγαρική διάταξη μάχης)",
-   "origin_el": "Με έδρα τις Σέρρες από τον Μάιο του 1913, κρατούσε το μέτωπο απέναντι στους Έλληνες από τη Δοϊράνη ως το Παγγαίο.",
-   "role_el": "Νικημένη στο Κιλκίς–Λαχανά και στη Δοϊράνη, υποχώρησε κατά μήκος του Στρυμόνα προς τα στενά της Κρέσνας. Από τη Δοϊράνη ως το Πετρίτσι άφησε στους Έλληνες περίπου 50 αξιωματικούς και 2.500 στρατιώτες αιχμαλώτους."
+   "full_en": "2nd Army",
+   "parent_en": "General Headquarters of the Bulgarian army (Commander-in-Chief Tsar Ferdinand; deputy Commander-in-Chief at this time General Radko Dimitriev)",
+   "commander_en": "Lieutenant General Nikola Ivanov",
+   "strength_en": "At the start of the war 75,076 men with 175 guns (Bulgarian order of battle)",
+   "origin_en": "Based at Serres from May 1913, it held the front against the Greeks from Doiran to the Pangaion.",
+   "role_en": "Beaten at Kilkis–Lachanas and at Doiran, it retreated along the Struma towards the Kresna defile. Between Doiran and Petrich it left about 50 officers and 2,500 soldiers prisoners in Greek hands."
   }
  }
 }

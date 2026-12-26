@@ -1,10 +1,8 @@
-/* extmap.js: the map beyond the sheet (3.17). Around the main map lies the rest of the region, from Italy to the
-   Caucasus and from Hungary to Libya (vectors/ext_world.json, built by ext_world.py from Natural Earth
-   with the conic fitted to the sheet): land, sea, lakes, rivers, the 2-degree graticule, towns and names, drawn in the
-   digital map's own colours. It is one SVG (#ext) in #world above the map's layers, with a hole exactly where the main
-   map is, so nothing of the sheet is changed or covered. Shown while the main map is shown alone (the default view);
-   the whole-sheet and inset views keep the sheet as printed. Plain geography: no history, no clicks (the layer only
-   stops clicks reaching what lies beneath it outside the main map). */
+/* extmap.js: the wider map (3.17). Around the map's rectangle lies the rest of the region, from Italy to the Caucasus and
+   from Hungary to Libya (vectors/ext_world.json, built by pipeline/16_wider_world.py from Natural Earth with the conic
+   fitted to the sheet): land, sea, lakes, rivers, the 2-degree graticule, towns and names, in the map's own colours. It
+   is one SVG (#ext) in #world above the map's layers, with a hole exactly where the map's rectangle is, so nothing of it
+   is changed or covered. Plain geography: no history, no clicks. */
 'use strict';
 
 const EXT = {j: null, svg: null, labs: [], laid: ''};
@@ -74,7 +72,6 @@ async function initExt(){
 // the names that fit at this zoom, largest first; none over the main map, none over another (a grid of screen boxes)
 function extLayout(force){
   if (!EXT.svg || !EXT.j) return;
-  if (document.body.dataset.focus !== 'main'){ EXT.laid = ''; return; }
   const s = S, key = s.toFixed(5);
   if (!force && key === EXT.laid) return;
   EXT.laid = key;

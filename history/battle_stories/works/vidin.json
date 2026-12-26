@@ -3,22 +3,22 @@
  "works": [
   {
    "kind": "castle",
-   "name_el": "Μπάμπα Βίντα",
+   "name_en": "Baba Vida",
    "side": "bulgarian",
    "shape": "square",
    "size_m": 85,
    "material": "stone",
-   "built_el": "Από τον 10ο αιώνα, πάνω στο ρωμαϊκό κάστρο Βονωνία· μεγάλωσε επί Ιβάν Σρατσιμίρ (1356–1396)",
+   "built_en": "From the 10th century, on the Roman castrum of Bononia; enlarged under Ivan Sratsimir (1356–1396)",
    "id": "w_baba_vida",
    "at": "baba_vida",
-   "desc_el": "Μεσαιωνικό κάστρο στην όχθη του Δούναβη, με δύο ομόκεντρα τείχη και περίπου εννέα πύργους· οι Οθωμανοί το είχαν οπλοστάσιο και φυλακή. Το 1913 ήταν παρατηρητήριο της φρουράς: από εκεί στις 18 Ιουλίου είδαν τη βάρκα των Ρουμάνων αξιωματικών από το Καλαφάτ.",
+   "desc_en": "A medieval castle on the bank of the Danube, with two concentric walls and about nine towers; the Ottomans used it as an arsenal and prison. In 1913 it was the garrison's observation post: from there on 18 July they saw the boat of the Romanian officers from Calafat.",
    "certain": true,
    "src": "osm / en.wiki / niebg.net"
   },
   {
    "id": "w_kale_river_wall",
    "kind": "wall",
-   "name_el": "Τείχος του Κάλε στον Δούναβη και στα βόρεια",
+   "name_en": "Kale wall on the Danube and north",
    "side": "bulgarian",
    "path": [
     [
@@ -95,15 +95,15 @@
     ]
    ],
    "material": "stone",
-   "built_el": "Το Κάλε ξαναχτίστηκε από τους Οθωμανούς το 1704–1735, σε σχέδια του μηχανικού Γεζάρ Μουσταφά",
-   "desc_el": "Το πέτρινο τείχος του μεσαίου δακτυλίου κατά μήκος του Δούναβη, διπλό στην όχθη, με έξι ποτάμιες πύλες και πέτρινες αποβάθρες, και το βόρειο τείχος ως το ποτάμι. Το Μπάμπα Βίντα στέκει πάνω στη γραμμή του. Το 1913 έκλεινε από το ποτάμι την πόλη και το στρατηγείο του Μαρίνοφ.",
+   "built_en": "The Kale was rebuilt by the Ottomans in 1704–1735, to designs by the engineer Gezar Mustafa",
+   "desc_en": "The stone wall of the middle ring along the Danube, double on the bank, with six river gates and stone quays, and the northern wall down to the river. Baba Vida stands on its line. In 1913 it closed off from the river the town and Marinov's headquarters.",
    "certain": true,
    "src": "osm / bg.wiki"
   },
   {
    "id": "w_kale_land_wall",
    "kind": "wall",
-   "name_el": "Χερσαίο τείχος και τάφρος του Κάλε",
+   "name_en": "Land wall and moat of the Kale",
    "side": "bulgarian",
    "path": [
     [
@@ -136,45 +136,45 @@
     ]
    ],
    "material": "stone",
-   "built_el": "1704–1735, μαζί με το υπόλοιπο Κάλε",
-   "desc_el": "Το τόξο του μεσαίου δακτυλίου προς την ξηρά, με επτά πύλες, πίσω από τάφρο πλάτους περίπου 18 μ. και βάθους 5–6 μ. που γέμιζε με νερό του Δούναβη. Το 1885 και πάλι το 1913 οι υπερασπιστές άνοιξαν το νερό στην τάφρο. Το νότιο μισό της μπαζώθηκε αργότερα και έγινε το πάρκο Ρόβα.",
+   "built_en": "1704–1735, together with the rest of the Kale",
+   "desc_en": "The landward arc of the middle ring, with seven gates, behind a moat about 18 m wide and 5–6 m deep that was filled with water from the Danube. In 1885 and again in 1913 the defenders let the water into the moat. Its southern half was later filled in and became Rova park.",
    "certain": false,
-   "src": "osm (πύλες) / bg.wiki / ru.wiki"
+   "src": "osm (gates) / bg.wiki / ru.wiki"
   },
   {
    "id": "w_stambol_gate",
    "kind": "tower",
-   "name_el": "Στάμπολ καπιά (Πύλη της Πόλης)",
+   "name_en": "Stambol kapiya (City Gate)",
    "side": "bulgarian",
    "lon": 22.8781,
    "lat": 43.9866,
    "shape": "rect",
    "size_m": 43,
    "material": "stone",
-   "built_el": "Οθωμανική περίοδος, μέρος του Κάλε",
-   "desc_el": "Η κύρια πύλη του Κάλε στο χερσαίο τείχος, με πέτρινη γέφυρα πάνω από την τάφρο. Σώζεται δίπλα στην πλατεία Μπντίντσι. Μία από τις δεκατρείς πύλες του μεσαίου δακτυλίου, έξι προς το ποτάμι και επτά προς την ξηρά.",
+   "built_en": "Ottoman period, part of the Kale",
+   "desc_en": "The main gate of the Kale in the land wall, with a stone bridge over the moat. It survives beside Bdintsi square. One of the thirteen gates of the middle ring, six towards the river and seven towards the land.",
    "certain": true,
    "src": "osm / bg.wiki"
   },
   {
    "id": "w_pazar_gate",
    "kind": "tower",
-   "name_el": "Παζάρ καπιά (Πύλη της Αγοράς)",
+   "name_en": "Pazar kapiya (Market Gate)",
    "side": "bulgarian",
    "lon": 22.8771,
    "lat": 43.9916,
    "shape": "rect",
    "size_m": 43,
    "material": "stone",
-   "built_el": "Οθωμανική περίοδος, μέρος του Κάλε",
-   "desc_el": "Πύλη στη δυτική πλευρά του χερσαίου τείχους του Κάλε, που σώζεται μαζί με ένα κομμάτι του τείχους. Από τις επτά πύλες της πόλης προς την ξηρά.",
+   "built_en": "Ottoman period, part of the Kale",
+   "desc_en": "A gate on the western side of the land wall of the Kale, which survives together with a section of the wall. One of the town's seven landward gates.",
    "certain": true,
    "src": "osm / bg.wiki"
   },
   {
    "id": "w_outer_rampart",
    "kind": "wall",
-   "name_el": "Εξωτερικό χωμάτινο τείχος (Ρεντούτα)",
+   "name_en": "Outer earthen wall (Redoubt)",
    "side": "bulgarian",
    "path": [
     [
@@ -235,15 +235,15 @@
     ]
    ],
    "material": "earth",
-   "built_el": "Ολοκληρώθηκε γύρω στο 1838",
-   "desc_el": "Ο εξωτερικός δακτύλιος του φρουρίου, περίπου ένα χιλιόμετρο έξω από το Κάλε: χωμάτινο ανάχωμα με ρεντούτες και τάφρο με νερό, σε ακανόνιστο τόξο από την παλιά πύλη του Βίντμπολ ως την όχθη βόρεια της πόλης. Το 1913 βρισκόταν πίσω από την κύρια γραμμή άμυνας.",
+   "built_en": "Completed around 1838",
+   "desc_en": "The outer ring of the fortress, about one kilometre outside the Kale: an earthen rampart with redoubts and a water moat, in an irregular arc from the old Vidbol gate to the bank north of the town. In 1913 it lay behind the main line of defence.",
    "certain": false,
-   "src": "bg.wiki / osm (οδός Ρεντούτα)"
+   "src": "bg.wiki / osm (Reduta street)"
   },
   {
    "id": "w_main_line_1913",
    "kind": "trench",
-   "name_el": "Κύρια αμυντική γραμμή του Βιδινίου (1913)",
+   "name_en": "Main defence line of Vidin (1913)",
    "side": "bulgarian",
    "path": [
     [
@@ -280,58 +280,58 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "Περίπου 4.200 άνδρες (1.200 τακτικοί και 3.000 πολιτοφύλακες) με 52 πυροβόλα και 19.819 βλήματα",
-   "desc_el": "Η κύρια βουλγαρική γραμμή, 3–4 χλμ. μπροστά από το παλιό φρούριο, καλά οχυρωμένη και με τα δύο άκρα της στον Δούναβη. Στη δύση την κρατούσε ο τομέας του Νοβοσέλτσι, στον νότο ο πλημμυρισμένος κάμπος. Άντεξε στις σερβικές εφόδους της 15ης, 17ης και 18ης Ιουλίου.",
+   "garrison_en": "About 4,200 men (1,200 regulars and 3,000 militiamen) with 52 guns and 19,819 shells",
+   "desc_en": "The main Bulgarian line, 3–4 km in front of the old fortress, well fortified and with both ends on the Danube. In the west it was held by the Novoseltsi sector, in the south by the flooded plain. It withstood the Serbian assaults of 15, 17 and 18 July.",
    "certain": false,
-   "src": "velikirat.rs / strannik.bg (αναφορά Μαρίνοφ)"
+   "src": "velikirat.rs / strannik.bg (Marinov's report)"
   },
   {
    "id": "w_novoseltsi",
    "kind": "redoubt",
-   "name_el": "Οχυρώσεις του τομέα Νοβοσέλτσι",
+   "name_en": "Fortifications of the Novoseltsi sector",
    "side": "bulgarian",
    "at": "novoseltsi",
    "shape": "polygon",
    "size_m": 120,
    "face_deg": 270,
    "material": "earth",
-   "desc_el": "Ο δυτικός τομέας της άμυνας, ανάμεσα στο Νοβοσέλτσι και το Σμάρνταν. Εδώ στράφηκαν οι σερβικές επιθέσεις της 15ης, 17ης και 18ης Ιουλίου· στις 17 Ιουλίου δύο έφοδοι αποκρούστηκαν με πυρά πυροβολικού, πολυβόλων και τυφεκίων.",
+   "desc_en": "The western sector of the defence, between Novoseltsi and Smardan. It was here that the Serbian attacks of 15, 17 and 18 July were directed; on 17 July two assaults were repulsed by artillery, machine-gun and rifle fire.",
    "certain": false,
-   "src": "strannik.bg (αναφορά Μαρίνοφ) / bg.wiki"
+   "src": "strannik.bg (Marinov's report) / bg.wiki"
   },
   {
    "id": "w_smardan",
    "kind": "redoubt",
-   "name_el": "Ρεντούτες Σμάρνταν – Ίνοβο",
+   "name_en": "Smardan – Inovo redoubts",
    "side": "bulgarian",
    "at": "smardan",
    "shape": "polygon",
    "size_m": 100,
    "face_deg": 300,
    "material": "earth",
-   "built_el": "1877, από τους Οθωμανούς",
-   "desc_el": "Το 1877 οι Οθωμανοί έκριναν ευάλωτη τη γραμμή Σμάρνταν – Ίνοβο και την ενίσχυσαν με τρεις ρεντούτες και χαρακώματα· τις πήραν οι Ρουμάνοι τον Ιανουάριο του 1878. Το 1913 εδώ ήταν το βόρειο άκρο του δυτικού τομέα, που δέχτηκε την έφοδο της 17ης Ιουλίου.",
+   "built_en": "1877, by the Ottomans",
+   "desc_en": "In 1877 the Ottomans judged the Smardan – Inovo line vulnerable and strengthened it with three redoubts and trenches; the Romanians took them in January 1878. In 1913 this was the northern end of the western sector, which received the assault of 17 July.",
    "certain": false,
-   "src": "bg.wiki (Видинска крепост) / evz.ro"
+   "src": "bg.wiki (Vidinska krepost) / evz.ro"
   },
   {
    "id": "w_tatardzhik",
    "kind": "fort",
-   "name_el": "Οχυρό Ταταρτζίκ",
+   "name_en": "Tatarjik fort",
    "side": "bulgarian",
    "at": "tatardzhik",
    "shape": "polygon",
    "size_m": 100,
    "face_deg": 200,
    "material": "earth",
-   "desc_el": "Οχυρό του νότιου τομέα. Εκεί οι Βούλγαροι άφησαν σκόπιμα το νερό του Δούναβη να ξεχειλίσει από τα αναχώματα και να πλημμυρίσει τον κάμπο, κρατώντας τον εχθρό μακριά. Η ήσυχη άμυνα του νότου επέτρεψε στον Μαρίνοφ να μεταφέρει δυνάμεις στον δυτικό τομέα.",
+   "desc_en": "A fort of the southern sector. There the Bulgarians deliberately let the water of the Danube overflow the embankments and flood the plain, keeping the enemy at a distance. The quiet defence of the south allowed Marinov to move forces to the western sector.",
    "certain": false,
    "src": "bg.wiki / ru.wiki / sr.wiki"
   },
   {
    "id": "w_sr_siege_batteries",
    "kind": "battery",
-   "name_el": "Σερβικές πυροβολαρχίες πολιορκίας",
+   "name_en": "Serbian siege batteries",
    "side": "serbian",
    "lon": 22.756,
    "lat": 43.994,
@@ -339,30 +339,30 @@
    "size_m": 60,
    "face_deg": 90,
    "material": "earth",
-   "guns_el": "Γύρω από το Βιδίνιο 54 πυροβόλα, με έξι ταχυβόλες και οβιδοβόλες πυροβολαρχίες· κατά τον Μαρίνοφ, στις 17–18 Ιουλίου 28–30 πυροβόλα, ανάμεσά τους μία οβιδοβόλος πυροβολαρχία",
-   "desc_el": "Το σερβικό πυροβολικό πολιορκίας απέναντι από τον δυτικό τομέα. Από τις 14 Ιουλίου βομβάρδιζε τρεις μέρες τις οχυρώσεις και την πόλη με λίγο αποτέλεσμα· στις 17 Ιουλίου προετοίμασε την έφοδο και στις 18 Ιουλίου έβαλλε ως την ανακωχή του μεσημεριού.",
+   "guns_en": "54 guns around Vidin, with six quick-firing and howitzer batteries; according to Marinov, on 17–18 July 28–30 guns, among them one howitzer battery",
+   "desc_en": "The Serbian siege artillery facing the western sector. From 14 July it bombarded the fortifications and the town for three days with little effect; on 17 July it prepared the assault and on 18 July it fired until the noon armistice.",
    "from_step": 7,
    "certain": false,
    "src": "bg.wiki / ru.wiki / strannik.bg"
   },
   {
    "kind": "castle",
-   "name_el": "Φρούριο Μπελογκράντσικ (Κάλε)",
+   "name_en": "Belogradchik fortress (Kale)",
    "side": "bulgarian",
    "shape": "irregular",
    "size_m": 250,
    "material": "stone",
-   "guns_el": "Τρεις προμαχώνες για 15–16 πυροβόλα και πολεμίστρες για τυφέκια· το 1913 είχε ακόμη παλιά πυροβόλα",
-   "built_el": "Ρωμαϊκό κάστρο ανάμεσα στους βράχους· επεκτάθηκε τον 14ο αιώνα από τον Ιβάν Σρατσιμίρ και ξαναχτίστηκε για πυροβόλα το 1805–1837 με Γάλλους και Ιταλούς μηχανικούς",
+   "guns_en": "Three bastions for 15–16 guns and loopholes for rifles; in 1913 it still had old guns",
+   "built_en": "A Roman castle among the rocks; extended in the 14th century by Ivan Sratsimir and rebuilt for artillery in 1805–1837 with French and Italian engineers",
    "id": "w_belogradchik_fort",
    "at": "belogradchik_fort",
-   "desc_el": "Φρούριο ανάμεσα στους βράχους του Μπελογκράντσικ, με τρεις αυλές, τείχη ως 12 μ. ύψος και τις πύλες του Βιδινίου και της Νίσσας. Στις 8 Ιουλίου τα τακτικά τμήματα της 9ης Μεραρχίας, με τα παλιά πυροβόλα του φρουρίου, καθήλωσαν τους Σέρβους· τη νύχτα η φρουρά έφυγε αφήνοντάς τα.",
+   "desc_en": "A fortress among the rocks of Belogradchik, with three courtyards, walls up to 12 m high and the Vidin and Niš gates. On 8 July the regular units of the 9th Division, with the old guns of the fortress, pinned the Serbs down; during the night the garrison left, abandoning them.",
    "fate": [
     {
      "step": 5,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Η φρουρά φεύγει τη νύχτα της 8ης προς 9η Ιουλίου· στις 9 Ιουλίου οι Σέρβοι μπαίνουν στην πόλη."
+     "note_en": "The garrison leaves on the night of 8–9 July; on 9 July the Serbs enter the town."
     }
    ],
    "certain": true,
@@ -371,7 +371,7 @@
   {
    "id": "w_belogradchik_trenches",
    "kind": "trench",
-   "name_el": "Βουλγαρικές θέσεις του Μπελογκράντσικ",
+   "name_en": "Bulgarian positions at Belogradchik",
    "side": "bulgarian",
    "path": [
     [
@@ -392,13 +392,13 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Οι οχυρώσεις μπροστά στην πόλη, όπου στις 8 Ιουλίου το σερβικό πεζικό καθηλώθηκε 600–800 μ. μακριά, ύστερα από ισχυρή προπαρασκευή πυροβολικού. Η άμυνα είχε στηθεί βιαστικά· μέρος της πολιτοφυλακής σκόρπισε και τη νύχτα οι θέσεις εγκαταλείφθηκαν.",
+   "desc_en": "The fortifications in front of the town, where on 8 July the Serbian infantry was pinned down 600–800 m away, after a heavy artillery preparation. The defence had been set up hastily; part of the militia scattered and during the night the positions were abandoned.",
    "fate": [
     {
      "step": 5,
      "state": "abandoned",
      "by": "bulgarian",
-     "note_el": "Εγκαταλείπονται τη νύχτα της 8ης προς 9η Ιουλίου."
+     "note_en": "Abandoned on the night of 8–9 July."
     }
    ],
    "certain": false,
@@ -407,7 +407,7 @@
   {
    "id": "w_vrashka_chuka_line",
    "kind": "trench",
-   "name_el": "Σερβική γραμμή Βράσκα Τσούκα – Μπάτσιστε",
+   "name_en": "Serbian line Vrška Čuka – Bačište",
    "side": "serbian",
    "path": [
     [
@@ -424,15 +424,15 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "Ένα τάγμα του 12ου Συντάγματος Β΄ κλήσης (Ιούνιος 1913)",
-   "desc_el": "Στη μεθοριακή διάβαση της Βράσκα Τσούκα, ανατολικά του Ζάγετσαρ, οι Σέρβοι έπιασαν τη νύχτα της 22ας προς 23η Ιουνίου τη γραμμή Βράσκα Τσούκα – Μπάτσιστε. Από εδώ η δεξιά φάλαγγα της Στρατιάς του Τίμοκ κατέβηκε στις 6 Ιουλίου προς την Κούλα.",
+   "garrison_en": "One battalion of the 12th Second-ban Regiment (June 1913)",
+   "desc_en": "At the Vrška Čuka frontier crossing, east of Zaječar, the Serbs took up the Vrška Čuka – Bačište line on the night of 22–23 June. From here the right column of the Timok Army descended on 6 July towards Kula.",
    "certain": false,
    "src": "velikirat.rs / osm"
   },
   {
    "id": "w_zaj_zabela",
    "kind": "fort",
-   "name_el": "Οχυρό Ζαμπέλα (Σοντόλοβο)",
+   "name_en": "Zabela fort (Sodolovo)",
    "side": "serbian",
    "lon": 22.3526,
    "lat": 43.8782,
@@ -440,15 +440,15 @@
    "size_m": 80,
    "face_deg": 90,
    "material": "stone",
-   "built_el": "Από το 1862, επί του πρίγκιπα Μιχαήλ Ομπρένοβιτς· το σύστημα ολοκληρώθηκε επί του βασιλιά Αλέξανδρου Ομπρένοβιτς (πλάκες του 1892–1895)",
-   "desc_el": "Πέτρινο οχυρό στους λόφους ανατολικά του Ζάγετσαρ, κοντά στο Βέλικι Ίζβορ. Το 1913 ανήκε στον οχυρωμένο ανατολικό τομέα του στρατοπέδου του Ζάγετσαρ, απέναντι στη διάβαση της Βράσκα Τσούκα, από όπου ξεκίνησε η σερβική προέλαση προς την Κούλα.",
+   "built_en": "From 1862, under Prince Mihailo Obrenović; the system was completed under King Aleksandar Obrenović (plaques of 1892–1895)",
+   "desc_en": "A stone fort on the hills east of Zaječar, near Veliki Izvor. In 1913 it belonged to the fortified eastern sector of the Zaječar camp, facing the Vrška Čuka crossing, from which the Serbian advance towards Kula set out.",
    "certain": false,
    "src": "osm / danas.rs"
   },
   {
    "id": "w_zaj_plandiste",
    "kind": "fort",
-   "name_el": "Οχυρό Πλάντιστε (ταμπούρι του Χαΐντουκ Βέλκο)",
+   "name_en": "Plandište fort (Hajduk Veljko's redoubt)",
    "side": "serbian",
    "lon": 22.3531,
    "lat": 43.916,
@@ -456,15 +456,15 @@
    "size_m": 80,
    "face_deg": 90,
    "material": "stone",
-   "built_el": "Από το 1862, επί του πρίγκιπα Μιχαήλ Ομπρένοβιτς· το σύστημα ολοκληρώθηκε επί του βασιλιά Αλέξανδρου Ομπρένοβιτς (πλάκες του 1892–1895)",
-   "desc_el": "Πέτρινο οχυρό ανατολικά του Ζάγετσαρ, κοντά στο Βέλικι Ίζβορ, στον οχυρωμένο ανατολικό τομέα του στρατοπέδου της πόλης. Το 1913 τα οχυρά του νότου και της ανατολής σχημάτιζαν γραμμή που απέτρεψε βουλγαρική επίθεση από εκείνη την πλευρά.",
+   "built_en": "From 1862, under Prince Mihailo Obrenović; the system was completed under King Aleksandar Obrenović (plaques of 1892–1895)",
+   "desc_en": "A stone fort east of Zaječar, near Veliki Izvor, in the fortified eastern sector of the town's camp. In 1913 the southern and eastern forts formed a line that deterred a Bulgarian attack from that side.",
    "certain": false,
    "src": "osm / danas.rs"
   },
   {
    "id": "w_zaj_vlaski_do",
    "kind": "fort",
-   "name_el": "Οχυρό Βλάσκι Ντο",
+   "name_en": "Vlaški Do fort",
    "side": "serbian",
    "lon": 22.3283,
    "lat": 43.8635,
@@ -472,48 +472,47 @@
    "size_m": 60,
    "face_deg": 100,
    "material": "stone",
-   "built_el": "Από το 1862, επί του πρίγκιπα Μιχαήλ Ομπρένοβιτς· το σύστημα ολοκληρώθηκε επί του βασιλιά Αλέξανδρου Ομπρένοβιτς (πλάκες του 1892–1895)",
-   "desc_el": "Ερείπια οχυρού στον δρόμο από το Ζάγετσαρ προς τη διάβαση της Βράσκα Τσούκα, στον ανατολικό τομέα του οχυρωμένου στρατοπέδου της πόλης.",
+   "built_en": "From 1862, under Prince Mihailo Obrenović; the system was completed under King Aleksandar Obrenović (plaques of 1892–1895)",
+   "desc_en": "Ruins of a fort on the road from Zaječar to the Vrška Čuka crossing, in the eastern sector of the town's fortified camp.",
    "certain": false,
    "src": "osm"
   }
  ],
- "notes_el": "Το φρούριο του Βιδινίου είχε τρεις δακτυλίους: το κάστρο Μπάμπα Βίντα, το πέτρινο Κάλε με τάφρο και δεκατρείς πύλες, και το εξωτερικό χωμάτινο τείχος του 1838. Το τείχος του Κάλε στον Δούναβη και στα βόρεια, οι πύλες Στάμπολ και Παζάρ και το Μπάμπα Βίντα ακολουθούν τα ερείπια που είναι χαρτογραφημένα στον ανοιχτό χάρτη ΟπενΣτρίτΜαπ. Το χερσαίο τείχος του Κάλε σχεδιάστηκε από πύλη σε πύλη· το νότιο κομμάτι του, ανάμεσα στην πύλη Στάμπολ και το ποτάμι, είναι εκτίμηση, γιατί εκεί η τάφρος μπαζώθηκε και έγινε πάρκο. Το εξωτερικό τείχος (Ρεντούτα) σχεδιάστηκε μόνο στο βορειοδυτικό τόξο του, όπου το ακολουθεί η σημερινή οδός Ρεντούτα· τα δύο άκρα του ως τον Δούναβη δεν σχεδιάστηκαν. Η κύρια γραμμή του 1913 είναι σχηματική: οι πηγές λένε μόνο ότι απείχε 3–4 χλμ. από το παλιό φρούριο και ακουμπούσε στον Δούναβη και στις δύο άκρες· ακολουθεί τη γραμμή της ιστορίας. Για τους τομείς του 1913 οι πηγές δίνουν μόνο ονόματα: τον τομέα του Νοβοσέλτσι στη δύση (αναφορά του Μαρίνοφ), το οχυρό Ταταρτζίκ στον νότο (βουλγαρική Βικιπαίδεια) και τον βόρειο τομέα· σχήμα, μέγεθος και ακριβής θέση τους είναι εκτιμήσεις. Οι τρεις ρεντούτες του 1877 στη γραμμή Σμάρνταν – Ίνοβο σχεδιάζονται ως ένα έργο στο Σμάρνταν· οι πηγές δεν λένε αν ξαναχρησιμοποιήθηκαν το 1913. Οι πηγές δεν δίνουν τις θέσεις των σερβικών πυροβολαρχιών· το έργο τοποθετήθηκε ανάμεσα στις θέσεις του σερβικού πυροβολικού της ιστορίας, απέναντι από τον δυτικό τομέα. Οι βουλγαρικές θέσεις του Μπελογκράντσικ είναι σχηματικές: η σερβική αφήγηση λέει μόνο ότι το πεζικό σταμάτησε 600–800 μ. μπροστά τους, ενώ η βουλγαρική Βικιπαίδεια ότι οι Σέρβοι ήρθαν από τα δυτικά. Το φρούριο Μπελογκράντσικ είναι το περίγραμμα του χάρτη (περίπου 250 × 130 μ.)· οι πηγές διαφωνούν αν είχε δύο ή τρεις προμαχώνες. Η γραμμή Βράσκα Τσούκα – Μπάτσιστε σχεδιάστηκε στην κορυφογραμμή των συνόρων ανάμεσα στη διάβαση και την κορυφή Βράσκα Τσούκα (672 μ.)· το Μπάτσιστε δεν εντοπίστηκε. Τα οχυρά του Ζάγετσαρ είναι στις θέσεις των ερειπίων του χάρτη· το μέγεθός τους είναι εκτίμηση, και η κατεύθυνση του μετώπου τους βγαίνει από τον τομέα που φύλαγαν. Το Βλάσκι Ντο δεν είναι στον κατάλογο των οκτώ οχυρών του ρεπορτάζ. Ημερομηνίες με το παλιό ημερολόγιο· οι σερβικές πηγές τις δίνουν με το νέο (+13 ημέρες).",
  "sources": [
   {
-   "title": "Видинска крепост (bg.wikipedia: οι τρεις δακτύλιοι, οι πύλες, η τάφρος, οι ρεντούτες του 1877)",
-   "url": "https://bg.wikipedia.org/wiki/Видинска_крепост"
+   "title": "Vidinska krepost (bg.wikipedia: the three rings, the gates, the moat, the redoubts of 1877)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%92%D0%B8%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B0_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82"
   },
   {
-   "title": "Обсада на Видин (1913) (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Обсада_на_Видин_(1913)"
+   "title": "Obsada na Vidin (1913) (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D0%B0%D0%B4%D0%B0_%D0%BD%D0%B0_%D0%92%D0%B8%D0%B4%D0%B8%D0%BD_(1913)"
   },
   {
-   "title": "Осада Видина (1913) (ru.wikipedia: η πλημμύρα της τάφρου και του κάμπου)",
-   "url": "https://ru.wikipedia.org/wiki/Осада_Видина_(1913)"
+   "title": "Osada Vidina (1913) (ru.wikipedia: the flooding of the moat and the plain)",
+   "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%B0%D0%B4%D0%B0_%D0%92%D0%B8%D0%B4%D0%B8%D0%BD%D0%B0_(1913)"
   },
   {
-   "title": "Опсада Видина (sr.wikipedia)",
-   "url": "https://sr.wikipedia.org/wiki/Опсада_Видина"
+   "title": "Opsada Vidina (sr.wikipedia)",
+   "url": "https://sr.wikipedia.org/wiki/%D0%9E%D0%BF%D1%81%D0%B0%D0%B4%D0%B0_%D0%92%D0%B8%D0%B4%D0%B8%D0%BD%D0%B0"
   },
   {
    "title": "Siege of Vidin (1913) (en.wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Siege_of_Vidin_(1913)"
   },
   {
-   "title": "Наступање Тимочке војске према Белоградчику, Кули и Видину (velikirat.rs)",
+   "title": "Nastupanje Timočke vojske prema Belogradčiku, Kuli i Vidinu (velikirat.rs)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/drugi-balkanski-rat-page/operacije-nakon-bregalnicke-bitke/nastupanje-timocke-vojske-prema-belogradciku-kuli-i-vidinu/"
   },
   {
-   "title": "Операције на фронту Тимочке војске (velikirat.rs: Вршка чука – Бачиште, Зајечарски утврђени логор)",
+   "title": "Operacije na frontu Timočke vojske (velikirat.rs: Vrška čuka – Bačište, Zaječarski utvrđeni logor)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/drugi-balkanski-rat-page/operacije-nakon-bregalnicke-bitke/operacije-na-frontu-timocke-vojske-ofanziva-bugarske-1-armije-prema-knjazevcu-i-zajecaru/"
   },
   {
-   "title": "Паметник «Бдинци – Победен щурм» (strannik.bg: αναφορά του Κ. Μαρίνοφ, 2 Αυγ. 1913)",
+   "title": "Pametnik 'Bdintsi – Pobeden shturm' (strannik.bg: report by K. Marinov, 2 Aug. 1913)",
    "url": "https://strannik.bg/o/5799/pametnik-ploshtad-bdintsi-pobeden-shturm"
   },
   {
-   "title": "104 години от обсадата на Видин (niebg.net: το παρατηρητήριο στο Μπάμπα Βίντα)",
+   "title": "104 godini ot obsadata na Vidin (niebg.net: the observation post at Baba Vida)",
    "url": "https://niebg.net/novini/104-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B8-%D0%BE%D1%82-%D0%BE%D0%B1%D1%81%D0%B0%D0%B4%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%B2%D0%B8%D0%B4%D0%B8%D0%BD-%D0%B8-%D0%B3%D0%B5%D1%80%D0%BE%D0%B8%D1%87%D0%BD/"
   },
   {
@@ -529,23 +528,23 @@
    "url": "https://evz.ro/batalia-de-la-smardan-12-24-14-26-ianuarie-1878.html"
   },
   {
-   "title": "Белоградчишка крепост (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Белоградчишка_крепост"
+   "title": "Belogradchishka krepost (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%87%D0%B8%D1%88%D0%BA%D0%B0_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82"
   },
   {
    "title": "Belogradchik Fortress (en.wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Belogradchik_Fortress"
   },
   {
-   "title": "Белоградчик (bg.wikipedia: το φρούριο, οι πύλες, η πτώση της πόλης το 1913)",
-   "url": "https://bg.wikipedia.org/wiki/Белоградчик"
+   "title": "Belogradchik (bg.wikipedia: the fortress, the gates, the fall of the town in 1913)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%87%D0%B8%D0%BA"
   },
   {
-   "title": "Zaječar i istorija: kako su vojni bastioni iz 19. veka postali pašnjaci (BBC na srpskom, μέσω danas.rs)",
+   "title": "Zaječar i istorija: kako su vojni bastioni iz 19. veka postali pašnjaci (BBC na srpskom, via danas.rs)",
    "url": "https://www.danas.rs/bbc-news-serbian/zajecar-i-istorija-kako-su-vojni-bastioni-iz-19-veka-postali-pasnjaci-za-stoku/"
   },
   {
-   "title": "OpenStreetMap (τείχη, πύλες και Μπάμπα Βίντα στο Βιδίνιο· φρούριο Μπελογκράντσικ· οχυρά του Ζάγετσαρ· διάβαση Βράσκα Τσούκα)",
+   "title": "OpenStreetMap (walls, gates and Baba Vida at Vidin; Belogradchik fortress; forts of Zaječar; Vrška Čuka pass)",
    "url": "https://www.openstreetmap.org"
   }
  ]

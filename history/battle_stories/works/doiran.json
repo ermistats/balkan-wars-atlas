@@ -4,7 +4,7 @@
   {
    "id": "w_hisar",
    "kind": "trench",
-   "name_el": "Βουλγαρικές θέσεις στο ύψωμα Χισάρ",
+   "name_en": "Bulgarian positions on Hisar Height",
    "side": "bulgarian",
    "path": [
     [
@@ -21,14 +21,14 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "3η Ταξιαρχία της 3ης Μεραρχίας (Καβαρναλίεφ)",
-   "desc_el": "Οι θέσεις της ταξιαρχίας του Καβαρναλίεφ στο ύψωμα Χισάρ, νοτιοδυτικά της Δοϊράνης. Στις 22 Ιουνίου η 10η Μεραρχία έδιωξε από εκεί τα βουλγαρικά τμήματα· την επομένη η 2η Ταξιαρχία της 6ης Μεραρχίας αντεπιτέθηκε από τη Μεταμόρφωση ως τους πρόποδές του.",
+   "garrison_en": "3rd Brigade of the 3rd Division (Kavarnaliev)",
+   "desc_en": "The positions of Kavarnaliev's brigade on Hisar Height, south-west of Doiran. On 22 June the 10th Division drove the Bulgarian troops from it; the next day the 2nd Brigade of the 6th Division counter-attacked from Metamorfosi as far as its foot.",
    "fate": [
     {
      "step": 2,
      "state": "captured",
      "by": "greek",
-     "note_el": "Η 10η Μεραρχία παίρνει το Χισάρ στις 22 Ιουνίου."
+     "note_en": "The 10th Division takes Hisar on 22 June."
     }
    ],
    "certain": false,
@@ -37,7 +37,7 @@
   {
    "id": "w_h420",
    "kind": "trench",
-   "name_el": "Χαρακώματα του υψώματος 420",
+   "name_en": "Trenches of Height 420",
    "side": "bulgarian",
    "path": [
     [
@@ -54,23 +54,23 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "3η Ταξιαρχία της 3ης Μεραρχίας, με την τελευταία της εφεδρεία",
-   "desc_el": "Το κέντρο της βουλγαρικής θέσης στα υψώματα νότια της λίμνης. Χωμάτινα έργα, σηκωμένα βιαστικά, την έκαναν αρκετά ισχυρή· η ταχύτητα της ελληνικής προέλασης δεν άφησε να ολοκληρωθεί. Στις 23 Ιουνίου εδώ καθηλώθηκε η 10η Μεραρχία· το βράδυ οι Βούλγαροι υποχώρησαν.",
+   "garrison_en": "3rd Brigade of the 3rd Division, with its last reserve",
+   "desc_en": "The centre of the Bulgarian position on the heights south of the lake. Earthworks, thrown up in haste, made it quite strong; the speed of the Greek advance did not allow it to be completed. On 23 June the 10th Division was pinned down here; in the evening the Bulgarians retreated.",
    "fate": [
     {
      "step": 5,
      "state": "captured",
      "by": "greek",
-     "note_el": "Το βράδυ της 23ης Ιουνίου η 3η Μεραρχία πιάνει τα υψώματα πάνω από την πόλη."
+     "note_en": "On the evening of 23 June the 3rd Division seizes the heights above the town."
     }
    ],
    "certain": false,
-   "src": "Πράις / el.wiki"
+   "src": "Price / el.wiki"
   },
   {
    "id": "w_station_trenches",
    "kind": "trench",
-   "name_el": "Θέσεις μπροστά στον σταθμό της Δοϊράνης",
+   "name_en": "Positions in front of Doiran station",
    "side": "bulgarian",
    "path": [
     [
@@ -87,22 +87,22 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Η ανατολική άκρη της βουλγαρικής θέσης, πάνω στη σιδηροδρομική γραμμή που κάλυπτε τον σταθμό με τις αποθήκες του στρατού. Στις 10 το πρωί της 23ης Ιουνίου η 3η Μεραρχία εξόρμησε κατά μήκος της γραμμής· ύστερα από σύντομο σκληρό αγώνα οι εύζωνοι πήραν τον σταθμό.",
+   "desc_en": "The eastern end of the Bulgarian position, on the railway line, which covered the station with the army's depots. At 10 in the morning of 23 June the 3rd Division charged along the line; after a short hard fight the Evzones took the station.",
    "fate": [
     {
      "step": 4,
      "state": "captured",
      "by": "greek",
-     "note_el": "Οι εύζωνοι παίρνουν τον σταθμό."
+     "note_en": "The Evzones take the station."
     }
    ],
    "certain": false,
-   "src": "el.wiki / Πράις"
+   "src": "el.wiki / Price"
   },
   {
    "id": "w_bg_artillery",
    "kind": "battery",
-   "name_el": "Βουλγαρικό πυροβολικό στα υψώματα νότια της Δοϊράνης",
+   "name_en": "Bulgarian artillery on the heights south of Doiran",
    "side": "bulgarian",
    "lon": 22.745,
    "lat": 41.162,
@@ -110,23 +110,23 @@
    "size_m": 80,
    "face_deg": 190,
    "material": "earth",
-   "guns_el": "Στη Δοϊράνη οι Έλληνες βρήκαν δώδεκα πυροβόλα ακόμη γεμάτα και έναν λόχο πολυβόλων",
-   "desc_el": "Το βουλγαρικό πυροβολικό, πολύ καλά στημένο στα υψώματα νότια της πόλης, σταμάτησε την ελληνική προέλαση στις 22 Ιουνίου και την επομένη χτυπούσε την 3η Μεραρχία στην Καλίνδρια, συγκεντρώνοντας ύστερα τα πυρά του στη 10η.",
+   "guns_en": "At Doiran the Greeks found twelve guns still loaded and a machine-gun company",
+   "desc_en": "The Bulgarian artillery, very well sited on the heights south of the town, stopped the Greek advance on 22 June and the next day hit the 3rd Division at Kalindria, then concentrating its fire on the 10th.",
    "fate": [
     {
      "step": 5,
      "state": "captured",
      "by": "greek",
-     "note_el": "Τα πυροβόλα εγκαταλείπονται στην άτακτη υποχώρηση."
+     "note_en": "The guns are abandoned in the disorderly retreat."
     }
    ],
    "certain": false,
-   "src": "Πράις / el.wiki"
+   "src": "Price / el.wiki"
   },
   {
    "id": "w_rabrovo",
    "kind": "trench",
-   "name_el": "Χωμάτινα έργα στο Ράμπροβο",
+   "name_en": "Earthworks at Rabrovo",
    "side": "bulgarian",
    "path": [
     [
@@ -143,23 +143,23 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Τα χωμάτινα έργα που σήκωσαν οι Βούλγαροι υποχωρώντας από τη Δοϊράνη, στον κεντρικό δρόμο προς τη Στρώμνιτσα. Στις 24 Ιουνίου η 3η Μεραρχία, με μόνο τρεις πυροβολαρχίες σε θέση, τα χτύπησε με εφόδους λόγχης και ως το βράδυ έφτασε στο ύψωμα 350.",
+   "desc_en": "The earthworks that the Bulgarians threw up as they retreated from Doiran, on the main road to Strumica. On 24 June the 3rd Division, with only three batteries in position, attacked them with bayonet charges and by evening reached Height 350.",
    "from_step": 6,
    "fate": [
     {
      "step": 6,
      "state": "captured",
      "by": "greek",
-     "note_el": "Η 3η Μεραρχία περνά το Ράμπροβο."
+     "note_en": "The 3rd Division passes Rabrovo."
     }
    ],
    "certain": false,
-   "src": "Πράις"
+   "src": "Price"
   },
   {
    "id": "w_zlesevo_kosturino",
    "kind": "trench",
-   "name_el": "Χαρακώματα Ζλέσεβο – Κωστουρίνο",
+   "name_en": "Zleševo – Kosturino trenches",
    "side": "bulgarian",
    "path": [
     [
@@ -176,34 +176,33 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "2η Ταξιαρχία της 6ης Μεραρχίας, με το 35ο Σύνταγμα στα υψώματα του Κωστουρίνου",
-   "desc_el": "Η γραμμή όπου οι Βούλγαροι οχυρώθηκαν γερά, βόρεια του Ράμπροβο, σε έδαφος με πολλά φυσικά πλεονεκτήματα για τον αμυνόμενο. Όταν το ελληνικό πεζικό τη χτύπησε στις 25 Ιουνίου, τη βρήκε άδεια: η υποχώρηση προς τη Στρώμνιτσα είχε αρχίσει και έμειναν πίσω εννέα πυροβόλα.",
+   "garrison_en": "2nd Brigade of the 6th Division, with the 35th Regiment on the Kosturino heights",
+   "desc_en": "The line where the Bulgarians entrenched themselves strongly, north of Rabrovo, on ground with many natural advantages for the defender. When the Greek infantry attacked it on 25 June, it found it empty: the retreat towards Strumica had begun and nine guns were left behind.",
    "from_step": 6,
    "fate": [
     {
      "step": 7,
      "state": "abandoned",
      "by": "bulgarian",
-     "note_el": "Οι Βούλγαροι φεύγουν πριν από την ελληνική έφοδο."
+     "note_en": "The Bulgarians leave before the Greek assault."
     }
    ],
    "certain": false,
-   "src": "Πράις"
+   "src": "Price"
   }
  ],
- "notes_el": "Κανένα από τα έργα δεν έχει χαρτογραφημένη διαδρομή. Ο Πράις γράφει ότι στη Δοϊράνη οι Βούλγαροι είχαν σηκώσει βιαστικά χωμάτινα έργα στα υψώματα νότια της πόλης, ότι στο Ράμπροβο σήκωσαν έργα υποχωρώντας και ότι οχυρώθηκαν στη γραμμή Ζλέσεβο – Κωστουρίνο· οι γραμμές σχεδιάστηκαν ανάμεσα σε αυτά τα σημεία και στα υψώματα της ιστορίας. Τα υψώματα Χισάρ και 420 δεν έχουν συντεταγμένες σε καμία πηγή· είναι οι εκτιμήσεις της ιστορίας (νοτιοδυτικά και νότια της πόλης). Η θέση του βουλγαρικού πυροβολικού είναι εκείνη της ιστορίας· οι πηγές λένε μόνο «στα υψώματα νότια της Δοϊράνης». Η ελληνική Βικιπαίδεια αναφέρει δέκα πεδινές πυροβολαρχίες για τη βουλγαρική 3η Μεραρχία, αλλά δεν λέει πόσες ήταν στη Δοϊράνη· γι' αυτό δεν μπήκε ο αριθμός. Οι ημερομηνίες του Πράις (νέο ημερολόγιο) έγιναν παλιού. Η οχυρωμένη θέση με τα τέσσερα πυροβόλα πολιορκίας στην είσοδο του στενού του Ντερβέν, πάνω από το Σιδηρόκαστρο, που περιγράφει ο Πράις, δεν σχεδιάστηκε: η θέση της δεν προσδιορίζεται και ανήκει στη μάχη του Σιδηροκάστρου.",
  "sources": [
   {
-   "title": "Crawfurd Price, The Balkan Cockpit (1915), κεφ. XXVI «The Capture of Doiran» και XXVII «Strumnitza and Demir Hissar»",
+   "title": "Crawfurd Price, The Balkan Cockpit (1915), ch. XXVI 'The Capture of Doiran' and XXVII 'Strumnitza and Demir Hissar'",
    "url": "https://archive.org/stream/balkancockpitpol00pricuoft/balkancockpitpol00pricuoft_djvu.txt"
   },
   {
-   "title": "Μάχη της Δοϊράνης (1913) (el.wikipedia)",
-   "url": "https://el.wikipedia.org/wiki/Μάχη_της_Δοϊράνης_(1913)"
+   "title": "Battle of Doiran (1913) (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%AC%CF%87%CE%B7_%CF%84%CE%B7%CF%82_%CE%94%CE%BF%CF%8A%CF%81%CE%AC%CE%BD%CE%B7%CF%82_(1913)"
   },
   {
-   "title": "Битка при Дойран (1913) (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Дойран_(1913)"
+   "title": "Bitka pri Doyran (1913) (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%94%D0%BE%D0%B9%D1%80%D0%B0%D0%BD_(1913)"
   }
  ]
 }

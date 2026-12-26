@@ -4,30 +4,30 @@
   {
    "id": "w_vetrina_fort_1",
    "kind": "battery",
-   "name_el": "Οχυρό της Βέτρινας (Α)",
+   "name_en": "Vetrina fort (A)",
    "side": "bulgarian",
    "at": "vetrina_forts",
    "shape": "lunette",
    "size_m": 60,
    "face_deg": 225,
    "material": "earth",
-   "guns_el": "Με το δεύτερο οχυρό, τέσσερα τοπομαχικά πυροβόλα (κατά τις ελληνικές πληροφορίες, δύο των 10 και δύο των 12 εκατοστών)",
-   "desc_el": "Ένα από τα δύο βουλγαρικά οχυρά στα υψώματα βόρεια της Βέτρινας, στις ράχες προς το Ρούπελ. Τα βαριά πυροβόλα τους χτυπούσαν από μεγάλη απόσταση τις ελληνικές φάλαγγες στις 26 Ιουνίου. Στις 9 το πρωί της 27ης οι εύζωνοι τα πήραν με έφοδο.",
+   "guns_en": "With the second fort, four position guns (according to Greek intelligence, two of 10 and two of 12 centimetres)",
+   "desc_en": "One of the two Bulgarian forts on the heights north of Vetrina, on the ridges towards Rupel. Their heavy guns struck the Greek columns from long range on 26 June. At 9 in the morning of the 27th the Evzones took them by assault.",
    "fate": [
     {
      "step": 4,
      "state": "captured",
      "by": "greek",
-     "note_el": "Στην έφοδο σκοτώθηκε ο λοχαγός Γεώργιος Παπαδόπουλος."
+     "note_en": "Captain Georgios Papadopoulos was killed in the assault."
     }
    ],
    "certain": false,
-   "src": "eoniaellhnikhpisti (ΓΕΣ/ΔΙΣ); Price 1914"
+   "src": "eoniaellhnikhpisti (Hellenic Army History Directorate, GES/DIS); Price 1914"
   },
   {
    "id": "w_vetrina_fort_2",
    "kind": "battery",
-   "name_el": "Οχυρό της Βέτρινας (Β)",
+   "name_en": "Vetrina fort (B)",
    "side": "bulgarian",
    "lon": 23.318,
    "lat": 41.301,
@@ -35,22 +35,22 @@
    "size_m": 60,
    "face_deg": 225,
    "material": "earth",
-   "desc_el": "Το δεύτερο βουλγαρικό οχυρό βόρεια της Βέτρινας. Οι πηγές δεν δίνουν χωριστή θέση για κάθε οχυρό· σχεδιάζεται λίγο βορειότερα στην ίδια ράχη. Το 1ο Σύνταγμα Ευζώνων το πήρε μαζί με το πρώτο το πρωί της 27ης Ιουνίου.",
+   "desc_en": "The second Bulgarian fort north of Vetrina. The sources do not give a separate position for each fort; it is drawn a little further north on the same ridge. The 1st Evzone Regiment took it together with the first on the morning of 27 June.",
    "fate": [
     {
      "step": 4,
      "state": "captured",
      "by": "greek",
-     "note_el": "Οι εύζωνοι καταδιώκουν τους Βουλγάρους ως τον Στρυμόνα."
+     "note_en": "The Evzones pursue the Bulgarians as far as the Struma."
     }
    ],
    "certain": false,
-   "src": "eoniaellhnikhpisti (ΓΕΣ/ΔΙΣ)"
+   "src": "eoniaellhnikhpisti (Hellenic Army History Directorate, GES/DIS)"
   },
   {
    "id": "w_vetrina_trench",
    "kind": "trench",
-   "name_el": "Χαρακώματα των υψωμάτων της Βέτρινας",
+   "name_en": "Trenches of the Vetrina heights",
    "side": "bulgarian",
    "path": [
     [
@@ -71,60 +71,60 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "Περίπου 12 τάγματα με δύο πεδινές πυροβολαρχίες (ελληνικές πληροφορίες της 25ης Ιουνίου)",
-   "desc_el": "Οι βουλγαρικές θέσεις από το Κεσισλίκ ως τη σιδηροδρομική γραμμή και τον Στρυμόνα. Ο Πράις γράφει για εκτεταμένα χωμάτινα έργα σε όλα τα υψώματα, η ελληνική αφήγηση για πρόχειρα χαρακώματα με δύο τάγματα βόρεια του χωριού. Στις 27 Ιουνίου οι εύζωνοι πέρασαν επτά διαδοχικά υψώματα.",
+   "garrison_en": "About 12 battalions with two field batteries (Greek intelligence of 25 June)",
+   "desc_en": "The Bulgarian positions from Kesislik to the railway line and the Struma. Price writes of extensive earthworks on all the heights, the Greek narrative of hasty trenches with two battalions north of the village. On 27 June the Evzones crossed seven successive heights.",
    "fate": [
     {
      "step": 4,
      "state": "captured",
      "by": "greek",
-     "note_el": "Ως τις 8:15 της 27ης Ιουνίου οι Βούλγαροι διώχνονται από επτά υψώματα."
+     "note_en": "By 8:15 on 27 June the Bulgarians are driven from seven heights."
     }
    ],
    "certain": false,
-   "src": "eoniaellhnikhpisti (ΓΕΣ/ΔΙΣ); Price 1914"
+   "src": "eoniaellhnikhpisti (Hellenic Army History Directorate, GES/DIS); Price 1914"
   },
   {
    "id": "w_bridge_battery",
    "kind": "battery",
-   "name_el": "Πυροβολεία της σιδηροδρομικής γέφυρας",
+   "name_en": "Gun positions of the railway bridge",
    "side": "bulgarian",
    "lon": 23.333,
    "lat": 41.266,
    "shape": "crescent",
    "size_m": 80,
    "face_deg": 260,
-   "guns_el": "Περίπου 12–15 πυροβόλα στις δύο πλευρές της γέφυρας (ελληνική πηγή)",
-   "desc_el": "Βουλγαρικά πυροβόλα στις δύο πλευρές της σιδηροδρομικής γέφυρας του Στρυμόνα, με τις δυνάμεις της ανατολικής όχθης ως το Ράδοβο. Το πρωί της 27ης Ιουνίου αποσύρθηκαν ανά ζεύγη, καθυστερώντας την καταδίωξη, ενώ ανατιναζόταν το μεσαίο τόξο της γέφυρας.",
+   "guns_en": "About 12–15 guns on the two sides of the bridge (Greek source)",
+   "desc_en": "Bulgarian guns on the two sides of the Struma railway bridge, with the forces of the eastern bank as far as Radovo. On the morning of 27 June they withdrew by pairs, delaying the pursuit, while the middle arch of the bridge was being blown up.",
    "fate": [
     {
      "step": 5,
      "state": "abandoned",
      "by": "bulgarian",
-     "note_el": "Το πυροβολικό αποσύρεται προς το Ρούπελ."
+     "note_en": "The artillery withdraws towards Rupel."
     }
    ],
    "certain": false,
-   "src": "eoniaellhnikhpisti (ΓΕΣ/ΔΙΣ)"
+   "src": "eoniaellhnikhpisti (Hellenic Army History Directorate, GES/DIS)"
   },
   {
    "id": "w_sidirokastro_castle",
    "kind": "castle",
-   "name_el": "Κάστρο του Σιδηροκάστρου (Ισάρι)",
+   "name_en": "Castle of Sidirokastro (Isari)",
    "side": "bulgarian",
    "lon": 23.3965,
    "lat": 41.2389,
    "shape": "irregular",
    "size_m": 250,
    "material": "stone",
-   "built_el": "6ος αιώνας (εποχή του Ιουστινιανού), με προσθήκες ως τον 14ο· τείχη με ημικυκλικούς πύργους, ακρόπολη και δεξαμενή στην κορυφή",
-   "desc_el": "Το βυζαντινό κάστρο στον λόφο πάνω από την πόλη, που της έδωσε το όνομα Δεμίρ Ισάρ (σιδερένιο κάστρο). Το 1913 ήταν ερείπιο και δεν αναφέρεται άμυνα εκεί. Στις 7 το απόγευμα της 27ης Ιουνίου η ημιλαρχία του Ιωαννίδη ύψωσε τη σημαία στο κάστρο.",
+   "built_en": "6th century (the age of Justinian), with additions up to the 14th; walls with semicircular towers, a citadel and a cistern at the summit",
+   "desc_en": "The Byzantine castle on the hill above the town, which gave it the name Demir Hisar (iron castle). In 1913 it was a ruin and no defence there is recorded. At 7 in the evening of 27 June Ioannidis's half-squadron raised the flag on the castle.",
    "fate": [
     {
      "step": 6,
      "state": "captured",
      "by": "greek",
-     "note_el": "Η ημιλαρχία του ανθυπίλαρχου Ιωαννίδη μπαίνει στην πόλη και υψώνει τη σημαία."
+     "note_en": "Second Lieutenant Ioannidis's half-squadron enters the town and raises the flag."
     }
    ],
    "certain": false,
@@ -133,7 +133,7 @@
   {
    "id": "w_greek_4th",
    "kind": "trench",
-   "name_el": "Θέσεις του 4ου Συντάγματος στη Βυρώνεια",
+   "name_en": "Positions of the 4th Regiment at Vyroneia",
    "side": "greek",
    "path": [
     [
@@ -150,7 +150,7 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Στις 11:00 της 26ης Ιουνίου ο Μανουσογιαννάκης διέταξε το 4ο Σύνταγμα, καθηλωμένο από τα βαριά πυροβόλα κοντά στον σταθμό της Βυρώνειας, να οχυρωθεί σε κατάλληλες θέσεις και να περιμένει, επιτηρώντας τον εχθρό.",
+   "desc_en": "At 11:00 on 26 June Manousogiannakis ordered the 4th Regiment, pinned down by the heavy guns near Vyroneia station, to entrench in suitable positions and wait, keeping watch on the enemy.",
    "from_step": 2,
    "fate": [
     {
@@ -160,12 +160,12 @@
     }
    ],
    "certain": false,
-   "src": "eoniaellhnikhpisti (ΓΕΣ/ΔΙΣ)"
+   "src": "eoniaellhnikhpisti (Hellenic Army History Directorate, GES/DIS)"
   },
   {
    "id": "w_beles_greek",
    "kind": "trench",
-   "name_el": "Θέσεις του αποσπάσματος Βελισσαρίου στο Μπέλες",
+   "name_en": "Positions of Velissariou's detachment on Belasica",
    "side": "greek",
    "path": [
     [
@@ -182,7 +182,7 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Στις 13:30 της 26ης Ιουνίου το απόσπασμα του ταγματάρχη Βελισσαρίου, σταλμένο προς το Ντεμίρ Καπού, πήρε την κορυφογραμμή του Μπέλες πάνω από τα Άνω Πορόια και οχυρώθηκε εκεί.",
+   "desc_en": "At 13:30 on 26 June Major Velissariou's detachment, sent towards Demir Kapu, took the ridge of Belasica above Ano Poroia and dug in there.",
    "from_step": 3,
    "fate": [
     {
@@ -192,13 +192,12 @@
     }
    ],
    "certain": false,
-   "src": "eoniaellhnikhpisti (ΓΕΣ/ΔΙΣ)"
+   "src": "eoniaellhnikhpisti (Hellenic Army History Directorate, GES/DIS)"
   }
  ],
- "notes_el": "Πηγές: η αναλυτική ελληνική αφήγηση κατά την ιστορία του ΓΕΣ (ιστολόγιο «Αιώνια Ελληνική Πίστη»), ο Πράις και, για το κάστρο, η τουριστική σελίδα της Κεντρικής Μακεδονίας και ο ανοιχτός χάρτης. Τα δύο οχυρά βόρεια της Βέτρινας δεν έχουν όνομα ή υψόμετρο σε καμία πηγή: το πρώτο μπαίνει στη θέση της αφήγησης, το δεύτερο σχηματικά λίγο βορειότερα, και το σχήμα και το μέγεθός τους (60 μ.) είναι εκτιμήσεις. Διαφωνία για τα τέσσερα βαριά πυροβόλα: οι ελληνικές πληροφορίες της 25ης Ιουνίου τα έβαζαν στην αριστερή (ανατολική) όχθη, από τη γέφυρα ως το Ράδοβο, και ο Πράις «σε οροπέδιο πάνω σε απόκρημνο βράχο», στην ανατολική όχθη, ενώ κατά την ίδια ελληνική αφήγηση οι εύζωνοι τα πήραν στα δύο οχυρά βόρεια της Βέτρινας· ακολουθείται το τελευταίο, όπως στην αφήγηση. Ο Πράις λέει τη θέση «πέρασμα του Ντερμπέντ», δηλαδή τη νότια είσοδο των στενών του Ρούπελ, και γράφει ότι οι Βούλγαροι είχαν σκάψει χωμάτινα έργα σε όλα τα κυρίαρχα υψώματα. Στα ίδια τα στενά του Ρούπελ δεν περιγράφονται βουλγαρικά έργα το 1913· τα οχυρά του Ρούπελ χτίστηκαν αργότερα. Η θέση του κάστρου είναι από τον ανοιχτό χάρτη· το μέγεθος (250 μ.) είναι εκτίμηση, γιατί βρέθηκαν μόνο οι ημικυκλικοί πύργοι ανά 40–50 μ. και η ακρόπολη στην κορυφή. Οι πυροβολαρχίες της γέφυρας και τα ελληνικά χαρακώματα του 4ου Συντάγματος και του Μπέλες σχεδιάζονται πάνω στις γραμμές και στα σημεία της αφήγησης.",
  "sources": [
   {
-   "title": "ΑΙΩΝΙΑ ΕΛΛΗΝΙΚΗ ΠΙΣΤΗ: Η μάχη του Δεμίρ Ισσάρ ή μάχη της Βέτρινας, 26–27 Ιουνίου 1913 (κατά την ιστορία του ΓΕΣ/ΔΙΣ)",
+   "title": "AIONIA ELLINIKI PISTI: The battle of Demir Hisar or battle of Vetrina, 26–27 June 1913 (according to the history of the Hellenic Army History Directorate (GES/DIS))",
    "url": "https://eoniaellhnikhpisti.blogspot.com/2019/07/26-27-1913.html"
   },
   {
@@ -210,11 +209,11 @@
    "url": "https://visit-centralmacedonia.gr/en/what-to-do/64/culture/60/byzantine-castle-issari"
   },
   {
-   "title": "OpenStreetMap / Nominatim (Κάστρο Σιδηρόκαστρου)",
+   "title": "OpenStreetMap / Nominatim (Sidirokastro Castle)",
    "url": "https://nominatim.openstreetmap.org/"
   },
   {
-   "title": "Σαν Σήμερα: Η Μάχη της Βέτρινας",
+   "title": "San Simera: The Battle of Vetrina",
    "url": "https://www.sansimera.gr/articles/637"
   }
  ]

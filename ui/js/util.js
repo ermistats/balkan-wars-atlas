@@ -11,7 +11,7 @@ function svgEl(tag, attrs, parent){
   return e;
 }
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/ς/g, 'σ').replace(/[΄'’]/g, '');
+const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/['’]/g, '');
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const isNarrow = () => innerWidth <= 860;
@@ -19,35 +19,17 @@ const isNarrow = () => innerWidth <= 860;
 /* ---------- data loading: every file is optional ---------- */
 // A 404 is final ("no data yet"). Network errors and half-written JSON (a build may be writing it) are retried.
 const DATA = {};                       // url -> 'loaded' | 'missing' | 'invalid'
-// 3.19: the UI is Greek. Data values that exist only in English (commanders' names, results, modern place names, roles,
-// countries today...) are put in Greek as each file loads, from history/el_terms.json; the files keep the English
-// (a value replaced is kept as <field>_en). Geometry is never walked.
-const EL_TERMS = fetch('history/el_terms.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null);
-function elApply(j, T){
-  const F = T.fields || {}, C = Object.entries(T.country_today || {}).sort((a, b) => b[0].length - a[0].length), PT = T.place_type || {};
-  const walk = o => {
-    if (Array.isArray(o)){ for (const x of o) if (x && typeof x === 'object') walk(x); return; }
-    for (const k in o){
-      const v = o[k];
-      if (k === 'geometry' || k === 'coordinates') continue;
-      if (typeof v === 'string'){
-        const m = F[k];
-        if (m && m[v] && !(k + '_en' in o)){ o[k + '_en'] = v; o[k] = m[v]; }
-        else if (k === 'country_today' && C.length){ let s = v; for (const [en, el] of C) s = s.split(en).join(el); if (s !== v){ o.country_today_en = v; o[k] = s; } }
-        else if (k === 'type' && PT[v] && o.names) o.type_el = PT[v];
-      } else if (v && typeof v === 'object') walk(v);
-    }
-  };
-  walk(j);
-}
-function getJ(u, dflt, tries = 4){
-  // a request that hangs (busy single server, reset connection) is aborted and retried
-  const ac = new AbortController(), to = setTimeout(() => ac.abort(), 12000);
+// A file that fails is asked for again (0.5 s, 1 s, 2 s … up to 8 s apart): one dropped request must not leave a list
+// empty for the whole visit.
+function getJ(u, dflt, tries = 6){
+  // a request that hangs (a busy server, a reset connection) is aborted and retried
+  const ac = new AbortController(), to = setTimeout(() => ac.abort(), 20000);
   return fetch(u, {cache: 'no-cache', signal: ac.signal}).then(r => {
-    if (!r.ok){ DATA[u] = 'missing'; return dflt; }
-    return r.json().then(j => EL_TERMS.then(T => { if (T && j && typeof j === 'object' && !/el_terms\.json/.test(u)) { try { elApply(j, T); } catch (e){ console.error(e); } } DATA[u] = 'loaded'; return j; }));
+    if (r.status === 404 || r.status === 410){ DATA[u] = 'missing'; return dflt; }
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json().then(j => { DATA[u] = 'loaded'; return j; });
   }).finally(() => clearTimeout(to)).catch(() => {
-    if (tries > 1) return sleep(450).then(() => getJ(u, dflt, tries - 1));
+    if (tries > 1) return sleep(Math.min(8000, 500 * 2 ** (6 - tries))).then(() => getJ(u, dflt, tries - 1));
     DATA[u] = 'invalid'; return dflt;
   });
 }
@@ -56,14 +38,12 @@ function imgExists(u){
 }
 
 /* ---------- dates ---------- */
-const MON_EN = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const MON_EL = ['Ιαν','Φεβ','Μαρ','Απρ','Μαΐ','Ιουν','Ιουλ','Αυγ','Σεπ','Οκτ','Νοε','Δεκ'];
-function fmtD(s, lang){
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function fmtD(s){
   if (!s) return '';
   const [y, m, d] = String(s).split('-');
   if (!m) return y;
-  const M = (lang === 'en' ? MON_EN : MON_EL)[+m - 1] || m;       // 3.19: Greek unless English is asked for
-  return (d ? +d + ' ' : '') + M + ' ' + y;
+  return (d ? +d + ' ' : '') + (MON[+m - 1] || m) + ' ' + y;
 }
 function gregOf(os){                   // Old Style -> Gregorian when the data has no Gregorian date
   if (!os || !/^\d{4}-\d\d-\d\d$/.test(os)) return '';
@@ -71,38 +51,34 @@ function gregOf(os){                   // Old Style -> Gregorian when the data h
   const d = new Date(os + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + add);
   return d.toISOString().slice(0, 10);
 }
-function dateRange(a, b, lang){ return a ? fmtD(a, lang) + (b && b !== a ? ' – ' + fmtD(b, lang) : '') : ''; }
+function dateRange(a, b){ return a ? fmtD(a) + (b && b !== a ? ' – ' + fmtD(b) : '') : ''; }
 // "5 Oct 1912 (O.S.) · 18 Oct 1912"
 function dualDate(os, greg, osEnd, gregEnd){
   if (!os && !greg) return '';
   greg = greg || gregOf(os); gregEnd = gregEnd || (osEnd ? gregOf(osEnd) : '');
   const a = dateRange(os, osEnd), b = dateRange(greg, gregEnd);
-  return `<span class="d-os" title="Παλαιό ημερολόγιο (Ιουλιανό) — όπως τυπώθηκε στον χάρτη">${esc(a)} <i>π.η.</i></span><span class="d-sep">·</span><span class="d-ns" title="Νέο (Γρηγοριανό) ημερολόγιο">${esc(b)}</span>`;
+  return `<span class="d-os" title="Old Style (Julian) — as printed on the map">${esc(a)} <i>O.S.</i></span><span class="d-sep">·</span><span class="d-ns" title="Modern (Gregorian) calendar">${esc(b)}</span>`;
 }
 
-/* ---------- colours (SPEC2) ---------- */
+/* ---------- colours: one per state, shared by land, armies, units and flags ---------- */
 const CTRL = {
   greece:'#2f5fb3', serbia:'#13917f', bulgaria:'#c9362c', montenegro:'#7d4fb8', romania:'#d89a1c',
   ottoman_empire:'#8a5a2b', albania:'#c06a8c', austria_hungary:'#9a9a8a', russia:'#8f9aa3', italy:'#6f8f4f',
   eastern_rumelia:'#d98a7a', neutral_zone:'#b8b0a0', disputed:'#b8b0a0', crete:'#c9743a'
 };
 const CTRL_NAME = {
-  greece:['Greece','Ελλάς'], serbia:['Serbia','Σερβία'], bulgaria:['Bulgaria','Βουλγαρία'], montenegro:['Montenegro','Μαυροβούνιο'],
-  romania:['Romania','Ρουμανία'], ottoman_empire:['Ottoman Empire','Οθωμανική Αυτοκρατορία'], albania:['Albania','Αλβανία'],
-  austria_hungary:['Austria-Hungary','Αυστροουγγαρία'], russia:['Russia','Ρωσία'], italy:['Italy','Ιταλία'],
-  eastern_rumelia:['Eastern Rumelia','Ανατολική Ρωμυλία'], neutral_zone:['Neutral zone','Ουδέτερη ζώνη'], disputed:['Disputed','Αμφισβητούμενη'],
-  crete:['Cretan State','Κρητική Πολιτεία']
+  greece: 'Greece', serbia: 'Serbia', bulgaria: 'Bulgaria', montenegro: 'Montenegro', romania: 'Romania',
+  ottoman_empire: 'Ottoman Empire', albania: 'Albania', austria_hungary: 'Austria-Hungary', russia: 'Russia', italy: 'Italy',
+  eastern_rumelia: 'Eastern Rumelia', neutral_zone: 'Neutral zone', disputed: 'Disputed', crete: 'Cretan State'
 };
 const ARMY_CTRL = {greek:'greece', serbian:'serbia', bulgarian:'bulgaria', montenegrin:'montenegro', romanian:'romania', turkish:'ottoman_empire', ottoman:'ottoman_empire'};
-const ARMY_NAME = {greek:'Έλληνες', serbian:'Σέρβοι', bulgarian:'Βούλγαροι', montenegrin:'Μαυροβούνιοι', romanian:'Ρουμάνοι', turkish:'Οθωμανοί', ottoman:'Οθωμανοί'};
-const ARMY_NAME_EL = {greek:'Ελληνικός', serbian:'Σερβικός', bulgarian:'Βουλγαρικός', montenegrin:'Μαυροβουνιακός', romanian:'Ρουμανικός', turkish:'Οθωμανικός', ottoman:'Οθωμανικός'};
+const ARMY_NAME = {greek: 'Greeks', serbian: 'Serbs', bulgarian: 'Bulgarians', montenegrin: 'Montenegrins', romanian: 'Romanians', turkish: 'Ottomans', ottoman: 'Ottomans'};
+const ARMY_ADJ = {greek: 'Greek', serbian: 'Serbian', bulgarian: 'Bulgarian', montenegrin: 'Montenegrin', romanian: 'Romanian', turkish: 'Ottoman', ottoman: 'Ottoman'};
 const armyCol = a => CTRL[ARMY_CTRL[a]] || '#555';
 const CTRL_PAT = [
-  [/cretan|κρητικ/, 'crete'],
-  [/greec|greek|ελλα|ελλη/, 'greece'], [/serb|σερβ/, 'serbia'], [/bulgar|βουλγ/, 'bulgaria'], [/montenegr|μαυροβ/, 'montenegro'],
-  [/rumelia|ρωμυλ/, 'eastern_rumelia'], [/romania|rouman|ρουμαν/, 'romania'], [/ottoman|turk|οθωμ|τουρκ/, 'ottoman_empire'],
-  [/albania|αλβαν/, 'albania'], [/austria|αυστρ/, 'austria_hungary'], [/russia|ρωσ/, 'russia'], [/ital|ιταλ/, 'italy'],
-  [/neutral|ουδετ/, 'neutral_zone'], [/disput|αμφισβ/, 'disputed']
+  [/cretan/, 'crete'], [/greec|greek/, 'greece'], [/serb/, 'serbia'], [/bulgar/, 'bulgaria'], [/montenegr/, 'montenegro'],
+  [/rumelia/, 'eastern_rumelia'], [/romania|rouman/, 'romania'], [/ottoman|turk/, 'ottoman_empire'], [/albania/, 'albania'],
+  [/austria/, 'austria_hungary'], [/russia/, 'russia'], [/ital/, 'italy'], [/neutral/, 'neutral_zone'], [/disput/, 'disputed']
 ];
 function ctrlKey(...vals){
   for (const v of vals){
@@ -113,7 +89,7 @@ function ctrlKey(...vals){
   }
   return null;
 }
-const ctrlName = (k, lang) => k ? ((CTRL_NAME[k] || [k.replace(/_/g, ' ')])[lang === 'en' ? 0 : 1] || k) : '';
+const ctrlName = k => k ? CTRL_NAME[k] || k.replace(/_/g, ' ') : '';
 function hexRGB(h){ h = String(h || '#888').replace('#', ''); if (h.length === 3) h = h.split('').map(c => c + c).join(''); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16) || 0); }
 function mix(a, b, t){ const A = hexRGB(a), B = hexRGB(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0')).join(''); }
 const PAPER = '#f2ead6';
@@ -123,7 +99,7 @@ function tint(c, t = 0.62){
   return mix(c, PAPER, L >= target ? t * 0.6 : clamp((target - L) / (0.91 - L), 0, 0.92));
 }
 
-/* ---------- fonts (system only, Greek-capable) ---------- */
+/* ---------- fonts of the lettering (system faces, so names measure the same before any web font arrives) ---------- */
 const F_SERIF = '"Palatino Linotype","Book Antiqua",Palatino,"Sitka Text",Cambria,Georgia,serif';
 const F_DISPLAY = '"Sitka Heading","Palatino Linotype","Book Antiqua",Palatino,Cambria,Georgia,serif';
 const F_SANS = '"Segoe UI",system-ui,-apple-system,"Noto Sans",Roboto,sans-serif';

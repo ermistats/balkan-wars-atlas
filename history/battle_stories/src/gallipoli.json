@@ -1,8 +1,8 @@
 {
  "id": "gallipoli",
- "title_el": "Μπουλαΐρ και Σαρκιοΐ: η οθωμανική αντεπίθεση",
- "subtitle_el": "Χερσόνησος της Καλλίπολης · 26–29 Ιανουαρίου 1913",
- "cover_el": "Μετά το πραξικόπημα των Νεότουρκων, ο Ενβέρ σχεδίασε διπλό χτύπημα για να λυθεί η πολιορκία της Αδριανούπολης: επίθεση από τις γραμμές του Μπουλαΐρ και απόβαση ενός ολόκληρου σώματος στρατού στο Σαρκιοΐ, πίσω από τους Βουλγάρους. Τα δύο σκέλη δεν συγχρονίστηκαν· η επίθεση συντρίφτηκε μέσα σε μία μέρα και το σώμα της απόβασης ξαναμπήκε στα πλοία ύστερα από τρεις. Ήταν η τελευταία οθωμανική απόπειρα να σωθεί η Αδριανούπολη από τη Θράκη.",
+ "title_en": "Bulair and Şarköy: the Ottoman counter-attack",
+ "subtitle_en": "Gallipoli peninsula · 26–29 January 1913",
+ "cover_en": "After the Young Turk coup, Enver planned a double blow to raise the siege of Adrianople: an attack from the Bulair lines and the landing of an entire army corps at Şarköy, behind the Bulgarians. The two parts were not synchronised; the attack was crushed within a single day and the landing corps re-embarked after three. It was the last Ottoman attempt to save Adrianople from the Thracian side.",
  "war": 1,
  "event_ids": [
   "w1_bulair",
@@ -12,27 +12,28 @@
  "sides": [
   {
    "key": "bulgarian",
-   "name_el": "Βουλγαρική 4η Στρατιά: 7η Μεραρχία Ρίλας, Μακεδονοαδριανουπολίτικο Εθελοντικό Σώμα",
-   "commander_el": "Στιλιάν Κοβάτσεφ · Γκεόργκι Τοντόροφ (7η Μεραρχία) · Νικόλα Γκένεφ (εθελοντές)"
+   "name_en": "Bulgarian 4th Army: 7th Rila Division, Macedonian-Adrianopolitan Volunteer Corps",
+   "commander_en": "Stiliyan Kovachev · Georgi Todorov (7th Division) · Nikola Genev (volunteers)"
   },
   {
    "key": "turkish",
-   "name_el": "Οθωμανικό Μικτό Σώμα Μπουλαΐρ και Ι΄ Σώμα",
-   "commander_el": "Φαχρί πασάς, με επιτελάρχη τον Αλί Φετχί μπέη και τον Μουσταφά Κεμάλ στις επιχειρήσεις · Χουρσίτ πασάς, με επιτελάρχη τον Ενβέρ (Ι΄ Σώμα)"
+   "name_en": "Ottoman Bulair Composite Corps and 10th Corps",
+   "commander_en": "Fahri Pasha, with Ali Fethi Bey as chief of staff and Mustafa Kemal for operations · Hurşid Pasha, with Enver as chief of staff (10th Corps)"
   }
  ],
  "places": [
   {
    "id": "gelibolu",
-   "name_el": "Καλλίπολη",
+   "name_en": "Gallipoli",
    "kind": "town",
    "lon": 26.6723,
    "lat": 40.4054,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 571
   },
   {
    "id": "bolayir",
-   "name_el": "Μπουλαΐρ",
+   "name_en": "Bulair",
    "kind": "village",
    "lon": 26.7574,
    "lat": 40.5157,
@@ -40,7 +41,7 @@
   },
   {
    "id": "saros",
-   "name_el": "Κόλπος του Σάρου",
+   "name_en": "Gulf of Saros",
    "kind": "sea",
    "lon": 26.66,
    "lat": 40.57,
@@ -49,7 +50,7 @@
   },
   {
    "id": "marmara",
-   "name_el": "Προποντίδα",
+   "name_en": "Sea of Marmara",
    "kind": "sea",
    "lon": 26.98,
    "lat": 40.5,
@@ -58,7 +59,7 @@
   },
   {
    "id": "cut_mound",
-   "name_el": "Κομμένος Τύμβος",
+   "name_en": "Cut Tumulus",
    "kind": "hill",
    "lon": 26.815,
    "lat": 40.553,
@@ -67,7 +68,7 @@
   },
   {
    "id": "kartal_tepe",
-   "name_el": "Καρτάλ Τεπέ",
+   "name_en": "Kartal Tepe",
    "kind": "hill",
    "lon": 26.8235,
    "lat": 40.5395,
@@ -75,7 +76,7 @@
   },
   {
    "id": "doganarslan",
-   "name_el": "Τσιφλίκι Ντογάναρσλαν",
+   "name_en": "Doğanarslan farm",
    "kind": "village",
    "lon": 26.8259,
    "lat": 40.5237,
@@ -83,7 +84,7 @@
   },
   {
    "id": "sivri_tepe",
-   "name_el": "Σιβρί Τεπέ",
+   "name_en": "Sivri Tepe",
    "kind": "hill",
    "lon": 26.8384,
    "lat": 40.5483,
@@ -91,7 +92,7 @@
   },
   {
    "id": "kavak",
-   "name_el": "Καβάκ",
+   "name_en": "Kavak",
    "kind": "village",
    "lon": 26.8852,
    "lat": 40.6054,
@@ -99,7 +100,7 @@
   },
   {
    "id": "kavak_river",
-   "name_el": "π. Καβάκ",
+   "name_en": "R. Kavak",
    "kind": "river",
    "lon": 26.8683,
    "lat": 40.6199,
@@ -107,7 +108,7 @@
   },
   {
    "id": "yenikoy",
-   "name_el": "Γενίκιοϊ",
+   "name_en": "Yeniköy",
    "kind": "village",
    "lon": 26.9994,
    "lat": 40.647,
@@ -115,7 +116,7 @@
   },
   {
    "id": "sarkoy_beach",
-   "name_el": "Ακτή απόβασης",
+   "name_en": "Landing beach",
    "kind": "camp",
    "lon": 27.077,
    "lat": 40.6055,
@@ -124,7 +125,7 @@
   },
   {
    "id": "sarkoy",
-   "name_el": "Σαρκιοΐ",
+   "name_en": "Şarköy",
    "kind": "town",
    "lon": 27.1122,
    "lat": 40.6149,
@@ -132,7 +133,7 @@
   },
   {
    "id": "arapli",
-   "name_el": "Αραπλί",
+   "name_en": "Araplı",
    "kind": "village",
    "lon": 27.1453,
    "lat": 40.6495,
@@ -140,7 +141,7 @@
   },
   {
    "id": "murefte",
-   "name_el": "Μυριόφυτο",
+   "name_en": "Mürefte",
    "kind": "town",
    "lon": 27.2431,
    "lat": 40.6687,
@@ -150,14 +151,14 @@
  "steps": [
   {
    "date_os": "1913-01-25",
-   "time_el": "βράδυ",
-   "title_el": "Το διπλό σχέδιο του Ενβέρ",
-   "text_el": "Οι εχθροπραξίες ξανάρχισαν στις 21 Ιανουαρίου. Στον αυχένα του Μπουλαΐρ, όπου η χερσόνησος της Καλλίπολης στενεύει σε λίγα χιλιόμετρα, η βουλγαρική 7η Μεραρχία Ρίλας του Γκεόργκι Τοντόροφ κρατούσε γραμμή από τον κόλπο του Σάρου ως το τσιφλίκι Ντογάναρσλαν: δεξιά το 13ο Σύνταγμα, αριστερά το 22ο, περίπου 10.000 άνδρες με 36 πυροβόλα. Απέναντι, στις παλιές οχυρώσεις του Μπουλαΐρ, το Μικτό Σώμα του Φαχρί πασά, με επιτελάρχη τον Αλί Φετχί και τον Μουσταφά Κεμάλ στις επιχειρήσεις, είχε 21 τάγματα και 78 πυροβόλα. Την ίδια νύχτα το Ι΄ Σώμα του Χουρσίτ πασά, με επιτελάρχη τον Ενβέρ, έπλεε από τον Άγιο Στέφανο για το Σαρκιοΐ, πίσω από τους Βουλγάρους. Οι δύο δυνάμεις θα ενώνονταν στο Γενίκιοϊ.",
+   "time_en": "evening",
+   "title_en": "Enver's double plan",
+   "text_en": "Hostilities resumed on 21 January. On the neck of Bulair, where the Gallipoli peninsula narrows to a few kilometres, Georgi Todorov's Bulgarian 7th Rila Division held a line from the Gulf of Saros to Doğanarslan farm: on the right the 13th Regiment, on the left the 22nd, about 10,000 men with 36 guns. Facing them, in the old fortifications of Bulair, Fahri Pasha's Composite Corps, with Ali Fethi as chief of staff and Mustafa Kemal for operations, had 21 battalions and 78 guns. The same night Hurşid Pasha's 10th Corps, with Enver as chief of staff, was sailing from San Stefano for Şarköy, behind the Bulgarians. The two forces were to join at Yeniköy.",
    "units": [
     {
      "id": "bg_13",
      "side": "bulgarian",
-     "name_el": "13ο Σύνταγμα",
+     "name_en": "13th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "cut_mound",
@@ -166,7 +167,7 @@
     {
      "id": "bg_22",
      "side": "bulgarian",
-     "name_el": "22ο Σύνταγμα",
+     "name_en": "22nd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "doganarslan",
@@ -175,7 +176,7 @@
     {
      "id": "bg_49_4",
      "side": "bulgarian",
-     "name_el": "4ο Τάγμα/49ου",
+     "name_en": "4th Bn/49th",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 26.845,
@@ -185,7 +186,7 @@
     {
      "id": "bg_art7",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό 7ης Μεραρχίας",
+     "name_en": "7th Div. artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.822,
@@ -195,7 +196,7 @@
     {
      "id": "bg_50",
      "side": "bulgarian",
-     "name_el": "50ό Σύνταγμα",
+     "name_en": "50th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.865,
@@ -205,7 +206,7 @@
     {
      "id": "bg_vol_s",
      "side": "bulgarian",
-     "name_el": "Τάγματα εθελοντών",
+     "name_en": "Volunteer battalions",
      "type": "infantry",
      "echelon": "battalion",
      "at": "sarkoy",
@@ -214,7 +215,7 @@
     {
      "id": "bg_vol",
      "side": "bulgarian",
-     "name_el": "Εθελοντικό Σώμα",
+     "name_en": "Volunteer Corps",
      "type": "infantry",
      "echelon": "division",
      "at": "murefte",
@@ -223,7 +224,7 @@
     {
      "id": "tr_mur",
      "side": "turkish",
-     "name_el": "Μικτή Μεραρχία",
+     "name_en": "Composite Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.77,
@@ -233,7 +234,7 @@
     {
      "id": "tr_27",
      "side": "turkish",
-     "name_el": "27η Μεραρχία",
+     "name_en": "27th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.778,
@@ -243,7 +244,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Οθωμανικό πυροβολικό",
+     "name_en": "Ottoman artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.762,
@@ -253,7 +254,7 @@
     {
      "id": "tr_fleet",
      "side": "turkish",
-     "name_el": "Στόλος του Ι΄ Σώματος",
+     "name_en": "10th Corps fleet",
      "type": "fleet",
      "echelon": "group",
      "lon": 27.3,
@@ -280,7 +281,7 @@
        40.592
       ]
      ],
-     "desc_el": "Τη νύχτα της 25ης Ιανουαρίου ο στόλος έπλευσε από τον Άγιο Στέφανο μέσα από την Προποντίδα προς το Σαρκιοΐ, με το Ι΄ Σώμα, για να το βγάλει πίσω από τις βουλγαρικές γραμμές."
+     "desc_en": "On the night of 25 January the fleet sailed from San Stefano across the Sea of Marmara towards Şarköy, with the 10th Corps, to put it ashore behind the Bulgarian lines."
     }
    ],
    "lines": [
@@ -349,14 +350,14 @@
   {
    "date_os": "1913-01-26",
    "time": "06:00",
-   "time_el": "αυγή ως 08:30",
-   "title_el": "Μέσα από την ομίχλη",
-   "text_el": "Γύρω στις 6 το πρωί, χωρίς προπαρασκευή πυροβολικού και κάτω από πυκνή ομίχλη, οι Οθωμανοί βγήκαν από τις γραμμές τους σε τρεις φάλαγγες. Η Μικτή Μεραρχία προχώρησε κατά μήκος του κόλπου του Σάρου και του δρόμου προς το Καβάκ και εντοπίστηκε μόλις 100 βήματα από τα βουλγαρικά χαρακώματα. Στις 7 άνοιξε πυρ το οθωμανικό πυροβολικό, με λίγο αποτέλεσμα μέσα στην ομίχλη. Ως τις 8:30 ένα οθωμανικό σύνταγμα πήρε τον Κομμένο Τύμβο, αλλά καθηλώθηκε από τα βουλγαρικά πυρά. Στο άλλο άκρο η 27η Μεραρχία, κατά μήκος της Προποντίδας, κατέλαβε το τσιφλίκι Ντογάναρσλαν και τύλιξε το αριστερό του 22ου Συντάγματος. Μέσα στην ομίχλη, ανατολικά του Σιβρί Τεπέ, οι φάλαγγές της μπερδεύτηκαν και σταμάτησαν.",
+   "time_en": "dawn until 08:30",
+   "title_en": "Out of the fog",
+   "text_en": "At about 6 in the morning, without artillery preparation and under thick fog, the Ottomans came out of their lines in three columns. The Composite Division advanced along the Gulf of Saros and the road to Kavak and was detected only 100 paces from the Bulgarian trenches. At 7 the Ottoman artillery opened fire, with little effect in the fog. By 8:30 an Ottoman regiment had taken the Cut Tumulus, but was pinned down by Bulgarian fire. At the other end the 27th Division, along the Sea of Marmara, captured Doğanarslan farm and wrapped round the left of the 22nd Regiment. In the fog, east of Sivri Tepe, its columns became confused and halted.",
    "units": [
     {
      "id": "bg_13",
      "side": "bulgarian",
-     "name_el": "13ο Σύνταγμα",
+     "name_en": "13th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.825,
@@ -366,7 +367,7 @@
     {
      "id": "bg_22",
      "side": "bulgarian",
-     "name_el": "22ο Σύνταγμα",
+     "name_en": "22nd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.828,
@@ -376,7 +377,7 @@
     {
      "id": "bg_49_4",
      "side": "bulgarian",
-     "name_el": "4ο Τάγμα/49ου",
+     "name_en": "4th Bn/49th",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 26.845,
@@ -386,7 +387,7 @@
     {
      "id": "bg_art7",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό 7ης Μεραρχίας",
+     "name_en": "7th Div. artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.822,
@@ -396,7 +397,7 @@
     {
      "id": "bg_50",
      "side": "bulgarian",
-     "name_el": "50ό Σύνταγμα",
+     "name_en": "50th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.865,
@@ -406,7 +407,7 @@
     {
      "id": "tr_mur",
      "side": "turkish",
-     "name_el": "Μικτή Μεραρχία",
+     "name_en": "Composite Division",
      "type": "infantry",
      "echelon": "division",
      "at": "cut_mound",
@@ -415,7 +416,7 @@
     {
      "id": "tr_27",
      "side": "turkish",
-     "name_el": "27η Μεραρχία",
+     "name_en": "27th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "doganarslan",
@@ -424,7 +425,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Οθωμανικό πυροβολικό",
+     "name_en": "Ottoman artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.762,
@@ -451,7 +452,7 @@
        40.561
       ]
      ],
-     "desc_el": "Γύρω στις 06:00, χωρίς προπαρασκευή πυροβολικού και μέσα σε πυκνή ομίχλη, μια φάλαγγα της Μικτής Μεραρχίας προχώρησε κατά μήκος του κόλπου του Σάρου προς τον Κομμένο Τύμβο."
+     "desc_en": "At about 06:00, without artillery preparation and in thick fog, a column of the Composite Division advanced along the Gulf of Saros towards the Cut Tumulus."
     },
     {
      "unit": "tr_mur",
@@ -471,7 +472,7 @@
        40.553
       ]
      ],
-     "desc_el": "Μια δεύτερη φάλαγγα ανέβηκε από το Μπουλαΐρ στον δρόμο του Καβάκ· ως τις 08:30 ένα σύνταγμα πήρε τον Κομμένο Τύμβο, αλλά καθηλώθηκε από τα βουλγαρικά πυρά."
+     "desc_en": "A second column came up from Bulair on the Kavak road; by 08:30 a regiment had taken the Cut Tumulus, but was pinned down by Bulgarian fire."
     },
     {
      "unit": "tr_27",
@@ -495,7 +496,7 @@
        40.536
       ]
      ],
-     "desc_el": "Η 27η Μεραρχία προχώρησε κατά μήκος της Προποντίδας, πήρε το τσιφλίκι Ντογάναρσλαν και τύλιξε το αριστερό του 22ου· ανατολικά του Σιβρί Τεπέ οι φάλαγγές της μπερδεύτηκαν στην ομίχλη."
+     "desc_en": "The 27th Division advanced along the Sea of Marmara, took Doğanarslan farm and wrapped round the left of the 22nd; east of Sivri Tepe its columns became confused in the fog."
     }
    ],
    "lines": [
@@ -563,14 +564,14 @@
   {
    "date_os": "1913-01-26",
    "time": "12:00",
-   "time_el": "μεσημέρι",
-   "title_el": "Η αντεπίθεση του 13ου Συντάγματος",
-   "text_el": "Η 7η Μεραρχία δεν υποχώρησε. Οι βουλγαρικές πυροβολαρχίες στους λόφους πάνω από τον Σάρο χτυπούσαν τα οθωμανικά πυροβόλα και το τσιφλίκι Ντογάναρσλαν. Το μεσημέρι το 13ο Σύνταγμα Ρίλας αντεπιτέθηκε στη Μικτή Μεραρχία, την απώθησε σε σκληρή μάχη και ξαναπήρε τον Κομμένο Τύμβο. Στο αριστερό, μόνο λίγοι λόχοι του 22ου Συντάγματος κρατούσαν ακόμη μπροστά στην 27η Μεραρχία κοντά στο τσιφλίκι. Γύρω στις 12:30 έφτασε να τους ενισχύσει το 4ο Τάγμα του 49ου Συντάγματος, και η μεραρχία έστειλε συνολικά τρία τάγματα ακόμη στον τομέα του 22ου.",
+   "time_en": "midday",
+   "title_en": "The counter-attack of the 13th Regiment",
+   "text_en": "The 7th Division did not give way. The Bulgarian batteries in the hills above the Saros were hitting the Ottoman guns and Doğanarslan farm. At midday the 13th Rila Regiment counter-attacked the Composite Division, drove it back in hard fighting and retook the Cut Tumulus. On the left, only a few companies of the 22nd Regiment were still holding in front of the 27th Division near the farm. At about 12:30 the 4th Battalion of the 49th Regiment arrived to reinforce them, and the division sent in all three more battalions to the sector of the 22nd.",
    "units": [
     {
      "id": "bg_13",
      "side": "bulgarian",
-     "name_el": "13ο Σύνταγμα",
+     "name_en": "13th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "cut_mound",
@@ -579,7 +580,7 @@
     {
      "id": "bg_22",
      "side": "bulgarian",
-     "name_el": "22ο Σύνταγμα",
+     "name_en": "22nd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.828,
@@ -589,7 +590,7 @@
     {
      "id": "bg_49_4",
      "side": "bulgarian",
-     "name_el": "4ο Τάγμα/49ου",
+     "name_en": "4th Bn/49th",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 26.834,
@@ -599,7 +600,7 @@
     {
      "id": "bg_art7",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό 7ης Μεραρχίας",
+     "name_en": "7th Div. artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.822,
@@ -609,7 +610,7 @@
     {
      "id": "bg_50",
      "side": "bulgarian",
-     "name_el": "50ό Σύνταγμα",
+     "name_en": "50th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.865,
@@ -619,7 +620,7 @@
     {
      "id": "tr_mur",
      "side": "turkish",
-     "name_el": "Μικτή Μεραρχία",
+     "name_en": "Composite Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.798,
@@ -629,7 +630,7 @@
     {
      "id": "tr_27",
      "side": "turkish",
-     "name_el": "27η Μεραρχία",
+     "name_en": "27th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "doganarslan",
@@ -638,7 +639,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Οθωμανικό πυροβολικό",
+     "name_en": "Ottoman artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.762,
@@ -661,7 +662,7 @@
        40.553
       ]
      ],
-     "desc_el": "Το μεσημέρι το 13ο Σύνταγμα αντεπιτέθηκε στη Μικτή Μεραρχία, την απώθησε σε σκληρή μάχη και ξαναπήρε τον Κομμένο Τύμβο."
+     "desc_en": "At midday the 13th Regiment counter-attacked the Composite Division, drove it back in hard fighting and retook the Cut Tumulus."
     },
     {
      "unit": "tr_mur",
@@ -677,7 +678,7 @@
        40.545
       ]
      ],
-     "desc_el": "Η Μικτή Μεραρχία απωθήθηκε από τον Κομμένο Τύμβο λίγο πίσω, προς τις γραμμές της."
+     "desc_en": "The Composite Division was driven from the Cut Tumulus a little way back, towards its lines."
     },
     {
      "unit": "bg_49_4",
@@ -693,7 +694,7 @@
        40.536
       ]
      ],
-     "desc_el": "Γύρω στις 12:30 το 4ο Τάγμα του 49ου έφτασε από το Σιβρί Τεπέ στον τομέα του 22ου, για να ενισχύσει τους λόχους που κρατούσαν ακόμη κοντά στο τσιφλίκι."
+     "desc_en": "At about 12:30 the 4th Battalion of the 49th arrived from Sivri Tepe in the sector of the 22nd, to reinforce the companies still holding near the farm."
     }
    ],
    "lines": [
@@ -760,14 +761,14 @@
   {
    "date_os": "1913-01-26",
    "time": "14:00",
-   "time_el": "14:00–17:00",
-   "title_el": "Με τη λόγχη στο Ντογάναρσλαν",
-   "text_el": "Στις 2 το μεσημέρι το 22ο Θρακικό Σύνταγμα, ενισχυμένο με τα νέα τάγματα, χτύπησε την 27η Μεραρχία στο πλευρό. Ακολούθησε σύντομη, λυσσαλέα μάχη σώμα με σώμα· η οθωμανική φάλαγγα διαλύθηκε και έφυγε μέσα στην ομίχλη προς το Μπουλαΐρ, κάτω από εύστοχα βουλγαρικά πυρά. Ως τις 4:30 το τσιφλίκι Ντογάναρσλαν ήταν ξανά βουλγαρικό και το 2ο Τάγμα του 22ου είχε πάρει μια οθωμανική σημαία. Γύρω στις 5 ανασυνταγμένα οθωμανικά τάγματα όρμησαν στο βουλγαρικό κέντρο και αποκρούστηκαν πριν φτάσουν στα χαρακώματα. Ο Μουσταφά Κεμάλ μάζεψε τα τμήματα και τα απέσυρε με τάξη λίγο νοτιότερα, προς τις γραμμές του Μπουλαΐρ. Η βουλγαρική διοίκηση απαγόρευσε την καταδίωξη.",
+   "time_en": "14:00–17:00",
+   "title_en": "With the bayonet at Doğanarslan",
+   "text_en": "At 2 in the afternoon the 22nd Thracian Regiment, reinforced with the new battalions, struck the 27th Division in the flank. A short, furious hand-to-hand fight followed; the Ottoman column broke up and fled through the fog towards Bulair, under accurate Bulgarian fire. By 4:30 Doğanarslan farm was Bulgarian again and the 2nd Battalion of the 22nd had taken an Ottoman flag. At about 5 reorganised Ottoman battalions rushed the Bulgarian centre and were repulsed before reaching the trenches. Mustafa Kemal gathered the units and withdrew them in good order a little further south, towards the Bulair lines. The Bulgarian command forbade pursuit.",
    "units": [
     {
      "id": "bg_13",
      "side": "bulgarian",
-     "name_el": "13ο Σύνταγμα",
+     "name_en": "13th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "cut_mound",
@@ -776,7 +777,7 @@
     {
      "id": "bg_22",
      "side": "bulgarian",
-     "name_el": "22ο Σύνταγμα",
+     "name_en": "22nd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "doganarslan",
@@ -785,7 +786,7 @@
     {
      "id": "bg_49_4",
      "side": "bulgarian",
-     "name_el": "4ο Τάγμα/49ου",
+     "name_en": "4th Bn/49th",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 26.832,
@@ -795,7 +796,7 @@
     {
      "id": "bg_art7",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό 7ης Μεραρχίας",
+     "name_en": "7th Div. artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.822,
@@ -805,7 +806,7 @@
     {
      "id": "bg_50",
      "side": "bulgarian",
-     "name_el": "50ό Σύνταγμα",
+     "name_en": "50th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.865,
@@ -815,7 +816,7 @@
     {
      "id": "tr_mur",
      "side": "turkish",
-     "name_el": "Μικτή Μεραρχία",
+     "name_en": "Composite Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.79,
@@ -825,7 +826,7 @@
     {
      "id": "tr_27",
      "side": "turkish",
-     "name_el": "27η Μεραρχία",
+     "name_en": "27th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.797,
@@ -835,7 +836,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Οθωμανικό πυροβολικό",
+     "name_en": "Ottoman artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.762,
@@ -858,7 +859,7 @@
        40.5237
       ]
      ],
-     "desc_el": "Στις 14:00 το 22ο Σύνταγμα, ενισχυμένο με τα νέα τάγματα, χτύπησε στο πλευρό την 27η Μεραρχία και ως τις 16:30 ξαναπήρε το τσιφλίκι Ντογάναρσλαν σε μάχη σώμα με σώμα."
+     "desc_en": "At 14:00 the 22nd Regiment, reinforced with the new battalions, struck the 27th Division in the flank and by 16:30 retook Doğanarslan farm in hand-to-hand fighting."
     },
     {
      "unit": "bg_49_4",
@@ -874,7 +875,7 @@
        40.522
       ]
      ],
-     "desc_el": "Το 4ο Τάγμα του 49ου πήρε μέρος στην επίθεση των 14:00 προς το τσιφλίκι Ντογάναρσλαν."
+     "desc_en": "The 4th Battalion of the 49th took part in the 14:00 attack towards Doğanarslan farm."
     },
     {
      "unit": "tr_27",
@@ -894,7 +895,7 @@
        40.505
       ]
      ],
-     "desc_el": "Η φάλαγγα της 27ης Μεραρχίας διαλύθηκε και έφυγε μέσα στην ομίχλη από το τσιφλίκι προς το Μπουλαΐρ, κάτω από εύστοχα βουλγαρικά πυρά."
+     "desc_en": "The column of the 27th Division broke up and fled through the fog from the farm towards Bulair, under accurate Bulgarian fire."
     },
     {
      "unit": "tr_mur",
@@ -910,7 +911,7 @@
        40.5395
       ]
      ],
-     "desc_el": "Γύρω στις 17:00 ανασυνταγμένα οθωμανικά τάγματα όρμησαν στο βουλγαρικό κέντρο, στο Καρτάλ Τεπέ, και αποκρούστηκαν πριν φτάσουν στα χαρακώματα."
+     "desc_en": "At about 17:00 reorganised Ottoman battalions rushed the Bulgarian centre, at Kartal Tepe, and were repulsed before reaching the trenches."
     },
     {
      "unit": "tr_mur",
@@ -926,7 +927,7 @@
        40.538
       ]
      ],
-     "desc_el": "Ο Μουσταφά Κεμάλ μάζεψε τα τμήματα και τα απέσυρε με τάξη λίγο νοτιότερα, προς τις γραμμές του Μπουλαΐρ· οι Βούλγαροι δεν καταδίωξαν."
+     "desc_en": "Mustafa Kemal gathered the units and withdrew them in good order a little further south, towards the Bulair lines; the Bulgarians did not pursue."
     }
    ],
    "lines": [
@@ -993,14 +994,14 @@
   {
    "date_os": "1913-01-26",
    "time": "16:00",
-   "time_el": "13:00 ως το σούρουπο",
-   "title_el": "Η απόβαση στο Σαρκιοΐ",
-   "text_el": "Η απόβαση έπρεπε να αρχίσει το πρωί, μαζί με την επίθεση στο Μπουλαΐρ. Από κακοκαιρία και λάθη άρχισε μόλις στη 1 το μεσημέρι, περίπου 3 χλμ. δυτικά του Σαρκιοΐ, σε ακτή χωρίς βουλγαρική φρουρά, με τα πολεμικά να βάλλουν από τη θάλασσα. Ως τις 4 είχαν βγει δύο συντάγματα, το 93ο και το 96ο· το ένα κινήθηκε ανατολικά προς την πόλη, το άλλο βόρεια. Στις δυτικές παρυφές τα αντιμετώπισαν δύο τάγματα εθελοντών με τον διοικητή της φρουράς, λοχαγό Βλαντιμίρ Καναζίρεφ. Γύρω στις 5 οι Οθωμανοί μπήκαν στο Σαρκιοΐ, που πήρε φωτιά από τις οβίδες. Το σούρουπο οι εθελοντές αποσύρθηκαν με τάξη προς το Αραπλί, αφήνοντας πίσω τραυματίες.",
+   "time_en": "13:00 until dusk",
+   "title_en": "The landing at Şarköy",
+   "text_en": "The landing was to begin in the morning, together with the attack at Bulair. Because of bad weather and mistakes it began only at 1 in the afternoon, about 3 km west of Şarköy, on a shore without a Bulgarian garrison, with the warships firing from the sea. By 4 two regiments had landed, the 93rd and the 96th; one moved east towards the town, the other north. On the western outskirts they were met by two volunteer battalions under the garrison commander, Captain Vladimir Kanazirev. At about 5 the Ottomans entered Şarköy, which had been set on fire by the shells. At dusk the volunteers withdrew in good order towards Araplı, leaving wounded behind.",
    "units": [
     {
      "id": "bg_vol_s",
      "side": "bulgarian",
-     "name_el": "Τάγματα εθελοντών",
+     "name_en": "Volunteer battalions",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 27.125,
@@ -1010,7 +1011,7 @@
     {
      "id": "bg_vol",
      "side": "bulgarian",
-     "name_el": "Εθελοντικό Σώμα",
+     "name_en": "Volunteer Corps",
      "type": "infantry",
      "echelon": "division",
      "at": "murefte",
@@ -1019,7 +1020,7 @@
     {
      "id": "tr_land",
      "side": "turkish",
-     "name_el": "93ο και 96ο Σύνταγμα",
+     "name_en": "93rd and 96th Regiments",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 27.098,
@@ -1029,7 +1030,7 @@
     {
      "id": "tr_fleet",
      "side": "turkish",
-     "name_el": "Στόλος του Ι΄ Σώματος",
+     "name_en": "10th Corps fleet",
      "type": "fleet",
      "echelon": "group",
      "lon": 27.075,
@@ -1052,7 +1053,7 @@
        40.6055
       ]
      ],
-     "desc_el": "Με καθυστέρηση από την κακοκαιρία και λάθη, η απόβαση άρχισε στη 1 το μεσημέρι, περίπου 3 χλμ. δυτικά του Σαρκιοΐ, σε ακτή χωρίς βουλγαρική φρουρά."
+     "desc_en": "Delayed by bad weather and mistakes, the landing began at 1 in the afternoon, about 3 km west of Şarköy, on a shore without a Bulgarian garrison."
     },
     {
      "unit": "tr_land",
@@ -1062,7 +1063,7 @@
       "sarkoy_beach",
       "sarkoy"
      ],
-     "desc_el": "Το ένα σύνταγμα κινήθηκε ανατολικά από την ακτή και γύρω στις 17:00 μπήκε στο Σαρκιοΐ, που είχε πάρει φωτιά από τις οβίδες."
+     "desc_en": "One regiment moved east from the shore and at about 17:00 entered Şarköy, which had been set on fire by the shells."
     },
     {
      "unit": "tr_land",
@@ -1078,7 +1079,7 @@
        40.632
       ]
      ],
-     "desc_el": "Το άλλο σύνταγμα προχώρησε βόρεια από την ακτή απόβασης, για να απλώσει το προγεφύρωμα."
+     "desc_en": "The other regiment advanced north from the landing beach, to extend the bridgehead."
     },
     {
      "unit": "bg_vol_s",
@@ -1088,7 +1089,7 @@
       "sarkoy",
       "arapli"
      ],
-     "desc_el": "Μετά τη μάχη στις δυτικές παρυφές, τα δύο τάγματα εθελοντών του Καναζίρεφ αποσύρθηκαν το σούρουπο με τάξη από το Σαρκιοΐ στο Αραπλί, αφήνοντας πίσω τραυματίες."
+     "desc_en": "After the fight on the western outskirts, Kanazirev's two volunteer battalions withdrew at dusk in good order from Şarköy to Araplı, leaving wounded behind."
     }
    ],
    "lines": [],
@@ -1103,14 +1104,14 @@
   },
   {
    "date_os": "1913-01-27",
-   "time_el": "όλη τη μέρα",
-   "title_el": "Το προγεφύρωμα",
-   "text_el": "Παρά την κακοκαιρία η εκφόρτωση συνεχίστηκε. Βγήκαν στη στεριά το επιτελείο του Ι΄ Σώματος με τον Χουρσίτ πασά, η 32η Μεραρχία και έξι τάγματα της 31ης. Οι Οθωμανοί κράτησαν όλο το Σαρκιοΐ, όπου κατά τις βουλγαρικές πηγές σκότωσαν τους τραυματίες εθελοντές, και άπλωσαν το προγεφύρωμα προς τα βόρεια. Από το πρωί όμως, μετά την ήττα στο Μπουλαΐρ, το σώμα είχε διαταγή να σταματήσει και να ξαναμπεί στα πλοία· ο Ενβέρ επέμενε και η εκφόρτωση συνεχιζόταν. Ο Κοβάτσεφ έστειλε εναντίον του το Εθελοντικό Σώμα του Νικόλα Γκένεφ από την ακτή του Μυριόφυτου, μια ταξιαρχία της 2ης Θρακικής Μεραρχίας από τα βόρεια και το 50ό Σύνταγμα από το Μπουλαΐρ.",
+   "time_en": "all day",
+   "title_en": "The bridgehead",
+   "text_en": "Despite the bad weather the disembarkation continued. The staff of the 10th Corps with Hurşid Pasha, the 32nd Division and six battalions of the 31st came ashore. The Ottomans held all of Şarköy, where according to the Bulgarian sources they killed the wounded volunteers, and extended the bridgehead northwards. Since the morning, however, after the defeat at Bulair, the corps had been under orders to stop and re-embark; Enver insisted and the disembarkation went on. Kovachev sent against it Nikola Genev's Volunteer Corps from the Mürefte shore, a brigade of the 2nd Thracian Division from the north and the 50th Regiment from Bulair.",
    "units": [
     {
      "id": "bg_vol",
      "side": "bulgarian",
-     "name_el": "Εθελοντικό Σώμα",
+     "name_en": "Volunteer Corps",
      "type": "infantry",
      "echelon": "division",
      "at": "arapli",
@@ -1119,7 +1120,7 @@
     {
      "id": "bg_2div_br",
      "side": "bulgarian",
-     "name_el": "Ταξ. 2ης Θρακικής",
+     "name_en": "Bde, 2nd Thracian",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 27.02,
@@ -1129,7 +1130,7 @@
     {
      "id": "bg_50",
      "side": "bulgarian",
-     "name_el": "50ό Σύνταγμα",
+     "name_en": "50th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "yenikoy",
@@ -1138,7 +1139,7 @@
     {
      "id": "tr_land",
      "side": "turkish",
-     "name_el": "93ο και 96ο Σύνταγμα",
+     "name_en": "93rd and 96th Regiments",
      "type": "infantry",
      "echelon": "regiment",
      "at": "sarkoy",
@@ -1147,7 +1148,7 @@
     {
      "id": "tr_10",
      "side": "turkish",
-     "name_el": "Ι΄ Σώμα",
+     "name_en": "10th Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.08,
@@ -1157,7 +1158,7 @@
     {
      "id": "tr_fleet",
      "side": "turkish",
-     "name_el": "Στόλος του Ι΄ Σώματος",
+     "name_en": "10th Corps fleet",
      "type": "fleet",
      "echelon": "group",
      "lon": 27.075,
@@ -1180,7 +1181,7 @@
        40.6055
       ]
      ],
-     "desc_el": "Παρά την κακοκαιρία, στις 27 Ιανουαρίου βγήκαν στη στεριά το επιτελείο του Χουρσίτ πασά, η 32η Μεραρχία και έξι τάγματα της 31ης."
+     "desc_en": "Despite the bad weather, on 27 January the staff of Hurşid Pasha, the 32nd Division and six battalions of the 31st came ashore."
     },
     {
      "unit": "tr_10",
@@ -1196,7 +1197,7 @@
        40.63
       ]
      ],
-     "desc_el": "Το Ι΄ Σώμα άπλωσε το προγεφύρωμα προς τα βόρεια, αν και από το πρωί είχε διαταγή να σταματήσει και να ξαναμπεί στα πλοία."
+     "desc_en": "The 10th Corps extended the bridgehead northwards, although since the morning it had been under orders to stop and re-embark."
     },
     {
      "unit": "bg_vol",
@@ -1206,7 +1207,7 @@
       "murefte",
       "arapli"
      ],
-     "desc_el": "Ο Κοβάτσεφ έστειλε το Εθελοντικό Σώμα του Γκένεφ από την ακτή του Μυριόφυτου στο Αραπλί, απέναντι από το προγεφύρωμα."
+     "desc_en": "Kovachev sent Genev's Volunteer Corps from the Mürefte shore to Araplı, facing the bridgehead."
     },
     {
      "unit": "bg_2div_br",
@@ -1222,7 +1223,7 @@
        40.662
       ]
      ],
-     "desc_el": "Μια ταξιαρχία της 2ης Θρακικής Μεραρχίας κατέβηκε από τα βόρεια ως κοντά στο Γενίκιοϊ, για να κλείσει το προγεφύρωμα από τη στεριά."
+     "desc_en": "A brigade of the 2nd Thracian Division came down from the north to near Yeniköy, to close off the bridgehead on the landward side."
     },
     {
      "unit": "bg_50",
@@ -1232,7 +1233,7 @@
       "kavak",
       "yenikoy"
      ],
-     "desc_el": "Το 50ό Σύνταγμα στάλθηκε από το μέτωπο του Μπουλαΐρ μέσω Καβάκ στο Γενίκιοϊ, εκεί όπου σχεδίαζαν να ενωθούν οι δύο οθωμανικές δυνάμεις."
+     "desc_en": "The 50th Regiment was sent from the Bulair front by way of Kavak to Yeniköy, where the two Ottoman forces had planned to join."
     }
    ],
    "lines": [
@@ -1278,14 +1279,14 @@
   {
    "date_os": "1913-01-28",
    "time": "12:00",
-   "time_el": "πρωί ως τα μεσάνυχτα",
-   "title_el": "Η βουλγαρική αντεπίθεση και η επιβίβαση",
-   "text_el": "Στις 28 Ιανουαρίου οι Βούλγαροι επιτέθηκαν από τρεις μεριές. Η 1η Ταξιαρχία των εθελοντών κατέβηκε από το Αραπλί προς το Σαρκιοΐ, η 2η από το χωριό Ντουγκαντζιλί και η 3η έμεινε σε εφεδρεία. Η ταξιαρχία της 2ης Μεραρχίας και το 50ό Σύνταγμα προχώρησαν προς τα δυτικά της ακτής απόβασης. Ως το μεσημέρι οι Οθωμανοί ήταν κυκλωμένοι από τη στεριά και στριμωγμένοι προς τη θάλασσα. Το βουλγαρικό πυροβολικό χτυπούσε την ακτή και εμπόδιζε τη φόρτωση όσο κρατούσε το φως. Οι Οθωμανοί άδειασαν το Σαρκιοΐ και ξαναμπήκαν στα πλοία μέσα στη νύχτα· η επιβίβαση τελείωσε μετά τα μεσάνυχτα.",
+   "time_en": "morning until midnight",
+   "title_en": "The Bulgarian counter-attack and the re-embarkation",
+   "text_en": "On 28 January the Bulgarians attacked from three sides. The 1st Volunteer Brigade came down from Araplı towards Şarköy, the 2nd from the village of Doğancılı and the 3rd remained in reserve. The brigade of the 2nd Division and the 50th Regiment advanced towards the west of the landing beach. By midday the Ottomans were surrounded on land and crammed towards the sea. The Bulgarian artillery was hitting the shore and hampered loading as long as the light lasted. The Ottomans evacuated Şarköy and re-embarked during the night; the embarkation was completed after midnight.",
    "units": [
     {
      "id": "bg_vol1",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. εθελοντών",
+     "name_en": "1st Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 27.125,
@@ -1295,7 +1296,7 @@
     {
      "id": "bg_vol2",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. εθελοντών",
+     "name_en": "2nd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 27.09,
@@ -1305,7 +1306,7 @@
     {
      "id": "bg_vol3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. εθελοντών",
+     "name_en": "3rd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "arapli",
@@ -1314,7 +1315,7 @@
     {
      "id": "bg_2div_br",
      "side": "bulgarian",
-     "name_el": "Ταξ. 2ης Θρακικής",
+     "name_en": "Bde, 2nd Thracian",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 27.046,
@@ -1324,7 +1325,7 @@
     {
      "id": "bg_50",
      "side": "bulgarian",
-     "name_el": "50ό Σύνταγμα",
+     "name_en": "50th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 27.04,
@@ -1334,7 +1335,7 @@
     {
      "id": "bg_art_s",
      "side": "bulgarian",
-     "name_el": "Βουλγαρικό πυροβολικό",
+     "name_en": "Bulgarian artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 27.072,
@@ -1344,7 +1345,7 @@
     {
      "id": "tr_land",
      "side": "turkish",
-     "name_el": "93ο και 96ο Σύνταγμα",
+     "name_en": "93rd and 96th Regiments",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 27.09,
@@ -1354,7 +1355,7 @@
     {
      "id": "tr_10",
      "side": "turkish",
-     "name_el": "Ι΄ Σώμα",
+     "name_en": "10th Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "sarkoy_beach",
@@ -1363,7 +1364,7 @@
     {
      "id": "tr_fleet",
      "side": "turkish",
-     "name_el": "Στόλος του Ι΄ Σώματος",
+     "name_en": "10th Corps fleet",
      "type": "fleet",
      "echelon": "group",
      "lon": 27.072,
@@ -1380,7 +1381,7 @@
       "arapli",
       "sarkoy"
      ],
-     "desc_el": "Στις 28 Ιανουαρίου η 1η Ταξιαρχία των εθελοντών κατέβηκε από το Αραπλί προς το Σαρκιοΐ."
+     "desc_en": "On 28 January the 1st Volunteer Brigade came down from Araplı towards Şarköy."
     },
     {
      "unit": "bg_vol2",
@@ -1396,7 +1397,7 @@
        40.64
       ]
      ],
-     "desc_el": "Η 2η Ταξιαρχία των εθελοντών χτύπησε από το Ντουγκαντζιλί προς το Σαρκιοΐ και την ακτή απόβασης."
+     "desc_en": "The 2nd Volunteer Brigade struck from Doğancılı towards Şarköy and the landing beach."
     },
     {
      "unit": "bg_2div_br",
@@ -1412,7 +1413,7 @@
        40.618
       ]
      ],
-     "desc_el": "Η ταξιαρχία της 2ης Μεραρχίας προχώρησε από την περιοχή του Γενίκιοϊ προς τα δυτικά της ακτής απόβασης."
+     "desc_en": "The brigade of the 2nd Division advanced from the Yeniköy area towards the west of the landing beach."
     },
     {
      "unit": "bg_50",
@@ -1428,7 +1429,7 @@
        40.628
       ]
      ],
-     "desc_el": "Το 50ό Σύνταγμα προχώρησε από το Γενίκιοϊ προς την ακτή απόβασης, στριμώχνοντας τους Οθωμανούς προς τη θάλασσα."
+     "desc_en": "The 50th Regiment advanced from Yeniköy towards the landing beach, cramming the Ottomans towards the sea."
     },
     {
      "unit": "tr_land",
@@ -1438,7 +1439,7 @@
       "sarkoy",
       "sarkoy_beach"
      ],
-     "desc_el": "Κυκλωμένοι από τη στεριά, οι Οθωμανοί άδειασαν το Σαρκιοΐ και γύρισαν στην ακτή απόβασης."
+     "desc_en": "Surrounded on land, the Ottomans evacuated Şarköy and returned to the landing beach."
     },
     {
      "unit": "tr_10",
@@ -1454,7 +1455,7 @@
        40.588
       ]
      ],
-     "desc_el": "Το Ι΄ Σώμα μαζεύτηκε στην ακτή κάτω από τα πυρά του βουλγαρικού πυροβολικού και ξαναμπήκε στα πλοία μέσα στη νύχτα· η επιβίβαση τελείωσε μετά τα μεσάνυχτα."
+     "desc_en": "The 10th Corps gathered on the shore under the fire of the Bulgarian artillery and re-embarked during the night; the embarkation was completed after midnight."
     }
    ],
    "lines": [
@@ -1497,14 +1498,14 @@
   },
   {
    "date_os": "1913-01-29",
-   "time_el": "πρωί",
-   "title_el": "Πίσω στην Καλλίπολη",
-   "text_el": "Το πρωί της 29ης Ιανουαρίου το Ι΄ Σώμα αποβιβάστηκε στο λιμάνι της Καλλίπολης, δίπλα στα ηττημένα τμήματα του Μπουλαΐρ. Το διπλό χτύπημα απέτυχε επειδή τα δύο σκέλη του δεν συγχρονίστηκαν: η επίθεση είχε συντριβεί πριν βγει στη στεριά η απόβαση, και οι δύο δυνάμεις δεν ενώθηκαν ποτέ. Στο Μπουλαΐρ οι Βούλγαροι έχασαν 114 νεκρούς και περίπου 430 τραυματίες· τις οθωμανικές απώλειες τις υπολόγισαν σε 5.000–6.000 νεκρούς και 10.000 τραυματίες. Ο Φετχί και ο Κεμάλ υπέβαλαν παραίτηση, που δεν έγινε δεκτή. Το μέτωπο της Καλλίπολης ησύχασε και η Αδριανούπολη, χωρίς βοήθεια, έπεσε στις 13 Μαρτίου.",
+   "time_en": "morning",
+   "title_en": "Back to Gallipoli",
+   "text_en": "On the morning of 29 January the 10th Corps disembarked at the port of Gallipoli, next to the defeated units of Bulair. The double blow failed because its two parts were not synchronised: the attack had been crushed before the landing force came ashore, and the two forces never joined. At Bulair the Bulgarians lost 114 killed and about 430 wounded; they estimated the Ottoman losses at 5,000–6,000 killed and 10,000 wounded. Fethi and Kemal submitted their resignations, which were not accepted. The Gallipoli front fell quiet and Adrianople, without help, fell on 13 March.",
    "units": [
     {
      "id": "bg_13",
      "side": "bulgarian",
-     "name_el": "13ο Σύνταγμα",
+     "name_en": "13th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "cut_mound",
@@ -1513,7 +1514,7 @@
     {
      "id": "bg_22",
      "side": "bulgarian",
-     "name_el": "22ο Σύνταγμα",
+     "name_en": "22nd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "doganarslan",
@@ -1522,7 +1523,7 @@
     {
      "id": "bg_vol",
      "side": "bulgarian",
-     "name_el": "Εθελοντικό Σώμα",
+     "name_en": "Volunteer Corps",
      "type": "infantry",
      "echelon": "division",
      "at": "sarkoy",
@@ -1531,7 +1532,7 @@
     {
      "id": "bg_2div_br",
      "side": "bulgarian",
-     "name_el": "Ταξ. 2ης Θρακικής",
+     "name_en": "Bde, 2nd Thracian",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 27.046,
@@ -1541,7 +1542,7 @@
     {
      "id": "tr_mur",
      "side": "turkish",
-     "name_el": "Μικτή Μεραρχία",
+     "name_en": "Composite Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.77,
@@ -1551,7 +1552,7 @@
     {
      "id": "tr_27",
      "side": "turkish",
-     "name_el": "27η Μεραρχία",
+     "name_en": "27th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.778,
@@ -1561,7 +1562,7 @@
     {
      "id": "tr_10",
      "side": "turkish",
-     "name_el": "Ι΄ Σώμα",
+     "name_en": "10th Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "gelibolu",
@@ -1591,7 +1592,7 @@
        40.4054
       ]
      ],
-     "desc_el": "Το πρωί της 29ης Ιανουαρίου τα πλοία έφεραν το Ι΄ Σώμα μέσα από την Προποντίδα στο λιμάνι της Καλλίπολης, δίπλα στα ηττημένα τμήματα του Μπουλαΐρ."
+     "desc_en": "On the morning of 29 January the ships carried the 10th Corps across the Sea of Marmara to the port of Gallipoli, next to the defeated units of Bulair."
     }
    ],
    "lines": [
@@ -1664,16 +1665,16 @@
    "url": "https://en.wikipedia.org/wiki/Battle_of_Bulair"
   },
   {
-   "title": "Бой при Булаир (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Бой_при_Булаир"
+   "title": "Boy pri Bulair (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9_%D0%BF%D1%80%D0%B8_%D0%91%D1%83%D0%BB%D0%B0%D0%B8%D1%80"
   },
   {
-   "title": "Битва при Булаире (ru.wikipedia)",
-   "url": "https://ru.wikipedia.org/wiki/Битва_при_Булаире"
+   "title": "Bitva pri Bulaire (ru.wikipedia)",
+   "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%B2%D0%B0_%D0%BF%D1%80%D0%B8_%D0%91%D1%83%D0%BB%D0%B0%D0%B8%D1%80%D0%B5"
   },
   {
    "title": "Bolayır Muharebesi (tr.wikipedia)",
-   "url": "https://tr.wikipedia.org/wiki/Bolayır_Muharebesi"
+   "url": "https://tr.wikipedia.org/wiki/Bolay%C4%B1r_Muharebesi"
   },
   {
    "title": "Bataille de Bulair (fr.wikipedia)",
@@ -1681,15 +1682,15 @@
   },
   {
    "title": "Battle of Şarköy (en.wikipedia)",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_Şarköy"
+   "url": "https://en.wikipedia.org/wiki/Battle_of_%C5%9Eark%C3%B6y"
   },
   {
-   "title": "Бой при Шаркьой (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Бой_при_Шаркьой"
+   "title": "Boy pri Sharkyoy (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9_%D0%BF%D1%80%D0%B8_%D0%A8%D0%B0%D1%80%D0%BA%D1%8C%D0%BE%D0%B9"
   },
   {
    "title": "Şarköy Çıkarması (tr.wikipedia)",
-   "url": "https://tr.wikipedia.org/wiki/Şarköy_Çıkarması"
+   "url": "https://tr.wikipedia.org/wiki/%C5%9Eark%C3%B6y_%C3%87%C4%B1karmas%C4%B1"
   },
   {
    "title": "Bulgarian Front of First Balkan War (en.wikipedia)",
@@ -1700,15 +1701,15 @@
    "url": "https://en.wikipedia.org/wiki/Order_of_battle_of_the_Bulgarian_Army_in_the_First_Balkan_War_(1913)"
   },
   {
-   "title": "Йотов, Добрев, Миленов и др., Българската армия в Първата балканска война 1912–1913. Енциклопедичен справочник (1997): Булаир, Доганарслан, Шаркьой, Четвърта армия",
+   "title": "Yotov, Dobrev, Milenov i dr., Balgarskata armiya v Parvata balkanska voyna 1912–1913. Entsiklopedichen spravochnik (1997): Bulair, Doganarslan, Sharkyoy, Chetvarta armiya",
    "url": "https://electronic-library.org/books/Book_0074.html"
   },
   {
-   "title": "Сражението при Булаир (otbrana.com)",
+   "title": "Srazhenieto pri Bulair (otbrana.com)",
    "url": "https://www.otbrana.com/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8_5203"
   },
   {
-   "title": "8 февруари 1913 г. Подвигът при Булаир (fakti.bg)",
+   "title": "8 fevruari 1913 g. Podvigat pri Bulair (fakti.bg)",
    "url": "https://fakti.bg/bulgaria/948051-8-fevruari-1913-g-podvigat-pri-bulair"
   },
   {
@@ -1725,150 +1726,148 @@
   },
   {
    "title": "İğdebağları, Şarköy (tr.wikipedia)",
-   "url": "https://tr.wikipedia.org/wiki/İğdebağları,_Şarköy"
+   "url": "https://tr.wikipedia.org/wiki/%C4%B0%C4%9Fdeba%C4%9Flar%C4%B1,_%C5%9Eark%C3%B6y"
   },
   {
    "title": "OpenStreetMap (Overpass API): villages, heights, Doğanaslan Çiftliği, coastline, Kavakköy Deresi",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "date_notes": "Όλες οι ημερομηνίες είναι π.η. (ν.η. = π.η. + 13). Μπουλαΐρ: 26 Ιανουαρίου π.η. = 8 Φεβρουαρίου ν.η. σε όλες τις πηγές· ο πίνακας της fr.wiki γράφει λανθασμένα 23 Ιανουαρίου, και αρκετές σελίδες δίνουν «26 Ιανουαρίου» χωρίς να σημειώνουν ότι είναι π.η. Σαρκιοΐ: το events.json (26–29 Ιανουαρίου) συμφωνεί με τη βουλγαρική στρατιωτική εγκυκλοπαίδεια του 1997 (απόβαση στις 13:00 της 26ης, βουλγαρική αντεπίθεση την 28η, επιβίβαση ως τα μεσάνυχτα 28/29, άφιξη στο λιμάνι της Καλλίπολης το πρωί της 29ης) και με την τουρκική αφήγηση του wannart (τέλος της εκκένωσης στις 03:30 της 11ης Φεβρουαρίου ν.η. = 29 Ιανουαρίου π.η.). Ο πίνακας της en.wiki δίνει 9–11 Φεβρουαρίου ν.η. (27–29 Ιανουαρίου π.η.), μία μέρα αργότερα στην αρχή, ενώ το κείμενό της βάζει την απόβαση στις 8 Φεβρουαρίου ν.η.· η tr.wiki και η bg.wiki δίνουν 8–10 Φεβρουαρίου ν.η., δηλαδή ως την ημέρα της αντεπίθεσης. Η φάση «Πίσω στα πλοία» της κάρτας (28 Ιανουαρίου) είναι η μέρα της αντεπίθεσης· η επιβίβαση ολοκληρώθηκε μετά τα μεσάνυχτα, στις 29. Άλλες ημερομηνίες: επιβίβαση του Ι΄ Σώματος στον Άγιο Στέφανο 25 Ιανουαρίου π.η. (7 Φεβρουαρίου ν.η.)· επανάληψη των εχθροπραξιών 21 Ιανουαρίου π.η. (3 Φεβρουαρίου ν.η.)· το πραξικόπημα ήταν στις 10 Ιανουαρίου π.η. (23 Ιανουαρίου ν.η.), ενώ η en.wiki και η bg.wiki για το Σαρκιοΐ γράφουν «29 Ιανουαρίου». Ώρες στο Μπουλαΐρ: η εγκυκλοπαίδεια του 1997 δίνει αντεπίθεση του 13ου το μεσημέρι, του 22ου στις 14:00 και το τσιφλίκι ξανά βουλγαρικό ως τις 16:30· η bg/en/ru.wiki δίνουν την αντεπίθεση του 22ου γύρω στις 15:00 και την τελευταία οθωμανική έφοδο γύρω στις 17:00· το otbrana.com δίνει ενίσχυση του 22ου στις 12:30, έφοδο με λόγχη στις 16:30 και διάλυση της 27ης Μεραρχίας ως τις 17:00. Η απόβαση ήταν προγραμματισμένη για τις 06:00 (εγκυκλοπαίδεια 1997) ή τις 07:00 (en/bg.wiki)· κατά την τουρκική αφήγηση, το επιτελείο του Μπουλαΐρ περίμενε απόβαση στις 05:00. Είσοδος των Οθωμανών στο Σαρκιοΐ: γύρω στις 17:00 της 26ης (otbrana) ή την 27η (εγκυκλοπαίδεια 1997)· η ιστορία δείχνει είσοδο το βράδυ της 26ης και πλήρη κατοχή την 27η.",
- "notes": "Διοίκηση: οι τουρκικές πηγές (tr.wiki, meb.gov.tr, turkbilimi, wannart) δίνουν διοικητή του Μικτού Σώματος του Μπουλαΐρ (Κουβά-ι Μουρετέμπε των Στενών) τον Φαχρί πασά, επιτελάρχη τον Αλί Φετχί και διευθυντή επιχειρήσεων τον Μουσταφά Κεμάλ· η en/bg/fr.wiki βάζουν τον Φετχί ως διοικητή. Ο Ενβέρ ήταν επιτελάρχης του Ι΄ Σώματος (Χουρσίτ πασάς), όχι της δύναμης του Μπουλαΐρ. Η κάρτα w1_sarkoy καλύπτει το δεύτερο μισό της ιστορίας. Σχηματικές θέσεις στο Μπουλαΐρ: η βουλγαρική γραμμή χαράχτηκε από την ακτή του Σάρου μέσω του Κομμένου Τύμβου, του Καρτάλ Τεπέ και του τσιφλικιού Ντογάναρσλαν ως την Προποντίδα· οι οθωμανικές γραμμές του Μπουλαΐρ (οχυρώσεις του 1854–55 σε ράχη κοντά στο χωριό) χαράχτηκαν βορειοανατολικά του χωριού, χωρίς χάρτη της εποχής. Η θέση του Κομμένου Τύμβου (Разрязаната/Рязана могила) είναι εκτίμηση: δεξιά της βουλγαρικής γραμμής, στον δρόμο Μπουλαΐρ–Καβάκ. Το Σιβρί Τεπέ του OSM ταυτίζεται με το «Сивритепе» των πηγών από τη θέση του, δίπλα στο τσιφλίκι. Οι θέσεις του πυροβολικού, του 4ου Τάγματος/49ου, του 50ού Συντάγματος και οι αφετηρίες των οθωμανικών φαλάγγων είναι σχηματικές· τα βέλη ακολουθούν τους δύο άξονες των πηγών (ακτή του Σάρου και δρόμος προς το Καβάκ, ακτή της Προποντίδας). Η έφοδος των 17:00 αποδίδεται σχηματικά στη Μικτή Μεραρχία· οι πηγές λένε μόνο «ανασυνταγμένα οθωμανικά τάγματα». Σαρκιοΐ: η ακτή απόβασης τοποθετήθηκε 3 χλμ. δυτικά της πόλης, στην ακτογραμμή του OSM. Το προγεφύρωμα, ο βουλγαρικός κλοιός, το βουλγαρικό πυροβολικό, η 3η Ταξιαρχία των εθελοντών και ο στόλος είναι σχηματικά. Η 2η Ταξιαρχία των εθελοντών ξεκίνησε από το «Дуганджилъ», που δεν εντοπίστηκε· το βέλος της σχεδιάστηκε από τα βόρεια. Η ταξιαρχία της 2ης Μεραρχίας και το 50ό Σύνταγμα κινήθηκαν από ένα ύψωμα «Сериан» (δεν εντοπίστηκε) προς τα δυτικά της ακτής απόβασης· τα βέλη τους από τα βόρεια και από το Καβάκ μέσω Γενίκιοϊ είναι σχηματικά. Το Γενίκιοϊ ταυτίζεται με το «Еникьой», όπου θα ενώνονταν οι δύο οθωμανικές δυνάμεις, από τη θέση του ανάμεσα στο Καβάκ και στο Σαρκιοΐ. Το Αραπλί (Араклъ/Араплъ) είναι το σημερινό İğdebağları. Το Εθελοντικό Σώμα φύλαγε την ακτή από το Σαρκιοΐ προς το Μυριόφυτο και ανατολικότερα· η 2η Θρακική Μεραρχία ήταν σε δεύτερη κλιμάκωση βορειότερα και δεν δείχνεται ως σύνολο. Αριθμοί και μονάδες που διαφέρουν: εθελοντές στο Σαρκιοΐ την 26η: δύο λόχοι (en.wiki) ή δύο τάγματα (bg.wiki, εγκυκλοπαίδεια 1997, otbrana, που τα ονομάζει 2ο και 4ο). Πρώτο κύμα: δύο συντάγματα, 93ο και 96ο (otbrana, εγκυκλοπαίδεια) ή μόνο περίπου δύο τάγματα ως το απόγευμα (wannart). Ταξιαρχία της 2ης Μεραρχίας: 1η (εγκυκλοπαίδεια 1997, otbrana) ή 2η (bg/en.wiki). Ι΄ Σώμα: περίπου 15.000 άνδρες (en/bg.wiki) ή 19.858 με 48 πυροβόλα (πίνακας en.wiki)· 32 μεταγωγικά (wiki) ή περίπου 20 ατμόπλοια (εγκυκλοπαίδεια). Σύνθεση της απόβασης: 32η Μεραρχία και έξι τάγματα με λόχο πολυβόλων της 31ης (wannart, από τουρκικές μελέτες)· η εγκυκλοπαίδεια μιλά για σώμα δύο μεραρχιών. Συνοδεία: Μετζιδιέ, Μπερκ-ι Σατβέτ, Τουργκούτ Ρεΐς, Μπαρμπαρός Χαϊρεντίν (πίνακας en.wiki). Οθωμανική δύναμη στο Μπουλαΐρ: 37.355 άνδρες, 21 τάγματα, 78 πυροβόλα (πίνακες wiki, πιθανώς όλη η δύναμη της χερσονήσου)· η en.wiki (Α΄ Βαλκανικός) γράφει περίπου 15.000 επιτιθέμενους. Οθωμανικές απώλειες στο Μπουλαΐρ μόνο από βουλγαρικές πηγές (5.000–6.000 νεκροί, 10.000 τραυματίες)· βουλγαρικές 114 νεκροί και 416 ή 437 τραυματίες (fakti.bg: 121 νεκροί, 489 τραυματίες). Απώλειες στο Σαρκιοΐ δεν δίνονται στο κείμενο, γιατί οι αριθμοί των πινάκων (2.779, ή 1.000 και 450 αιχμάλωτοι) δεν αποδίδονται καθαρά σε πλευρά. Δεν χρησιμοποιήθηκαν: το Ντογάνκιοϊ και το Καντίκιοϊ της Θράκης δεν αναφέρονται σε καμία πηγή για αυτές τις μάχες (το «Ντογάνκιοϊ» πιθανότατα εννοεί το τσιφλίκι Ντογάναρσλαν)· η Κεσάνη και το Ουζούν Κιοπρού είναι μόνο η κατεύθυνση προς την Αδριανούπολη και δεν σχεδιάστηκαν. Ένα κείμενο στο tacticalnotebook.substack.com, με ελληνικά και σερβικά στρατεύματα στον Σάρο, απορρίφθηκε. Τα βιβλία των Erickson και Hall δεν ήταν προσβάσιμα· οι τουρκικές πανεπιστημιακές μελέτες στο dergipark είναι αρχεία PDF και δεν ανοίχτηκαν.",
  "roster": {
   "bg_13": {
-   "full_el": "13ο Πεζικό Σύνταγμα Ρίλας",
-   "parent_el": "7η Μεραρχία Ρίλας, 4η Στρατιά",
-   "commander_el": "Συνταγματάρχης Στέφαν Μάνοφ",
-   "strength_el": "Τέσσερα τάγματα· 4.935 άνδρες και 4 πολυβόλα στην επιστράτευση.",
-   "origin_el": "Έδρα ειρήνης το Κιουστεντίλ. Πολέμησε πρώτα με την 7η Μεραρχία στη Μακεδονία και στα μέσα Ιανουαρίου 1913 πήρε θέση στο μέτωπο του Μπουλαΐρ.",
-   "role_el": "Κρατούσε το δεξί της γραμμής, στον Κομμένο Τύμβο. Το μεσημέρι της 26ης Ιανουαρίου αντεπιτέθηκε, απώθησε τη Μικτή Μεραρχία και ξαναπήρε τον Τύμβο."
+   "full_en": "13th Rila Infantry Regiment",
+   "parent_en": "7th Rila Division, 4th Army",
+   "commander_en": "Colonel Stefan Manov",
+   "strength_en": "Four battalions; 4,935 men and 4 machine guns at mobilisation.",
+   "origin_en": "Peacetime headquarters Kyustendil. Fought first with the 7th Division in Macedonia and in mid-January 1913 took up position on the Bulair front.",
+   "role_en": "Held the right of the line, at the Cut Tumulus. At midday on 26 January it counter-attacked, drove back the Composite Division and retook the Tumulus."
   },
   "bg_22": {
-   "full_el": "22ο Πεζικό Θρακικό Σύνταγμα",
-   "parent_el": "7η Μεραρχία Ρίλας, 4η Στρατιά",
-   "commander_el": "Συνταγματάρχης Σάβα Σάβοφ",
-   "strength_el": "Τέσσερα τάγματα.",
-   "origin_el": "Έδρα ειρήνης το Σαμόκοβο. Ήρθε με την 7η Μεραρχία από τη Μακεδονία στο μέτωπο του Μπουλαΐρ.",
-   "role_el": "Κρατούσε το αριστερό, ως το τσιφλίκι Ντογάναρσλαν. Το πρωί της 26ης κυκλώθηκε, αλλά στις 14:00, ενισχυμένο, χτύπησε στο πλευρό την 27η Μεραρχία και ξαναπήρε το τσιφλίκι· το 2ο Τάγμα του πήρε μια οθωμανική σημαία."
+   "full_en": "22nd Thracian Infantry Regiment",
+   "parent_en": "7th Rila Division, 4th Army",
+   "commander_en": "Colonel Sava Savov",
+   "strength_en": "Four battalions.",
+   "origin_en": "Peacetime headquarters Samokov. Came with the 7th Division from Macedonia to the Bulair front.",
+   "role_en": "Held the left, as far as Doğanarslan farm. On the morning of the 26th it was outflanked, but at 14:00, reinforced, it struck the 27th Division in the flank and retook the farm; its 2nd Battalion took an Ottoman flag."
   },
   "bg_49_4": {
-   "full_el": "4ο Τάγμα του 49ου Πεζικού Συντάγματος",
-   "parent_el": "49ο Σύνταγμα (συνταγματάρχης Ιβάν Ποπόφ), 3η Ταξιαρχία, 7η Μεραρχία",
-   "strength_el": "≈ 1.000 τουφέκια, σε τέσσερις λόχους των 250 (η κανονική σύνθεση ενός βουλγαρικού τάγματος).",
-   "origin_el": "Το 49ο Σύνταγμα συγκροτήθηκε τον Σεπτέμβριο του 1912 στο Κιουστεντίλ από το 13ο και το 26ο Σύνταγμα.",
-   "role_el": "Έφτασε γύρω στις 12:30 της 26ης Ιανουαρίου να ενισχύσει τους λόχους του 22ου κοντά στο τσιφλίκι και πήρε μέρος στην αντεπίθεση των 14:00."
+   "full_en": "4th Battalion of the 49th Infantry Regiment",
+   "parent_en": "49th Regiment (Colonel Ivan Popov), 3rd Brigade, 7th Division",
+   "strength_en": "≈ 1,000 rifles, in four companies of 250 (the normal composition of a Bulgarian battalion).",
+   "origin_en": "The 49th Regiment was formed in September 1912 at Kyustendil from the 13th and 26th Regiments.",
+   "role_en": "Arrived at about 12:30 on 26 January to reinforce the companies of the 22nd near the farm and took part in the 14:00 counter-attack."
   },
   "bg_art7": {
-   "full_el": "Πυροβολικό της 7ης Μεραρχίας Ρίλας",
-   "parent_el": "7η Μεραρχία Ρίλας",
-   "commander_el": "Συνταγματάρχης Βασίλ Ράινοφ (7ο Ταχυβόλο Σύνταγμα Πυροβολικού)· το 7ο Μη Ταχυβόλο το διοικούσε ο Ιβάν Προΐνοφ.",
-   "strength_el": "36 πυροβόλα στο Μπουλαΐρ.",
-   "origin_el": "Οι πυροβολαρχίες της μεραρχίας, στημένες στους λόφους πάνω από τον κόλπο του Σάρου.",
-   "role_el": "Χτυπούσε τα οθωμανικά πυροβόλα και το τσιφλίκι Ντογάναρσλαν και κάλυψε με εύστοχα πυρά τη φυγή της 27ης Μεραρχίας."
+   "full_en": "Artillery of the 7th Rila Division",
+   "parent_en": "7th Rila Division",
+   "commander_en": "Colonel Vasil Raynov (7th Quick-firing Artillery Regiment); the 7th Non-quick-firing was commanded by Ivan Proynov.",
+   "strength_en": "36 guns at Bulair.",
+   "origin_en": "The batteries of the division, set up in the hills above the Gulf of Saros.",
+   "role_en": "Hit the Ottoman guns and Doğanarslan farm and with accurate fire covered the flight of the 27th Division."
   },
   "bg_50": {
-   "full_el": "50ό Πεζικό Σύνταγμα",
-   "parent_el": "3η Ταξιαρχία, 7η Μεραρχία",
-   "commander_el": "Συνταγματάρχης Αντρέι Σιμεόνοφ",
-   "strength_el": "Τέσσερα τάγματα.",
-   "origin_el": "Συγκροτήθηκε τον Σεπτέμβριο του 1912 στο Σαμόκοβο από το 14ο και το 22ο Σύνταγμα.",
-   "role_el": "Ήταν σε εφεδρεία στο Μπουλαΐρ· στις 27 Ιανουαρίου στάλθηκε μέσω Καβάκ στο Γενίκιοϊ και στις 28 χτύπησε από τα βόρεια το προγεφύρωμα του Σαρκιοΐ."
+   "full_en": "50th Infantry Regiment",
+   "parent_en": "3rd Brigade, 7th Division",
+   "commander_en": "Colonel Andrey Simeonov",
+   "strength_en": "Four battalions.",
+   "origin_en": "Formed in September 1912 at Samokov from the 14th and 22nd Regiments.",
+   "role_en": "Was in reserve at Bulair; on 27 January it was sent by way of Kavak to Yeniköy and on the 28th struck the Şarköy bridgehead from the north."
   },
   "bg_vol_s": {
-   "full_el": "Τάγματα εθελοντών της φρουράς του Σαρκιοΐ",
-   "parent_el": "Μακεδονοαδριανουπολίτικο Εθελοντικό Σώμα",
-   "commander_el": "Λοχαγός Βλαντιμίρ Καναζίρεφ, διοικητής του 4ου Τάγματος (Μοναστηρίου) και της φρουράς",
-   "strength_el": "Δύο τάγματα.",
-   "origin_el": "Τάγματα του Εθελοντικού Σώματος που φύλαγαν την ακτή στο Σαρκιοΐ.",
-   "role_el": "Στις 26 Ιανουαρίου αντιμετώπισαν το 93ο και το 96ο Σύνταγμα στις δυτικές παρυφές της πόλης και το σούρουπο αποσύρθηκαν με τάξη στο Αραπλί, αφήνοντας πίσω τραυματίες."
+   "full_en": "Volunteer battalions of the Şarköy garrison",
+   "parent_en": "Macedonian-Adrianopolitan Volunteer Corps",
+   "commander_en": "Captain Vladimir Kanazirev, commander of the 4th (Monastir) Battalion and of the garrison",
+   "strength_en": "Two battalions.",
+   "origin_en": "Battalions of the Volunteer Corps that were guarding the coast at Şarköy.",
+   "role_en": "On 26 January they met the 93rd and 96th Regiments on the western outskirts of the town and at dusk withdrew in good order to Araplı, leaving wounded behind."
   },
   "bg_vol": {
-   "full_el": "Μακεδονοαδριανουπολίτικο Εθελοντικό Σώμα",
-   "parent_el": "4η Στρατιά (υποστράτηγος Στιλιάν Κοβάτσεφ)",
-   "commander_el": "Υποστράτηγος Νικόλα Γκένεφ· υποδιοικητής ο αντισυνταγματάρχης Αλεξάντρ Προτογκέροφ",
-   "strength_el": "Τρεις ταξιαρχίες με 12 τάγματα· 14.204 άνδρες στη συγκρότηση.",
-   "origin_el": "Συγκροτήθηκε στη Σόφια στις 23 Σεπτεμβρίου 1912 από εθελοντές από τη Μακεδονία και τη Θράκη. Τον Ιανουάριο του 1913 φύλαγε την ακτή της Προποντίδας από το Σαρκιοΐ ως το Λιμνί Μπουρνού.",
-   "role_el": "Στις 27 Ιανουαρίου ο Κοβάτσεφ το έστειλε από το Μυριόφυτο κατά του προγεφυρώματος· στις 28 η 1η και η 2η Ταξιαρχία του χτύπησαν προς το Σαρκιοΐ και η 3η έμεινε σε εφεδρεία."
+   "full_en": "Macedonian-Adrianopolitan Volunteer Corps",
+   "parent_en": "4th Army (Major General Stiliyan Kovachev)",
+   "commander_en": "Major General Nikola Genev; second in command Lieutenant Colonel Aleksandar Protogerov",
+   "strength_en": "Three brigades with 12 battalions; 14,204 men at formation.",
+   "origin_en": "Formed at Sofia on 23 September 1912 from volunteers from Macedonia and Thrace. In January 1913 it was guarding the Marmara coast from Şarköy to Limni Burnu.",
+   "role_en": "On 27 January Kovachev sent it from Mürefte against the bridgehead; on the 28th its 1st and 2nd Brigades struck towards Şarköy and the 3rd remained in reserve."
   },
   "tr_mur": {
-   "full_el": "Μικτή Μεραρχία (Μιουρεττέπ)",
-   "parent_el": "Μικτό Σώμα Μπουλαΐρ (Φαχρί πασάς)",
-   "strength_el": "12 τάγματα: το 8ο και το 9ο Σύνταγμα Τυφεκιοφόρων με τρία τάγματα το καθένα, ένα εφεδρικό σύνταγμα της Τραπεζούντας με πέντε και ένα εφεδρικό τάγμα της Σόμας· έξι πεδινές πυροβολαρχίες των τεσσάρων πυροβόλων, δύο λόχοι πολυβόλων και ένας λόχος αυτόματων πυροβόλων Μαξίμ.",
-   "origin_el": "Μεραρχία που συγκροτήθηκε από διάφορα τμήματα για την άμυνα της χερσονήσου, στις παλιές οχυρώσεις του Μπουλαΐρ.",
-   "role_el": "Στις 26 Ιανουαρίου προχώρησε κατά μήκος του κόλπου του Σάρου και του δρόμου του Καβάκ και πήρε τον Κομμένο Τύμβο ως τις 08:30· το μεσημέρι την απώθησε το 13ο Σύνταγμα."
+   "full_en": "Composite (Mürettep) Division",
+   "parent_en": "Bulair Composite Corps (Fahri Pasha)",
+   "strength_en": "12 battalions: the 8th and 9th Rifle Regiments with three battalions each, one Trebizond reserve regiment with five and one Soma reserve battalion; six field batteries of four guns, two machine-gun companies and one company of Maxim automatic guns.",
+   "origin_en": "A division formed from various units for the defence of the peninsula, in the old fortifications of Bulair.",
+   "role_en": "On 26 January it advanced along the Gulf of Saros and the Kavak road and took the Cut Tumulus by 08:30; at midday the 13th Regiment drove it back."
   },
   "tr_27": {
-   "full_el": "27η Πεζική Μεραρχία",
-   "parent_el": "Μικτό Σώμα Μπουλαΐρ (Φαχρί πασάς)",
-   "strength_el": "Είχε την πλήρη κανονική σύνθεση της οθωμανικής μεραρχίας τακτικού στρατού: τρία συντάγματα των τριών ταγμάτων και ένα τάγμα τυφεκιοφόρων (10 τάγματα), δύο λόχους πολυβόλων, μία ίλη ιππικού και μια μοίρα πεδινού πυροβολικού με τρεις πυροβολαρχίες.",
-   "origin_el": "Μεραρχία της φρουράς της χερσονήσου της Καλλίπολης, στις γραμμές του Μπουλαΐρ.",
-   "role_el": "Προχώρησε κατά μήκος της Προποντίδας, πήρε το τσιφλίκι Ντογάναρσλαν και τύλιξε το αριστερό του 22ου· στις 14:00 χτυπήθηκε στο πλευρό, διαλύθηκε και έφυγε προς το Μπουλαΐρ."
+   "full_en": "27th Infantry Division",
+   "parent_en": "Bulair Composite Corps (Fahri Pasha)",
+   "strength_en": "Had the full normal composition of an Ottoman regular army division: three regiments of three battalions and one rifle battalion (10 battalions), two machine-gun companies, one cavalry squadron and one field artillery battalion with three batteries.",
+   "origin_en": "A division of the garrison of the Gallipoli peninsula, in the Bulair lines.",
+   "role_en": "Advanced along the Sea of Marmara, took Doğanarslan farm and wrapped round the left of the 22nd; at 14:00 it was struck in the flank, broke up and fled towards Bulair."
   },
   "tr_art": {
-   "full_el": "Οθωμανικό πυροβολικό του Μπουλαΐρ",
-   "parent_el": "Μικτό Σώμα Μπουλαΐρ",
-   "strength_el": "Το Μικτό Σώμα είχε συνολικά 78 πυροβόλα.",
-   "origin_el": "Οι πυροβολαρχίες των δύο μεραρχιών του Μικτού Σώματος στις γραμμές του Μπουλαΐρ: έξι πεδινές τετράβολες της Μικτής Μεραρχίας και η μοίρα πεδινού πυροβολικού της 27ης.",
-   "role_el": "Άνοιξε πυρ στις 07:00 της 26ης Ιανουαρίου, χωρίς προπαρασκευή της επίθεσης, με λίγο αποτέλεσμα μέσα στην ομίχλη."
+   "full_en": "Ottoman artillery of Bulair",
+   "parent_en": "Bulair Composite Corps",
+   "strength_en": "The Composite Corps had 78 guns in all.",
+   "origin_en": "The batteries of the two divisions of the Composite Corps in the Bulair lines: six four-gun field batteries of the Composite Division and the field artillery battalion of the 27th.",
+   "role_en": "Opened fire at 07:00 on 26 January, without preparing the attack, with little effect in the fog."
   },
   "tr_fleet": {
-   "full_el": "Στόλος μεταφοράς και συνοδείας του Ι΄ Σώματος",
-   "parent_el": "Οθωμανικός στόλος· τα θωρηκτά Μπαρμπαρός Χαϊρεντίν και Τουργκούτ Ρέις ανήκαν στη Μεραρχία Θωρηκτών του πλοιάρχου Ραμίζ μπέη.",
-   "strength_el": "Μεταγωγικά, περίπου 20 ως 32 κατά τις πηγές, με συνοδεία τα πολεμικά Μετζιδιέ, Μπερκ-ι Σατβέτ, Τουργκούτ Ρέις και Μπαρμπαρός Χαϊρεντίν.",
-   "origin_el": "Παρέλαβε το Ι΄ Σώμα στον Άγιο Στέφανο στις 25 Ιανουαρίου 1913 και έπλευσε τη νύχτα μέσα από την Προποντίδα.",
-   "role_el": "Τα πολεμικά έβαλλαν από τη θάλασσα στην απόβαση της 26ης· τη νύχτα της 28ης προς 29η τα πλοία ξαναφόρτωσαν το σώμα και το έφεραν στην Καλλίπολη."
+   "full_en": "Transport and escort fleet of the 10th Corps",
+   "parent_en": "Ottoman fleet; the battleships Barbaros Hayreddin and Turgut Reis belonged to the Battleship Division of Captain Ramiz Bey.",
+   "strength_en": "Transports, about 20 to 32 according to the sources, escorted by the warships Mecidiye, Berk-i Satvet, Turgut Reis and Barbaros Hayreddin.",
+   "origin_en": "Took on board the 10th Corps at San Stefano on 25 January 1913 and sailed by night across the Sea of Marmara.",
+   "role_en": "The warships fired from the sea during the landing of the 26th; on the night of 28 to 29 the ships re-embarked the corps and carried it to Gallipoli."
   },
   "tr_land": {
-   "full_el": "93ο και 96ο Πεζικό Σύνταγμα",
-   "parent_el": "Ι΄ Σώμα",
-   "strength_el": "6 τάγματα, ≈ 3.000 άνδρες (η κανονική σύνθεση δύο οθωμανικών συνταγμάτων, τρία τάγματα των 500 το καθένα).",
-   "origin_el": "Τα πρώτα συντάγματα που βγήκαν στη στεριά, περίπου 3 χλμ. δυτικά του Σαρκιοΐ, από τη 1 το μεσημέρι της 26ης Ιανουαρίου.",
-   "role_el": "Το ένα κινήθηκε προς την πόλη και μπήκε σε αυτήν γύρω στις 17:00, το άλλο βόρεια. Στις 28 Ιανουαρίου άδειασαν το Σαρκιοΐ και γύρισαν στην ακτή για να επιβιβαστούν."
+   "full_en": "93rd and 96th Infantry Regiments",
+   "parent_en": "10th Corps",
+   "strength_en": "6 battalions, ≈ 3,000 men (the normal composition of two Ottoman regiments, three battalions of 500 each).",
+   "origin_en": "The first regiments to come ashore, about 3 km west of Şarköy, from 1 in the afternoon on 26 January.",
+   "role_en": "One moved towards the town and entered it at about 17:00, the other north. On 28 January they evacuated Şarköy and returned to the shore to embark."
   },
   "bg_2div_br": {
-   "full_el": "Ταξιαρχία της 2ης Θρακικής Μεραρχίας",
-   "parent_el": "2η Θρακική Μεραρχία (συνταγματάρχης Ντιμιτάρ Γκέσοφ), 4η Στρατιά",
-   "strength_el": "Δύο συντάγματα, 8 τάγματα, ≈ 8.000 τουφέκια (η κανονική σύνθεση μιας βουλγαρικής ταξιαρχίας).",
-   "origin_el": "Η 2η Μεραρχία είχε έδρα ειρήνης τη Φιλιππούπολη· η ταξιαρχία κατέβηκε από τα βόρεια, μέσω Γενίκιοϊ.",
-   "role_el": "Στις 28 Ιανουαρίου προχώρησε μαζί με το 50ό Σύνταγμα προς τα δυτικά της ακτής απόβασης και έκλεισε τους Οθωμανούς από τη στεριά."
+   "full_en": "Brigade of the 2nd Thracian Division",
+   "parent_en": "2nd Thracian Division (Colonel Dimitar Geshov), 4th Army",
+   "strength_en": "Two regiments, 8 battalions, ≈ 8,000 rifles (the normal composition of a Bulgarian brigade).",
+   "origin_en": "The 2nd Division had its peacetime headquarters at Plovdiv; the brigade came down from the north, by way of Yeniköy.",
+   "role_en": "On 28 January it advanced with the 50th Regiment towards the west of the landing beach and shut in the Ottomans on the landward side."
   },
   "tr_10": {
-   "full_el": "Ι΄ Σώμα Στρατού",
-   "parent_el": "Το διέθεσε για την απόβαση η οθωμανική ανώτατη διοίκηση· στις 29 Ιανουαρίου, στην Καλλίπολη, εντάχθηκε στις δυνάμεις της χερσονήσου.",
-   "commander_el": "Χουρσίτ πασάς· επιτελάρχης ο Ενβέρ μπέης, στις επιχειρήσεις ο Αλί Ιχσάν μπέης",
-   "strength_el": "Η 31η και η 32η Μεραρχία· περίπου 15.000 άνδρες κατά μία πηγή, 19.858 με 48 πυροβόλα κατά άλλη.",
-   "origin_el": "Συγκεντρώθηκε γύρω από την Κωνσταντινούπολη και επιβιβάστηκε στον Άγιο Στέφανο στις 25 Ιανουαρίου 1913, για να βγει πίσω από τους Βουλγάρους.",
-   "role_el": "Ως τις 27 Ιανουαρίου είχαν βγει η 32η Μεραρχία και έξι τάγματα της 31ης. Κυκλωμένο στις 28, επιβιβάστηκε ξανά τη νύχτα και στις 29 αποβιβάστηκε στην Καλλίπολη."
+   "full_en": "10th Army Corps",
+   "parent_en": "The Ottoman high command allotted it for the landing; on 29 January, at Gallipoli, it was incorporated in the forces of the peninsula.",
+   "commander_en": "Hurşid Pasha; chief of staff Enver Bey, for operations Ali İhsan Bey",
+   "strength_en": "The 31st and 32nd Divisions; about 15,000 men according to one source, 19,858 with 48 guns according to another.",
+   "origin_en": "Assembled around Constantinople and embarked at San Stefano on 25 January 1913, to land behind the Bulgarians.",
+   "role_en": "By 27 January the 32nd Division and six battalions of the 31st had landed. Surrounded on the 28th, it re-embarked by night and on the 29th disembarked at Gallipoli."
   },
   "bg_vol1": {
-   "full_el": "1η Ταξιαρχία του Εθελοντικού Σώματος",
-   "parent_el": "Μακεδονοαδριανουπολίτικο Εθελοντικό Σώμα",
-   "commander_el": "Αντισυνταγματάρχης Στέφαν Νικόλοφ",
-   "strength_el": "Τέσσερα τάγματα (1ο Δίβρης, 2ο Σκοπίων, 3ο Θεσσαλονίκης, 4ο Μοναστηρίου)· 4.520 άνδρες.",
-   "origin_el": "Συγκροτήθηκε στη Σόφια με το Εθελοντικό Σώμα το φθινόπωρο του 1912.",
-   "role_el": "Στις 28 Ιανουαρίου κατέβηκε από το Αραπλί και χτύπησε το Σαρκιοΐ."
+   "full_en": "1st Brigade of the Volunteer Corps",
+   "parent_en": "Macedonian-Adrianopolitan Volunteer Corps",
+   "commander_en": "Lieutenant Colonel Stefan Nikolov",
+   "strength_en": "Four battalions (1st Debar, 2nd Skopje, 3rd Thessaloniki, 4th Monastir); 4,520 men.",
+   "origin_en": "Formed at Sofia with the Volunteer Corps in the autumn of 1912.",
+   "role_en": "On 28 January it came down from Araplı and struck Şarköy."
   },
   "bg_vol2": {
-   "full_el": "2η Ταξιαρχία του Εθελοντικού Σώματος",
-   "parent_el": "Μακεδονοαδριανουπολίτικο Εθελοντικό Σώμα",
-   "commander_el": "Αντισυνταγματάρχης Αντόν Πτσελάροφ",
-   "strength_el": "Τέσσερα τάγματα (5ο Αδριανούπολης, 6ο Αχρίδας, 7ο Κουμάνοβου, 8ο Καστοριάς).",
-   "origin_el": "Συγκροτήθηκε στη Σόφια με το Εθελοντικό Σώμα το φθινόπωρο του 1912.",
-   "role_el": "Στις 28 Ιανουαρίου χτύπησε από το χωριό Ντουγκαντζιλί προς το Σαρκιοΐ και την ακτή απόβασης."
+   "full_en": "2nd Brigade of the Volunteer Corps",
+   "parent_en": "Macedonian-Adrianopolitan Volunteer Corps",
+   "commander_en": "Lieutenant Colonel Anton Pchelarov",
+   "strength_en": "Four battalions (5th Adrianople, 6th Ohrid, 7th Kumanovo, 8th Kastoria).",
+   "origin_en": "Formed at Sofia with the Volunteer Corps in the autumn of 1912.",
+   "role_en": "On 28 January it struck from the village of Doğancılı towards Şarköy and the landing beach."
   },
   "bg_vol3": {
-   "full_el": "3η Ταξιαρχία του Εθελοντικού Σώματος",
-   "parent_el": "Μακεδονοαδριανουπολίτικο Εθελοντικό Σώμα",
-   "commander_el": "Αντισυνταγματάρχης Αλεξάντρ Προτογκέροφ",
-   "strength_el": "Τέσσερα τάγματα (9ο ως 12ο)· 4.004 άνδρες.",
-   "origin_el": "Συγκροτήθηκε στη Σόφια με το Εθελοντικό Σώμα το φθινόπωρο του 1912.",
-   "role_el": "Έμεινε σε εφεδρεία στο Αραπλί στη βουλγαρική αντεπίθεση της 28ης Ιανουαρίου."
+   "full_en": "3rd Brigade of the Volunteer Corps",
+   "parent_en": "Macedonian-Adrianopolitan Volunteer Corps",
+   "commander_en": "Lieutenant Colonel Aleksandar Protogerov",
+   "strength_en": "Four battalions (9th to 12th); 4,004 men.",
+   "origin_en": "Formed at Sofia with the Volunteer Corps in the autumn of 1912.",
+   "role_en": "Remained in reserve at Araplı in the Bulgarian counter-attack of 28 January."
   },
   "bg_art_s": {
-   "full_el": "Βουλγαρικό πυροβολικό απέναντι από το προγεφύρωμα του Σαρκιοΐ",
-   "parent_el": "4η Στρατιά (υποστράτηγος Στιλιάν Κοβάτσεφ)",
-   "origin_el": "Οι πυροβολαρχίες των τμημάτων που στάλθηκαν κατά του προγεφυρώματος.",
-   "role_el": "Στις 28 Ιανουαρίου χτυπούσε την ακτή απόβασης και εμπόδιζε τη φόρτωση όσο κρατούσε το φως."
+   "full_en": "Bulgarian artillery facing the Şarköy bridgehead",
+   "parent_en": "4th Army (Major General Stiliyan Kovachev)",
+   "origin_en": "The batteries of the units that were sent against the bridgehead.",
+   "role_en": "On 28 January it hit the landing beach and hampered loading as long as the light lasted."
   }
  }
 }

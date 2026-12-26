@@ -1,8 +1,8 @@
 {
  "id": "kirk_kilisse",
- "title_el": "Σαράντα Εκκλησιές: η κατάρρευση της Ανατολικής Στρατιάς",
- "subtitle_el": "Ανατολική Θράκη · 9–11 Οκτωβρίου 1912",
- "cover_el": "Στις 9–11 Οκτωβρίου 1912 η 1η και η 3η βουλγαρική Στρατιά συγκρούστηκαν με την οθωμανική Ανατολική Στρατιά, που είχε διαταχθεί να επιτεθεί βόρεια από τη γραμμή Αδριανούπολης–Σαράντα Εκκλησιών. Σε δύο μέρες μάχης μέσα στη βροχή οι οθωμανικές μεραρχίες, γεμάτες ανεκπαίδευτους εφέδρους, λύγισαν στο Σελιολού και στην Πέτρα και τη νύχτα έφυγαν πανικόβλητες. Η πόλη πέρασε αμαχητί στους Βουλγάρους, η Αδριανούπολη έμεινε αποκομμένη και ο δρόμος προς την Κωνσταντινούπολη άνοιξε.",
+ "title_en": "Kirk Kilisse: the collapse of the Eastern Army",
+ "subtitle_en": "Eastern Thrace · 9–11 October 1912",
+ "cover_en": "On 9–11 October 1912 the Bulgarian 1st and 3rd Armies clashed with the Ottoman Eastern Army, which had been ordered to attack northwards from the Adrianople–Kirk Kilisse line. In two days of fighting in the rain the Ottoman divisions, full of untrained reservists, broke at Seliolu and Petra and fled in panic during the night. The town passed to the Bulgarians without a fight, Adrianople was left cut off and the road to Constantinople was opened.",
  "war": 1,
  "event_ids": [
   "w1_kirk_kilisse"
@@ -12,19 +12,19 @@
  "sides": [
   {
    "key": "bulgarian",
-   "name_el": "1η και 3η βουλγαρική Στρατιά",
-   "commander_el": "Ράντκο Δημητρίεφ (3η) · Βασίλ Κουτιντσέφ (1η)"
+   "name_en": "Bulgarian 1st and 3rd Armies",
+   "commander_en": "Radko Dimitriev (3rd) · Vasil Kutinchev (1st)"
   },
   {
    "key": "turkish",
-   "name_el": "Οθωμανική Ανατολική Στρατιά",
-   "commander_el": "Αμπντουλάχ πασάς"
+   "name_en": "Ottoman Eastern Army",
+   "commander_en": "Abdullah Pasha"
   }
  ],
  "places": [
   {
    "id": "kirk_kilisse",
-   "name_el": "Σαράντα Εκκλησιές",
+   "name_en": "Kirk Kilisse",
    "kind": "town",
    "lon": 27.2253,
    "lat": 41.7347,
@@ -32,25 +32,25 @@
   },
   {
    "id": "fort_raklitsa",
-   "name_el": "Οχυρό Ρακλίτσας",
+   "name_en": "Raklitsa Fort",
    "kind": "fort",
    "lon": 27.195,
    "lat": 41.744,
-   "src": "εκτίμηση από την περιγραφή του bulgarianartillery.it (περίπου 1 χλμ. νότια της Ρακλίτσας, 1,5–2 χλμ. από την πόλη)",
+   "src": "estimate from the description in bulgarianartillery.it (about 1 km south of Raklitsa, 1.5–2 km from the town)",
    "approx": true
   },
   {
    "id": "fort_skopos",
-   "name_el": "Οχυρό Σκοπού",
+   "name_en": "Skopos Fort",
    "kind": "fort",
    "lon": 27.232,
    "lat": 41.751,
-   "src": "εκτίμηση από την περιγραφή του bulgarianartillery.it (δεξιά όχθη του Μπουγιούκ Ντερέ, ΒΑ της πόλης, 2,5–3 χλμ. από το οχυρό Ρακλίτσας)",
+   "src": "estimate from the description in bulgarianartillery.it (right bank of the Büyük Dere, NE of the town, 2.5–3 km from Raklitsa fort)",
    "approx": true
   },
   {
    "id": "raklitsa",
-   "name_el": "Ρακλίτσα",
+   "name_en": "Raklitsa",
    "kind": "village",
    "lon": 27.1821,
    "lat": 41.7498,
@@ -58,7 +58,7 @@
   },
   {
    "id": "petra",
-   "name_el": "Πέτρα",
+   "name_en": "Petra",
    "kind": "village",
    "lon": 27.0985,
    "lat": 41.7791,
@@ -66,7 +66,7 @@
   },
   {
    "id": "eskipolos",
-   "name_el": "Εσκίπολος",
+   "name_en": "Eskipolos",
    "kind": "village",
    "lon": 27.0685,
    "lat": 41.8312,
@@ -74,7 +74,7 @@
   },
   {
    "id": "karahamza",
-   "name_el": "Καραχαμζά",
+   "name_en": "Karahamza",
    "kind": "village",
    "lon": 27.0142,
    "lat": 41.8709,
@@ -82,7 +82,7 @@
   },
   {
    "id": "erikler",
-   "name_el": "Ερικλέρ",
+   "name_en": "Erikler",
    "kind": "village",
    "lon": 27.131,
    "lat": 41.8783,
@@ -90,7 +90,7 @@
   },
   {
    "id": "kadikoy",
-   "name_el": "Καντίκιοϊ",
+   "name_en": "Kadıköy",
    "kind": "village",
    "lon": 27.2077,
    "lat": 41.8547,
@@ -98,7 +98,7 @@
   },
   {
    "id": "karakoc",
-   "name_el": "Καρακότς",
+   "name_en": "Karakoç",
    "kind": "village",
    "lon": 27.2259,
    "lat": 41.7756,
@@ -106,7 +106,7 @@
   },
   {
    "id": "kofcaz",
-   "name_el": "Κοφτσάζ",
+   "name_en": "Kofçaz",
    "kind": "town",
    "lon": 27.1579,
    "lat": 41.945,
@@ -114,7 +114,7 @@
   },
   {
    "id": "terzidere",
-   "name_el": "Τερζηδερέ",
+   "name_en": "Terzidere",
    "kind": "village",
    "lon": 27.1307,
    "lat": 41.9959,
@@ -122,7 +122,7 @@
   },
   {
    "id": "omeroba",
-   "name_el": "Ομέρ Αμπάς",
+   "name_en": "Ömer Abas",
    "kind": "village",
    "lon": 26.9291,
    "lat": 41.9234,
@@ -130,7 +130,7 @@
   },
   {
    "id": "kaibilar",
-   "name_el": "Καϊμπιλάρ",
+   "name_en": "Kaybılar",
    "kind": "village",
    "lon": 27.0039,
    "lat": 42.063,
@@ -138,7 +138,7 @@
   },
   {
    "id": "cesmekoy",
-   "name_el": "Τσεσμέκιοϊ",
+   "name_en": "Çeşmeköy",
    "kind": "village",
    "lon": 26.9928,
    "lat": 41.8708,
@@ -146,7 +146,7 @@
   },
   {
    "id": "tatarlar",
-   "name_el": "Ταταρλάρ",
+   "name_en": "Tatarlar",
    "kind": "village",
    "lon": 26.886,
    "lat": 41.8359,
@@ -154,7 +154,7 @@
   },
   {
    "id": "saridanisment",
-   "name_el": "Σαρή Ντανισμέντ",
+   "name_en": "Sarıdanişment",
    "kind": "village",
    "lon": 26.8288,
    "lat": 41.866,
@@ -162,7 +162,7 @@
   },
   {
    "id": "buyunlu",
-   "name_el": "Μπουγιουνλού",
+   "name_en": "Buyunlu",
    "kind": "village",
    "lon": 26.7333,
    "lat": 41.8918,
@@ -170,7 +170,7 @@
   },
   {
    "id": "suloglu",
-   "name_el": "Σελιολού",
+   "name_en": "Seliolu",
    "kind": "town",
    "lon": 26.908,
    "lat": 41.7657,
@@ -178,7 +178,7 @@
   },
   {
    "id": "geckinli",
-   "name_el": "Γκετσκινλί",
+   "name_en": "Geçkinli",
    "kind": "village",
    "lon": 26.8491,
    "lat": 41.731,
@@ -186,7 +186,7 @@
   },
   {
    "id": "kukuler",
-   "name_el": "Κιουκιουλέρ",
+   "name_en": "Küküler",
    "kind": "village",
    "lon": 26.8956,
    "lat": 41.7159,
@@ -194,7 +194,7 @@
   },
   {
    "id": "gerdeli",
-   "name_el": "Γκερντελί",
+   "name_en": "Gerdelli",
    "kind": "village",
    "lon": 26.9511,
    "lat": 41.7355,
@@ -202,7 +202,7 @@
   },
   {
    "id": "keramettin",
-   "name_el": "Κιρεμιτλί",
+   "name_en": "Kiremitli",
    "kind": "village",
    "lon": 26.9762,
    "lat": 41.7873,
@@ -210,7 +210,7 @@
   },
   {
    "id": "kayapa",
-   "name_el": "Καγιαπά",
+   "name_en": "Kayapa",
    "kind": "village",
    "lon": 26.6886,
    "lat": 41.7749,
@@ -218,7 +218,7 @@
   },
   {
    "id": "muratcali",
-   "name_el": "Μουρατσαλί",
+   "name_en": "Muratçalı",
    "kind": "village",
    "lon": 26.6163,
    "lat": 41.8046,
@@ -226,7 +226,7 @@
   },
   {
    "id": "sofular",
-   "name_el": "Σοφουλάρ",
+   "name_en": "Sofular",
    "kind": "village",
    "lon": 26.6406,
    "lat": 41.7632,
@@ -234,7 +234,7 @@
   },
   {
    "id": "inece",
-   "name_el": "Γενιτζέ",
+   "name_en": "Yenice",
    "kind": "village",
    "lon": 27.0685,
    "lat": 41.6745,
@@ -242,7 +242,7 @@
   },
   {
    "id": "kavakli",
-   "name_el": "Καβακλί",
+   "name_en": "Kavaklı",
    "kind": "village",
    "lon": 27.1719,
    "lat": 41.6556,
@@ -250,7 +250,7 @@
   },
   {
    "id": "dolhan",
-   "name_el": "Ντολχάν",
+   "name_en": "Dolhan",
    "kind": "village",
    "lon": 27.0247,
    "lat": 41.7502,
@@ -258,7 +258,7 @@
   },
   {
    "id": "koyunbaba",
-   "name_el": "Κογιούν Μπαμπά",
+   "name_en": "Koyunbaba",
    "kind": "village",
    "lon": 27.0996,
    "lat": 41.7223,
@@ -266,7 +266,7 @@
   },
   {
    "id": "kizilcikdere",
-   "name_el": "Κιζιλτζίκ Ντερέ",
+   "name_en": "Kızılcıkdere",
    "kind": "village",
    "lon": 27.311,
    "lat": 41.6917,
@@ -274,7 +274,7 @@
   },
   {
    "id": "uskup",
-   "name_el": "Σκοπός",
+   "name_en": "Skopos",
    "kind": "village",
    "lon": 27.4041,
    "lat": 41.7355,
@@ -282,7 +282,7 @@
   },
   {
    "id": "kavakdere",
-   "name_el": "Καβάκ Ντερέ",
+   "name_en": "Kavakdere",
    "kind": "village",
    "lon": 27.268,
    "lat": 41.602,
@@ -290,15 +290,16 @@
   },
   {
    "id": "edirne",
-   "name_el": "Αδριανούπολη",
+   "name_en": "Adrianople",
    "kind": "town",
    "lon": 26.5556,
    "lat": 41.6769,
-   "src": "tr.wiki"
+   "src": "tr.wiki",
+   "label_id": 510
   },
   {
    "id": "havsa",
-   "name_el": "Χάφσα",
+   "name_en": "Havsa",
    "kind": "town",
    "lon": 26.82,
    "lat": 41.55,
@@ -306,7 +307,7 @@
   },
   {
    "id": "babaeski",
-   "name_el": "Μπαμπαεσκί",
+   "name_en": "Babaeski",
    "kind": "town",
    "lon": 27.0931,
    "lat": 41.4325,
@@ -314,40 +315,43 @@
   },
   {
    "id": "pinarhisar",
-   "name_el": "Μπουναρχισάρ",
+   "name_en": "Pınarhisar",
    "kind": "town",
    "lon": 27.5181,
    "lat": 41.6242,
-   "src": "tr.wiki"
+   "src": "tr.wiki",
+   "label_id": 513
   },
   {
    "id": "vize",
-   "name_el": "Βιζύη",
+   "name_en": "Vize",
    "kind": "town",
    "lon": 27.7653,
    "lat": 41.5736,
-   "src": "en.wiki"
+   "src": "en.wiki",
+   "label_id": 514
   },
   {
    "id": "luleburgaz",
-   "name_el": "Λουλεμπουργάς",
+   "name_en": "Lule Burgas",
    "kind": "town",
    "lon": 27.3569,
    "lat": 41.4056,
-   "src": "tr.wiki"
+   "src": "tr.wiki",
+   "label_id": 517
   }
  ],
  "steps": [
   {
    "date_os": "1912-10-08",
-   "time_el": "βράδυ 8 Οκτωβρίου",
-   "title_el": "Οι δύο στρατοί πριν από τη σύγκρουση",
-   "text_el": "Το βράδυ της 8ης Οκτωβρίου η 3η βουλγαρική Στρατιά του Ράντκο Δημητρίεφ κατέβαινε από τους πρόποδες της Στράντζας σε τρεις φάλαγγες: η 4η Μεραρχία στα δυτικά, στο Ομέρ Αμπάς, η 5η στα ανατολικά, στο Τερζηδερέ, και η 6η μία μέρα πίσω, στο Καϊμπιλάρ. Δυτικότερα η 1η Στρατιά του Βασίλ Κουτιντσέφ είχε την 1η Μεραρχία στο Σαρή Ντανισμέντ, τη 10η πίσω της, την 3η προς το Μουρατσαλί και τη Μεραρχία Ιππικού στο Ταταρλάρ. Απέναντι, το Γ΄ Σώμα του Μαχμούτ Μουχτάρ πασά βρισκόταν στις Σαράντα Εκκλησιές, το Α΄ στη Γενιτζέ, το Β΄ στο Καβακλί και το Δ΄ στη Χάφσα. Ο Αμπντουλάχ πασάς είχε διαταγή να επιτεθεί βόρεια, χωρίς να ξέρει πού βρισκόταν η 3η Στρατιά.",
+   "time_en": "evening of 8 October",
+   "title_en": "The two armies before the clash",
+   "text_en": "On the evening of 8 October Radko Dimitriev's Bulgarian 3rd Army was coming down from the foothills of the Strandzha in three columns: the 4th Division in the west, at Ömer Abas, the 5th in the east, at Terzidere, and the 6th a day behind, at Kaybılar. Further west, Vasil Kutinchev's 1st Army had the 1st Division at Sarıdanişment, the 10th behind it, the 3rd towards Muratçalı and the Cavalry Division at Tatarlar. Facing them, Mahmud Muhtar Pasha's III Corps was at Kirk Kilisse, the I at Yenice, the II at Kavaklı and the IV at Havsa. Abdullah Pasha had orders to attack northwards, without knowing where the 3rd Army was.",
    "units": [
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "omeroba",
@@ -356,7 +360,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "terzidere",
@@ -365,7 +369,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kaibilar",
@@ -374,7 +378,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "saridanisment",
@@ -383,7 +387,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "buyunlu",
@@ -392,7 +396,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "muratcali",
@@ -401,7 +405,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "tatarlar",
@@ -410,7 +414,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ανατ. Στρατιάς",
+     "name_en": "Eastern Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "kirk_kilisse",
@@ -419,7 +423,7 @@
     {
      "id": "tr_7div",
      "side": "turkish",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kirk_kilisse",
@@ -428,7 +432,7 @@
     {
      "id": "tr_8div",
      "side": "turkish",
-     "name_el": "8η Μεραρχία",
+     "name_en": "8th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kirk_kilisse",
@@ -437,7 +441,7 @@
     {
      "id": "tr_9div",
      "side": "turkish",
-     "name_el": "9η Μεραρχία",
+     "name_en": "9th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "raklitsa",
@@ -446,7 +450,7 @@
     {
      "id": "tr_afyon",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "name_en": "Afyon Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "raklitsa",
@@ -455,7 +459,7 @@
     {
      "id": "tr_fort_r",
      "side": "turkish",
-     "name_el": "Οχυρό Ρακλίτσας",
+     "name_en": "Raklitsa Fort",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_raklitsa",
@@ -464,7 +468,7 @@
     {
      "id": "tr_fort_s",
      "side": "turkish",
-     "name_el": "Οχυρό Σκοπού",
+     "name_en": "Skopos Fort",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_skopos",
@@ -473,7 +477,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "inece",
@@ -482,7 +486,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "kavakli",
@@ -491,7 +495,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "havsa",
@@ -500,7 +504,7 @@
     {
      "id": "tr_edirne",
      "side": "turkish",
-     "name_el": "Φρουρά Αδριανούπολης",
+     "name_en": "Adrianople Garrison",
      "type": "infantry",
      "echelon": "group",
      "at": "edirne",
@@ -562,14 +566,14 @@
   {
    "date_os": "1912-10-09",
    "time": "01:30",
-   "time_el": "νύχτα ως μεσημέρι 9 Οκτωβρίου",
-   "title_el": "Η οθωμανική προέλαση προς βορρά",
-   "text_el": "Από τις 01:30 της 9ης Οκτωβρίου, μέσα σε βροχή και λάσπη, το Γ΄ Σώμα κινήθηκε βόρεια. Η 9η Μεραρχία και η εφεδρική Μεραρχία Αφιόν Καραχισάρ πέρασαν τη Ρακλίτσα με κατεύθυνση την Πέτρα και τον δρόμο του Εσκίπολου, ενώ η 7η Μεραρχία τράβηξε για το Ερικλέρ και η 8η την ακολούθησε. Οι διαταγές έφτασαν αργά και οι φάλαγγες καθυστέρησαν δύο με τρεις ώρες· γύρω στις 11:30 η Μεραρχία Αφιόν έφτασε στα υψώματα της Πέτρας. Δυτικά, το Α΄ Σώμα ανέβηκε από τη Γενιτζέ στο Σελιολού, τμήματα του Δ΄ στο Γκετσκινλί, και στις 07:00 η φρουρά της Αδριανούπολης βγήκε προς το Σοφουλάρ. Οι βουλγαρικές φάλαγγες κατέβαιναν νότια, προς το Καραχαμζά και το Κοφτσάζ.",
+   "time_en": "night to midday, 9 October",
+   "title_en": "The Ottoman advance northwards",
+   "text_en": "From 01:30 on 9 October, in rain and mud, the III Corps moved north. The 9th Division and the Afyon Karahisar Reserve Division passed Raklitsa heading for Petra and the Eskipolos road, while the 7th Division made for Erikler and the 8th followed it. The orders arrived late and the columns were delayed by two to three hours; at around 11:30 the Afyon Division reached the heights of Petra. In the west, the I Corps moved up from Yenice to Seliolu, elements of the IV to Geçkinli, and at 07:00 the Adrianople garrison sallied out towards Sofular. The Bulgarian columns were coming down southwards, towards Karahamza and Kofçaz.",
    "units": [
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "karahamza",
@@ -578,7 +582,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kofcaz",
@@ -587,7 +591,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.06,
@@ -597,7 +601,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "tatarlar",
@@ -606,7 +610,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "buyunlu",
@@ -615,7 +619,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kayapa",
@@ -624,7 +628,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "tatarlar",
@@ -633,7 +637,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ανατ. Στρατιάς",
+     "name_en": "Eastern Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "kirk_kilisse",
@@ -642,7 +646,7 @@
     {
      "id": "tr_3hq",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα (Μαχμούτ Μουχτάρ)",
+     "name_en": "III Corps (Mahmud Muhtar)",
      "type": "hq",
      "echelon": "corps",
      "at": "petra",
@@ -651,7 +655,7 @@
     {
      "id": "tr_7div",
      "side": "turkish",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kadikoy",
@@ -660,7 +664,7 @@
     {
      "id": "tr_8div",
      "side": "turkish",
-     "name_el": "8η Μεραρχία",
+     "name_en": "8th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.215,
@@ -670,7 +674,7 @@
     {
      "id": "tr_9div",
      "side": "turkish",
-     "name_el": "9η Μεραρχία",
+     "name_en": "9th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.09,
@@ -680,7 +684,7 @@
     {
      "id": "tr_afyon",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "name_en": "Afyon Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "petra",
@@ -689,7 +693,7 @@
     {
      "id": "tr_fort_r",
      "side": "turkish",
-     "name_el": "Οχυρό Ρακλίτσας",
+     "name_en": "Raklitsa Fort",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_raklitsa",
@@ -698,7 +702,7 @@
     {
      "id": "tr_fort_s",
      "side": "turkish",
-     "name_el": "Οχυρό Σκοπού",
+     "name_en": "Skopos Fort",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_skopos",
@@ -707,7 +711,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "suloglu",
@@ -716,7 +720,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "koyunbaba",
@@ -725,7 +729,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "geckinli",
@@ -734,7 +738,7 @@
     {
      "id": "tr_edirne",
      "side": "turkish",
-     "name_el": "Φρουρά Αδριανούπολης",
+     "name_en": "Adrianople Garrison",
      "type": "infantry",
      "echelon": "group",
      "at": "sofular",
@@ -750,7 +754,7 @@
       "raklitsa",
       "petra"
      ],
-     "desc_el": "Από τις 01:30 της 9ης Οκτωβρίου η εφεδρική μεραρχία πέρασε τη Ρακλίτσα και, με καθυστέρηση μέσα στη βροχή και τη λάσπη, έφτασε γύρω στις 11:30 στα υψώματα της Πέτρας."
+     "desc_en": "From 01:30 on 9 October the reserve division passed Raklitsa and, delayed in the rain and mud, reached the heights of Petra at around 11:30."
     },
     {
      "unit": "tr_9div",
@@ -770,7 +774,7 @@
        41.808
       ]
      ],
-     "desc_el": "Η 9η Μεραρχία ξεκίνησε από τη Ρακλίτσα βόρεια, προς τον δρόμο του Εσκίπολου· οι διαταγές άργησαν και η φάλαγγα καθυστέρησε δύο με τρεις ώρες."
+     "desc_en": "The 9th Division set out northwards from Raklitsa, towards the Eskipolos road; the orders were late and the column was delayed by two to three hours."
     },
     {
      "unit": "tr_7div",
@@ -781,7 +785,7 @@
       "karakoc",
       "kadikoy"
      ],
-     "desc_el": "Η 7η Μεραρχία βγήκε από τις Σαράντα Εκκλησιές και από το Καρακότς τράβηξε προς το Καντίκιοϊ, με στόχο το Ερικλέρ· η 8η την ακολούθησε."
+     "desc_en": "The 7th Division marched out of Kirk Kilisse and from Karakoç made for Kadıköy, with Erikler as its objective; the 8th followed it."
     },
     {
      "unit": "tr_1corps",
@@ -791,7 +795,7 @@
       "inece",
       "suloglu"
      ],
-     "desc_el": "Το Α΄ Σώμα ανέβηκε από τη Γενιτζέ στο Σελιολού και πήρε θέσεις στους λόφους ανατολικά του χωριού."
+     "desc_en": "The I Corps moved up from Yenice to Seliolu and took up positions on the hills east of the village."
     },
     {
      "unit": "tr_4corps",
@@ -801,7 +805,7 @@
       "havsa",
       "geckinli"
      ],
-     "desc_el": "Τμήματα του Δ΄ Σώματος κινήθηκαν από τη Χάφσα ως το Γκετσκινλί, όπου σχημάτισαν το αριστερό της γραμμής δίπλα στο Α΄ Σώμα."
+     "desc_en": "Elements of the IV Corps moved from Havsa to Geçkinli, where they formed the left of the line next to the I Corps."
     },
     {
      "unit": "tr_2corps",
@@ -811,7 +815,7 @@
       "kavakli",
       "koyunbaba"
      ],
-     "desc_el": "Το Β΄ Σώμα, εφεδρεία της στρατιάς, πλησίασε από το Καβακλί στο Κογιούν Μπαμπά, πίσω από το κενό ανάμεσα στο Α΄ και το Γ΄ Σώμα."
+     "desc_en": "The II Corps, the army's reserve, approached from Kavaklı to Koyunbaba, behind the gap between the I and III Corps."
     },
     {
      "unit": "tr_edirne",
@@ -821,7 +825,7 @@
       "edirne",
       "sofular"
      ],
-     "desc_el": "Στις 07:00 η φρουρά της Αδριανούπολης βγήκε από τα οχυρά προς το Σοφουλάρ, για να στηρίξει την επίθεση της Ανατολικής Στρατιάς."
+     "desc_en": "At 07:00 the Adrianople garrison sallied from the forts towards Sofular, to support the attack of the Eastern Army."
     },
     {
      "unit": "bg_4div",
@@ -831,7 +835,7 @@
       "omeroba",
       "karahamza"
      ],
-     "desc_el": "Η 4η Μεραρχία κατέβηκε νότια από το Ομέρ Αμπάς στο Καραχαμζά, μέσα στη λάσπη, βόρεια από τον Εσκίπολο."
+     "desc_en": "The 4th Division came south from Ömer Abas to Karahamza, through the mud, north of Eskipolos."
     },
     {
      "unit": "bg_5div",
@@ -841,7 +845,7 @@
       "terzidere",
       "kofcaz"
      ],
-     "desc_el": "Η 5η Μεραρχία, η ανατολική φάλαγγα της 3ης Στρατιάς, κατέβηκε νότια από το Τερζηδερέ στο Κοφτσάζ."
+     "desc_en": "The 5th Division, the eastern column of the 3rd Army, came south from Terzidere to Kofçaz."
     },
     {
      "unit": "bg_6div",
@@ -857,7 +861,7 @@
        41.95
       ]
      ],
-     "desc_el": "Η 6η Μεραρχία ακολούθησε από το Καϊμπιλάρ μία μέρα πίσω, ανάμεσα στην 4η και την 5η, ως εφεδρεία της 3ης Στρατιάς."
+     "desc_en": "The 6th Division followed from Kaybılar a day behind, between the 4th and the 5th, as the reserve of the 3rd Army."
     },
     {
      "unit": "bg_1div",
@@ -867,7 +871,7 @@
       "saridanisment",
       "tatarlar"
      ],
-     "desc_el": "Η 1η Μεραρχία προχώρησε από το Σαρή Ντανισμέντ στο Ταταρλάρ, απέναντι από το Σελιολού."
+     "desc_en": "The 1st Division advanced from Sarıdanişment to Tatarlar, facing Seliolu."
     },
     {
      "unit": "bg_3div",
@@ -877,7 +881,7 @@
       "muratcali",
       "kayapa"
      ],
-     "desc_el": "Η 3η Μεραρχία κινήθηκε από το Μουρατσαλί στο Καγιαπά, για να φράξει τον δρόμο στη φρουρά της Αδριανούπολης."
+     "desc_en": "The 3rd Division moved from Muratçalı to Kayapa, to block the road to the Adrianople garrison."
     }
    ],
    "lines": [
@@ -942,14 +946,14 @@
   {
    "date_os": "1912-10-09",
    "time": "12:40",
-   "time_el": "απόγευμα και βράδυ 9 Οκτωβρίου",
-   "title_el": "Εσκίπολος και Ερικλέρ: η πρώτη σύγκρουση",
-   "text_el": "Το μεσημέρι οι δύο πλευρές έπεσαν η μία πάνω στην άλλη. Στις 12:40 ο Μαχμούτ Μουχτάρ έδωσε διαταγή επίθεσης· ακολούθησε μονομαχία πυροβολικού ως τις 15:40 και μετά πυρά πεζικού. Τα 23 οθωμανικά τάγματα, όπου μόνο ένας στους πέντε άνδρες ήταν μόνιμος στρατιώτης, βρήκαν απέναντί τους 48 τάγματα της 4ης και της 5ης βουλγαρικής Μεραρχίας. Η 4η Μεραρχία χτύπησε από το Καραχαμζά προς τον Εσκίπολο, που έμεινε όμως οθωμανικός ως το βράδυ. Η 5η Μεραρχία σταμάτησε την 7η και την 8η οθωμανική και ως το σούρουπο κατέλαβε το Ερικλέρ. Ο Μαχμούτ Μουχτάρ ανέστειλε την επίθεση και πέρασε σε άμυνα μπροστά από την Πέτρα, όπου διανυκτέρευσε· το στρατηγείο του Δημητρίεφ έμεινε στο Καραχαμζά.",
+   "time_en": "afternoon and evening, 9 October",
+   "title_en": "Eskipolos and Erikler: the first clash",
+   "text_en": "At midday the two sides ran into each other. At 12:40 Mahmud Muhtar gave the order to attack; an artillery duel followed until 15:40 and then infantry fire. The 23 Ottoman battalions, in which only one man in five was a regular soldier, found themselves facing 48 battalions of the Bulgarian 4th and 5th Divisions. The 4th Division struck from Karahamza towards Eskipolos, which nevertheless remained in Ottoman hands until evening. The 5th Division stopped the Ottoman 7th and 8th and by dusk had captured Erikler. Mahmud Muhtar suspended the attack and went over to the defensive in front of Petra, where he spent the night; Dimitriev's headquarters remained at Karahamza.",
    "units": [
     {
      "id": "bg_hq3",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "name_en": "3rd Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "karahamza",
@@ -958,7 +962,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.04,
@@ -968,7 +972,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "erikler",
@@ -977,7 +981,7 @@
     {
      "id": "bg_5div_3br",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 5ης Μερ.",
+     "name_en": "3rd Bde, 5th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kofcaz",
@@ -986,7 +990,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.07,
@@ -996,7 +1000,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "tatarlar",
@@ -1005,7 +1009,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "buyunlu",
@@ -1014,7 +1018,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kayapa",
@@ -1023,7 +1027,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "tatarlar",
@@ -1032,7 +1036,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ανατ. Στρατιάς",
+     "name_en": "Eastern Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "kirk_kilisse",
@@ -1041,7 +1045,7 @@
     {
      "id": "tr_3hq",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα (Μαχμούτ Μουχτάρ)",
+     "name_en": "III Corps (Mahmud Muhtar)",
      "type": "hq",
      "echelon": "corps",
      "at": "petra",
@@ -1050,7 +1054,7 @@
     {
      "id": "tr_7div",
      "side": "turkish",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.15,
@@ -1060,7 +1064,7 @@
     {
      "id": "tr_8div",
      "side": "turkish",
-     "name_el": "8η Μεραρχία",
+     "name_en": "8th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kadikoy",
@@ -1069,7 +1073,7 @@
     {
      "id": "tr_9div",
      "side": "turkish",
-     "name_el": "9η Μεραρχία",
+     "name_en": "9th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "eskipolos",
@@ -1078,7 +1082,7 @@
     {
      "id": "tr_afyon",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "name_en": "Afyon Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "petra",
@@ -1087,7 +1091,7 @@
     {
      "id": "tr_fort_r",
      "side": "turkish",
-     "name_el": "Οχυρό Ρακλίτσας",
+     "name_en": "Raklitsa Fort",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_raklitsa",
@@ -1096,7 +1100,7 @@
     {
      "id": "tr_fort_s",
      "side": "turkish",
-     "name_el": "Οχυρό Σκοπού",
+     "name_en": "Skopos Fort",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_skopos",
@@ -1105,7 +1109,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "suloglu",
@@ -1114,7 +1118,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "koyunbaba",
@@ -1123,7 +1127,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "geckinli",
@@ -1132,7 +1136,7 @@
     {
      "id": "tr_edirne",
      "side": "turkish",
-     "name_el": "Φρουρά Αδριανούπολης",
+     "name_en": "Adrianople Garrison",
      "type": "infantry",
      "echelon": "group",
      "at": "sofular",
@@ -1148,7 +1152,7 @@
       "karahamza",
       "eskipolos"
      ],
-     "desc_el": "Από το μεσημέρι της 9ης η 4η Μεραρχία χτύπησε από το Καραχαμζά προς τον Εσκίπολο· μετά τη μονομαχία πυροβολικού οι Οθωμανοί κράτησαν το χωριό ως το βράδυ."
+     "desc_en": "From midday on the 9th the 4th Division struck from Karahamza towards Eskipolos; after the artillery duel the Ottomans held the village until evening."
     },
     {
      "unit": "bg_5div",
@@ -1158,7 +1162,7 @@
       "kofcaz",
       "erikler"
      ],
-     "desc_el": "Η 5η Μεραρχία προχώρησε από το Κοφτσάζ, σταμάτησε την 7η και την 8η οθωμανική Μεραρχία και ως το σούρουπο κατέλαβε το Ερικλέρ."
+     "desc_en": "The 5th Division advanced from Kofçaz, stopped the Ottoman 7th and 8th Divisions and by dusk had captured Erikler."
     },
     {
      "unit": "tr_7div",
@@ -1168,7 +1172,7 @@
       "kadikoy",
       "erikler"
      ],
-     "desc_el": "Με τη διαταγή επίθεσης των 12:40 η 7η Μεραρχία χτύπησε από το Καντίκιοϊ προς το Ερικλέρ, αλλά ανακόπηκε από την 5η βουλγαρική Μεραρχία."
+     "desc_en": "On the attack order of 12:40 the 7th Division struck from Kadıköy towards Erikler, but was checked by the Bulgarian 5th Division."
     },
     {
      "unit": "tr_9div",
@@ -1188,7 +1192,7 @@
        41.85
       ]
      ],
-     "desc_el": "Η 9η Μεραρχία έφτασε στον Εσκίπολο και επιτέθηκε βόρεια, προς το Καραχαμζά· ανακόπηκε και το βράδυ πέρασε σε άμυνα στο χωριό."
+     "desc_en": "The 9th Division reached Eskipolos and attacked northwards, towards Karahamza; it was checked and in the evening went over to the defensive at the village."
     },
     {
      "unit": "tr_8div",
@@ -1204,7 +1208,7 @@
        41.8547
       ]
      ],
-     "desc_el": "Η 8η Μεραρχία, με λίγα μόνο τάγματα παρόντα, ακολούθησε την 7η από το Καρακότς ως το Καντίκιοϊ."
+     "desc_en": "The 8th Division, with only a few battalions present, followed the 7th from Karakoç to Kadıköy."
     }
    ],
    "lines": [
@@ -1311,14 +1315,14 @@
   },
   {
    "date_os": "1912-10-09",
-   "time_el": "απόγευμα και νύχτα 9 Οκτωβρίου",
-   "title_el": "Σελιολού και Γκετσκινλί",
-   "text_el": "Δυτικότερα, το βουλγαρικό ιππικό βρήκε μεγάλα οθωμανικά στρατόπεδα στο Κιουκιουλέρ, μπροστά στην 1η Στρατιά. Το Α΄ Σώμα, με τμήματα του Δ΄, είχε το δεξί του στους λόφους ανατολικά του Σελιολού και το αριστερό στο Γκετσκινλί. Ο Στέφαν Τόσεφ έριξε ένα σύνταγμα στο κέντρο και τρία για να κυκλώσουν το αριστερό, ενώ η 2η Ταξιαρχία της 4ης Μεραρχίας ήρθε από τα βόρεια πάνω στο δεξί πλευρό. Οι Βούλγαροι συνέχισαν τις εφόδους με τη λόγχη και μετά το σκοτάδι· μόνο το 1ο Σύνταγμα Σόφιας έχασε πάνω από 250 νεκρούς. Το ιππικό στάθηκε στο Κιρεμιτλί, για να καλύψει το κενό ανάμεσα στις δύο στρατιές. Στα δυτικά η 3η Μεραρχία ανέκοψε την έξοδο της φρουράς της Αδριανούπολης μπροστά στο Καγιαπά.",
+   "time_en": "afternoon and night, 9 October",
+   "title_en": "Seliolu and Geçkinli",
+   "text_en": "Further west, the Bulgarian cavalry found large Ottoman camps at Küküler, in front of the 1st Army. The I Corps, with elements of the IV, had its right on the hills east of Seliolu and its left at Geçkinli. Stefan Toshev threw one regiment against the centre and three to envelop the left, while the 2nd Brigade of the 4th Division came from the north on to the right flank. The Bulgarians continued their bayonet assaults even after dark; the 1st Sofia Regiment alone lost more than 250 killed. The cavalry halted at Kiremitli, to cover the gap between the two armies. In the west the 3rd Division checked the sortie of the Adrianople garrison in front of Kayapa.",
    "units": [
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.895,
@@ -1328,7 +1332,7 @@
     {
      "id": "bg_4div_2br",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μερ.",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "keramettin",
@@ -1337,7 +1341,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "keramettin",
@@ -1346,7 +1350,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kayapa",
@@ -1355,7 +1359,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "buyunlu",
@@ -1364,7 +1368,7 @@
     {
      "id": "bg_hq3",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "name_en": "3rd Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "karahamza",
@@ -1373,7 +1377,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.04,
@@ -1383,7 +1387,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "erikler",
@@ -1392,7 +1396,7 @@
     {
      "id": "bg_5div_3br",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 5ης Μερ.",
+     "name_en": "3rd Bde, 5th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kofcaz",
@@ -1401,7 +1405,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.07,
@@ -1411,7 +1415,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "suloglu",
@@ -1420,7 +1424,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "geckinli",
@@ -1429,7 +1433,7 @@
     {
      "id": "tr_edirne",
      "side": "turkish",
-     "name_el": "Φρουρά Αδριανούπολης",
+     "name_en": "Adrianople Garrison",
      "type": "infantry",
      "echelon": "group",
      "at": "sofular",
@@ -1438,7 +1442,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "koyunbaba",
@@ -1447,7 +1451,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ανατ. Στρατιάς",
+     "name_en": "Eastern Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "kirk_kilisse",
@@ -1456,7 +1460,7 @@
     {
      "id": "tr_3hq",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα (Μαχμούτ Μουχτάρ)",
+     "name_en": "III Corps (Mahmud Muhtar)",
      "type": "hq",
      "echelon": "corps",
      "at": "petra",
@@ -1465,7 +1469,7 @@
     {
      "id": "tr_7div",
      "side": "turkish",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.15,
@@ -1475,7 +1479,7 @@
     {
      "id": "tr_8div",
      "side": "turkish",
-     "name_el": "8η Μεραρχία",
+     "name_en": "8th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kadikoy",
@@ -1484,7 +1488,7 @@
     {
      "id": "tr_9div",
      "side": "turkish",
-     "name_el": "9η Μεραρχία",
+     "name_en": "9th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "eskipolos",
@@ -1493,7 +1497,7 @@
     {
      "id": "tr_afyon",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "name_en": "Afyon Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "petra",
@@ -1502,7 +1506,7 @@
     {
      "id": "tr_fort_r",
      "side": "turkish",
-     "name_el": "Οχυρό Ρακλίτσας",
+     "name_en": "Raklitsa Fort",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_raklitsa",
@@ -1511,7 +1515,7 @@
     {
      "id": "tr_fort_s",
      "side": "turkish",
-     "name_el": "Οχυρό Σκοπού",
+     "name_en": "Skopos Fort",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_skopos",
@@ -1527,7 +1531,7 @@
       "tatarlar",
       "suloglu"
      ],
-     "desc_el": "Το απόγευμα της 9ης ο Τόσεφ έριξε ένα σύνταγμα από το Ταταρλάρ κατευθείαν στο κέντρο της οθωμανικής θέσης στο Σελιολού."
+     "desc_en": "In the afternoon of the 9th Toshev threw one regiment from Tatarlar straight at the centre of the Ottoman position at Seliolu."
     },
     {
      "unit": "bg_1div",
@@ -1547,7 +1551,7 @@
        41.731
       ]
      ],
-     "desc_el": "Τρία συντάγματα της 1ης Μεραρχίας έκαναν κύκλο προς το Γκετσκινλί, για να τυλίξουν το αριστερό του Α΄ Σώματος· οι έφοδοι με τη λόγχη συνεχίστηκαν και μετά το σκοτάδι."
+     "desc_en": "Three regiments of the 1st Division swung round towards Geçkinli, to roll up the left of the I Corps; the bayonet assaults continued even after dark."
     },
     {
      "unit": "bg_4div_2br",
@@ -1567,7 +1571,7 @@
        41.772
       ]
      ],
-     "desc_el": "Η 2η Ταξιαρχία της 4ης Μεραρχίας κατέβηκε από τα βόρεια, μέσω Κιρεμιτλί, και χτύπησε το δεξί πλευρό του Α΄ Σώματος ανατολικά του Σελιολού."
+     "desc_en": "The 2nd Brigade of the 4th Division came down from the north, via Kiremitli, and struck the right flank of the I Corps east of Seliolu."
     },
     {
      "unit": "bg_cav",
@@ -1577,7 +1581,7 @@
       "tatarlar",
       "keramettin"
      ],
-     "desc_el": "Αφού βρήκε τα οθωμανικά στρατόπεδα στο Κιουκιουλέρ, η Μεραρχία Ιππικού στάθηκε στο Κιρεμιτλί, για να καλύψει το κενό ανάμεσα στην 1η και την 3η Στρατιά."
+     "desc_en": "After finding the Ottoman camps at Küküler, the Cavalry Division halted at Kiremitli, to cover the gap between the 1st and 3rd Armies."
     },
     {
      "unit": "tr_edirne",
@@ -1587,7 +1591,7 @@
       "sofular",
       "kayapa"
      ],
-     "desc_el": "Η φρουρά της Αδριανούπολης προχώρησε από το Σοφουλάρ προς το Καγιαπά, όπου τη σταμάτησε η 3η βουλγαρική Μεραρχία."
+     "desc_en": "The Adrianople garrison advanced from Sofular towards Kayapa, where it was stopped by the Bulgarian 3rd Division."
     }
    ],
    "lines": [
@@ -1715,14 +1719,14 @@
   },
   {
    "date_os": "1912-10-10",
-   "time_el": "πρωί 10 Οκτωβρίου",
-   "title_el": "Το οθωμανικό αριστερό καταρρέει",
-   "text_el": "Το πρωί της 10ης Οκτωβρίου οι Οθωμανοί του Σελιολού υποχωρούσαν προς νότο, νοτιοανατολικά και νοτιοδυτικά. Η βουλγαρική Μεραρχία Ιππικού όρμησε νότια και πήρε τη Γενιτζέ με τα οχυρωμένα υψώματά της, κατέκοψε περίπου 600 Οθωμανούς που αντιστάθηκαν και σταμάτησε μόνο όταν βρήκε νέα οθωμανικά τμήματα. Το Β΄ Σώμα προσπάθησε να χωθεί στο κενό ανάμεσα στις δύο βουλγαρικές στρατιές, προς το Γκερντελί και το Κιρεμιτλί. Το σταμάτησαν η ταξιαρχία της Σόφιας και η 2η Ταξιαρχία της 4ης Μεραρχίας· στο Γκερντελί ο ίδιος ο Δημητρίεφ οδήγησε τμήματα του 15ου Συντάγματος του Λομ στη μάχη σώμα με σώμα. Στα δυτικά η φρουρά της Αδριανούπολης, πιεσμένη από την 3η και τη 10η Μεραρχία, γύρισε στα οχυρά.",
+   "time_en": "morning of 10 October",
+   "title_en": "The Ottoman left collapses",
+   "text_en": "On the morning of 10 October the Ottomans at Seliolu were retreating south, south-east and south-west. The Bulgarian Cavalry Division charged south and took Yenice with its fortified heights, cut down about 600 Ottomans who resisted and halted only when it came upon fresh Ottoman troops. The II Corps tried to push into the gap between the two Bulgarian armies, towards Gerdelli and Kiremitli. It was stopped by the Sofia brigade and the 2nd Brigade of the 4th Division; at Gerdelli Dimitriev himself led elements of the 15th Lom Regiment into hand-to-hand fighting. In the west the Adrianople garrison, pressed by the 3rd and 10th Divisions, returned to the forts.",
    "units": [
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "suloglu",
@@ -1731,7 +1735,7 @@
     {
      "id": "bg_4div_2br",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μερ.",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "keramettin",
@@ -1740,7 +1744,7 @@
     {
      "id": "bg_15reg",
      "side": "bulgarian",
-     "name_el": "15ο Σύνταγμα (Λομ)",
+     "name_en": "15th Regt (Lom)",
      "type": "infantry",
      "echelon": "regiment",
      "at": "gerdeli",
@@ -1749,7 +1753,7 @@
     {
      "id": "bg_hq3",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "name_en": "3rd Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "gerdeli",
@@ -1758,7 +1762,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "inece",
@@ -1767,7 +1771,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "sofular",
@@ -1776,7 +1780,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "muratcali",
@@ -1785,7 +1789,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.04,
@@ -1795,7 +1799,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "erikler",
@@ -1804,7 +1808,7 @@
     {
      "id": "bg_5div_3br",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 5ης Μερ.",
+     "name_en": "3rd Bde, 5th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kofcaz",
@@ -1813,7 +1817,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.07,
@@ -1823,7 +1827,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 26.99,
@@ -1833,7 +1837,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "havsa",
@@ -1842,7 +1846,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "dolhan",
@@ -1851,7 +1855,7 @@
     {
      "id": "tr_edirne",
      "side": "turkish",
-     "name_el": "Φρουρά Αδριανούπολης",
+     "name_en": "Adrianople Garrison",
      "type": "infantry",
      "echelon": "group",
      "at": "edirne",
@@ -1860,7 +1864,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ανατ. Στρατιάς",
+     "name_en": "Eastern Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "kirk_kilisse",
@@ -1869,7 +1873,7 @@
     {
      "id": "tr_3hq",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα (Μαχμούτ Μουχτάρ)",
+     "name_en": "III Corps (Mahmud Muhtar)",
      "type": "hq",
      "echelon": "corps",
      "at": "petra",
@@ -1878,7 +1882,7 @@
     {
      "id": "tr_7div",
      "side": "turkish",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.15,
@@ -1888,7 +1892,7 @@
     {
      "id": "tr_8div",
      "side": "turkish",
-     "name_el": "8η Μεραρχία",
+     "name_en": "8th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kadikoy",
@@ -1897,7 +1901,7 @@
     {
      "id": "tr_9div",
      "side": "turkish",
-     "name_el": "9η Μεραρχία",
+     "name_en": "9th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "eskipolos",
@@ -1906,7 +1910,7 @@
     {
      "id": "tr_afyon",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "name_en": "Afyon Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "petra",
@@ -1915,7 +1919,7 @@
     {
      "id": "tr_fort_r",
      "side": "turkish",
-     "name_el": "Οχυρό Ρακλίτσας",
+     "name_en": "Raklitsa Fort",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_raklitsa",
@@ -1924,7 +1928,7 @@
     {
      "id": "tr_fort_s",
      "side": "turkish",
-     "name_el": "Οχυρό Σκοπού",
+     "name_en": "Skopos Fort",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_skopos",
@@ -1950,7 +1954,7 @@
        41.62
       ]
      ],
-     "desc_el": "Το πρωί της 10ης το Α΄ Σώμα εγκατέλειψε το Σελιολού και υποχώρησε σε αταξία νότια, από το Κιουκιουλέρ προς τη Γενιτζέ."
+     "desc_en": "On the morning of the 10th the I Corps abandoned Seliolu and retreated in disorder southwards, from Küküler towards Yenice."
     },
     {
      "unit": "tr_4corps",
@@ -1960,7 +1964,7 @@
       "geckinli",
       "havsa"
      ],
-     "desc_el": "Τα τμήματα του Δ΄ Σώματος συμπτύχθηκαν από το Γκετσκινλί πίσω στη Χάφσα."
+     "desc_en": "The elements of the IV Corps fell back from Geçkinli to Havsa."
     },
     {
      "unit": "bg_cav",
@@ -1970,7 +1974,7 @@
       "keramettin",
       "inece"
      ],
-     "desc_el": "Η Μεραρχία Ιππικού όρμησε νότια από το Κιρεμιτλί και πήρε τη Γενιτζέ με τα οχυρωμένα υψώματά της, όπου κατέκοψε περίπου 600 Οθωμανούς."
+     "desc_en": "The Cavalry Division charged south from Kiremitli and took Yenice with its fortified heights, where it cut down about 600 Ottomans."
     },
     {
      "unit": "tr_2corps",
@@ -1981,7 +1985,7 @@
       "dolhan",
       "gerdeli"
      ],
-     "desc_el": "Το Β΄ Σώμα κινήθηκε από το Κογιούν Μπαμπά μέσω Ντολχάν προς το Γκερντελί, για να χωθεί στο κενό ανάμεσα στις δύο βουλγαρικές στρατιές· εκεί σταμάτησε."
+     "desc_en": "The II Corps moved from Koyunbaba via Dolhan towards Gerdelli, to push into the gap between the two Bulgarian armies; there it was stopped."
     },
     {
      "unit": "bg_15reg",
@@ -1997,7 +2001,7 @@
        41.7355
       ]
      ],
-     "desc_el": "Τμήματα του 15ου Συντάγματος, με επικεφαλής τον ίδιο τον Δημητρίεφ, χτύπησαν από το Κιρεμιτλί στο Γκερντελί και σε μάχη σώμα με σώμα σταμάτησαν τους Οθωμανούς."
+     "desc_en": "Elements of the 15th Regiment, led by Dimitriev himself, struck from Kiremitli at Gerdelli and stopped the Ottomans in hand-to-hand fighting."
     },
     {
      "unit": "tr_edirne",
@@ -2007,7 +2011,7 @@
       "sofular",
       "edirne"
      ],
-     "desc_el": "Πιεσμένη από την 3η και τη 10η βουλγαρική Μεραρχία, η φρουρά γύρισε από το Σοφουλάρ στα οχυρά της Αδριανούπολης."
+     "desc_en": "Pressed by the Bulgarian 3rd and 10th Divisions, the garrison returned from Sofular to the forts of Adrianople."
     },
     {
      "unit": "bg_3div",
@@ -2017,7 +2021,7 @@
       "kayapa",
       "sofular"
      ],
-     "desc_el": "Η 3η Μεραρχία ακολούθησε τη φρουρά που υποχωρούσε, από το Καγιαπά ως το Σοφουλάρ."
+     "desc_en": "The 3rd Division followed the retreating garrison, from Kayapa to Sofular."
     },
     {
      "unit": "bg_10div",
@@ -2027,7 +2031,7 @@
       "buyunlu",
       "muratcali"
      ],
-     "desc_el": "Η 10η Μεραρχία βγήκε από την εφεδρεία στο Μπουγιουνλού και προχώρησε στο Μουρατσαλί, πιέζοντας με την 3η τη φρουρά της Αδριανούπολης."
+     "desc_en": "The 10th Division came out of reserve at Buyunlu and advanced to Muratçalı, pressing the Adrianople garrison together with the 3rd."
     }
    ],
    "lines": [
@@ -2148,14 +2152,14 @@
   {
    "date_os": "1912-10-10",
    "time": "05:30",
-   "time_el": "05:30–17:00, 10 Οκτωβρίου",
-   "title_el": "Η Πέτρα πέφτει",
-   "text_el": "Στο κέντρο οι Βούλγαροι χτύπησαν από τα χαράματα. Η εφεδρική Μεραρχία Αφιόν λύγισε μετά τις 05:30 και στις 07:30 έφεδροι έτρεχαν προς τα πίσω, ενώ ο Μαχμούτ Μουχτάρ προσπαθούσε να τους σταματήσει με το σπαθί. Η 4η Μεραρχία πήρε το ύψωμα και το χωριό Εσκίπολος και στις 14:00 το Γ΄ Σώμα διέταξε σύμπτυξη. Γύρω στις 14:30 η 7η οθωμανική Μεραρχία αντεπιτέθηκε βόρεια από τα οχυρά και ανέκοψε για λίγο την προέλαση, αλλά οι βουλγαρικές εφεδρείες, η 3η Ταξιαρχία της 5ης και η 2η της 6ης Μεραρχίας, έσπασαν την αντίσταση. Η 5η Μεραρχία πήρε τα υψώματα του Καρακότς. Γύρω στις 17:00 ξέσπασε πανικός. Η Πέτρα έπεσε μαζί με τις αποσκευές του Γ΄ Σώματος και εκεί διανυκτέρευσε ο Δημητρίεφ.",
+   "time_en": "05:30–17:00, 10 October",
+   "title_en": "Petra falls",
+   "text_en": "In the centre the Bulgarians struck from daybreak. The Afyon Reserve Division broke after 05:30 and at 07:30 reservists were running to the rear, while Mahmud Muhtar tried to stop them with his sword. The 4th Division took the height and village of Eskipolos and at 14:00 the III Corps ordered a withdrawal. At around 14:30 the Ottoman 7th Division counter-attacked northwards from the forts and briefly checked the advance, but the Bulgarian reserves, the 3rd Brigade of the 5th and the 2nd of the 6th Division, broke the resistance. The 5th Division took the heights of Karakoç. At around 17:00 panic broke out. Petra fell along with the baggage of the III Corps, and Dimitriev spent the night there.",
    "units": [
     {
      "id": "bg_hq3",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "name_en": "3rd Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "petra",
@@ -2164,7 +2168,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "petra",
@@ -2173,7 +2177,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "karakoc",
@@ -2182,7 +2186,7 @@
     {
      "id": "bg_5div_3br",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 5ης Μερ.",
+     "name_en": "3rd Bde, 5th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kadikoy",
@@ -2191,7 +2195,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.1,
@@ -2201,7 +2205,7 @@
     {
      "id": "bg_6div_2br",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 6ης Μερ.",
+     "name_en": "2nd Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 27.16,
@@ -2211,7 +2215,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "suloglu",
@@ -2220,7 +2224,7 @@
     {
      "id": "bg_4div_2br",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μερ.",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "keramettin",
@@ -2229,7 +2233,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "inece",
@@ -2238,7 +2242,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "sofular",
@@ -2247,7 +2251,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "muratcali",
@@ -2256,7 +2260,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ανατ. Στρατιάς",
+     "name_en": "Eastern Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "kirk_kilisse",
@@ -2265,7 +2269,7 @@
     {
      "id": "tr_3hq",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα (Μαχμούτ Μουχτάρ)",
+     "name_en": "III Corps (Mahmud Muhtar)",
      "type": "hq",
      "echelon": "corps",
      "at": "fort_raklitsa",
@@ -2274,7 +2278,7 @@
     {
      "id": "tr_7div",
      "side": "turkish",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "raklitsa",
@@ -2283,7 +2287,7 @@
     {
      "id": "tr_8div",
      "side": "turkish",
-     "name_el": "8η Μεραρχία",
+     "name_en": "8th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kirk_kilisse",
@@ -2292,7 +2296,7 @@
     {
      "id": "tr_9div",
      "side": "turkish",
-     "name_el": "9η Μεραρχία",
+     "name_en": "9th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "fort_raklitsa",
@@ -2301,7 +2305,7 @@
     {
      "id": "tr_afyon",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "name_en": "Afyon Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "koyunbaba",
@@ -2310,7 +2314,7 @@
     {
      "id": "tr_fort_r",
      "side": "turkish",
-     "name_el": "Οχυρό Ρακλίτσας",
+     "name_en": "Raklitsa Fort",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_raklitsa",
@@ -2319,7 +2323,7 @@
     {
      "id": "tr_fort_s",
      "side": "turkish",
-     "name_el": "Οχυρό Σκοπού",
+     "name_en": "Skopos Fort",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_skopos",
@@ -2328,7 +2332,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "dolhan",
@@ -2337,7 +2341,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 26.99,
@@ -2347,7 +2351,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "havsa",
@@ -2356,7 +2360,7 @@
     {
      "id": "tr_edirne",
      "side": "turkish",
-     "name_el": "Φρουρά Αδριανούπολης",
+     "name_en": "Adrianople Garrison",
      "type": "infantry",
      "echelon": "group",
      "at": "edirne",
@@ -2372,7 +2376,7 @@
       "eskipolos",
       "petra"
      ],
-     "desc_el": "Από τα χαράματα της 10ης η 4η Μεραρχία πήρε το ύψωμα και το χωριό Εσκίπολος και προχώρησε στην Πέτρα, που έπεσε γύρω στις 17:00 με τις αποσκευές του Γ΄ Σώματος."
+     "desc_en": "From daybreak on the 10th the 4th Division took the height and village of Eskipolos and advanced to Petra, which fell at around 17:00 with the baggage of the III Corps."
     },
     {
      "unit": "bg_5div",
@@ -2383,7 +2387,7 @@
       "kadikoy",
       "karakoc"
      ],
-     "desc_el": "Η 5η Μεραρχία προχώρησε από το Ερικλέρ μέσω Καντίκιοϊ και κατέλαβε τα υψώματα του Καρακότς, βόρεια της πόλης."
+     "desc_en": "The 5th Division advanced from Erikler via Kadıköy and captured the heights of Karakoç, north of the town."
     },
     {
      "unit": "bg_5div_3br",
@@ -2393,7 +2397,7 @@
       "kofcaz",
       "kadikoy"
      ],
-     "desc_el": "Η 3η Ταξιαρχία της 5ης Μεραρχίας βγήκε από την εφεδρεία στο Κοφτσάζ και ρίχτηκε στο Καντίκιοϊ, όπου βοήθησε να σπάσει η οθωμανική αντίσταση."
+     "desc_en": "The 3rd Brigade of the 5th Division came out of reserve at Kofçaz and was thrown in at Kadıköy, where it helped to break the Ottoman resistance."
     },
     {
      "unit": "bg_6div_2br",
@@ -2409,7 +2413,7 @@
        41.795
       ]
      ],
-     "desc_el": "Η 2η Ταξιαρχία της 6ης Μεραρχίας χτύπησε νότια προς τη Ρακλίτσα και, μαζί με την 3η της 5ης, έσπασε την αντίσταση μετά την αντεπίθεση της 7ης οθωμανικής."
+     "desc_en": "The 2nd Brigade of the 6th Division struck south towards Raklitsa and, together with the 3rd of the 5th, broke the resistance after the counter-attack of the Ottoman 7th."
     },
     {
      "unit": "tr_7div",
@@ -2425,7 +2429,7 @@
        41.805
       ]
      ],
-     "desc_el": "Γύρω στις 14:30 η 7η Μεραρχία αντεπιτέθηκε βόρεια από τα οχυρά της Ρακλίτσας και ανέκοψε για λίγο την προέλαση, ώσπου την ανέτρεψαν οι βουλγαρικές εφεδρείες."
+     "desc_en": "At around 14:30 the 7th Division counter-attacked northwards from the forts of Raklitsa and briefly checked the advance, until the Bulgarian reserves overthrew it."
     },
     {
      "unit": "tr_9div",
@@ -2445,7 +2449,7 @@
        41.744
       ]
      ],
-     "desc_el": "Χάνοντας τον Εσκίπολο, η 9η Μεραρχία συμπτύχθηκε μετά τις 14:00 νότια, πέρα από την Πέτρα, ως το οχυρό της Ρακλίτσας."
+     "desc_en": "Losing Eskipolos, the 9th Division fell back southwards after 14:00, beyond Petra, as far as Raklitsa Fort."
     },
     {
      "unit": "tr_afyon",
@@ -2455,7 +2459,7 @@
       "petra",
       "koyunbaba"
      ],
-     "desc_el": "Η Μεραρχία Αφιόν λύγισε μετά τις 05:30· από τις 07:30 οι έφεδροί της έτρεχαν από την Πέτρα προς το Κογιούν Μπαμπά, παρά τις προσπάθειες του Μαχμούτ Μουχτάρ."
+     "desc_en": "The Afyon Division broke after 05:30; from 07:30 its reservists were running from Petra towards Koyunbaba, despite the efforts of Mahmud Muhtar."
     },
     {
      "unit": "tr_8div",
@@ -2465,7 +2469,7 @@
       "kadikoy",
       "kirk_kilisse"
      ],
-     "desc_el": "Με τη διαταγή σύμπτυξης των 14:00 η 8η Μεραρχία γύρισε από το Καντίκιοϊ στις Σαράντα Εκκλησιές."
+     "desc_en": "On the withdrawal order of 14:00 the 8th Division went back from Kadıköy to Kirk Kilisse."
     }
    ],
    "lines": [
@@ -2564,14 +2568,14 @@
   },
   {
    "date_os": "1912-10-10",
-   "time_el": "νύχτα 10 προς 11 Οκτωβρίου",
-   "title_el": "Πανικός και φυγή μέσα στη νύχτα",
-   "text_el": "Το βράδυ η σύμπτυξη έγινε φυγή. Στους δρόμους των Σαράντα Εκκλησιών πυροβόλα και κάρα έκλεισαν το πέρασμα, στρατιώτες κατέλαβαν με τη βία τα τρένα του σταθμού και οι φάλαγγες χύθηκαν νότια μέσα στη βροχή: άλλες από το Καβακλί προς το Μπαμπαεσκί, άλλες προς το Μπουναρχισάρ. Ο δρόμος γέμισε εγκαταλειμμένα πυροβόλα, άμαξες και κιβώτια πυρομαχικών· μόνο το Γ΄ Σώμα έχασε 55 πυροβόλα. Την αιτία του πανικού κανείς δεν την έμαθε: ένας βουλγαρικός λόχος στις παρυφές της πόλης, οι φυγάδες από το Σελιολού, ο φόβος για το ιππικό στη Γενιτζέ. Έλληνες κάτοικοι διηγήθηκαν ότι στους δρόμους ακουγόταν συχνά «Γρήγορα, έρχεται το ιππικό!». Οι Βούλγαροι, σταματημένοι τρία με πέντε χιλιόμετρα έξω από την πόλη, δεν κατάλαβαν τίποτα.",
+   "time_en": "night of 10–11 October",
+   "title_en": "Panic and flight in the night",
+   "text_en": "In the evening the withdrawal turned into flight. In the streets of Kirk Kilisse guns and carts blocked the way, soldiers seized the trains at the station by force and the columns poured south in the rain: some from Kavaklı towards Babaeski, others towards Pınarhisar. The road filled with abandoned guns, wagons and ammunition boxes; the III Corps alone lost 55 guns. No one ever learned the cause of the panic: a Bulgarian company on the outskirts of the town, the fugitives from Seliolu, fear of the cavalry at Yenice. Greek inhabitants related that the cry “Quick, the cavalry is coming!” was often heard in the streets. The Bulgarians, halted three to five kilometres outside the town, noticed nothing.",
    "units": [
     {
      "id": "bg_hq3",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "name_en": "3rd Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "petra",
@@ -2580,7 +2584,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "petra",
@@ -2589,7 +2593,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "karakoc",
@@ -2598,7 +2602,7 @@
     {
      "id": "bg_5div_3br",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 5ης Μερ.",
+     "name_en": "3rd Bde, 5th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kadikoy",
@@ -2607,7 +2611,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.1,
@@ -2617,7 +2621,7 @@
     {
      "id": "bg_6div_2br",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 6ης Μερ.",
+     "name_en": "2nd Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 27.16,
@@ -2627,7 +2631,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "suloglu",
@@ -2636,7 +2640,7 @@
     {
      "id": "bg_4div_2br",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μερ.",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "keramettin",
@@ -2645,7 +2649,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "inece",
@@ -2654,7 +2658,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "sofular",
@@ -2663,7 +2667,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "muratcali",
@@ -2672,7 +2676,7 @@
     {
      "id": "tr_7div",
      "side": "turkish",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kizilcikdere",
@@ -2681,7 +2685,7 @@
     {
      "id": "tr_8div",
      "side": "turkish",
-     "name_el": "8η Μεραρχία",
+     "name_en": "8th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.37,
@@ -2691,7 +2695,7 @@
     {
      "id": "tr_9div",
      "side": "turkish",
-     "name_el": "9η Μεραρχία",
+     "name_en": "9th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kavakli",
@@ -2700,7 +2704,7 @@
     {
      "id": "tr_afyon",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "name_en": "Afyon Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.13,
@@ -2710,7 +2714,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "kavakli",
@@ -2719,7 +2723,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "babaeski",
@@ -2728,7 +2732,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "havsa",
@@ -2737,7 +2741,7 @@
     {
      "id": "tr_edirne",
      "side": "turkish",
-     "name_el": "Φρουρά Αδριανούπολης",
+     "name_en": "Adrianople Garrison",
      "type": "infantry",
      "echelon": "group",
      "at": "edirne",
@@ -2754,7 +2758,7 @@
       "kizilcikdere",
       "pinarhisar"
      ],
-     "desc_el": "Τη νύχτα της 10ης προς 11η η 7η Μεραρχία έφυγε από την πόλη μέσα στη βροχή, από το Κιζιλτζίκ Ντερέ προς το Μπουναρχισάρ, αφήνοντας πυροβόλα και κάρα στον δρόμο."
+     "desc_en": "On the night of 10–11 the 7th Division fled the town in the rain, from Kızılcıkdere towards Pınarhisar, leaving guns and carts on the road."
     },
     {
      "unit": "tr_9div",
@@ -2765,7 +2769,7 @@
       "kavakli",
       "babaeski"
      ],
-     "desc_el": "Η 9η Μεραρχία χύθηκε νότια με τις φάλαγγες της φυγής, από το Καβακλί προς το Μπαμπαεσκί."
+     "desc_en": "The 9th Division poured south with the fleeing columns, from Kavaklı towards Babaeski."
     },
     {
      "unit": "tr_2corps",
@@ -2776,7 +2780,7 @@
       "koyunbaba",
       "kavakli"
      ],
-     "desc_el": "Το Β΄ Σώμα συμπτύχθηκε από το Ντολχάν μέσω Κογιούν Μπαμπά πίσω στο Καβακλί, πάνω στον δρόμο της υποχώρησης."
+     "desc_en": "The II Corps fell back from Dolhan via Koyunbaba to Kavaklı, on the road of the retreat."
     },
     {
      "unit": "tr_afyon",
@@ -2792,7 +2796,7 @@
        41.55
       ]
      ],
-     "desc_el": "Τα υπολείμματα της Μεραρχίας Αφιόν συνέχισαν τη φυγή από το Κογιούν Μπαμπά νότια, προς το Καβακλί."
+     "desc_en": "The remnants of the Afyon Division continued their flight from Koyunbaba southwards, towards Kavaklı."
     }
    ],
    "lines": [
@@ -2881,14 +2885,14 @@
   {
    "date_os": "1912-10-11",
    "time": "11:30",
-   "time_el": "πρωί ως μεσημέρι 11 Οκτωβρίου",
-   "title_el": "Οι Βούλγαροι μπαίνουν στις Σαράντα Εκκλησιές",
-   "text_el": "Το πρωί της 11ης Οκτωβρίου τα βουλγαρικά πυροβόλα άνοιξαν πυρ και δεν πήραν σχεδόν καμία απάντηση. Περίπολοι βρήκαν τα οχυρά και την πόλη άδεια. Γύρω στις 11:30 η 6η Μεραρχία μπήκε στις Σαράντα Εκκλησιές με επικεφαλής τον Δημητρίεφ, ενώ χτυπούσαν οι καμπάνες. Η 4η και η 5η Μεραρχία πέρασαν δυτικά και ανατολικά της πόλης και το μεσημέρι συνάντησαν οθωμανικές οπισθοφυλακές στη γραμμή Καβακλί–Σκοπού, όπου η 3η Στρατιά σταμάτησε. Η 1η Στρατιά έμεινε γύρω από το Σελιολού. Τα δύο οχυρά της πόλης, της Ρακλίτσας και του Σκοπού, πέρασαν αμαχητί στους Βουλγάρους και αργότερα μετονομάστηκαν «Φερδινάνδος» και «Βουλγαρία».",
+   "time_en": "morning to midday, 11 October",
+   "title_en": "The Bulgarians enter Kirk Kilisse",
+   "text_en": "On the morning of 11 October the Bulgarian guns opened fire and received almost no reply. Patrols found the forts and the town empty. At around 11:30 the 6th Division entered Kirk Kilisse with Dimitriev at its head, while the bells rang. The 4th and 5th Divisions passed west and east of the town and at midday met Ottoman rearguards on the Kavaklı–Skopos line, where the 3rd Army halted. The 1st Army stayed around Seliolu. The town's two forts, Raklitsa and Skopos, passed to the Bulgarians without a fight and were later renamed “Ferdinand” and “Bulgaria”.",
    "units": [
     {
      "id": "bg_hq3",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "name_en": "3rd Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "kirk_kilisse",
@@ -2897,7 +2901,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kirk_kilisse",
@@ -2906,7 +2910,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.17,
@@ -2916,7 +2920,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "uskup",
@@ -2925,7 +2929,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "suloglu",
@@ -2934,7 +2938,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "geckinli",
@@ -2943,7 +2947,7 @@
     {
      "id": "bg_4div_2br",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μερ.",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "keramettin",
@@ -2952,7 +2956,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "inece",
@@ -2961,7 +2965,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "sofular",
@@ -2970,7 +2974,7 @@
     {
      "id": "tr_rear",
      "side": "turkish",
-     "name_el": "Οθωμ. οπισθοφυλακές",
+     "name_en": "Ottoman rearguards",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kavakli",
@@ -2979,7 +2983,7 @@
     {
      "id": "tr_7div",
      "side": "turkish",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "pinarhisar",
@@ -2988,7 +2992,7 @@
     {
      "id": "tr_8div",
      "side": "turkish",
-     "name_el": "8η Μεραρχία",
+     "name_en": "8th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "pinarhisar",
@@ -2997,7 +3001,7 @@
     {
      "id": "tr_9div",
      "side": "turkish",
-     "name_el": "9η Μεραρχία",
+     "name_en": "9th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "babaeski",
@@ -3006,7 +3010,7 @@
     {
      "id": "tr_afyon",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "name_en": "Afyon Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "babaeski",
@@ -3015,7 +3019,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.12,
@@ -3025,7 +3029,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "babaeski",
@@ -3034,7 +3038,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "havsa",
@@ -3043,7 +3047,7 @@
     {
      "id": "tr_edirne",
      "side": "turkish",
-     "name_el": "Φρουρά Αδριανούπολης",
+     "name_en": "Adrianople Garrison",
      "type": "infantry",
      "echelon": "group",
      "at": "edirne",
@@ -3069,7 +3073,7 @@
        41.7347
       ]
      ],
-     "desc_el": "Το πρωί της 11ης η 6η Μεραρχία προχώρησε μέσω Καρακότς και γύρω στις 11:30 μπήκε στις άδειες Σαράντα Εκκλησιές, με επικεφαλής τον Δημητρίεφ."
+     "desc_en": "On the morning of the 11th the 6th Division advanced via Karakoç and at around 11:30 entered the empty Kirk Kilisse, with Dimitriev at its head."
     },
     {
      "unit": "bg_4div",
@@ -3089,7 +3093,7 @@
        41.685
       ]
      ],
-     "desc_el": "Η 4η Μεραρχία πέρασε δυτικά της πόλης, από την Πέτρα μέσω Κογιούν Μπαμπά προς το Καβακλί, όπου το μεσημέρι βρήκε οθωμανικές οπισθοφυλακές."
+     "desc_en": "The 4th Division passed west of the town, from Petra via Koyunbaba towards Kavaklı, where at midday it found Ottoman rearguards."
     },
     {
      "unit": "bg_5div",
@@ -3109,7 +3113,7 @@
        41.7355
       ]
      ],
-     "desc_el": "Η 5η Μεραρχία πέρασε ανατολικά της πόλης, από το Καρακότς ως τον Σκοπό, και σταμάτησε στη γραμμή Καβακλί–Σκοπού."
+     "desc_en": "The 5th Division passed east of the town, from Karakoç to Skopos, and halted on the Kavaklı–Skopos line."
     },
     {
      "unit": "bg_10div",
@@ -3119,7 +3123,7 @@
       "muratcali",
       "geckinli"
      ],
-     "desc_el": "Η 10η Μεραρχία προχώρησε από το Μουρατσαλί στο Γκετσκινλί, ενώ η 1η Στρατιά έμενε γύρω από το Σελιολού."
+     "desc_en": "The 10th Division advanced from Muratçalı to Geçkinli, while the 1st Army remained around Seliolu."
     },
     {
      "unit": "tr_2corps",
@@ -3135,7 +3139,7 @@
        41.55
       ]
      ],
-     "desc_el": "Πίσω από τις οπισθοφυλακές του Καβακλί, το Β΄ Σώμα συνέχισε την υποχώρηση νότια, προς το Μπαμπαεσκί."
+     "desc_en": "Behind the rearguards at Kavaklı, the II Corps continued its retreat southwards, towards Babaeski."
     }
    ],
    "lines": [
@@ -3218,14 +3222,14 @@
   },
   {
    "date_os": "1912-10-12",
-   "time_el": "12–13 Οκτωβρίου",
-   "title_el": "Ο απολογισμός",
-   "text_el": "Οι Βούλγαροι είχαν πάρει 50 έως 58 πυροβόλα, δύο αεροπλάνα, μεγάλες αποθήκες και περίπου 2.000 αιχμαλώτους. Οι Οθωμανοί έχασαν ακόμη 1.000 με 1.500 άνδρες νεκρούς και τραυματίες. Οι βουλγαρικές απώλειες δίνονται από 532 νεκρούς και 1.420 τραυματίες μόνο για την 3η Στρατιά ως 887 νεκρούς, 4.034 τραυματίες και 824 αγνοούμενους συνολικά. Στις 12 Οκτωβρίου ο Αμπντουλάχ πασάς έγραψε ότι ο στρατός δεν μπορούσε να συνεχίσει τον πόλεμο σε αυτή την κατάσταση και πρότεινε διπλωματική λύση. Οι κουρασμένοι Βούλγαροι, με τους δρόμους λάσπη και τον ανεφοδιασμό πίσω, έμειναν τρεις μέρες στη γραμμή Καβακλί–Σκοπού. Οι Οθωμανοί ανασυντάχθηκαν, το Γ΄ Σώμα δυτικά της Βιζύης, το Β΄ και το Δ΄ στο Μπαμπαεσκί, σε νέα γραμμή Λουλεμπουργάς–Μπουναρχισάρ. Η Αδριανούπολη είχε αποκοπεί.",
+   "time_en": "12–13 October",
+   "title_en": "The reckoning",
+   "text_en": "The Bulgarians had taken 50 to 58 guns, two aeroplanes, large depots and about 2,000 prisoners. The Ottomans lost a further 1,000 to 1,500 men killed and wounded. Bulgarian losses are given as anything from 532 killed and 1,420 wounded for the 3rd Army alone to 887 killed, 4,034 wounded and 824 missing in total. On 12 October Abdullah Pasha wrote that the army could not continue the war in this state and proposed a diplomatic solution. The tired Bulgarians, with the roads turned to mud and their supplies behind, stayed for three days on the Kavaklı–Skopos line. The Ottomans regrouped, the III Corps west of Vize, the II and IV at Babaeski, on a new Lule Burgas–Pınarhisar line. Adrianople had been cut off.",
    "units": [
     {
      "id": "bg_hq3",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 3ης Στρατιάς",
+     "name_en": "3rd Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "kirk_kilisse",
@@ -3234,7 +3238,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kirk_kilisse",
@@ -3243,7 +3247,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kavakli",
@@ -3252,7 +3256,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "uskup",
@@ -3261,7 +3265,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "suloglu",
@@ -3270,7 +3274,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "geckinli",
@@ -3279,7 +3283,7 @@
     {
      "id": "bg_4div_2br",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μερ.",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "keramettin",
@@ -3288,7 +3292,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "inece",
@@ -3297,7 +3301,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "sofular",
@@ -3306,7 +3310,7 @@
     {
      "id": "tr_7div",
      "side": "turkish",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.66,
@@ -3316,7 +3320,7 @@
     {
      "id": "tr_8div",
      "side": "turkish",
-     "name_el": "8η Μεραρχία",
+     "name_en": "8th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.66,
@@ -3326,7 +3330,7 @@
     {
      "id": "tr_9div",
      "side": "turkish",
-     "name_el": "9η Μεραρχία",
+     "name_en": "9th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.66,
@@ -3336,7 +3340,7 @@
     {
      "id": "tr_afyon",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Αφιόν",
+     "name_en": "Afyon Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.66,
@@ -3346,7 +3350,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "kavakdere",
@@ -3355,7 +3359,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "babaeski",
@@ -3364,7 +3368,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "babaeski",
@@ -3373,7 +3377,7 @@
     {
      "id": "tr_edirne",
      "side": "turkish",
-     "name_el": "Φρουρά Αδριανούπολης",
+     "name_en": "Adrianople Garrison",
      "type": "infantry",
      "echelon": "group",
      "at": "edirne",
@@ -3395,7 +3399,7 @@
        41.585
       ]
      ],
-     "desc_el": "Η 7η Μεραρχία πήγε από το Μπουναρχισάρ στον χώρο ανασυγκρότησης του Γ΄ Σώματος, δυτικά της Βιζύης."
+     "desc_en": "The 7th Division went from Pınarhisar to the reorganisation area of the III Corps, west of Vize."
     },
     {
      "unit": "tr_9div",
@@ -3411,7 +3415,7 @@
        41.585
       ]
      ],
-     "desc_el": "Η 9η Μεραρχία στράφηκε από το Μπαμπαεσκί ανατολικά, για να ενωθεί με το Γ΄ Σώμα δυτικά της Βιζύης."
+     "desc_en": "The 9th Division turned east from Babaeski, to join the III Corps west of Vize."
     },
     {
      "unit": "tr_4corps",
@@ -3421,7 +3425,7 @@
       "havsa",
       "babaeski"
      ],
-     "desc_el": "Το Δ΄ Σώμα άφησε τη Χάφσα και πέρασε νότια στο Μπαμπαεσκί, στη νέα γραμμή Λουλεμπουργάς–Μπουναρχισάρ."
+     "desc_en": "The IV Corps left Havsa and moved south to Babaeski, on the new Lule Burgas–Pınarhisar line."
     },
     {
      "unit": "tr_1corps",
@@ -3431,7 +3435,7 @@
       "babaeski",
       "kavakdere"
      ],
-     "desc_el": "Το Α΄ Σώμα, διαλυμένο από το Σελιολού, συγκεντρώθηκε πίσω από το Μπαμπαεσκί, στο Καβάκ Ντερέ, για να ανασυνταχθεί."
+     "desc_en": "The I Corps, broken up since Seliolu, gathered behind Babaeski, at Kavakdere, to reorganise."
     }
    ],
    "lines": [
@@ -3526,31 +3530,31 @@
  ],
  "sources": [
   {
-   "title": "Philip Howell, The Campaign in Thrace 1912 (1913), διαλέξεις στο Camberley: πορεία της 3ης Στρατιάς, μάχες 22–24 Οκτ. ν.η. (archive.org, πλήρες κείμενο)",
+   "title": "Philip Howell, The Campaign in Thrace 1912 (1913), lectures at Camberley: march of the 3rd Army, battles of 22–24 Oct. NS (archive.org, full text)",
    "url": "https://archive.org/details/the-campaign-in-thrace-1912"
   },
   {
-   "title": "G. von Hochwächter, Au feu avec les Turcs: journal d'opérations (1913, μτφρ. Minart), ημερολόγιο του επιτελείου του Μαχμούτ Μουχτάρ πασά (archive.org, πλήρες κείμενο)",
+   "title": "G. von Hochwächter, Au feu avec les Turcs: journal d'opérations (1913, trans. Minart), diary from the staff of Mahmud Muhtar Pasha (archive.org, full text)",
    "url": "https://archive.org/details/aufeuaveclesturc00hoch"
   },
   {
-   "title": "Wikipedia: Battle of Kirk Kilisse (κυρίως κατά Markov 2012)",
+   "title": "Wikipedia: Battle of Kirk Kilisse (mainly after Markov 2012)",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Kirk_Kilisse"
   },
   {
-   "title": "Уикипедия: Лозенградска операция",
-   "url": "https://bg.wikipedia.org/wiki/Лозенградска_операция"
+   "title": "Uikipediya: Lozengradska operatsiya",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%B5%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0_%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F"
   },
   {
    "title": "Vikipedi: Kırkkilise Muharebesi",
-   "url": "https://tr.wikipedia.org/wiki/Kırkkilise_Muharebesi"
+   "url": "https://tr.wikipedia.org/wiki/K%C4%B1rkkilise_Muharebesi"
   },
   {
-   "title": "Википедия: Лозенградская операция",
-   "url": "https://ru.wikipedia.org/wiki/Лозенградская_операция"
+   "title": "Vikipediya: Lozengradskaya operatsiya",
+   "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%B5%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F"
   },
   {
-   "title": "Wikipedia: Third Army (Bulgaria), 23 έναντι 48 ταγμάτων (κατά Erickson 2003)",
+   "title": "Wikipedia: Third Army (Bulgaria), 23 against 48 battalions (after Erickson 2003)",
    "url": "https://en.wikipedia.org/wiki/Third_Army_(Bulgaria)"
   },
   {
@@ -3562,243 +3566,241 @@
    "url": "https://en.wikipedia.org/wiki/Eastern_Army_(Ottoman_Empire)"
   },
   {
-   "title": "Уикипедия: Балканска война (διάταξη των στρατιών)",
-   "url": "https://bg.wikipedia.org/wiki/Балканска_война"
+   "title": "Bulgarian Wikipedia: Balkan War (order of battle of the armies)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D0%B2%D0%BE%D0%B9%D0%BD%D0%B0"
   },
   {
-   "title": "Уикипедия: Първа пехотна софийска дивизия",
-   "url": "https://bg.wikipedia.org/wiki/Първа_пехотна_софийска_дивизия"
+   "title": "Uikipediya: Parva pehotna sofiyska diviziya",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9F%D1%8A%D1%80%D0%B2%D0%B0_%D0%BF%D0%B5%D1%85%D0%BE%D1%82%D0%BD%D0%B0_%D1%81%D0%BE%D1%84%D0%B8%D0%B9%D1%81%D0%BA%D0%B0_%D0%B4%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D1%8F"
   },
   {
-   "title": "Уикипедия: Четвърта пехотна преславска дивизия",
-   "url": "https://bg.wikipedia.org/wiki/Четвърта_пехотна_преславска_дивизия"
+   "title": "Uikipediya: Chetvarta pehotna preslavska diviziya",
+   "url": "https://bg.wikipedia.org/wiki/%D0%A7%D0%B5%D1%82%D0%B2%D1%8A%D1%80%D1%82%D0%B0_%D0%BF%D0%B5%D1%85%D0%BE%D1%82%D0%BD%D0%B0_%D0%BF%D1%80%D0%B5%D1%81%D0%BB%D0%B0%D0%B2%D1%81%D0%BA%D0%B0_%D0%B4%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D1%8F"
   },
   {
-   "title": "Уикипедия: Пета пехотна дунавска дивизия",
-   "url": "https://bg.wikipedia.org/wiki/Пета_пехотна_дунавска_дивизия"
+   "title": "Uikipediya: Peta pehotna dunavska diviziya",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0_%D0%BF%D0%B5%D1%85%D0%BE%D1%82%D0%BD%D0%B0_%D0%B4%D1%83%D0%BD%D0%B0%D0%B2%D1%81%D0%BA%D0%B0_%D0%B4%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D1%8F"
   },
   {
-   "title": "Уикипедия: Шеста пехотна бдинска дивизия",
-   "url": "https://bg.wikipedia.org/wiki/Шеста_пехотна_бдинска_дивизия"
+   "title": "Uikipediya: Shesta pehotna bdinska diviziya",
+   "url": "https://bg.wikipedia.org/wiki/%D0%A8%D0%B5%D1%81%D1%82%D0%B0_%D0%BF%D0%B5%D1%85%D0%BE%D1%82%D0%BD%D0%B0_%D0%B1%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B0_%D0%B4%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D1%8F"
   },
   {
-   "title": "Уикипедия: Първи пехотен софийски полк (Σελιολού–Γκετσκινλί, απώλειες)",
-   "url": "https://bg.wikipedia.org/wiki/Първи_пехотен_софийски_полк"
+   "title": "Bulgarian Wikipedia: First Sofia Infantry Regiment (Seliolu–Geçkinli, losses)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8_%D0%BF%D0%B5%D1%85%D0%BE%D1%82%D0%B5%D0%BD_%D1%81%D0%BE%D1%84%D0%B8%D0%B9%D1%81%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BB%D0%BA"
   },
   {
-   "title": "Уикипедия: Лозенград (околия), Селиолу (околия), Кофчаз (околия): παλιά και σημερινά ονόματα χωριών",
-   "url": "https://bg.wikipedia.org/wiki/Лозенград_(околия)"
+   "title": "Bulgarian Wikipedia: Lozengrad (district), Selioglu (district), Kofçaz (district): old and present village names",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%B5%D0%BD%D0%B3%D1%80%D0%B0%D0%B4_(%D0%BE%D0%BA%D0%BE%D0%BB%D0%B8%D1%8F)"
   },
   {
    "title": "Bulgarian Artillery: The forts of Lozengrad",
    "url": "https://bulgarianartillery.it/Bulgarian Artillery 1/Testi/T_Lozengrad.htm"
   },
   {
-   "title": "Bulgarian Artillery: Turkish guns (55 πυροβόλα του Γ΄ Σώματος)",
+   "title": "Bulgarian Artillery: Turkish guns (55 guns of the III Corps)",
    "url": "https://bulgarianartillery.it/Bulgarian Artillery 1/Testi/T_Turkish guns.htm"
   },
   {
-   "title": "OpenStreetMap (μέσω Photon) για τις συντεταγμένες των χωριών",
+   "title": "OpenStreetMap (via Photon) for the village coordinates",
    "url": "https://www.openstreetmap.org"
   }
  ],
- "date_notes": "Όλες οι πηγές δίνουν τη μάχη 9–11 Οκτωβρίου π.η. (22–24 Οκτωβρίου ν.η.). Το events.json έχει το w1_kirk_kilisse μόνο στις 10 Οκτωβρίου π.η. (23 ν.η.) χωρίς ημερομηνία λήξης· η μάχη άρχισε στις 9 και η πόλη καταλήφθηκε στις 11 Οκτωβρίου π.η. γύρω στις 11:30 (αγγλική και βουλγαρική Βικιπαίδεια, Howell· η αγγλική σελίδα της 3ης βουλγαρικής Στρατιάς, κατά Erickson, γράφει επίσης «11 Οκτωβρίου» με παλιό ημερολόγιο). Το ημερολόγιο του Hochwächter χρονολογεί με το νέο ημερολόγιο (Τρίτη 22 Οκτωβρίου = 9 π.η.). Η πτώση της Πέτρας: Howell, Hochwächter και αγγλική Βικιπαίδεια (κατά Markov) την τοποθετούν το βράδυ της 10ης π.η., με το στρατηγείο της 3ης Στρατιάς να διανυκτερεύει εκεί· η τουρκική Βικιπαίδεια γράφει ότι οι Βούλγαροι πήραν «τους βράχους και τον οικισμό της Πέτρας» γύρω στις 11:00 της 24ης ν.η. (11 π.η.), πιθανώς οπισθοφυλακή στα βράχια· ακολουθήθηκε η πρώτη εκδοχή. Η κατάληψη του Εσκίπολου: η βουλγαρική Βικιπαίδεια γράφει ότι η 4η Μεραρχία απώθησε τους Οθωμανούς από τον Εσκίπολο προς την Πέτρα ήδη στις 9· ο Howell ότι ο Εσκίπολος έμεινε οθωμανικός τη νύχτα και πάρθηκε το πρωί της 10ης, όπως και η τουρκική (σύμπτυξη από τον Εσκίπολο στις 14:00 της 10ης)· ακολουθήθηκε ο Howell. Ο Ashmead-Bartlett βάζει την κατάληψη της πόλης τη νύχτα 22/23 Οκτωβρίου ν.η.· δεν ακολουθήθηκε. Η επιστολή του Αμπντουλάχ πασά στον Μαχμούτ Μουχτάρ είναι της 25ης Οκτωβρίου ν.η. = 12 π.η. Κανένα γεγονός δεν άλλαξε.",
- "notes": "Η διάταξη και η πορεία βασίζονται κυρίως στον Howell (βρετανός αξιωματικός που μελέτησε την εκστρατεία το 1913) για τη βουλγαρική πλευρά και στο ημερολόγιο του Hochwächter (γερμανός αξιωματικός στο επιτελείο του Μαχμούτ Μουχτάρ) και στην τουρκική Βικιπαίδεια (με ώρες και διοικητές, προφανώς από την ιστορία του τουρκικού ΓΕΣ) για την οθωμανική. Οι πηγές διαφωνούν για τις οθωμανικές μεραρχίες στην Πέτρα: η τουρκική Βικιπαίδεια στέλνει την εφεδρική Μεραρχία Αφιόν (συνταγματάρχης Σουκρί) στην Πέτρα, την 9η (Χασάν Ιζέτ πασάς) στον δρόμο του Εσκίπολου και την 8η (Φουάτ Ζιγιά πασάς) πίσω από την 7η (Μουσταφά Χιλμί πασάς) στο Ερικλέρ· ο Hochwächter στέλνει την 8η από το οχυρό στην Πέτρα και τον Εσκίπολο και την 9η νοτιότερα. Ακολουθήθηκε η τουρκική εκδοχή. Ταυτίσεις ονομάτων (βουλγαρική Βικιπαίδεια, κατάλογοι οικισμών): Πέτρα = Kayalı, Εσκίπολος = Yoğuntaş, Ρακλίτσα = Eriklice, Σκοπός = Üsküp, Γενιτζέ (Yenidje) = İnece, Γκερντελί = Büyük Gerdelli, Κιρεμιτλί (Keremitlia/Kiremitli) = Keramettin, Σελιολού = Süloğlu, Καϊμπιλάρ = χωριό Στράντζα (Βουλγαρία). Το «Omar Abbas» του Howell ταυτίστηκε με το Ömeroba (Lalapaşa), το «Sari Talisman» με το Sarıdanişment και το «Buyunli» με το Büyünlü· είναι πιθανές, όχι βέβαιες, ταυτίσεις. Τα «υψώματα Καρακόλ» της αγγλικής Βικιπαίδειας τοποθετήθηκαν στο Καρακότς (Karakoç), 4,5 χλμ. βόρεια της πόλης, όπου ο Howell φέρνει τους πρώτους Βουλγάρους στις 10 Οκτωβρίου. Σχηματικές θέσεις (με lon/lat): η 6η βουλγαρική Μεραρχία στις 9–10 Οκτωβρίου (ο Howell λέει μόνο «ανάμεσα στην 4η και την 5η, μία μέρα πίσω»), η 2η Ταξιαρχία της 6ης, η θέση επίθεσης της 4ης Μεραρχίας βόρεια του Εσκίπολου, η 7η οθωμανική Μεραρχία νότια του Ερικλέρ και η αντεπίθεσή της «βόρεια από τα οχυρά», η 8η στον δρόμο, το Α΄ Σώμα μετά την ήττα, οι φάλαγγες της φυγής και ο χώρος ανασυγκρότησης του Γ΄ Σώματος «δυτικά της Βιζύης». Το Β΄ Σώμα: ο Howell το βάζει στο Καβακλί, η τουρκική Βικιπαίδεια το στέλνει στο κενό προς Γκερντελί και Κιρεμιτλί· οι ενδιάμεσες θέσεις στο Κογιούν Μπαμπά και στο Ντολχάν είναι σχηματικές. Η διαδρομή του 15ου Συντάγματος ως το Γκερντελί δεν δίνεται (το επεισόδιο είναι από τον Markov μέσω της αγγλικής Βικιπαίδειας). Τα δύο οχυρά της πόλης τοποθετήθηκαν από την περιγραφή του bulgarianartillery.it, που δίνει αντιφατικές αποστάσεις (1 χλμ. νότια της Ρακλίτσας και 1,5–2 χλμ. από την πόλη). Δεν σχεδιάστηκαν χωριστά η οθωμανική Μεραρχία Ιππικού και η εφεδρική Μεραρχία Ισμίτ (η βουλγαρική Βικιπαίδεια τις βάζει στο Σελιολού–Γκετσκινλί, ο Howell γράφει ότι το οθωμανικό ιππικό δεν πήρε σχεδόν μέρος) ούτε η 2η βουλγαρική Στρατιά γύρω από την Αδριανούπολη, που ανήκει στην ιστορία της πολιορκίας. Η έξοδος της φρουράς της Αδριανούπολης (προς Σοφουλάρ και Ταβσάν Κορουτζού κατά την τουρκική Βικιπαίδεια, προς το Καγιαπά κατά Howell και βουλγαρική Βικιπαίδεια) δείχνεται σχηματικά. Οι δυνάμεις δίνονται διαφορετικά: 174.254 Βούλγαροι έναντι 92.000 Οθωμανών (αγγλική), 150.000 έναντι 125.000 (βουλγαρική), 153.745 έναντι 98.326 (τουρκική). Τα αιχμάλωτα πυροβόλα: περίπου 50 (Howell), 58 (αγγλική)· οι αιχμάλωτοι: περίπου 2.000 (Howell), 1.500 (βουλγαρική), 2.000–3.000 (αγγλική). Τα 600 νεκρά του ιππικού στη Γενιτζέ και οι 250 και πλέον νεκροί του 1ου Συντάγματος είναι του Howell· η βουλγαρική Βικιπαίδεια δίνει για το σύνταγμα 27 αξιωματικούς και 866 οπλίτες εκτός μάχης.",
  "roster": {
   "bg_4div": {
-   "full_el": "4η Πεζική Μεραρχία Πρεσλάβου",
-   "parent_el": "3η Στρατιά",
-   "commander_el": "Υποστράτηγος Κλίμεντ Μποϊαντζίεφ",
-   "strength_el": "Τρεις ταξιαρχίες· 572 αξιωματικοί και 35.930 άνδρες, 72 πυροβόλα, 24 πολυβόλα (Σεπτέμβριος 1912).",
-   "origin_el": "Έδρα ειρήνης το Σούμεν. Επιστρατεύτηκε τον Σεπτέμβριο του 1912 και, ως δυτική φάλαγγα της 3ης Στρατιάς, κατέβηκε από τη Στράντζα στο Ομέρ Αμπάς.",
-   "role_el": "Στις 9 Οκτωβρίου χτύπησε τον Εσκίπολο, στις 10 τον πήρε και έφτασε στην Πέτρα· στις 11 πέρασε δυτικά της πόλης ως το Καβακλί. Η 2η Ταξιαρχία της πολέμησε χωριστά, στο Σελιολού."
+   "full_en": "4th Preslav Infantry Division",
+   "parent_en": "3rd Army",
+   "commander_en": "Major General Kliment Boyadzhiev",
+   "strength_en": "Three brigades; 572 officers and 35,930 men, 72 guns, 24 machine guns (September 1912).",
+   "origin_en": "Peacetime headquarters at Shumen. It was mobilised in September 1912 and, as the western column of the 3rd Army, came down from the Strandzha to Ömer Abas.",
+   "role_en": "On 9 October it struck Eskipolos, on the 10th took it and reached Petra; on the 11th it passed west of the town as far as Kavaklı. Its 2nd Brigade fought separately, at Seliolu."
   },
   "bg_5div": {
-   "full_el": "5η Πεζική Μεραρχία Δούναβη",
-   "parent_el": "3η Στρατιά",
-   "commander_el": "Υποστράτηγος Πάβελ Χρίστοφ",
-   "strength_el": "Τρεις ταξιαρχίες· 498 αξιωματικοί και 30.221 άνδρες, 72 πυροβόλα.",
-   "origin_el": "Έδρα ειρήνης το Ρούσε. Επιστρατεύτηκε τον Σεπτέμβριο του 1912 και, ως ανατολική φάλαγγα της 3ης Στρατιάς, κατέβηκε από τη Στράντζα στο Τερζηδερέ.",
-   "role_el": "Στις 9 Οκτωβρίου σταμάτησε την 7η και την 8η οθωμανική Μεραρχία και πήρε το Ερικλέρ· στις 10 έφτασε στα υψώματα του Καρακότς και στις 11 στον Σκοπό."
+   "full_en": "5th Danube Infantry Division",
+   "parent_en": "3rd Army",
+   "commander_en": "Major General Pavel Hristov",
+   "strength_en": "Three brigades; 498 officers and 30,221 men, 72 guns.",
+   "origin_en": "Peacetime headquarters at Ruse. It was mobilised in September 1912 and, as the eastern column of the 3rd Army, came down from the Strandzha to Terzidere.",
+   "role_en": "On 9 October it stopped the Ottoman 7th and 8th Divisions and took Erikler; on the 10th it reached the heights of Karakoç and on the 11th Skopos."
   },
   "bg_6div": {
-   "full_el": "6η Πεζική Μεραρχία Βιδινίου",
-   "parent_el": "3η Στρατιά",
-   "commander_el": "Υποστράτηγος Πραβοσλάβ Τένεφ",
-   "strength_el": "Δύο ταξιαρχίες· 346 αξιωματικοί και 23.256 άνδρες, 36 πυροβόλα, 16 πολυβόλα.",
-   "origin_el": "Έδρα ειρήνης η Βράτσα. Επιστρατεύτηκε τον Σεπτέμβριο του 1912 και ακολούθησε την 3η Στρατιά ως εφεδρεία της, μία μέρα πίσω από τις άλλες δύο μεραρχίες, από το Καϊμπιλάρ.",
-   "role_el": "Έμεινε κυρίως σε εφεδρεία· η 2η Ταξιαρχία της χτύπησε στις 10 Οκτωβρίου και τμήματα του 15ου Συντάγματος πολέμησαν στο Γκερντελί. Στις 11 Οκτωβρίου, γύρω στις 11:30, μπήκε πρώτη στις Σαράντα Εκκλησιές."
+   "full_en": "6th Vidin Infantry Division",
+   "parent_en": "3rd Army",
+   "commander_en": "Major General Pravoslav Tenev",
+   "strength_en": "Two brigades; 346 officers and 23,256 men, 36 guns, 16 machine guns.",
+   "origin_en": "Peacetime headquarters at Vratsa. It was mobilised in September 1912 and followed the 3rd Army as its reserve, a day behind the other two divisions, from Kaybılar.",
+   "role_en": "It remained mainly in reserve; its 2nd Brigade struck on 10 October and elements of the 15th Regiment fought at Gerdelli. On 11 October, at around 11:30, it was the first to enter Kirk Kilisse."
   },
   "bg_1div": {
-   "full_el": "1η Πεζική Μεραρχία Σόφιας",
-   "parent_el": "1η Στρατιά",
-   "commander_el": "Υποστράτηγος Στέφαν Τόσεφ",
-   "strength_el": "374 αξιωματικοί και 24.567 άνδρες, 60 πυροβόλα.",
-   "origin_el": "Έδρα ειρήνης η Σόφια. Επιστρατεύτηκε τον Σεπτέμβριο του 1912 και με την 1η Στρατιά πέρασε τα σύνορα, φτάνοντας ως το Σαρή Ντανισμέντ.",
-   "role_el": "Στις 9 Οκτωβρίου χτύπησε το Α΄ Σώμα στο Σελιολού και στο Γκετσκινλί με εφόδους λόγχης ως τη νύχτα· μόνο το 1ο Σύνταγμα Σόφιας έχασε πάνω από 250 νεκρούς. Στις 10 μπήκε στο Σελιολού."
+   "full_en": "1st Sofia Infantry Division",
+   "parent_en": "1st Army",
+   "commander_en": "Major General Stefan Toshev",
+   "strength_en": "374 officers and 24,567 men, 60 guns.",
+   "origin_en": "Peacetime headquarters at Sofia. It was mobilised in September 1912 and crossed the frontier with the 1st Army, reaching as far as Sarıdanişment.",
+   "role_en": "On 9 October it struck the I Corps at Seliolu and Geçkinli with bayonet assaults until night; the 1st Sofia Regiment alone lost more than 250 killed. On the 10th it entered Seliolu."
   },
   "bg_10div": {
-   "full_el": "10η Μικτή Πεζική Μεραρχία",
-   "parent_el": "1η Στρατιά",
-   "commander_el": "Υποστράτηγος Στόγιου Μπραντιστίλοφ",
-   "strength_el": "Δύο ταξιαρχίες, 16 τάγματα.",
-   "origin_el": "Συγκροτήθηκε στην επιστράτευση του 1912 από μία ταξιαρχία της 1ης και μία της 6ης Μεραρχίας και ακολούθησε την 1η Στρατιά ως εφεδρεία της.",
-   "role_el": "Έμεινε σε εφεδρεία στο Μπουγιουνλού· στις 10 Οκτωβρίου πίεσε με την 3η Μεραρχία τη φρουρά της Αδριανούπολης και στις 11 έφτασε στο Γκετσκινλί."
+   "full_en": "10th Composite Infantry Division",
+   "parent_en": "1st Army",
+   "commander_en": "Major General Stoyu Bradistilov",
+   "strength_en": "Two brigades, 16 battalions.",
+   "origin_en": "It was formed at the mobilisation of 1912 from one brigade of the 1st and one of the 6th Division and followed the 1st Army as its reserve.",
+   "role_en": "It remained in reserve at Buyunlu; on 10 October it pressed the Adrianople garrison together with the 3rd Division and on the 11th reached Geçkinli."
   },
   "bg_3div": {
-   "full_el": "3η Πεζική Βαλκανική Μεραρχία",
-   "parent_el": "1η Στρατιά",
-   "commander_el": "Υποστράτηγος Ιβάν Σαράφοφ",
-   "strength_el": "Τρεις ταξιαρχίες· 36.036 άνδρες, 72 πυροβόλα, 24 πολυβόλα.",
-   "origin_el": "Έδρα ειρήνης το Σλίβεν. Επιστρατεύτηκε τον Σεπτέμβριο του 1912 και κάλυπτε την 1η Στρατιά από την πλευρά της Αδριανούπολης.",
-   "role_el": "Στις 9 Οκτωβρίου ανέκοψε στο Καγιαπά την έξοδο της φρουράς της Αδριανούπολης και στις 10 την απώθησε στα οχυρά, φτάνοντας ως το Σοφουλάρ."
+   "full_en": "3rd Balkan Infantry Division",
+   "parent_en": "1st Army",
+   "commander_en": "Major General Ivan Sarafov",
+   "strength_en": "Three brigades; 36,036 men, 72 guns, 24 machine guns.",
+   "origin_en": "Peacetime headquarters at Sliven. It was mobilised in September 1912 and covered the 1st Army on the Adrianople side.",
+   "role_en": "On 9 October it checked the sortie of the Adrianople garrison at Kayapa and on the 10th drove it back into the forts, reaching as far as Sofular."
   },
   "bg_cav": {
-   "full_el": "Μεραρχία Ιππικού",
-   "parent_el": "Γενικό Στρατηγείο του βουλγαρικού στρατού: κατά τον Χάουελ ο διοικητής της ενεργούσε απευθείας με διαταγές του αρχιστρατήγου· κατά τον βουλγαρικό εγκυκλοπαιδικό οδηγό άρχισε τον πόλεμο στη σύνθεση της 1ης Στρατιάς.",
-   "commander_el": "Υποστράτηγος Ατανάς Ναζλάμοφ",
-   "strength_el": "Δύο ταξιαρχίες ιππικού· 132 αξιωματικοί και περίπου 3.000 ιππείς, 16 πυροβόλα.",
-   "origin_el": "Συγκροτήθηκε στην επιστράτευση του 1912 από τα μόνιμα συντάγματα ιππικού και κινήθηκε μπροστά από την 1η Στρατιά ως το Ταταρλάρ.",
-   "role_el": "Βρήκε τα οθωμανικά στρατόπεδα στο Κιουκιουλέρ, κάλυψε από το Κιρεμιτλί το κενό ανάμεσα στις δύο στρατιές και στις 10 Οκτωβρίου πήρε τη Γενιτζέ, όπου σκοτώθηκαν περίπου 600 Οθωμανοί."
+   "full_en": "Cavalry Div.",
+   "parent_en": "General Headquarters of the Bulgarian army: according to Howell its commander acted directly on the orders of the commander-in-chief; according to the Bulgarian encyclopaedic guide it began the war as part of the 1st Army.",
+   "commander_en": "Major General Atanas Nazlamov",
+   "strength_en": "Two cavalry brigades; 132 officers and about 3,000 horsemen, 16 guns.",
+   "origin_en": "It was formed at the mobilisation of 1912 from the regular cavalry regiments and moved ahead of the 1st Army as far as Tatarlar.",
+   "role_en": "It found the Ottoman camps at Küküler, covered the gap between the two armies from Kiremitli and on 10 October took Yenice, where about 600 Ottomans were killed."
   },
   "tr_hq": {
-   "full_el": "Στρατηγείο της Ανατολικής Στρατιάς",
-   "parent_el": "Ανώτατη Διοίκηση του οθωμανικού στρατού, υπό τον Ναζίμ πασά, υπουργό Στρατιωτικών και αναπληρωτή αρχιστράτηγο",
-   "commander_el": "Αντιστράτηγος Αμπντουλάχ πασάς· επιτελάρχης ο συνταγματάρχης Τζεβάτ μπέης",
-   "strength_el": "Τέσσερα σώματα (Α΄, Β΄, Γ΄, Δ΄)· κατά τις πηγές από 92.000 έως 125.000 άνδρες.",
-   "origin_el": "Συγκροτήθηκε με την οθωμανική επιστράτευση του 1912 για την άμυνα της Θράκης· το στρατηγείο βρισκόταν στις Σαράντα Εκκλησιές.",
-   "role_el": "Ο Αμπντουλάχ πασάς διέταξε επίθεση προς βορρά χωρίς να ξέρει πού ήταν η 3η βουλγαρική Στρατιά. Μετά τη φυγή έγραψε στις 12 Οκτωβρίου ότι ο στρατός δεν μπορούσε να συνεχίσει."
+   "full_en": "Headquarters of the Eastern Army",
+   "parent_en": "Supreme Command of the Ottoman army, under Nazım Pasha, Minister of War and deputy commander-in-chief",
+   "commander_en": "Lieutenant General Abdullah Pasha; chief of staff Colonel Cevat Bey",
+   "strength_en": "Four corps (I, II, III, IV); according to the sources from 92,000 to 125,000 men.",
+   "origin_en": "It was formed at the Ottoman mobilisation of 1912 for the defence of Thrace; the headquarters was at Kirk Kilisse.",
+   "role_en": "Abdullah Pasha ordered an attack northwards without knowing where the Bulgarian 3rd Army was. After the flight he wrote on 12 October that the army could not go on."
   },
   "tr_7div": {
-   "full_el": "7η Πεζική Μεραρχία",
-   "parent_el": "Γ΄ Σώμα",
-   "commander_el": "Μουσταφά Χιλμί πασάς (υποστράτηγος κατά την τουρκική ιστοριογραφία, συνταγματάρχης κατά άλλες πηγές)",
-   "strength_el": "10 τάγματα, 4 λόχοι πολυβόλων, 9 πεδινές πυροβολαρχίες και 3 οβιδοβόλων.",
-   "origin_el": "Μεραρχία του Γ΄ Σώματος, συγκεντρωμένη στις Σαράντα Εκκλησιές στην αρχή του πολέμου.",
-   "role_el": "Στις 9 Οκτωβρίου κινήθηκε προς το Ερικλέρ και ανακόπηκε από την 5η βουλγαρική Μεραρχία· στις 10 αντεπιτέθηκε βόρεια από τα οχυρά, και τη νύχτα έφυγε προς το Μπουναρχισάρ."
+   "full_en": "7th Infantry Division",
+   "parent_en": "III Corps",
+   "commander_en": "Mustafa Hilmi Pasha (major general according to Turkish historiography, colonel according to other sources)",
+   "strength_en": "10 battalions, 4 machine-gun companies, 9 field batteries and 3 howitzer batteries.",
+   "origin_en": "A division of the III Corps, concentrated at Kirk Kilisse at the start of the war.",
+   "role_en": "On 9 October it moved towards Erikler and was checked by the Bulgarian 5th Division; on the 10th it counter-attacked northwards from the forts, and in the night it fled towards Pınarhisar."
   },
   "tr_8div": {
-   "full_el": "8η Πεζική Μεραρχία",
-   "parent_el": "Γ΄ Σώμα",
-   "commander_el": "Φουάτ Ζιγιά πασάς (υποστράτηγος κατά την τουρκική ιστοριογραφία, συνταγματάρχης Φουάτ μπέης κατά άλλες πηγές)",
-   "strength_el": "Στη μάχη παρόντα μόνο 2 έως 4 τάγματα και 3 πυροβολαρχίες.",
-   "origin_el": "Συγκεντρωνόταν ακόμη στο Τσορλού όταν άρχισε η μάχη και έφτασε στις Σαράντα Εκκλησιές ελλιπής.",
-   "role_el": "Ακολούθησε την 7η προς το Καντίκιοϊ· στις 10 Οκτωβρίου γύρισε στην πόλη και τη νύχτα υποχώρησε προς το Μπουναρχισάρ."
+   "full_en": "8th Infantry Division",
+   "parent_en": "III Corps",
+   "commander_en": "Fuad Ziya Pasha (major general according to Turkish historiography, Colonel Fuad Bey according to other sources)",
+   "strength_en": "Only 2 to 4 battalions and 3 batteries present at the battle.",
+   "origin_en": "It was still concentrating at Çorlu when the battle began and arrived at Kirk Kilisse under strength.",
+   "role_en": "It followed the 7th towards Kadıköy; on 10 October it returned to the town and in the night retreated towards Pınarhisar."
   },
   "tr_9div": {
-   "full_el": "9η Πεζική Μεραρχία",
-   "parent_el": "Γ΄ Σώμα",
-   "commander_el": "Υποστράτηγος Χασάν Ιζέτ πασάς",
-   "strength_el": "13 τάγματα: το 26ο και το 27ο Σύνταγμα, το εφεδρικό σύνταγμα του Τσανκιρί, τρία εφεδρικά τάγματα (δύο της Άγκυρας, ένα του Αγιάς) και ένα τάγμα του 25ου· επίσης 9 πυροβολαρχίες, κατά τη διάταξη του Γ΄ Σώματος της 8ης Οκτωβρίου 1912. Κατά τον Χοχβέχτερ ήταν σχεδόν όλη από έφεδρους.",
-   "origin_el": "Μεραρχία του Γ΄ Σώματος· ξεκίνησε από τη Ρακλίτσα στις 01:30 της 9ης Οκτωβρίου.",
-   "role_el": "Κράτησε τον Εσκίπολο ως το πρωί της 10ης, συμπτύχθηκε στο οχυρό της Ρακλίτσας και τη νύχτα έφυγε από το Καβακλί προς το Μπαμπαεσκί."
+   "full_en": "9th Infantry Division",
+   "parent_en": "III Corps",
+   "commander_en": "Major General Hasan İzzet Pasha",
+   "strength_en": "13 battalions: the 26th and 27th Regiments, the reserve regiment of Çankırı, three reserve battalions (two from Ankara, one from Ayaş) and one battalion of the 25th; also 9 batteries, according to the order of battle of the III Corps of 8 October 1912. According to Hochwächter it was made up almost entirely of reservists.",
+   "origin_en": "A division of the III Corps; it set out from Raklitsa at 01:30 on 9 October.",
+   "role_en": "It held Eskipolos until the morning of the 10th, fell back to Raklitsa Fort and in the night fled from Kavaklı towards Babaeski."
   },
   "tr_afyon": {
-   "full_el": "Εφεδρική Μεραρχία Αφιόν Καραχισάρ",
-   "parent_el": "Γ΄ Σώμα",
-   "commander_el": "Συνταγματάρχης Σουκρί μπέης",
-   "strength_el": "6 εφεδρικά τάγματα σε δύο συντάγματα (Αφιόν και Ακσεχίρ), 2 ορειβατικές πυροβολαρχίες, μία διμοιρία ιππικού και ένας λόχος σκαπανέων, κατά τη διάταξη του Γ΄ Σώματος της 8ης Οκτωβρίου 1912.",
-   "origin_el": "Εφεδρική μεραρχία από την περιοχή του Αφιόν Καραχισάρ στη Μικρά Ασία, με έφεδρους σχεδόν ανεκπαίδευτους, που μεταφέρθηκε στη Θράκη με την επιστράτευση.",
-   "role_el": "Έφτασε στα υψώματα της Πέτρας γύρω στις 11:30 της 9ης Οκτωβρίου. Λύγισε μετά τις 05:30 της 10ης και οι έφεδροί της έτρεξαν πρώτοι προς τα πίσω."
+   "full_en": "Afyon Karahisar Reserve Division",
+   "parent_en": "III Corps",
+   "commander_en": "Colonel Şükrü Bey",
+   "strength_en": "6 reserve battalions in two regiments (Afyon and Akşehir), 2 mountain batteries, a troop of cavalry and a company of sappers, according to the order of battle of the III Corps of 8 October 1912.",
+   "origin_en": "A reserve division from the Afyon Karahisar region in Asia Minor, with almost untrained reservists, which was transported to Thrace at the mobilisation.",
+   "role_en": "It reached the heights of Petra at around 11:30 on 9 October. It broke after 05:30 on the 10th and its reservists were the first to run to the rear."
   },
   "tr_fort_r": {
-   "parent_el": "Γ΄ Σώμα (Μαχμούτ Μουχτάρ πασάς), με έδρα τις Σαράντα Εκκλησιές· για την άμυνα της πόλης όρισε τρεις πυροβολαρχίες Κρουπ, ένα εφεδρικό τάγμα και ένα τάγμα εθνοφυλακής.",
-   "strength_el": "Κατά μία πηγή 10 πυροβόλα Κρουπ των 87 χιλιοστών· κατά άλλη ήταν αφοπλισμένο.",
-   "origin_el": "Ένα από τα δύο παλιά οχυρά της πόλης, 1,5–2 χλμ. από αυτήν, ξεπερασμένο και παραμελημένο.",
-   "role_el": "Στις 10 Οκτωβρίου κάλυψε για λίγο την αντεπίθεση της 7ης Μεραρχίας. Στις 11 πέρασε αμαχητί στους Βουλγάρους."
+   "parent_en": "III Corps (Mahmud Muhtar Pasha), headquartered at Kirk Kilisse; for the defence of the town it assigned three Krupp batteries, a reserve battalion and a battalion of national guard.",
+   "strength_en": "According to one source 10 Krupp guns of 87 millimetres; according to another it was disarmed.",
+   "origin_en": "One of the town's two old forts, 1.5–2 km from it, obsolete and neglected.",
+   "role_en": "On 10 October it briefly covered the counter-attack of the 7th Division. On the 11th it passed to the Bulgarians without a fight."
   },
   "tr_fort_s": {
-   "parent_el": "Γ΄ Σώμα (Μαχμούτ Μουχτάρ πασάς), με έδρα τις Σαράντα Εκκλησιές· για την άμυνα της πόλης όρισε τρεις πυροβολαρχίες Κρουπ, ένα εφεδρικό τάγμα και ένα τάγμα εθνοφυλακής.",
-   "strength_el": "Κατά μία πηγή 12 πυροβόλα Κρουπ των 120 χιλιοστών· κατά άλλη 4 βαριά πυροβόλα.",
-   "origin_el": "Το δεύτερο παλιό οχυρό της πόλης, 1,5–2 χλμ. από αυτήν, ξεπερασμένο και παραμελημένο.",
-   "role_el": "Δεν έπαιξε ρόλο στη μάχη· στις 11 Οκτωβρίου πέρασε αμαχητί στους Βουλγάρους."
+   "parent_en": "III Corps (Mahmud Muhtar Pasha), headquartered at Kirk Kilisse; for the defence of the town it assigned three Krupp batteries, a reserve battalion and a battalion of national guard.",
+   "strength_en": "According to one source 12 Krupp guns of 120 millimetres; according to another 4 heavy guns.",
+   "origin_en": "The town's second old fort, 1.5–2 km from it, obsolete and neglected.",
+   "role_en": "It played no part in the battle; on 11 October it passed to the Bulgarians without a fight."
   },
   "tr_1corps": {
-   "full_el": "Α΄ Σώμα Στρατού",
-   "parent_el": "Ανατολική Στρατιά",
-   "commander_el": "Ομέρ Γιαβέρ πασάς",
-   "strength_el": "2η και 3η Μεραρχία και 1η Προσωρινή Μεραρχία.",
-   "origin_el": "Έδρα ειρήνης η Κωνσταντινούπολη· στην αρχή του πολέμου συγκεντρώθηκε στη Γενιτζέ.",
-   "role_el": "Στις 9 Οκτωβρίου κράτησε το Σελιολού με τμήματα του Δ΄ Σώματος· το πρωί της 10ης υποχώρησε σε αταξία και ανασυντάχθηκε πίσω από το Μπαμπαεσκί."
+   "full_en": "I Army Corps",
+   "parent_en": "Eastern Army",
+   "commander_en": "Ömer Yaver Pasha",
+   "strength_en": "2nd and 3rd Divisions and 1st Provisional Division.",
+   "origin_en": "Peacetime headquarters at Constantinople; at the start of the war it concentrated at Yenice.",
+   "role_en": "On 9 October it held Seliolu with elements of the IV Corps; on the morning of the 10th it retreated in disorder and reorganised behind Babaeski."
   },
   "tr_2corps": {
-   "full_el": "Β΄ Σώμα Στρατού",
-   "parent_el": "Ανατολική Στρατιά",
-   "commander_el": "Σεβκέτ Τουργκούτ πασάς",
-   "strength_el": "4η και 5η Μεραρχία και εφεδρική Μεραρχία Ουσάκ.",
-   "origin_el": "Έδρα ειρήνης η Ραιδεστός· στην αρχή του πολέμου βρισκόταν στο Καβακλί, ως εφεδρεία της στρατιάς.",
-   "role_el": "Στις 10 Οκτωβρίου προσπάθησε να μπει στο κενό ανάμεσα στις δύο βουλγαρικές στρατιές, αλλά σταμάτησε στο Γκερντελί· υποχώρησε προς το Μπαμπαεσκί."
+   "full_en": "II Army Corps",
+   "parent_en": "Eastern Army",
+   "commander_en": "Şevket Turgut Pasha",
+   "strength_en": "4th and 5th Divisions and Uşak Reserve Division.",
+   "origin_en": "Peacetime headquarters at Rodosto; at the start of the war it was at Kavaklı, as the army's reserve.",
+   "role_en": "On 10 October it tried to enter the gap between the two Bulgarian armies, but was stopped at Gerdelli; it retreated towards Babaeski."
   },
   "tr_4corps": {
-   "full_el": "Δ΄ Σώμα Στρατού",
-   "parent_el": "Ανατολική Στρατιά",
-   "commander_el": "Αντιστράτηγος Αχμέτ Αμπούκ πασάς",
-   "strength_el": "12η Μεραρχία και εφεδρικές Μεραρχίες Ισμίτ και Προύσας.",
-   "origin_el": "Έδρα ειρήνης η Αδριανούπολη· στην αρχή του πολέμου συγκεντρώθηκε στη Χάφσα.",
-   "role_el": "Τμήματά του πολέμησαν στο Γκετσκινλί στις 9 Οκτωβρίου και την επομένη γύρισαν στη Χάφσα· στις 12 το σώμα πέρασε στο Μπαμπαεσκί."
+   "full_en": "IV Army Corps",
+   "parent_en": "Eastern Army",
+   "commander_en": "Lieutenant General Ahmed Abuk Pasha",
+   "strength_en": "12th Division and the İzmit and Bursa Reserve Divisions.",
+   "origin_en": "Peacetime headquarters at Adrianople; at the start of the war it concentrated at Havsa.",
+   "role_en": "Elements of it fought at Geçkinli on 9 October and the next day returned to Havsa; on the 12th the corps moved to Babaeski."
   },
   "tr_edirne": {
-   "full_el": "Φρουρά του οχυρωμένου στρατοπέδου της Αδριανούπολης",
-   "parent_el": "Ανατολική Στρατιά (Αμπντουλάχ πασάς), στην οποία υπαγόταν η Διοίκηση της Οχυρωμένης Περιοχής Αδριανούπολης",
-   "commander_el": "Αντιστράτηγος Μεχμέτ Σουκρί πασάς",
-   "strength_el": "Για την έξοδο: η Προσωρινή Μεραρχία Αδριανούπολης και η 11η Μεραρχία.",
-   "origin_el": "Η μόνιμη φρουρά του φρουρίου, που με διαταγή του Αμπντουλάχ πασά βγήκε προς βορρά για να στηρίξει την επίθεση της στρατιάς.",
-   "role_el": "Βγήκε στις 07:00 της 9ης Οκτωβρίου, ανακόπηκε από την 3η βουλγαρική Μεραρχία στο Καγιαπά και στις 10 γύρισε στα οχυρά· μετά τη μάχη η πόλη έμεινε αποκομμένη."
+   "full_en": "Garrison of the fortified camp of Adrianople",
+   "parent_en": "Eastern Army (Abdullah Pasha), to which the Command of the Fortified Area of Adrianople was subordinate",
+   "commander_en": "Lieutenant General Mehmed Şükrü Pasha",
+   "strength_en": "For the sortie: the Adrianople Provisional Division and the 11th Division.",
+   "origin_en": "The permanent garrison of the fortress, which on the orders of Abdullah Pasha sallied northwards to support the army's attack.",
+   "role_en": "It sallied out at 07:00 on 9 October, was checked by the Bulgarian 3rd Division at Kayapa and on the 10th returned to the forts; after the battle the city was left cut off."
   },
   "tr_3hq": {
-   "full_el": "Στρατηγείο του Γ΄ Σώματος Στρατού",
-   "parent_el": "Ανατολική Στρατιά",
-   "commander_el": "Υποστράτηγος Μαχμούτ Μουχτάρ πασάς",
-   "strength_el": "7η, 8η, 9η Μεραρχία και εφεδρική Μεραρχία Αφιόν Καραχισάρ· περίπου 38.000 άνδρες, στη μάχη 23 τάγματα και 13 πυροβολαρχίες.",
-   "origin_el": "Έδρα ειρήνης οι Σαράντα Εκκλησιές. Ο Μαχμούτ Μουχτάρ, γιος του μεγάλου βεζίρη και ως τότε υπουργός Ναυτικών, ανέλαβε το σώμα με την έναρξη του πολέμου.",
-   "role_el": "Έδωσε τη διαταγή επίθεσης στις 12:40 της 9ης Οκτωβρίου, πέρασε σε άμυνα μπροστά στην Πέτρα και στις 14:00 της 10ης διέταξε σύμπτυξη· τη νύχτα το σώμα διαλύθηκε και έχασε 55 πυροβόλα."
+   "full_en": "Headquarters of the III Army Corps",
+   "parent_en": "Eastern Army",
+   "commander_en": "Major General Mahmud Muhtar Pasha",
+   "strength_en": "7th, 8th, 9th Divisions and Afyon Karahisar Reserve Division; about 38,000 men, in the battle 23 battalions and 13 batteries.",
+   "origin_en": "Peacetime headquarters at Kirk Kilisse. Mahmud Muhtar, son of the Grand Vizier and until then Minister of the Navy, took over the corps at the outbreak of war.",
+   "role_en": "It gave the order to attack at 12:40 on 9 October, went over to the defensive in front of Petra and at 14:00 on the 10th ordered a withdrawal; in the night the corps disintegrated and lost 55 guns."
   },
   "bg_hq3": {
-   "full_el": "Στρατηγείο της 3ης Στρατιάς",
-   "parent_el": "Γενικό Στρατηγείο του βουλγαρικού στρατού (αρχιστράτηγος ο τσάρος Φερδινάνδος, βοηθός αρχιστράτηγου ο στρατηγός Μιχαήλ Σάβοφ)",
-   "commander_el": "Αντιστράτηγος Ράντκο Δημητρίεφ",
-   "strength_el": "Τρεις μεραρχίες (4η, 5η, 6η)· 94.884 άνδρες.",
-   "origin_el": "Η 3η Στρατιά συγκεντρώθηκε μυστικά πίσω από την 1η και κατέβηκε από τη Στράντζα· οι Οθωμανοί δεν ήξεραν πού βρισκόταν.",
-   "role_el": "Ο Δημητρίεφ διηύθυνε τη μάχη από το Καραχαμζά, στις 10 Οκτωβρίου οδήγησε ο ίδιος τμήματα στο Γκερντελί, διανυκτέρευσε στην Πέτρα και στις 11 μπήκε στην πόλη με την 6η Μεραρχία."
+   "full_en": "Headquarters of the 3rd Army",
+   "parent_en": "General Headquarters of the Bulgarian army (commander-in-chief Tsar Ferdinand, deputy commander-in-chief General Mihail Savov)",
+   "commander_en": "Lieutenant General Radko Dimitriev",
+   "strength_en": "Three divisions (4th, 5th, 6th); 94,884 men.",
+   "origin_en": "The 3rd Army concentrated secretly behind the 1st and came down from the Strandzha; the Ottomans did not know where it was.",
+   "role_en": "Dimitriev directed the battle from Karahamza, on 10 October himself led troops at Gerdelli, spent the night at Petra and on the 11th entered the town with the 6th Division."
   },
   "bg_5div_3br": {
-   "full_el": "3η Ταξιαρχία της 5ης Μεραρχίας",
-   "parent_el": "5η Μεραρχία",
-   "commander_el": "Συνταγματάρχης Νικόλα Ιβάνοφ",
-   "strength_el": "Δύο συντάγματα, το 45ο και το 46ο.",
-   "origin_el": "Ακολουθούσε την 5η Μεραρχία ως εφεδρεία της και στις 9 Οκτωβρίου έμεινε στο Κοφτσάζ.",
-   "role_el": "Μπήκε στη μάχη στις 10 Οκτωβρίου και, μαζί με τη 2η Ταξιαρχία της 6ης, έσπασε την οθωμανική αντίσταση μετά την αντεπίθεση της 7ης Μεραρχίας."
+   "full_en": "3rd Brigade of the 5th Division",
+   "parent_en": "5th Division",
+   "commander_en": "Colonel Nikola Ivanov",
+   "strength_en": "Two regiments, the 45th and the 46th.",
+   "origin_en": "It followed the 5th Division as its reserve and on 9 October remained at Kofçaz.",
+   "role_en": "It entered the battle on 10 October and, together with the 2nd Brigade of the 6th, broke the Ottoman resistance after the counter-attack of the 7th Division."
   },
   "bg_4div_2br": {
-   "full_el": "2η Ταξιαρχία της 4ης Μεραρχίας",
-   "parent_el": "4η Μεραρχία",
-   "commander_el": "Συνταγματάρχης Περικάλ Έντσεφ",
-   "strength_el": "Δύο συντάγματα, το 8ο Παραθαλάσσιο και το 31ο Βάρνας.",
-   "origin_el": "Συντάγματα από τη Βάρνα. Αποσπάστηκε από την 4η Μεραρχία προς τα δυτικά, για να συνδέσει την 3η με την 1η Στρατιά.",
-   "role_el": "Στις 9 Οκτωβρίου χτύπησε από τα βόρεια το δεξί πλευρό του Α΄ Σώματος στο Σελιολού και στις 10 σταμάτησε, μαζί με την ταξιαρχία της Σόφιας, το Β΄ Σώμα στο Κιρεμιτλί."
+   "full_en": "2nd Brigade of the 4th Division",
+   "parent_en": "4th Division",
+   "commander_en": "Colonel Perikal Enchev",
+   "strength_en": "Two regiments, the 8th Maritime and the 31st Varna.",
+   "origin_en": "Regiments from Varna. It was detached from the 4th Division to the west, to link the 3rd Army with the 1st.",
+   "role_en": "On 9 October it struck the right flank of the I Corps at Seliolu from the north and on the 10th, together with the Sofia brigade, stopped the II Corps at Kiremitli."
   },
   "bg_15reg": {
-   "full_el": "15ο Πεζικό Σύνταγμα Λομ",
-   "parent_el": "1η Ταξιαρχία, 6η Μεραρχία",
-   "commander_el": "Συνταγματάρχης Θεοφάν Χράνοφ",
-   "strength_el": "Τέσσερα τάγματα· 62 αξιωματικοί και 4.832 άνδρες, 4 πολυβόλα.",
-   "origin_el": "Έδρα ειρήνης το Λομ, στον Δούναβη. Ακολουθούσε την 6η Μεραρχία στην εφεδρεία της 3ης Στρατιάς.",
-   "role_el": "Στις 10 Οκτωβρίου τμήματά του, με επικεφαλής τον ίδιο τον Δημητρίεφ, πολέμησαν σώμα με σώμα στο Γκερντελί και ανέκοψαν το Β΄ Σώμα."
+   "full_en": "15th Lom Infantry Regiment",
+   "parent_en": "1st Brigade, 6th Division",
+   "commander_en": "Colonel Teofan Hranov",
+   "strength_en": "Four battalions; 62 officers and 4,832 men, 4 machine guns.",
+   "origin_en": "Peacetime headquarters at Lom, on the Danube. It followed the 6th Division in the reserve of the 3rd Army.",
+   "role_en": "On 10 October elements of it, led by Dimitriev himself, fought hand to hand at Gerdelli and checked the II Corps."
   },
   "bg_6div_2br": {
-   "full_el": "2η Ταξιαρχία της 6ης Μεραρχίας",
-   "parent_el": "6η Μεραρχία",
-   "commander_el": "Συνταγματάρχης Χρίστο Πάκοφ",
-   "strength_el": "Δύο συντάγματα, το 35ο Βράτσας και το 36ο Κοζλοντούι.",
-   "origin_el": "Συντάγματα από τη Βράτσα και το Κοζλοντούι· ακολουθούσε με την 6η Μεραρχία ως εφεδρεία της 3ης Στρατιάς.",
-   "role_el": "Η μόνη ταξιαρχία της 6ης που ρίχτηκε ολόκληρη στη μάχη, στις 10 Οκτωβρίου· μαζί με την 3η Ταξιαρχία της 5ης έσπασε την τελευταία οθωμανική αντίσταση μπροστά στην πόλη."
+   "full_en": "2nd Brigade of the 6th Division",
+   "parent_en": "6th Division",
+   "commander_en": "Colonel Hristo Pakov",
+   "strength_en": "Two regiments, the 35th Vratsa and the 36th Kozloduy.",
+   "origin_en": "Regiments from Vratsa and Kozloduy; it followed with the 6th Division as the reserve of the 3rd Army.",
+   "role_en": "The only brigade of the 6th to be thrown into the battle as a whole, on 10 October; together with the 3rd Brigade of the 5th it broke the last Ottoman resistance in front of the town."
   },
   "tr_rear": {
-   "full_el": "Οθωμανικές οπισθοφυλακές",
-   "parent_el": "Τα σώματα της Ανατολικής Στρατιάς που υποχωρούσαν· κατά τον βουλγαρικό εγκυκλοπαιδικό οδηγό, στο Καβακλί πολέμησαν τάγματα του Α΄ Σώματος.",
-   "strength_el": "Μερικά τάγματα· κατά τον Χάουελ δεν πρόβαλαν σοβαρή αντίσταση.",
-   "origin_el": "Οπισθοφυλακές των σωμάτων που υποχωρούσαν από τις Σαράντα Εκκλησιές προς το Μπαμπαεσκί και το Μπουναρχισάρ.",
-   "role_el": "Μικρά τμήματα που κράτησαν τη γραμμή Καβακλί–Σκοπού το μεσημέρι της 11ης Οκτωβρίου και κάλυψαν την υποχώρηση προς το Μπαμπαεσκί και το Μπουναρχισάρ."
+   "full_en": "Ottoman rearguards",
+   "parent_en": "The retreating corps of the Eastern Army; according to the Bulgarian encyclopaedic guide, battalions of the I Corps fought at Kavaklı.",
+   "strength_en": "A few battalions; according to Howell they offered no serious resistance.",
+   "origin_en": "Rearguards of the corps retreating from Kirk Kilisse towards Babaeski and Pınarhisar.",
+   "role_en": "Small detachments which held the Kavaklı–Skopos line at midday on 11 October and covered the retreat towards Babaeski and Pınarhisar."
   }
  }
 }

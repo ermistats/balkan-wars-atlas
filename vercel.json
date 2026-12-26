@@ -1,11 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "mkdir -p dist && cp -r index.html labels.json ui vectors history insets stages tiles tiles_dig tiles_dig_deep tiles_dig_plain tiles_dig_plain_deep dist/",
+  "buildCommand": "mkdir -p dist && cp -r index.html labels.json ui vectors history stages tiles_dig tiles_dig_deep tiles_dig_plain tiles_dig_plain_deep dist/",
   "outputDirectory": "dist",
   "headers": [
     {
-      "source": "/(tiles|tiles_dig|tiles_dig_deep|tiles_dig_plain|tiles_dig_plain_deep)/(.*)\\.(jpg|webp)",
+      "source": "/(tiles_dig|tiles_dig_deep|tiles_dig_plain|tiles_dig_plain_deep)/(.*)\\.webp",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=3600, stale-while-revalidate=604800" }
       ]

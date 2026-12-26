@@ -4,18 +4,18 @@
   {
    "id": "w_post_meluna",
    "kind": "blockhouse",
-   "name_el": "Φυλάκιο Μελούνας",
+   "name_en": "Meluna frontier post",
    "side": "turkish",
    "at": "meluna",
    "shape": "square",
    "face_deg": 180,
-   "desc_el": "Οθωμανικό συνοριακό φυλάκιο στο διάσελο της Μελούνας, στον κύριο δρόμο Λάρισας–Ελασσόνας. Τα ξημερώματα της 5ης Οκτωβρίου η φρουρά του αντιστάθηκε λίγες ώρες στη 2η Μεραρχία και υποχώρησε προς την Ελασσόνα.",
+   "desc_en": "An Ottoman frontier post on the Meluna pass, on the main Larissa–Elassona road. At daybreak on 5 October its garrison resisted the 2nd Division for a few hours and withdrew towards Elassona.",
    "fate": [
     {
      "step": 1,
      "state": "captured",
      "by": "greek",
-     "note_el": "Πάρθηκε στις 5 Οκτωβρίου, ύστερα από αντίσταση λίγων ωρών."
+     "note_en": "Taken on 5 October, after a few hours' resistance."
     }
    ],
    "certain": false,
@@ -24,19 +24,19 @@
   {
    "id": "w_post_tsouka",
    "kind": "blockhouse",
-   "name_el": "Φυλάκιο Τσούκας",
+   "name_en": "Tsouka frontier post",
    "side": "turkish",
    "lon": 21.81,
    "lat": 39.83,
    "shape": "square",
    "face_deg": 180,
-   "desc_el": "Οθωμανικό συνοριακό φυλάκιο περίπου 11 χλμ. νότια της Δεσκάτης. Στις 5 Οκτωβρίου το πήραν οι εύζωνοι του αποσπάσματος Γεννάδη, που την επομένη προχώρησαν στη Δεσκάτη.",
+   "desc_en": "An Ottoman frontier post about 11 km south of Deskati. On 5 October it was taken by the Evzones of Gennadis's detachment, who the next day advanced on Deskati.",
    "fate": [
     {
      "step": 1,
      "state": "captured",
      "by": "greek",
-     "note_el": "Πάρθηκε από τους εύζωνους του Γεννάδη στις 5 Οκτωβρίου."
+     "note_en": "Taken by Gennadis's Evzones on 5 October."
     }
    ],
    "certain": false,
@@ -45,7 +45,7 @@
   {
    "id": "w_terim_tepe",
    "kind": "trench",
-   "name_el": "Οχυρωμένη θέση στο Τερίμ Τεπέ (Δεσκάτη)",
+   "name_en": "Fortified position on Terim Tepe (Deskati)",
    "side": "turkish",
    "path": [
     [
@@ -62,13 +62,13 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Η οθωμανική φρουρά της Δεσκάτης είχε οχυρωθεί στο ύψωμα Τερίμ Τεπέ. Στις 6 Οκτωβρίου οι εύζωνοι του Γεννάδη πήραν το ύψωμα ύστερα από αψιμαχία, καταδίωξαν για λίγο τους αμυνόμενους και στις 4 το απόγευμα απέκρουσαν αντεπίθεση ενός τάγματος.",
+   "desc_en": "The Ottoman garrison of Deskati had entrenched itself on Terim Tepe hill. On 6 October Gennadis's Evzones took the hill after a skirmish, pursued the defenders for a short while and at 4 in the afternoon repulsed a counter-attack by one battalion.",
    "fate": [
     {
      "step": 2,
      "state": "captured",
      "by": "greek",
-     "note_el": "Πάρθηκε στις 6 Οκτωβρίου· η φρουρά τράβηξε βόρεια."
+     "note_en": "Taken on 6 October; the garrison drew off northwards."
     }
    ],
    "certain": false,
@@ -77,7 +77,7 @@
   {
    "id": "w_trench_elassona",
    "kind": "trench",
-   "name_el": "Πρόχειρα χαρακώματα βόρεια της Ελασσόνας",
+   "name_en": "Hasty trenches north of Elassona",
    "side": "turkish",
    "path": [
     [
@@ -94,13 +94,13 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Η οθωμανική προκάλυψη της Ελασσόνας, τρία τάγματα, δύο πυροβολαρχίες και μισή ίλη, ήταν πρόχειρα οχυρωμένη στα υψώματα βόρεια της πόλης. Στις 6 Οκτωβρίου, ύστερα από μάχη τριών περίπου ωρών με την 1η και τη 2η Μεραρχία, άδειασε τις θέσεις και τράβηξε προς το Σαραντάπορο.",
+   "desc_en": "The Ottoman screening force of Elassona, three battalions, two batteries and half a squadron, was hastily entrenched on the heights north of the town. On 6 October, after a fight of about three hours with the 1st and 2nd Divisions, it emptied its positions and drew off towards Sarantaporo.",
    "fate": [
     {
      "step": 2,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Εγκαταλείφθηκαν στις 6 Οκτωβρίου, όταν έπεσε η Δεσκάτη."
+     "note_en": "Abandoned on 6 October, when Deskati fell."
     }
    ],
    "certain": false,
@@ -109,20 +109,20 @@
   {
    "id": "w_bty_elassona",
    "kind": "battery",
-   "name_el": "Πυροβολαρχίες της προκάλυψης Ελασσόνας",
+   "name_en": "Batteries of the Elassona screen",
    "side": "turkish",
    "lon": 22.19,
    "lat": 39.924,
    "shape": "crescent",
    "face_deg": 180,
-   "guns_el": "δύο πυροβολαρχίες",
-   "desc_el": "Οι δύο οθωμανικές πυροβολαρχίες της προκάλυψης, στα υψώματα βόρεια της Ελασσόνας. Υποστήριξαν την άμυνα της 6ης Οκτωβρίου και αποσύρθηκαν μαζί με το πεζικό προς τα στενά του Σαρανταπόρου.",
+   "guns_en": "two batteries",
+   "desc_en": "The two Ottoman batteries of the screening force, on the heights north of Elassona. They supported the defence on 6 October and withdrew with the infantry towards the Sarantaporo pass.",
    "fate": [
     {
      "step": 2,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Αποσύρθηκαν στις 6 Οκτωβρίου."
+     "note_en": "Withdrawn on 6 October."
     }
    ],
    "certain": false,
@@ -131,7 +131,7 @@
   {
    "id": "w_trench_outer",
    "kind": "trench",
-   "name_el": "Προκεχωρημένες θέσεις (ύψωμα 514 – Τσούμα)",
+   "name_en": "Advanced positions (Height 514 – Tsouma)",
    "side": "turkish",
    "path": [
     [
@@ -152,22 +152,22 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Μπροστά από την κύρια γραμμή, οθωμανικό πεζικό κρατούσε την αντηρίδα νότια του υψώματος 514 και το ύψωμα Τσούμα (810). Στις 9 Οκτωβρίου η 1η Μεραρχία πήρε το Τσούμα στις 12:30 και η 2η το 514 στις 13:00· οι αμυνόμενοι γύρισαν στην κύρια γραμμή.",
+   "desc_en": "In front of the main line, Ottoman infantry held the spur south of Height 514 and Height Tsouma (810). On 9 October the 1st Division took Tsouma at 12:30 and the 2nd took 514 at 13:00; the defenders fell back to the main line.",
    "fate": [
     {
      "step": 4,
      "state": "captured",
      "by": "greek",
-     "note_el": "Πάρθηκαν το μεσημέρι της 9ης Οκτωβρίου."
+     "note_en": "Taken at midday on 9 October."
     }
    ],
    "certain": false,
-   "src": "stratistoria (ΓΕΣ); Cassavetti"
+   "src": "stratistoria (GES); Cassavetti"
   },
   {
    "id": "w_trench_glykovo",
    "kind": "trench",
-   "name_el": "Χαρακώματα του Γλυκόβου",
+   "name_en": "Glykovo trenches",
    "side": "turkish",
    "path": [
     [
@@ -192,23 +192,23 @@
     ]
    ],
    "material": "earth",
-   "built_el": "πριν από τον πόλεμο, με την καθοδήγηση Γερμανών αξιωματικών (κατά το ΓΕΣ, του στρατηγού φον ντερ Γκολτς)",
-   "desc_el": "Το δυτικό τμήμα της κύριας γραμμής, στα υψώματα βόρεια του Γλυκόβου (Σαραντάπορο) ως τις πλαγιές της Αμάρβες στα Καμβούνια· το κρατούσε η εφεδρική μεραρχία Ανασελίτσας. Καμουφλαρισμένα χαρακώματα στις απότομες πλαγιές· η 3η Μεραρχία τα πίεσε από τα δυτικά ως το σούρουπο.",
+   "built_en": "before the war, under the direction of German officers (according to the GES, of General von der Goltz)",
+   "desc_en": "The western section of the main line, on the heights north of Glykovo (Sarantaporo) as far as the slopes of Amarves in the Kamvounia mountains; it was held by the Anaselitsa reserve division. Camouflaged trenches on the steep slopes; the 3rd Division pressed them from the west until dusk.",
    "fate": [
     {
      "step": 7,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Εκκενώθηκαν μετά τα μεσάνυχτα της 9ης προς 10η Οκτωβρίου."
+     "note_en": "Evacuated after midnight on the night of 9 to 10 October."
     }
    ],
    "certain": false,
-   "src": "stratistoria (ΓΕΣ); en.wiki; Cassavetti"
+   "src": "stratistoria (GES); en.wiki; Cassavetti"
   },
   {
    "id": "w_trench_vigla_skopia",
    "kind": "trench",
-   "name_el": "Χαρακώματα Βίγλας – Σκοπιάς",
+   "name_en": "Vigla–Skopia trenches",
    "side": "turkish",
    "path": [
     [
@@ -233,23 +233,23 @@
     ]
    ],
    "material": "earth",
-   "built_el": "πριν από τον πόλεμο, με την καθοδήγηση Γερμανών αξιωματικών",
-   "desc_el": "Το ανατολικό τμήμα της κύριας γραμμής, από το στόμιο των στενών στη Βίγλα ως το ύψωμα Σκοπιά, 4–5 χλμ. ΒΑ του Γλυκόβου· το κρατούσε η 22η Μεραρχία (9 τάγματα, 2 λόχοι πολυβόλων). Από τις αντηρίδες νότια και νοτιοδυτικά της Σκοπιάς βάλλονταν όλες οι προσβάσεις.",
+   "built_en": "before the war, under the direction of German officers",
+   "desc_en": "The eastern section of the main line, from the mouth of the pass at Vigla to the Skopia height, 4–5 km NE of Glykovo; it was held by the 22nd Division (9 battalions, 2 machine-gun companies). All the approaches were under fire from the spurs south and south-west of Skopia.",
    "fate": [
     {
      "step": 7,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Εκκενώθηκαν τη νύχτα 9/10 Οκτωβρίου, μέσα στη βροχή και την ομίχλη."
+     "note_en": "Evacuated on the night of 9/10 October, in the rain and mist."
     }
    ],
    "certain": false,
-   "src": "stratistoria (ΓΕΣ); protothema; en.wiki"
+   "src": "stratistoria (GES); protothema; en.wiki"
   },
   {
    "id": "w_trench_livadi",
    "kind": "trench",
-   "name_el": "Ορύγματα στον λόφο της Μονής Προφήτη Ηλία (Λιβάδι)",
+   "name_en": "Trenches on the hill of the Monastery of the Prophet Elijah (Livadi)",
    "side": "turkish",
    "path": [
     [
@@ -266,22 +266,22 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Στο ανατολικό άκρο της θέσης ένα οθωμανικό τάγμα κρατούσε το Λιβάδι (Βλαχολίβαδο) και άνοιγε ορύγματα σε λόφο της Μονής Προφήτη Ηλία. Στις 15:00 της 9ης Οκτωβρίου οι εύζωνοι του Κωνσταντινόπουλου έφτασαν στους λόφους και δέχτηκαν πυρά.",
+   "desc_en": "At the eastern end of the position one Ottoman battalion held Livadi (Vlacholivado) and was digging trenches on a hill of the Monastery of the Prophet Elijah. At 15:00 on 9 October Konstantinopoulos's Evzones reached the hills and came under fire.",
    "fate": [
     {
      "step": 7,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Εγκαταλείφθηκαν με τη γενική σύμπτυξη της νύχτας."
+     "note_en": "Abandoned in the general withdrawal during the night."
     }
    ],
    "certain": false,
-   "src": "stratistoria (ΓΕΣ); olympia.gr"
+   "src": "stratistoria (GES); olympia.gr"
   },
   {
    "id": "w_trench_lazarades",
    "kind": "trench",
-   "name_el": "Θέσεις Λαζαράδων – Βογγόπετρας",
+   "name_en": "Lazarades–Vongopetra positions",
    "side": "turkish",
    "path": [
     [
@@ -298,66 +298,66 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Τέσσερα οθωμανικά τάγματα με έναν λόχο πολυβόλων έφραζαν εδώ τους δρόμους από τη Δεσκάτη προς τα Σέρβια, στη δυτική άκρη της τοποθεσίας. Στις 9 Οκτωβρίου κράτησαν ως τη δύση απέναντι στην 5η Μεραρχία και στον Γεννάδη και τη νύχτα αποσύρθηκαν προς τα Σέρβια.",
+   "desc_en": "Four Ottoman battalions with a machine-gun company barred here the roads from Deskati towards Servia, at the western end of the position. On 9 October they held until sunset against the 5th Division and Gennadis, and during the night withdrew towards Servia.",
    "fate": [
     {
      "step": 7,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Εγκαταλείφθηκαν τη νύχτα 9/10 Οκτωβρίου."
+     "note_en": "Abandoned on the night of 9/10 October."
     }
    ],
    "certain": false,
-   "src": "stratistoria (ΓΕΣ); en.wiki"
+   "src": "stratistoria (GES); en.wiki"
   },
   {
    "id": "w_bty_glykovo",
    "kind": "battery",
-   "name_el": "Πυροβολεία του Γλυκόβου",
+   "name_en": "Glykovo gun emplacements",
    "side": "turkish",
    "lon": 22.056,
    "lat": 40.074,
    "shape": "crescent",
    "face_deg": 180,
-   "guns_el": "πεδινά πυροβόλα Κρουπ της εφεδρικής μεραρχίας Ανασελίτσας (10 κατά το ΓΕΣ)",
-   "desc_el": "Κατά τον Κασσαβέτη τα οθωμανικά πυροβόλα ήταν στημένα στην πλαγιά ανάμεσα στο Γλυκόβο και τον δρόμο, τόσο καλά καμουφλαρισμένα που μόνο μακρύς βομβαρδισμός και επανειλημμένες έφοδοι θα τα έπαιρναν. Από τις 10:00 της 9ης Οκτωβρίου έβαλλαν με ακρίβεια τις ελληνικές μεραρχίες.",
+   "guns_en": "Krupp field guns of the Anaselitsa reserve division (10 according to the GES)",
+   "desc_en": "According to Cassavetti the Ottoman guns were sited on the slope between Glykovo and the road, so well camouflaged that only a long bombardment and repeated assaults would have taken them. From 10:00 on 9 October they fired accurately on the Greek divisions.",
    "fate": [
     {
      "step": 7,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Τα πυροβόλα αποσύρθηκαν τη νύχτα στον δρόμο των στενών και χάθηκαν την επομένη στην Πόρτα."
+     "note_en": "The guns were withdrawn during the night along the road through the pass and lost the next day at Porta."
     }
    ],
    "certain": false,
-   "src": "Cassavetti; stratistoria (ΓΕΣ)"
+   "src": "Cassavetti; stratistoria (GES)"
   },
   {
    "id": "w_bty_vigla",
    "kind": "battery",
-   "name_el": "Πυροβολεία της Βίγλας",
+   "name_en": "Vigla gun emplacements",
    "side": "turkish",
    "lon": 22.066,
    "lat": 40.087,
    "shape": "crescent",
    "face_deg": 200,
-   "guns_el": "πεδινά πυροβόλα Κρουπ της 22ης Μεραρχίας (12 κατά το ΓΕΣ)",
-   "desc_el": "Πυροβολεία της 22ης Μεραρχίας στις πλαγιές της Βίγλας, στην ανατολική πλευρά του στομίου των στενών, κοντά στα Χάνια της Βίγλας, έδρα του Η΄ Σώματος. Έβαλλαν την 1η και τη 2η Μεραρχία από τις 10:00· πριν από τη σύμπτυξη έριξαν εικοσάλεπτο φραγμό πυρών σε όλο το μέτωπο.",
+   "guns_en": "Krupp field guns of the 22nd Division (12 according to the GES)",
+   "desc_en": "Gun emplacements of the 22nd Division on the slopes of Vigla, on the eastern side of the mouth of the pass, near the Vigla inns, the seat of VIII Corps. They fired on the 1st and 2nd Divisions from 10:00; before the withdrawal they laid down a twenty-minute barrage along the whole front.",
    "fate": [
     {
      "step": 7,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Τα πυροβόλα αποσύρθηκαν τη νύχτα· στις 10 Οκτωβρίου 22 πυροβόλα Κρουπ έμειναν στον δρόμο προς την Πόρτα."
+     "note_en": "The guns were withdrawn during the night; on 10 October 22 Krupp guns were left on the road to Porta."
     }
    ],
    "certain": false,
-   "src": "stratistoria (ΓΕΣ); protothema; en.wiki"
+   "src": "stratistoria (GES); protothema; en.wiki"
   },
   {
    "id": "w_line2_gorge",
    "kind": "trench",
-   "name_el": "Δεύτερη αμυντική γραμμή μέσα στα στενά",
+   "name_en": "Second defensive line inside the pass",
    "side": "turkish",
    "path": [
     [
@@ -374,23 +374,22 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Οι Οθωμανοί είχαν δεύτερη αμυντική γραμμή περίπου στη μέση της στενωπού («Χάνι 739» κατά την αγγλική Βικιπαίδεια). Εκεί συμπτύχθηκαν τη νύχτα 9/10 Οκτωβρίου· όταν έμαθαν ότι η 4η Μεραρχία κρατούσε τα υψώματα πάνω από την Πόρτα, συνέχισαν άτακτα προς τα Σέρβια.",
+   "desc_en": "The Ottomans had a second defensive line about halfway along the defile ('Hani 739' according to the English Wikipedia). They fell back there on the night of 9/10 October; when they learned that the 4th Division held the heights above Porta, they carried on in disorder towards Servia.",
    "fate": [
     {
      "step": 8,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Εγκαταλείφθηκε το πρωί της 10ης Οκτωβρίου χωρίς μάχη."
+     "note_en": "Abandoned on the morning of 10 October without a fight."
     }
    ],
    "certain": false,
    "src": "en.wiki; pentapostagma"
   }
  ],
- "notes_el": "Καμία πηγή που διαβάστηκε δεν δίνει σχέδιο ή ακριβή χάραξη των οθωμανικών έργων· όλες οι γραμμές και τα πυροβολεία είναι σχηματικά και σημειώνονται ως αβέβαια. Η κύρια γραμμή ακολουθεί την περιγραφή του ΓΕΣ: δεξιά (δυτικά) η εφεδρική μεραρχία Ανασελίτσας στα υψώματα βόρεια του Γλυκόβου ως την Αμάρβες, αριστερά (ανατολικά) η 22η Μεραρχία από τη Σκοπιά ως το Λιβάδι, με απόσπασμα στους Λαζαράδες. Η Βίγλα δεν βρέθηκε σε καμία βάση τοπωνυμίων· οι πηγές λένε ότι τα στενά βρίσκονται «ανάμεσα στη Βίγλα και την Αμάρβες» και ότι τα Χάνια της Βίγλας ήταν μέσα στη στενωπό, γι' αυτό η Βίγλα μπήκε στην ανατολική πλευρά του στομίου. Η Σκοπιά μπήκε 4–5 χλμ. ΒΑ του χωριού, όπως στην ιστορία. Τα προκεχωρημένα χαρακώματα («εξωτερικά χαρακώματα» του Κασσαβέτη) μπήκαν στα υψώματα 514 και Τσούμα, και η κύρια γραμμή 500–1.000 μ. βορειότερα, όπως λένε οι πηγές για τη στάση των μεραρχιών. Οι θέσεις των πυροβολείων δεν δίνονται: τα πυροβόλα της Ανασελίτσας μπήκαν «ανάμεσα στο Γλυκόβο και τον δρόμο» (Κασσαβέτης) και της 22ης Μεραρχίας στη Βίγλα κατ' εκτίμηση. Το Τερίμ Τεπέ της Δεσκάτης δεν εντοπίστηκε· μπήκε σε ύψωμα νότια της πόλης, από όπου ήρθαν οι εύζωνοι. Τα φυλάκια της Μελούνας και της Τσούκας μπήκαν στο σημείο του περάσματος και στην αφετηρία του Γεννάδη της ιστορίας· το τρίτο φυλάκιο που αναφέρει η αγγλική Βικιπαίδεια, του Προφήτη Ηλία, δεν εντοπίστηκε και παραλείφθηκε. Η «δεύτερη αμυντική γραμμή» μέσα στα στενά («Χάνι 739») δεν εντοπίστηκε· μπήκε στη μέση της στενωπού. Σέρβια και Πόρτα: καμία πηγή δεν περιγράφει οθωμανικά έργα εκεί. Στα Σέρβια υπήρχε μόνο φρουρά ενός τάγματος με ουλαμό πεδινού πυροβολικού (ΓΕΣ)· η τουρκική Βικιπαίδεια γράφει ότι το στενό της Πόρτας δεν φυλασσόταν σωστά. Το βυζαντινό κάστρο των Σερβίων δεν αναφέρεται στις αφηγήσεις του 1912 και δεν σχεδιάστηκε. Διαφωνίες: το ΓΕΣ (στρατιστορία) γράφει ότι την τοποθεσία την οργάνωσε ο στρατηγός φον ντερ Γκολτς, ενώ η αγγλική, η τουρκική και η ελληνική Βικιπαίδεια μιλούν γενικά για Γερμανούς συμβούλους ή γερμανική αποστολή. Πυροβόλα στη θέση: 12 της 22ης Μεραρχίας και 10 της Ανασελίτσας (ΓΕΣ), «14 τάγματα και 12 πυροβόλα» στη γραμμή Βίγλας–Γλυκόβου και 22 στο σύνολο του Σώματος (ελληνικές αφηγήσεις), 24 σε τρεις πυροβολαρχίες (ελληνική Βικιπαίδεια)· χάθηκαν 22 (ΓΕΣ, Κασσαβέτης), 21 (ελληνική Βικιπαίδεια) ή 22–25 (αγγλική Βικιπαίδεια). Το ύψωμα Τσούμα είναι 810 μ. στη στρατιστορία και 821 στις σημειώσεις της ιστορίας. Υλικό: χωμάτινα έργα· καμία πηγή δεν αναφέρει σκυρόδεμα ή λιθοδομή. Διαστάσεις δεν δίνονται.",
  "sources": [
   {
-   "title": "Στρατιωτική Ιστορία (stratistoria), «Μάχη Σαρανταπόρου (9-10 Οκτ 1912)», κατά την ιστορία ΓΕΣ/ΔΙΣ και τα στοιχεία του Τουρκικού Επιτελείου (1929)",
+   "title": "Military History (stratistoria), 'Battle of Sarantaporo (9-10 Oct 1912)', according to the Hellenic Army History Directorate (GES/DIS) history and the data of the Turkish General Staff (1929)",
    "url": "https://stratistoria.wordpress.com/1901-1950/1912-1913-valkanikoi-polemoi/1912-a-valkanikos/19121009-sarantaporo/"
   },
   {
@@ -402,27 +401,27 @@
    "url": "https://tr.wikipedia.org/wiki/Sarantaporo_Muharebesi"
   },
   {
-   "title": "Βικιπαίδεια, Μάχη του Σαρανταπόρου",
-   "url": "https://el.wikipedia.org/wiki/Μάχη_του_Σαρανταπόρου"
+   "title": "Greek Wikipedia, Battle of Sarantaporo",
+   "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%AC%CF%87%CE%B7_%CF%84%CE%BF%CF%85_%CE%A3%CE%B1%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CF%80%CF%8C%CF%81%CE%BF%CF%85"
   },
   {
-   "title": "Πρώτο Θέμα, «Ο θρίαμβος των Ελλήνων επί των Τούρκων στη μάχη του Σαραντάπορου το 1912» (Σκοπιά, Χάνια της Βίγλας, τεχνικά έργα)",
+   "title": "Proto Thema, 'The triumph of the Greeks over the Turks at the battle of Sarantaporo in 1912' (Skopia, the Vigla khans, engineering works)",
    "url": "https://www.protothema.gr/stories/article/1299099/o-thriamvos-ton-ellinon-epi-ton-tourkon-sti-mahi-tou-saradaporou-to-1912/"
   },
   {
-   "title": "Pentapostagma, ίδια αφήγηση (πρόχειρα οχυρωμένοι βόρεια της Ελασσόνας, Τερίμ Τεπέ, δεύτερη αμυντική γραμμή)",
+   "title": "Pentapostagma, same account (hastily fortified north of Elassona, Terim Tepe, second line of defence)",
    "url": "https://www.pentapostagma.gr/koinonia/7126524_o-thriambos-ton-ellinon-epi-ton-toyrkon-sti-mahi-toy-sarantaporoy-1912"
   },
   {
-   "title": "Olympia.gr, «Η Μάχη του Σαρανταπόρου, 9 με 10 Οκτωβρίου 1912» (γραμμή Βίγλας–Γλύκοβου, Λιβάδι)",
+   "title": "Olympia.gr, 'The Battle of Sarantaporo, 9 to 10 October 1912' (Vigla–Glykovo line, Livadi)",
    "url": "https://www.olympia.gr/1511410/istoria/i-machi-toy-sarantaporoy-9-me-10-oktovrioy-1912-xekina-o-thrylos-ton-eyzonon/"
   },
   {
-   "title": "Kozani.tv, «Οι μάχες των Στενών του Σαρανταπόρου, του Στενού της Πόρτας και η απελευθέρωση των Σερβίων (1912)»",
+   "title": "Kozani.tv, 'The battles of the Sarantaporo Pass and the Porta Defile and the liberation of Servia (1912)'",
    "url": "https://kozani.tv/index.php/110308-1912.html"
   },
   {
-   "title": "D. J. Cassavetti, Hellas and the Balkan Wars (1914), κεφ. VII–X (ημερομηνίες ν.η.)",
+   "title": "D. J. Cassavetti, Hellas and the Balkan Wars (1914), ch. VII–X (dates NS)",
    "url": "https://archive.org/stream/cu31924028258824/cu31924028258824_djvu.txt"
   }
  ]

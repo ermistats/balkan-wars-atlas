@@ -33,7 +33,6 @@ const PB_QUIET = 12;
 const DAY = 864e5;
 const dayN = os => Date.parse(os + 'T00:00:00Z') / DAY;
 const osOf = n => new Date(Math.floor(n + 1e-6) * DAY).toISOString().slice(0, 10);
-const pbT = x => (LANG === 'el' ? x[1] : x[0]);
 
 async function initPlay(){
   PLAYBACK.t = dayN('1912-10-05');
@@ -42,7 +41,7 @@ async function initPlay(){
   pbBar();
   bar.hidden = false;
   pbWire(bar);
-  // 3.19: the Χρονολόγιο button opens the timeline as the other ways in do: the panel folds away, the Events list opens
+  // 3.19: the Timeline button opens the timeline as the other ways in do: the panel folds away, the Events list opens
   const sh = $('#tlShow'); if (sh) sh.onclick = () => { tlDock(true); if (!isNarrow() && typeof setSide === 'function') setSide(false); if (typeof tlOpenList === 'function') tlOpenList(true); };
   // Esc closes the dock's own layers first (popover, war menu, drawer): window capture, registered before tours.js
   addEventListener('keydown', tlEscCapture, true);
@@ -106,7 +105,7 @@ function pbBuild(){
     return {fb, p, c, cum, L, back, t0, t1: t1 != null ? t1 + .999 : null, A, el: null, state: '', s: -1};
   });
   // battles, naval actions, landings: when were they fought?
-  PLAYBACK.syms = FEATS.filter(fb => ['battles', 'naval_battles', 'landings'].includes(baseType(fb.l.type)) && fb.el).map(fb => {
+  PLAYBACK.syms = FEATS.filter(fb => ['battles', 'naval_battles', 'landings'].includes(fb.l.type) && fb.el).map(fb => {
     const p = fb.f.properties, evs = (p.event_ids || []).map(i => evById[i]).filter(Boolean);
     let a = null, b = null;
     evs.forEach(e => { const s = e.date_os, t = e.date_os_end || e.date_os; if (s && (!a || s < a)) a = s; if (t && (!b || t > b)) b = t; });
@@ -129,7 +128,7 @@ function pbBuild(){
       g.style.setProperty('--x', p[0] + 'px'); g.style.setProperty('--y', p[1] + 'px'); g.style.display = 'none';
       svgEl('circle', {r: 14, class: 'ring'}, g); svgEl('circle', {r: 6.5, class: 'dot'}, g);
       g.onclick = () => { if (moved) return; playPause(); openEvent(x.e); };
-      g.onmouseenter = ev => tipHTML(`<div class="c">${esc(dateRange(x.e.date_os, x.e.date_os_end))} π.η.</div><div class="t">${esc(evTitle(x.e))}</div>`, ev);
+      g.onmouseenter = ev => tipHTML(`<div class="c">${esc(dateRange(x.e.date_os, x.e.date_os_end))} O.S.</div><div class="t">${esc(evTitle(x.e))}</div>`, ev);
       g.onmousemove = moveTip; g.onmouseleave = hideTip;
       PLAYBACK.marks.push({x, g, state: ''});
     });
@@ -154,7 +153,7 @@ function pbBuild(){
     r.head.style.setProperty('--hc', col);
     svgEl('circle', {r: 15, class: 'ring'}, r.head); svgEl('circle', {r: 7.5, class: 'dot'}, r.head);
     r.head.onclick = e => { if (!moved) openFeature(r.fb, e); };
-    r.head.onmouseenter = e => tipHTML(`<div class="c">${esc(ARMY_NAME[r.p.army] || r.p.army || '')} · ${pbT(['on the move', 'σε κίνηση'])}</div><div class="t">${esc(tx(r.p, 'formation') || featTitle(r.fb))}</div>`, e);
+    r.head.onmouseenter = e => tipHTML(`<div class="c">${esc(ARMY_NAME[r.p.army] || r.p.army || '')} · on the move</div><div class="t">${esc(tx(r.p, 'formation') || featTitle(r.fb))}</div>`, e);
     r.head.onmousemove = moveTip; r.head.onmouseleave = hideTip;
     r.g = g;
   });
@@ -164,7 +163,7 @@ function pbBuild(){
 function pbPlacePt(k, c){
   const d = DOSS[k]; if (!d) return null;
   const cands = [];
-  (d.label_ids || []).forEach(i => { const o = byId[i]; if (!o || o.a !== 'main') return;
+  (d.label_ids || []).forEach(i => { const o = byId[i]; if (!o) return;
     if (o.town && o.town.f.geometry) cands.push(o.town.f.geometry.coordinates);
     else cands.push([(o.b[0] + o.b[2]) / 2, (o.b[1] + o.b[3]) / 2]); });
   if (isFinite(d.lat) && isFinite(d.lon) && typeof ll2px === 'function' && GEOREF){ const q = ll2px(+d.lon, +d.lat); if (q && isFinite(q[0])) cands.push(q); }
@@ -211,7 +210,7 @@ function pbPartial(r, s){
 }
 
 /* ---------------- the dock shown or hidden ---------------- */
-// 3.17: the map opens without the dock (body.tl-off); the Χρονολόγιο button on the map (#tlShow) brings it up, the
+// 3.17: the map opens without the dock (body.tl-off); the Timeline button on the map (#tlShow) brings it up, the
 // chevron at the end of its row hides it again (closing a playback and the Events drawer first). A playback, the
 // Events drawer or a story bring it up on their own.
 const tlDockOn = () => !document.body.classList.contains('tl-off');
@@ -377,15 +376,15 @@ function playOkLabel(o){
 
 /* ---------------- the bar ---------------- */
 function pbWarOf(os){
-  if (os < '1912-09-17') return pbT(['Before the war · the Balkan League', 'Πριν από τον πόλεμο · η Βαλκανική Συμμαχία']);
-  if (os < '1912-09-30') return pbT(['Mobilisation', 'Επιστράτευση']);
-  if (os < '1912-11-20') return pbT(['First Balkan War', 'Α΄ Βαλκανικός πόλεμος']);
-  if (os < '1913-01-21') return pbT(['Armistice · sieges go on', 'Ανακωχή · οι πολιορκίες συνεχίζονται']);
-  if (os < '1913-05-17') return pbT(['First Balkan War · war resumes', 'Α΄ Βαλκανικός πόλεμος · επανέναρξη']);
-  if (os < '1913-06-16') return pbT(['Between the wars', 'Μεταξύ των πολέμων']);
-  if (os < '1913-07-18') return pbT(['Second Balkan War', 'Β΄ Βαλκανικός πόλεμος']);
-  if (os < '1913-08-01') return pbT(['Armistice · Treaty of Bucharest', 'Ανακωχή · Συνθήκη του Βουκουρεστίου']);
-  return pbT(['After the wars · the last treaties', 'Μετά τους πολέμους · οι τελευταίες συνθήκες']);
+  if (os < '1912-09-17') return 'Before the war · the Balkan League';
+  if (os < '1912-09-30') return 'Mobilisation';
+  if (os < '1912-11-20') return 'First Balkan War';
+  if (os < '1913-01-21') return 'Armistice · sieges go on';
+  if (os < '1913-05-17') return 'First Balkan War · war resumes';
+  if (os < '1913-06-16') return 'Between the wars';
+  if (os < '1913-07-18') return 'Second Balkan War';
+  if (os < '1913-08-01') return 'Armistice · Treaty of Bucharest';
+  return 'After the wars · the last treaties';
 }
 const pbPos = n => ((clamp(n, pbA(), pbB()) - pbA()) / (pbB() - pbA()) * 100).toFixed(2) + '%';
 const PB_IC = {
@@ -394,20 +393,20 @@ const PB_IC = {
   list: '<svg viewBox="0 0 20 20"><path d="M7.5 5.5h9M7.5 10h9M7.5 14.5h9M3.6 5.5h.1M3.6 10h.1M3.6 14.5h.1"/></svg>',
   find: '<svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>'
 };
-// a span in months: "Σεπ 1912 – Μαΐ 1913"
+// a span in months: "Sep 1912 – May 1913"
 function pbMonSpan(a, b){
-  const M = LANG === 'el' ? MON_EL : MON_EN, [y1, m1] = a.split('-'), [y2, m2] = b.split('-');
+  const M = MON, [y1, m1] = a.split('-'), [y2, m2] = b.split('-');
   if (y1 !== y2) return `${M[+m1 - 1]} ${y1} – ${M[+m2 - 1]} ${y2}`;
   return m1 === m2 ? `${M[+m1 - 1]} ${y1}` : `${M[+m1 - 1]} – ${M[+m2 - 1]} ${y2}`;
 }
 // the phases (history/phases.json): which one holds a day, its war, its short and long names
 const tlPhOf = os => PHASES.find(p => (!p.date_os_start || os >= p.date_os_start) && (!p.date_os_end || os <= p.date_os_end)) || null;
 const tlPhWar = p => +p.war === 1 || +p.war === 2 ? +p.war : 0;
-// war 0 (before, between and after the wars): Φ(άση)·7, so no band reads as a bare number
-const tlPhShort = p => (tlPhWar(p) === 1 ? 'Α΄·' : tlPhWar(p) === 2 ? 'Β΄·' : T2('Ph·', 'Φ·')) + (p.order ?? '');
-const tlPhKick = p => (tlPhWar(p) === 1 ? 'Α΄ · ' : tlPhWar(p) === 2 ? 'Β΄ · ' : '') + T2('Phase', 'Φάση') + ' ' + (p.order ?? '');
+// war 0 (before, between and after the wars): Ph·7, so no band reads as a bare number
+const tlPhShort = p => (tlPhWar(p) === 1 ? 'I·' : tlPhWar(p) === 2 ? 'II·' : 'Ph·') + (p.order ?? '');
+const tlPhKick = p => (tlPhWar(p) === 1 ? 'I · ' : tlPhWar(p) === 2 ? 'II · ' : '') + 'Phase ' + (p.order ?? '');
 
-// The dock's body: built for a span (the war chosen, or a story's span) and the language; idle and playing share it
+// The dock's body: built for a span (the war chosen, or a story's span); idle and playing share it
 // (body.playing shows the playing controls, the knob and the playhead), so starting a playback never rebuilds it.
 function pbBar(){
   const bar = $('#playbar'); if (!bar) return;
@@ -417,31 +416,31 @@ function pbBar(){
   // month ticks; the names of every other month only, outside the wars, where the months are thin on events
   const months = []; for (let y = 1912, m = 2; y < 1914 || m <= 2; m++){ if (m > 12){ m = 1; y++; } const os = `${y}-${String(m).padStart(2, '0')}-01`, n = dayN(os);
     if (n <= a || n >= b) continue; const war = os >= '1912-09-01' && os <= '1913-08-01' || b - a < 400;
-    months.push([n, war || m % 2 || m === 1 ? (LANG === 'el' ? MON_EL : MON_EN)[m - 1] + (m === 1 ? ' ' + y : '') : '']); }
+    months.push([n, war || m % 2 || m === 1 ? MON[m - 1] + (m === 1 ? ' ' + y : '') : '']); }
   const wb = $('#warbar'); if (wb) wb.remove();                 // kept across the rebuild (war.js wired it)
-  const find = T2('Search events', 'Αναζήτηση γεγονότων');
+  const find = 'Search events';
   bar.innerHTML = `
     <div class="tl-row">
-      <button class="pb-b pb-play" id="pbPlay" type="button" title="Αναπαραγωγή / παύση (Space)" aria-label="Αναπαραγωγή ή παύση">${PB_IC.play}${PB_IC.pause}</button>
-      <div class="pb-date"><b id="pbDate"><span id="pbDay"></span> <i>π.η.</i></b><span id="pbSub"></span></div>
+      <button class="pb-b pb-play" id="pbPlay" type="button" title="Play / pause (Space)" aria-label="Play or pause">${PB_IC.play}${PB_IC.pause}</button>
+      <div class="pb-date"><b id="pbDate"><span id="pbDay"></span> <i>O.S.</i></b><span id="pbSub"></span></div>
       <div class="tl-phase" id="tlPhase" hidden><span></span><b></b></div>
       <div class="pb-now" id="pbNow"></div>
       <span class="tl-sp"></span>
       <div class="pb-ctl">
-        <button class="pb-b" type="button" data-pbj="-1" title="${pbT(['Προηγούμενο γεγονός', 'Προηγούμενο γεγονός'])}" aria-label="Προηγούμενο γεγονός"><svg viewBox="0 0 20 20"><path d="M5 4v12M16 4 8 10l8 6z"/></svg></button>
-        <button class="pb-b" type="button" data-pbd="-1" title="${pbT(['Μία μέρα πίσω', 'Μία μέρα πίσω'])}" aria-label="Μία μέρα πίσω"><svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
-        <button class="pb-b" type="button" data-pbd="1" title="${pbT(['Μία μέρα μπροστά', 'Μία μέρα μπροστά'])}" aria-label="Μία μέρα μπροστά"><svg viewBox="0 0 20 20"><path d="m7.5 4 6 6-6 6"/></svg></button>
-        <button class="pb-b" type="button" data-pbj="1" title="${pbT(['Επόμενο γεγονός', 'Επόμενο γεγονός'])}" aria-label="Επόμενο γεγονός"><svg viewBox="0 0 20 20"><path d="M15 4v12M4 4l8 6-8 6z"/></svg></button>
-        <button class="pb-b pb-speed" type="button" id="pbSpeed" title="${pbT(['Speed', 'Ταχύτητα'])}"></button>
-        <button class="pb-b pb-x" type="button" id="pbClose" title="${pbT(['Κλείσιμο της αναπαραγωγής', 'Κλείσιμο'])}" aria-label="Κλείσιμο της αναπαραγωγής"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+        <button class="pb-b" type="button" data-pbj="-1" title="Previous event" aria-label="Previous event"><svg viewBox="0 0 20 20"><path d="M5 4v12M16 4 8 10l8 6z"/></svg></button>
+        <button class="pb-b" type="button" data-pbd="-1" title="One day back" aria-label="One day back"><svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
+        <button class="pb-b" type="button" data-pbd="1" title="One day forward" aria-label="One day forward"><svg viewBox="0 0 20 20"><path d="m7.5 4 6 6-6 6"/></svg></button>
+        <button class="pb-b" type="button" data-pbj="1" title="Next event" aria-label="Next event"><svg viewBox="0 0 20 20"><path d="M15 4v12M4 4l8 6-8 6z"/></svg></button>
+        <button class="pb-b pb-speed" type="button" id="pbSpeed" title="Speed"></button>
+        <button class="pb-b pb-x" type="button" id="pbClose" title="Close the playback" aria-label="Close the playback"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
       </div>
       <button class="tl-listb" id="tlListBtn" type="button" aria-controls="pane-events" aria-expanded="false">${PB_IC.list}<span>${esc(TAB_NAME.events)}</span><em id="tlListN"></em></button>
       <button class="pb-b tl-find" id="tlFind" type="button" title="${esc(find)}" aria-label="${esc(find)}">${PB_IC.find}</button>
-      <button class="pb-b tl-hide" id="tlHide" type="button" title="${T2('Hide the timeline', 'Απόκρυψη του χρονολογίου')}" aria-label="${T2('Hide the timeline', 'Απόκρυψη του χρονολογίου')}"><svg viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg></button>
+      <button class="pb-b tl-hide" id="tlHide" type="button" title="${'Hide the timeline'}" aria-label="${'Hide the timeline'}"><svg viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg></button>
     </div>
     <div class="pb-track tl-track" id="pbTrack">
-      <button class="tl-edge" type="button" data-tledge="-1" title="${T2('Earlier', 'Νωρίτερα')}" hidden></button>
-      <button class="tl-edge" type="button" data-tledge="1" title="${T2('Later', 'Αργότερα')}" hidden></button>
+      <button class="tl-edge" type="button" data-tledge="-1" title="${'Earlier'}" hidden></button>
+      <button class="tl-edge" type="button" data-tledge="1" title="${'Later'}" hidden></button>
       <div class="tl-in">
         <div class="tl-lane tl-bands" id="tlBands"></div>
         <div class="tl-lane tl-marks" id="tlMarks"></div>
@@ -449,7 +448,7 @@ function pbBar(){
           <div class="tl-rail"><div class="pb-fill" id="pbFill"></div></div>
           <div class="pb-months">${months.map(([n, t]) => `<span style="left:${pbPos(n)}"${t ? '' : ' class="tk"'}>${t}</span>`).join('')}</div>
           <div class="pb-knob" id="pbKnob"></div>
-          <input type="range" id="pbRange" min="${a}" max="${b}" step="0.05" aria-label="Ημερομηνία">
+          <input type="range" id="pbRange" min="${a}" max="${b}" step="0.05" aria-label="Date">
         </div>
         <div class="tl-head" id="tlHead"></div>
       </div>
@@ -500,8 +499,8 @@ function pbWire(bar){
     if (d.tlc != null){ const c = (TL.cl || [])[+d.tlc]; if (!c) return; return c.evs.length === 1 ? tlOpenEvent(c.evs[0]) : tlPopToggle('c', +d.tlc, t); }
     if (d.tledge) return tlPopToggle('e', +d.tledge, t);
     if (d.tlph) return tlPopToggle('ph', d.tlph, t);
-    if (d.tlstage){ const s = STG.byId[d.tlstage]; if (!s) return; const i = STG.list[s.area].indexOf(s);
-      return STG.on && STG.area === s.area && STG.idx === i ? stageOff() : showStage(s.area, i); }
+    if (d.tlstage){ const s = STG.byId[d.tlstage]; if (!s) return; const i = STG.list.indexOf(s);
+      return STG.on && STG.idx === i ? stageOff() : showStage(i); }
   });
   // mouse only: a cluster previews its events after 150 ms; a band names its phase in the readout (idle)
   bar.addEventListener('pointerover', e => {
@@ -530,7 +529,7 @@ function tlBuildTrack(force){
   const bands = $('#tlBands'), marks = $('#tlMarks'); if (!bands || !marks) return;
   const W = marks.clientWidth;
   if (!W){ TL.trackKey = ''; return; }                          // hidden (phone, full sheet): built when it shows again
-  const key = [PLAYBACK.spanKey, Math.round(W), TL.q, TL.army, TL.verd, TL.front, LANG].join('|');
+  const key = [PLAYBACK.spanKey, Math.round(W), TL.q, TL.army, TL.verd, TL.front].join('|');
   if (!force && key === TL.trackKey) return;
   TL.trackKey = key;
   const a = pbA(), b = pbB(), span = (b - a) || 1, pct = x => (x * 100).toFixed(3) + '%';
@@ -543,7 +542,7 @@ function tlBuildTrack(force){
     return `<button class="tl-band w${tlPhWar(p)}" type="button" data-tlph="${esc(p.id)}" style="left:${pct(x0)};width:${pct(x1 - x0)}" aria-label="${esc(tlPhKick(p) + ' · ' + t)}">${lab ? `<span>${lab}</span>` : ''}</button>`;
   }).join('') + (STG.list.main || []).map(s => {
     if (!s.date_os) return ''; const n = dayN(s.date_os); if (n < a || n > b) return '';
-    return `<button class="tl-stg" type="button" data-tlstage="${esc(s.id)}" style="left:${pbPos(n)}" title="${esc(T2('Map snapshot', 'Ο χάρτης') + ' · ' + fmtD(s.date_os, LANG) + ' · ' + stageTxt(s, 'title'))}"></button>`;
+    return `<button class="tl-stg" type="button" data-tlstage="${esc(s.id)}" style="left:${pbPos(n)}" title="${esc('Map snapshot' + ' · ' + fmtD(s.date_os) + ' · ' + stageTxt(s, 'title'))}"></button>`;
   }).join('');
   // lane B: the events that pass the drawer's filters, bucketed by pixel; those outside the span go to the end buckets
   const pre = [], post = [], ins = [];
@@ -591,7 +590,7 @@ function tlBuildTrack(force){
   }).join('');
   marks.innerHTML = rng + CL.map((c, i) => {
     const one = c.evs.length === 1, e = c.evs[0], k = one ? tlKind(e) : '';
-    const lab = one ? `${fmtD(e.date_os, LANG)} · ${evTitle(e)}` : `${c.evs.length} ${T2('events', 'γεγονότα')} · ${dateRange(c.evs[0].date_os, c.evs[c.evs.length - 1].date_os, LANG)}`;
+    const lab = one ? `${fmtD(e.date_os)} · ${evTitle(e)}` : `${c.evs.length} ${'events'} · ${dateRange(c.evs[0].date_os, c.evs[c.evs.length - 1].date_os)}`;
     const nc = c.evs.length >= 10 ? 4 : c.evs.length >= 4 ? 3 : c.evs.length >= 2 ? 2 : 1;
     return `<button class="tl-c n${nc} w${c.war}${one ? ' k-' + k : ' multi'}" type="button" data-tlc="${i}" style="left:${pct(c.x / W)}" aria-label="${esc(lab)}">${one ? TL_ICON[k] : `<b>${c.evs.length}</b>`}</button>`;
   }).join('');
@@ -616,7 +615,7 @@ function tlStageMarks(){
 // the phase readout: the shown day's phase while playing, the hovered band's when idle
 function tlPhaseShow(p){
   const el = $('#tlPhase'); if (!el) return;
-  const key = p ? p.id + LANG : '';
+  const key = p ? p.id : '';
   if (key === PLAYBACK.phKey) return;
   PLAYBACK.phKey = key; el.hidden = !p;
   if (!p) return;
@@ -640,7 +639,7 @@ function pbIdlePaint(){
   pbIdleSub();
   tlPhaseShow(null); tlNowMarks();
 }
-// idle subline: "123 γεγονότα · 9 φάσεις", the same count as the Events button (the drawer's list); stages.js
+// idle subline: "123 events · 9 phases", the same count as the Events button (the drawer's list); stages.js
 // tlSyncListBtn calls it again whenever the button's count changes (war switch, filters)
 function pbIdleSub(){
   const el = $('#pbSub'); if (PLAYBACK.on || !el) return;
@@ -648,18 +647,18 @@ function pbIdleSub(){
   const m = PHASES.filter(p => (!p.date_os_start || p.date_os_start <= b) && (!p.date_os_end || p.date_os_end >= a)).length;
   const n = typeof tlListEvents === 'function' && EVENTS.length ? tlListEvents().length : (TL.dockN || 0);
   // a search looks through both wars (the drawer's head and count line say so too)
-  el.textContent = `${n} ${T2('events', 'γεγονότα')} · ${TL.q ? T2('both wars', 'και οι δύο πόλεμοι') : `${m} ${T2('phases', 'φάσεις')}`}`;
+  el.textContent = `${n} ${'events'} · ${TL.q ? 'both wars' : `${m} ${'phases'}`}`;
 }
 // once per day while playing: text and class toggles (the day's event chips change only when the events change)
 function pbPaint(){
   if (!PLAYBACK.on || !$('#pbPlay')) return;
   const os = PLAYBACK.date || osOf(PLAYBACK.t);
   $('#pbPlay').classList.toggle('on', PLAYBACK.playing);
-  $('#pbDay').textContent = fmtD(os, LANG);
+  $('#pbDay').textContent = fmtD(os);
   const moving = PLAYBACK.routes.filter(r => r.state === 'act').length;
   // the subline: the Gregorian date and the armies on the move (the war switch names the war; the period of the war is
   // the date's tooltip and the phase readout's kicker)
-  $('#pbSub').textContent = `${fmtD(gregOf(os), LANG)}${moving ? ' · ' + moving + ' ' + pbT(moving === 1 ? ['army moving', 'στρατός σε κίνηση'] : ['armies moving', 'στρατοί σε κίνηση']) : ''}`;
+  $('#pbSub').textContent = `${fmtD(gregOf(os))}${moving ? ' · ' + moving + ' ' + (moving === 1 ? 'army' : 'armies') + ' moving' : ''}`;
   const pd = $('#pbDate'); if (pd) pd.title = pbWarOf(os);
   $('#pbSpeed').textContent = PLAYBACK.speed + '×';
   pbSlider();
@@ -670,9 +669,9 @@ function pbPaint(){
   const t = PLAYBACK.t, now = PLAYBACK.evs.filter(x => t >= x.a && t <= x.b + .02);
   let list = now.slice(-7), ago = false;
   if (!list.length){ const prev = PLAYBACK.evs.filter(x => x.a <= t && t - x.b < 7); list = prev.slice(-1); ago = !!list.length; }
-  const key = LANG + (ago ? 'a' : 'n') + list.map(x => x.e.id).join();
+  const key = (ago ? 'a' : 'n') + list.map(x => x.e.id).join();
   if (key === PLAYBACK.nowKey) return;
   PLAYBACK.nowKey = key;
-  $('#pbNow').innerHTML = list.length ? list.map(x => `<button class="pb-ev w${x.e.war}${ago ? ' ago' : ''}" type="button" data-pbev="${esc(x.e.id)}"><i></i><b>${esc(evTitle(x.e))}</b>${(LANG === 'el' ? x.e.result_el : x.e.result) ? `<span>${esc(LANG === 'el' ? x.e.result_el : x.e.result)}</span>` : ''}</button>`).join('')
-    : `<span class="pb-quiet">${pbT(['No major events on this day', 'Κανένα σημαντικό γεγονός αυτή τη μέρα'])}</span>`;
+  $('#pbNow').innerHTML = list.length ? list.map(x => `<button class="pb-ev w${x.e.war}${ago ? ' ago' : ''}" type="button" data-pbev="${esc(x.e.id)}"><i></i><b>${esc(evTitle(x.e))}</b>${x.e.result ? `<span>${esc(x.e.result)}</span>` : ''}</button>`).join('')
+    : `<span class="pb-quiet">No major events on this day</span>`;
 }

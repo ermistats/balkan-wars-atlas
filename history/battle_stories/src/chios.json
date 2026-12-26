@@ -1,8 +1,8 @@
 {
  "id": "chios",
- "title_el": "Χίος: η απόβαση και οι μάχες του Αίπους",
- "subtitle_el": "Βορειοανατολικό Αιγαίο · 11 Νοεμβρίου – 21 Δεκεμβρίου 1912",
- "cover_el": "Η Χίος, απέναντι από τον Τσεσμέ, ήταν μαζί με τη Λέσβο το μόνο νησί του Αιγαίου με ισχυρή οθωμανική φρουρά. Στις 11 Νοεμβρίου 1912 το απόσπασμα του Δελαγραμμάτικα αποβιβάστηκε στο Κοντάρι και την επομένη μπήκε στην πόλη, αλλά οι περίπου 2.000 άνδρες του Ζιχνή μπέη κλείστηκαν στα βουνά του κέντρου, από το Αίπος ως τη Νέα Μονή και τον Πιτυό. Ύστερα από έξι εβδομάδες μαχών και αποκλεισμού, η επίθεση της 20ής Δεκεμβρίου τους ανάγκασε να παραδοθούν, και η Χίος πέρασε στην Ελλάδα.",
+ "title_en": "Chios: the landing and the battles of Aipos",
+ "subtitle_en": "North-eastern Aegean · 11 November – 21 December 1912",
+ "cover_en": "Chios, facing Çeşme, was with Lesbos the only Aegean island with a strong Ottoman garrison. On 11 November 1912 Delagrammatikas's detachment landed at Kontari and the next day entered the town, but Zihni Bey's roughly 2,000 men shut themselves up in the central mountains, from Aipos to Nea Moni and Pityos. After six weeks of fighting and blockade, the attack of 20 December forced them to surrender, and Chios passed to Greece.",
  "war": 1,
  "event_ids": [
   "w1_chios",
@@ -13,27 +13,28 @@
  "sides": [
   {
    "key": "greek",
-   "name_el": "Απόσπασμα Χίου και μοίρα του στόλου",
-   "commander_el": "Συνταγματάρχης Νικόλαος Δελαγραμμάτικας· μοίρα: πλοίαρχος Ιωάννης Δαμιανός"
+   "name_en": "Chios Detachment and fleet squadron",
+   "commander_en": "Colonel Nikolaos Delagrammatikas; squadron: Captain Ioannis Damianos"
   },
   {
    "key": "turkish",
-   "name_el": "Οθωμανική φρουρά της Χίου",
-   "commander_el": "Αντισυνταγματάρχης Ζιχνή μπέης"
+   "name_en": "Ottoman garrison of Chios",
+   "commander_en": "Lieutenant Colonel Zihni Bey"
   }
  ],
  "places": [
   {
    "id": "chios_town",
-   "name_el": "Χίος",
+   "name_en": "Chios",
    "kind": "town",
    "lon": 26.1375,
    "lat": 38.3725,
-   "src": "en.wiki (Chios town)"
+   "src": "en.wiki (Chios town)",
+   "label_id": 393
   },
   {
    "id": "kontari",
-   "name_el": "Κοντάρι",
+   "name_en": "Kontari",
    "kind": "village",
    "lon": 26.1456,
    "lat": 38.3364,
@@ -41,7 +42,7 @@
   },
   {
    "id": "anchorage",
-   "name_el": "Αγκυροβόλιο έξω από το λιμάνι",
+   "name_en": "Anchorage off the harbour",
    "kind": "sea",
    "lon": 26.172,
    "lat": 38.372,
@@ -50,7 +51,7 @@
   },
   {
    "id": "vrontados",
-   "name_el": "Βροντάδος",
+   "name_en": "Vrontados",
    "kind": "town",
    "lon": 26.1294,
    "lat": 38.4089,
@@ -58,7 +59,7 @@
   },
   {
    "id": "daskalopetra",
-   "name_el": "Δασκαλόπετρα",
+   "name_en": "Daskalopetra",
    "kind": "village",
    "lon": 26.1347,
    "lat": 38.4197,
@@ -66,7 +67,7 @@
   },
   {
    "id": "karyes",
-   "name_el": "Καρυές",
+   "name_en": "Karyes",
    "kind": "village",
    "lon": 26.0964,
    "lat": 38.3911,
@@ -74,15 +75,15 @@
   },
   {
    "id": "agios_markos",
-   "name_el": "Μονή Αγίου Μάρκου",
+   "name_en": "Monastery of Agios Markos",
    "kind": "village",
    "lon": 26.0714,
    "lat": 38.3803,
-   "src": "osm (Photon: Μονή Αγίου Μάρκου)"
+   "src": "osm (Photon: Monastery of Agios Markos)"
   },
   {
    "id": "aipos",
-   "name_el": "Αίπος",
+   "name_en": "Aipos",
    "kind": "hill",
    "lon": 26.1097,
    "lat": 38.4144,
@@ -90,7 +91,7 @@
   },
   {
    "id": "sellada",
-   "name_el": "Σελλάδα",
+   "name_en": "Sellada",
    "kind": "hill",
    "lon": 26.094,
    "lat": 38.422,
@@ -99,7 +100,7 @@
   },
   {
    "id": "tessera_pigadia",
-   "name_el": "Τέσσερα Πηγάδια",
+   "name_en": "Tessera Pigadia",
    "kind": "hill",
    "lon": 26.08,
    "lat": 38.43,
@@ -108,7 +109,7 @@
   },
   {
    "id": "kochlias",
-   "name_el": "Κοχλιάς",
+   "name_en": "Kochlias",
    "kind": "mountain",
    "lon": 26.0628,
    "lat": 38.4158,
@@ -116,7 +117,7 @@
   },
   {
    "id": "nea_moni",
-   "name_el": "Νέα Μονή",
+   "name_en": "Nea Moni",
    "kind": "village",
    "lon": 26.0556,
    "lat": 38.3739,
@@ -124,15 +125,15 @@
   },
   {
    "id": "agioi_pateres",
-   "name_el": "Μονή Αγίων Πατέρων",
+   "name_en": "Monastery of the Holy Fathers",
    "kind": "village",
    "lon": 26.0479,
    "lat": 38.372,
-   "src": "osm (Photon: Μονή Αγίων Πατέρων)"
+   "src": "osm (Photon: Monastery of Agioi Pateres)"
   },
   {
    "id": "provatas",
-   "name_el": "Προβατάς",
+   "name_en": "Provatas",
    "kind": "hill",
    "lon": 26.0494,
    "lat": 38.3583,
@@ -140,7 +141,7 @@
   },
   {
    "id": "avgonyma",
-   "name_el": "Αυγώνυμα",
+   "name_en": "Avgonyma",
    "kind": "village",
    "lon": 26.0217,
    "lat": 38.3764,
@@ -148,7 +149,7 @@
   },
   {
    "id": "anavatos",
-   "name_el": "Ανάβατος",
+   "name_en": "Anavatos",
    "kind": "village",
    "lon": 26.0208,
    "lat": 38.4025,
@@ -156,7 +157,7 @@
   },
   {
    "id": "pityos",
-   "name_el": "Πιτυός",
+   "name_en": "Pityos",
    "kind": "village",
    "lon": 26.0567,
    "lat": 38.4875,
@@ -164,7 +165,7 @@
   },
   {
    "id": "dafnonas",
-   "name_el": "Δαφνώνας",
+   "name_en": "Dafnonas",
    "kind": "village",
    "lon": 26.0797,
    "lat": 38.3467,
@@ -172,7 +173,7 @@
   },
   {
    "id": "agios_georgios",
-   "name_el": "Άγιος Γεώργιος Συκούσης",
+   "name_en": "Agios Georgios Sykousis",
    "kind": "village",
    "lon": 26.0569,
    "lat": 38.3189,
@@ -180,7 +181,7 @@
   },
   {
    "id": "lithi",
-   "name_el": "Λιθί",
+   "name_en": "Lithi",
    "kind": "village",
    "lon": 26.0003,
    "lat": 38.3314,
@@ -188,7 +189,7 @@
   },
   {
    "id": "lithi_bay",
-   "name_el": "Όρμος Λιθιού",
+   "name_en": "Lithi Bay",
    "kind": "sea",
    "lon": 25.9928,
    "lat": 38.3433,
@@ -196,7 +197,7 @@
   },
   {
    "id": "mounda",
-   "name_el": "Μονή Μουνδών",
+   "name_en": "Moundon Monastery",
    "kind": "village",
    "lon": 25.9761,
    "lat": 38.4792,
@@ -204,7 +205,7 @@
   },
   {
    "id": "volissos",
-   "name_el": "Βολισσός",
+   "name_en": "Volissos",
    "kind": "village",
    "lon": 25.9264,
    "lat": 38.4842,
@@ -212,7 +213,7 @@
   },
   {
    "id": "volissos_bay",
-   "name_el": "Όρμος Βολισσού",
+   "name_en": "Volissos Bay",
    "kind": "sea",
    "lon": 25.9303,
    "lat": 38.4614,
@@ -220,7 +221,7 @@
   },
   {
    "id": "amades",
-   "name_el": "Αμάδες",
+   "name_en": "Amades",
    "kind": "village",
    "lon": 26.0394,
    "lat": 38.5708,
@@ -228,15 +229,16 @@
   },
   {
    "id": "kardamyla",
-   "name_el": "Καρδάμυλα",
+   "name_en": "Kardamyla",
    "kind": "village",
    "lon": 26.0925,
    "lat": 38.5286,
-   "src": "geonames (Kardámyla); en.wiki 38.533 26.083"
+   "src": "geonames (Kardámyla); en.wiki 38.533 26.083",
+   "label_id": 390
   },
   {
    "id": "gria",
-   "name_el": "Γριά",
+   "name_en": "Gria",
    "kind": "hill",
    "lon": 26.09,
    "lat": 38.5194,
@@ -244,7 +246,7 @@
   },
   {
    "id": "marmaro",
-   "name_el": "Μάρμαρο",
+   "name_en": "Marmaro",
    "kind": "village",
    "lon": 26.1086,
    "lat": 38.5433,
@@ -252,7 +254,7 @@
   },
   {
    "id": "lagkada",
-   "name_el": "Λαγκάδα",
+   "name_en": "Lagkada",
    "kind": "village",
    "lon": 26.1242,
    "lat": 38.4783,
@@ -260,7 +262,7 @@
   },
   {
    "id": "oinousses",
-   "name_el": "Οινούσσες",
+   "name_en": "Oinousses",
    "kind": "village",
    "lon": 26.2225,
    "lat": 38.5144,
@@ -268,25 +270,26 @@
   },
   {
    "id": "cesme",
-   "name_el": "Τσεσμές",
+   "name_en": "Çeşme",
    "kind": "town",
    "lon": 26.3031,
    "lat": 38.3244,
-   "src": "en.wiki (Çeşme)"
+   "src": "en.wiki (Çeşme)",
+   "label_id": 678
   }
  ],
  "steps": [
   {
    "date_os": "1912-11-11",
    "time": "09:00",
-   "time_el": "ξημερώματα – 13:00",
-   "title_el": "Η μοίρα στο στενό της Χίου",
-   "text_el": "Τα ξημερώματα της 11ης Νοεμβρίου η μοίρα του πλοιάρχου Ιωάννη Δαμιανού μπήκε στο στενό ανάμεσα στις Οινούσσες και τη Μικρά Ασία. Μπροστά έπλεαν τα βοηθητικά καταδρομικά «Μακεδονία», «Εσπερία» και «Αρκαδία», πίσω τα μεταγωγικά «Πατρίς», «Σαπφώ» και «Εριέττα» και τελευταία τα αντιτορπιλικά «Νέα Γενεά» και «Κεραυνός». Τα μεταγωγικά έφερναν τον συνταγματάρχη Δελαγραμμάτικα με το 3ο Τάγμα του 1ου και το 1ο και 2ο Τάγμα του 7ου Συντάγματος: 76 αξιωματικούς, 2.495 οπλίτες και μια ορειβατική πυροβολαρχία Κρουπ. Στις 9:00 λέμβος με λευκή σημαία έφερε στο λιμάνι τον υποπλοίαρχο Αλέξανδρο Χατζηκυριάκο και ορίστηκε προθεσμία παράδοσης ως τις 13:00. Ο αντισυνταγματάρχης Ζιχνή μπέης, με δύο τάγματα του 18ου Συντάγματος, ένα τάγμα χωροφυλακής και δύο ορειβατικά πυροβόλα, περίπου 2.000 άνδρες, αρνήθηκε. Το ίδιο πρωί εθελοντές των Καρδαμύλων αφόπλισαν τους χωροφύλακες και ύψωσαν την ελληνική σημαία.",
+   "time_en": "daybreak – 13:00",
+   "title_en": "The squadron in the Chios strait",
+   "text_en": "At daybreak on 11 November Captain Ioannis Damianos's squadron entered the strait between the Oinousses and Asia Minor. In front sailed the auxiliary cruisers 'Makedonia', 'Esperia' and 'Arkadia', behind them the transports 'Patris', 'Sapfo' and 'Erietta' and last the destroyers 'Nea Genea' and 'Keravnos'. The transports carried Colonel Delagrammatikas with the 3rd Battalion of the 1st and the 1st and 2nd Battalions of the 7th Regiment: 76 officers, 2,495 other ranks and a Krupp mountain battery. At 9:00 a boat with a white flag took Lieutenant Alexandros Chatzikyriakos into the harbour and a deadline of 13:00 was set for surrender. Lieutenant Colonel Zihni Bey, with two battalions of the 18th Regiment, a gendarmerie battalion and two mountain guns, about 2,000 men, refused. The same morning volunteers of Kardamyla disarmed the gendarmes and hoisted the Greek flag.",
    "units": [
     {
      "id": "sh_makedonia",
      "side": "greek",
-     "name_el": "«Μακεδονία»",
+     "name_en": "'Makedonia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.156,
@@ -296,7 +299,7 @@
     {
      "id": "sh_esperia",
      "side": "greek",
-     "name_el": "«Εσπερία»",
+     "name_en": "'Esperia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.157,
@@ -306,7 +309,7 @@
     {
      "id": "sh_arkadia",
      "side": "greek",
-     "name_el": "«Αρκαδία»",
+     "name_en": "'Arkadia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.156,
@@ -316,7 +319,7 @@
     {
      "id": "sh_transp",
      "side": "greek",
-     "name_el": "«Πατρίς», «Σαπφώ», «Εριέττα»",
+     "name_en": "'Patris', 'Sapfo', 'Erietta'",
      "type": "fleet",
      "echelon": "group",
      "lon": 26.176,
@@ -326,7 +329,7 @@
     {
      "id": "sh_dd",
      "side": "greek",
-     "name_el": "«Νέα Γενεά» και «Κεραυνός»",
+     "name_en": "'Nea Genea' and 'Keravnos'",
      "type": "ship",
      "echelon": "group",
      "lon": 26.196,
@@ -336,7 +339,7 @@
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Δελαγραμμάτικας",
+     "name_en": "Delagrammatikas",
      "type": "hq",
      "echelon": "regiment",
      "at": "anchorage",
@@ -345,7 +348,7 @@
     {
      "id": "gr_3_1",
      "side": "greek",
-     "name_el": "3ο Τάγμα 1ου Συντ. (Ζέρβας)",
+     "name_en": "3rd Bn, 1st Regt (Zervas)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "anchorage",
@@ -354,7 +357,7 @@
     {
      "id": "gr_1_7",
      "side": "greek",
-     "name_el": "1ο Τάγμα 7ου Συντ. (Παπακυριαζής)",
+     "name_en": "1st/7th Bn (Papakyriazis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "anchorage",
@@ -363,7 +366,7 @@
     {
      "id": "gr_2_7",
      "side": "greek",
-     "name_el": "2ο Τάγμα 7ου Συντ.",
+     "name_en": "2nd Bn, 7th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "anchorage",
@@ -372,7 +375,7 @@
     {
      "id": "gr_bty",
      "side": "greek",
-     "name_el": "Ορειβατική πυροβολαρχία Κρουπ",
+     "name_en": "Krupp mountain battery",
      "type": "artillery",
      "echelon": "group",
      "at": "anchorage",
@@ -381,7 +384,7 @@
     {
      "id": "gr_marines",
      "side": "greek",
-     "name_el": "Πεζοναύτες (Δεμέστιχας)",
+     "name_en": "Marines (Demestichas)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 26.16,
@@ -391,7 +394,7 @@
     {
      "id": "gr_vol_kard",
      "side": "greek",
-     "name_el": "Εθελοντές Καρδαμύλων",
+     "name_en": "Kardamyla volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "kardamyla",
@@ -400,7 +403,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Ζιχνή μπέης",
+     "name_en": "Zihni Bey",
      "type": "hq",
      "echelon": "regiment",
      "at": "chios_town",
@@ -409,7 +412,7 @@
     {
      "id": "tr_1_18",
      "side": "turkish",
-     "name_el": "1ο Τάγμα 18ου Συντ.",
+     "name_en": "1st Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "chios_town",
@@ -418,7 +421,7 @@
     {
      "id": "tr_3_18",
      "side": "turkish",
-     "name_el": "3ο Τάγμα 18ου Συντ.",
+     "name_en": "3rd Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "chios_town",
@@ -427,7 +430,7 @@
     {
      "id": "tr_gend",
      "side": "turkish",
-     "name_el": "Τάγμα χωροφυλακής",
+     "name_en": "Gendarmerie battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "chios_town",
@@ -436,7 +439,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Ορειβατικά πυροβόλα",
+     "name_en": "Mountain guns",
      "type": "artillery",
      "echelon": "group",
      "at": "chios_town",
@@ -445,7 +448,7 @@
     {
      "id": "tr_enver",
      "side": "turkish",
-     "name_el": "Λόχος Εμβέρ Αλή",
+     "name_en": "Enver Ali's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "vrontados",
@@ -475,7 +478,7 @@
        38.374
       ]
      ],
-     "desc_el": "Τα ξημερώματα της 11ης Νοεμβρίου τα μεταγωγικά, πίσω από τα εύδρομα, περνούν το στενό ανάμεσα στις Οινούσσες και τη Μικρά Ασία και αγκυροβολούν έξω από την πόλη της Χίου."
+     "desc_en": "At daybreak on 11 November the transports, behind the cruisers, pass through the strait between the Oinousses and Asia Minor and anchor off the town of Chios."
     }
    ],
    "lines": [],
@@ -515,14 +518,14 @@
   {
    "date_os": "1912-11-11",
    "time": "15:00",
-   "time_el": "15:00 – 19:00",
-   "title_el": "Απόβαση στο Κοντάρι",
-   "text_el": "Μετά την άρνηση του Ζιχνή, γύρω στις 15:00 οι λέμβοι άρχισαν να βγάζουν στρατό στην παραλία του Κονταριού, 4 χιλιόμετρα νότια της πόλης. Πρώτοι πάτησαν στεριά ο 2ος Λόχος του 3ου Τάγματος του 1ου, με τον λοχαγό Ηρακλή Καρκατζό, και ο λόχος πεζοναυτών του υποπλοιάρχου Ιωάννη Δεμέστιχα. Περίπου 400 Οθωμανοί πυροβολούσαν από την ακτή, ώσπου τα πυροβόλα της «Μακεδονίας», της «Εσπερίας» και της «Αρκαδίας» τους έδιωξαν. Σκοτώθηκαν οι στρατιώτες Εμμανουήλ Ποθητός και Ιωάννης Χρυσολωράς. Στις 19:00 η απόβαση είχε τελειώσει και τα τάγματα διανυκτέρευσαν στο Κοντάρι. Το βράδυ η φρουρά άδειασε την πόλη και ανέβηκε προς τις Καρυές, τη μονή του Αγίου Μάρκου και τη Νέα Μονή· ο λόχος του Εμβέρ Αλή έμεινε πάνω από τον Βροντάδο.",
+   "time_en": "15:00 – 19:00",
+   "title_en": "Landing at Kontari",
+   "text_en": "After Zihni's refusal, at about 15:00 the boats began to put troops ashore on the beach of Kontari, 4 kilometres south of the town. The first to set foot on land were the 2nd Company of the 3rd Battalion of the 1st, under Captain Irakles Karkatzos, and the marine company of Lieutenant Ioannis Demestichas. About 400 Ottomans were firing from the shore, until the guns of the 'Makedonia', the 'Esperia' and the 'Arkadia' drove them off. Privates Emmanouil Pothitos and Ioannis Chrysoloras were killed. By 19:00 the landing was complete and the battalions spent the night at Kontari. In the evening the garrison emptied the town and went up towards Karyes, the Monastery of Agios Markos and Nea Moni; Enver Ali's company stayed above Vrontados.",
    "units": [
     {
      "id": "sh_makedonia",
      "side": "greek",
-     "name_el": "«Μακεδονία»",
+     "name_en": "'Makedonia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.16,
@@ -532,7 +535,7 @@
     {
      "id": "sh_esperia",
      "side": "greek",
-     "name_el": "«Εσπερία»",
+     "name_en": "'Esperia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.162,
@@ -542,7 +545,7 @@
     {
      "id": "sh_arkadia",
      "side": "greek",
-     "name_el": "«Αρκαδία»",
+     "name_en": "'Arkadia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.16,
@@ -552,7 +555,7 @@
     {
      "id": "sh_transp",
      "side": "greek",
-     "name_el": "«Πατρίς», «Σαπφώ», «Εριέττα»",
+     "name_en": "'Patris', 'Sapfo', 'Erietta'",
      "type": "fleet",
      "echelon": "group",
      "lon": 26.176,
@@ -562,7 +565,7 @@
     {
      "id": "sh_dd",
      "side": "greek",
-     "name_el": "«Νέα Γενεά» και «Κεραυνός»",
+     "name_en": "'Nea Genea' and 'Keravnos'",
      "type": "ship",
      "echelon": "group",
      "lon": 26.192,
@@ -572,7 +575,7 @@
     {
      "id": "gr_3_1",
      "side": "greek",
-     "name_el": "3ο Τάγμα 1ου Συντ. (Ζέρβας)",
+     "name_en": "3rd Bn, 1st Regt (Zervas)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kontari",
@@ -581,7 +584,7 @@
     {
      "id": "gr_marines",
      "side": "greek",
-     "name_el": "Πεζοναύτες (Δεμέστιχας)",
+     "name_en": "Marines (Demestichas)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kontari",
@@ -590,7 +593,7 @@
     {
      "id": "gr_1_7",
      "side": "greek",
-     "name_el": "1ο Τάγμα 7ου Συντ. (Παπακυριαζής)",
+     "name_en": "1st/7th Bn (Papakyriazis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kontari",
@@ -599,7 +602,7 @@
     {
      "id": "gr_2_7",
      "side": "greek",
-     "name_el": "2ο Τάγμα 7ου Συντ.",
+     "name_en": "2nd Bn, 7th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kontari",
@@ -608,7 +611,7 @@
     {
      "id": "gr_bty",
      "side": "greek",
-     "name_el": "Ορειβατική πυροβολαρχία Κρουπ",
+     "name_en": "Krupp mountain battery",
      "type": "artillery",
      "echelon": "group",
      "at": "kontari",
@@ -617,7 +620,7 @@
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Δελαγραμμάτικας",
+     "name_en": "Delagrammatikas",
      "type": "hq",
      "echelon": "regiment",
      "at": "kontari",
@@ -626,7 +629,7 @@
     {
      "id": "gr_vol_kard",
      "side": "greek",
-     "name_el": "Εθελοντές Καρδαμύλων",
+     "name_en": "Kardamyla volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "kardamyla",
@@ -635,7 +638,7 @@
     {
      "id": "tr_1_18",
      "side": "turkish",
-     "name_el": "1ο Τάγμα 18ου Συντ.",
+     "name_en": "1st Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "karyes",
@@ -644,7 +647,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Ζιχνή μπέης",
+     "name_en": "Zihni Bey",
      "type": "hq",
      "echelon": "regiment",
      "at": "karyes",
@@ -653,7 +656,7 @@
     {
      "id": "tr_3_18",
      "side": "turkish",
-     "name_el": "3ο Τάγμα 18ου Συντ.",
+     "name_en": "3rd Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_markos",
@@ -662,7 +665,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Ορειβατικά πυροβόλα",
+     "name_en": "Mountain guns",
      "type": "artillery",
      "echelon": "group",
      "at": "agios_markos",
@@ -671,7 +674,7 @@
     {
      "id": "tr_gend",
      "side": "turkish",
-     "name_el": "Τάγμα χωροφυλακής",
+     "name_en": "Gendarmerie battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "nea_moni",
@@ -680,7 +683,7 @@
     {
      "id": "tr_enver",
      "side": "turkish",
-     "name_el": "Λόχος Εμβέρ Αλή",
+     "name_en": "Enver Ali's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "vrontados",
@@ -702,7 +705,7 @@
        38.3364
       ]
      ],
-     "desc_el": "Γύρω στις 15:00 οι λέμβοι βγάζουν πρώτο τον 2ο Λόχο του λοχαγού Καρκατζού στην παραλία του Κονταριού, 4 χλμ. νότια της πόλης· ως τις 19:00 το τάγμα είναι στη στεριά."
+     "desc_en": "At about 15:00 the boats put ashore first Captain Karkatzos's 2nd Company on the beach of Kontari, 4 km south of the town; by 19:00 the battalion is on land."
     },
     {
      "unit": "gr_marines",
@@ -718,7 +721,7 @@
        38.334
       ]
      ],
-     "desc_el": "Μαζί αποβιβάζεται στο Κοντάρι ο λόχος πεζοναυτών του Δεμέστιχα, ενώ τα πυροβόλα των ευδρόμων διώχνουν τους 400 Οθωμανούς από την ακτή."
+     "desc_en": "Demestichas's marine company lands with it at Kontari, while the cruisers' guns drive the 400 Ottomans from the shore."
     },
     {
      "unit": "tr_1_18",
@@ -729,7 +732,7 @@
       "chios_town",
       "karyes"
      ],
-     "desc_el": "Οι Οθωμανοί της ακτής αποσύρονται στην πόλη και το βράδυ η φρουρά την αδειάζει, ανεβαίνοντας βορειοδυτικά προς τις Καρυές."
+     "desc_en": "The Ottomans on the shore withdraw into the town and in the evening the garrison empties it, going up north-westwards towards Karyes."
     },
     {
      "unit": "tr_3_18",
@@ -739,7 +742,7 @@
       "chios_town",
       "agios_markos"
      ],
-     "desc_el": "Το βράδυ τμήματα της φρουράς αφήνουν την πόλη και ανεβαίνουν στη μονή του Αγίου Μάρκου, στα βουνά πάνω από την πόλη."
+     "desc_en": "In the evening parts of the garrison leave the town and climb to the Monastery of Agios Markos, in the mountains above the town."
     },
     {
      "unit": "tr_gend",
@@ -749,7 +752,7 @@
       "chios_town",
       "nea_moni"
      ],
-     "desc_el": "Το τάγμα χωροφυλακής αφήνει την πόλη το βράδυ και ανεβαίνει προς τη Νέα Μονή, στα βουνά του κέντρου."
+     "desc_en": "The gendarmerie battalion leaves the town in the evening and climbs towards Nea Moni, in the central mountains."
     }
    ],
    "lines": [],
@@ -781,14 +784,14 @@
   {
    "date_os": "1912-11-12",
    "time": "08:00",
-   "time_el": "12–13 Νοεμβρίου, από τις 8:00",
-   "title_el": "Η πόλη ελεύθερη, οι Καρυές",
-   "text_el": "Στις 8 το πρωί της 12ης Νοεμβρίου τα τάγματα μπήκαν αμαχητί στην πόλη της Χίου. Τους υποδέχθηκαν ο μητροπολίτης Ιερώνυμος και ο δήμαρχος Νικόλαος Κουβελάς, ενώ οι καμπάνες χτυπούσαν ως τον Βροντάδο. Ο Δελαγραμμάτικας έστειλε το 1ο Τάγμα του 7ου, του λοχαγού Παπακυριαζή, προς τις Καρυές, βορειοδυτικά της πόλης, όπου είχαν ξαναμαζευτεί οι Οθωμανοί. Οι προφυλακές στον Άγιο Δημήτριο δέχτηκαν πυρά· έξι λόχοι με την πυροβολαρχία πήραν τα υψώματα μπροστά στο χωριό. Μια πρώτη έφοδος κόστισε έξι νεκρούς, αλλά ως το βράδυ το τάγμα του ταγματάρχη Αθανασίου Ζέρβα κατέλαβε τις Καρυές. Οι Οθωμανοί ανέβηκαν στα υψώματα του Αίπους και στη μονή του Αγίου Μάρκου. Στις 13 Νοεμβρίου οι πεζοναύτες έστησαν φυλάκια στους πρόποδες του Αίπους, με εθελοντές Βρονταδούσους.",
+   "time_en": "12–13 November, from 8:00",
+   "title_en": "The town free, Karyes",
+   "text_en": "At 8 in the morning on 12 November the battalions entered the town of Chios without a fight. They were received by the Metropolitan Ieronymos and the mayor Nikolaos Kouvelas, while the church bells rang as far as Vrontados. Delagrammatikas sent Captain Papakyriazis's 1st Battalion of the 7th towards Karyes, north-west of the town, where the Ottomans had gathered again. The outposts at Agios Dimitrios came under fire; six companies with the battery took the heights in front of the village. A first assault cost six dead, but by evening Major Athanasios Zervas's battalion had seized Karyes. The Ottomans climbed to the Aipos heights and the Monastery of Agios Markos. On 13 November the marines set up outposts at the foot of Aipos, with volunteers from Vrontados.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Δελαγραμμάτικας",
+     "name_en": "Delagrammatikas",
      "type": "hq",
      "echelon": "regiment",
      "at": "chios_town",
@@ -797,7 +800,7 @@
     {
      "id": "gr_2_7",
      "side": "greek",
-     "name_el": "2ο Τάγμα 7ου Συντ.",
+     "name_en": "2nd Bn, 7th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "chios_town",
@@ -806,7 +809,7 @@
     {
      "id": "gr_1_7",
      "side": "greek",
-     "name_el": "1ο Τάγμα 7ου Συντ. (Παπακυριαζής)",
+     "name_en": "1st/7th Bn (Papakyriazis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "karyes",
@@ -815,7 +818,7 @@
     {
      "id": "gr_3_1",
      "side": "greek",
-     "name_el": "3ο Τάγμα 1ου Συντ. (Ζέρβας)",
+     "name_en": "3rd Bn, 1st Regt (Zervas)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "karyes",
@@ -824,7 +827,7 @@
     {
      "id": "gr_bty",
      "side": "greek",
-     "name_el": "Ορειβατική πυροβολαρχία Κρουπ",
+     "name_en": "Krupp mountain battery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.112,
@@ -834,7 +837,7 @@
     {
      "id": "gr_marines",
      "side": "greek",
-     "name_el": "Πεζοναύτες (Δεμέστιχας)",
+     "name_en": "Marines (Demestichas)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "vrontados",
@@ -843,7 +846,7 @@
     {
      "id": "gr_vol_kard",
      "side": "greek",
-     "name_el": "Εθελοντές Καρδαμύλων",
+     "name_en": "Kardamyla volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "kardamyla",
@@ -852,7 +855,7 @@
     {
      "id": "sh_makedonia",
      "side": "greek",
-     "name_el": "«Μακεδονία»",
+     "name_en": "'Makedonia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.148,
@@ -862,7 +865,7 @@
     {
      "id": "sh_esperia",
      "side": "greek",
-     "name_el": "«Εσπερία»",
+     "name_en": "'Esperia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.156,
@@ -872,7 +875,7 @@
     {
      "id": "sh_arkadia",
      "side": "greek",
-     "name_el": "«Αρκαδία»",
+     "name_en": "'Arkadia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.158,
@@ -882,7 +885,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Ζιχνή μπέης",
+     "name_en": "Zihni Bey",
      "type": "hq",
      "echelon": "regiment",
      "at": "nea_moni",
@@ -891,7 +894,7 @@
     {
      "id": "tr_1_18",
      "side": "turkish",
-     "name_el": "1ο Τάγμα 18ου Συντ.",
+     "name_en": "1st Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "sellada",
@@ -900,7 +903,7 @@
     {
      "id": "tr_enver",
      "side": "turkish",
-     "name_el": "Λόχος Εμβέρ Αλή",
+     "name_en": "Enver Ali's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "aipos",
@@ -909,7 +912,7 @@
     {
      "id": "tr_3_18",
      "side": "turkish",
-     "name_el": "3ο Τάγμα 18ου Συντ.",
+     "name_en": "3rd Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_markos",
@@ -918,7 +921,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Ορειβατικά πυροβόλα",
+     "name_en": "Mountain guns",
      "type": "artillery",
      "echelon": "group",
      "at": "agios_markos",
@@ -927,7 +930,7 @@
     {
      "id": "tr_gend",
      "side": "turkish",
-     "name_el": "Τάγμα χωροφυλακής",
+     "name_en": "Gendarmerie battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "nea_moni",
@@ -936,7 +939,7 @@
     {
      "id": "tr_pityos",
      "side": "turkish",
-     "name_el": "Απόσπασμα Πιτυούς",
+     "name_en": "Pityos detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "pityos",
@@ -953,7 +956,7 @@
       "chios_town",
       "karyes"
      ],
-     "desc_el": "Στις 8:00 της 12ης Νοεμβρίου τα τάγματα μπαίνουν αμαχητί στην πόλη· ο Δελαγραμμάτικας στέλνει το 1ο Τάγμα του 7ου προς τις Καρυές, όπου έχουν ξαναμαζευτεί οι Οθωμανοί."
+     "desc_en": "At 8:00 on 12 November the battalions enter the town without a fight; Delagrammatikas sends the 1st Battalion of the 7th towards Karyes, where the Ottomans have gathered again."
     },
     {
      "unit": "gr_3_1",
@@ -973,7 +976,7 @@
        38.3911
       ]
      ],
-     "desc_el": "Το τάγμα του Ζέρβα, με την πυροβολαρχία, πιάνει τα υψώματα μπροστά στις Καρυές· η πρώτη έφοδος κοστίζει έξι νεκρούς, αλλά ως το βράδυ το χωριό πέφτει."
+     "desc_en": "Zervas's battalion, with the battery, occupies the heights in front of Karyes; the first assault costs six dead, but by evening the village falls."
     },
     {
      "unit": "gr_marines",
@@ -983,7 +986,7 @@
       "chios_town",
       "vrontados"
      ],
-     "desc_el": "Στις 13 Νοεμβρίου οι πεζοναύτες ανεβαίνουν στον Βροντάδο και στήνουν φυλάκια στους πρόποδες του Αίπους, με εθελοντές Βρονταδούσους."
+     "desc_en": "On 13 November the marines go up to Vrontados and set up outposts at the foot of Aipos, with volunteers from Vrontados."
     },
     {
      "unit": "tr_1_18",
@@ -993,7 +996,7 @@
       "karyes",
       "sellada"
      ],
-     "desc_el": "Οι Οθωμανοί αφήνουν τις Καρυές και ανεβαίνουν στα υψώματα του Αίπους, ως τη Σελλάδα."
+     "desc_en": "The Ottomans leave Karyes and climb to the Aipos heights, as far as Sellada."
     },
     {
      "unit": "tr_enver",
@@ -1003,7 +1006,7 @@
       "vrontados",
       "aipos"
      ],
-     "desc_el": "Ο λόχος του Εμβέρ Αλή αφήνει τον Βροντάδο και ανεβαίνει στο Αίπος, όπου στήνει προφυλακές πάνω από το χωριό."
+     "desc_en": "Enver Ali's company leaves Vrontados and climbs Aipos, where it posts outposts above the village."
     }
    ],
    "lines": [
@@ -1055,14 +1058,14 @@
   {
    "date_os": "1912-11-14",
    "time": "13:00",
-   "time_el": "14 Νοεμβρίου, 13:00 – 16:30",
-   "title_el": "Πρώτη έφοδος στο Αίπος",
-   "text_el": "Στις 14 Νοεμβρίου ο Βενιζέλος διέταξε να καταδιωχθεί η φρουρά ως την παράδοση. Στα νοτιοδυτικά, το 1ο Τάγμα του 7ου κατέλαβε τα χωριά Δαφνώνα και Άγιο Γεώργιο Συκούση. Στις Καρυές όμως οι προφυλακές βάλλονταν από τις κορυφές πάνω από το χωριό. Στις 13:00 ο λοχαγός Αριστείδης Κουβέλης επιχείρησε να ανέβει από τις Καρυές στο Αίπος· δύο απόπειρες απέτυχαν και η συμπλοκή κράτησε ως τις 16:30 και κόστισε 7 νεκρούς και 23 τραυματίες, ενώ οι Οθωμανοί είχαν 14 νεκρούς και πάνω από 40 τραυματίες. Ο Κουβέλης εκτίμησε ότι 20–25 άνδρες στη μονή του Αγίου Μάρκου μπορούσαν να σταματήσουν ολόκληρη λεγεώνα. Το βράδυ άγημα 80 πεζοναυτών του Δεμέστιχα στρατοπέδευσε στον Βροντάδο, και Βρονταδούσοι ανέλαβαν να το οδηγήσουν στο βουνό.",
+   "time_en": "14 November, 13:00 – 16:30",
+   "title_en": "First assault on Aipos",
+   "text_en": "On 14 November Venizelos ordered that the garrison be pursued until it surrendered. In the south-west, the 1st Battalion of the 7th seized the villages of Dafnonas and Agios Georgios Sykousis. At Karyes, however, the outposts were under fire from the summits above the village. At 13:00 Captain Aristeidis Kouvelis tried to climb from Karyes to Aipos; two attempts failed and the engagement lasted until 16:30 and cost 7 dead and 23 wounded, while the Ottomans had 14 dead and more than 40 wounded. Kouvelis judged that 20–25 men in the Monastery of Agios Markos could stop an entire legion. In the evening a landing party of 80 of Demestichas's marines encamped at Vrontados, and men of Vrontados undertook to guide it into the mountain.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Δελαγραμμάτικας",
+     "name_en": "Delagrammatikas",
      "type": "hq",
      "echelon": "regiment",
      "at": "chios_town",
@@ -1071,7 +1074,7 @@
     {
      "id": "gr_1_7",
      "side": "greek",
-     "name_el": "1ο Τάγμα 7ου Συντ. (Παπακυριαζής)",
+     "name_en": "1st/7th Bn (Papakyriazis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_georgios",
@@ -1080,7 +1083,7 @@
     {
      "id": "gr_3_1",
      "side": "greek",
-     "name_el": "3ο Τάγμα 1ου Συντ. (Ζέρβας)",
+     "name_en": "3rd Bn, 1st Regt (Zervas)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "karyes",
@@ -1089,7 +1092,7 @@
     {
      "id": "gr_2_7",
      "side": "greek",
-     "name_el": "2ο Τάγμα 7ου Συντ.",
+     "name_en": "2nd Bn, 7th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "karyes",
@@ -1098,7 +1101,7 @@
     {
      "id": "gr_bty",
      "side": "greek",
-     "name_el": "Ορειβατική πυροβολαρχία Κρουπ",
+     "name_en": "Krupp mountain battery",
      "type": "artillery",
      "echelon": "group",
      "at": "karyes",
@@ -1107,7 +1110,7 @@
     {
      "id": "gr_marines",
      "side": "greek",
-     "name_el": "Πεζοναύτες (Δεμέστιχας)",
+     "name_en": "Marines (Demestichas)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "vrontados",
@@ -1116,7 +1119,7 @@
     {
      "id": "gr_vol_kard",
      "side": "greek",
-     "name_el": "Εθελοντές Καρδαμύλων",
+     "name_en": "Kardamyla volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "kardamyla",
@@ -1125,7 +1128,7 @@
     {
      "id": "sh_makedonia",
      "side": "greek",
-     "name_el": "«Μακεδονία»",
+     "name_en": "'Makedonia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.148,
@@ -1135,7 +1138,7 @@
     {
      "id": "sh_esperia",
      "side": "greek",
-     "name_el": "«Εσπερία»",
+     "name_en": "'Esperia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.156,
@@ -1145,7 +1148,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Ζιχνή μπέης",
+     "name_en": "Zihni Bey",
      "type": "hq",
      "echelon": "regiment",
      "at": "nea_moni",
@@ -1154,7 +1157,7 @@
     {
      "id": "tr_enver",
      "side": "turkish",
-     "name_el": "Λόχος Εμβέρ Αλή",
+     "name_en": "Enver Ali's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "aipos",
@@ -1163,7 +1166,7 @@
     {
      "id": "tr_1_18",
      "side": "turkish",
-     "name_el": "1ο Τάγμα 18ου Συντ.",
+     "name_en": "1st Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "sellada",
@@ -1172,7 +1175,7 @@
     {
      "id": "tr_3_18",
      "side": "turkish",
-     "name_el": "3ο Τάγμα 18ου Συντ.",
+     "name_en": "3rd Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_markos",
@@ -1181,7 +1184,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Ορειβατικά πυροβόλα",
+     "name_en": "Mountain guns",
      "type": "artillery",
      "echelon": "group",
      "at": "agios_markos",
@@ -1190,7 +1193,7 @@
     {
      "id": "tr_gend",
      "side": "turkish",
-     "name_el": "Τάγμα χωροφυλακής",
+     "name_en": "Gendarmerie battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agioi_pateres",
@@ -1199,7 +1202,7 @@
     {
      "id": "tr_pityos",
      "side": "turkish",
-     "name_el": "Απόσπασμα Πιτυούς",
+     "name_en": "Pityos detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "pityos",
@@ -1216,7 +1219,7 @@
       "dafnonas",
       "agios_georgios"
      ],
-     "desc_el": "Στις 14 Νοεμβρίου το 1ο Τάγμα του 7ου κινείται νοτιοδυτικά από τις Καρυές και καταλαμβάνει τη Δαφνώνα και τον Άγιο Γεώργιο Συκούση."
+     "desc_en": "On 14 November the 1st Battalion of the 7th moves south-west from Karyes and seizes Dafnonas and Agios Georgios Sykousis."
     },
     {
      "unit": "gr_3_1",
@@ -1236,7 +1239,7 @@
        38.4144
       ]
      ],
-     "desc_el": "Στις 13:00 ο λοχαγός Κουβέλης επιχειρεί να ανέβει από τις Καρυές στο Αίπος· δύο απόπειρες αποτυγχάνουν ως τις 16:30, με 7 νεκρούς και 23 τραυματίες."
+     "desc_en": "At 13:00 Captain Kouvelis tries to climb from Karyes to Aipos; two attempts fail by 16:30, with 7 dead and 23 wounded."
     }
    ],
    "lines": [
@@ -1301,14 +1304,14 @@
   {
    "date_os": "1912-11-15",
    "time": "04:00",
-   "time_el": "15 Νοεμβρίου, 4:00 – νύχτα",
-   "title_el": "Η νυχτερινή ανάβαση και η Σελλάδα",
-   "text_el": "Στις 4:00 της 15ης Νοεμβρίου ο 9ος Λόχος του 3ου Τάγματος του 1ου, του λοχαγού Δημητρίου Μαυρομιχάλη, με ουλαμό πολυβόλων και τους πεζοναύτες, ξεκίνησε από τον Βροντάδο για το Αίπος, υπό τον Κουβέλη, με Βρονταδούσους οδηγούς. Στις 6:00 αιφνιδίασε τις προφυλακές του Εμβέρ Αλή, περίπου 100 άνδρες, και προχώρησε 500 μέτρα στο οροπέδιο. Πυρά της «Μακεδονίας» από τη Δασκαλόπετρα χτύπησαν κατά λάθος τους πεζοναύτες. Ο ανθυποπλοίαρχος Νικόλαος Ρίτσος καθάρισε τα Κύμια και τραυματίστηκε θανάσιμα. Ο Δεμέστιχας έφτασε ως τη Σελλάδα, κυκλώθηκε από τρεις πλευρές και στις 16:00 πολέμησε με τη λόγχη· ο ίδιος τραυματίστηκε και ο δόκιμος Ιωάννης Παστρικάκης σκοτώθηκε. Ο 9ος Λόχος και δύο διμοιρίες του 7ου κράτησαν τη ράχη. Οι Έλληνες είχαν 7 νεκρούς και 62 τραυματίες, οι Οθωμανοί 26 νεκρούς· στις 16 Νοεμβρίου εγκατέλειψαν τη Σελλάδα.",
+   "time_en": "15 November, 4:00 – night",
+   "title_en": "The night climb and Sellada",
+   "text_en": "At 4:00 on 15 November the 9th Company of the 3rd Battalion of the 1st, under Captain Dimitrios Mavromichalis, with a machine-gun section and the marines, set out from Vrontados for Aipos, under Kouvelis, with guides from Vrontados. At 6:00 it surprised Enver Ali's outposts, about 100 men, and advanced 500 metres onto the plateau. Fire from the 'Makedonia' off Daskalopetra hit the marines by mistake. Sub-Lieutenant Nikolaos Ritsos cleared Kymia and was mortally wounded. Demestichas reached as far as Sellada, was surrounded on three sides and at 16:00 fought with the bayonet; he himself was wounded and Midshipman Ioannis Pastrikakis was killed. The 9th Company and two platoons of the 7th held the ridge. The Greeks had 7 dead and 62 wounded, the Ottomans 26 dead; on 16 November they abandoned Sellada.",
    "units": [
     {
      "id": "gr_9coy",
      "side": "greek",
-     "name_el": "9ος Λόχος (Μαυρομιχάλης)",
+     "name_en": "9th Coy (Mavromichalis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "aipos",
@@ -1317,7 +1320,7 @@
     {
      "id": "gr_marines",
      "side": "greek",
-     "name_el": "Πεζοναύτες (Δεμέστιχας)",
+     "name_en": "Marines (Demestichas)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "sellada",
@@ -1326,7 +1329,7 @@
     {
      "id": "gr_2_7",
      "side": "greek",
-     "name_el": "2ο Τάγμα 7ου Συντ.",
+     "name_en": "2nd Bn, 7th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vrontados",
@@ -1335,7 +1338,7 @@
     {
      "id": "gr_3_1",
      "side": "greek",
-     "name_el": "3ο Τάγμα 1ου Συντ. (Ζέρβας)",
+     "name_en": "3rd Bn, 1st Regt (Zervas)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "karyes",
@@ -1344,7 +1347,7 @@
     {
      "id": "gr_1_7",
      "side": "greek",
-     "name_el": "1ο Τάγμα 7ου Συντ. (Παπακυριαζής)",
+     "name_en": "1st/7th Bn (Papakyriazis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_georgios",
@@ -1353,7 +1356,7 @@
     {
      "id": "gr_bty",
      "side": "greek",
-     "name_el": "Ορειβατική πυροβολαρχία Κρουπ",
+     "name_en": "Krupp mountain battery",
      "type": "artillery",
      "echelon": "group",
      "at": "karyes",
@@ -1362,7 +1365,7 @@
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Δελαγραμμάτικας",
+     "name_en": "Delagrammatikas",
      "type": "hq",
      "echelon": "regiment",
      "at": "chios_town",
@@ -1371,7 +1374,7 @@
     {
      "id": "gr_vol_kard",
      "side": "greek",
-     "name_el": "Εθελοντές Καρδαμύλων",
+     "name_en": "Kardamyla volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "kardamyla",
@@ -1380,7 +1383,7 @@
     {
      "id": "sh_makedonia",
      "side": "greek",
-     "name_el": "«Μακεδονία»",
+     "name_en": "'Makedonia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.147,
@@ -1390,7 +1393,7 @@
     {
      "id": "tr_enver",
      "side": "turkish",
-     "name_el": "Λόχος Εμβέρ Αλή",
+     "name_en": "Enver Ali's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "sellada",
@@ -1399,7 +1402,7 @@
     {
      "id": "tr_1_18",
      "side": "turkish",
-     "name_el": "1ο Τάγμα 18ου Συντ.",
+     "name_en": "1st Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "tessera_pigadia",
@@ -1408,7 +1411,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Ζιχνή μπέης",
+     "name_en": "Zihni Bey",
      "type": "hq",
      "echelon": "regiment",
      "at": "nea_moni",
@@ -1417,7 +1420,7 @@
     {
      "id": "tr_3_18",
      "side": "turkish",
-     "name_el": "3ο Τάγμα 18ου Συντ.",
+     "name_en": "3rd Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_markos",
@@ -1426,7 +1429,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Ορειβατικά πυροβόλα",
+     "name_en": "Mountain guns",
      "type": "artillery",
      "echelon": "group",
      "at": "agios_markos",
@@ -1435,7 +1438,7 @@
     {
      "id": "tr_gend",
      "side": "turkish",
-     "name_el": "Τάγμα χωροφυλακής",
+     "name_en": "Gendarmerie battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agioi_pateres",
@@ -1444,7 +1447,7 @@
     {
      "id": "tr_pityos",
      "side": "turkish",
-     "name_el": "Απόσπασμα Πιτυούς",
+     "name_en": "Pityos detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "pityos",
@@ -1460,7 +1463,7 @@
       "vrontados",
       "aipos"
      ],
-     "desc_el": "Στις 4:00 της 15ης Νοεμβρίου ο 9ος Λόχος, με ουλαμό πολυβόλων και Βρονταδούσους οδηγούς, ανεβαίνει νύχτα από τον Βροντάδο και στις 6:00 αιφνιδιάζει τις προφυλακές του Εμβέρ Αλή."
+     "desc_en": "At 4:00 on 15 November the 9th Company, with a machine-gun section and guides from Vrontados, climbs by night from Vrontados and at 6:00 surprises Enver Ali's outposts."
     },
     {
      "unit": "gr_marines",
@@ -1470,7 +1473,7 @@
       "aipos",
       "sellada"
      ],
-     "desc_el": "Οι πεζοναύτες προχωρούν στο οροπέδιο ως τη Σελλάδα· εκεί κυκλώνονται από τρεις πλευρές και στις 16:00 πολεμούν με τη λόγχη. Ο Δεμέστιχας τραυματίζεται."
+     "desc_en": "The marines advance onto the plateau as far as Sellada; there they are surrounded on three sides and at 16:00 fight with the bayonet. Demestichas is wounded."
     },
     {
      "unit": "gr_2_7",
@@ -1486,7 +1489,7 @@
        38.412
       ]
      ],
-     "desc_el": "Δύο διμοιρίες του 7ου ανεβαίνουν από τον Βροντάδο και κρατούν τη ράχη του Αίπους μαζί με τον 9ο Λόχο."
+     "desc_en": "Two platoons of the 7th climb from Vrontados and hold the Aipos ridge together with the 9th Company."
     },
     {
      "unit": "tr_enver",
@@ -1496,7 +1499,7 @@
       "aipos",
       "sellada"
      ],
-     "desc_el": "Οι προφυλακές του Εμβέρ Αλή, περίπου 100 άνδρες, αιφνιδιάζονται και υποχωρούν από το Αίπος στη Σελλάδα."
+     "desc_en": "Enver Ali's outposts, about 100 men, are surprised and retire from Aipos to Sellada."
     },
     {
      "unit": "tr_1_18",
@@ -1506,7 +1509,7 @@
       "sellada",
       "tessera_pigadia"
      ],
-     "desc_el": "Οι Οθωμανοί κρατούν τη Σελλάδα ως το βράδυ· στις 16 Νοεμβρίου την αφήνουν και σύρονται στα Τέσσερα Πηγάδια."
+     "desc_en": "The Ottomans hold Sellada until evening; on 16 November they leave it and draw back to Tessera Pigadia."
     }
    ],
    "lines": [
@@ -1572,14 +1575,14 @@
   },
   {
    "date_os": "1912-11-18",
-   "time_el": "18–25 Νοεμβρίου",
-   "title_el": "Το Αίπος εγκαταλείπεται",
-   "text_el": "Στις 18 Νοεμβρίου όλες οι οθωμανικές δυνάμεις χτύπησαν τις ελληνικές προφυλακές από το πρωί ως τις 14:00 και αποκρούστηκαν. Την ίδια μέρα η «Μακεδονία» αποβίβασε τμήμα στη δυτική ακτή, που κατέλαβε τη μονή των Μουνδών. Το κρύο, οι βροχές και οι λίγες δυνάμεις έπεισαν όμως τον Δελαγραμμάτικα να αφήσει το Αίπος στις 22 Νοεμβρίου, παρά τις αντιρρήσεις αξιωματικών· τα τμήματα κατέβηκαν σε γραμμή από τον Βροντάδο ως τον Άγιο Γεώργιο και το Λιθί, που το είχαν πάρει Χιώτες εθελοντές. Στις 24 Νοεμβρίου οι Οθωμανοί ξανανέβηκαν στις νότιες πλαγιές του Αίπους. Στα βόρεια, μέσα στον Νοέμβριο, περίπου 200 εθελοντές των Καρδαμύλων με τον Μιχαήλ Σπεθογιάννη απέκρουσαν επίθεση στο ύψωμα της Γριάς. Στις 25 Νοεμβρίου ο Κρητικός οπλαρχηγός Στρατής Βολάνης με 23 άνδρες πήγε στη Βολισσό, όπου είχαν οπλιστεί 147 ντόπιοι.",
+   "time_en": "18–25 November",
+   "title_en": "Aipos is abandoned",
+   "text_en": "On 18 November all the Ottoman forces struck the Greek outposts from morning until 14:00 and were repulsed. The same day the 'Makedonia' landed a party on the west coast, which seized the Moundon Monastery. The cold, the rains and the small forces, however, persuaded Delagrammatikas to leave Aipos on 22 November, despite the objections of officers; the units came down to a line from Vrontados to Agios Georgios and Lithi, which Chiot volunteers had taken. On 24 November the Ottomans climbed again onto the southern slopes of Aipos. In the north, during November, about 200 volunteers of Kardamyla under Michail Spethogiannis repulsed an attack on the height of Gria. On 25 November the Cretan chieftain Stratis Volanis with 23 men went to Volissos, where 147 locals had taken up arms.",
    "units": [
     {
      "id": "gr_9coy",
      "side": "greek",
-     "name_el": "9ος Λόχος (Μαυρομιχάλης)",
+     "name_en": "9th Coy (Mavromichalis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "vrontados",
@@ -1588,7 +1591,7 @@
     {
      "id": "gr_2_7",
      "side": "greek",
-     "name_el": "2ο Τάγμα 7ου Συντ.",
+     "name_en": "2nd Bn, 7th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vrontados",
@@ -1597,7 +1600,7 @@
     {
      "id": "gr_3_1",
      "side": "greek",
-     "name_el": "3ο Τάγμα 1ου Συντ. (Ζέρβας)",
+     "name_en": "3rd Bn, 1st Regt (Zervas)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "karyes",
@@ -1606,7 +1609,7 @@
     {
      "id": "gr_1_7",
      "side": "greek",
-     "name_el": "1ο Τάγμα 7ου Συντ. (Παπακυριαζής)",
+     "name_en": "1st/7th Bn (Papakyriazis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_georgios",
@@ -1615,7 +1618,7 @@
     {
      "id": "gr_bty",
      "side": "greek",
-     "name_el": "Ορειβατική πυροβολαρχία Κρουπ",
+     "name_en": "Krupp mountain battery",
      "type": "artillery",
      "echelon": "group",
      "at": "karyes",
@@ -1624,7 +1627,7 @@
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Δελαγραμμάτικας",
+     "name_en": "Delagrammatikas",
      "type": "hq",
      "echelon": "regiment",
      "at": "chios_town",
@@ -1633,7 +1636,7 @@
     {
      "id": "gr_vol_lithi",
      "side": "greek",
-     "name_el": "Χιώτες εθελοντές (Λιθί)",
+     "name_en": "Chiot volunteers (Lithi)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "lithi",
@@ -1642,7 +1645,7 @@
     {
      "id": "gr_mounda",
      "side": "greek",
-     "name_el": "Απόσπασμα Μουνδών",
+     "name_en": "Moundon detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "mounda",
@@ -1651,7 +1654,7 @@
     {
      "id": "gr_vol_kard",
      "side": "greek",
-     "name_el": "Εθελοντές Καρδαμύλων",
+     "name_en": "Kardamyla volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "gria",
@@ -1660,7 +1663,7 @@
     {
      "id": "gr_vol_cret",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές",
+     "name_en": "Cretan volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "volissos",
@@ -1669,7 +1672,7 @@
     {
      "id": "gr_vol_vol",
      "side": "greek",
-     "name_el": "Εθελοντές Βολισσού",
+     "name_en": "Volissos volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "volissos",
@@ -1678,7 +1681,7 @@
     {
      "id": "sh_makedonia",
      "side": "greek",
-     "name_el": "«Μακεδονία»",
+     "name_en": "'Makedonia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 25.905,
@@ -1688,7 +1691,7 @@
     {
      "id": "tr_enver",
      "side": "turkish",
-     "name_el": "Λόχος Εμβέρ Αλή",
+     "name_en": "Enver Ali's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "aipos",
@@ -1697,7 +1700,7 @@
     {
      "id": "tr_1_18",
      "side": "turkish",
-     "name_el": "1ο Τάγμα 18ου Συντ.",
+     "name_en": "1st Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "sellada",
@@ -1706,7 +1709,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Ζιχνή μπέης",
+     "name_en": "Zihni Bey",
      "type": "hq",
      "echelon": "regiment",
      "at": "nea_moni",
@@ -1715,7 +1718,7 @@
     {
      "id": "tr_3_18",
      "side": "turkish",
-     "name_el": "3ο Τάγμα 18ου Συντ.",
+     "name_en": "3rd Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_markos",
@@ -1724,7 +1727,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Ορειβατικά πυροβόλα",
+     "name_en": "Mountain guns",
      "type": "artillery",
      "echelon": "group",
      "at": "agios_markos",
@@ -1733,7 +1736,7 @@
     {
      "id": "tr_gend",
      "side": "turkish",
-     "name_el": "Τάγμα χωροφυλακής",
+     "name_en": "Gendarmerie battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "anavatos",
@@ -1742,7 +1745,7 @@
     {
      "id": "tr_pityos",
      "side": "turkish",
-     "name_el": "Απόσπασμα Πιτυούς",
+     "name_en": "Pityos detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "pityos",
@@ -1758,7 +1761,7 @@
       "aipos",
       "vrontados"
      ],
-     "desc_el": "Το κρύο, οι βροχές και οι λίγες δυνάμεις πείθουν τον Δελαγραμμάτικα να αφήσει το Αίπος στις 22 Νοεμβρίου· ο λόχος κατεβαίνει στον Βροντάδο."
+     "desc_en": "The cold, the rains and the small forces persuade Delagrammatikas to leave Aipos on 22 November; the company comes down to Vrontados."
     },
     {
      "unit": "tr_enver",
@@ -1769,7 +1772,7 @@
       "sellada",
       "aipos"
      ],
-     "desc_el": "Στις 24 Νοεμβρίου οι Οθωμανοί ξανανεβαίνουν από τα Τέσσερα Πηγάδια και τη Σελλάδα στις νότιες πλαγιές του Αίπους."
+     "desc_en": "On 24 November the Ottomans climb again from Tessera Pigadia and Sellada onto the southern slopes of Aipos."
     },
     {
      "unit": "gr_mounda",
@@ -1789,7 +1792,7 @@
        38.4792
       ]
      ],
-     "desc_el": "Στις 18 Νοεμβρίου η «Μακεδονία» αποβιβάζει τμήμα στη δυτική ακτή, που ανεβαίνει και καταλαμβάνει τη μονή των Μουνδών."
+     "desc_en": "On 18 November the 'Makedonia' lands a party on the west coast, which climbs and seizes the Moundon Monastery."
     },
     {
      "unit": "tr_pityos",
@@ -1799,7 +1802,7 @@
       "pityos",
       "gria"
      ],
-     "desc_el": "Μέσα στον Νοέμβριο τμήμα από τον Πιτυό επιτίθεται στο ύψωμα της Γριάς· περίπου 200 εθελοντές των Καρδαμύλων με τον Μιχαήλ Σπεθογιάννη το αποκρούουν."
+     "desc_en": "During November a force from Pityos attacks the height of Gria; about 200 volunteers of Kardamyla under Michail Spethogiannis repulse it."
     }
    ],
    "lines": [
@@ -1871,14 +1874,14 @@
   },
   {
    "date_os": "1912-11-29",
-   "time_el": "29–30 Νοεμβρίου",
-   "title_el": "Η αντεπίθεση του Ζιχνή",
-   "text_el": "Στα τέλη Νοεμβρίου έφτασαν ένα τάγμα εφέδρων, ένας λόχος ευζώνων και περίπου 200 Κρητικοί εθελοντές. Ο Δελαγραμμάτικας έκρινε όμως τους εφέδρους ανεκπαίδευτους και προτίμησε να σφίξει τον αποκλεισμό από ξηρά και θάλασσα. Στις 29 Νοεμβρίου ο Ζιχνή μπέης διέταξε γενική επίθεση κατά των ελληνικών προφυλακών: τα τμήματά του κατέβηκαν από τα βουνά και χτύπησαν τις Καρυές, τον Άγιο Γεώργιο Συκούση και το Λιθί. Και οι τρεις επιθέσεις αποκρούστηκαν. Στις 30 Νοεμβρίου το Υπουργείο Ναυτικών διέταξε να σταματήσουν οι επιθετικές ενέργειες· ο Δελαγραμμάτικας πίστευε ότι η φρουρά, που ζητούσε μάταια βοήθεια με φωτεινά σήματα από τα μικρασιατικά παράλια, θα παραδινόταν από ανάγκη.",
+   "time_en": "29–30 November",
+   "title_en": "Zihni's counter-attack",
+   "text_en": "At the end of November a reserve battalion, an Evzone company and about 200 Cretan volunteers arrived. Delagrammatikas, however, judged the reservists untrained and preferred to tighten the blockade by land and sea. On 29 November Zihni Bey ordered a general attack on the Greek outposts: his units came down from the mountains and struck Karyes, Agios Georgios Sykousis and Lithi. All three attacks were repulsed. On 30 November the Ministry of Marine ordered offensive operations to stop; Delagrammatikas believed that the garrison, which was asking in vain for help with light signals to the coast of Asia Minor, would surrender out of necessity.",
    "units": [
     {
      "id": "gr_3_1",
      "side": "greek",
-     "name_el": "3ο Τάγμα 1ου Συντ. (Ζέρβας)",
+     "name_en": "3rd Bn, 1st Regt (Zervas)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "karyes",
@@ -1887,7 +1890,7 @@
     {
      "id": "gr_res1",
      "side": "greek",
-     "name_el": "Τάγμα εφέδρων",
+     "name_en": "Reserve battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "karyes",
@@ -1896,7 +1899,7 @@
     {
      "id": "gr_1_7",
      "side": "greek",
-     "name_el": "1ο Τάγμα 7ου Συντ. (Παπακυριαζής)",
+     "name_en": "1st/7th Bn (Papakyriazis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_georgios",
@@ -1905,7 +1908,7 @@
     {
      "id": "gr_vol_lithi",
      "side": "greek",
-     "name_el": "Χιώτες εθελοντές (Λιθί)",
+     "name_en": "Chiot volunteers (Lithi)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "lithi",
@@ -1914,7 +1917,7 @@
     {
      "id": "gr_2_7",
      "side": "greek",
-     "name_el": "2ο Τάγμα 7ου Συντ.",
+     "name_en": "2nd Bn, 7th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vrontados",
@@ -1923,7 +1926,7 @@
     {
      "id": "gr_9coy",
      "side": "greek",
-     "name_el": "9ος Λόχος (Μαυρομιχάλης)",
+     "name_en": "9th Coy (Mavromichalis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "vrontados",
@@ -1932,7 +1935,7 @@
     {
      "id": "gr_evz",
      "side": "greek",
-     "name_el": "Λόχος ευζώνων",
+     "name_en": "Evzone company",
      "type": "infantry",
      "echelon": "detachment",
      "at": "vrontados",
@@ -1941,7 +1944,7 @@
     {
      "id": "gr_bty",
      "side": "greek",
-     "name_el": "Ορειβατική πυροβολαρχία Κρουπ",
+     "name_en": "Krupp mountain battery",
      "type": "artillery",
      "echelon": "group",
      "at": "karyes",
@@ -1950,7 +1953,7 @@
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Δελαγραμμάτικας",
+     "name_en": "Delagrammatikas",
      "type": "hq",
      "echelon": "regiment",
      "at": "chios_town",
@@ -1959,7 +1962,7 @@
     {
      "id": "gr_mounda",
      "side": "greek",
-     "name_el": "Απόσπασμα Μουνδών",
+     "name_en": "Moundon detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "mounda",
@@ -1968,7 +1971,7 @@
     {
      "id": "gr_vol_cret",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές",
+     "name_en": "Cretan volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "volissos",
@@ -1977,7 +1980,7 @@
     {
      "id": "gr_vol_vol",
      "side": "greek",
-     "name_el": "Εθελοντές Βολισσού",
+     "name_en": "Volissos volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "volissos",
@@ -1986,7 +1989,7 @@
     {
      "id": "gr_vol_kard",
      "side": "greek",
-     "name_el": "Εθελοντές Καρδαμύλων",
+     "name_en": "Kardamyla volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "gria",
@@ -1995,7 +1998,7 @@
     {
      "id": "sh_makedonia",
      "side": "greek",
-     "name_el": "«Μακεδονία»",
+     "name_en": "'Makedonia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.148,
@@ -2005,7 +2008,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Ζιχνή μπέης",
+     "name_en": "Zihni Bey",
      "type": "hq",
      "echelon": "regiment",
      "at": "nea_moni",
@@ -2014,7 +2017,7 @@
     {
      "id": "tr_enver",
      "side": "turkish",
-     "name_el": "Λόχος Εμβέρ Αλή",
+     "name_en": "Enver Ali's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "aipos",
@@ -2023,7 +2026,7 @@
     {
      "id": "tr_1_18",
      "side": "turkish",
-     "name_el": "1ο Τάγμα 18ου Συντ.",
+     "name_en": "1st Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "sellada",
@@ -2032,7 +2035,7 @@
     {
      "id": "tr_3_18",
      "side": "turkish",
-     "name_el": "3ο Τάγμα 18ου Συντ.",
+     "name_en": "3rd Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_markos",
@@ -2041,7 +2044,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Ορειβατικά πυροβόλα",
+     "name_en": "Mountain guns",
      "type": "artillery",
      "echelon": "group",
      "at": "agioi_pateres",
@@ -2050,7 +2053,7 @@
     {
      "id": "tr_gend",
      "side": "turkish",
-     "name_el": "Τάγμα χωροφυλακής",
+     "name_en": "Gendarmerie battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "avgonyma",
@@ -2059,7 +2062,7 @@
     {
      "id": "tr_pityos",
      "side": "turkish",
-     "name_el": "Απόσπασμα Πιτυούς",
+     "name_en": "Pityos detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "pityos",
@@ -2075,7 +2078,7 @@
       "agios_markos",
       "karyes"
      ],
-     "desc_el": "Στις 29 Νοεμβρίου, με τη γενική επίθεση του Ζιχνή, οθωμανικά τμήματα κατεβαίνουν από τη μονή του Αγίου Μάρκου και χτυπούν τις Καρυές· αποκρούονται."
+     "desc_en": "On 29 November, in Zihni's general attack, Ottoman units come down from the Monastery of Agios Markos and strike Karyes; they are repulsed."
     },
     {
      "unit": "tr_3_18",
@@ -2085,7 +2088,7 @@
       "provatas",
       "agios_georgios"
      ],
-     "desc_el": "Την ίδια μέρα άλλα τμήματα κατεβαίνουν από τα υψώματα του Προβατά και χτυπούν τον Άγιο Γεώργιο Συκούση· αποκρούονται κι αυτά."
+     "desc_en": "The same day other units come down from the Provatas heights and strike Agios Georgios Sykousis; they too are repulsed."
     },
     {
      "unit": "tr_gend",
@@ -2095,7 +2098,7 @@
       "avgonyma",
       "lithi"
      ],
-     "desc_el": "Από τα Αυγώνυμα οθωμανικό τμήμα κατεβαίνει και χτυπά το Λιθί, που το κρατούν Χιώτες εθελοντές· η επίθεση αποκρούεται."
+     "desc_en": "From Avgonyma an Ottoman force comes down and strikes Lithi, held by Chiot volunteers; the attack is repulsed."
     }
    ],
    "lines": [
@@ -2167,14 +2170,14 @@
   },
   {
    "date_os": "1912-12-15",
-   "time_el": "13–19 Δεκεμβρίου",
-   "title_el": "Ενισχύσεις και διαπραγματεύσεις",
-   "text_el": "Στις 13 Δεκεμβρίου ήρθαν 21 Χιώτες εθελοντές του λοχία Γεωργίου Μπουρνιά και στις 14 σώμα 43 Ικαριωτών του Ευάγγελου Κουκουδέα. Στις 15 Δεκεμβρίου έφτασαν από τη Μυτιλήνη το έμπεδο τάγμα του ταγματάρχη Αλέξανδρου Μανουσάκη και το 2ο Τάγμα του 19ου του ταγματάρχη Δημητρίου Παυλόπουλου, 950 άνδρες, με ορειβατική πυροβολαρχία και δύο πολυβόλα· στις 17 ήρθαν δύο ακόμη ταχυβόλα. Η δύναμη έφτασε τους 5.000. Οι Οθωμανοί κρατούσαν μόνο τα βουνά του κέντρου: τις μονές του Αγίου Μάρκου, των Αγίων Πατέρων και τη Νέα Μονή, τον Κοχλιά, τα Τέσσερα Πηγάδια και τον Πιτυό. Η γενική επίθεση ορίστηκε για τις 19 Δεκεμβρίου, αλλά αναβλήθηκε: στις 18 και 19 ο ταγματάρχης Χουσεΐν Λουτφή ζήτησε από τον λοχαγό Ε. Βερνάρδο η φρουρά να περάσει με τα όπλα της στον Τσεσμέ, και ο Δελαγραμμάτικας αρνήθηκε.",
+   "time_en": "13–19 December",
+   "title_en": "Reinforcements and negotiations",
+   "text_en": "On 13 December 21 Chiot volunteers under Sergeant Georgios Bournias arrived, and on the 14th a corps of 43 Ikarians under Evangelos Koukoudeas. On 15 December Major Alexandros Manousakis's depot battalion and Major Dimitrios Pavlopoulos's 2nd Battalion of the 19th arrived from Mytilene, 950 men, with a mountain battery and two machine guns; on the 17th two more quick-firing guns arrived. The force reached 5,000. The Ottomans held only the central mountains: the monasteries of Agios Markos, of the Holy Fathers and Nea Moni, Kochlias, Tessera Pigadia and Pityos. The general attack was set for 19 December, but was put off: on the 18th and 19th Major Hüseyin Lütfi asked Captain E. Vernardos that the garrison be allowed to cross to Çeşme with its arms, and Delagrammatikas refused.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Δελαγραμμάτικας",
+     "name_en": "Delagrammatikas",
      "type": "hq",
      "echelon": "regiment",
      "at": "chios_town",
@@ -2183,7 +2186,7 @@
     {
      "id": "gr_2_19",
      "side": "greek",
-     "name_el": "2ο Τάγμα 19ου Συντ. (Παυλόπουλος)",
+     "name_en": "2nd/19th Bn (Pavlopoulos)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "chios_town",
@@ -2192,7 +2195,7 @@
     {
      "id": "gr_res2",
      "side": "greek",
-     "name_el": "Έμπεδο τάγμα (Μανουσάκης)",
+     "name_en": "Depot bn (Manousakis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "chios_town",
@@ -2201,7 +2204,7 @@
     {
      "id": "gr_bty2",
      "side": "greek",
-     "name_el": "Πυροβολαρχία από τη Λέσβο",
+     "name_en": "Battery from Lesbos",
      "type": "artillery",
      "echelon": "group",
      "at": "chios_town",
@@ -2210,7 +2213,7 @@
     {
      "id": "gr_vol_ikar",
      "side": "greek",
-     "name_el": "Ικαριώτες εθελοντές (Κουκουδέας)",
+     "name_en": "Ikarians (Koukoudeas)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "chios_town",
@@ -2219,7 +2222,7 @@
     {
      "id": "gr_3_1",
      "side": "greek",
-     "name_el": "3ο Τάγμα 1ου Συντ. (Ζέρβας)",
+     "name_en": "3rd Bn, 1st Regt (Zervas)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vrontados",
@@ -2228,7 +2231,7 @@
     {
      "id": "gr_2_7",
      "side": "greek",
-     "name_el": "2ο Τάγμα 7ου Συντ.",
+     "name_en": "2nd Bn, 7th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vrontados",
@@ -2237,7 +2240,7 @@
     {
      "id": "gr_evz",
      "side": "greek",
-     "name_el": "Λόχος ευζώνων",
+     "name_en": "Evzone company",
      "type": "infantry",
      "echelon": "detachment",
      "at": "vrontados",
@@ -2246,7 +2249,7 @@
     {
      "id": "gr_res1",
      "side": "greek",
-     "name_el": "Τάγμα εφέδρων",
+     "name_en": "Reserve battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "karyes",
@@ -2255,7 +2258,7 @@
     {
      "id": "gr_bty",
      "side": "greek",
-     "name_el": "Ορειβατική πυροβολαρχία Κρουπ",
+     "name_en": "Krupp mountain battery",
      "type": "artillery",
      "echelon": "group",
      "at": "karyes",
@@ -2264,7 +2267,7 @@
     {
      "id": "gr_1_7",
      "side": "greek",
-     "name_el": "1ο Τάγμα 7ου Συντ. (Παπακυριαζής)",
+     "name_en": "1st/7th Bn (Papakyriazis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_georgios",
@@ -2273,7 +2276,7 @@
     {
      "id": "gr_vol_lithi",
      "side": "greek",
-     "name_el": "Χιώτες εθελοντές (Λιθί)",
+     "name_en": "Chiot volunteers (Lithi)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "lithi",
@@ -2282,7 +2285,7 @@
     {
      "id": "gr_mounda",
      "side": "greek",
-     "name_el": "Απόσπασμα Μουνδών",
+     "name_en": "Moundon detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "mounda",
@@ -2291,7 +2294,7 @@
     {
      "id": "gr_vol_cret",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές",
+     "name_en": "Cretan volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "volissos",
@@ -2300,7 +2303,7 @@
     {
      "id": "gr_vol_vol",
      "side": "greek",
-     "name_el": "Εθελοντές Βολισσού",
+     "name_en": "Volissos volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "volissos",
@@ -2309,7 +2312,7 @@
     {
      "id": "gr_vol_kard",
      "side": "greek",
-     "name_el": "Εθελοντές Καρδαμύλων",
+     "name_en": "Kardamyla volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "kardamyla",
@@ -2318,7 +2321,7 @@
     {
      "id": "sh_makedonia",
      "side": "greek",
-     "name_el": "«Μακεδονία»",
+     "name_en": "'Makedonia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.148,
@@ -2328,7 +2331,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Ζιχνή μπέης",
+     "name_en": "Zihni Bey",
      "type": "hq",
      "echelon": "regiment",
      "at": "nea_moni",
@@ -2337,7 +2340,7 @@
     {
      "id": "tr_enver",
      "side": "turkish",
-     "name_el": "Λόχος Εμβέρ Αλή",
+     "name_en": "Enver Ali's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "aipos",
@@ -2346,7 +2349,7 @@
     {
      "id": "tr_1_18",
      "side": "turkish",
-     "name_el": "1ο Τάγμα 18ου Συντ.",
+     "name_en": "1st Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "tessera_pigadia",
@@ -2355,7 +2358,7 @@
     {
      "id": "tr_3_18",
      "side": "turkish",
-     "name_el": "3ο Τάγμα 18ου Συντ.",
+     "name_en": "3rd Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_markos",
@@ -2364,7 +2367,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Ορειβατικά πυροβόλα",
+     "name_en": "Mountain guns",
      "type": "artillery",
      "echelon": "group",
      "at": "agioi_pateres",
@@ -2373,7 +2376,7 @@
     {
      "id": "tr_gend",
      "side": "turkish",
-     "name_el": "Τάγμα χωροφυλακής",
+     "name_en": "Gendarmerie battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "anavatos",
@@ -2382,7 +2385,7 @@
     {
      "id": "tr_pityos",
      "side": "turkish",
-     "name_el": "Απόσπασμα Πιτυούς",
+     "name_en": "Pityos detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "pityos",
@@ -2412,7 +2415,7 @@
        38.374
       ]
      ],
-     "desc_el": "Στις 15 Δεκεμβρίου το 2ο Τάγμα του 19ου και το έμπεδο τάγμα του Μανουσάκη φτάνουν από τη Μυτιλήνη, περνούν βόρεια από τις Οινούσσες και αποβιβάζονται στην πόλη της Χίου."
+     "desc_en": "On 15 December the 2nd Battalion of the 19th and Manousakis's depot battalion arrive from Mytilene, pass north of the Oinousses and land at the town of Chios."
     }
    ],
    "lines": [
@@ -2492,14 +2495,14 @@
   {
    "date_os": "1912-12-20",
    "time": "06:30",
-   "time_el": "20 Δεκεμβρίου, 6:30 – 16:00",
-   "title_el": "Η τελική επίθεση",
-   "text_el": "Το πρωί της 20ής Δεκεμβρίου ο στόλος σφυροκόπησε τις θέσεις: η «Εσπερία» τους Αγίους Πατέρες και τον Προβατά, η «Μακεδονία» το Αίπος, η «Μυκάλη» από το Μάρμαρο τον Πιτυό και η κανονιοφόρος «Αμβρακία» από τη Βολισσό τα δυτικά υψώματα. Στις 6:30 το τάγμα του Ζέρβα ξεκίνησε από τον Βροντάδο, μπροστά από τη βόρεια φάλαγγα του ίδιου του Δελαγραμμάτικα: τέσσερα τάγματα, τον λόχο ευζώνων και 12 πυροβόλα. Στις 11:00 πήρε την κορυφή του Αίπους και στις 15:00 τα Τέσσερα Πηγάδια. Η νότια φάλαγγα, το 1ο Τάγμα του 7ου με εθελοντές και 4 πυροβόλα, ανέβηκε από το Λιθί και τον Άγιο Γεώργιο στον Προβατά, ενώ από τις Καρυές έβαλλαν κι αυτές στον Προβατά. Γύρω στις 16:00 οι Οθωμανοί άφησαν τη μονή των Αγίων Πατέρων για τα Αυγώνυμα και τον Ανάβατο.",
+   "time_en": "20 December, 6:30 – 16:00",
+   "title_en": "The final attack",
+   "text_en": "On the morning of 20 December the fleet hammered the positions: the 'Esperia' the Holy Fathers and Provatas, the 'Makedonia' Aipos, the 'Mykali' from Marmaro Pityos and the gunboat 'Amvrakia' from Volissos the western heights. At 6:30 Zervas's battalion set out from Vrontados, ahead of Delagrammatikas's own northern column: four battalions, the Evzone company and 12 guns. At 11:00 it took the summit of Aipos and at 15:00 Tessera Pigadia. The southern column, the 1st Battalion of the 7th with volunteers and 4 guns, climbed from Lithi and Agios Georgios to Provatas, while the guns at Karyes were also firing on Provatas. At about 16:00 the Ottomans left the Monastery of the Holy Fathers for Avgonyma and Anavatos.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Δελαγραμμάτικας",
+     "name_en": "Delagrammatikas",
      "type": "hq",
      "echelon": "regiment",
      "at": "aipos",
@@ -2508,7 +2511,7 @@
     {
      "id": "gr_3_1",
      "side": "greek",
-     "name_el": "3ο Τάγμα 1ου Συντ. (Ζέρβας)",
+     "name_en": "3rd Bn, 1st Regt (Zervas)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "tessera_pigadia",
@@ -2517,7 +2520,7 @@
     {
      "id": "gr_2_7",
      "side": "greek",
-     "name_el": "2ο Τάγμα 7ου Συντ.",
+     "name_en": "2nd Bn, 7th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "aipos",
@@ -2526,7 +2529,7 @@
     {
      "id": "gr_2_19",
      "side": "greek",
-     "name_el": "2ο Τάγμα 19ου Συντ. (Παυλόπουλος)",
+     "name_en": "2nd/19th Bn (Pavlopoulos)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "sellada",
@@ -2535,7 +2538,7 @@
     {
      "id": "gr_res1",
      "side": "greek",
-     "name_el": "Τάγμα εφέδρων",
+     "name_en": "Reserve battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "aipos",
@@ -2544,7 +2547,7 @@
     {
      "id": "gr_evz",
      "side": "greek",
-     "name_el": "Λόχος ευζώνων",
+     "name_en": "Evzone company",
      "type": "infantry",
      "echelon": "detachment",
      "at": "sellada",
@@ -2553,7 +2556,7 @@
     {
      "id": "gr_bty",
      "side": "greek",
-     "name_el": "Ορειβατική πυροβολαρχία Κρουπ",
+     "name_en": "Krupp mountain battery",
      "type": "artillery",
      "echelon": "group",
      "at": "vrontados",
@@ -2562,7 +2565,7 @@
     {
      "id": "gr_res2",
      "side": "greek",
-     "name_el": "Έμπεδο τάγμα (Μανουσάκης)",
+     "name_en": "Depot bn (Manousakis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "karyes",
@@ -2571,7 +2574,7 @@
     {
      "id": "gr_1_7",
      "side": "greek",
-     "name_el": "1ο Τάγμα 7ου Συντ. (Παπακυριαζής)",
+     "name_en": "1st/7th Bn (Papakyriazis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "provatas",
@@ -2580,7 +2583,7 @@
     {
      "id": "gr_vol_lithi",
      "side": "greek",
-     "name_el": "Χιώτες εθελοντές (Λιθί)",
+     "name_en": "Chiot volunteers (Lithi)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "provatas",
@@ -2589,7 +2592,7 @@
     {
      "id": "gr_vol_ikar",
      "side": "greek",
-     "name_el": "Ικαριώτες εθελοντές (Κουκουδέας)",
+     "name_en": "Ikarians (Koukoudeas)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "agios_georgios",
@@ -2598,7 +2601,7 @@
     {
      "id": "gr_bty2",
      "side": "greek",
-     "name_el": "Πυροβολαρχία από τη Λέσβο",
+     "name_en": "Battery from Lesbos",
      "type": "artillery",
      "echelon": "group",
      "at": "agios_georgios",
@@ -2607,7 +2610,7 @@
     {
      "id": "gr_mounda",
      "side": "greek",
-     "name_el": "Απόσπασμα Μουνδών",
+     "name_en": "Moundon detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "mounda",
@@ -2616,7 +2619,7 @@
     {
      "id": "gr_vol_cret",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές",
+     "name_en": "Cretan volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "volissos",
@@ -2625,7 +2628,7 @@
     {
      "id": "gr_vol_vol",
      "side": "greek",
-     "name_el": "Εθελοντές Βολισσού",
+     "name_en": "Volissos volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "volissos",
@@ -2634,7 +2637,7 @@
     {
      "id": "gr_vol_kard",
      "side": "greek",
-     "name_el": "Εθελοντές Καρδαμύλων",
+     "name_en": "Kardamyla volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "kardamyla",
@@ -2643,7 +2646,7 @@
     {
      "id": "sh_makedonia",
      "side": "greek",
-     "name_el": "«Μακεδονία»",
+     "name_en": "'Makedonia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.148,
@@ -2653,7 +2656,7 @@
     {
      "id": "sh_esperia",
      "side": "greek",
-     "name_el": "«Εσπερία»",
+     "name_en": "'Esperia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 25.975,
@@ -2663,7 +2666,7 @@
     {
      "id": "sh_mykali",
      "side": "greek",
-     "name_el": "«Μυκάλη»",
+     "name_en": "'Mykali'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.124,
@@ -2673,7 +2676,7 @@
     {
      "id": "sh_amvrakia",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Αμβρακία»",
+     "name_en": "Gunboat 'Amvrakia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 25.902,
@@ -2683,7 +2686,7 @@
     {
      "id": "tr_enver",
      "side": "turkish",
-     "name_el": "Λόχος Εμβέρ Αλή",
+     "name_en": "Enver Ali's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "tessera_pigadia",
@@ -2692,7 +2695,7 @@
     {
      "id": "tr_1_18",
      "side": "turkish",
-     "name_el": "1ο Τάγμα 18ου Συντ.",
+     "name_en": "1st Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kochlias",
@@ -2701,7 +2704,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Ζιχνή μπέης",
+     "name_en": "Zihni Bey",
      "type": "hq",
      "echelon": "regiment",
      "at": "kochlias",
@@ -2710,7 +2713,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Ορειβατικά πυροβόλα",
+     "name_en": "Mountain guns",
      "type": "artillery",
      "echelon": "group",
      "at": "kochlias",
@@ -2719,7 +2722,7 @@
     {
      "id": "tr_3_18",
      "side": "turkish",
-     "name_el": "3ο Τάγμα 18ου Συντ.",
+     "name_en": "3rd Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "avgonyma",
@@ -2728,7 +2731,7 @@
     {
      "id": "tr_gend",
      "side": "turkish",
-     "name_el": "Τάγμα χωροφυλακής",
+     "name_en": "Gendarmerie battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "anavatos",
@@ -2737,7 +2740,7 @@
     {
      "id": "tr_pityos",
      "side": "turkish",
-     "name_el": "Απόσπασμα Πιτυούς",
+     "name_en": "Pityos detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "pityos",
@@ -2754,7 +2757,7 @@
       "aipos",
       "tessera_pigadia"
      ],
-     "desc_el": "Στις 6:30 το τάγμα του Ζέρβα ξεκινά από τον Βροντάδο μπροστά από τη βόρεια φάλαγγα· στις 11:00 παίρνει την κορυφή του Αίπους και στις 15:00 τα Τέσσερα Πηγάδια."
+     "desc_en": "At 6:30 Zervas's battalion sets out from Vrontados ahead of the northern column; at 11:00 it takes the summit of Aipos and at 15:00 Tessera Pigadia."
     },
     {
      "unit": "gr_2_19",
@@ -2774,7 +2777,7 @@
        38.422
       ]
      ],
-     "desc_el": "Το τάγμα του Παυλόπουλου ανεβαίνει με τη βόρεια φάλαγγα από τον Βροντάδο, βόρεια της κορυφής του Αίπους, ως τη Σελλάδα."
+     "desc_en": "Pavlopoulos's battalion climbs with the northern column from Vrontados, north of the summit of Aipos, to Sellada."
     },
     {
      "unit": "gr_1_7",
@@ -2784,7 +2787,7 @@
       "agios_georgios",
       "provatas"
      ],
-     "desc_el": "Η νότια φάλαγγα, το 1ο Τάγμα του 7ου με εθελοντές και 4 πυροβόλα, ανεβαίνει από τον Άγιο Γεώργιο στον Προβατά, ενώ η «Εσπερία» βάλλει στους Αγίους Πατέρες και τον Προβατά."
+     "desc_en": "The southern column, the 1st Battalion of the 7th with volunteers and 4 guns, climbs from Agios Georgios to Provatas, while the 'Esperia' fires on the Holy Fathers and Provatas."
     },
     {
      "unit": "gr_vol_lithi",
@@ -2794,7 +2797,7 @@
       "lithi",
       "provatas"
      ],
-     "desc_el": "Οι Χιώτες εθελοντές ανεβαίνουν από το Λιθί και ενώνονται με τη νότια φάλαγγα στον Προβατά."
+     "desc_en": "The Chiot volunteers climb from Lithi and join the southern column at Provatas."
     },
     {
      "unit": "tr_1_18",
@@ -2805,7 +2808,7 @@
       "tessera_pigadia",
       "kochlias"
      ],
-     "desc_el": "Πιεσμένοι από τη βόρεια φάλαγγα, οι Οθωμανοί αφήνουν τη Σελλάδα και τα Τέσσερα Πηγάδια και σύρονται προς τον Κοχλιά, βορειοανατολικά του Ανάβατου."
+     "desc_en": "Pressed by the northern column, the Ottomans leave Sellada and Tessera Pigadia and draw back towards Kochlias, north-east of Anavatos."
     },
     {
      "unit": "tr_3_18",
@@ -2816,7 +2819,7 @@
       "agioi_pateres",
       "avgonyma"
      ],
-     "desc_el": "Τα τμήματα του Αγίου Μάρκου αποσύρονται στη μονή των Αγίων Πατέρων και γύρω στις 16:00 την αφήνουν για τα Αυγώνυμα και τον Ανάβατο."
+     "desc_en": "The Agios Markos units withdraw to the Monastery of the Holy Fathers and at about 16:00 leave it for Avgonyma and Anavatos."
     }
    ],
    "lines": [
@@ -2897,14 +2900,14 @@
   {
    "date_os": "1912-12-20",
    "time": "20:00",
-   "time_el": "20 Δεκεμβρίου 20:00 – 21 Δεκεμβρίου 9:00",
-   "title_el": "Η παράδοση στις Καρυές",
-   "text_el": "Πιεσμένος από βορρά και νότο, ο Ζιχνή μπέης βρέθηκε κυκλωμένος στον Κοχλιά, βορειοανατολικά του Ανάβατου. Κατέβηκε από τη θέση Σταυρί με το επιτελείο του και περίπου 50 στρατιώτες κάτω από λευκή σημαία, και στις 20:00 παραδόθηκε στις Καρυές στον ταγματάρχη Παπαδημητρίου, μαζί με 7 αξιωματικούς· το πρωτόκολλο υπογράφηκε στο σπίτι του Ι. Βενέτου. Στις 9 το πρωί της 21ης Δεκεμβρίου παραδόθηκαν 37 αξιωματικοί και 1.994 οπλίτες κατά τις τοπικές πηγές (1.800 κατά το τηλεγράφημα του Δελαγραμμάτικα), με δύο πυροβόλα. Στον Άγιο Ισίδωρο του Πιτυούς 15 αξιωματικοί και 412 άνδρες παραδόθηκαν στον ανθυπολοχαγό Γαββαθά. Στις μάχες της Χίου οι Έλληνες είχαν 36 νεκρούς και 166 τραυματίες. Στις 26–27 Δεκεμβρίου τα τάγματα έφυγαν για το μέτωπο της Ηπείρου.",
+   "time_en": "20 December 20:00 – 21 December 9:00",
+   "title_en": "The surrender at Karyes",
+   "text_en": "Pressed from north and south, Zihni Bey found himself surrounded at Kochlias, north-east of Anavatos. He came down from the spot called Stavri with his staff and about 50 soldiers under a white flag, and at 20:00 surrendered at Karyes to Major Papadimitriou, together with 7 officers; the protocol was signed in the house of I. Venetos. At 9 in the morning on 21 December 37 officers and 1,994 other ranks surrendered according to the local sources (1,800 according to Delagrammatikas's telegram), with two guns. At Agios Isidoros of Pityos 15 officers and 412 men surrendered to Second Lieutenant Gavvathas. In the fighting on Chios the Greeks had 36 dead and 166 wounded. On 26–27 December the battalions left for the Epirus front.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Δελαγραμμάτικας",
+     "name_en": "Delagrammatikas",
      "type": "hq",
      "echelon": "regiment",
      "at": "karyes",
@@ -2913,7 +2916,7 @@
     {
      "id": "gr_res2",
      "side": "greek",
-     "name_el": "Έμπεδο τάγμα (Μανουσάκης)",
+     "name_en": "Depot bn (Manousakis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "karyes",
@@ -2922,7 +2925,7 @@
     {
      "id": "gr_3_1",
      "side": "greek",
-     "name_el": "3ο Τάγμα 1ου Συντ. (Ζέρβας)",
+     "name_en": "3rd Bn, 1st Regt (Zervas)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kochlias",
@@ -2931,7 +2934,7 @@
     {
      "id": "gr_2_7",
      "side": "greek",
-     "name_el": "2ο Τάγμα 7ου Συντ.",
+     "name_en": "2nd Bn, 7th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "tessera_pigadia",
@@ -2940,7 +2943,7 @@
     {
      "id": "gr_res1",
      "side": "greek",
-     "name_el": "Τάγμα εφέδρων",
+     "name_en": "Reserve battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "aipos",
@@ -2949,7 +2952,7 @@
     {
      "id": "gr_evz",
      "side": "greek",
-     "name_el": "Λόχος ευζώνων",
+     "name_en": "Evzone company",
      "type": "infantry",
      "echelon": "detachment",
      "at": "tessera_pigadia",
@@ -2958,7 +2961,7 @@
     {
      "id": "gr_2_19",
      "side": "greek",
-     "name_el": "2ο Τάγμα 19ου Συντ. (Παυλόπουλος)",
+     "name_en": "2nd/19th Bn (Pavlopoulos)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "pityos",
@@ -2967,7 +2970,7 @@
     {
      "id": "gr_1_7",
      "side": "greek",
-     "name_el": "1ο Τάγμα 7ου Συντ. (Παπακυριαζής)",
+     "name_en": "1st/7th Bn (Papakyriazis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "avgonyma",
@@ -2976,7 +2979,7 @@
     {
      "id": "gr_vol_lithi",
      "side": "greek",
-     "name_el": "Χιώτες εθελοντές (Λιθί)",
+     "name_en": "Chiot volunteers (Lithi)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "provatas",
@@ -2985,7 +2988,7 @@
     {
      "id": "gr_vol_ikar",
      "side": "greek",
-     "name_el": "Ικαριώτες εθελοντές (Κουκουδέας)",
+     "name_en": "Ikarians (Koukoudeas)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "agios_georgios",
@@ -2994,7 +2997,7 @@
     {
      "id": "gr_bty",
      "side": "greek",
-     "name_el": "Ορειβατική πυροβολαρχία Κρουπ",
+     "name_en": "Krupp mountain battery",
      "type": "artillery",
      "echelon": "group",
      "at": "aipos",
@@ -3003,7 +3006,7 @@
     {
      "id": "gr_bty2",
      "side": "greek",
-     "name_el": "Πυροβολαρχία από τη Λέσβο",
+     "name_en": "Battery from Lesbos",
      "type": "artillery",
      "echelon": "group",
      "at": "provatas",
@@ -3012,7 +3015,7 @@
     {
      "id": "gr_vol_kard",
      "side": "greek",
-     "name_el": "Εθελοντές Καρδαμύλων",
+     "name_en": "Kardamyla volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "kardamyla",
@@ -3021,7 +3024,7 @@
     {
      "id": "gr_vol_cret",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές",
+     "name_en": "Cretan volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "volissos",
@@ -3030,7 +3033,7 @@
     {
      "id": "gr_vol_vol",
      "side": "greek",
-     "name_el": "Εθελοντές Βολισσού",
+     "name_en": "Volissos volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "volissos",
@@ -3039,7 +3042,7 @@
     {
      "id": "gr_mounda",
      "side": "greek",
-     "name_el": "Απόσπασμα Μουνδών",
+     "name_en": "Moundon detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "mounda",
@@ -3048,7 +3051,7 @@
     {
      "id": "sh_makedonia",
      "side": "greek",
-     "name_el": "«Μακεδονία»",
+     "name_en": "'Makedonia'",
      "type": "ship",
      "echelon": "ship",
      "lon": 26.148,
@@ -3058,7 +3061,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Ζιχνή μπέης",
+     "name_en": "Zihni Bey",
      "type": "hq",
      "echelon": "regiment",
      "at": "karyes",
@@ -3067,7 +3070,7 @@
     {
      "id": "tr_1_18",
      "side": "turkish",
-     "name_el": "1ο Τάγμα 18ου Συντ.",
+     "name_en": "1st Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kochlias",
@@ -3076,7 +3079,7 @@
     {
      "id": "tr_enver",
      "side": "turkish",
-     "name_el": "Λόχος Εμβέρ Αλή",
+     "name_en": "Enver Ali's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kochlias",
@@ -3085,7 +3088,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Ορειβατικά πυροβόλα",
+     "name_en": "Mountain guns",
      "type": "artillery",
      "echelon": "group",
      "at": "kochlias",
@@ -3094,7 +3097,7 @@
     {
      "id": "tr_3_18",
      "side": "turkish",
-     "name_el": "3ο Τάγμα 18ου Συντ.",
+     "name_en": "3rd Bn, 18th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "avgonyma",
@@ -3103,7 +3106,7 @@
     {
      "id": "tr_gend",
      "side": "turkish",
-     "name_el": "Τάγμα χωροφυλακής",
+     "name_en": "Gendarmerie battalion",
      "type": "infantry",
      "echelon": "battalion",
      "at": "anavatos",
@@ -3112,7 +3115,7 @@
     {
      "id": "tr_pityos",
      "side": "turkish",
-     "name_el": "Απόσπασμα Πιτυούς",
+     "name_en": "Pityos detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "pityos",
@@ -3128,7 +3131,7 @@
       "tessera_pigadia",
       "kochlias"
      ],
-     "desc_el": "Το τάγμα του Ζέρβα προχωρεί από τα Τέσσερα Πηγάδια και κυκλώνει τον Ζιχνή μπέη στον Κοχλιά· στις 20:00 εκείνος κατεβαίνει και παραδίνεται στις Καρυές."
+     "desc_en": "Zervas's battalion advances from Tessera Pigadia and surrounds Zihni Bey at Kochlias; at 20:00 he comes down and surrenders at Karyes."
     },
     {
      "unit": "gr_2_19",
@@ -3138,7 +3141,7 @@
       "sellada",
       "pityos"
      ],
-     "desc_el": "Τμήματα της βόρειας φάλαγγας προχωρούν από τη Σελλάδα προς τον Πιτυό, όπου 15 αξιωματικοί και 412 άνδρες παραδίνονται στον ανθυπολοχαγό Γαββαθά."
+     "desc_en": "Units of the northern column advance from Sellada towards Pityos, where 15 officers and 412 men surrender to Second Lieutenant Gavvathas."
     },
     {
      "unit": "gr_1_7",
@@ -3148,7 +3151,7 @@
       "provatas",
       "avgonyma"
      ],
-     "desc_el": "Η νότια φάλαγγα προχωρεί από τον Προβατά προς τα Αυγώνυμα, όπου είχαν καταφύγει τα τμήματα των Αγίων Πατέρων· στις 9:00 της 21ης Δεκεμβρίου η φρουρά παραδίνεται."
+     "desc_en": "The southern column advances from Provatas towards Avgonyma, where the units from the Holy Fathers had taken refuge; at 9:00 on 21 December the garrison surrenders."
     }
    ],
    "lines": [],
@@ -3200,292 +3203,290 @@
  ],
  "sources": [
   {
-   "title": "Battle of Chios (1912), en.wikipedia (κατά Επίτομη Ιστορία ΓΕΣ/ΔΙΣ 1987, Erickson 2003, Hall 2000, Κάργακος 2012· διπλές ημερομηνίες π.η./ν.η., τάγματα, Κοντάρι 15:12, Αίπος, Μουνδών, τελική επίθεση 07:00, απώλειες)",
+   "title": "Battle of Chios (1912), en.wikipedia (after the Concise History of the Hellenic Army General Staff / Army History Directorate 1987, Erickson 2003, Hall 2000, Kargakos 2012; double OS/NS dates, battalions, Kontari 15:12, Aipos, Moundon, final attack 07:00, casualties)",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Chios_(1912)"
   },
   {
-   "title": "Απελευθέρωση της Χίου, el.wikipedia",
-   "url": "https://el.wikipedia.org/wiki/Απελευθέρωση_της_Χίου"
+   "title": "Liberation of Chios, el.wikipedia",
+   "url": "https://el.wikipedia.org/wiki/%CE%91%CF%80%CE%B5%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CF%89%CF%83%CE%B7_%CF%84%CE%B7%CF%82_%CE%A7%CE%AF%CE%BF%CF%85"
   },
   {
-   "title": "Liberation of Chios, ΓΕΣ (army.gr): σύνθεση του αποσπάσματος, «Πατρίς», «Σαπφώ», «Εριέττα», τελεσίγραφο τριών ωρών, είσοδος 12 Νοεμβρίου",
+   "title": "Liberation of Chios, Hellenic Army General Staff (army.gr): composition of the detachment, 'Patris', 'Sapfo', 'Erietta', three-hour ultimatum, entry on 12 November",
    "url": "https://army.gr/en/?p=38934"
   },
   {
-   "title": "«Το χρονικό της απελευθέρωσης της Χίου», Odysseas from Chios (ημερολόγιο ημέρα προς ημέρα από τοπικές πηγές του Βροντάδου: διάταξη της μοίρας, 76 αξ./2.495 οπλίτες, Αίπος 15 Νοεμβρίου, εθελοντικά σώματα, ενισχύσεις Δεκεμβρίου, πλοία της 20ής Δεκεμβρίου)",
+   "title": "'The chronicle of the liberation of Chios', Odysseas from Chios (day-by-day diary from local Vrontados sources: disposition of the squadron, 76 officers / 2,495 other ranks, Aipos 15 November, volunteer corps, December reinforcements, ships of 20 December)",
    "url": "https://odysseaschios.blogspot.com/2013/11/blog-post_3206.html"
   },
   {
-   "title": "«Η απελευθέρωση της Χίου (11 Νοεμβρίου 1912)», συλλογή άρθρων, ohifront (Κοντάρι, Αίπος, γραμμή υποχώρησης, επίθεση 29 Νοεμβρίου, παράδοση 20:00 στις Καρυές, 1.994 αιχμάλωτοι)",
+   "title": "'The liberation of Chios (11 November 1912)', collection of articles, ohifront (Kontari, Aipos, line of withdrawal, attack of 29 November, surrender 20:00 at Karyes, 1,994 prisoners)",
    "url": "https://ohifront.wordpress.com/2015/11/11/%CE%B7-%CE%B1%CF%80%CE%B5%CE%BB%CE%B5%CF%85%CE%B8%CE%B5%CF%81%CF%89%CF%83%CE%B7-%CF%84%CE%B7%CF%83-%CF%87%CE%B9%CE%BF%CF%85-11-%CE%BD%CE%BF%CE%B5%CE%BC%CE%B2%CF%81%CE%B9%CE%BF%CF%85-1912-%CE%BC/"
   },
   {
-   "title": "«11 Νοεμβρίου 1912: η απελευθέρωση της Χίου», olympia.gr (απόβαση 15:15–19:00, μάχη του Αίπους, τελική επίθεση και παράδοση)",
+   "title": "'11 November 1912: the liberation of Chios', olympia.gr (landing 15:15–19:00, battle of Aipos, final attack and surrender)",
    "url": "https://www.olympia.gr/973464/ellada/11-noemvriou-1912-i-apeleftherosi-tis-chiou/"
   },
   {
-   "title": "«Έτσι ελευθερώθηκε η Χίος», amanivoice-chios.gr (ομιλία Δ. Μπεκριδάκη: Καρδάμυλα, Γριά, εθελοντές Βολισσού, φωτεινά σήματα)",
+   "title": "'This is how Chios was freed', amanivoice-chios.gr (talk by D. Bekridakis: Kardamyla, Gria, Volissos volunteers, light signals)",
    "url": "https://www.amanivoice-chios.gr/2014/11/%CE%B1%CF%86%CE%B9%CE%B5%CF%81%CF%89%CE%BC%CE%B1-%CE%BD%CE%BF%CE%B5%CE%BC%CE%B2%CF%81%CE%B9%CE%BF%CF%83-1912-%CE%B5%CF%84%CF%83%CE%B9-%CE%B5%CE%BB%CE%B5%CF%85%CE%B8%CE%B5%CF%81%CF%8E%CE%B8%CE%B7/"
   },
   {
-   "title": "«Επέτειος της υπογραφής της παράδοσης της Χίου από τον Ζιχνή μπέη», alithia.gr (βόρεια και νότια φάλαγγα, Σταυρί, Άγιος Ισίδωρος Πιτυούς, διαπραγματεύσεις Βερνάρδου–Χουσεΐν Λουτφή)",
+   "title": "'Anniversary of the signing of the surrender of Chios by Zihni Bey', alithia.gr (northern and southern columns, Stavri, Agios Isidoros of Pityos, negotiations between Vernardos and Hüseyin Lütfi)",
    "url": "https://www.alithia.gr/apopseis/epeteios-tis-ypografis-tis-paradosis-tis-hioy-apo-ton-zihni-mpei-stis-ellinikes-dynameis"
   },
   {
-   "title": "Hellenic Navy, Battleship G. Averof: the liberation of the Aegean islands (ημερομηνίες Χίου)",
+   "title": "Hellenic Navy, Battleship G. Averof: the liberation of the Aegean islands (dates for Chios)",
    "url": "https://averof.hellenicnavy.gr/en/?p=8034"
   },
   {
-   "title": "Ιωάννης Δεμέστιχας, el.wikipedia",
-   "url": "https://el.wikipedia.org/wiki/Ιωάννης_Δεμέστιχας"
+   "title": "Ioannis Demestichas, el.wikipedia",
+   "url": "https://el.wikipedia.org/wiki/%CE%99%CF%89%CE%AC%CE%BD%CE%BD%CE%B7%CF%82_%CE%94%CE%B5%CE%BC%CE%AD%CF%83%CF%84%CE%B9%CF%87%CE%B1%CF%82"
   },
   {
-   "title": "GeoNames (συντεταγμένες χωριών, κορυφών, όρμων)",
+   "title": "GeoNames (coordinates of villages, summits, bays)",
    "url": "https://www.geonames.org/"
   },
   {
-   "title": "OpenStreetMap μέσω Photon (μονές Αγίου Μάρκου και Αγίων Πατέρων)",
+   "title": "OpenStreetMap via Photon (monasteries of Agios Markos and the Holy Fathers)",
    "url": "https://photon.komoot.io/"
   }
  ],
- "date_notes": "Όλες οι ημερομηνίες είναι π.η. Απόβαση 11 Νοεμβρίου π.η. = 24 Νοεμβρίου ν.η., όπως το w1_chios του events.json· η σελίδα του Πολεμικού Ναυτικού (Αβέρωφ) γράφει 10 Νοεμβρίου. Ώρα απόβασης: 14:30 (Odysseas), «περίπου 15:00» (ohifront, amanivoice), 15:12 (en.wiki), 15:15 (olympia)· ολοκλήρωση 19:00. Είσοδος στην πόλη 12 Νοεμβρίου, 8:00 (όλες οι πηγές). Νυχτερινή ανάβαση στο Αίπος: 15 Νοεμβρίου π.η. με εκκίνηση στις 4:00 κατά τις τοπικές πηγές και τη Μητρόπολη Χίου («μάχη του Αίπους, 15 Νοεμβρίου»)· η en.wiki και η κάρτα w1_chios δίνουν 16 Νοεμβρίου π.η. (29 ν.η.)· ακολουθήθηκαν οι τοπικές πηγές, που δίνουν την κατάληψη της Σελλάδας στις 16. Εγκατάλειψη του Αίπους: 22 Νοεμβρίου (Odysseas) ή απόφαση στις 18 (ohifront, olympia). Μονή Μουνδών: 18 Νοεμβρίου π.η. (1 Δεκεμβρίου ν.η., en.wiki). Κρητικοί εθελοντές: 24 Νοεμβρίου π.η. (7 Δεκεμβρίου ν.η., en.wiki) ή 25 Νοεμβρίου (Odysseas). Γενική οθωμανική επίθεση: 29 Νοεμβρίου (ohifront, olympia), που συμφωνεί με το «περίπου πέντε μέρες μετά» της en.wiki. Αναστολή των επιθέσεων: 30 Νοεμβρίου π.η. (en.wiki, κάρτα)· το Odysseas γράφει ότι το υπουργείο δέχθηκε τις εξηγήσεις του Δελαγραμμάτικα γύρω στις 15 Δεκεμβρίου. Τελική επίθεση: 20 Δεκεμβρίου π.η. = 2 Ιανουαρίου 1913 ν.η., όπως το w1_chios_end· έναρξη 6:30 (Odysseas) ή 7:00 (en.wiki). Ο Ζιχνή παραδόθηκε στις 20:00 της 20ής (ohifront, olympia) ή νωρίς το πρωί της 21ης (alithia)· η γενική παράδοση έγινε στις 9:00 της 21ης Δεκεμβρίου (3 Ιανουαρίου 1913 ν.η.), όπως στην en.wiki και στον Κρασσά. Το w1_chios_end (20 Δεκεμβρίου) αντιστοιχεί στην επίθεση· η τελευταία παράδοση είναι μία μέρα αργότερα.",
- "notes": "Συντεταγμένες χωριών, κορυφών και όρμων από το GeoNames, των μονών Αγίου Μάρκου και Αγίων Πατέρων από το OpenStreetMap. Το Κοντάρι: η en.wiki το τοποθετεί 4 χλμ. βόρεια της πόλης, αλλά το GeoNames (παραλία Kontári), ο ΓΕΣ («νότια της πόλης») και οι τοπικές πηγές (νεκροί στη Λευκωνιά) το δίνουν 4 χλμ. νότια· ακολουθήθηκε το GeoNames. Η Σελλάδα και τα Τέσσερα Πηγάδια δεν υπάρχουν σε γεωγραφικό ευρετήριο· τοποθετήθηκαν κατά προσέγγιση ανάμεσα στην κορυφή του Αίπους και τον Κοχλιά, όπως προκύπτει από την πορεία της 15ης Νοεμβρίου και της 20ής Δεκεμβρίου. Οι πηγές δίνουν τη σύνθεση της φρουράς (1ο και 3ο Τάγμα του 18ου, τάγμα χωροφυλακής, δύο ορειβατικά πυροβόλα) και τις θέσεις της, αλλά όχι ποιο τάγμα κρατούσε ποιον τομέα· η κατανομή των οθωμανικών ταγμάτων στους τομείς και η θέση του επιτελείου του Ζιχνή στη Νέα Μονή είναι σχηματικές. Οι αφετηρίες των οθωμανικών επιθέσεων της 29ης Νοεμβρίου είναι σχηματικές (οι πηγές δίνουν μόνο τους στόχους: Καρυές, Άγιος Γεώργιος, Λιθί). Η γραμμή μετά την εγκατάλειψη του Αίπους («Αρμένη – Κοφινά – Παρθένη – Άγ. Γεώργιος – Λιθί») σχεδιάστηκε μέσω Βροντάδου, Καρυών και Δαφνώνα, γιατί οι τρεις πρώτες θέσεις δεν εντοπίστηκαν. Η βόρεια φάλαγγα της 20ής Δεκεμβρίου (τέσσερα τάγματα) δείχνεται σχηματικά με το 3ο/1ο, το 2ο/7ο, το 2ο/19ο και το τάγμα εφέδρων· το έμπεδο τάγμα στις Καρυές. Οι «δύο διμοιρίες του 7ου» της 15ης Νοεμβρίου δείχνονται με το 2ο Τάγμα του 7ου. Δεν είναι γνωστό ποιο τμήμα καταδίωξε προς τον Πιτυό (δείχνεται το 2ο/19ο). Οι θέσεις βολής των πλοίων είναι σχηματικές: η «Εσπερία» στον όρμο του Λιθιού, επειδή οι στόχοι της (Άγιοι Πατέρες, Προβατάς) είναι πιο κοντά στη δυτική ακτή· η «Μυκάλη» στο Μάρμαρο και η «Αμβρακία» στη Βολισσό κατά τις πηγές. Η μάχη της Γριάς χρονολογείται μόνο «μέσα Νοεμβρίου». Η πρώτη μονάδα της απόβασης: οι τοπικές πηγές γράφουν «2ος Λόχος του 3ου Τάγματος του 1ου» (ένα κείμενο γράφει 1ο Τάγμα)· η en.wiki δίνει το 3ο Τάγμα του 1ου. Απώλειες: 7 νεκροί και 23 τραυματίες στις 14 Νοεμβρίου (Odysseas) και 7 νεκροί και 62 τραυματίες «στη μάχη του Αίπους» (ohifront, olympia)· ίσως επικαλύπτονται. Ο Δεμέστιχας τραυματίστηκε κατά την el.wiki στις 11 Νοεμβρίου, κατά τις τοπικές πηγές στη Σελλάδα στις 15. Δύναμη φρουράς: περίπου 2.000 (en.wiki, ΓΕΣ), 57 αξιωματικοί και 2.500 οπλίτες (Odysseas), 1.400 (Κρασσάς)· αιχμάλωτοι 1.994 και 37 αξιωματικοί (ohifront, olympia) ή περίπου 1.800 (en.wiki, τηλεγράφημα). Οι οθωμανικές πηγές (tr.wiki, TDV) δεν δίνουν λεπτομέρειες για τις μάχες.",
  "roster": {
   "sh_makedonia": {
-   "full_el": "Εύδρομο (βοηθητικό καταδρομικό) «Μακεδονία»",
-   "parent_el": "Μοίρα ευδρόμων του πλοιάρχου Ιωάννη Δαμιανού, Στόλος του Αιγαίου",
-   "commander_el": "Κυβερνήτης ο Τσουκαλάς",
-   "strength_el": "Επιβατηγό ≈ 6.300 κόρων, οπλισμένο με 3 πυροβόλα 102 χλστ.",
-   "origin_el": "Ναυπηγήθηκε το 1911–1912 στο Σάντερλαντ της Αγγλίας για την Εθνική Ατμοπλοΐα της Ελλάδος και επιτάχθηκε στον πόλεμο ως εύδρομο.",
-   "role_el": "Έπλεε μπροστά στη μοίρα και κάλυψε με τα πυροβόλα της την απόβαση στο Κοντάρι. Βομβάρδισε το Αίπος στις 15 Νοεμβρίου και στις 20 Δεκεμβρίου και στις 18 Νοεμβρίου αποβίβασε το απόσπασμα των Μουνδών. Στις 2 Ιανουαρίου 1913, ενώ επισκευαζόταν στη Σύρο, βυθίστηκε στο λιμάνι όταν το «Χαμιδιέ» βομβάρδισε την Ερμούπολη."
+   "full_en": "Armed merchant cruiser (auxiliary cruiser) 'Makedonia'",
+   "parent_en": "Captain Ioannis Damianos's cruiser squadron, Aegean Fleet",
+   "commander_en": "Commanding officer Tsoukalas",
+   "strength_en": "Passenger ship of ≈ 6,300 gross tons, armed with 3 × 102 mm guns",
+   "origin_en": "Built in 1911–1912 at Sunderland in England for the National Steam Navigation Company of Greece and requisitioned in the war as an auxiliary cruiser.",
+   "role_en": "Sailed at the head of the squadron and covered the landing at Kontari with her guns. She bombarded Aipos on 15 November and 20 December and on 18 November landed the Moundon detachment. On 2 January 1913, while under repair at Syros, she was sunk in the harbour when the 'Hamidiye' bombarded Ermoupoli."
   },
   "sh_esperia": {
-   "full_el": "Εύδρομο (βοηθητικό καταδρομικό) «Εσπερία»",
-   "parent_el": "Μοίρα ευδρόμων του πλοιάρχου Ιωάννη Δαμιανού, Στόλος του Αιγαίου",
-   "commander_el": "Στο πλοίο επέβαινε ο πλοίαρχος Ιωάννης Δαμιανός, διοικητής της μοίρας ευδρόμων· ύπαρχος ήταν ο πλωτάρχης Βικέντιος Λοπρέστης. Ο κυβερνήτης δεν αναφέρεται",
-   "origin_el": "Επιβατηγό ατμόπλοιο που επιτάχθηκε στον πόλεμο και οπλίστηκε ως εύδρομο (βοηθητικό καταδρομικό).",
-   "role_el": "Κάλυψε με τα πυροβόλα της την απόβαση στο Κοντάρι. Στις 20 Δεκεμβρίου βομβάρδισε τη μονή των Αγίων Πατέρων και τον Προβατά."
+   "full_en": "Armed merchant cruiser (auxiliary cruiser) 'Esperia'",
+   "parent_en": "Captain Ioannis Damianos's cruiser squadron, Aegean Fleet",
+   "commander_en": "Aboard was Captain Ioannis Damianos, commander of the cruiser squadron; the executive officer was Lieutenant Commander Vikentios Loprestis. The commanding officer is not mentioned",
+   "origin_en": "A passenger steamer that was requisitioned in the war and armed as a cruiser (auxiliary cruiser).",
+   "role_en": "Covered the landing at Kontari with her guns. On 20 December she bombarded the Monastery of the Holy Fathers and Provatas."
   },
   "sh_arkadia": {
-   "full_el": "Εύδρομο (βοηθητικό καταδρομικό) «Αρκαδία»",
-   "parent_el": "Μοίρα ευδρόμων του πλοιάρχου Ιωάννη Δαμιανού, Στόλος του Αιγαίου",
-   "commander_el": "Κυβερνήτης ο Χατζηκυριάκος, όπως αναφέρεται τον Δεκέμβριο στη Λέσβο",
-   "origin_el": "Επιβατηγό ατμόπλοιο που επιτάχθηκε στον πόλεμο και οπλίστηκε ως εύδρομο (βοηθητικό καταδρομικό).",
-   "role_el": "Κάλυψε με τα πυροβόλα της την απόβαση στο Κοντάρι. Τον Δεκέμβριο έδρασε στη Λέσβο, όπου βομβάρδισε τον Μόλυβο και δέχτηκε στην Πέτρα την παράδοση 205 χωροφυλάκων και ατάκτων."
+   "full_en": "Armed merchant cruiser (auxiliary cruiser) 'Arkadia'",
+   "parent_en": "Captain Ioannis Damianos's cruiser squadron, Aegean Fleet",
+   "commander_en": "Commanding officer Chatzikyriakos, as he is mentioned in December at Lesbos",
+   "origin_en": "A passenger steamer that was requisitioned in the war and armed as a cruiser (auxiliary cruiser).",
+   "role_en": "Covered the landing at Kontari with her guns. In December she operated at Lesbos, where she bombarded Molyvos and accepted at Petra the surrender of 205 gendarmes and irregulars."
   },
   "sh_transp": {
-   "full_el": "Επίτακτα μεταγωγικά «Πατρίς», «Σαπφώ» και «Εριέττα»",
-   "parent_el": "Μοίρα ευδρόμων του πλοιάρχου Ιωάννη Δαμιανού, Στόλος του Αιγαίου",
-   "strength_el": "Τρία επιβατηγά ατμόπλοια· μετέφεραν 76 αξιωματικούς, 2.495 οπλίτες και μια ορειβατική πυροβολαρχία",
-   "origin_el": "Το «Πατρίς» πήρε το 7ο Σύνταγμα με το επιτελείο και το «Σαπφώ» τμήματα του 1ου Συντάγματος από το λιμάνι της Θεσσαλονίκης, απ' όπου απέπλευσαν στις 9 Νοεμβρίου· η «Εριέττα» έφερε την πυροβολαρχία από τον Πειραιά.",
-   "role_el": "Αγκυροβόλησαν έξω από την πόλη της Χίου και το απόγευμα της 11ης Νοεμβρίου αποβίβασαν με λέμβους το απόσπασμα στο Κοντάρι."
+   "full_en": "Requisitioned transports 'Patris', 'Sapfo' and 'Erietta'",
+   "parent_en": "Captain Ioannis Damianos's cruiser squadron, Aegean Fleet",
+   "strength_en": "Three passenger steamers; they carried 76 officers, 2,495 other ranks and a mountain battery",
+   "origin_en": "The 'Patris' took on the 7th Regiment with its staff and the 'Sapfo' units of the 1st Regiment from the port of Thessaloniki, from where they sailed on 9 November; the 'Erietta' brought the battery from Piraeus.",
+   "role_en": "Anchored off the town of Chios and on the afternoon of 11 November put the detachment ashore by boat at Kontari."
   },
   "sh_dd": {
-   "full_el": "Αντιτορπιλικά «Νέα Γενεά» και «Κεραυνός»",
-   "parent_el": "Μοίρα ευδρόμων του πλοιάρχου Ιωάννη Δαμιανού, Στόλος του Αιγαίου",
-   "commander_el": "«Κεραυνός»: πλωτάρχης Αγησίλαος Γεροντάς· «Νέα Γενεά»: πλωτάρχης Γ. Καλαμίδας",
-   "strength_el": "≈ 570 τόνοι το καθένα· 2 πυροβόλα 88 χλστ. και 4 τορπιλοσωλήνες· πλήρωμα ≈ 74· ως 32 κόμβοι",
-   "origin_el": "Ναυπηγήθηκαν στο Στετίνο της Γερμανίας (Βουλκάν) για το γερμανικό ναυτικό και αγοράστηκαν από την Ελλάδα το καλοκαίρι του 1912.",
-   "role_el": "Έπλεαν τελευταία στη μοίρα, πίσω από τα μεταγωγικά, και τα φρουρούσαν στην απόβαση."
+   "full_en": "Destroyers 'Nea Genea' and 'Keravnos'",
+   "parent_en": "Captain Ioannis Damianos's cruiser squadron, Aegean Fleet",
+   "commander_en": "'Keravnos': Lieutenant Commander Agisilaos Gerontas; 'Nea Genea': Lieutenant Commander G. Kalamidas",
+   "strength_en": "≈ 570 tons each; 2 × 88 mm guns and 4 torpedo tubes; crew ≈ 74; up to 32 knots",
+   "origin_en": "Built at Stettin in Germany (Vulcan) for the German navy and bought by Greece in the summer of 1912.",
+   "role_en": "Sailed last in the squadron, behind the transports, and guarded them during the landing."
   },
   "gr_hq": {
-   "full_el": "Διοίκηση του Αποσπάσματος Χίου",
-   "parent_el": "Ανεξάρτητο απόσπασμα από τις δυνάμεις της Β΄ Μεραρχίας στη Θεσσαλονίκη, σε συνεργασία με τη μοίρα του πλοιάρχου Ιωάννη Δαμιανού",
-   "commander_el": "Συνταγματάρχης Νικόλαος Δελαγραμμάτικας, διοικητής του 7ου Συντάγματος Πεζικού· υπασπιστής ο λοχαγός Πέτρος Καρακασσώνης",
-   "strength_el": "Στην απόβαση 76 αξιωματικοί, 2.495 οπλίτες και μια ορειβατική πυροβολαρχία· με τις ενισχύσεις, ως τα μέσα Δεκεμβρίου, περίπου 5.000 άνδρες",
-   "origin_el": "Συγκροτήθηκε στη Θεσσαλονίκη, απέπλευσε στις 9 Νοεμβρίου με τα «Πατρίς» και «Σαπφώ» και αποβιβάστηκε στο Κοντάρι στις 11 Νοεμβρίου.",
-   "role_el": "Μπήκε στην πόλη στις 12 Νοεμβρίου. Μετά την εγκατάλειψη του Αίπους προτίμησε να σφίξει τον αποκλεισμό· στις 20 Δεκεμβρίου ο Δελαγραμμάτικας οδήγησε ο ίδιος τη βόρεια φάλαγγα και την επομένη δέχτηκε την παράδοση της φρουράς. Στις 26–27 Δεκεμβρίου τα τάγματα έφυγαν για την Ήπειρο."
+   "full_en": "Command of the Chios Detachment",
+   "parent_en": "Independent detachment from the forces of the 2nd Division at Thessaloniki, in cooperation with Captain Ioannis Damianos's squadron",
+   "commander_en": "Colonel Nikolaos Delagrammatikas, commander of the 7th Infantry Regiment; adjutant Captain Petros Karakassonis",
+   "strength_en": "At the landing 76 officers, 2,495 other ranks and a mountain battery; with the reinforcements, by mid-December, about 5,000 men",
+   "origin_en": "Formed at Thessaloniki, sailed on 9 November in the 'Patris' and the 'Sapfo' and landed at Kontari on 11 November.",
+   "role_en": "Entered the town on 12 November. After Aipos was abandoned he preferred to tighten the blockade; on 20 December Delagrammatikas himself led the northern column and the next day accepted the surrender of the garrison. On 26–27 December the battalions left for Epirus."
   },
   "gr_3_1": {
-   "full_el": "3ο Τάγμα του 1ου Συντάγματος Πεζικού",
-   "parent_el": "Απόσπασμα Χίου (Δελαγραμμάτικας)",
-   "commander_el": "Ταγματάρχης Αθανάσιος Ζέρβας",
-   "strength_el": "Κατά μέσο όρο ≈ 800 άνδρες ανά τάγμα· όλο το απόσπασμα, τρία τάγματα και μια ορειβατική πυροβολαρχία, είχε 76 αξιωματικούς και 2.495 οπλίτες",
-   "origin_el": "Ήρθε από τη Θεσσαλονίκη με το μεταγωγικό «Σαπφώ»· αποβιβάστηκε πρώτο στο Κοντάρι στις 11 Νοεμβρίου.",
-   "role_el": "Ο 2ος Λόχος του λοχαγού Ηρακλή Καρκατζού πάτησε πρώτος στεριά. Το τάγμα πήρε τις Καρυές στις 12 Νοεμβρίου και ο 9ος Λόχος του ανέβηκε στο Αίπος στις 15. Στις 20 Δεκεμβρίου, μπροστά από τη βόρεια φάλαγγα, κατέλαβε την κορυφή του Αίπους και τα Τέσσερα Πηγάδια και κύκλωσε τον Ζιχνή στον Κοχλιά."
+   "full_en": "3rd Battalion of the 1st Infantry Regiment",
+   "parent_en": "Chios Detachment (Delagrammatikas)",
+   "commander_en": "Major Athanasios Zervas",
+   "strength_en": "On average ≈ 800 men per battalion; the whole detachment, three battalions and a mountain battery, had 76 officers and 2,495 other ranks",
+   "origin_en": "Came from Thessaloniki in the transport 'Sapfo'; was the first to land at Kontari on 11 November.",
+   "role_en": "Captain Irakles Karkatzos's 2nd Company was first ashore. The battalion took Karyes on 12 November and its 9th Company climbed Aipos on the 15th. On 20 December, ahead of the northern column, it seized the summit of Aipos and Tessera Pigadia and surrounded Zihni at Kochlias."
   },
   "gr_1_7": {
-   "full_el": "1ο Τάγμα του 7ου Συντάγματος Πεζικού",
-   "parent_el": "7ο Σύνταγμα Πεζικού (Δελαγραμμάτικας)",
-   "commander_el": "Λοχαγός Παπακυριαζής",
-   "strength_el": "Κατά μέσο όρο ≈ 800 άνδρες ανά τάγμα· όλο το απόσπασμα, τρία τάγματα και μια ορειβατική πυροβολαρχία, είχε 76 αξιωματικούς και 2.495 οπλίτες",
-   "origin_el": "Το 7ο Σύνταγμα συγκεντρώθηκε στο λιμάνι της Θεσσαλονίκης στις 8 Νοεμβρίου, επιβιβάστηκε στο «Πατρίς» και απέπλευσε στις 9· αποβιβάστηκε στο Κοντάρι στις 11 Νοεμβρίου.",
-   "role_el": "Στις 12 Νοεμβρίου στάλθηκε προς τις Καρυές και στις 14 κατέλαβε τη Δαφνώνα και τον Άγιο Γεώργιο Συκούση, που κράτησε σε όλο τον αποκλεισμό. Στις 20 Δεκεμβρίου, ως νότια φάλαγγα με εθελοντές και 4 πυροβόλα, ανέβηκε στον Προβατά."
+   "full_en": "1st Battalion of the 7th Infantry Regiment",
+   "parent_en": "7th Infantry Regiment (Delagrammatikas)",
+   "commander_en": "Captain Papakyriazis",
+   "strength_en": "On average ≈ 800 men per battalion; the whole detachment, three battalions and a mountain battery, had 76 officers and 2,495 other ranks",
+   "origin_en": "The 7th Regiment assembled at the port of Thessaloniki on 8 November, embarked in the 'Patris' and sailed on the 9th; it landed at Kontari on 11 November.",
+   "role_en": "On 12 November it was sent towards Karyes and on the 14th seized Dafnonas and Agios Georgios Sykousis, which it held throughout the blockade. On 20 December, as the southern column with volunteers and 4 guns, it climbed to Provatas."
   },
   "gr_2_7": {
-   "full_el": "2ο Τάγμα του 7ου Συντάγματος Πεζικού",
-   "parent_el": "7ο Σύνταγμα Πεζικού (Δελαγραμμάτικας)",
-   "strength_el": "Κατά μέσο όρο ≈ 800 άνδρες ανά τάγμα· όλο το απόσπασμα, τρία τάγματα και μια ορειβατική πυροβολαρχία, είχε 76 αξιωματικούς και 2.495 οπλίτες",
-   "origin_el": "Το 7ο Σύνταγμα συγκεντρώθηκε στο λιμάνι της Θεσσαλονίκης στις 8 Νοεμβρίου, επιβιβάστηκε στο «Πατρίς» και απέπλευσε στις 9· αποβιβάστηκε στο Κοντάρι στις 11 Νοεμβρίου.",
-   "role_el": "Στις 15 Νοεμβρίου δύο διμοιρίες του 7ου Συντάγματος ανέβηκαν από τον Βροντάδο και κράτησαν τη ράχη του Αίπους με τον 9ο Λόχο. Στον αποκλεισμό φύλαγε τον Βροντάδο και στις 20 Δεκεμβρίου ανέβηκε με τη βόρεια φάλαγγα."
+   "full_en": "2nd Battalion of the 7th Infantry Regiment",
+   "parent_en": "7th Infantry Regiment (Delagrammatikas)",
+   "strength_en": "On average ≈ 800 men per battalion; the whole detachment, three battalions and a mountain battery, had 76 officers and 2,495 other ranks",
+   "origin_en": "The 7th Regiment assembled at the port of Thessaloniki on 8 November, embarked in the 'Patris' and sailed on the 9th; it landed at Kontari on 11 November.",
+   "role_en": "On 15 November two platoons of the 7th Regiment climbed from Vrontados and held the Aipos ridge with the 9th Company. During the blockade it guarded Vrontados and on 20 December climbed with the northern column."
   },
   "gr_bty": {
-   "full_el": "Ορειβατική πυροβολαρχία Κρουπ",
-   "parent_el": "Απόσπασμα Χίου (Δελαγραμμάτικας)",
-   "origin_el": "Ήρθε από τον Πειραιά με το μεταγωγικό «Εριέττα» και αποβιβάστηκε στο Κοντάρι.",
-   "role_el": "Υποστήριξε την κατάληψη των υψωμάτων μπροστά στις Καρυές στις 12 Νοεμβρίου και από εκεί έβαλλε κατά του Αίπους και του Αγίου Μάρκου. Στις 20 Δεκεμβρίου έβαλλε μαζί με τη βόρεια φάλαγγα."
+   "full_en": "Krupp mountain battery",
+   "parent_en": "Chios Detachment (Delagrammatikas)",
+   "origin_en": "Came from Piraeus in the transport 'Erietta' and landed at Kontari.",
+   "role_en": "Supported the capture of the heights in front of Karyes on 12 November and from there fired on Aipos and Agios Markos. On 20 December it fired in support of the northern column."
   },
   "gr_marines": {
-   "full_el": "Λόχος πεζοναυτών (ναυτικό άγημα)",
-   "parent_el": "Μοίρα ευδρόμων του πλοιάρχου Ιωάννη Δαμιανού, Στόλος του Αιγαίου",
-   "commander_el": "Υποπλοίαρχος Ιωάννης Δεμέστιχας",
-   "strength_el": "Ένας λόχος· στις 14 Νοεμβρίου άγημα 80 πεζοναυτών στον Βροντάδο",
-   "origin_el": "Ναύτες από τα πληρώματα της μοίρας, που αποβιβάστηκαν μαζί με τον στρατό στο Κοντάρι.",
-   "role_el": "Πάτησε πρώτο στεριά με τον 2ο Λόχο του 3ου/1ου, έστησε φυλάκια στον Βροντάδο και στις 15 Νοεμβρίου ανέβηκε στο Αίπος. Στη Σελλάδα κυκλώθηκε και πολέμησε με τη λόγχη· ο Δεμέστιχας τραυματίστηκε και ο ανθυποπλοίαρχος Νικόλαος Ρίτσος τραυματίστηκε θανάσιμα."
+   "full_en": "Marine company (naval landing party)",
+   "parent_en": "Captain Ioannis Damianos's cruiser squadron, Aegean Fleet",
+   "commander_en": "Lieutenant Ioannis Demestichas",
+   "strength_en": "One company; on 14 November a landing party of 80 marines at Vrontados",
+   "origin_en": "Sailors from the crews of the squadron, who landed together with the army at Kontari.",
+   "role_en": "First ashore with the 2nd Company of the 3rd/1st, set up outposts at Vrontados and on 15 November climbed Aipos. At Sellada it was surrounded and fought with the bayonet; Demestichas was wounded and Sub-Lieutenant Nikolaos Ritsos mortally wounded."
   },
   "gr_vol_kard": {
-   "full_el": "Εθελοντές των Καρδαμύλων",
-   "parent_el": "Ανεξάρτητο σώμα ντόπιων εθελοντών· συνεργάστηκε με το Απόσπασμα Χίου (Δελαγραμμάτικας)",
-   "commander_el": "Επικεφαλής ο Ηλίας Ασπιώτης, ο Μιχαήλ Ζολώτας και ο Παναγιώτης Αντωνόπουλος· στη Γριά ο Μιχαήλ Σπεθογιάννης",
-   "strength_el": "≈ 100 στις 11 Νοεμβρίου· ≈ 200 στη μάχη της Γριάς",
-   "origin_el": "Κάτοικοι των Καρδαμύλων, στη βορειοανατολική Χίο, που οπλίστηκαν μόλις φάνηκε η μοίρα.",
-   "role_el": "Το πρωί της 11ης Νοεμβρίου αφόπλισαν τους χωροφύλακες και ύψωσαν την ελληνική σημαία. Μέσα στον Νοέμβριο απέκρουσαν οθωμανική επίθεση από τον Πιτυό στο ύψωμα της Γριάς."
+   "full_en": "Volunteers of Kardamyla",
+   "parent_en": "Independent band of local volunteers; cooperated with the Chios Detachment (Delagrammatikas)",
+   "commander_en": "Led by Ilias Aspiotis, Michail Zolotas and Panagiotis Antonopoulos; at Gria by Michail Spethogiannis",
+   "strength_en": "≈ 100 on 11 November; ≈ 200 at the battle of Gria",
+   "origin_en": "Inhabitants of Kardamyla, in north-eastern Chios, who took up arms as soon as the squadron appeared.",
+   "role_en": "On the morning of 11 November they disarmed the gendarmes and hoisted the Greek flag. During November they repulsed an Ottoman attack from Pityos on the height of Gria."
   },
   "tr_hq": {
-   "full_el": "Διοίκηση της οθωμανικής φρουράς της Χίου",
-   "parent_el": "18ο Σύνταγμα Πεζικού, οθωμανικός στρατός",
-   "commander_el": "Αντισυνταγματάρχης Ζιχνή μπέης, διοικητής του 18ου Συντάγματος Πεζικού",
-   "strength_el": "Περίπου 2.000 άνδρες (57 αξιωματικοί και ≈ 2.500 οπλίτες κατά τοπική πηγή, 1.400 κατά τον Κρασσά): δύο τάγματα του 18ου, ένα τάγμα χωροφυλακής και δύο ορειβατικά πυροβόλα",
-   "origin_el": "Μόνιμη φρουρά της Χίου, με έδρα την πόλη· το βράδυ της 11ης Νοεμβρίου αποσύρθηκε στα βουνά του κέντρου.",
-   "role_el": "Κράτησε τα βουνά έξι εβδομάδες και στις 29 Νοεμβρίου επιχείρησε γενική επίθεση. Στις 18–19 Δεκεμβρίου ζήτησε, μέσω του ταγματάρχη Χουσεΐν Λουτφή, να περάσει με τα όπλα στον Τσεσμέ. Κυκλωμένος στον Κοχλιά, ο Ζιχνή παραδόθηκε στις 20:00 της 20ής Δεκεμβρίου στις Καρυές."
+   "full_en": "Command of the Ottoman garrison of Chios",
+   "parent_en": "18th Infantry Regiment, Ottoman Army",
+   "commander_en": "Lieutenant Colonel Zihni Bey, commander of the 18th Infantry Regiment",
+   "strength_en": "About 2,000 men (57 officers and ≈ 2,500 other ranks according to a local source, 1,400 according to Krassas): two battalions of the 18th, a gendarmerie battalion and two mountain guns",
+   "origin_en": "Permanent garrison of Chios, based in the town; on the evening of 11 November it withdrew into the central mountains.",
+   "role_en": "Held the mountains for six weeks and on 29 November attempted a general attack. On 18–19 December he asked, through Major Hüseyin Lütfi, to cross to Çeşme under arms. Surrounded at Kochlias, Zihni surrendered at 20:00 on 20 December at Karyes."
   },
   "tr_1_18": {
-   "full_el": "1ο Τάγμα του 18ου Συντάγματος Πεζικού",
-   "parent_el": "Οθωμανική φρουρά της Χίου (Ζιχνή μπέης)· το Β΄ Τάγμα του ίδιου συντάγματος φρουρούσε τη Λέσβο",
-   "strength_el": "Δεν δίνεται χωριστά για κάθε τάγμα· όλη η φρουρά (τα δύο τάγματα, η χωροφυλακή και τα πυροβόλα) λογαριάζεται σε ≈ 2.000 άνδρες, ενώ χιώτικη πηγή δίνει στο 18ο Σύνταγμα 57 αξιωματικούς και 2.500 οπλίτες",
-   "origin_el": "Μέρος της μόνιμης φρουράς της Χίου, στην πόλη.",
-   "role_el": "Ένα από τα δύο τάγματα του 18ου στη Χίο· οι πηγές δεν λένε ποιον τομέα κρατούσε το καθένα. Παραδόθηκε στις 21 Δεκεμβρίου."
+   "full_en": "1st Battalion of the 18th Infantry Regiment",
+   "parent_en": "Ottoman garrison of Chios (Zihni Bey); the II Battalion of the same regiment garrisoned Lesbos",
+   "strength_en": "Not given separately for each battalion; the whole garrison (the two battalions, the gendarmerie and the guns) is reckoned at ≈ 2,000 men, while a Chiot source gives the 18th Regiment 57 officers and 2,500 other ranks",
+   "origin_en": "Part of the permanent garrison of Chios, in the town.",
+   "role_en": "One of the two battalions of the 18th on Chios; the sources do not say which sector each one held. It surrendered on 21 December."
   },
   "tr_3_18": {
-   "full_el": "3ο Τάγμα του 18ου Συντάγματος Πεζικού",
-   "parent_el": "Οθωμανική φρουρά της Χίου (Ζιχνή μπέης)",
-   "strength_el": "Δεν δίνεται χωριστά για κάθε τάγμα· όλη η φρουρά (τα δύο τάγματα, η χωροφυλακή και τα πυροβόλα) λογαριάζεται σε ≈ 2.000 άνδρες, ενώ χιώτικη πηγή δίνει στο 18ο Σύνταγμα 57 αξιωματικούς και 2.500 οπλίτες",
-   "origin_el": "Μέρος της μόνιμης φρουράς της Χίου, στην πόλη.",
-   "role_el": "Ένα από τα δύο τάγματα του 18ου στη Χίο· οι πηγές δεν λένε ποιον τομέα κρατούσε το καθένα. Παραδόθηκε στις 21 Δεκεμβρίου."
+   "full_en": "3rd Battalion of the 18th Infantry Regiment",
+   "parent_en": "Ottoman garrison of Chios (Zihni Bey)",
+   "strength_en": "Not given separately for each battalion; the whole garrison (the two battalions, the gendarmerie and the guns) is reckoned at ≈ 2,000 men, while a Chiot source gives the 18th Regiment 57 officers and 2,500 other ranks",
+   "origin_en": "Part of the permanent garrison of Chios, in the town.",
+   "role_en": "One of the two battalions of the 18th on Chios; the sources do not say which sector each one held. It surrendered on 21 December."
   },
   "tr_gend": {
-   "full_el": "Τάγμα χωροφυλακής της Χίου",
-   "parent_el": "Οθωμανική φρουρά της Χίου (Ζιχνή μπέης)",
-   "origin_el": "Η χωροφυλακή του νησιού, με έδρα την πόλη· οι χωροφύλακες των Καρδαμύλων αφοπλίστηκαν από τους εθελοντές στις 11 Νοεμβρίου.",
-   "role_el": "Αποσύρθηκε με τη φρουρά στα βουνά του κέντρου, προς τη Νέα Μονή. Παραδόθηκε στις 21 Δεκεμβρίου."
+   "full_en": "Chios gendarmerie battalion",
+   "parent_en": "Ottoman garrison of Chios (Zihni Bey)",
+   "origin_en": "The island's gendarmerie, based in the town; the gendarmes of Kardamyla were disarmed by the volunteers on 11 November.",
+   "role_en": "Withdrew with the garrison into the central mountains, towards Nea Moni. It surrendered on 21 December."
   },
   "tr_art": {
-   "full_el": "Ορειβατικά πυροβόλα της φρουράς",
-   "parent_el": "Οθωμανική φρουρά της Χίου (Ζιχνή μπέης)",
-   "strength_el": "2 ορειβατικά ταχυβόλα",
-   "origin_el": "Μέρος της φρουράς της Χίου.",
-   "role_el": "Έβαλλαν από τα υψώματα κατά των ελληνικών θέσεων. Παραδόθηκαν μαζί με τη φρουρά στις 21 Δεκεμβρίου."
+   "full_en": "Mountain guns of the garrison",
+   "parent_en": "Ottoman garrison of Chios (Zihni Bey)",
+   "strength_en": "2 quick-firing mountain guns",
+   "origin_en": "Part of the garrison of Chios.",
+   "role_en": "Fired from the heights on the Greek positions. They were surrendered with the garrison on 21 December."
   },
   "tr_enver": {
-   "full_el": "Λόχος του ανθυπολοχαγού Εμβέρ Αλή",
-   "parent_el": "Οθωμανική φρουρά της Χίου (Ζιχνή μπέης)",
-   "commander_el": "Ανθυπολοχαγός Εμβέρ Αλή",
-   "strength_el": "≈ 100 άνδρες",
-   "origin_el": "Κρατούσε τα υψώματα πάνω από τον Βροντάδο, στο Καστέλλι του Αίπους.",
-   "role_el": "Αιφνιδιάστηκε στις 6:00 της 15ης Νοεμβρίου και σύρθηκε στη Σελλάδα. Ξανανέβηκε στο Αίπος στις 24 Νοεμβρίου και το έχασε στις 20 Δεκεμβρίου."
+   "full_en": "Company of Second Lieutenant Enver Ali",
+   "parent_en": "Ottoman garrison of Chios (Zihni Bey)",
+   "commander_en": "Second Lieutenant Enver Ali",
+   "strength_en": "≈ 100 men",
+   "origin_en": "Held the heights above Vrontados, at the Kastelli of Aipos.",
+   "role_en": "Surprised at 6:00 on 15 November and drew back to Sellada. It climbed Aipos again on 24 November and lost it on 20 December."
   },
   "tr_pityos": {
-   "full_el": "Οθωμανικό απόσπασμα του Πιτυού",
-   "parent_el": "Οθωμανική φρουρά της Χίου (Ζιχνή μπέης)",
-   "strength_el": "15 αξιωματικοί και 412 άνδρες στην παράδοση",
-   "origin_el": "Τμήμα της φρουράς που κρατούσε το χωριό Πιτυός, στη βόρεια Χίο.",
-   "role_el": "Μέσα στον Νοέμβριο επιτέθηκε στο ύψωμα της Γριάς και αποκρούστηκε από τους εθελοντές των Καρδαμύλων. Στις 21 Δεκεμβρίου παραδόθηκε στον Άγιο Ισίδωρο του Πιτυού στον ανθυπολοχαγό Γαββαθά."
+   "full_en": "Ottoman detachment of Pityos",
+   "parent_en": "Ottoman garrison of Chios (Zihni Bey)",
+   "strength_en": "15 officers and 412 men at the surrender",
+   "origin_en": "A part of the garrison that held the village of Pityos, in northern Chios.",
+   "role_en": "During November it attacked the height of Gria and was repulsed by the volunteers of Kardamyla. On 21 December it surrendered at Agios Isidoros of Pityos to Second Lieutenant Gavvathas."
   },
   "gr_9coy": {
-   "full_el": "9ος Λόχος του 3ου Τάγματος του 1ου Συντάγματος Πεζικού",
-   "parent_el": "3ο Τάγμα του 1ου Συντάγματος (Ζέρβας)",
-   "commander_el": "Λοχαγός Δημήτριος Μαυρομιχάλης· στην ανάβαση της 15ης Νοεμβρίου επικεφαλής ο λοχαγός Αριστείδης Κουβέλης",
-   "strength_el": "Ένας λόχος πεζικού με ουλαμό πολυβόλων (ανθυπολοχαγός Σπυρίδων Αθανασόπουλος)",
-   "origin_el": "Μέρος του τάγματος που αποβιβάστηκε πρώτο στο Κοντάρι.",
-   "role_el": "Στις 4:00 της 15ης Νοεμβρίου ανέβηκε νύχτα από τον Βροντάδο στο Αίπος, αιφνιδίασε στις 6:00 τις προφυλακές του Εμβέρ Αλή και κράτησε τη ράχη. Κατέβηκε όταν το Αίπος εγκαταλείφθηκε, στις 22 Νοεμβρίου."
+   "full_en": "9th Company of the 3rd Battalion of the 1st Infantry Regiment",
+   "parent_en": "3rd Battalion of the 1st Regiment (Zervas)",
+   "commander_en": "Captain Dimitrios Mavromichalis; in the climb of 15 November Captain Aristeidis Kouvelis was in charge",
+   "strength_en": "One infantry company with a machine-gun section (Second Lieutenant Spyridon Athanasopoulos)",
+   "origin_en": "Part of the battalion that was first to land at Kontari.",
+   "role_en": "At 4:00 on 15 November it climbed by night from Vrontados to Aipos, at 6:00 surprised Enver Ali's outposts and held the ridge. It came down when Aipos was abandoned, on 22 November."
   },
   "gr_vol_lithi": {
-   "full_el": "Χιώτες εθελοντές του Λιθιού",
-   "parent_el": "Εθελοντές που πολέμησαν δίπλα στο Απόσπασμα Χίου (Δελαγραμμάτικας)· στις 20 Δεκεμβρίου με τη νότια φάλαγγα",
-   "strength_el": "≈ 100 νέοι",
-   "origin_el": "Νέοι της δυτικής Χίου, που κατέλαβαν το Λιθί τον Νοέμβριο.",
-   "role_el": "Κράτησαν το Λιθί, απέκρουσαν την οθωμανική επίθεση της 29ης Νοεμβρίου και στις 20 Δεκεμβρίου ανέβηκαν με τη νότια φάλαγγα στον Προβατά."
+   "full_en": "Chiot volunteers of Lithi",
+   "parent_en": "Volunteers who fought alongside the Chios Detachment (Delagrammatikas); on 20 December with the southern column",
+   "strength_en": "≈ 100 young men",
+   "origin_en": "Young men of western Chios, who seized Lithi in November.",
+   "role_en": "Held Lithi, repulsed the Ottoman attack of 29 November and on 20 December climbed with the southern column to Provatas."
   },
   "gr_mounda": {
-   "full_el": "Απόσπασμα της μονής των Μουνδών",
-   "parent_el": "Μοίρα ευδρόμων του πλοιάρχου Ιωάννη Δαμιανού, Στόλος του Αιγαίου",
-   "origin_el": "Αποβιβάστηκε από τη «Μακεδονία» στη δυτική ακτή στις 18 Νοεμβρίου.",
-   "role_el": "Κατέλαβε τη μονή των Μουνδών, στη βορειοδυτική Χίο, και την κράτησε ως το τέλος των επιχειρήσεων."
+   "full_en": "Detachment of the Moundon Monastery",
+   "parent_en": "Captain Ioannis Damianos's cruiser squadron, Aegean Fleet",
+   "origin_en": "Landed from the 'Makedonia' on the west coast on 18 November.",
+   "role_en": "Seized the Moundon Monastery, in north-western Chios, and held it until the end of operations."
   },
   "gr_vol_cret": {
-   "full_el": "Κρητικοί εθελοντές",
-   "parent_el": "Εθελοντικά σώματα δίπλα στο Απόσπασμα Χίου (Δελαγραμμάτικας)· μαζί με του Βολάνη ήρθαν στις 25 Νοεμβρίου τα σώματα του Λεωνίδα Φραγγελάκη και του Ιωάννη Παπαδογιάννη, με 17 άνδρες το καθένα",
-   "commander_el": "Οπλαρχηγός Στρατής Βολάνης (στη Βολισσό)",
-   "strength_el": "≈ 200 Κρητικοί στα τέλη Νοεμβρίου· 23 άνδρες με τον Βολάνη στη Βολισσό",
-   "origin_el": "Εθελοντικά σώματα Κρητικών που έφτασαν στη Χίο στα τέλη Νοεμβρίου.",
-   "role_el": "Στις 25 Νοεμβρίου ο Βολάνης πήγε με 23 άνδρες στη Βολισσό, όπου ενώθηκε με τους ντόπιους εθελοντές και κράτησε τη βορειοδυτική Χίο."
+   "full_en": "Cretan volunteers",
+   "parent_en": "Volunteer corps alongside the Chios Detachment (Delagrammatikas); together with Volanis's, the corps of Leonidas Frangelakis and Ioannis Papadogiannis, with 17 men each, arrived on 25 November",
+   "commander_en": "Chieftain Stratis Volanis (at Volissos)",
+   "strength_en": "≈ 200 Cretans at the end of November; 23 men with Volanis at Volissos",
+   "origin_en": "Volunteer corps of Cretans who arrived on Chios at the end of November.",
+   "role_en": "On 25 November Volanis went with 23 men to Volissos, where he joined the local volunteers and held north-western Chios."
   },
   "gr_vol_vol": {
-   "full_el": "Εθελοντές της Βολισσού",
-   "parent_el": "Ντόπιο εθελοντικό σώμα δίπλα στο Απόσπασμα Χίου (Δελαγραμμάτικας)· κράτησε τη Βολισσό μαζί με τους Κρητικούς του Βολάνη",
-   "commander_el": "Ο γιατρός Γεώργιος Κοκράνης",
-   "strength_el": "147 ντόπιοι",
-   "origin_el": "Κάτοικοι της Βολισσού, στη βορειοδυτική Χίο, που οπλίστηκαν τον Νοέμβριο.",
-   "role_el": "Κράτησαν τη Βολισσό μαζί με τους Κρητικούς του Βολάνη."
+   "full_en": "Volunteers of Volissos",
+   "parent_en": "Local volunteer band alongside the Chios Detachment (Delagrammatikas); held Volissos together with Volanis's Cretans",
+   "commander_en": "The doctor Georgios Kokranis",
+   "strength_en": "147 locals",
+   "origin_en": "Inhabitants of Volissos, in north-western Chios, who took up arms in November.",
+   "role_en": "Held Volissos together with Volanis's Cretans."
   },
   "gr_res1": {
-   "full_el": "Τάγμα εφέδρων",
-   "parent_el": "Απόσπασμα Χίου (Δελαγραμμάτικας)",
-   "strength_el": "≈ 1.000 άνδρες (η κανονική σύνθεση ενός τάγματος)",
-   "origin_el": "Έφτασε στη Χίο στα τέλη Νοεμβρίου.",
-   "role_el": "Ο Δελαγραμμάτικας το έκρινε ανεκπαίδευτο και το κράτησε στις Καρυές. Στις 20 Δεκεμβρίου ανέβηκε με τη βόρεια φάλαγγα στο Αίπος."
+   "full_en": "Reserve battalion",
+   "parent_en": "Chios Detachment (Delagrammatikas)",
+   "strength_en": "≈ 1,000 men (the standard establishment of a battalion)",
+   "origin_en": "Arrived on Chios at the end of November.",
+   "role_en": "Delagrammatikas judged it untrained and kept it at Karyes. On 20 December it climbed with the northern column to Aipos."
   },
   "gr_evz": {
-   "full_el": "Λόχος ευζώνων",
-   "parent_el": "Απόσπασμα Χίου (Δελαγραμμάτικας)",
-   "strength_el": "≈ 250 άνδρες (η κανονική σύνθεση ενός λόχου)",
-   "origin_el": "Έφτασε στη Χίο στα τέλη Νοεμβρίου.",
-   "role_el": "Έμεινε στον Βροντάδο ως τον Δεκέμβριο και στις 20 Δεκεμβρίου βάδισε με τη βόρεια φάλαγγα προς τη Σελλάδα και τα Τέσσερα Πηγάδια."
+   "full_en": "Evzone company",
+   "parent_en": "Chios Detachment (Delagrammatikas)",
+   "strength_en": "≈ 250 men (the standard establishment of a company)",
+   "origin_en": "Arrived on Chios at the end of November.",
+   "role_en": "Stayed at Vrontados until December and on 20 December marched with the northern column towards Sellada and Tessera Pigadia."
   },
   "gr_2_19": {
-   "full_el": "2ο Τάγμα του 19ου Συντάγματος Πεζικού",
-   "parent_el": "Απόσπασμα Χίου (Δελαγραμμάτικας)",
-   "commander_el": "Ταγματάρχης Δημήτριος Παυλόπουλος",
-   "strength_el": "Με το έμπεδο τάγμα, μια ορειβατική πυροβολαρχία και δύο πολυβόλα ≈ 950 άνδρες",
-   "origin_el": "Είχε πολεμήσει στη Λέσβο, στη δεξιά φάλαγγα του Συρμακέζη. Ήρθε από τη Μυτιλήνη στις 15 Δεκεμβρίου, μετά την παράδοση της φρουράς της Λέσβου.",
-   "role_el": "Στις 20 Δεκεμβρίου ανέβηκε με τη βόρεια φάλαγγα, βόρεια της κορυφής του Αίπους, ως τη Σελλάδα."
+   "full_en": "2nd Battalion of the 19th Infantry Regiment",
+   "parent_en": "Chios Detachment (Delagrammatikas)",
+   "commander_en": "Major Dimitrios Pavlopoulos",
+   "strength_en": "With the depot battalion, a mountain battery and two machine guns ≈ 950 men",
+   "origin_en": "Had fought on Lesbos, in Syrmakezis's right column. It came from Mytilene on 15 December, after the surrender of the garrison of Lesbos.",
+   "role_en": "On 20 December it climbed with the northern column, north of the summit of Aipos, to Sellada."
   },
   "gr_res2": {
-   "full_el": "Έμπεδο τάγμα (τάγμα εφέδρων) του ταγματάρχη Μανουσάκη",
-   "parent_el": "Απόσπασμα Χίου (Δελαγραμμάτικας)",
-   "commander_el": "Ταγματάρχης Αλέξανδρος Μανουσάκης",
-   "strength_el": "1.096 άνδρες στην απόβαση της Μυτιλήνης στις 8 Νοεμβρίου (κατά άλλη πηγή 15 αξιωματικοί και 1.019 οπλίτες)",
-   "origin_el": "Σχηματίστηκε στην Αθήνα και πολέμησε στη Λέσβο ως αριστερή φάλαγγα. Ήρθε από τη Μυτιλήνη στις 15 Δεκεμβρίου, μετά την παράδοση της φρουράς της Λέσβου.",
-   "role_el": "Στις 20 Δεκεμβρίου έμεινε στις Καρυές και έβαλλε κατά του Προβατά· στις Καρυές παραδόθηκε το βράδυ ο Ζιχνή μπέης."
+   "full_en": "Depot battalion (reserve battalion) of Major Manousakis",
+   "parent_en": "Chios Detachment (Delagrammatikas)",
+   "commander_en": "Major Alexandros Manousakis",
+   "strength_en": "1,096 men at the Mytilene landing on 8 November (according to another source 15 officers and 1,019 other ranks)",
+   "origin_en": "Formed in Athens and fought on Lesbos as the left column. It came from Mytilene on 15 December, after the surrender of the garrison of Lesbos.",
+   "role_en": "On 20 December it stayed at Karyes and fired on Provatas; at Karyes Zihni Bey surrendered in the evening."
   },
   "gr_bty2": {
-   "full_el": "Ορειβατική πυροβολαρχία από τη Λέσβο",
-   "parent_el": "Απόσπασμα Χίου (Δελαγραμμάτικας)",
-   "strength_el": "6 ορειβατικά πυροβόλα Κρουπ 75 χλστ. (η σύνθεσή της στη Λέσβο)",
-   "origin_el": "Ήρθε από τη Μυτιλήνη στις 15 Δεκεμβρίου μαζί με τα τάγματα Μανουσάκη και Παυλόπουλου.",
-   "role_el": "Στις 20 Δεκεμβρίου υποστήριξε τη νότια φάλαγγα από τον Άγιο Γεώργιο κατά του Προβατά."
+   "full_en": "Mountain battery from Lesbos",
+   "parent_en": "Chios Detachment (Delagrammatikas)",
+   "strength_en": "6 × 75 mm Krupp mountain guns (its composition on Lesbos)",
+   "origin_en": "Came from Mytilene on 15 December together with the battalions of Manousakis and Pavlopoulos.",
+   "role_en": "On 20 December it supported the southern column from Agios Georgios against Provatas."
   },
   "gr_vol_ikar": {
-   "full_el": "Ικαριώτες εθελοντές",
-   "parent_el": "Εθελοντικό σώμα δίπλα στο Απόσπασμα Χίου (Δελαγραμμάτικας)· στις 20 Δεκεμβρίου πολέμησε με τη νότια φάλαγγα",
-   "commander_el": "Ευάγγελος Κουκουδέας",
-   "strength_el": "43 άνδρες",
-   "origin_el": "Ήρθαν από την Ικαρία στις 14 Δεκεμβρίου.",
-   "role_el": "Στις 20 Δεκεμβρίου πολέμησαν με τη νότια φάλαγγα από τον Άγιο Γεώργιο."
+   "full_en": "Ikarian volunteers",
+   "parent_en": "Volunteer corps alongside the Chios Detachment (Delagrammatikas); on 20 December it fought with the southern column",
+   "commander_en": "Evangelos Koukoudeas",
+   "strength_en": "43 men",
+   "origin_en": "Came from Ikaria on 14 December.",
+   "role_en": "On 20 December they fought with the southern column from Agios Georgios."
   },
   "sh_mykali": {
-   "full_el": "Εύδρομο (βοηθητικό καταδρομικό) «Μυκάλη»",
-   "parent_el": "Μοίρα ευδρόμων του πλοιάρχου Ιωάννη Δαμιανού, Στόλος του Αιγαίου",
-   "strength_el": "935 κόροι ολικής χωρητικότητας· μήκος 71,6 μ.· ως 16 κόμβοι· για τον πόλεμο οπλίστηκε με δύο παλαιά πυροβόλα Κρουπ 88 χλστ. και τέσσερα πυροβόλα Νόρντενφελτ· το πλήρωμα δεν αναφέρεται",
-   "origin_el": "Επιβατηγό ατμόπλοιο που επιτάχθηκε στον πόλεμο και οπλίστηκε ως εύδρομο (βοηθητικό καταδρομικό).",
-   "role_el": "Στις 8 Δεκεμβρίου μετέφερε στη Μυτιλήνη τους αιχμαλώτους της Πέτρας. Στις 20 Δεκεμβρίου βομβάρδισε από τον όρμο του Μάρμαρου τον Πιτυό."
+   "full_en": "Armed merchant cruiser (auxiliary cruiser) 'Mykali'",
+   "parent_en": "Captain Ioannis Damianos's cruiser squadron, Aegean Fleet",
+   "strength_en": "935 gross register tons; length 71.6 m; up to 16 knots; for the war she was armed with two old 88 mm Krupp guns and four Nordenfelt guns; the crew is not mentioned",
+   "origin_en": "A passenger steamer that was requisitioned in the war and armed as a cruiser (auxiliary cruiser).",
+   "role_en": "On 8 December she carried the prisoners from Petra to Mytilene. On 20 December she bombarded Pityos from Marmaro bay."
   },
   "sh_amvrakia": {
-   "full_el": "Κανονιοφόρος «Αμβρακία»",
-   "parent_el": "Βασιλικό Ναυτικό",
-   "strength_el": "≈ 430 τόνοι· μετά τον εκσυγχρονισμό του 1910 ένα πυροβόλο 149 χλστ. και δύο των 37 χλστ.",
-   "origin_el": "Σιδερένια κανονιοφόρος, ναυπηγημένη στο Λονδίνο (Τέιμς Αϊρον Γουόρκς) το 1881.",
-   "role_el": "Στις 20 Δεκεμβρίου βομβάρδισε από τη Βολισσό τα δυτικά υψώματα."
+   "full_en": "Gunboat 'Amvrakia'",
+   "parent_en": "Royal Hellenic Navy",
+   "strength_en": "≈ 430 tons; after the modernisation of 1910 one 149 mm gun and two 37 mm guns",
+   "origin_en": "Iron gunboat, built in London (Thames Iron Works) in 1881.",
+   "role_en": "On 20 December she bombarded the western heights from Volissos."
   }
  }
 }

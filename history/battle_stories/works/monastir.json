@@ -4,7 +4,7 @@
   {
    "id": "w_sekirani_line",
    "kind": "trench",
-   "name_el": "Οχυρωμένες θέσεις του Σεκιράνι",
+   "name_en": "Fortified positions of Sekirani",
    "side": "turkish",
    "path": [
     [
@@ -21,14 +21,14 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "Ζ΄ Σώμα: 52ο και 57ο Σύνταγμα",
-   "desc_el": "Οι θέσεις του Ζ΄ Σώματος στη δεξιά όχθη της Σέμνιτσας, από το Γκαμπαλάβτσι ως το Σεκιράνι, σκαμμένες σε κάμπο που οι βροχές είχαν πλημμυρίσει. Τη νύχτα της 4ης Νοεμβρίου το 2ο σερβικό Σύνταγμα σύρθηκε ως τα 400 μ. και τις πήρε με χειροβομβίδες και λόγχες.",
+   "garrison_en": "VII Corps: 52nd and 57th Regiments",
+   "desc_en": "The positions of VII Corps on the right bank of the Šemnica, from Gabalavci to Sekirani, dug in a plain that the rains had flooded. On the night of 4 November the Serbian 2nd Regiment crawled to within 400 m and took them with hand grenades and bayonets.",
    "fate": [
     {
      "step": 6,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Το 2ο Σύνταγμα της Μοράβα Ι και το 17ο της Δρίνου μπαίνουν στο Σεκιράνι."
+     "note_en": "The Morava I's 2nd Regiment and the Drina's 17th enter Sekirani."
     }
    ],
    "certain": false,
@@ -37,7 +37,7 @@
   {
    "id": "w_dragozani_node",
    "kind": "redoubt",
-   "name_el": "Οχυρωμένος κόμβος δυτικά του Ντραγκοζάνι",
+   "name_en": "Fortified strongpoint west of Dragožani",
    "side": "turkish",
    "lon": 21.283,
    "lat": 41.112,
@@ -45,14 +45,14 @@
    "size_m": 120,
    "face_deg": 340,
    "material": "earth",
-   "guns_el": "Μία πεδινή πυροβολαρχία στην πλαγιά· πιάστηκαν τέσσερα πυροβόλα",
-   "desc_el": "Κατά τη σερβική ιστορία «καλά οχυρωμένος κόμβος άμυνας» δυτικά του Ντραγκοζάνι, με πεδινή πυροβολαρχία στην πλαγιά. Το 17ο σερβικό Σύνταγμα τον πήρε γύρω στις 16:30 της 4ης Νοεμβρίου και βρήκε εκεί τέσσερα εγκαταλελειμμένα πυροβόλα.",
+   "guns_en": "One field battery on the slope; four guns were captured",
+   "desc_en": "According to the Serbian history a \"well-fortified centre of defence\" west of Dragožani, with a field battery on the slope. The Serbian 17th Regiment took it at about 16:30 on 4 November and found four abandoned guns there.",
    "fate": [
     {
      "step": 5,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Γύρω στις 16:30 της 4ης Νοεμβρίου."
+     "note_en": "At about 16:30 on 4 November."
     }
    ],
    "certain": false,
@@ -61,7 +61,7 @@
   {
    "id": "w_kukurecani_line",
    "kind": "trench",
-   "name_el": "Οχυρωμένη γραμμή Ντραγκοζάνι–Κουκουρέτσανι",
+   "name_en": "Fortified line Dragožani–Kukurečani",
    "side": "turkish",
    "path": [
     [
@@ -82,14 +82,14 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "Ε΄ Σώμα: 15η Μεραρχία (44ο και 45ο Σύνταγμα, 43ο πίσω στο Κρκλίνο)",
-   "desc_el": "Το ισχυρότερο τμήμα της θέσης του Μοναστηριού, από την Κιρομάριτσα ως τον δρόμο Περλεπέ–Μοναστηριού, με στηρίγματα στις ράχες του Ντραγκοζάνι και του Κουκουρέτσανι. Όπου το νερό γέμιζε τα ορύγματα, οι στρατιώτες έστησαν προχώματα από χλοάρι και χώμα.",
+   "garrison_en": "V Corps: 15th Division (44th and 45th Regiments, the 43rd behind at Krklino)",
+   "desc_en": "The strongest part of the Monastir position, from Kiromarica to the Prilep–Monastir road, with strongpoints on the ridges of Dragožani and Kukurečani. Where water filled the trenches, the soldiers built breastworks of sods and earth.",
    "fate": [
     {
      "step": 7,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Μετά τη διάσπαση στην Κιρομάριτσα και στο Κότσιστε η γραμμή περνά στους Σέρβους."
+     "note_en": "After the breakthrough at Kiromarica and Kočište the line passes to the Serbs."
     }
    ],
    "certain": false,
@@ -98,7 +98,7 @@
   {
    "id": "w_karamani_line",
    "kind": "trench",
-   "name_el": "Θέσεις Μογκίλα–Τρν–Καραμάνι",
+   "name_en": "Mogila–Trn–Karamani positions",
    "side": "turkish",
    "path": [
     [
@@ -115,20 +115,20 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "Ε΄ Σώμα: 13η Μεραρχία (38ο και 39ο Σύνταγμα)",
-   "desc_el": "Ο δεξιός τομέας του Ε΄ Σώματος πάνω από τον πλημμυρισμένο Εριγώνα· τα χαρακώματα της Μογκίλα κινδύνευαν να γεμίσουν νερό. Στις 10:00 της 4ης Νοεμβρίου η Δούναβης Ι πήρε το Τρν· οι Οθωμανοί ξαναστήθηκαν στο Καραμάνι, που έπεσε στις 6 το απόγευμα της 5ης.",
+   "garrison_en": "V Corps: 13th Division (38th and 39th Regiments)",
+   "desc_en": "The right sector of V Corps above the flooded Crna; the Mogila trenches were in danger of filling with water. At 10:00 on 4 November the Danube I took Trn; the Ottomans re-formed at Karamani, which fell at 6 in the evening on the 5th.",
    "fate": [
     {
      "step": 4,
      "state": "damaged",
      "by": "serbian",
-     "note_el": "Το Τρν πέφτει γύρω στις 10:00 της 4ης Νοεμβρίου."
+     "note_en": "Trn falls at about 10:00 on 4 November."
     },
     {
      "step": 8,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Η Δούναβης Ι παίρνει το Καραμάνι στις 18:00 της 5ης Νοεμβρίου."
+     "note_en": "The Danube I takes Karamani at 18:00 on 5 November."
     }
    ],
    "certain": false,
@@ -137,20 +137,20 @@
   {
    "id": "w_kiromarica",
    "kind": "redoubt",
-   "name_el": "Στήριγμα της Κιρομάριτσας",
+   "name_en": "Kiromarica strongpoint",
    "side": "turkish",
    "at": "kiromarica",
    "shape": "polygon",
    "size_m": 150,
    "face_deg": 0,
    "material": "earth",
-   "desc_el": "Κυρίαρχο ύψωμα (1.270 μ. κατά τη σερβική ιστορία), οργανωμένο σε στήριγμα με διασταυρούμενα πυρά πάνω στην κοιλάδα της Σέμνιτσας· εκεί συμπτύχθηκαν οι Οθωμανοί μετά το Σεκιράνι. Το 6ο σερβικό Σύνταγμα το πλησίασε μέσα στην ομίχλη και το πήρε ως τη 1 το μεσημέρι της 5ης.",
+   "desc_en": "A commanding height (1,270 m according to the Serbian history), organised as a strongpoint with crossfire over the Šemnica valley; the Ottomans fell back there after Sekirani. The Serbian 6th Regiment approached it in the fog and had taken it by 1 in the afternoon on the 5th.",
    "fate": [
     {
      "step": 7,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Το 6ο Σύνταγμα της Δρίνου παίρνει το ύψωμα ως τις 13:00 της 5ης Νοεμβρίου."
+     "note_en": "The Drina's 6th Regiment takes the height by 13:00 on 5 November."
     }
    ],
    "certain": false,
@@ -159,20 +159,20 @@
   {
    "id": "w_kocishte",
    "kind": "redoubt",
-   "name_el": "Οχυρωμένες θέσεις του Κότσιστε",
+   "name_en": "Fortified positions of Kočište",
    "side": "turkish",
    "at": "kocishte",
    "shape": "polygon",
    "size_m": 150,
    "face_deg": 0,
    "material": "earth",
-   "desc_el": "Οχυρωμένες θέσεις στο ύψωμα Κότσιστε, όπου βρισκόταν ο Φετχή πασάς του Ζ΄ Σώματος. Η προσέγγιση από το Ντραγκοζάνι ήταν εκτεθειμένη σε οργανωμένα πυρά. Τη νύχτα της 4ης οι Σέρβοι έφτασαν 700 μ. μπροστά τους· το 17ο Σύνταγμα τις πήρε στις 5 Νοεμβρίου.",
+   "desc_en": "Fortified positions on Kočište height, where Fethi Pasha of VII Corps was. The approach from Dragožani was exposed to organised fire. On the night of the 4th the Serbs got to within 700 m of them; the 17th Regiment took them on 5 November.",
    "fate": [
     {
      "step": 7,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Το 17ο Σύνταγμα παίρνει το Κότσιστε· ο Φετχή πασάς έχει σκοτωθεί."
+     "note_en": "The 17th Regiment takes Kočište; Fethi Pasha has been killed."
     }
    ],
    "certain": false,
@@ -181,19 +181,19 @@
   {
    "id": "w_bat_kukurecani",
    "kind": "battery",
-   "name_el": "Πυροβολαρχία του Κουκουρέτσανι",
+   "name_en": "Kukurečani battery",
    "side": "turkish",
    "at": "kukurecani",
    "shape": "crescent",
    "size_m": 80,
    "face_deg": 330,
-   "desc_el": "Οθωμανική πυροβολαρχία κοντά στο Κουκουρέτσανι, που καθήλωσε το 6ο σερβικό Σύνταγμα σχεδόν όλη τη μέρα της 4ης Νοεμβρίου· το σερβικό πυροβολικό δεν μπόρεσε να τη σιγήσει.",
+   "desc_en": "Ottoman battery near Kukurečani, which pinned down the Serbian 6th Regiment for almost the whole day of 4 November; the Serbian artillery was unable to silence it.",
    "fate": [
     {
      "step": 7,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Η θέση περνά στους Σέρβους με τη διάσπαση της 5ης Νοεμβρίου."
+     "note_en": "The position passes to the Serbs with the breakthrough of 5 November."
     }
    ],
    "certain": false,
@@ -202,20 +202,20 @@
   {
    "id": "w_bat_orizari",
    "kind": "battery",
-   "name_el": "Πυροβολαρχίες του Ορίζαρι",
+   "name_en": "Orizari batteries",
    "side": "turkish",
    "at": "orizari",
    "shape": "crescent",
    "size_m": 80,
    "face_deg": 20,
-   "guns_el": "Η 1η Μοίρα του 13ου Συντάγματος Πυροβολικού, 10 πυροβόλα· άλλες πυροβολαρχίες νότια του Κρκλίνο",
-   "desc_el": "Το πυροβολικό του Ε΄ Σώματος (45 πυροβόλα) στεκόταν πίσω από τη γραμμή, στο Ορίζαρι και νότια του Κρκλίνο. Όλη η στρατιά είχε στο Μοναστήρι περίπου 100 πυροβόλα, με μόνο 200 βλήματα το καθένα και χωρίς ανεφοδιασμό.",
+   "guns_en": "The 1st Battalion of the 13th Artillery Regiment, 10 guns; other batteries south of Krklino",
+   "desc_en": "The artillery of V Corps (45 guns) stood behind the line, at Orizari and south of Krklino. The whole army had about 100 guns at Monastir, with only 200 rounds each and no resupply.",
    "fate": [
     {
      "step": 8,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Με τη διαταγή υποχώρησης του Ζεκί πασά, γύρω στις 3 το απόγευμα της 5ης Νοεμβρίου."
+     "note_en": "With Zeki Pasha's order to retreat, at about 3 in the afternoon on 5 November."
     }
    ],
    "certain": false,
@@ -224,7 +224,7 @@
   {
    "id": "w_ramna_trench",
    "kind": "trench",
-   "name_el": "Οθωμανικά χαρακώματα Ντόλεντσι–Ράμνα",
+   "name_en": "Ottoman trenches Dolenci–Ramna",
    "side": "turkish",
    "path": [
     [
@@ -241,8 +241,8 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "ΣΤ΄ Σώμα του Τζαβίτ πασά",
-   "desc_el": "Τα χαρακώματα του ΣΤ΄ Σώματος απέναντι από το Μπελ Κάμεν, στη γραμμή Ντόλεντσι–Ράμνα, από όπου ο Τζαβίτ επιτίθετο μέρα και νύχτα. Σε σημεία απείχαν μόλις 100 μ. από τα σερβικά, και ο Πράις γράφει για λίγα μέτρα. Ο Τζαβίτ τα άδειασε μέσα στην ομίχλη το απόγευμα της 5ης.",
+   "garrison_en": "VI Corps of Djavid Pasha",
+   "desc_en": "The trenches of VI Corps facing Bel Kamen, on the Dolenci–Ramna line, from which Djavid attacked day and night. In places they were only 100 m from the Serbian ones, and Price writes of a few metres. Djavid emptied them in the fog on the afternoon of the 5th.",
    "from_step": 3,
    "fate": [
     {
@@ -254,7 +254,7 @@
      "step": 8,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Ο Τζαβίτ αποσπάται απαρατήρητος και στρέφεται στο Γκιάβατο."
+     "note_en": "Djavid disengages unnoticed and turns towards Gjavato."
     }
    ],
    "certain": false,
@@ -263,7 +263,7 @@
   {
    "id": "w_bel_kamen_serb",
    "kind": "trench",
-   "name_el": "Σερβικά χαρακώματα στο Μπελ Κάμεν",
+   "name_en": "Serbian trenches at Bel Kamen",
    "side": "serbian",
    "path": [
     [
@@ -280,8 +280,8 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "Η αριστερή φάλαγγα της Μοράβα ΙΙ· από τα μεσάνυχτα της 4ης Νοεμβρίου ενισχύθηκε με δύο συντάγματα",
-   "desc_el": "Μετά την κατάληψη του Μπελ Κάμεν στις 3 Νοεμβρίου η αριστερή φάλαγγα της Μοράβα ΙΙ οχυρώθηκε σε δύο πυκνές σειρές χαρακωμάτων στην κορυφή και στις νότιες πλαγιές. Από εκεί δύο πυροβολαρχίες της σίγησαν τα οθωμανικά πυροβόλα του Γκαμπαλάβτσι και του Σεκιράνι.",
+   "garrison_en": "The left column of the Morava II; from midnight on 4 November reinforced with two regiments",
+   "desc_en": "After the capture of Bel Kamen on 3 November the left column of the Morava II entrenched in two dense lines of trenches on the summit and on the southern slopes. From there two of its batteries silenced the Ottoman guns of Gabalavci and Sekirani.",
    "from_step": 3,
    "fate": [
     {
@@ -296,7 +296,7 @@
   {
    "id": "w_gjavato_serb",
    "kind": "trench",
-   "name_el": "Σερβικές θέσεις στη διάβαση Γκιάβατο",
+   "name_en": "Serbian positions at the Gjavato pass",
    "side": "serbian",
    "path": [
     [
@@ -313,7 +313,7 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Η δεξιά φάλαγγα της Μοράβα ΙΙ, αφού πήρε τη διάβαση το βράδυ της 3ης Νοεμβρίου, έσκαβε θέσεις με μέτωπο και προς τη Ρέσνα και προς το Μοναστήρι. Το απόγευμα της 5ης ο Τζαβίτ την απώθησε ένα χιλιόμετρο βόρεια και πέρασε· στις 6 Νοεμβρίου οι Σέρβοι ξαναπήραν τη διάβαση.",
+   "desc_en": "The right column of the Morava II, after taking the pass on the evening of 3 November, dug positions facing both towards Resen and towards Monastir. On the afternoon of the 5th Djavid drove it one kilometre north and got through; on 6 November the Serbs retook the pass.",
    "from_step": 3,
    "fate": [
     {
@@ -325,35 +325,34 @@
      "step": 8,
      "state": "captured",
      "by": "turkish",
-     "note_el": "Ο Τζαβίτ χτυπά στο Γκιάβατο πριν σκοτεινιάσει και περνά τη νύχτα."
+     "note_en": "Djavid strikes at Gjavato before dark and crosses during the night."
     },
     {
      "step": 9,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Η Μοράβα ΙΙ ξαναπαίρνει το Γκιάβατο και πιάνει 2.000 αιχμαλώτους."
+     "note_en": "The Morava II retakes Gjavato and captures 2,000 prisoners."
     }
    ],
    "certain": false,
    "src": "velikirat.rs (JNA 1959); mk.wiki"
   }
  ],
- "notes_el": "Πηγή για τα έργα είναι η επίσημη σερβική ιστορία (1959), στα κεφάλαια για την οργάνωση της άμυνας της Στρατιάς του Βαρδάρη, τα χαρακτηριστικά του πεδίου και τις μάχες της 4ης–5ης Νοεμβρίου (17–18 Νοεμβρίου ν.η.), μαζί με τον Πράις και την αγγλική Βικιπαίδεια. Η ιστορία γράφει ότι το αρχικό σχέδιο για κυκλική άμυνα γύρω από το Μοναστήρι (Μογκίλα–Πετίλαμπ–ύψ. 1200–Λισολάι–Κότσιστε–Τρνόβο–Μπρούσνικ–Λογκοβάρντι) εγκαταλείφθηκε και η θέση περιορίστηκε σε γραμμή περίπου 10 χλμ., Καραμάνι–Κουκουρέτσανι–Κότσιστε, με στηρίγματα στις ράχες του Ντραγκοζάνι και του Κουκουρέτσανι και στην Κιρομάριτσα και με σημεία αντίστασης στο Λογκοβάρντι, στο Καραμάνι, στο Τρνόβο, στο Ορίζαρι και στη Μογκίλα. Οι πλημμύρες γέμισαν τα ορύγματα με νερό. Το Ζ΄ Σώμα αμέλησε τα έργα στον τομέα Κότσιστε–Ντραγκοζάνι, παρά τις διαταγές. Δεν βρέθηκαν μόνιμα έργα γύρω από την ίδια την πόλη (η 16η Μεραρχία στάθμευε στους «κόκκινους στρατώνες») ούτε οθωμανικά έργα στο Κενάλι το 1912: η σερβική ιστορία αναφέρει το Κενάλι μόνο ως δρόμο υπερφαλάγγισης, και οι γνωστές οχυρωμένες γραμμές του Κενάλι είναι του 1916. Διαφωνία: η σερβική ιστορία γράφει ότι το Μπελ Κάμεν (1.431 μ.), κλειδί της θέσης, έμεινε ανοργάνωτο, μέσα στη ζώνη των προφυλακών, ενώ η οθωμανική οχυρωμένη γραμμή του 1ου βήματος της αφήγησης ξεκινά από εκεί· γι' αυτό εδώ δεν σχεδιάζεται οθωμανικό έργο στο Μπελ Κάμεν. Τα υψόμετρα της ιστορίας για την Κιρομάριτσα (1.270) και το Κότσιστε (1.346 ή 1.348) δεν ταιριάζουν με τις εκτιμώμενες θέσεις της αφήγησης, που χρησιμοποιούνται εδώ. Όλες οι θέσεις και οι διαδρομές είναι σχηματικές: ο κόμβος δυτικά του Ντραγκοζάνι, τα χαρακώματα Ντόλεντσι–Ράμνα (το χωριό Ράμνα και η Μογκίλα από τον ανοιχτό χάρτη) και τα σερβικά έργα του Μπελ Κάμεν και του Γκιάβατο τοποθετούνται από τις περιγραφές. Τα μεγέθη είναι εκτιμήσεις.",
  "sources": [
   {
-   "title": "Први балкански рат 1912–1913, књ. 1 (Историјски институт ЈНА, 1959): Организација одбране Вардарске армије",
+   "title": "Prvi balkanski rat 1912–1913, knj. 1 (Istorijski institut JNA, 1959): Organizacija odbrane Vardarske armije",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/organizacija-odbrane-vardarske-armije/"
   },
   {
-   "title": "Ibid.: Карактеристике битољске битачне просторије и обострани услови дејства",
+   "title": "Ibid.: Karakteristike bitoljske bitačne prostorije i obostrani uslovi dejstva",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/karakteristike-bitoljske-bitacne-prostorije-i-obostrani-uslovi-dejstva/"
   },
   {
-   "title": "Ibid.: Покушај турског противудара и српско форсирање Шемнице",
+   "title": "Ibid.: Pokušaj turskog protivudara i srpsko forsiranje Šemnice",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/pokusaj-turskog-protivudara-i-srpsko-forsiranje-semnice/"
   },
   {
-   "title": "Ibid.: Борбе за ђаватски превој и Облаковски вис",
+   "title": "Ibid.: Borbe za đavatski prevoj i Oblakovski vis",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/borbe-za-djavatski-prevoj-i-oblakovski-vis/"
   },
   {
@@ -365,11 +364,11 @@
    "url": "https://en.wikipedia.org/wiki/Battle_of_Monastir"
   },
   {
-   "title": "Википедија: Битка кај Битола (1912)",
-   "url": "https://mk.wikipedia.org/wiki/Битка_кај_Битола_(1912)"
+   "title": "Vikipedija: Bitka kaj Bitola (1912)",
+   "url": "https://mk.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BA%D0%B0%D1%98_%D0%91%D0%B8%D1%82%D0%BE%D0%BB%D0%B0_(1912)"
   },
   {
-   "title": "OpenStreetMap / Nominatim (Могила, Рамна, Бел Камен)",
+   "title": "OpenStreetMap / Nominatim (Mogila, Ramna, Bel Kamen)",
    "url": "https://nominatim.openstreetmap.org/"
   }
  ]

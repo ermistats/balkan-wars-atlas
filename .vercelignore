@@ -1,11 +1,11 @@
-# Only the viewer goes to Vercel (vercel.json copies its folders into dist/); working files stay here.
+# Only the viewer is hosted (vercel.json copies its folders into dist/).
 tools/
+pipeline/
+docs/
 serve.py
-README.md
+*.md
 perf_log.jsonl
-index_next.html
-tiles_dig_shots*/
-tiles_dig_check/
+bake_*/
+perfcheck/
 __pycache__/
-*.pyc
 dist/

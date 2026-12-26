@@ -1,4 +1,4 @@
-/* battles.css: rich battle cards in the History tab (battles.js). Dec 2026 redesign: design_system.md 2 + 4.5.
+/* battles.css: rich battle cards in the History tab (battles.js). 
    The same pieces also fill the tabs of a battle page (panel.js pgBattle, article.pg-battle): there they have no outer
    card frame and take the page's padding; the page header carries the band as a thin split bar (pages.css .pg-bh .pg-split). */
 .bc{margin:16px 0 8px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surface);overflow:hidden;box-shadow:var(--sh-1);container:bcard / inline-size}

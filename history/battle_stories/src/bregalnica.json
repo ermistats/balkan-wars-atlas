@@ -1,8 +1,8 @@
 {
  "id": "bregalnica",
- "title_el": "Μπρεγκάλνιτσα: η βουλγαρική επίθεση και η σερβική απάντηση",
- "subtitle_el": "Μακεδονία του Αξιού · 17–26 Ιουνίου 1913",
- "cover_el": "Τη νύχτα της 16ης προς 17η Ιουνίου 1913 η βουλγαρική 4η Στρατιά χτύπησε χωρίς κήρυξη πολέμου τους Σέρβους στη Ζλέτοβσκα και στη Μπρεγκάλνιτσα και άνοιξε τον Β΄ Βαλκανικό Πόλεμο. Οι Σέρβοι κράτησαν τη γραμμή τους, πήραν τη ράχη Ράιτσανι και το Κότσανι και, παρά τη βουλγαρική νίκη στο Κριβολάκ, ανάγκασαν την 4η Στρατιά να αφήσει το Ίστιπ και να συμπτυχθεί προς το Τσάρεβο Σέλο. Ήταν η μεγαλύτερη μάχη του πολέμου και κράτησε τη Μακεδονία του Αξιού στη Σερβία.",
+ "title_en": "Bregalnica: the Bulgarian attack and the Serbian answer",
+ "subtitle_en": "Vardar Macedonia · 17–26 June 1913",
+ "cover_en": "On the night of 16/17 June 1913 the Bulgarian 4th Army struck the Serbs on the Zletovska and the Bregalnica without a declaration of war and opened the Second Balkan War. The Serbs held their line, took the Rajčani ridge and Kočani and, despite the Bulgarian victory at Krivolak, forced the 4th Army to give up Štip and fall back towards Carevo Selo. It was the biggest battle of the war and it kept Vardar Macedonia Serbian.",
  "war": 2,
  "event_ids": [
   "w2_bulgarian_attack",
@@ -13,32 +13,33 @@
  "sides": [
   {
    "key": "bulgarian",
-   "name_el": "4η βουλγαρική Στρατιά",
-   "commander_el": "Στιλιάν Κοβάτσεφ (υπό τον Μιχαήλ Σάββοφ)"
+   "name_en": "Bulgarian 4th Army",
+   "commander_en": "Stiliyan Kovachev (under Mihail Savov)"
   },
   {
    "key": "serbian",
-   "name_el": "Σερβική 1η και 3η Στρατιά",
-   "commander_el": "Βοεβόδας Ραντομίρ Πούτνικ (διάδοχος Αλέξανδρος, Μποζίνταρ Γιάνκοβιτς)"
+   "name_en": "Serbian 1st and 3rd Armies",
+   "commander_en": "Voivode Radomir Putnik (Crown Prince Alexander, Božidar Janković)"
   },
   {
    "key": "montenegrin",
-   "name_el": "Μαυροβουνιανή Μεραρχία",
-   "commander_el": "Γιάνκο Βούκοτιτς"
+   "name_en": "Montenegrin Division",
+   "commander_en": "Janko Vukotić"
   }
  ],
  "places": [
   {
    "id": "stip",
-   "name_el": "Ίστιπ (Στιπ)",
+   "name_en": "Štip (Istip)",
    "kind": "town",
    "lon": 22.1936,
    "lat": 41.7375,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 171
   },
   {
    "id": "kocani",
-   "name_el": "Κότσανι",
+   "name_en": "Kočani",
    "kind": "town",
    "lon": 22.4114,
    "lat": 41.9211,
@@ -46,15 +47,16 @@
   },
   {
    "id": "veles",
-   "name_el": "Βελεσσά (Βέλες)",
+   "name_en": "Veles",
    "kind": "town",
    "lon": 21.7706,
    "lat": 41.7189,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 170
   },
   {
    "id": "sveti_nikole",
-   "name_el": "Σβέτι Νικόλε",
+   "name_en": "Sveti Nikole",
    "kind": "town",
    "lon": 21.9421,
    "lat": 41.8647,
@@ -62,7 +64,7 @@
   },
   {
    "id": "kratovo",
-   "name_el": "Κράτοβο",
+   "name_en": "Kratovo",
    "kind": "town",
    "lon": 22.1802,
    "lat": 42.0793,
@@ -70,7 +72,7 @@
   },
   {
    "id": "kriva_palanka",
-   "name_el": "Κρίβα Παλάνκα",
+   "name_en": "Kriva Palanka",
    "kind": "town",
    "lon": 22.3337,
    "lat": 42.2038,
@@ -78,7 +80,7 @@
   },
   {
    "id": "probistip",
-   "name_el": "Πρόμπιστιπ",
+   "name_en": "Probištip",
    "kind": "village",
    "lon": 22.1785,
    "lat": 41.9998,
@@ -86,7 +88,7 @@
   },
   {
    "id": "radovis",
-   "name_el": "Ράντοβις (Ραδοβίστι)",
+   "name_en": "Radoviš",
    "kind": "town",
    "lon": 22.4646,
    "lat": 41.6398,
@@ -94,7 +96,7 @@
   },
   {
    "id": "gradsko",
-   "name_el": "Γκράτσκο",
+   "name_en": "Gradsko",
    "kind": "village",
    "lon": 21.9568,
    "lat": 41.5729,
@@ -102,7 +104,7 @@
   },
   {
    "id": "udovo",
-   "name_el": "Ούντοβο (σταθμός)",
+   "name_en": "Udovo (station)",
    "kind": "rail",
    "lon": 22.4356,
    "lat": 41.3471,
@@ -110,7 +112,7 @@
   },
   {
    "id": "delcevo",
-   "name_el": "Τσάρεβο Σέλο (Ντέλτσεβο)",
+   "name_en": "Carevo Selo (Delčevo)",
    "kind": "town",
    "lon": 22.7768,
    "lat": 41.9668,
@@ -118,7 +120,7 @@
   },
   {
    "id": "pehcevo",
-   "name_el": "Πέχτσεβο",
+   "name_en": "Pehčevo",
    "kind": "town",
    "lon": 22.8873,
    "lat": 41.7636,
@@ -126,7 +128,7 @@
   },
   {
    "id": "bregalnica",
-   "name_el": "π. Μπρεγκάλνιτσα",
+   "name_en": "R. Bregalnica",
    "kind": "river",
    "lon": 22.2036,
    "lat": 41.7991,
@@ -134,7 +136,7 @@
   },
   {
    "id": "zletovska",
-   "name_el": "π. Ζλέτοβσκα",
+   "name_en": "R. Zletovska",
    "kind": "river",
    "lon": 22.2056,
    "lat": 41.9432,
@@ -142,7 +144,7 @@
   },
   {
    "id": "zletovska_mouth",
-   "name_el": "Εκβολή της Ζλέτοβσκας",
+   "name_en": "Mouth of the Zletovska",
    "kind": "river",
    "lon": 22.2755,
    "lat": 41.8468,
@@ -150,7 +152,7 @@
   },
   {
    "id": "kriva_lakavica",
-   "name_el": "π. Κρίβα Λακάβιτσα",
+   "name_en": "R. Kriva Lakavica",
    "kind": "river",
    "lon": 22.3138,
    "lat": 41.5892,
@@ -158,15 +160,16 @@
   },
   {
    "id": "krivolak",
-   "name_el": "Κριβολάκ",
+   "name_en": "Krivolak",
    "kind": "village",
    "lon": 22.1214,
    "lat": 41.5273,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 527
   },
   {
    "id": "pepeliste",
-   "name_el": "Πεπελίστε",
+   "name_en": "Pepelište",
    "kind": "village",
    "lon": 22.1284,
    "lat": 41.5189,
@@ -174,25 +177,25 @@
   },
   {
    "id": "orlo_bair",
-   "name_el": "Όρλο Μπαΐρ",
+   "name_en": "Orlo Bair",
    "kind": "hill",
    "lon": 22.1309,
    "lat": 41.5705,
-   "src": "osm (Орлово Брдо, 534 μ.· ταύτιση πιθανή)",
+   "src": "osm (Orlovo Brdo, 534 m; identification probable)",
    "approx": true
   },
   {
    "id": "seoba",
-   "name_el": "Ερείπια Σέομπα",
+   "name_en": "Seoba ruins",
    "kind": "village",
    "lon": 22.15,
    "lat": 41.615,
-   "src": "εκτίμηση: ανάμεσα σε Ντραγκόεβο και Όρλο Μπαΐρ (Vojna enciklopedija, bg.wiki)",
+   "src": "estimate: between Dragoevo and Orlo Bair (Vojna enciklopedija, bg.wiki)",
    "approx": true
   },
   {
    "id": "dragoevo",
-   "name_el": "Ντραγκόεβο",
+   "name_en": "Dragoevo",
    "kind": "village",
    "lon": 22.1324,
    "lat": 41.6731,
@@ -200,7 +203,7 @@
   },
   {
    "id": "garvan",
-   "name_el": "Γκάρβαν",
+   "name_en": "Garvan",
    "kind": "village",
    "lon": 22.2899,
    "lat": 41.5593,
@@ -208,7 +211,7 @@
   },
   {
    "id": "toplik",
-   "name_el": "Τόπλικ",
+   "name_en": "Toplik",
    "kind": "village",
    "lon": 22.0768,
    "lat": 41.6845,
@@ -216,7 +219,7 @@
   },
   {
    "id": "kocilari",
-   "name_el": "Κοτσιλάρι",
+   "name_en": "Kočilari",
    "kind": "village",
    "lon": 21.8635,
    "lat": 41.6653,
@@ -224,7 +227,7 @@
   },
   {
    "id": "baltalija",
-   "name_el": "Μπαλταλίγια",
+   "name_en": "Baltalija",
    "kind": "village",
    "lon": 22.2361,
    "lat": 41.6519,
@@ -232,7 +235,7 @@
   },
   {
    "id": "sofilari",
-   "name_el": "Σοφιλάρι",
+   "name_en": "Sofilari",
    "kind": "village",
    "lon": 22.1376,
    "lat": 41.7084,
@@ -240,15 +243,15 @@
   },
   {
    "id": "ovce_pole",
-   "name_el": "Όβτσε Πόλε (Αμζαμπέγκοβο)",
+   "name_en": "Ovče Pole (Amzabegovo)",
    "kind": "rail",
    "lon": 22.0094,
    "lat": 41.8053,
-   "src": "osm (σταθμός Όβτσε Πόλε)"
+   "src": "osm (Ovče Pole station)"
   },
   {
    "id": "bogoslovec",
-   "name_el": "Μπογκοσλόβετς",
+   "name_en": "Bogoslovec",
    "kind": "village",
    "lon": 22.0212,
    "lat": 41.773,
@@ -256,7 +259,7 @@
   },
   {
    "id": "vrsakovo",
-   "name_el": "Βρσάκοβο",
+   "name_en": "Vrsakovo",
    "kind": "village",
    "lon": 22.1192,
    "lat": 41.8173,
@@ -264,7 +267,7 @@
   },
   {
    "id": "sudik",
-   "name_el": "Σούντικ",
+   "name_en": "Sudik",
    "kind": "village",
    "lon": 22.1253,
    "lat": 41.8651,
@@ -272,7 +275,7 @@
   },
   {
    "id": "testemelci",
-   "name_el": "Τεστεμέλτσι",
+   "name_en": "Testemelci",
    "kind": "village",
    "lon": 22.1073,
    "lat": 41.7355,
@@ -280,7 +283,7 @@
   },
   {
    "id": "susevo",
-   "name_el": "Σούσεβο",
+   "name_en": "Suševo",
    "kind": "village",
    "lon": 22.1301,
    "lat": 41.7556,
@@ -288,51 +291,51 @@
   },
   {
    "id": "jezevo",
-   "name_el": "Ύψ. Γιέζεβο (492)",
+   "name_en": "Ježevo Hgt (492)",
    "kind": "hill",
    "lon": 22.155,
    "lat": 41.795,
-   "src": "εκτίμηση: ανάμεσα σε Σούσεβο και Τρόγκερτσι (Vojna enciklopedija)",
+   "src": "estimate: between Suševo and Trogerci (Vojna enciklopedija)",
    "approx": true
   },
   {
    "id": "srednji_rid",
-   "name_el": "Σρέντνι Ριντ",
+   "name_en": "Sredni Rid",
    "kind": "hill",
    "lon": 22.163,
    "lat": 41.822,
-   "src": "εκτίμηση: ανάμεσα σε Γιέζεβο και Τρόγκερτσι",
+   "src": "estimate: between Ježevo and Trogerci",
    "approx": true
   },
   {
    "id": "trogerci",
-   "name_el": "Τρόγκερτσι",
+   "name_en": "Trogerci",
    "kind": "village",
    "lon": 22.1723,
    "lat": 41.8387,
-   "src": "osm (Ντόλνο Τρόγκερτσι)"
+   "src": "osm (Dolno Trogerci)"
   },
   {
    "id": "sarenkovac",
-   "name_el": "Σαρένκοβατς",
+   "name_en": "Šarenkovac",
    "kind": "hill",
    "lon": 22.178,
    "lat": 41.866,
-   "src": "εκτίμηση: βόρεια του Γκόρνο Τρόγκερτσι (Vojna enciklopedija)",
+   "src": "estimate: north of Gorno Trogerci (Vojna enciklopedija)",
    "approx": true
   },
   {
    "id": "rujan",
-   "name_el": "Ύψ. Ρούγιεν (701)",
+   "name_en": "Rujen Hgt (701)",
    "kind": "hill",
    "lon": 22.183,
    "lat": 41.888,
-   "src": "εκτίμηση: δυτικά της Ζλέτοβσκας, ανατολικά του Σούντικ",
+   "src": "estimate: west of the Zletovska, east of Sudik",
    "approx": true
   },
   {
    "id": "cardaklija",
-   "name_el": "Τσαρντακλίγια",
+   "name_en": "Čardaklija",
    "kind": "village",
    "lon": 22.1834,
    "lat": 41.7825,
@@ -340,7 +343,7 @@
   },
   {
    "id": "krupiste",
-   "name_el": "Κρούπιστε",
+   "name_en": "Krupište",
    "kind": "village",
    "lon": 22.2505,
    "lat": 41.8422,
@@ -348,7 +351,7 @@
   },
   {
    "id": "drenak",
-   "name_el": "Ντρένακ",
+   "name_en": "Drenak",
    "kind": "village",
    "lon": 22.1505,
    "lat": 41.9668,
@@ -356,25 +359,25 @@
   },
   {
    "id": "hill_550",
-   "name_el": "Ύψωμα 550",
+   "name_en": "Height 550",
    "kind": "hill",
    "lon": 22.15,
    "lat": 41.953,
-   "src": "εκτίμηση: νότια του Ντρένακ (bg.wiki)",
+   "src": "estimate: south of Drenak (bg.wiki)",
    "approx": true
   },
   {
    "id": "kala",
-   "name_el": "Ύψ. Κάλα (798)",
+   "name_en": "Kala Hgt (798)",
    "kind": "hill",
    "lon": 22.205,
    "lat": 42.012,
-   "src": "εκτίμηση: κοντά στο Ντόμπρεβο και το Κάλνιστε",
+   "src": "estimate: near Dobrevo and Kalnište",
    "approx": true
   },
   {
    "id": "dobrevo",
-   "name_el": "Ντόμπρεβο",
+   "name_en": "Dobrevo",
    "kind": "village",
    "lon": 22.1971,
    "lat": 42.0242,
@@ -382,7 +385,7 @@
   },
   {
    "id": "gornji_stubol",
-   "name_el": "Γκόρνι Στούμπολ",
+   "name_en": "Gorni Stubol",
    "kind": "village",
    "lon": 22.0994,
    "lat": 42.0119,
@@ -390,7 +393,7 @@
   },
   {
    "id": "asanica",
-   "name_el": "Ύψ. Ασάνιτσα (874)",
+   "name_en": "Asanica Hgt (874)",
    "kind": "hill",
    "lon": 22.001,
    "lat": 42.0198,
@@ -398,7 +401,7 @@
   },
   {
    "id": "blizanci",
-   "name_el": "Μπλιζάντσι",
+   "name_en": "Blizanci",
    "kind": "village",
    "lon": 22.2171,
    "lat": 42.0517,
@@ -406,7 +409,7 @@
   },
   {
    "id": "bunes",
-   "name_el": "Μπούνες",
+   "name_en": "Buneš",
    "kind": "village",
    "lon": 22.2362,
    "lat": 41.9526,
@@ -414,25 +417,25 @@
   },
   {
    "id": "rajcani_rid",
-   "name_el": "Ράχη Ράιτσανι (Ράιτσανσκι Ριντ)",
+   "name_en": "Rajčani Ridge (Rajčanski Rid)",
    "kind": "hill",
    "lon": 22.266,
    "lat": 41.935,
-   "src": "mk.wiki (Рајчанска Купа: το βόρειο χείλος, 867 μ.)",
+   "src": "mk.wiki (Rajčanska Kupa: the northern rim, 867 m)",
    "approx": true
   },
   {
    "id": "gorica",
-   "name_el": "Ύψ. Γκόριτσα (392)",
+   "name_en": "Gorica Hgt (392)",
    "kind": "hill",
    "lon": 22.255,
    "lat": 41.885,
-   "src": "εκτίμηση: δυτικά των Σοκολάρτσι (Vojna enciklopedija)",
+   "src": "estimate: west of Sokolarci (Vojna enciklopedija)",
    "approx": true
   },
   {
    "id": "stalkovica",
-   "name_el": "Στάλκοβιτσα",
+   "name_en": "Stalkovica",
    "kind": "village",
    "lon": 22.2842,
    "lat": 41.9961,
@@ -440,7 +443,7 @@
   },
   {
    "id": "spancevo",
-   "name_el": "Σπάντσεβο",
+   "name_en": "Spančevo",
    "kind": "village",
    "lon": 22.3105,
    "lat": 41.9076,
@@ -448,7 +451,7 @@
   },
   {
    "id": "sokolarci",
-   "name_el": "Σοκολάρτσι",
+   "name_en": "Sokolarci",
    "kind": "village",
    "lon": 22.2794,
    "lat": 41.8971,
@@ -456,7 +459,7 @@
   },
   {
    "id": "nivicani",
-   "name_el": "Νιβίτσανι",
+   "name_en": "Nivičani",
    "kind": "village",
    "lon": 22.3382,
    "lat": 41.9551,
@@ -464,7 +467,7 @@
   },
   {
    "id": "leski",
-   "name_el": "Λέσκι",
+   "name_en": "Leski",
    "kind": "village",
    "lon": 22.3771,
    "lat": 41.9778,
@@ -472,7 +475,7 @@
   },
   {
    "id": "trkanje",
-   "name_el": "Τρκάνιε",
+   "name_en": "Trkanje",
    "kind": "village",
    "lon": 22.3616,
    "lat": 41.9049,
@@ -480,7 +483,7 @@
   },
   {
    "id": "jastrebnik",
-   "name_el": "Γιάστρεμπνικ",
+   "name_en": "Jastrebnik",
    "kind": "village",
    "lon": 22.418,
    "lat": 42.0046,
@@ -488,7 +491,7 @@
   },
   {
    "id": "orizari",
-   "name_el": "Ορίζαρι",
+   "name_en": "Orizari",
    "kind": "village",
    "lon": 22.4455,
    "lat": 41.9202,
@@ -496,7 +499,7 @@
   },
   {
    "id": "zrnovci",
-   "name_el": "Ζρνόβτσι",
+   "name_en": "Zrnovci",
    "kind": "village",
    "lon": 22.4459,
    "lat": 41.8536,
@@ -504,7 +507,7 @@
   },
   {
    "id": "kalapetrovci",
-   "name_el": "Καλαπέτροβτσι",
+   "name_en": "Kalapetrovci",
    "kind": "village",
    "lon": 22.3093,
    "lat": 41.7047,
@@ -512,7 +515,7 @@
   },
   {
    "id": "sasavarlija",
-   "name_el": "Σασαβαρλίγια",
+   "name_en": "Sasavarlija",
    "kind": "village",
    "lon": 22.2881,
    "lat": 41.7168,
@@ -520,7 +523,7 @@
   },
   {
    "id": "pasadzikovo",
-   "name_el": "Πασάτζικοβο",
+   "name_en": "Pašadžikovo",
    "kind": "village",
    "lon": 22.3586,
    "lat": 41.9894,
@@ -528,7 +531,7 @@
   },
   {
    "id": "ponikva",
-   "name_el": "Πόνικβα",
+   "name_en": "Ponikva",
    "kind": "hill",
    "lon": 22.3558,
    "lat": 42.0348,
@@ -536,16 +539,16 @@
   },
   {
    "id": "retki_buki",
-   "name_el": "Ρέτκι Μπούκι",
+   "name_en": "Retki Buki",
    "kind": "mountain",
    "lon": 22.335,
    "lat": 42.105,
-   "src": "εκτίμηση: στις πηγές της Ζλέτοβσκας και της Κοτσάνσκα (mk.wiki, bg.wiki 1781 μ.)",
+   "src": "estimate: at the sources of the Zletovska and the Kočanska (mk.wiki, bg.wiki 1781 m)",
    "approx": true
   },
   {
    "id": "carev_vrh",
-   "name_el": "Σουλτάν Τεπέ (Τσάρεβ Βρχ)",
+   "name_en": "Sultan Tepe (Carev Vrh)",
    "kind": "mountain",
    "lon": 22.4521,
    "lat": 42.1262,
@@ -553,16 +556,16 @@
   },
   {
    "id": "kitka",
-   "name_el": "Κίτκα",
+   "name_en": "Kitka",
    "kind": "mountain",
    "lon": 22.488,
    "lat": 42.114,
-   "src": "εκτίμηση: 4 χλμ. από το Τσάρεβ Βρχ στο μονοπάτι προς τη Σάσα (1903 μ.)",
+   "src": "estimate: 4 km from Carev Vrh on the path to Sasa (1903 m)",
    "approx": true
   },
   {
    "id": "nebojani",
-   "name_el": "Νεμπογιάνι",
+   "name_en": "Nebojani",
    "kind": "village",
    "lon": 22.4581,
    "lat": 42.0602,
@@ -570,7 +573,7 @@
   },
   {
    "id": "preseka",
-   "name_el": "Πρέσεκα",
+   "name_en": "Preseka",
    "kind": "village",
    "lon": 22.501,
    "lat": 42.0006,
@@ -578,7 +581,7 @@
   },
   {
    "id": "bezikovo",
-   "name_el": "Μπεζίκοβο",
+   "name_en": "Bezikovo",
    "kind": "village",
    "lon": 22.5282,
    "lat": 41.9756,
@@ -586,7 +589,7 @@
   },
   {
    "id": "istibanja",
-   "name_el": "Ιστιμπάνια",
+   "name_en": "Istibanja",
    "kind": "village",
    "lon": 22.5012,
    "lat": 41.9303,
@@ -594,7 +597,7 @@
   },
   {
    "id": "dulica",
-   "name_el": "Ντούλιτσα",
+   "name_en": "Dulica",
    "kind": "village",
    "lon": 22.5741,
    "lat": 41.9823,
@@ -602,7 +605,7 @@
   },
   {
    "id": "todorovci",
-   "name_el": "Τοντόροβτσι",
+   "name_en": "Todorovci",
    "kind": "village",
    "lon": 22.6202,
    "lat": 42.0002,
@@ -610,16 +613,16 @@
   },
   {
    "id": "banja_cuka",
-   "name_el": "Μπάνια Τσούκα",
+   "name_en": "Banja Čuka",
    "kind": "hill",
    "lon": 22.615,
    "lat": 41.983,
-   "src": "εκτίμηση από την bg.wiki (όπως στην ιστορία του Καλιμάντσι)",
+   "src": "estimate from bg.wiki (as in the Kalimanci story)",
    "approx": true
   },
   {
    "id": "kalimanci",
-   "name_el": "Καλιμάντσι",
+   "name_en": "Kalimanci",
    "kind": "village",
    "lon": 22.6298,
    "lat": 41.9653,
@@ -627,7 +630,7 @@
   },
   {
    "id": "grljani",
-   "name_el": "Γκαρλιάνι",
+   "name_en": "Grljani",
    "kind": "village",
    "lon": 22.6107,
    "lat": 41.9406,
@@ -635,7 +638,7 @@
   },
   {
    "id": "golak",
-   "name_el": "Γκόλακ",
+   "name_en": "Golak",
    "kind": "mountain",
    "lon": 22.7461,
    "lat": 41.9208,
@@ -645,14 +648,14 @@
  "steps": [
   {
    "date_os": "1913-06-16",
-   "time_el": "βράδυ 16 Ιουνίου",
-   "title_el": "Δύο στρατοί στη Ζλέτοβσκα και στη Μπρεγκάλνιτσα",
-   "text_el": "Η γραμμή ανάμεσα σε Σέρβους και Βουλγάρους ακολουθούσε το Όσογκοβο, τον ποταμό Ζλέτοβσκα και τη Μπρεγκάλνιτσα ως το Ίστιπ. Η βουλγαρική 4η Στρατιά του Στιλιάν Κοβάτσεφ, περίπου 116.000 άνδρες με 210 πυροβόλα και στρατηγείο στο Ράντοβις, είχε από βορρά προς νότο τους Μακεδονοαδριανουπολίτες εθελοντές στη γραμμή Κίτκα–Πασάτζικοβο, την 7η Μεραρχία Ρίλας και μια ταξιαρχία της 4ης στη ράχη Ράιτσανι, την 8η Μεραρχία Τούντζας στο Ίστιπ και τη 2η Θρακική προς την Κρίβα Λακάβιτσα. Απέναντι η σερβική 1η Στρατιά του διαδόχου Αλέξανδρου κρατούσε τα υψώματα δυτικά της Ζλέτοβσκας και το Σουλτάν Τεπέ. Η 3η Στρατιά του Γιάνκοβιτς είχε τη Μεραρχία Δρίνου στη γραμμή Σούσεβο–Γιέζεβο–Ρούγιεν, τη Μοράβα Ι εφεδρεία στο Όβτσε Πόλε και την Τίμοκ ΙΙ στο Κριβολάκ.",
+   "time_en": "evening, 16 June",
+   "title_en": "Two armies on the Zletovska and the Bregalnica",
+   "text_en": "The line between Serbs and Bulgarians followed the Osogovo, the river Zletovska and the Bregalnica as far as Štip. Stiliyan Kovachev's Bulgarian 4th Army, about 116,000 men with 210 guns and headquarters at Radoviš, had from north to south the Macedonian-Adrianopolitan Volunteers on the Kitka–Pašadžikovo line, the 7th Rila Division and a brigade of the 4th on the Rajčani ridge, the 8th Tundzha Division at Štip and the 2nd Thracian towards the Kriva Lakavica. Facing it, the Serbian 1st Army of Crown Prince Alexander held the heights west of the Zletovska and Sultan Tepe. Janković's 3rd Army had the Drina Division on the Suševo–Ježevo–Rujen line, the Morava I in reserve on the Ovče Pole and the Timok II at Krivolak.",
    "units": [
     {
      "id": "bg_hq4",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "name_en": "4th Army HQ (Kovachev)",
      "type": "hq",
      "echelon": "army",
      "at": "radovis",
@@ -661,7 +664,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.43,
@@ -671,7 +674,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "stalkovica",
@@ -680,7 +683,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "rajcani_rid",
@@ -689,7 +692,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "at": "stip",
@@ -698,7 +701,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "sofilari",
@@ -707,7 +710,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "garvan",
@@ -716,7 +719,7 @@
     {
      "id": "bg_udovo",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Ουντόβου",
+     "name_en": "Udovo Det.",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.5,
@@ -726,7 +729,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "carev_vrh",
@@ -735,7 +738,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kriva_palanka",
@@ -744,7 +747,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "at": "blizanci",
@@ -753,7 +756,7 @@
     {
      "id": "sr_sumadija1",
      "side": "serbian",
-     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "name_en": "Šumadija I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "asanica",
@@ -762,7 +765,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "jezevo",
@@ -771,7 +774,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "ovce_pole",
@@ -780,7 +783,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "seoba",
@@ -789,7 +792,7 @@
     {
      "id": "sr_udovo",
      "side": "serbian",
-     "name_el": "Τάγμα Ουντόβου",
+     "name_en": "Udovo Bn",
      "type": "infantry",
      "echelon": "battalion",
      "at": "udovo",
@@ -1037,13 +1040,13 @@
   {
    "date_os": "1913-06-17",
    "time": "02:00",
-   "title_el": "Νυχτερινό χτύπημα στο Ίστιπ",
-   "text_el": "Γύρω στις 2 τα ξημερώματα της 17ης Ιουνίου, χωρίς κήρυξη πολέμου, η 8η Μεραρχία πέρασε τη Μπρεγκάλνιτσα στο Ίστιπ και χτύπησε τη Μεραρχία Δρίνου στο Σούσεβο και στο ύψωμα Γιέζεβο. Μία ώρα αργότερα τμήματα της 7ης Μεραρχίας πέρασαν τη Ζλέτοβσκα προς το Σαρένκοβατς και το Ρούγιεν. Η σερβική δεξιά υποχώρησε 2,5 χλμ. και το βουλγαρικό 30ό Σύνταγμα πήρε στη Σρέντνι Ριντ έξι πυροβόλα, που ανακτήθηκαν ως τις 7.30. Από τις 10 έφταναν από το Όβτσε Πόλε τα συντάγματα της Μοράβα Ι και η γραμμή κράτησε· το βράδυ οι Βούλγαροι κρατούσαν μόνο το Σαρένκοβατς. Νότια, η 2η Θρακική Μεραρχία προχώρησε από το Γκάρβαν προς το Κριβολάκ και ένα απόσπασμα πήρε τον σταθμό του Ούντοβο, κόβοντας τον σιδηρόδρομο Θεσσαλονίκης–Σκοπίων.",
+   "title_en": "Night strike at Štip",
+   "text_en": "At about 2 in the morning of 17 June, without a declaration of war, the 8th Division crossed the Bregalnica at Štip and struck the Drina Division at Suševo and on Ježevo height. An hour later elements of the 7th Division crossed the Zletovska towards Šarenkovac and Rujen. The Serbian right fell back 2.5 km and the Bulgarian 30th Regiment took six guns on the Sredni Rid, which were recovered by 7.30. From 10 o'clock the regiments of the Morava I arrived from the Ovče Pole and the line held; by evening the Bulgarians held only Šarenkovac. To the south, the 2nd Thracian Division advanced from Garvan towards Krivolak and a detachment took Udovo station, cutting the Thessaloniki–Skopje railway.",
    "units": [
     {
      "id": "bg_hq4",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "name_en": "4th Army HQ (Kovachev)",
      "type": "hq",
      "echelon": "army",
      "at": "radovis",
@@ -1052,7 +1055,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.43,
@@ -1062,7 +1065,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "stalkovica",
@@ -1071,7 +1074,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "rajcani_rid",
@@ -1080,7 +1083,7 @@
     {
      "id": "bg_7div_s",
      "side": "bulgarian",
-     "name_el": "Τμήματα 7ης Μεραρχίας",
+     "name_en": "Parts of 7th Div.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "sarenkovac",
@@ -1089,7 +1092,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.17,
@@ -1099,7 +1102,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.15,
@@ -1109,7 +1112,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.2,
@@ -1119,7 +1122,7 @@
     {
      "id": "bg_udovo",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Ουντόβου",
+     "name_en": "Udovo Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "udovo",
@@ -1128,7 +1131,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "carev_vrh",
@@ -1137,7 +1140,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kriva_palanka",
@@ -1146,7 +1149,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "at": "blizanci",
@@ -1155,7 +1158,7 @@
     {
      "id": "sr_sumadija1",
      "side": "serbian",
-     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "name_en": "Šumadija I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "asanica",
@@ -1164,7 +1167,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "jezevo",
@@ -1173,7 +1176,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "vrsakovo",
@@ -1182,7 +1185,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "sudik",
@@ -1191,7 +1194,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "seoba",
@@ -1200,7 +1203,7 @@
     {
      "id": "sr_udovo",
      "side": "serbian",
-     "name_el": "Τάγμα Ουντόβου",
+     "name_en": "Udovo Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.3,
@@ -1227,7 +1230,7 @@
        41.795
       ]
      ],
-     "desc_el": "Γύρω στις 2 τα ξημερώματα της 17ης Ιουνίου η 8η Μεραρχία περνά τη Μπρεγκάλνιτσα στο Ίστιπ και χτυπά τη Μεραρχία Δρίνου στο ύψωμα Γιέζεβο."
+     "desc_en": "At about 2 in the morning of 17 June the 8th Division crosses the Bregalnica at Štip and strikes the Drina Division on Ježevo height."
     },
     {
      "unit": "bg_8div",
@@ -1243,7 +1246,7 @@
        41.822
       ]
      ],
-     "desc_el": "Βορειότερα, τμήματα της 8ης Μεραρχίας ανεβαίνουν στη Σρέντνι Ριντ, όπου το 30ό Σύνταγμα παίρνει έξι σερβικά πυροβόλα· ως τις 7.30 οι Σέρβοι τα ξαναπαίρνουν."
+     "desc_en": "Further north, elements of the 8th Division climb the Sredni Rid, where the 30th Regiment takes six Serbian guns; by 7.30 the Serbs take them back."
     },
     {
      "unit": "bg_1_3",
@@ -1253,7 +1256,7 @@
       "sofilari",
       "susevo"
      ],
-     "desc_el": "Νότια του Ίστιπ η 1η Ταξιαρχία της 3ης Μεραρχίας χτυπά από το Σοφιλάρι το Σούσεβο, στη δεξιά πτέρυγα της Δρίνου, που υποχωρεί 2,5 χλμ."
+     "desc_en": "South of Štip the 1st Brigade of the 3rd Division strikes from Sofilari towards Suševo, at the right wing of the Drina, which falls back 2.5 km."
     },
     {
      "unit": "bg_7div_s",
@@ -1273,7 +1276,7 @@
        41.866
       ]
      ],
-     "desc_el": "Μία ώρα μετά τη 8η Μεραρχία, τμήματα της 7ης περνούν τη Ζλέτοβσκα στη Γκόριτσα και χτυπούν το Σαρένκοβατς· ως το βράδυ είναι το μόνο σημείο που κρατούν."
+     "desc_en": "An hour after the 8th Division, elements of the 7th cross the Zletovska at Gorica and strike Šarenkovac; by evening it is the only point they hold."
     },
     {
      "unit": "bg_7div_s",
@@ -1293,7 +1296,7 @@
        41.888
       ]
      ],
-     "desc_el": "Άλλα τμήματα της 7ης Μεραρχίας ανεβαίνουν προς το ύψωμα Ρούγιεν, αλλά οι σερβικές ενισχύσεις τα σταματούν."
+     "desc_en": "Other elements of the 7th Division climb towards Rujen height, but the Serbian reinforcements stop them."
     },
     {
      "unit": "sr_morava1",
@@ -1304,7 +1307,7 @@
       "bogoslovec",
       "susevo"
      ],
-     "desc_el": "Από τις 10 το πρωί συντάγματα της Μοράβα Ι φτάνουν από το Όβτσε Πόλε μέσω Μπογκοσλόβετς στο Σούσεβο και στηρίζουν τη δεξιά πτέρυγα της Δρίνου."
+     "desc_en": "From 10 in the morning regiments of the Morava I arrive from the Ovče Pole by way of Bogoslovec at Suševo and support the right wing of the Drina."
     },
     {
      "unit": "sr_morava1",
@@ -1315,7 +1318,7 @@
       "vrsakovo",
       "jezevo"
      ],
-     "desc_el": "Μια δεύτερη φάλαγγα της Μοράβα Ι περνά από το Βρσάκοβο και ενισχύει τη γραμμή της Δρίνου στο ύψωμα Γιέζεβο."
+     "desc_en": "A second column of the Morava I passes through Vrsakovo and reinforces the Drina's line on Ježevo height."
     },
     {
      "unit": "sr_morava1",
@@ -1326,7 +1329,7 @@
       "sudik",
       "rujan"
      ],
-     "desc_el": "Μια τρίτη φάλαγγα κατευθύνεται από το Σούντικ προς το Ρούγιεν, στην αριστερή πτέρυγα της Δρίνου· ως το βράδυ η γραμμή κρατά."
+     "desc_en": "A third column heads from Sudik towards Rujen, on the left wing of the Drina; by evening the line holds."
     },
     {
      "unit": "bg_2div",
@@ -1346,7 +1349,7 @@
        41.5189
       ]
      ],
-     "desc_el": "Νότια, η 2η Θρακική Μεραρχία προχωρεί από το Γκάρβαν δυτικά, προς το Πεπελίστε και το Κριβολάκ."
+     "desc_en": "To the south, the 2nd Thracian Division advances west from Garvan, towards Pepelište and Krivolak."
     },
     {
      "unit": "bg_udovo",
@@ -1362,7 +1365,7 @@
        41.3471
       ]
      ],
-     "desc_el": "Ένα βουλγαρικό απόσπασμα κατεβαίνει στον σταθμό του Ούντοβο και τον καταλαμβάνει, κόβοντας τον σιδηρόδρομο Θεσσαλονίκης – Σκοπίων."
+     "desc_en": "A Bulgarian detachment comes down to Udovo station and captures it, cutting the Thessaloniki – Skopje railway."
     },
     {
      "unit": "sr_udovo",
@@ -1378,7 +1381,7 @@
        41.42
       ]
      ],
-     "desc_el": "Το σερβικό τάγμα που φύλαγε το Ούντοβο αφήνει τον σταθμό και υποχωρεί βορειοδυτικά, ανεβαίνοντας την κοιλάδα του Αξιού."
+     "desc_en": "The Serbian battalion guarding Udovo leaves the station and withdraws north-west, up the Vardar valley."
     }
    ],
    "lines": [
@@ -1636,14 +1639,14 @@
   },
   {
    "date_os": "1913-06-17",
-   "time_el": "17 Ιουνίου, πρωί ως απόγευμα",
-   "title_el": "Πέρα από τη Ζλέτοβσκα και στο Όσογκοβο",
-   "text_el": "Στον βορρά το 26ο Σύνταγμα της 7ης Μεραρχίας και η 2η Ταξιαρχία της 4ης πέρασαν τη Ζλέτοβσκα, έδιωξαν τις σερβικές προφυλακές και ως το βράδυ έφτασαν στη γραμμή Ντρένακ–Ντόμπρεβο–ύψωμα Κάλα, 5 ως 10 χλμ. δυτικά του ποταμού. Η Μεραρχία Σουμαντίας πιάστηκε γύρω από το Γκόρνι Στούμπολ και η Μοράβα ΙΙ στα Μπλιζάντσι. Στο Όσογκοβο τρία τάγματα των Μακεδονοαδριανουπολιτών πήραν το Ρέτκι Μπούκι, όχι όμως την κορυφή Σουλτάν Τεπέ, που κρατούσε η Μεραρχία Δούναβη Ι. Στις 4 το απόγευμα η σερβική Ανώτατη Διοίκηση του Πούτνικ αποφάσισε να δώσει τη μάχη στην πρώτη γραμμή και όχι πιο πίσω: η 1η Στρατιά θα χτυπούσε προς τη ράχη Ράιτσανι και το Κότσανι, ενώ η Μαυροβουνιανή Μεραρχία ξεκίνησε από τα Σκόπια για το Κουμάνοβο.",
+   "time_en": "17 June, morning to afternoon",
+   "title_en": "Across the Zletovska and on the Osogovo",
+   "text_en": "In the north the 26th Regiment of the 7th Division and the 2nd Brigade of the 4th crossed the Zletovska, drove off the Serbian outposts and by evening reached the Drenak–Dobrevo–Kala height line, 5 to 10 km west of the river. The Šumadija Division took position around Gorni Stubol and the Morava II at Blizanci. On the Osogovo three battalions of the Macedonian-Adrianopolitan Volunteers took Retki Buki, but not the summit of Sultan Tepe, held by the Danube I Division. At 4 in the afternoon Putnik's Serbian Supreme Command decided to give battle on the front line and not further back: the 1st Army would strike towards the Rajčani ridge and Kočani, while the Montenegrin Division set out from Skopje for Kumanovo.",
    "units": [
     {
      "id": "bg_hq4",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "name_en": "4th Army HQ (Kovachev)",
      "type": "hq",
      "echelon": "army",
      "at": "radovis",
@@ -1652,7 +1655,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.43,
@@ -1662,7 +1665,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kala",
@@ -1671,7 +1674,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "drenak",
@@ -1680,7 +1683,7 @@
     {
      "id": "bg_7div_s",
      "side": "bulgarian",
-     "name_el": "Τμήματα 7ης Μεραρχίας",
+     "name_en": "Parts of 7th Div.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "sarenkovac",
@@ -1689,7 +1692,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.17,
@@ -1699,7 +1702,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.15,
@@ -1709,7 +1712,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.2,
@@ -1719,7 +1722,7 @@
     {
      "id": "bg_udovo",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Ουντόβου",
+     "name_en": "Udovo Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "udovo",
@@ -1728,7 +1731,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "carev_vrh",
@@ -1737,7 +1740,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kriva_palanka",
@@ -1746,7 +1749,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "at": "blizanci",
@@ -1755,7 +1758,7 @@
     {
      "id": "sr_sumadija1",
      "side": "serbian",
-     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "name_en": "Šumadija I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "gornji_stubol",
@@ -1764,7 +1767,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "jezevo",
@@ -1773,7 +1776,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "vrsakovo",
@@ -1782,7 +1785,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "sudik",
@@ -1791,7 +1794,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "seoba",
@@ -1825,7 +1828,7 @@
        41.9668
       ]
      ],
-     "desc_el": "Στον βορρά το 26ο Σύνταγμα της 7ης Μεραρχίας κατεβαίνει από τη ράχη Ράιτσανι, περνά τη Ζλέτοβσκα στο Μπούνες, διώχνει τις σερβικές προφυλακές και ως το βράδυ φτάνει στο Ντρένακ."
+     "desc_en": "In the north the 26th Regiment of the 7th Division comes down from the Rajčani ridge, crosses the Zletovska at Buneš, drives off the Serbian outposts and by evening reaches Drenak."
     },
     {
      "unit": "bg_2_4",
@@ -1849,7 +1852,7 @@
        42.012
       ]
      ],
-     "desc_el": "Η 2η Ταξιαρχία της 4ης Μεραρχίας περνά τη Ζλέτοβσκα από τη Στάλκοβιτσα και μέσω Ντόμπρεβο φτάνει ως το ύψωμα Κάλα, 5–10 χλμ. δυτικά του ποταμού."
+     "desc_en": "The 2nd Brigade of the 4th Division crosses the Zletovska from Stalkovica and by way of Dobrevo gets as far as Kala height, 5–10 km west of the river."
     },
     {
      "unit": "bg_moo",
@@ -1869,7 +1872,7 @@
        42.105
       ]
      ],
-     "desc_el": "Τρία τάγματα των Μακεδονοαδριανουπολιτών ανεβαίνουν από το Πασάτζικοβο στο Όσογκοβο και παίρνουν το Ρέτκι Μπούκι."
+     "desc_en": "Three battalions of the Macedonian-Adrianopolitan Volunteers climb from Pašadžikovo onto the Osogovo and take Retki Buki."
     },
     {
      "unit": "bg_moo",
@@ -1885,7 +1888,7 @@
        42.12
       ]
      ],
-     "desc_el": "Από την Κίτκα οι εθελοντές χτυπούν την κορυφή Σουλτάν Τεπέ, αλλά η Μεραρχία Δούναβη Ι τους αποκρούει."
+     "desc_en": "From Kitka the volunteers strike the summit of Sultan Tepe, but the Danube I Division repulses them."
     },
     {
      "unit": "sr_sumadija1",
@@ -1895,7 +1898,7 @@
       "asanica",
       "gornji_stubol"
      ],
-     "desc_el": "Η Μεραρχία Σουμαντίας κατεβαίνει από τη δεύτερη γραμμή, στο ύψωμα Ασάνιτσα, και πιάνει θέσεις γύρω από το Γκόρνι Στούμπολ, απέναντι από το Ντρένακ."
+     "desc_en": "The Šumadija Division comes down from the second line, on Asanica height, and takes position around Gorni Stubol, facing Drenak."
     }
    ],
    "lines": [
@@ -2086,14 +2089,14 @@
   },
   {
    "date_os": "1913-06-18",
-   "time_el": "18 Ιουνίου, μεσημέρι ως νύχτα",
-   "title_el": "Η εκεχειρία δεν γίνεται δεκτή: η σερβική αντεπίθεση",
-   "text_el": "Στις 18 Ιουνίου η κυβέρνηση Ντάνεφ διέταξε τα βουλγαρικά στρατεύματα να σταματήσουν το πυρ· κήρυκές τους εμφανίστηκαν μπροστά στη Μεραρχία Δρίνου, αλλά οι Σέρβοι συνέχισαν. Το μεσημέρι το 11ο Σύνταγμα της Σουμαντίας και ιππικό από βορρά και το 2ο Σύνταγμα της Μοράβα Ι από νότο έριξαν τους Βουλγάρους ανατολικά του Ρούγιεν, πιάνοντας 1.200 αιχμαλώτους και μια πυροβολαρχία. Η Μεραρχία Σουμαντίας ξαναπήρε με την τρίτη έφοδο το Ντρένακ και το ύψωμα 550 και διέλυσε το 13ο Σύνταγμα Ρίλας· η 7η Μεραρχία, με 4.600 απώλειες σε δύο μέρες, γύρισε πίσω από τη Ζλέτοβσκα. Η Μοράβα ΙΙ πήρε την Κάλα και στις 21.30 ανακτήθηκε το Ρέτκι Μπούκι. Τη νύχτα η 8η Μεραρχία ξαναπέρασε τη Μπρεγκάλνιτσα. Νότια, οι Βούλγαροι πήραν το Ντραγκόεβο.",
+   "time_en": "18 June, noon to night",
+   "title_en": "The ceasefire is not accepted: the Serbian counter-attack",
+   "text_en": "On 18 June the Danev government ordered the Bulgarian troops to cease fire; their heralds appeared before the Drina Division, but the Serbs carried on. At noon the 11th Regiment of the Šumadija and cavalry from the north and the 2nd Regiment of the Morava I from the south threw the Bulgarians east of Rujen, taking 1,200 prisoners and a battery. The Šumadija Division retook Drenak and Height 550 at the third assault and broke up the 13th Rila Regiment; the 7th Division, with 4,600 casualties in two days, went back behind the Zletovska. The Morava II took Kala and at 21.30 Retki Buki was recovered. During the night the 8th Division recrossed the Bregalnica. To the south, the Bulgarians took Dragoevo.",
    "units": [
     {
      "id": "bg_hq4",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "name_en": "4th Army HQ (Kovachev)",
      "type": "hq",
      "echelon": "army",
      "at": "radovis",
@@ -2102,7 +2105,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.43,
@@ -2112,7 +2115,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "stalkovica",
@@ -2121,7 +2124,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "rajcani_rid",
@@ -2130,7 +2133,7 @@
     {
      "id": "bg_7div_s",
      "side": "bulgarian",
-     "name_el": "Τμήματα 7ης Μεραρχίας",
+     "name_en": "Parts of 7th Div.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "gorica",
@@ -2139,7 +2142,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "at": "stip",
@@ -2148,7 +2151,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "dragoevo",
@@ -2157,7 +2160,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.2,
@@ -2167,7 +2170,7 @@
     {
      "id": "bg_udovo",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Ουντόβου",
+     "name_en": "Udovo Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "udovo",
@@ -2176,7 +2179,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "carev_vrh",
@@ -2185,7 +2188,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kriva_palanka",
@@ -2194,7 +2197,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kala",
@@ -2203,7 +2206,7 @@
     {
      "id": "sr_sumadija1",
      "side": "serbian",
-     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "name_en": "Šumadija I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "drenak",
@@ -2212,7 +2215,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "jezevo",
@@ -2221,7 +2224,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "rujan",
@@ -2230,7 +2233,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "lon": 22.17,
@@ -2240,7 +2243,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "seoba",
@@ -2270,7 +2273,7 @@
        41.9668
       ]
      ],
-     "desc_el": "Στις 18 Ιουνίου η Μεραρχία Σουμαντίας χτυπά από το Γκόρνι Στούμπολ και με την τρίτη έφοδο ξαναπαίρνει το Ντρένακ και το ύψωμα 550, διαλύοντας το 13ο Σύνταγμα Ρίλας."
+     "desc_en": "On 18 June the Šumadija Division strikes from Gorni Stubol and at the third assault retakes Drenak and Height 550, breaking up the 13th Rila Regiment."
     },
     {
      "unit": "sr_morava2",
@@ -2280,7 +2283,7 @@
       "blizanci",
       "kala"
      ],
-     "desc_el": "Η Μοράβα ΙΙ βγαίνει από τα Μπλιζάντσι και ξαναπαίρνει το ύψωμα Κάλα από τη 2η Ταξιαρχία της 4ης Μεραρχίας."
+     "desc_en": "The Morava II moves out of Blizanci and retakes Kala height from the 2nd Brigade of the 4th Division."
     },
     {
      "unit": "sr_danube1",
@@ -2300,7 +2303,7 @@
        42.105
       ]
      ],
-     "desc_el": "Από το Σουλτάν Τεπέ η Μεραρχία Δούναβη Ι αντεπιτίθεται και στις 21:30 ξαναπαίρνει το Ρέτκι Μπούκι από τους εθελοντές."
+     "desc_en": "From Sultan Tepe the Danube I Division counter-attacks and at 21:30 retakes Retki Buki from the volunteers."
     },
     {
      "unit": "sr_cav",
@@ -2320,7 +2323,7 @@
        41.888
       ]
      ],
-     "desc_el": "Το μεσημέρι το σερβικό ιππικό, μαζί με το 11ο Σύνταγμα της Σουμαντίας, χτυπά τους Βουλγάρους ανατολικά του Ρούγιεν· πιάνονται 1.200 αιχμάλωτοι και μια πυροβολαρχία."
+     "desc_en": "At noon the Serbian cavalry, together with the 11th Regiment of the Šumadija, strikes the Bulgarians east of Rujen; 1,200 prisoners and a battery are taken."
     },
     {
      "unit": "sr_morava1",
@@ -2331,7 +2334,7 @@
       "sarenkovac",
       "rujan"
      ],
-     "desc_el": "Από νότο το 2ο Σύνταγμα της Μοράβα Ι προχωρεί από το Τρόγκερτσι στο Σαρένκοβατς και κλείνει τους Βουλγάρους ανατολικά του Ρούγιεν."
+     "desc_en": "From the south the 2nd Regiment of the Morava I advances from Trogerci to Šarenkovac and shuts in the Bulgarians east of Rujen."
     },
     {
      "unit": "bg_7div",
@@ -2342,7 +2345,7 @@
       "zletovska",
       "rajcani_rid"
      ],
-     "desc_el": "Με 4.600 απώλειες σε δύο μέρες, η 7η Μεραρχία αφήνει το Ντρένακ και γυρίζει πίσω από τη Ζλέτοβσκα, στη ράχη Ράιτσανι."
+     "desc_en": "With 4,600 casualties in two days, the 7th Division leaves Drenak and goes back behind the Zletovska, to the Rajčani ridge."
     },
     {
      "unit": "bg_7div_s",
@@ -2362,7 +2365,7 @@
        41.885
       ]
      ],
-     "desc_el": "Τα τμήματα της 7ης Μεραρχίας που είχαν περάσει στο Σαρένκοβατς και στο Ρούγιεν ξαναπερνούν τη Ζλέτοβσκα και κρατιούνται στη Γκόριτσα."
+     "desc_en": "The elements of the 7th Division that had crossed to Šarenkovac and Rujen recross the Zletovska and hold on at Gorica."
     },
     {
      "unit": "bg_2_4",
@@ -2382,7 +2385,7 @@
        41.9961
       ]
      ],
-     "desc_el": "Χωρίς την Κάλα, η 2η Ταξιαρχία της 4ης Μεραρχίας γυρίζει μέσω Ντόμπρεβο στις αρχικές της θέσεις στη Στάλκοβιτσα."
+     "desc_en": "Having lost Kala, the 2nd Brigade of the 4th Division returns by way of Dobrevo to its starting positions at Stalkovica."
     },
     {
      "unit": "bg_moo",
@@ -2402,7 +2405,7 @@
        41.9894
       ]
      ],
-     "desc_el": "Οι εθελοντές χάνουν στις 21:30 το Ρέτκι Μπούκι και κατεβαίνουν ξανά προς το Πασάτζικοβο."
+     "desc_en": "At 21:30 the volunteers lose Retki Buki and go back down towards Pašadžikovo."
     },
     {
      "unit": "bg_8div",
@@ -2422,7 +2425,7 @@
        41.7375
       ]
      ],
-     "desc_el": "Τη νύχτα η 8η Μεραρχία αφήνει τις θέσεις δυτικά του ποταμού και ξαναπερνά τη Μπρεγκάλνιτσα στο Ίστιπ."
+     "desc_en": "During the night the 8th Division leaves the positions west of the river and recrosses the Bregalnica at Štip."
     },
     {
      "unit": "bg_1_3",
@@ -2432,7 +2435,7 @@
       "sofilari",
       "dragoevo"
      ],
-     "desc_el": "Νότια η 1η Ταξιαρχία της 3ης Μεραρχίας προχωρεί από το Σοφιλάρι και παίρνει το Ντραγκόεβο."
+     "desc_en": "To the south the 1st Brigade of the 3rd Division advances from Sofilari and takes Dragoevo."
     },
     {
      "unit": "sr_timok2",
@@ -2442,7 +2445,7 @@
       "dragoevo",
       "seoba"
      ],
-     "desc_el": "Τα τμήματα της Μεραρχίας Τίμοκ ΙΙ αφήνουν το Ντραγκόεβο και πέφτουν πίσω στη Σέομπα."
+     "desc_en": "The elements of the Timok II Division leave Dragoevo and fall back to Seoba."
     }
    ],
    "lines": [
@@ -2690,14 +2693,14 @@
   {
    "date_os": "1913-06-19",
    "date_os_end": "1913-06-21",
-   "time_el": "19–21 Ιουνίου",
-   "title_el": "Κριβολάκ: η βουλγαρική νίκη στον νότο",
-   "text_el": "Στον νότο οι Βούλγαροι ζητούσαν την απόφαση. Το βράδυ της 19ης Ιουνίου το 27ο και το 28ο Σύνταγμα της 2ης Θρακικής Μεραρχίας του συνταγματάρχη Γκέσοφ, με ενισχύσεις από το Ούντοβο, πήραν τα υψώματα ανατολικά του Πεπελίστε· το σερβικό 14ο Σύνταγμα διαλύθηκε και άφησε περίπου 700 αιχμαλώτους. Τέσσερα τάγματα της Ταξιαρχίας Εθελοντών ήρθαν μάταια με τρένο από τα Σκόπια. Στις 20 η Μεραρχία Τίμοκ ΙΙ κράτησε το Όρλο Μπαΐρ και τη Σέομπα. Τη νύχτα προς τις 21 τέσσερα βουλγαρικά τάγματα ανέβηκαν στο Όρλο Μπαΐρ και το πήραν με τη λόγχη ως την αυγή· το μεσημέρι έπεσαν και τα υψώματα του Ντραγκόεβο. Η Τίμοκ, με 3.470 απώλειες, υποχώρησε προς το Γκράτσκο και το Τόπλικ. Οι Βούλγαροι, με 2.100 απώλειες, δεν την καταδίωξαν.",
+   "time_en": "19–21 June",
+   "title_en": "Krivolak: the Bulgarian victory in the south",
+   "text_en": "In the south the Bulgarians sought a decision. On the evening of 19 June the 27th and 28th Regiments of Colonel Geshov's 2nd Thracian Division, with reinforcements from Udovo, took the heights east of Pepelište; the Serbian 14th Regiment broke up and left about 700 prisoners. Four battalions of the Volunteer Brigade came in vain by train from Skopje. On the 20th the Timok II Division held Orlo Bair and Seoba. In the night before the 21st four Bulgarian battalions climbed Orlo Bair and took it with the bayonet by dawn; at noon the Dragoevo heights fell too. The Timok, with 3,470 casualties, fell back towards Gradsko and Toplik. The Bulgarians, with 2,100 casualties, did not pursue it.",
    "units": [
     {
      "id": "bg_hq4",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "name_en": "4th Army HQ (Kovachev)",
      "type": "hq",
      "echelon": "army",
      "at": "radovis",
@@ -2706,7 +2709,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "at": "stip",
@@ -2715,7 +2718,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "dragoevo",
@@ -2724,7 +2727,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "orlo_bair",
@@ -2733,7 +2736,7 @@
     {
      "id": "bg_udovo",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Ουντόβου",
+     "name_en": "Udovo Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "pepeliste",
@@ -2742,7 +2745,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "rajcani_rid",
@@ -2751,7 +2754,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "stalkovica",
@@ -2760,7 +2763,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.43,
@@ -2770,7 +2773,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "toplik",
@@ -2779,7 +2782,7 @@
     {
      "id": "sr_vol",
      "side": "serbian",
-     "name_el": "Ταξιαρχία Εθελοντών",
+     "name_en": "Volunteer Brigade",
      "type": "infantry",
      "echelon": "brigade",
      "at": "gradsko",
@@ -2788,7 +2791,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "bogoslovec",
@@ -2797,7 +2800,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "susevo",
@@ -2806,7 +2809,7 @@
     {
      "id": "sr_mne2",
      "side": "montenegrin",
-     "name_el": "2η Μαυροβ. Ταξιαρχία",
+     "name_en": "2nd Montenegrin Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "sarenkovac",
@@ -2815,7 +2818,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "rujan",
@@ -2824,7 +2827,7 @@
     {
      "id": "sr_sumadija1",
      "side": "serbian",
-     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "name_en": "Šumadija I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "drenak",
@@ -2833,7 +2836,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kala",
@@ -2842,7 +2845,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "carev_vrh",
@@ -2851,7 +2854,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kriva_palanka",
@@ -2881,7 +2884,7 @@
        41.5189
       ]
      ],
-     "desc_el": "Στις 19 Ιουνίου ενισχύσεις από το Ούντοβο ανεβαίνουν την κοιλάδα του Αξιού και ενώνονται με τη 2η Μεραρχία στα υψώματα ανατολικά του Πεπελίστε."
+     "desc_en": "On 19 June reinforcements from Udovo come up the Vardar valley and join the 2nd Division on the heights east of Pepelište."
     },
     {
      "unit": "bg_2div",
@@ -2901,7 +2904,7 @@
        41.5705
       ]
      ],
-     "desc_el": "Το βράδυ της 19ης το 27ο και το 28ο Σύνταγμα παίρνουν τα υψώματα ανατολικά του Πεπελίστε· τη νύχτα προς τις 21 τέσσερα τάγματα ανεβαίνουν στο Όρλο Μπαΐρ και το παίρνουν με τη λόγχη ως την αυγή."
+     "desc_en": "On the evening of the 19th the 27th and 28th Regiments take the heights east of Pepelište; in the night before the 21st four battalions climb Orlo Bair and take it with the bayonet by dawn."
     },
     {
      "unit": "bg_2div",
@@ -2917,7 +2920,7 @@
        41.615
       ]
      ],
-     "desc_el": "Άλλα τμήματα της 2ης Μεραρχίας χτυπούν τη Σέομπα, που η Τίμοκ ΙΙ κρατά ακόμη στις 20 Ιουνίου."
+     "desc_en": "Other elements of the 2nd Division strike Seoba, which the Timok II still holds on 20 June."
     },
     {
      "unit": "bg_1_3",
@@ -2927,7 +2930,7 @@
       "sofilari",
       "dragoevo"
      ],
-     "desc_el": "Η 1η Ταξιαρχία της 3ης Μεραρχίας χτυπά από το Σοφιλάρι τα υψώματα του Ντραγκόεβο, που πέφτουν το μεσημέρι της 21ης."
+     "desc_en": "The 1st Brigade of the 3rd Division strikes from Sofilari at the Dragoevo heights, which fall at noon on the 21st."
     },
     {
      "unit": "sr_timok2",
@@ -2947,7 +2950,7 @@
        41.6845
       ]
      ],
-     "desc_el": "Με 3.470 απώλειες, η Μεραρχία Τίμοκ ΙΙ αφήνει τη Σέομπα και υποχωρεί βόρεια προς το Τόπλικ· οι Βούλγαροι δεν την καταδιώκουν."
+     "desc_en": "With 3,470 casualties, the Timok II Division leaves Seoba and falls back north towards Toplik; the Bulgarians do not pursue it."
     },
     {
      "unit": "sr_vol",
@@ -2967,7 +2970,7 @@
        41.5729
       ]
      ],
-     "desc_el": "Τα τάγματα της Ταξιαρχίας Εθελοντών, που ήρθαν με τρένο από τα Σκόπια, γυρίζουν από το Κριβολάκ στο Γκράτσκο χωρίς να αλλάξουν την έκβαση."
+     "desc_en": "The battalions of the Volunteer Brigade, which came by train from Skopje, return from Krivolak to Gradsko without changing the outcome."
     },
     {
      "unit": "sr_morava1",
@@ -2978,7 +2981,7 @@
       "vrsakovo",
       "bogoslovec"
      ],
-     "desc_el": "Η Μοράβα Ι μετακινείται από το Ρούγιεν μέσω Βρσάκοβο στο Μπογκοσλόβετς, στη νότια πλευρά του Όβτσε Πόλε."
+     "desc_en": "The Morava I moves from Rujen by way of Vrsakovo to Bogoslovec, on the southern side of the Ovče Pole."
     }
    ],
    "lines": [
@@ -3225,14 +3228,14 @@
    "date_os": "1913-06-20",
    "date_os_end": "1913-06-21",
    "time": "10:00",
-   "time_el": "20–21 Ιουνίου· η ράχη πέφτει στις 10 π.μ. της 21ης",
-   "title_el": "Η ράχη Ράιτσανι",
-   "text_el": "Βόρεια, στις 19 Ιουνίου η σερβική 3η Στρατιά έφτασε στη Μπρεγκάλνιτσα από το Ίστιπ ως το Κρούπιστε, ενώ η 1η Στρατιά καθάριζε την όχθη της Ζλέτοβσκας. Στις 20 η Μεραρχία Σουμαντίας πέρασε τον ποταμό και έφτασε 1.500 μέτρα από τη ράχη Ράιτσανι, και η Μοράβα ΙΙ, σε τρεις φάλαγγες, έπιασε ως το πρωί τη γραμμή Μπούνες–Στάλκοβιτσα. Γύρω στις 10 το πρωί της 21ης η Σουμαντία έσπασε το μέτωπο της 7ης Μεραρχίας Ρίλας και κατέλαβε τη ράχη. Οι Βούλγαροι υποχώρησαν άτακτα και σταμάτησαν 4 χλμ. δυτικά του Κότσανι. Η Μοράβα ΙΙ καταδίωξε ως το Σπάντσεβο και τα Νιβίτσανι, ενώ η Μεραρχία Ιππικού πήρε τη Γκόριτσα και έφτασε στα Σοκολάρτσι. Ο Πούτνικ όμως, ανήσυχος για το Κριβολάκ, έστειλε τη Σουμαντία νότια.",
+   "time_en": "20–21 June; the ridge falls at 10 a.m. on the 21st",
+   "title_en": "The Rajčani ridge",
+   "text_en": "In the north, on 19 June the Serbian 3rd Army reached the Bregalnica from Štip to Krupište, while the 1st Army was clearing the bank of the Zletovska. On the 20th the Šumadija Division crossed the river and got to within 1,500 metres of the Rajčani ridge, and the Morava II, in three columns, had by morning occupied the Buneš–Stalkovica line. At about 10 in the morning of the 21st the Šumadija broke the front of the 7th Rila Division and seized the ridge. The Bulgarians retreated in disorder and stopped 4 km west of Kočani. The Morava II pursued as far as Spančevo and Nivičani, while the Cavalry Division took Gorica and reached Sokolarci. But Putnik, anxious about Krivolak, sent the Šumadija south.",
    "units": [
     {
      "id": "bg_hq4",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "name_en": "4th Army HQ (Kovachev)",
      "type": "hq",
      "echelon": "army",
      "at": "radovis",
@@ -3241,7 +3244,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.43,
@@ -3251,7 +3254,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "leski",
@@ -3260,7 +3263,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "trkanje",
@@ -3269,7 +3272,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "at": "stip",
@@ -3278,7 +3281,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "dragoevo",
@@ -3287,7 +3290,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "orlo_bair",
@@ -3296,7 +3299,7 @@
     {
      "id": "bg_udovo",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Ουντόβου",
+     "name_en": "Udovo Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "krivolak",
@@ -3305,7 +3308,7 @@
     {
      "id": "sr_sumadija1",
      "side": "serbian",
-     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "name_en": "Šumadija I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "rajcani_rid",
@@ -3314,7 +3317,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "at": "nivicani",
@@ -3323,7 +3326,7 @@
     {
      "id": "sr_mne",
      "side": "montenegrin",
-     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "name_en": "Montenegrin Division",
      "type": "infantry",
      "echelon": "division",
      "at": "bunes",
@@ -3332,7 +3335,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "sokolarci",
@@ -3341,7 +3344,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "carev_vrh",
@@ -3350,7 +3353,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kriva_palanka",
@@ -3359,7 +3362,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "susevo",
@@ -3368,7 +3371,7 @@
     {
      "id": "sr_mne2",
      "side": "montenegrin",
-     "name_el": "2η Μαυροβ. Ταξιαρχία",
+     "name_en": "2nd Montenegrin Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "sarenkovac",
@@ -3377,7 +3380,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "bogoslovec",
@@ -3386,7 +3389,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kocilari",
@@ -3395,7 +3398,7 @@
     {
      "id": "sr_vol",
      "side": "serbian",
-     "name_el": "Ταξιαρχία Εθελοντών",
+     "name_en": "Volunteer Brigade",
      "type": "infantry",
      "echelon": "brigade",
      "at": "gradsko",
@@ -3413,7 +3416,7 @@
       "bunes",
       "rajcani_rid"
      ],
-     "desc_el": "Στις 20 Ιουνίου η Σουμαντία περνά τη Ζλέτοβσκα και φτάνει 1.500 μ. από τη ράχη Ράιτσανι· γύρω στις 10 το πρωί της 21ης σπάει το μέτωπο της 7ης Μεραρχίας και την καταλαμβάνει."
+     "desc_en": "On 20 June the Šumadija crosses the Zletovska and gets to within 1,500 m of the Rajčani ridge; at about 10 in the morning of the 21st it breaks the front of the 7th Division and seizes it."
     },
     {
      "unit": "sr_morava2",
@@ -3437,7 +3440,7 @@
        41.9551
       ]
      ],
-     "desc_el": "Η Μοράβα ΙΙ προχωρεί σε τρεις φάλαγγες ως τη γραμμή Μπούνες – Στάλκοβιτσα και, μετά την πτώση της ράχης, καταδιώκει ως το Σπάντσεβο και τα Νιβίτσανι."
+     "desc_en": "The Morava II advances in three columns to the Buneš – Stalkovica line and, after the fall of the ridge, pursues as far as Spančevo and Nivičani."
     },
     {
      "unit": "sr_mne",
@@ -3457,7 +3460,7 @@
        41.9526
       ]
      ],
-     "desc_el": "Μαυροβουνιανά τμήματα ακολουθούν τη Μοράβα ΙΙ, περνούν τη Ζλέτοβσκα και φτάνουν στο Μπούνες, κάτω από τη ράχη Ράιτσανι."
+     "desc_en": "Montenegrin units follow the Morava II, cross the Zletovska and reach Buneš, below the Rajčani ridge."
     },
     {
      "unit": "sr_cav",
@@ -3481,7 +3484,7 @@
        41.8971
       ]
      ],
-     "desc_el": "Η Μεραρχία Ιππικού περνά τη Ζλέτοβσκα, παίρνει τη Γκόριτσα και φτάνει ανατολικά ως τα Σοκολάρτσι."
+     "desc_en": "The Cavalry Division crosses the Zletovska, takes Gorica and reaches eastwards as far as Sokolarci."
     },
     {
      "unit": "sr_drina1",
@@ -3491,7 +3494,7 @@
       "jezevo",
       "bregalnica"
      ],
-     "desc_el": "Στις 19 Ιουνίου η Μεραρχία Δρίνου, με την 3η Στρατιά, προχωρεί από το Γιέζεβο ως την όχθη της Μπρεγκάλνιτσας, απέναντι από το Ίστιπ."
+     "desc_en": "On 19 June the Drina Division, with the 3rd Army, advances from Ježevo to the bank of the Bregalnica, facing Štip."
     },
     {
      "unit": "bg_7div",
@@ -3502,7 +3505,7 @@
       "spancevo",
       "trkanje"
      ],
-     "desc_el": "Σπασμένη στη ράχη, η 7η Μεραρχία υποχωρεί άτακτα μέσω Σπάντσεβο και σταματά στο Τρκάνιε, 4 χλμ. δυτικά του Κότσανι."
+     "desc_en": "Broken on the ridge, the 7th Division retreats in disorder by way of Spančevo and stops at Trkanje, 4 km west of Kočani."
     },
     {
      "unit": "bg_2_4",
@@ -3512,7 +3515,7 @@
       "stalkovica",
       "leski"
      ],
-     "desc_el": "Η 2η Ταξιαρχία της 4ης Μεραρχίας αφήνει τη Στάλκοβιτσα και πέφτει πίσω στο Λέσκι."
+     "desc_en": "The 2nd Brigade of the 4th Division leaves Stalkovica and falls back to Leski."
     }
    ],
    "lines": [
@@ -3744,14 +3747,14 @@
   {
    "date_os": "1913-06-22",
    "date_os_end": "1913-06-23",
-   "time_el": "22–23 Ιουνίου",
-   "title_el": "Η Κίτκα και το Κότσανι",
-   "text_el": "Η Μεραρχία Σουμαντίας ξαναπέρασε τη Ζλέτοβσκα και στις 23 Ιουνίου έφτασε στο Όβτσε Πόλε για να ενισχύσει την 3η Στρατιά. Οι άλλες δυνάμεις της 1ης Στρατιάς προχώρησαν: η Μεραρχία Δούναβη Ι κατέλαβε την Κίτκα στο Όσογκοβο, όπου η 1η Ταξιαρχία των Μακεδονοαδριανουπολιτών άργησε να φύγει και έχασε μερικές εκατοντάδες νεκρούς και αιχμαλώτους. Η Μοράβα ΙΙ έφτασε στο Γιάστρεμπνικ και οι Μαυροβούνιοι του Βούκοτιτς πέρασαν από το Πασάτζικοβο. Στις 23 η Μεραρχία Ιππικού μπήκε στο Κότσανι και στα Ορίζαρι, οι Μαυροβούνιοι έφτασαν μέσω Πρέσεκας στο Μπεζίκοβο και ένα απόσπασμα κατέβηκε από την Κίτκα στα Νεμπογιάνι. Η 7η Μεραρχία συμπτύχθηκε ανατολικά του Κότσανι, προς το Καλιμάντσι. Η 2η Θρακική Μεραρχία ξεκίνησε από το Κριβολάκ για το Ίστιπ.",
+   "time_en": "22–23 June",
+   "title_en": "Kitka and Kočani",
+   "text_en": "The Šumadija Division recrossed the Zletovska and on 23 June reached the Ovče Pole to reinforce the 3rd Army. The other forces of the 1st Army advanced: the Danube I Division seized Kitka on the Osogovo, where the 1st Brigade of the Macedonian-Adrianopolitan Volunteers was slow to leave and lost several hundred dead and prisoners. The Morava II reached Jastrebnik and Vukotić's Montenegrins passed through Pašadžikovo. On the 23rd the Cavalry Division entered Kočani and Orizari, the Montenegrins reached Bezikovo by way of Preseka and a detachment came down from Kitka to Nebojani. The 7th Division fell back east of Kočani, towards Kalimanci. The 2nd Thracian Division set out from Krivolak for Štip.",
    "units": [
     {
      "id": "bg_hq4",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "name_en": "4th Army HQ (Kovachev)",
      "type": "hq",
      "echelon": "army",
      "at": "radovis",
@@ -3760,7 +3763,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "at": "todorovci",
@@ -3769,7 +3772,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "banja_cuka",
@@ -3778,7 +3781,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kalimanci",
@@ -3787,7 +3790,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "at": "stip",
@@ -3796,7 +3799,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "dragoevo",
@@ -3805,7 +3808,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.215,
@@ -3815,7 +3818,7 @@
     {
      "id": "bg_udovo",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Ουντόβου",
+     "name_en": "Udovo Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "krivolak",
@@ -3824,7 +3827,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kitka",
@@ -3833,7 +3836,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kriva_palanka",
@@ -3842,7 +3845,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "at": "jastrebnik",
@@ -3851,7 +3854,7 @@
     {
      "id": "sr_mne",
      "side": "montenegrin",
-     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "name_en": "Montenegrin Division",
      "type": "infantry",
      "echelon": "division",
      "at": "bezikovo",
@@ -3860,7 +3863,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "kocani",
@@ -3869,7 +3872,7 @@
     {
      "id": "sr_sumadija1",
      "side": "serbian",
-     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "name_en": "Šumadija I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "ovce_pole",
@@ -3878,7 +3881,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "susevo",
@@ -3887,7 +3890,7 @@
     {
      "id": "sr_mne2",
      "side": "montenegrin",
-     "name_el": "2η Μαυροβ. Ταξιαρχία",
+     "name_en": "2nd Montenegrin Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "sarenkovac",
@@ -3896,7 +3899,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "bogoslovec",
@@ -3905,7 +3908,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kocilari",
@@ -3914,7 +3917,7 @@
     {
      "id": "sr_vol",
      "side": "serbian",
-     "name_el": "Ταξιαρχία Εθελοντών",
+     "name_en": "Volunteer Brigade",
      "type": "infantry",
      "echelon": "brigade",
      "at": "gradsko",
@@ -3931,7 +3934,7 @@
       "kitka",
       "nebojani"
      ],
-     "desc_el": "Η Μεραρχία Δούναβη Ι χτυπά από το Σουλτάν Τεπέ την Κίτκα και την καταλαμβάνει· στις 23 ένα απόσπασμά της κατεβαίνει στα Νεμπογιάνι."
+     "desc_en": "The Danube I Division strikes Kitka from Sultan Tepe and seizes it; on the 23rd one of its detachments comes down to Nebojani."
     },
     {
      "unit": "sr_morava2",
@@ -3942,7 +3945,7 @@
       "leski",
       "jastrebnik"
      ],
-     "desc_el": "Η Μοράβα ΙΙ προχωρεί από τα Νιβίτσανι μέσω Λέσκι και φτάνει στο Γιάστρεμπνικ."
+     "desc_en": "The Morava II advances from Nivičani by way of Leski and reaches Jastrebnik."
     },
     {
      "unit": "sr_mne",
@@ -3954,7 +3957,7 @@
       "preseka",
       "bezikovo"
      ],
-     "desc_el": "Οι Μαυροβούνιοι του Βούκοτιτς περνούν από το Πασάτζικοβο και την Πρέσεκα και στις 23 Ιουνίου φτάνουν στο Μπεζίκοβο."
+     "desc_en": "Vukotić's Montenegrins pass through Pašadžikovo and Preseka and on 23 June reach Bezikovo."
     },
     {
      "unit": "sr_cav",
@@ -3966,7 +3969,7 @@
       "kocani",
       "orizari"
      ],
-     "desc_el": "Στις 23 Ιουνίου η Μεραρχία Ιππικού προχωρεί από τα Σοκολάρτσι και το Τρκάνιε, μπαίνει στο Κότσανι και φτάνει στα Ορίζαρι."
+     "desc_en": "On 23 June the Cavalry Division advances from Sokolarci and Trkanje, enters Kočani and reaches Orizari."
     },
     {
      "unit": "sr_sumadija1",
@@ -3990,7 +3993,7 @@
        41.8053
       ]
      ],
-     "desc_el": "Η Μεραρχία Σουμαντίας ξαναπερνά τη Ζλέτοβσκα προς τα δυτικά και στις 23 Ιουνίου φτάνει στο Όβτσε Πόλε, για να ενισχύσει την 3η Στρατιά."
+     "desc_en": "The Šumadija Division recrosses the Zletovska westwards and on 23 June reaches the Ovče Pole, to reinforce the 3rd Army."
     },
     {
      "unit": "bg_moo",
@@ -4010,7 +4013,7 @@
        42.0002
       ]
      ],
-     "desc_el": "Οι εθελοντές αφήνουν την Κίτκα και κατεβαίνουν ανατολικά στο Τοντόροβτσι· η 1η Ταξιαρχία τους, που άργησε να φύγει, χάνει μερικές εκατοντάδες νεκρούς και αιχμαλώτους."
+     "desc_en": "The volunteers leave Kitka and go down eastwards to Todorovci; their 1st Brigade, slow to leave, loses several hundred dead and prisoners."
     },
     {
      "unit": "bg_7div",
@@ -4022,7 +4025,7 @@
       "istibanja",
       "kalimanci"
      ],
-     "desc_el": "Η 7η Μεραρχία συμπτύσσεται από το Τρκάνιε, περνά από το Κότσανι και την Ιστιμπάνια και πιάνει θέσεις στο Καλιμάντσι."
+     "desc_en": "The 7th Division falls back from Trkanje, passes through Kočani and Istibanja and takes position at Kalimanci."
     },
     {
      "unit": "bg_2_4",
@@ -4042,7 +4045,7 @@
        41.983
       ]
      ],
-     "desc_el": "Η 2η Ταξιαρχία της 4ης Μεραρχίας υποχωρεί ανατολικά από το Λέσκι ως τη Μπάνια Τσούκα, πάνω από το Καλιμάντσι."
+     "desc_en": "The 2nd Brigade of the 4th Division retreats eastwards from Leski as far as Banja Čuka, above Kalimanci."
     },
     {
      "unit": "bg_2div",
@@ -4066,7 +4069,7 @@
        41.775
       ]
      ],
-     "desc_el": "Η 2η Θρακική Μεραρχία ξεκινά από το Κριβολάκ, ανεβαίνει μέσω Ντραγκόεβο προς το Ίστιπ και στις 24 Ιουνίου φτάνει βόρεια της πόλης."
+     "desc_en": "The 2nd Thracian Division sets out from Krivolak, moves up by way of Dragoevo towards Štip and on 24 June arrives north of the town."
     }
    ],
    "lines": [
@@ -4290,14 +4293,14 @@
   {
    "date_os": "1913-06-24",
    "date_os_end": "1913-06-25",
-   "time_el": "24 Ιουνίου ως 25 Ιουνίου",
-   "title_el": "Η διαταγή υποχώρησης και η εγκατάλειψη του Ίστιπ",
-   "text_el": "Ο Κοβάτσεφ ετοίμαζε αντεπίθεση προς το Κότσανι, με την 7η Μεραρχία από ανατολικά και τη 2η, που έφτασε στις 24 Ιουνίου βόρεια του Ίστιπ. Την ίδια μέρα την ακύρωσε και διέταξε γενική υποχώρηση στο οροπέδιο του Καλιμάντσι: μετά τη νίκη των Ελλήνων στη Δοϊράνη στις 23 Ιουνίου, οι ελληνικές μεραρχίες προχωρούσαν προς τη Στρώμνιτσα, στα νώτα της 4ης Στρατιάς. Ζήτησε και διπλωματική παρέμβαση, γράφοντας ότι ο στρατός του βρισκόταν μπροστά σε καταστροφή. Την ίδια μέρα η Ταξιαρχία Εθελοντών ξαναπήρε το Κριβολάκ. Τη νύχτα προς τις 25 η 8η Μεραρχία άφησε το Ίστιπ ανενόχλητη. Στις 25 η σερβική 3η Στρατιά χτύπησε άδειες θέσεις: η Σουμαντία έφτασε στα Καλαπέτροβτσι, η Μοράβα ΙΙ στα Ζρνόβτσι και η Μοράβα Ι στην Κρίβα Λακάβιτσα.",
+   "time_en": "24 June to 25 June",
+   "title_en": "The order to retreat and the abandonment of Štip",
+   "text_en": "Kovachev was preparing a counter-attack towards Kočani, with the 7th Division from the east and the 2nd, which arrived north of Štip on 24 June. The same day he cancelled it and ordered a general retreat to the Kalimanci plateau: after the Greek victory at Doiran on 23 June, the Greek divisions were advancing towards Strumica, in the rear of the 4th Army. He also asked for diplomatic intervention, writing that his army was facing disaster. The same day the Volunteer Brigade retook Krivolak. In the night before the 25th the 8th Division left Štip unmolested. On the 25th the Serbian 3rd Army struck empty positions: the Šumadija reached Kalapetrovci, the Morava II Zrnovci and the Morava I the Kriva Lakavica.",
    "units": [
     {
      "id": "bg_hq4",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο 4ης Στρατιάς (Κοβάτσεφ)",
+     "name_en": "4th Army HQ (Kovachev)",
      "type": "hq",
      "echelon": "army",
      "at": "radovis",
@@ -4306,7 +4309,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.4,
@@ -4316,7 +4319,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "radovis",
@@ -4325,7 +4328,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.36,
@@ -4335,7 +4338,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kalimanci",
@@ -4344,7 +4347,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "banja_cuka",
@@ -4353,7 +4356,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "at": "todorovci",
@@ -4362,7 +4365,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "baltalija",
@@ -4371,7 +4374,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.265,
@@ -4381,7 +4384,7 @@
     {
      "id": "sr_sumadija1",
      "side": "serbian",
-     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "name_en": "Šumadija I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kalapetrovci",
@@ -4390,7 +4393,7 @@
     {
      "id": "sr_mne2",
      "side": "montenegrin",
-     "name_el": "2η Μαυροβ. Ταξιαρχία",
+     "name_en": "2nd Montenegrin Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "sasavarlija",
@@ -4399,7 +4402,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "at": "zrnovci",
@@ -4408,7 +4411,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "sokolarci",
@@ -4417,7 +4420,7 @@
     {
      "id": "sr_mne",
      "side": "montenegrin",
-     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "name_en": "Montenegrin Division",
      "type": "infantry",
      "echelon": "division",
      "at": "bezikovo",
@@ -4426,7 +4429,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "nebojani",
@@ -4435,7 +4438,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kriva_palanka",
@@ -4444,7 +4447,7 @@
     {
      "id": "sr_vol",
      "side": "serbian",
-     "name_el": "Ταξιαρχία Εθελοντών",
+     "name_en": "Volunteer Brigade",
      "type": "infantry",
      "echelon": "brigade",
      "at": "krivolak",
@@ -4453,7 +4456,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kocilari",
@@ -4479,7 +4482,7 @@
        41.7
       ]
      ],
-     "desc_el": "Τη νύχτα προς τις 25 Ιουνίου η 8η Μεραρχία αφήνει το Ίστιπ ανενόχλητη και τραβά ανατολικά, προς το Ράντοβις."
+     "desc_en": "In the night before 25 June the 8th Division leaves Štip unmolested and heads east, towards Radoviš."
     },
     {
      "unit": "bg_2div",
@@ -4503,7 +4506,7 @@
        41.6398
       ]
      ],
-     "desc_el": "Όταν ο Κοβάτσεφ ακυρώνει την αντεπίθεση προς το Κότσανι, η 2η Θρακική Μεραρχία γυρίζει από το Ίστιπ μέσω Καλαπέτροβτσι στο Ράντοβις."
+     "desc_en": "When Kovachev cancels the counter-attack towards Kočani, the 2nd Thracian Division turns back from Štip by way of Kalapetrovci to Radoviš."
     },
     {
      "unit": "bg_1_3",
@@ -4523,7 +4526,7 @@
        41.66
       ]
      ],
-     "desc_el": "Η 1η Ταξιαρχία της 3ης Μεραρχίας αφήνει το Ντραγκόεβο και υποχωρεί ανατολικά μέσω Μπαλταλίγια."
+     "desc_en": "The 1st Brigade of the 3rd Division leaves Dragoevo and retreats eastwards by way of Baltalija."
     },
     {
      "unit": "sr_morava1",
@@ -4535,7 +4538,7 @@
       "dragoevo",
       "baltalija"
      ],
-     "desc_el": "Στις 25 Ιουνίου η Μοράβα Ι προχωρεί από το Μπογκοσλόβετς μέσω Τόπλικ και Ντραγκόεβο και φτάνει ως τη Μπαλταλίγια, στην κοιλάδα της Κρίβα Λακάβιτσας."
+     "desc_en": "On 25 June the Morava I advances from Bogoslovec by way of Toplik and Dragoevo and reaches as far as Baltalija, in the Kriva Lakavica valley."
     },
     {
      "unit": "sr_drina1",
@@ -4555,7 +4558,7 @@
        41.69
       ]
      ],
-     "desc_el": "Η Μεραρχία Δρίνου περνά τη Μπρεγκάλνιτσα, μπαίνει στο άδειο Ίστιπ και προχωρεί στον δρόμο προς το Ράντοβις."
+     "desc_en": "The Drina Division crosses the Bregalnica, enters the empty Štip and advances along the road towards Radoviš."
     },
     {
      "unit": "sr_sumadija1",
@@ -4566,7 +4569,7 @@
       "cardaklija",
       "kalapetrovci"
      ],
-     "desc_el": "Στις 25 Ιουνίου η Μεραρχία Σουμαντίας χτυπά θέσεις που οι Βούλγαροι έχουν ήδη αφήσει και φτάνει μέσω Τσαρντακλίγια στα Καλαπέτροβτσι."
+     "desc_en": "On 25 June the Šumadija Division strikes positions the Bulgarians have already left and reaches Kalapetrovci by way of Čardaklija."
     },
     {
      "unit": "sr_morava2",
@@ -4577,7 +4580,7 @@
       "kocani",
       "zrnovci"
      ],
-     "desc_el": "Η Μοράβα ΙΙ προχωρεί από το Γιάστρεμπνικ, περνά από το Κότσανι και φτάνει στα Ζρνόβτσι."
+     "desc_en": "The Morava II advances from Jastrebnik, passes through Kočani and reaches Zrnovci."
     },
     {
      "unit": "sr_vol",
@@ -4597,7 +4600,7 @@
        41.5273
       ]
      ],
-     "desc_el": "Στις 24 Ιουνίου η Ταξιαρχία Εθελοντών γυρίζει από το Γκράτσκο και ξαναπαίρνει το Κριβολάκ."
+     "desc_en": "On 24 June the Volunteer Brigade returns from Gradsko and retakes Krivolak."
     }
    ],
    "lines": [
@@ -4737,14 +4740,14 @@
   },
   {
    "date_os": "1913-06-26",
-   "time_el": "26 Ιουνίου",
-   "title_el": "Το αποτέλεσμα: η 4η Στρατιά στο Καλιμάντσι",
-   "text_el": "Στις 26 Ιουνίου οι Σέρβοι μπήκαν στο Ράντοβις. Ο Πούτνικ δεν καταδίωξε: επειδή η βουλγαρική 1η και 3η Στρατιά επιτίθεντο στο Κνιάζεβατς και στο Πιρότ, έστειλε από τη νύχτα της 25ης τη Μεραρχία Δρίνου στη Βελεσσά και τη Σουμαντία προς το Κουμάνοβο. Η 4η Στρατιά συγκεντρώθηκε στη γραμμή του Καλιμάντσι μπροστά στο Τσάρεβο Σέλο και προς το Πέχτσεβο, ενώ η δεξιά της πτέρυγα πέρασε την Καμένιτσα και έδιωξε τους Μαυροβούνιους από τα υψώματα της Ντούλιτσας. Οι Σέρβοι μέτρησαν περίπου 16.600 νεκρούς και τραυματίες, ανάμεσά τους περίπου 3.000 νεκρούς· οι Βούλγαροι πάνω από 20.000. Η μεγαλύτερη μάχη του πολέμου κράτησε τη Μακεδονία του Αξιού στα χέρια της Σερβίας. Στις 28 Ιουνίου ο Κοβάτσεφ αντικαταστάθηκε από τον Βίτσο Ντίκοφ.",
+   "time_en": "26 June",
+   "title_en": "The result: the 4th Army at Kalimanci",
+   "text_en": "On 26 June the Serbs entered Radoviš. Putnik did not pursue: because the Bulgarian 1st and 3rd Armies were attacking at Knjaževac and Pirot, from the night of the 25th he sent the Drina Division to Veles and the Šumadija towards Kumanovo. The 4th Army concentrated on the Kalimanci line in front of Carevo Selo and towards Pehčevo, while its right wing crossed the Kamenica and drove the Montenegrins off the Dulica heights. The Serbs counted about 16,600 dead and wounded, among them about 3,000 dead; the Bulgarians more than 20,000. The biggest battle of the war kept Vardar Macedonia in Serbian hands. On 28 June Kovachev was replaced by Vicho Dikov.",
    "units": [
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kalimanci",
@@ -4753,7 +4756,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "banja_cuka",
@@ -4762,7 +4765,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "at": "dulica",
@@ -4771,7 +4774,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.66,
@@ -4781,7 +4784,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.62,
@@ -4791,7 +4794,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "radovis",
@@ -4800,7 +4803,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "veles",
@@ -4809,7 +4812,7 @@
     {
      "id": "sr_sumadija1",
      "side": "serbian",
-     "name_el": "Μεραρχία Σουμαντίας Ι",
+     "name_en": "Šumadija I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "sveti_nikole",
@@ -4818,7 +4821,7 @@
     {
      "id": "sr_mne2",
      "side": "montenegrin",
-     "name_el": "2η Μαυροβ. Ταξιαρχία",
+     "name_en": "2nd Montenegrin Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "sasavarlija",
@@ -4827,7 +4830,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "at": "zrnovci",
@@ -4836,7 +4839,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "sokolarci",
@@ -4845,7 +4848,7 @@
     {
      "id": "sr_mne",
      "side": "montenegrin",
-     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "name_en": "Montenegrin Division",
      "type": "infantry",
      "echelon": "division",
      "at": "bezikovo",
@@ -4854,7 +4857,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "nebojani",
@@ -4863,7 +4866,7 @@
     {
      "id": "sr_vol",
      "side": "serbian",
-     "name_el": "Ταξιαρχία Εθελοντών",
+     "name_en": "Volunteer Brigade",
      "type": "infantry",
      "echelon": "brigade",
      "at": "krivolak",
@@ -4872,7 +4875,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kocilari",
@@ -4898,7 +4901,7 @@
        41.6398
       ]
      ],
-     "desc_el": "Η Μοράβα Ι προχωρεί από την Κρίβα Λακάβιτσα ανατολικά προς το Ράντοβις, όπου οι Σέρβοι μπαίνουν στις 26 Ιουνίου."
+     "desc_en": "The Morava I advances from the Kriva Lakavica eastwards towards Radoviš, which the Serbs enter on 26 June."
     },
     {
      "unit": "sr_drina1",
@@ -4922,7 +4925,7 @@
        41.7189
       ]
      ],
-     "desc_el": "Από τη νύχτα της 25ης η Μεραρχία Δρίνου στέλνεται μέσω Ίστιπ και Όβτσε Πόλε στη Βελεσσά, γιατί η βουλγαρική 1η και 3η Στρατιά χτυπούν στο Κνιάζεβατς και στο Πιρότ."
+     "desc_en": "From the night of the 25th the Drina Division is sent by way of Štip and the Ovče Pole to Veles, because the Bulgarian 1st and 3rd Armies are striking at Knjaževac and Pirot."
     },
     {
      "unit": "sr_sumadija1",
@@ -4946,7 +4949,7 @@
        42.05
       ]
      ],
-     "desc_el": "Η Μεραρχία Σουμαντίας ξεκινά από τα Καλαπέτροβτσι και μέσω Ίστιπ και Σβέτι Νικόλε κατευθύνεται βόρεια, προς το Κουμάνοβο."
+     "desc_en": "The Šumadija Division sets out from Kalapetrovci and heads north by way of Štip and Sveti Nikole, towards Kumanovo."
     },
     {
      "unit": "bg_8div",
@@ -4970,7 +4973,7 @@
        41.7636
       ]
      ],
-     "desc_el": "Η 8η Μεραρχία συνεχίζει την υποχώρηση από το Ράντοβις ανατολικά, προς το Πέχτσεβο και τη νέα γραμμή του Καλιμάντσι."
+     "desc_en": "The 8th Division continues its retreat from Radoviš eastwards, towards Pehčevo and the new Kalimanci line."
     },
     {
      "unit": "bg_2div",
@@ -4990,7 +4993,7 @@
        41.72
       ]
      ],
-     "desc_el": "Η 2η Θρακική Μεραρχία αφήνει το Ράντοβις και τραβά ανατολικά προς το Πέχτσεβο, στη νότια άκρη της νέας γραμμής της 4ης Στρατιάς."
+     "desc_en": "The 2nd Thracian Division leaves Radoviš and heads east towards Pehčevo, at the southern end of the 4th Army's new line."
     },
     {
      "unit": "bg_moo",
@@ -5000,7 +5003,7 @@
       "todorovci",
       "dulica"
      ],
-     "desc_el": "Οι εθελοντές, στη δεξιά πτέρυγα της 4ης Στρατιάς, περνούν την Καμένιτσα από το Τοντόροβτσι και διώχνουν τους Μαυροβούνιους από τα υψώματα της Ντούλιτσας."
+     "desc_en": "The volunteers, on the right wing of the 4th Army, cross the Kamenica from Todorovci and drive the Montenegrins off the Dulica heights."
     },
     {
      "unit": "sr_mne",
@@ -5010,7 +5013,7 @@
       "dulica",
       "bezikovo"
      ],
-     "desc_el": "Οι Μαυροβούνιοι χάνουν τα υψώματα της Ντούλιτσας και γυρίζουν δυτικά στο Μπεζίκοβο."
+     "desc_en": "The Montenegrins lose the Dulica heights and go back west to Bezikovo."
     }
    ],
    "lines": [
@@ -5133,237 +5136,235 @@
  ],
  "roster": {
   "bg_hq4": {
-   "full_el": "Στρατηγείο της 4ης Στρατιάς",
-   "commander_el": "Υποστράτηγος Στιλιάν Κοβάτσεφ (ως τις 28 Ιουνίου)",
-   "strength_el": "Η στρατιά: ≈ 116.000 άνδρες με 210 πυροβόλα, σε 100 τάγματα, 6 ίλες και 63 πυροβολαρχίες (σερβική εκτίμηση ≈ 130.000 άνδρες)",
-   "origin_el": "Στο Ράντοβις. Οι μεραρχίες της στρατιάς είχαν πολεμήσει στον Α΄ Βαλκανικό Πόλεμο κυρίως στη Θράκη και μεταφέρθηκαν στη Μακεδονία την άνοιξη του 1913, στη γραμμή Κότσανι – Ίστιπ – Ράντοβις.",
-   "role_el": "Από εδώ διευθύνθηκε η επίθεση χωρίς κήρυξη πολέμου τη νύχτα της 16ης προς 17η Ιουνίου. Μετά την αποτυχία στη Ζλέτοβσκα και στη ράχη Ράιτσανι, στις 24 Ιουνίου διέταξε γενική υποχώρηση στο Καλιμάντσι. Ο Κοβάτσεφ αντικαταστάθηκε στις 28 Ιουνίου από τον Βίτσο Ντίκοφ.",
-   "parent_el": "Γενικό Στρατηγείο του βουλγαρικού στρατού (αρχιστράτηγος ο τσάρος Φερδινάνδος, βοηθός αρχιστράτηγου ο στρατηγός Μιχαήλ Σάβοφ)"
+   "full_en": "Headquarters of the 4th Army",
+   "commander_en": "Major General Stiliyan Kovachev (until 28 June)",
+   "strength_en": "The army: ≈ 116,000 men with 210 guns, in 100 battalions, 6 squadrons and 63 batteries (Serbian estimate ≈ 130,000 men)",
+   "origin_en": "At Radoviš. The army's divisions had fought in the First Balkan War mainly in Thrace and were moved to Macedonia in the spring of 1913, to the Kočani – Štip – Radoviš line.",
+   "role_en": "From here the attack without a declaration of war on the night of 16/17 June was directed. After the failure on the Zletovska and the Rajčani ridge, on 24 June he ordered a general retreat to Kalimanci. Kovachev was replaced on 28 June by Vicho Dikov.",
+   "parent_en": "General Headquarters of the Bulgarian army (commander-in-chief Tsar Ferdinand, deputy commander-in-chief General Mihail Savov)"
   },
   "bg_moo": {
-   "full_el": "Μακεδονοαδριανουπολίτικο Εθελοντικό Σώμα",
-   "parent_el": "4η Στρατιά (δεξιά ομάδα, του Κότσανι)",
-   "commander_el": "Αντιστράτηγος Νικόλα Γκένεφ",
-   "strength_el": "15 τάγματα και 12 πυροβολαρχίες σε 3 ταξιαρχίες· δεξιά φάλαγγα 5 τάγματα (Αντισυνταγματάρχης Πρωτογέροφ), αριστερή 7 τάγματα (Αντισυνταγματάρχης Νικόλοφ), εφεδρεία 3 τάγματα (Αντισυνταγματάρχης Πτσελάροφ)",
-   "origin_el": "Εθελοντές από τη Μακεδονία και τη Θράκη, οργανωμένοι σε σώμα το φθινόπωρο του 1912. Τον Ιούνιο του 1913 στεκόταν βόρεια του Κότσανι, στη γραμμή Κίτκα – Πασάτζικοβο.",
-   "role_el": "Στις 17 Ιουνίου πήρε το Ρέτκι Μπούκι, όχι όμως το Σουλτάν Τεπέ, και το έχασε το βράδυ της 18ης· εκείνη τη μέρα είχε 480 απώλειες, από τις οποίες 112 νεκρούς. Στις 22 Ιουνίου η 1η Ταξιαρχία του άργησε να αφήσει την Κίτκα και έχασε μερικές εκατοντάδες άνδρες."
+   "full_en": "Macedonian-Adrianopolitan Volunteer Corps",
+   "parent_en": "4th Army (right group, of Kočani)",
+   "commander_en": "Lieutenant General Nikola Genev",
+   "strength_en": "15 battalions and 12 batteries in 3 brigades; right column 5 battalions (Lieutenant Colonel Protogerov), left 7 battalions (Lieutenant Colonel Nikolov), reserve 3 battalions (Lieutenant Colonel Pchelarov)",
+   "origin_en": "Volunteers from Macedonia and Thrace, organised as a corps in the autumn of 1912. In June 1913 it stood north of Kočani, on the Kitka – Pašadžikovo line.",
+   "role_en": "On 17 June it took Retki Buki, but not Sultan Tepe, and lost it on the evening of the 18th; that day it had 480 casualties, of whom 112 dead. On 22 June its 1st Brigade was slow to leave Kitka and lost several hundred men."
   },
   "bg_2_4": {
-   "full_el": "2η Ταξιαρχία της 4ης Μεραρχίας Πεζικού Πρεσλάβας (8ο και 31ο Σύνταγμα)",
-   "parent_el": "4η Στρατιά· στη μάχη υπό τις διαταγές του διοικητή της 7ης Μεραρχίας",
-   "strength_el": "Δεξιά φάλαγγα το 8ο Σύνταγμα χωρίς ένα τάγμα, με μια μοίρα ταχυβόλων· αριστερή το 31ο Σύνταγμα με μία πυροβολαρχία. Μετά τη μάχη έμεινε με 5 τάγματα, περίπου 2.000 άνδρες",
-   "origin_el": "Η 4η Μεραρχία Πρεσλάβας είχε έδρα τη Σούμλα· η ταξιαρχία δόθηκε χωριστά στην 4η Στρατιά και τον Ιούνιο στεκόταν με τη 7η Μεραρχία στη ράχη Ράιτσανι.",
-   "role_el": "Στις 17 Ιουνίου πέρασε τη Ζλέτοβσκα και έφτασε ως την Κάλα· στις 18 την έχασε από τη Μοράβα ΙΙ και γύρισε στη Στάλκοβιτσα. Μετά την πτώση της ράχης Ράιτσανι υποχώρησε στη Μπάνια Τσούκα, πάνω από το Καλιμάντσι."
+   "full_en": "2nd Brigade of the 4th Preslav Infantry Division (8th and 31st Regiments)",
+   "parent_en": "4th Army; in the battle under the orders of the commander of the 7th Division",
+   "strength_en": "Right column the 8th Regiment less one battalion, with a battalion of quick-firing guns; left the 31st Regiment with one battery. After the battle it was left with 5 battalions, about 2,000 men",
+   "origin_en": "The 4th Preslav Division was based at Shumen; the brigade was given separately to the 4th Army and in June stood with the 7th Division on the Rajčani ridge.",
+   "role_en": "On 17 June it crossed the Zletovska and reached as far as Kala; on the 18th it lost it to the Morava II and returned to Stalkovica. After the fall of the Rajčani ridge it retreated to Banja Čuka, above Kalimanci."
   },
   "bg_7div": {
-   "full_el": "7η Μεραρχία Πεζικού Ρίλας",
-   "parent_el": "4η Στρατιά (δεξιά ομάδα, του Κότσανι)",
-   "commander_el": "Υποστράτηγος Γκεόργκι Τοντόροφ",
-   "strength_el": "Τρεις ταξιαρχίες: 13ο, 26ο, 14ο, 22ο, 49ο και 50ό Σύνταγμα· η 3η Ταξιαρχία ήταν αποσπασμένη νότια, στην ομάδα του Ράντοβις",
-   "origin_el": "Μεραρχία με έδρα το Ντούπνιτσα. Στον Α΄ Βαλκανικό Πόλεμο προχώρησε από την κοιλάδα του Στρυμόνα ως τη Θεσσαλονίκη και πολέμησε έπειτα στο Μπουλαΐρ· τον Ιούνιο του 1913 κρατούσε τη ράχη Ράιτσανι, δυτικά του Κότσανι.",
-   "role_el": "Στις 17 Ιουνίου πέρασε τη Ζλέτοβσκα και έφτασε στο Ντρένακ. Στις 18 η Μεραρχία Σουμαντίας διέλυσε το 13ο Σύνταγμά της και τη γύρισε πίσω, με 4.600 απώλειες σε δύο μέρες. Στις 21 Ιουνίου έχασε τη ράχη Ράιτσανι και υποχώρησε στο Καλιμάντσι."
+   "full_en": "7th Rila Infantry Division",
+   "parent_en": "4th Army (right group, of Kočani)",
+   "commander_en": "Major General Georgi Todorov",
+   "strength_en": "Three brigades: 13th, 26th, 14th, 22nd, 49th and 50th Regiments; the 3rd Brigade was detached to the south, with the Radoviš group",
+   "origin_en": "A division based at Dupnitsa. In the First Balkan War it advanced from the Struma valley to Thessaloniki and then fought at Bulair; in June 1913 it held the Rajčani ridge, west of Kočani.",
+   "role_en": "On 17 June it crossed the Zletovska and reached Drenak. On the 18th the Šumadija Division broke up its 13th Regiment and turned it back, with 4,600 casualties in two days. On 21 June it lost the Rajčani ridge and retreated to Kalimanci."
   },
   "bg_8div": {
-   "full_el": "8η Μεραρχία Πεζικού Τούντζας",
-   "parent_el": "4η Στρατιά (κεντρική ομάδα, του Ίστιπ)",
-   "commander_el": "Υποστράτηγος Ντιμιτάρ Κίρκοφ",
-   "strength_el": "Τρεις ταξιαρχίες: 10ο, 30ό, 12ο, 23ο, 51ο και 52ο Σύνταγμα. Μαζί με την 1η Ταξιαρχία της 3ης Μεραρχίας η ομάδα του Ίστιπ είχε 30 τάγματα, 12 πυροβολαρχίες και 1 ίλη",
-   "origin_el": "Μεραρχία με έδρα τη Στάρα Ζαγόρα· στον Α΄ Βαλκανικό Πόλεμο πολιόρκησε την Αδριανούπολη. Τον Ιούνιο του 1913 κρατούσε το Ίστιπ και το προγεφύρωμα της Μπρεγκάλνιτσας.",
-   "role_el": "Στις 2 τα ξημερώματα της 17ης Ιουνίου πέρασε τη Μπρεγκάλνιτσα και χτύπησε τη Δρίνου στο Σούσεβο και στο Γιέζεβο· το 30ό Σύνταγμά της πήρε έξι πυροβόλα, που ξαναχάθηκαν, και ένα τάγμα του έχασε 358 άνδρες. Τη νύχτα της 18ης ξαναπέρασε τον ποταμό και τη νύχτα προς τις 25 Ιουνίου άφησε το Ίστιπ."
+   "full_en": "8th Tundzha Infantry Division",
+   "parent_en": "4th Army (central group, of Štip)",
+   "commander_en": "Major General Dimitar Kirkov",
+   "strength_en": "Three brigades: 10th, 30th, 12th, 23rd, 51st and 52nd Regiments. Together with the 1st Brigade of the 3rd Division the Štip group had 30 battalions, 12 batteries and 1 squadron",
+   "origin_en": "A division based at Stara Zagora; in the First Balkan War it besieged Adrianople. In June 1913 it held Štip and the Bregalnica bridgehead.",
+   "role_en": "At 2 in the morning of 17 June it crossed the Bregalnica and struck the Drina at Suševo and Ježevo; its 30th Regiment took six guns, which were lost again, and one of its battalions lost 358 men. On the night of the 18th it recrossed the river and in the night before 25 June it left Štip."
   },
   "bg_1_3": {
-   "full_el": "1η Ταξιαρχία της 3ης Μεραρχίας Πεζικού Βαλκανίων (11ο και 24ο Σύνταγμα)",
-   "parent_el": "4η Στρατιά (κεντρική ομάδα, του Ίστιπ)",
-   "origin_el": "Η 3η Μεραρχία Βαλκανίων, με έδρα το Σλίβεν, στάλθηκε από τη Θράκη στη Μακεδονία την άνοιξη του 1913· η 1η Ταξιαρχία της δόθηκε στην 4η Στρατιά.",
-   "role_el": "Από το Σοφιλάρι χτύπησε νότια του Ίστιπ προς το Σούσεβο και το Ντραγκόεβο· στις 18 Ιουνίου πήρε το Ντραγκόεβο και στις 21 τα υψώματά του. Το 11ο Σύνταγμα της πολέμησε και στο Κριβολάκ. Στις 24–25 Ιουνίου υποχώρησε ανατολικά.",
-   "commander_el": "Συνταγματάρχης Ιβάν Πασκάλεφ"
+   "full_en": "1st Brigade of the 3rd Balkan Infantry Division (11th and 24th Regiments)",
+   "parent_en": "4th Army (central group, of Štip)",
+   "origin_en": "The 3rd Balkan Division, based at Sliven, was sent from Thrace to Macedonia in the spring of 1913; its 1st Brigade was given to the 4th Army.",
+   "role_en": "From Sofilari it struck south of Štip towards Suševo and Dragoevo; on 18 June it took Dragoevo and on the 21st its heights. Its 11th Regiment also fought at Krivolak. On 24–25 June it retreated eastwards.",
+   "commander_en": "Colonel Ivan Paskalev"
   },
   "bg_2div": {
-   "full_el": "2η Μεραρχία Πεζικού Θράκης",
-   "parent_el": "4η Στρατιά (αριστερή ομάδα, του Ράντοβις)",
-   "commander_el": "Συνταγματάρχης Ντιμιτάρ Γκέσοφ (Υποστράτηγος από τις 22 Ιουνίου)",
-   "strength_el": "Τρεις ταξιαρχίες: 9ο, 21ο, 27ο, 28ο, 39ο και 40ό Σύνταγμα",
-   "origin_el": "Μεραρχία με έδρα τη Φιλιππούπολη· στον Α΄ Βαλκανικό Πόλεμο πολέμησε στη Ροδόπη και στη Δυτική Θράκη. Τον Ιούνιο του 1913 στεκόταν νότια του Ίστιπ, προς την Κρίβα Λακάβιτσα.",
-   "role_el": "Προχώρησε από το Γκάρβαν προς το Κριβολάκ και στις 19–21 Ιουνίου νίκησε την Τίμοκ ΙΙ στο Πεπελίστε, στο Όρλο Μπαΐρ και στη Σέομπα· κατά τους Βουλγάρους έπιασε 2.900 αιχμαλώτους και 18 πυροβόλα, με 2.100 δικές της απώλειες. Ύστερα ανέβηκε στο Ίστιπ και υποχώρησε με τη στρατιά."
+   "full_en": "2nd Thracian Infantry Division",
+   "parent_en": "4th Army (left group, of Radoviš)",
+   "commander_en": "Colonel Dimitar Geshov (Major General from 22 June)",
+   "strength_en": "Three brigades: 9th, 21st, 27th, 28th, 39th and 40th Regiments",
+   "origin_en": "A division based at Plovdiv; in the First Balkan War it fought in the Rhodope Mountains and in Western Thrace. In June 1913 it stood south of Štip, towards the Kriva Lakavica.",
+   "role_en": "It advanced from Garvan towards Krivolak and on 19–21 June defeated the Timok II at Pepelište, Orlo Bair and Seoba; according to the Bulgarians it took 2,900 prisoners and 18 guns, with 2,100 casualties of its own. It then moved up to Štip and retreated with the army."
   },
   "bg_udovo": {
-   "full_el": "Απόσπασμα του Ουντόβου",
-   "parent_el": "4η Στρατιά (αριστερή ομάδα)",
-   "strength_el": "Η σύνθεσή του διαφέρει στις πηγές: «δύο ταξιαρχίες» κατά τη γιουγκοσλαβική Στρατιωτική Εγκυκλοπαίδεια· η 3η Ταξιαρχία της 7ης Μεραρχίας ή η 2η Ταξιαρχία της 2ης Μεραρχίας με το 11ο Σύνταγμα κατά δύο λήμματα της βουλγαρικής Βικιπαίδειας",
-   "role_el": "Στις 17 Ιουνίου πήρε τον σταθμό του Ούντοβο, που φύλαγαν αδύναμα σερβικά τμήματα, και έκοψε τον σιδηρόδρομο Θεσσαλονίκης – Σκοπίων. Στις 19 Ιουνίου ενισχύσεις από το Ούντοβο βοήθησαν τη 2η Μεραρχία στο Πεπελίστε.",
-   "commander_el": "Συνταγματάρχης Τσένκοφ, διοικητής της μεσαίας φάλαγγας της 2ης Μεραρχίας (κατά την επίσημη σερβική ιστορία)",
-   "origin_el": "Κατά την επίσημη σερβική ιστορία ήταν η μεσαία φάλαγγα της 2ης Μεραρχίας Θράκης, από την ομάδα Ράντοβις – Στρώμνιτσας: οκτώ τάγματα του 27ου και του 28ου Συντάγματος με τρεις πεδινές και δύο ορειβατικές πυροβολαρχίες, που κατέβηκαν από το Κόντσε και από το Ντόνι Λίποβικ και το Μπαρακλί. Από το Μπαρακλί, το Τσέπελι και το Βαλάντοβο προχωρούσε προς το Ούντοβο και η 3η Ταξιαρχία της 7ης Μεραρχίας."
+   "full_en": "Udovo Detachment",
+   "parent_en": "4th Army (left group)",
+   "strength_en": "Its composition differs in the sources: “two brigades” according to the Yugoslav Military Encyclopaedia; the 3rd Brigade of the 7th Division, or the 2nd Brigade of the 2nd Division with the 11th Regiment, according to two entries of the Bulgarian Wikipedia",
+   "role_en": "On 17 June it took Udovo station, guarded by weak Serbian units, and cut the Thessaloniki – Skopje railway. On 19 June reinforcements from Udovo helped the 2nd Division at Pepelište.",
+   "commander_en": "Colonel Tsenkov, commander of the middle column of the 2nd Division (according to the official Serbian history)",
+   "origin_en": "According to the official Serbian history it was the middle column of the 2nd Thracian Division, from the Radoviš – Strumica group: eight battalions of the 27th and 28th Regiments with three field and two mountain batteries, which came down from Konče and from Donji Lipovik and Barakli. From Barakli, Čepeli and Valandovo the 3rd Brigade of the 7th Division was also advancing towards Udovo."
   },
   "sr_danube1": {
-   "full_el": "Μεραρχία Δούναβη Ι κλήσης",
-   "parent_el": "Σερβική 1η Στρατιά (διάδοχος Αλέξανδρος)",
-   "commander_el": "Στρατηγός Πάβλε Γιούρισιτς Στουρμ",
-   "strength_el": "Συντάγματα 7ο, 8ο, 9ο και 18ο· δύο ενισχυμένα συντάγματα στα υψώματα του Όσογκοβο και το 18ο πίσω, στο Στράτσιν",
-   "origin_el": "Μεραρχία πρώτης κλήσης από την περιοχή του Βελιγραδίου. Ο Γιούρισιτς Στουρμ, που στο Κουμάνοβο διοικούσε τη Μεραρχία Δρίνου, την ανέλαβε τον Μάιο του 1913· τον Ιούνιο κρατούσε τα υψώματα του Όσογκοβο.",
-   "role_el": "Κράτησε το Σουλτάν Τεπέ στις 17 Ιουνίου και στις 21:30 της 18ης ξαναπήρε το Ρέτκι Μπούκι. Στις 22–23 Ιουνίου κατέλαβε την Κίτκα και ένα απόσπασμά της κατέβηκε ως τα Νεμπογιάνι."
+   "full_en": "Danube Division, I levy",
+   "parent_en": "Serbian 1st Army (Crown Prince Alexander)",
+   "commander_en": "General Pavle Jurišić Šturm",
+   "strength_en": "7th, 8th, 9th and 18th Regiments; two reinforced regiments on the Osogovo heights and the 18th behind, at Stracin",
+   "origin_en": "A first-levy division from the Belgrade area. Jurišić Šturm, who at Kumanovo commanded the Drina Division, took it over in May 1913; in June it held the Osogovo heights.",
+   "role_en": "It held Sultan Tepe on 17 June and at 21:30 on the 18th retook Retki Buki. On 22–23 June it seized Kitka and one of its detachments came down as far as Nebojani."
   },
   "sr_danube2": {
-   "full_el": "Μεραρχία Δούναβη ΙΙ κλήσης",
-   "parent_el": "Σερβική 1η Στρατιά",
-   "commander_el": "Στρατηγός Μιχαΐλο Ράσιτς",
-   "origin_el": "Μεραρχία εφέδρων δεύτερης κλήσης από την περιοχή του Βελιγραδίου· ο Ράσιτς τη διοικούσε και στον Α΄ Βαλκανικό Πόλεμο, όταν πολιόρκησε την Αδριανούπολη μαζί με τους Βουλγάρους.",
-   "role_el": "Στάθηκε στη δεύτερη γραμμή της 1ης Στρατιάς, προς την Κρίβα Παλάνκα, φυλάγοντας το βόρειο πλευρό από τη βουλγαρική 5η Στρατιά. Στις 23–28 Ιουνίου πολέμησε με τη βουλγαρική 5η Στρατιά στο Τσούπινο Μπρντο, όπου έχασε 26 αξιωματικούς και 1.023 άνδρες.",
-   "strength_el": "≈ 15.000 άνδρες (η κανονική σύνθεση μιας μεραρχίας ΙΙ κλήσης το 1913: 3 συντάγματα πεζικού, 3 πυροβολαρχίες και 2 ίλες)· στο Στράτσιν είχε μαζί της και το 18ο Σύνταγμα της Δούναβη Ι"
+   "full_en": "Danube Division, II levy",
+   "parent_en": "Serbian 1st Army",
+   "commander_en": "General Mihailo Rašić",
+   "origin_en": "A division of second-levy reservists from the Belgrade area; Rašić also commanded it in the First Balkan War, when it besieged Adrianople together with the Bulgarians.",
+   "role_en": "It stood in the second line of the 1st Army, towards Kriva Palanka, guarding the northern flank against the Bulgarian 5th Army. On 23–28 June it fought the Bulgarian 5th Army at Čupino Brdo, where it lost 26 officers and 1,023 men.",
+   "strength_en": "≈ 15,000 men (the normal establishment of a II levy division in 1913: 3 infantry regiments, 3 batteries and 2 squadrons); at Stracin it also had with it the 18th Regiment of the Danube I"
   },
   "sr_morava2": {
-   "full_el": "Μεραρχία Μοράβα ΙΙ κλήσης",
-   "parent_el": "Σερβική 1η Στρατιά",
-   "commander_el": "Συνταγματάρχης Μίλοβαν Νέντιτς",
-   "strength_el": "1ο, 2ο και 3ο Σύνταγμα ΙΙ κλήσης και το 4ο Υπεράριθμο Σύνταγμα· στη ράχη Ράιτσανι ενισχύθηκε με την 1η Μαυροβουνιανή Ταξιαρχία",
-   "origin_el": "Μεραρχία εφέδρων δεύτερης κλήσης από την περιοχή της Νις, στη σερβική 1η Στρατιά· στις 17 Ιουνίου πιάστηκε στα Μπλιζάντσι, δυτικά της Ζλέτοβσκας.",
-   "role_el": "Κράτησε τα Μπλιζάντσι στις 17 Ιουνίου και στις 18 ξαναπήρε την Κάλα. Στις 20–21 Ιουνίου, σε τρεις φάλαγγες, χτύπησε προς τη ράχη Ράιτσανι και καταδίωξε τους Βουλγάρους ως τα Νιβίτσανι, το Γιάστρεμπνικ και τα Ζρνόβτσι."
+   "full_en": "Morava Division, II levy",
+   "parent_en": "Serbian 1st Army",
+   "commander_en": "Colonel Milovan Nedić",
+   "strength_en": "1st, 2nd and 3rd Regiments of the II levy and the 4th Supernumerary Regiment; on the Rajčani ridge it was reinforced with the 1st Montenegrin Brigade",
+   "origin_en": "A division of second-levy reservists from the Niš area, in the Serbian 1st Army; on 17 June it took position at Blizanci, west of the Zletovska.",
+   "role_en": "It held Blizanci on 17 June and on the 18th retook Kala. On 20–21 June, in three columns, it struck towards the Rajčani ridge and pursued the Bulgarians as far as Nivičani, Jastrebnik and Zrnovci."
   },
   "sr_sumadija1": {
-   "full_el": "Μεραρχία Σουμαντίας Ι κλήσης",
-   "parent_el": "Σερβική 1η Στρατιά",
-   "commander_el": "Συνταγματάρχης Μπόζινταρ Τέρζιτς",
-   "strength_el": "10ο, 11ο, 12ο και 19ο Σύνταγμα",
-   "origin_el": "Μεραρχία πρώτης κλήσης από την περιοχή του Κραγκούγεβατς, στη σερβική 1η Στρατιά· στις 17 Ιουνίου πιάστηκε γύρω από το Γκόρνι Στούμπολ, απέναντι από το Ντρένακ.",
-   "role_el": "Στις 18 Ιουνίου ξαναπήρε με την τρίτη έφοδο το Ντρένακ, με 209 νεκρούς και 1.018 τραυματίες, και στις 21 Ιουνίου έσπασε τη Μεραρχία Ρίλας στη ράχη Ράιτσανι. Ύστερα στάλθηκε νότια στο Όβτσε Πόλε και από τις 25 Ιουνίου προς το Κουμάνοβο."
+   "full_en": "Šumadija Division, I levy",
+   "parent_en": "Serbian 1st Army",
+   "commander_en": "Colonel Božidar Terzić",
+   "strength_en": "10th, 11th, 12th and 19th Regiments",
+   "origin_en": "A first-levy division from the Kragujevac area, in the Serbian 1st Army; on 17 June it took position around Gorni Stubol, facing Drenak.",
+   "role_en": "On 18 June it retook Drenak at the third assault, with 209 dead and 1,018 wounded, and on 21 June it broke the Rila Division on the Rajčani ridge. It was then sent south to the Ovče Pole and from 25 June towards Kumanovo."
   },
   "sr_drina1": {
-   "full_el": "Μεραρχία Δρίνου Ι κλήσης",
-   "parent_el": "Σερβική 3η Στρατιά (Στρατηγός Μπόζινταρ Γιάνκοβιτς)",
-   "commander_el": "Συνταγματάρχης Στέβαν Χάτζιτς· επιτελάρχης ο Συνταγματάρχης Ντραγκομίρ Μιλόγεβιτς",
-   "strength_el": "4ο, 5ο, 6ο και 17ο Σύνταγμα και το Σύνταγμα Πυροβολικού Δρίνου",
-   "origin_el": "Μεραρχία πρώτης κλήσης από την περιοχή του Βάλιεβο. Τον Ιούνιο κρατούσε την πρώτη γραμμή της 3ης Στρατιάς στο Ρούγιεν, στο Γιέζεβο και στο Σούσεβο, απέναντι από το Ίστιπ.",
-   "role_el": "Σήκωσε το βάρος του νυχτερινού χτυπήματος της 8ης Μεραρχίας: στις 17 Ιουνίου η δεξιά της υποχώρησε 2,5 χλμ. και έχασε για λίγες ώρες πυροβόλα στη Σρέντνι Ριντ. Κράτησε με τη Μοράβα Ι, έφτασε στις 19 Ιουνίου στη Μπρεγκάλνιτσα και από τη νύχτα της 25ης στάλθηκε στη Βελεσσά."
+   "full_en": "Drina Division, I levy",
+   "parent_en": "Serbian 3rd Army (General Božidar Janković)",
+   "commander_en": "Colonel Stevan Hadžić; chief of staff Colonel Dragomir Milojević",
+   "strength_en": "4th, 5th, 6th and 17th Regiments and the Drina Artillery Regiment",
+   "origin_en": "A first-levy division from the Valjevo area. In June it held the front line of the 3rd Army at Rujen, Ježevo and Suševo, facing Štip.",
+   "role_en": "It bore the brunt of the night strike of the 8th Division: on 17 June its right fell back 2.5 km and lost guns for a few hours on the Sredni Rid. It held with the Morava I, reached the Bregalnica on 19 June and from the night of the 25th was sent to Veles."
   },
   "sr_morava1": {
-   "full_el": "Μεραρχία Μοράβα Ι κλήσης",
-   "parent_el": "Σερβική 3η Στρατιά (εφεδρεία)",
-   "commander_el": "Στρατηγός Ίλια Γκόικοβιτς",
-   "strength_el": "1ο, 2ο, 3ο και 16ο Σύνταγμα και το Σύνταγμα Πυροβολικού Μοράβας· το 2ο Σύνταγμα, το «Σιδερένιο», είχε περίπου 4.500 άνδρες και 67 αξιωματικούς",
-   "origin_el": "Μεραρχία πρώτης κλήσης από την περιοχή της Νις· στον Α΄ Βαλκανικό Πόλεμο πολέμησε στο Κουμάνοβο. Τον Ιούνιο ήταν εφεδρεία της 3ης Στρατιάς στο Όβτσε Πόλε.",
-   "role_el": "Από τις 10 το πρωί της 17ης Ιουνίου τα συντάγματά της έφταναν από το Όβτσε Πόλε και στερέωσαν τη γραμμή της Δρίνου· στις 18 το 2ο Σύνταγμα έριξε τους Βουλγάρους ανατολικά του Ρούγιεν. Στις 25 Ιουνίου έφτασε στην Κρίβα Λακάβιτσα."
+   "full_en": "Morava Division, I levy",
+   "parent_en": "Serbian 3rd Army (reserve)",
+   "commander_en": "General Ilija Gojković",
+   "strength_en": "1st, 2nd, 3rd and 16th Regiments and the Morava Artillery Regiment; the 2nd Regiment, the “Iron” Regiment, had about 4,500 men and 67 officers",
+   "origin_en": "A first-levy division from the Niš area; in the First Balkan War it fought at Kumanovo. In June it was the reserve of the 3rd Army on the Ovče Pole.",
+   "role_en": "From 10 in the morning of 17 June its regiments arrived from the Ovče Pole and firmed up the line of the Drina; on the 18th the 2nd Regiment threw the Bulgarians east of Rujen. On 25 June it reached the Kriva Lakavica."
   },
   "sr_timok2": {
-   "full_el": "Μεραρχία Τίμοκ ΙΙ κλήσης",
-   "parent_el": "Σερβική 3η Στρατιά",
-   "commander_el": "Συνταγματάρχης Ντράγκουτιν Μιλουτίνοβιτς",
-   "strength_el": "13ο, 14ο και 15ο Σύνταγμα ΙΙ κλήσης, 9 τάγματα",
-   "origin_el": "Μεραρχία εφέδρων δεύτερης κλήσης από την περιοχή του Ζάγετσαρ. Τον Ιούνιο κρατούσε το νότιο άκρο της 3ης Στρατιάς, στο Κριβολάκ.",
-   "role_el": "Στις 19–21 Ιουνίου έχασε το Πεπελίστε, το Όρλο Μπαΐρ και το Ντραγκόεβο. Με 3.470 απώλειες, από τις οποίες 528 νεκροί, και 15 χαμένα πυροβόλα, υποχώρησε προς το Γκράτσκο και το Τόπλικ."
+   "full_en": "Timok Division, II levy",
+   "parent_en": "Serbian 3rd Army",
+   "commander_en": "Colonel Dragutin Milutinović",
+   "strength_en": "13th, 14th and 15th Regiments of the II levy, 9 battalions",
+   "origin_en": "A division of second-levy reservists from the Zaječar area. In June it held the southern end of the 3rd Army, at Krivolak.",
+   "role_en": "On 19–21 June it lost Pepelište, Orlo Bair and Dragoevo. With 3,470 casualties, of whom 528 dead, and 15 guns lost, it fell back towards Gradsko and Toplik."
   },
   "sr_udovo": {
-   "full_el": "Σερβικό τάγμα του σταθμού Ουντόβου",
-   "parent_el": "Μεραρχία Τίμοκ ΙΙ, σερβική 3η Στρατιά",
-   "role_el": "Φύλαγε τον σταθμό του Ούντοβο στον σιδηρόδρομο Θεσσαλονίκης – Σκοπίων. Στις 17 Ιουνίου το βουλγαρικό απόσπασμα πήρε τον σταθμό· κατά τη σερβική επίσημη ιστορία το 1ο Τάγμα του 14ου Συντάγματος αποσύρθηκε από το Ούντοβο.",
-   "commander_el": "Ταγματάρχης Γέβρεμ Ίλιτς",
-   "strength_el": "≈ 1.000 άνδρες (η κανονική σύνθεση ενός τάγματος), με ένα τμήμα πολυβόλων· στο Ούντοβο έχασε περίπου 230 άνδρες",
-   "origin_el": "Το 1ο Τάγμα του 14ου Συντάγματος ΙΙ κλήσης, που το 1912 είχε κινητοποιηθεί στο Κνιάζεβατς. Η Τίμοκ ΙΙ το άφησε στο Βαλάντοβο για να φυλάει τον σταθμό του Ούντοβο, ενώ το υπόλοιπο σύνταγμα πήγε προς το Κριβολάκ."
+   "full_en": "Serbian battalion at Udovo station",
+   "parent_en": "Timok II Division, Serbian 3rd Army",
+   "role_en": "It guarded Udovo station on the Thessaloniki – Skopje railway. On 17 June the Bulgarian detachment took the station; according to the official Serbian history the 1st Battalion of the 14th Regiment withdrew from Udovo.",
+   "commander_en": "Major Jevrem Ilić",
+   "strength_en": "≈ 1,000 men (the normal establishment of a battalion), with a machine-gun section; at Udovo it lost about 230 men",
+   "origin_en": "The 1st Battalion of the 14th Regiment of the II levy, which in 1912 had been mobilised at Knjaževac. The Timok II left it at Valandovo to guard Udovo station, while the rest of the regiment went towards Krivolak."
   },
   "bg_7div_s": {
-   "full_el": "Νότια πτέρυγα της 7ης Μεραρχίας Ρίλας",
-   "parent_el": "7η Μεραρχία Ρίλας· το κύριο σώμα της, με το 13ο και το 26ο Σύνταγμα, ήταν στο Ντρένακ",
-   "role_el": "Τα ξημερώματα της 17ης Ιουνίου πέρασε τη Ζλέτοβσκα και χτύπησε το Σαρένκοβατς και το Ρούγιεν, αλλά κράτησε μόνο το Σαρένκοβατς. Στις 18 Ιουνίου τη χτύπησαν ανατολικά του Ρούγιεν το σερβικό ιππικό και η Μοράβα Ι, που έπιασαν 1.200 αιχμαλώτους και μια πυροβολαρχία.",
-   "commander_el": "Υποστράτηγος Γκεόργκι Τοντόροφ (διοικητής της μεραρχίας)",
-   "strength_el": "Κατά την επίσημη σερβική ιστορία ξεκίνησε με δύο τάγματα του 22ου Συντάγματος και μια πεδινή πυροβολαρχία· όταν ο διοικητής της μεραρχίας έριξε εκεί και την εφεδρεία του (δύο τάγματα του 14ου και δύο του 22ου), στο μέτωπο Ρούγιεν – Σαρένκοβατς, πλάτους 4–5 χιλιομέτρων, χτυπούσαν 10 βουλγαρικά τάγματα",
-   "origin_el": "Η 7η Μεραρχία κρατούσε τη ράχη Ράιτσανι, δυτικά του Κότσανι. Η αριστερή της φάλαγγα πέρασε τη Ζλέτοβσκα στο τμήμα Ούλαρτσι – Κρούπιστε γύρω στις 04:00 της 17ης Ιουνίου."
+   "full_en": "Southern wing of the 7th Rila Division",
+   "parent_en": "7th Rila Division; its main body, with the 13th and 26th Regiments, was at Drenak",
+   "role_en": "At daybreak on 17 June it crossed the Zletovska and struck Šarenkovac and Rujen, but held only Šarenkovac. On 18 June the Serbian cavalry and the Morava I struck it east of Rujen and took 1,200 prisoners and a battery.",
+   "commander_en": "Major General Georgi Todorov (division commander)",
+   "strength_en": "According to the official Serbian history it set out with two battalions of the 22nd Regiment and one field battery; when the division commander threw in his reserve there too (two battalions of the 14th and two of the 22nd), 10 Bulgarian battalions were striking on the Rujen – Šarenkovac front, 4–5 kilometres wide",
+   "origin_en": "The 7th Division held the Rajčani ridge, west of Kočani. Its left column crossed the Zletovska in the Ularci – Krupište sector at about 04:00 on 17 June."
   },
   "sr_cav": {
-   "full_el": "Μεραρχία Ιππικού",
-   "parent_el": "Σερβική 1η Στρατιά· για ένα διάστημα δόθηκε στην 3η Στρατιά μαζί με μια μαυροβουνιανή ταξιαρχία",
-   "origin_el": "Ο μόνος μεγάλος σχηματισμός ιππικού του σερβικού στρατού· στον Α΄ Βαλκανικό Πόλεμο πολέμησε στο Κουμάνοβο. Στις 17 Ιουνίου βοηθούσε την αριστερή πτέρυγα της Δρίνου κοντά στο Σούντικ.",
-   "role_el": "Στις 18 Ιουνίου, με το 11ο Σύνταγμα της Σουμαντίας, έριξε τους Βουλγάρους ανατολικά του Ρούγιεν. Στις 21 Ιουνίου πήρε τη Γκόριτσα και έφτασε στα Σοκολάρτσι, και στις 23 μπήκε στο Κότσανι και στα Ορίζαρι.",
-   "commander_el": "Πρίγκιπας Αρσένιος Καραγεώργεβιτς",
-   "strength_el": "16 ίλες και 2 πυροβολαρχίες ιππικού (κατά την επίσημη σερβική ιστορία)"
+   "full_en": "Cavalry Div.",
+   "parent_en": "Serbian 1st Army; for a time it was given to the 3rd Army together with a Montenegrin brigade",
+   "origin_en": "The only large cavalry formation of the Serbian army; in the First Balkan War it fought at Kumanovo. On 17 June it was helping the left wing of the Drina near Sudik.",
+   "role_en": "On 18 June, with the 11th Regiment of the Šumadija, it threw the Bulgarians east of Rujen. On 21 June it took Gorica and reached Sokolarci, and on the 23rd it entered Kočani and Orizari.",
+   "commander_en": "Prince Arsen Karađorđević",
+   "strength_en": "16 squadrons and 2 horse batteries (according to the official Serbian history)"
   },
   "sr_vol": {
-   "full_el": "Ταξιαρχία Εθελοντών",
-   "parent_el": "Στρατηγική εφεδρεία της σερβικής Ανώτατης Διοίκησης· στάλθηκε στην 3η Στρατιά",
-   "commander_el": "Συνταγματάρχης Αλίμπιγε Μαριάνοβιτς",
-   "strength_el": "≈ 3.000 άνδρες κατά τη σερβική επίσημη ιστορία (≈ 6.000 κατά άλλες πηγές)· στο Κριβολάκ 4 και έπειτα 6 τάγματα",
-   "origin_el": "Στάθμευε με τη Μαυροβουνιανή Μεραρχία ως εφεδρεία κοντά στα Σκόπια· το πρώτο κλιμάκιο έφυγε με τρένο για το Κριβολάκ στις 8 το πρωί της 19ης Ιουνίου.",
-   "role_el": "Έφτασε στο Κριβολάκ πολύ αργά για να σώσει τις θέσεις της Τίμοκ ΙΙ και γύρισε στο Γκράτσκο. Στις 24 Ιουνίου ξαναπήρε το Κριβολάκ."
+   "full_en": "Volunteer Brigade",
+   "parent_en": "Strategic reserve of the Serbian Supreme Command; sent to the 3rd Army",
+   "commander_en": "Colonel Alimpije Marjanović",
+   "strength_en": "≈ 3,000 men according to the official Serbian history (≈ 6,000 according to other sources); at Krivolak 4 and then 6 battalions",
+   "origin_en": "It was stationed with the Montenegrin Division as a reserve near Skopje; the first echelon left by train for Krivolak at 8 in the morning of 19 June.",
+   "role_en": "It arrived at Krivolak too late to save the positions of the Timok II and returned to Gradsko. On 24 June it retook Krivolak."
   },
   "sr_mne2": {
-   "full_el": "2η Ταξιαρχία της Μαυροβουνιανής Μεραρχίας",
-   "parent_el": "Μαυροβουνιανή Μεραρχία· αποσπάστηκε στη σερβική 3η Στρατιά",
-   "origin_el": "Αποσπάστηκε από τη Μαυροβουνιανή Μεραρχία και δόθηκε στη σερβική 3η Στρατιά, που κρατούσε τη γραμμή απέναντι από το Ίστιπ.",
-   "role_el": "Από τις 19 Ιουνίου στάθηκε στο Σαρένκοβατς, στη γραμμή της 3ης Στρατιάς, και στις 25 Ιουνίου προχώρησε μαζί της ανατολικά του Ίστιπ, ως τη Σασαβαρλίγια.",
-   "strength_el": "Μία από τις τέσσερις ταξιαρχίες της Μαυροβουνιανής Μεραρχίας, που είχε συνολικά ≈ 10.000 άνδρες (κατά τη σερβική επίσημη ιστορία ≈ 13.000)"
+   "full_en": "2nd Brigade of the Montenegrin Division",
+   "parent_en": "Montenegrin Division; detached to the Serbian 3rd Army",
+   "origin_en": "It was detached from the Montenegrin Division and given to the Serbian 3rd Army, which held the line facing Štip.",
+   "role_en": "From 19 June it stood at Šarenkovac, on the line of the 3rd Army, and on 25 June advanced with it east of Štip, as far as Sasavarlija.",
+   "strength_en": "One of the four brigades of the Montenegrin Division, which had ≈ 10,000 men in all (≈ 13,000 according to the official Serbian history)"
   },
   "sr_mne": {
-   "full_el": "Μαυροβουνιανή Μεραρχία",
-   "parent_el": "Στρατηγική εφεδρεία της σερβικής Ανώτατης Διοίκησης· από τις 17 Ιουνίου με τη σερβική 1η Στρατιά",
-   "commander_el": "Ταξίαρχος σερδάρης Γιάνκο Βούκοτιτς",
-   "strength_el": "≈ 10.000 άνδρες (κατά τη σερβική επίσημη ιστορία ≈ 13.000)",
-   "origin_el": "Στάλθηκε από το Μαυροβούνιο ως σύμμαχος της Σερβίας και περίμενε σε εφεδρεία στα Σκόπια· στις 17 Ιουνίου ξεκίνησε για το Κουμάνοβο.",
-   "role_el": "Μια ταξιαρχία της ενίσχυσε τη Μοράβα ΙΙ στη ράχη Ράιτσανι. Στις 22–23 Ιουνίου η μεραρχία πέρασε από το Πασάτζικοβο και την Πρέσεκα ως το Μπεζίκοβο· στις 26 Ιουνίου η βουλγαρική δεξιά πτέρυγα την έδιωξε από τα υψώματα της Ντούλιτσας."
+   "full_en": "Montenegrin Division",
+   "parent_en": "Strategic reserve of the Serbian Supreme Command; from 17 June with the Serbian 1st Army",
+   "commander_en": "Brigadier Serdar Janko Vukotić",
+   "strength_en": "≈ 10,000 men (≈ 13,000 according to the official Serbian history)",
+   "origin_en": "It was sent from Montenegro as Serbia's ally and waited in reserve at Skopje; on 17 June it set out for Kumanovo.",
+   "role_en": "One of its brigades reinforced the Morava II on the Rajčani ridge. On 22–23 June the division passed through Pašadžikovo and Preseka to Bezikovo; on 26 June the Bulgarian right wing drove it off the Dulica heights."
   }
  },
  "sources": [
   {
-   "title": "Vojna enciklopedija, 2η έκδ., Βελιγράδι 1970: «Брегалничка битка – 30. VI–9. VII 1913» (αναδημοσίευση ΣΥΜΠΟΡ)",
+   "title": "Vojna enciklopedija, 2nd ed., Belgrade 1970: “Battle of the Bregalnica – 30 June–9 July 1913” (reprinted by SYMPOR)",
    "url": "https://www.subnor.org.rs/bregalnicka-bitka-30-vi-9-vii-1913"
   },
   {
-   "title": "bg.wikipedia: Брегалнишка битка",
-   "url": "https://bg.wikipedia.org/wiki/Брегалнишка_битка"
+   "title": "bg.wikipedia: Bregalnishka bitka",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D1%80%D0%B5%D0%B3%D0%B0%D0%BB%D0%BD%D0%B8%D1%88%D0%BA%D0%B0_%D0%B1%D0%B8%D1%82%D0%BA%D0%B0"
   },
   {
-   "title": "bg.wikipedia: Битка при Криволак (1913), κατά Филипов 1941",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Криволак_(1913)"
+   "title": "bg.wikipedia: Battle of Krivolak (1913), after Filipov 1941",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9A%D1%80%D0%B8%D0%B2%D0%BE%D0%BB%D0%B0%D0%BA_(1913)"
   },
   {
-   "title": "sr.wikipedia: Брегалничка битка",
-   "url": "https://sr.wikipedia.org/wiki/Брегалничка_битка"
+   "title": "sr.wikipedia: Bregalnička bitka",
+   "url": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B5%D0%B3%D0%B0%D0%BB%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B1%D0%B8%D1%82%D0%BA%D0%B0"
   },
   {
-   "title": "sr.wikipedia: Радомир Путник (κατά Σκόκο 1985)",
-   "url": "https://sr.wikipedia.org/wiki/Радомир_Путник"
+   "title": "sr.wikipedia: Radomir Putnik (after Skoko 1985)",
+   "url": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BE%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%BD%D0%B8%D0%BA"
   },
   {
-   "title": "mk.wikipedia: Битка кај Брегалница",
-   "url": "https://mk.wikipedia.org/wiki/Битка_кај_Брегалница"
+   "title": "mk.wikipedia: Bitka kaj Bregalnica",
+   "url": "https://mk.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BA%D0%B0%D1%98_%D0%91%D1%80%D0%B5%D0%B3%D0%B0%D0%BB%D0%BD%D0%B8%D1%86%D0%B0"
   },
   {
-   "title": "ru.wikipedia: Брегальницкое сражение",
-   "url": "https://ru.wikipedia.org/wiki/Брегальницкое_сражение"
+   "title": "ru.wikipedia: Bregalynitskoe srazhenie",
+   "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B5%D0%B3%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D0%BA%D0%BE%D0%B5_%D1%81%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5"
   },
   {
    "title": "en.wikipedia: Battle of Bregalnica",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Bregalnica"
   },
   {
-   "title": "bg.wikipedia: Четвърта армия (Царство България)",
-   "url": "https://bg.wikipedia.org/wiki/Четвърта_армия"
+   "title": "bg.wikipedia: Chetvarta armiya (Tsarstvo Balgariya)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%A7%D0%B5%D1%82%D0%B2%D1%8A%D1%80%D1%82%D0%B0_%D0%B0%D1%80%D0%BC%D0%B8%D1%8F"
   },
   {
-   "title": "bg.wikipedia: Битка при Калиманци",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Калиманци"
+   "title": "bg.wikipedia: Bitka pri Kalimantsi",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9A%D0%B0%D0%BB%D0%B8%D0%BC%D0%B0%D0%BD%D1%86%D0%B8"
   },
   {
-   "title": "bg.wikipedia: Осма пехотна тунджанска дивизия",
-   "url": "https://bg.wikipedia.org/wiki/Осма_пехотна_тунджанска_дивизия"
+   "title": "bg.wikipedia: Osma pehotna tundzhanska diviziya",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9E%D1%81%D0%BC%D0%B0_%D0%BF%D0%B5%D1%85%D0%BE%D1%82%D0%BD%D0%B0_%D1%82%D1%83%D0%BD%D0%B4%D0%B6%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D0%B4%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D1%8F"
   },
   {
-   "title": "bg.wikipedia: Султан тепе",
-   "url": "https://bg.wikipedia.org/wiki/Султан_тепе"
+   "title": "bg.wikipedia: Sultan tepe",
+   "url": "https://bg.wikipedia.org/wiki/%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BD_%D1%82%D0%B5%D0%BF%D0%B5"
   },
   {
-   "title": "bg.wikipedia: Редки буки",
-   "url": "https://bg.wikipedia.org/wiki/Редки_буки"
+   "title": "bg.wikipedia: Redki buki",
+   "url": "https://bg.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B4%D0%BA%D0%B8_%D0%B1%D1%83%D0%BA%D0%B8"
   },
   {
-   "title": "mk.wikipedia: Рајчанска Купа",
-   "url": "https://mk.wikipedia.org/wiki/Рајчанска_Купа"
+   "title": "mk.wikipedia: Rajčanska Kupa",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A0%D0%B0%D1%98%D1%87%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D0%9A%D1%83%D0%BF%D0%B0"
   },
   {
-   "title": "turnimedakinisam.mk: διαδρομή Σάσα–Κίτκα–Τσάρεβ Βρχ",
+   "title": "turnimedakinisam.mk: the Sasa–Kitka–Carev Vrh route",
    "url": "https://turnimedakinisam.mk/?p=10616"
   },
   {
-   "title": "OpenStreetMap (Nominatim, Overpass): χωριά, κορυφές και ποτάμια",
+   "title": "OpenStreetMap (Nominatim, Overpass): villages, peaks and rivers",
    "url": "https://www.openstreetmap.org"
   }
- ],
- "date_notes": "Το events.json δίνει για το w2_bregalnica 17–25 Ιουνίου π.η. Η βουλγαρική Wikipedia, η Vojna enciklopedija (30 Ιουνίου–9 Ιουλίου ν.η.) και η ρωσική Wikipedia κλείνουν τη μάχη στις 26 Ιουνίου π.η. (9 Ιουλίου ν.η.), όταν οι Σέρβοι μπήκαν στο Ράντοβις χωρίς επαφή με τους Βουλγάρους· η αγγλική Wikipedia σταματά στις 8 Ιουλίου ν.η. (25 Ιουνίου π.η.), την ημέρα που η σερβική 3η Στρατιά μπήκε στις άδειες θέσεις του Ίστιπ. Η ιστορία ακολουθεί τις 17–26 Ιουνίου· το events.json δεν αλλάχτηκε. Η επίθεση άρχισε γύρω στις 2 τα ξημερώματα της 17ης (Vojna enciklopedija· η σερβική Wikipedia: πέρασμα του ποταμού στη 1 και χτύπημα στις 2.10), δηλαδή τη νύχτα της 16ης προς 17η, σε συμφωνία με το w2_bulgarian_attack (16 Ιουνίου). Ο Σάββοφ αντικαταστάθηκε από τον Ράντκο Δημητρίεφ στις 19 Ιουνίου π.η. κατά τη Vojna enciklopedija (2 Ιουλίου ν.η.) και στις 20 Ιουνίου κατά τη βουλγαρική Wikipedia. Η Κίτκα πέφτει στις 22 Ιουνίου κατά τη Vojna enciklopedija (5 Ιουλίου ν.η.)· η βουλγαρική Wikipedia γράφει «22 και 23 Ιουνίου». Το Ίστιπ: η Vojna enciklopedija λέει ότι οι Βούλγαροι άρχισαν να το αφήνουν το μεσημέρι της 24ης· η βουλγαρική Wikipedia ότι η 8η Μεραρχία έφυγε τη νύχτα 24 προς 25 Ιουνίου. Η ρωσική Wikipedia έχει λάθη (π.χ. «η Δρίνου και η Σουμαντία κατέλαβαν το Πιρότ») και δεν χρησιμοποιήθηκε για γεγονότα.",
- "notes": "Βασική πηγή για τις θέσεις των μεραρχιών μέρα με τη μέρα είναι το λήμμα της γιουγκοσλαβικής Vojna enciklopedija (1970), με ημερομηνίες νέου ημερολογίου που εδώ έγιναν π.η. (ν.η. − 13). Για τη βουλγαρική πλευρά χρησιμοποιήθηκαν η βουλγαρική Wikipedia (Брегалнишка битка) και το λήμμα για το Κριβολάκ, που στηρίζεται στην επίσημη ιστορία του Φιλίποφ (1941). Κατά προσέγγιση (approx) είναι τα υψώματα χωρίς καταχώριση σε χάρτες: Γιέζεβο (492), Σρέντνι Ριντ, Σαρένκοβατς, Ρούγιεν (701), ύψωμα 550, Κάλα (798), Γκόριτσα (392), ερείπια Σέομπα, Ρέτκι Μπούκι, Κίτκα και Μπάνια Τσούκα· τοποθετήθηκαν από τις σχετικές θέσεις που δίνουν οι πηγές ανάμεσα σε πραγματικά χωριά. Η ράχη Ράιτσανι μπήκε στο βόρειο χείλος της Ράιτσανσκα Κούπα (mk.wiki). Το Όρλο Μπαΐρ ταυτίστηκε με το ύψωμα Όρλοβο Μπρντο (534 μ.) του OSM, βορειοανατολικά του Κριβολάκ. Η Κίτκα του Οσόγκοβο δεν υπάρχει στο OSM: μπήκε στην κορυφογραμμή νοτιοανατολικά του Τσάρεβ Βρχ (Σουλτάν Τεπέ), 4 χλμ. από αυτό, όπως τη δίνει ορειβατικός οδηγός (Σάσα–Κίτκα–Τσάρεβ Βρχ)· άλλες κορυφές με το ίδιο όνομα (Κοζιάκ, Κρίβα Παλάνκα, Σκόπια) δεν σχετίζονται. Οι Μακεδονοαδριανουπολίτες σχεδιάζονται στη μέση της γραμμής Κίτκα–Πασάτζικοβο. Σχηματικά είναι: οι μέτωπα (χαράχτηκαν από τα χωριά και τα υψώματα που ονομάζει η Vojna enciklopedija), οι θέσεις σε lon/lat (8η Μεραρχία στο προγεφύρωμα, 2η Θρακική πριν από το Κριβολάκ και βόρεια του Ίστιπ στο «Τσερβίλοβο» της bg.wiki, που δεν εντοπίστηκε, Δρίνου στον δρόμο Ίστιπ–Ράντοβις, απόσπασμα Ουντόβου), οι διαδρομές υποχώρησης της 8ης και της 2ης Μεραρχίας μετά το Ίστιπ (ο Σκόκο γράφει μόνο «προς το Πέχτσεβο και τη Στρώμνιτσα») και η μονάδα που μπήκε στο Ράντοβις (οι πηγές δεν τη λένε· σχεδιάζεται η Μοράβα Ι, που ήταν νοτιότερα). Η «Τμήματα 7ης Μεραρχίας» είναι η νότια πτέρυγα της μεραρχίας που χτύπησε Σαρένκοβατς και Ρούγιεν, ενώ το κύριο σώμα (13ο και 26ο Σύνταγμα) ήταν στο Ντρένακ. Η σύνθεση της δύναμης που πήρε το Ούντοβο διαφέρει: «δύο ταξιαρχίες» (Vojna enciklopedija), η 3η Ταξιαρχία της 7ης Μεραρχίας (bg.wiki, Брегалнишка битка) ή η 2η Ταξιαρχία της 2ης Μεραρχίας με το 11ο Σύνταγμα (bg.wiki, Криволак)· γι' αυτό σχεδιάζεται ως «Απόσπ. Ουντόβου». Η Vojna enciklopedija γράφει ότι η ίδια δύναμη πήρε και τη Γευγελή, που την κατέλαβε η 3η Ταξιαρχία της 3ης Μεραρχίας της 2ης Στρατιάς (βλ. ιστορία Κιλκίς–Λαχανά). Η Μεραρχία Ιππικού στις 17 Ιουνίου ήταν στο «Μπάρμπαρεβο», που δεν εντοπίστηκε· σχεδιάζεται στο Σούντικ, όπου βοηθούσε την αριστερή πτέρυγα της Δρίνου. Το Πόνικβα (κ. 1298) της Vojna enciklopedija ταυτίστηκε με την τοποθεσία Πόνικβα του OSM. Οι αριθμοί: 1.200 αιχμάλωτοι στο Ρούγιεν, 4.600 απώλειες της 7ης Μεραρχίας, 209 νεκροί και 1.018 τραυματίες της Σουμαντίας στο Ντρένακ, 483 απώλειες των Μακεδονοαδριανουπολιτών (Vojna enciklopedija, bg.wiki)· στο Κριβολάκ 3.470 στρατιώτες και 40 αξιωματικοί της Τίμοκ, περίπου 2.900 αιχμάλωτοι και 18 πυροβόλα κατά τους Βουλγάρους, 2.100 βουλγαρικές απώλειες. Τα σύνολα: σερβικά 16.620 με περίπου 3.000 νεκρούς (Hall, μέσω Wikipedia) ή 16.200 νεκροί και τραυματίες, από τους οποίους 11.350 στην 3η Στρατιά (Vojna enciklopedija)· βουλγαρικά πάνω από 20.000 (Hall) ή περίπου 25.000 (Vojna enciklopedija). Η δύναμη της 4ης Στρατιάς: 116.000 με 210 πυροβόλα (bg.wiki). Σχετικές κάρτες και ιστορίες: w2_bregalnica, kalimantsi (που αρχίζει στις 3 Ιουλίου με τις ίδιες ταυτότητες μονάδων για τις κοινές μεραρχίες)."
+ ]
 }

@@ -3,7 +3,7 @@
    symbols, the printed dates and the Events list, and sets the span of the dock. */
 'use strict';
 
-let WAR = '1';            // every load opens on the First Balkan War (the choice is not remembered: an older playback stored "both wars")
+let WAR = '1';            // every load opens on the First Balkan War (the choice is not remembered)
 if (!['all', '1', '2'].includes(WAR)) WAR = '1';
 // Old Style dates as printed: the First war ends with the Treaty of London (17/30 May 1913),
 // the Second starts on 16/29 June 1913
@@ -53,10 +53,10 @@ function initWar(){
   const bar = $('#warbar');
   if (bar){
     // collapsed: one pill with the current choice; open: the three choices
-    bar.innerHTML = `<button class="wb-cur" type="button" title="Διάλεξε ποιον πόλεμο θα δεις" aria-haspopup="menu"><span id="wbCur"></span><svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg></button>` +
-      `<div class="wb-opts"><button data-war="all" title="Και οι δύο πόλεμοι">Και οι δύο πόλεμοι</button>` +
-      `<button data-war="1" title="Οκτώβριος 1912 – Μάιος 1913: η Βαλκανική Συμμαχία κατά της Οθωμανικής Αυτοκρατορίας"><b>Α΄</b> Βαλκανικός Πόλεμος <span>1912–13</span></button>` +
-      `<button data-war="2" title="Ιούνιος – Ιούλιος 1913: η Βουλγαρία κατά Σερβίας, Ελλάδας, Ρουμανίας και Οθωμανών"><b>Β΄</b> Βαλκανικός Πόλεμος <span>1913</span></button></div>`;
+    bar.innerHTML = `<button class="wb-cur" type="button" title="Choose which war to show" aria-haspopup="menu"><span id="wbCur"></span><svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg></button>` +
+      `<div class="wb-opts"><button data-war="all" title="Both wars">Both wars</button>` +
+      `<button data-war="1" title="October 1912 – May 1913: the Balkan League against the Ottoman Empire"><b>First</b> Balkan War <span>1912–13</span></button>` +
+      `<button data-war="2" title="June – July 1913: Bulgaria against Serbia, Greece, Romania and the Ottomans"><b>Second</b> Balkan War <span>1913</span></button></div>`;
     bar.querySelector('.wb-cur').onclick = e => { e.stopPropagation(); if (typeof tlPopClose === 'function') tlPopClose(); bar.classList.toggle('open'); };
     bar.querySelectorAll('[data-war]').forEach(b => b.onclick = e => { e.stopPropagation(); setWar(b.dataset.war); if (typeof viewHomeIfClose === 'function') viewHomeIfClose(); bar.classList.remove('open'); });
     document.addEventListener('pointerdown', e => { if (!bar.contains(e.target)) bar.classList.remove('open'); });
@@ -65,12 +65,10 @@ function initWar(){
 }
 function setWar(w, quiet){
   WAR = ['1', '2'].includes(String(w)) ? String(w) : 'all';
-  sessionStorage.removeItem('bw.war2');
   document.body.dataset.war = WAR;
   $$('#warbar [data-war]').forEach(b => b.classList.toggle('on', b.dataset.war === WAR));
-  // the words after the numeral sit in their own span, so a narrow dock can show the numeral alone (timeline.css)
-  const cur = $('#wbCur'); if (cur) cur.innerHTML = WAR === '1' ? '<b>Α΄</b><span> Βαλκανικός Πόλεμος</span>' : WAR === '2' ? '<b>Β΄</b><span> Βαλκανικός Πόλεμος</span>'
-    : '<b class="wb-both">Α΄+Β΄</b><span>Και οι δύο πόλεμοι</span>';     // the short form shows only where the numeral stands alone
+  // the words after the first sit in their own span, so a narrow dock can show the first alone (timeline.css)
+  const cur = $('#wbCur'); if (cur) cur.innerHTML = WAR === 'all' ? '<b>Both</b><span> wars</span>' : `<b>${WAR === '1' ? 'First' : 'Second'}</b><span> Balkan War</span>`;
   applyWar();
   // the dock spans the war now chosen (idle: rebuilt here; playing: playOpen respans it)
   if (typeof PLAYBACK !== 'undefined'){

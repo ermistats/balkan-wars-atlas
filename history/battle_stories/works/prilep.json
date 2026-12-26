@@ -4,7 +4,7 @@
   {
    "id": "w_babuna_line",
    "kind": "trench",
-   "name_el": "Θέση της Μπαμπούνας (Πλέτβαρ–Κρστετς–Πρίσαντ–Μούκος)",
+   "name_en": "Babuna position (Pletvar–Krstec–Prisad–Mukos)",
    "side": "turkish",
    "path": [
     [
@@ -33,27 +33,27 @@
     ]
    ],
    "material": "mixed",
-   "built_el": "Από τις 14 Οκτωβρίου 1912, με διαταγή του Ζεκί πασά να οχυρωθούν τα περάσματα Πρίσαντ και Πλέτβαρ",
-   "garrison_el": "Ε΄ Σώμα: 13η Μεραρχία (Πλέτβαρ–Κρστετς), 15η Μεραρχία (Πρίσαντ–Μούκος)",
-   "desc_el": "Η θέση του Ε΄ Σώματος στη ράχη της Μπαμπούνας, περίπου 10 χλμ.: Πλέτβαρ–Κόζιακ (1.745)–Κρστετς–φυλάκιο Πρίσαντ–Μούκος (1.445). Ο Πράις γράφει για χαρακώματα και πέτρινους τοίχους· η σερβική ιστορία για μία μόνο, ελλιπή, αμυντική ζώνη.",
+   "built_en": "From 14 October 1912, on Zeki Pasha's order to fortify the Prisad and Pletvar passes",
+   "garrison_en": "V Corps: 13th Division (Pletvar–Krstec), 15th Division (Prisad–Mukos)",
+   "desc_en": "The position of V Corps on the Babuna ridge, about 10 km: Pletvar–Kozjak (1,745)–Krstec–Prisad post–Mukos (1,445). Price writes of trenches and stone walls; the Serbian history of only a single, incomplete defensive zone.",
    "fate": [
     {
      "step": 5,
      "state": "damaged",
      "by": "serbian",
-     "note_el": "Το 2ο Σύνταγμα παίρνει τη Βιόριλα και το Κρστετς στις 21 Οκτωβρίου."
+     "note_en": "The 2nd Regiment takes Viorila and Krstec on 21 October."
     },
     {
      "step": 8,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Το απόγευμα της 22ας πέφτουν το στενό και το φυλάκιο του Πρίσαντ."
+     "note_en": "On the afternoon of the 22nd the Prisad defile and post fall."
     },
     {
      "step": 9,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Στις 10:00 της 23ης οι Οθωμανοί αφήνουν και το Πλέτβαρ."
+     "note_en": "At 10:00 on the 23rd the Ottomans leave Pletvar too."
     }
    ],
    "certain": false,
@@ -62,7 +62,7 @@
   {
    "id": "w_mukos_1200",
    "kind": "trench",
-   "name_el": "Οχυρωμένο ύψωμα 1200 (Μάλι Μούκος)",
+   "name_en": "Fortified height 1200 (Mali Mukos)",
    "side": "turkish",
    "path": [
     [
@@ -79,13 +79,13 @@
     ]
    ],
    "material": "mixed",
-   "desc_el": "Προκεχωρημένο ύψωμα μπροστά από την κύρια γραμμή, που κατά τον Πράις οι Οθωμανοί είχαν οχυρώσει με διαδοχικές σειρές χαρακωμάτων. Το κρατούσε το 44ο Σύνταγμα· όταν το Σύνταγμα έφυγε για τη Μπόρουλα τη νύχτα της 21ης προς 22α, οι Σέρβοι ανέβηκαν αμαχητί.",
+   "desc_en": "An advanced height in front of the main line, which according to Price the Ottomans had fortified with successive lines of trenches. The 44th Regiment held it; when the Regiment left for Borula on the night of the 21st–22nd, the Serbs climbed it without a fight.",
    "fate": [
     {
      "step": 6,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Την αυγή της 22ας Οκτωβρίου σερβικά τμήματα ανεβαίνουν αμαχητί στο 1200."
+     "note_en": "At dawn on 22 October Serbian units climb to 1200 without a fight."
     }
    ],
    "certain": false,
@@ -94,20 +94,20 @@
   {
    "id": "w_prisad_karaula",
    "kind": "blockhouse",
-   "name_el": "Φυλάκιο του Πρίσαντ",
+   "name_en": "Prisad post",
    "side": "turkish",
    "at": "prisad_pass",
    "shape": "square",
    "size_m": 15,
    "face_deg": 20,
-   "garrison_el": "Από τη νύχτα της 21ης Οκτωβρίου, το 1ο Τάγμα του 45ου Συντάγματος",
-   "desc_el": "Το οθωμανικό φυλάκιο (καραούλι) στο πέρασμα του Πρίσαντ, πάνω στον δρόμο Βελεσών–Περλεπέ, κέντρο της άμυνας της Μπαμπούνας. Ήταν ο στόχος της μετωπικής επίθεσης του 1ου σερβικού Συντάγματος· το πήρε το 4ο Σύνταγμα το απόγευμα της 22ας Οκτωβρίου.",
+   "garrison_en": "From the night of 21 October, the 1st Battalion of the 45th Regiment",
+   "desc_en": "The Ottoman guard post (karakol) on the Prisad pass, on the Veles–Prilep road, the centre of the Babuna defence. It was the objective of the frontal attack of the Serbian 1st Regiment; the 4th Regiment took it on the afternoon of 22 October.",
    "fate": [
     {
      "step": 8,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Το 4ο Σύνταγμα τρέπει σε φυγή το 1ο Τάγμα του 45ου και παίρνει το φυλάκιο."
+     "note_en": "The 4th Regiment puts the 1st Battalion of the 45th to flight and takes the post."
     }
    ],
    "certain": false,
@@ -116,21 +116,21 @@
   {
    "id": "w_pletvar_karaula",
    "kind": "blockhouse",
-   "name_el": "Φυλάκιο του Πλέτβαρ",
+   "name_en": "Pletvar post",
    "side": "turkish",
    "at": "pletvar",
    "shape": "square",
    "size_m": 15,
    "face_deg": 60,
-   "guns_el": "Μία πεδινή πυροβολαρχία",
-   "garrison_el": "Ένα τάγμα του 38ου Συντάγματος",
-   "desc_el": "Το φυλάκιο στο πέρασμα του Πλέτβαρ, στο νότιο άκρο της γραμμής, όπου στεκόταν ένα τάγμα του 38ου Συντάγματος με μια πεδινή πυροβολαρχία. Η εμπροσθοφυλακή του σερβικού ιππικού το πλησίασε στις 20 Οκτωβρίου· οι Οθωμανοί το άφησαν στις 10:00 της 23ης.",
+   "guns_en": "One field battery",
+   "garrison_en": "One battalion of the 38th Regiment",
+   "desc_en": "The post on the Pletvar pass, at the southern end of the line, where a battalion of the 38th Regiment stood with a field battery. The Serbian cavalry advance guard approached it on 20 October; the Ottomans left it at 10:00 on the 23rd.",
    "fate": [
     {
      "step": 9,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Οι Οθωμανοί αφήνουν το Πλέτβαρ προς τη Λενίστε."
+     "note_en": "The Ottomans leave Pletvar for Lenište."
     }
    ],
    "certain": false,
@@ -139,20 +139,20 @@
   {
    "id": "w_bat_avdi_han",
    "kind": "battery",
-   "name_el": "Πυροβολαρχίες στο Χάνι του Αβδή πασά",
+   "name_en": "Batteries at Abdi Pasha's Han",
    "side": "turkish",
    "at": "avdi_han",
    "shape": "crescent",
    "size_m": 80,
    "face_deg": 20,
-   "guns_el": "Μία ταχυβόλα ορειβατική πυροβολαρχία τριών πυροβόλων και μία κοινή ορειβατική",
-   "desc_el": "Στον δρόμο, στο Χάνι του Αβδή πασά, στάθηκε το 44ο Σύνταγμα με δύο ορειβατικές πυροβολαρχίες. Ο Πράις, που ανέβηκε στο πέρασμα, γράφει ότι τα πυροβόλα στο οροπέδιο της κορυφής έβαλλαν με βολιδοφόρα πάνω στις σερβικές φάλαγγες της ανηφόρας.",
+   "guns_en": "One quick-firing mountain battery of three guns and one ordinary mountain battery",
+   "desc_en": "On the road, at Abdi Pasha's Han, the 44th Regiment took post with two mountain batteries. Price, who went up to the pass, writes that the guns on the summit plateau were firing shrapnel onto the Serbian columns on the ascent.",
    "fate": [
     {
      "step": 8,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Η θέση πέφτει μαζί με το στενό του Πρίσαντ."
+     "note_en": "The position falls together with the Prisad defile."
     }
    ],
    "certain": false,
@@ -161,20 +161,20 @@
   {
    "id": "w_markovi_kuli",
    "kind": "castle",
-   "name_el": "Πύργοι του Μάρκου (Μάρκοβι Κούλι)",
+   "name_en": "Marko's Towers",
    "side": "turkish",
    "at": "markovi_kuli",
    "shape": "irregular",
    "size_m": 400,
    "material": "stone",
-   "built_el": "13ος–14ος αιώνας· τείχη από ασβεστόλιθο πάχους περίπου ενός μέτρου, ακρόπολη και κάτω πόλη 3,6 εκταρίων",
-   "desc_el": "Το μεσαιωνικό φρούριο πάνω από τον Περλεπέ, ερειπωμένο το 1912. Στις 23 Οκτωβρίου ο Ζεκί πασάς όρισε θέση κάλυψης από τη μονή Τρεσκάβετς ως τους Πύργους· μάχη εκεί δεν αναφέρεται. Το πρωί της 24ης εκεί στάθηκε το σερβικό 2ο Σύνταγμα.",
+   "built_en": "13th–14th century; limestone walls about one metre thick, citadel and lower town of 3.6 hectares",
+   "desc_en": "The medieval fortress above Prilep, in ruins in 1912. On 23 October Zeki Pasha designated a covering position from the Treskavec monastery to the Towers; no fighting is reported there. On the morning of the 24th the Serbian 2nd Regiment stood there.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Οι Οθωμανοί συμπτύσσονται στο Αλίντσι· η πόλη και τα υψώματά της περνούν στους Σέρβους."
+     "note_en": "The Ottomans withdraw to Alinci; the town and its heights pass to the Serbs."
     }
    ],
    "certain": true,
@@ -183,7 +183,7 @@
   {
    "id": "w_alinci_line",
    "kind": "trench",
-   "name_el": "Θέση του Αλίντσι (Τσουτσούλινο–Όμετ)",
+   "name_en": "Alinci position (Cuculino–Omet)",
    "side": "turkish",
    "path": [
     [
@@ -208,21 +208,21 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "Ε΄ Σώμα, 18.172 άνδρες με 27 πυροβόλα: 15η Μεραρχία δυτικά του δρόμου, 13η ανατολικά",
-   "desc_el": "Η θέση του Ε΄ Σώματος στη ράχη του Αλίντσι, 15 χλμ. νότια του Περλεπέ, πίσω από τις βαλτώδεις όχθες της Μπεράβιτσας και με καθαρό πεδίο βολής στον κάμπο. Ο Πράις γράφει για οθωμανικά χαρακώματα· η σερβική ιστορία την περιγράφει ως φυσική θέση.",
+   "garrison_en": "V Corps, 18,172 men with 27 guns: 15th Division west of the road, 13th to the east",
+   "desc_en": "The position of V Corps on the Alinci ridge, 15 km south of Prilep, behind the marshy banks of the Beravica and with a clear field of fire over the plain. Price writes of Ottoman trenches; the Serbian history describes it as a natural position.",
    "from_step": 10,
    "fate": [
     {
      "step": 10,
      "state": "built",
      "by": "turkish",
-     "note_el": "Το Ε΄ Σώμα πιάνει τη ράχη το απόγευμα της 23ης Οκτωβρίου."
+     "note_en": "V Corps takes up the ridge on the afternoon of 23 October."
     },
     {
      "step": 12,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Στις 15:00 της 24ης το 6ο πήρε το Όμετ, το 4ο το Κόμπελ και το 17ο το Γκάλαμνικ."
+     "note_en": "At 15:00 on the 24th the 6th took Omet, the 4th Kobel and the 17th Galamnik."
     }
    ],
    "certain": false,
@@ -231,21 +231,21 @@
   {
    "id": "w_bat_kobel",
    "kind": "battery",
-   "name_el": "Πυροβολαρχίες του Κόμπελ",
+   "name_en": "Kobel batteries",
    "side": "turkish",
    "at": "kobel",
    "shape": "crescent",
    "size_m": 80,
    "face_deg": 10,
-   "guns_el": "Μία ορειβατική πυροβολαρχία στο Κόμπελ και μία πεδινή στο διάσελο Κόμπελ–Όμετ",
-   "desc_el": "Μια ορειβατική πυροβολαρχία στο Κόμπελ και μια πεδινή στο διάσελο Κόμπελ–Όμετ, δυτικά του δρόμου. Γύρω στις 11:00 της 24ης Οκτωβρίου οι οθωμανικές πυροβολαρχίες χτύπησαν από 4 χλμ. τη Δρίνο Ι στον κάμπο.",
+   "guns_en": "One mountain battery at Kobel and one field battery on the Kobel–Omet saddle",
+   "desc_en": "A mountain battery at Kobel and a field battery on the Kobel–Omet saddle, west of the road. At about 11:00 on 24 October the Ottoman batteries fired from 4 km on the Drina I in the plain.",
    "from_step": 10,
    "fate": [
     {
      "step": 12,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Το 4ο Σύνταγμα παίρνει το Κόμπελ· στο Αλίντσι οι Οθωμανοί αφήνουν τρία πυροβόλα και ένα πολυβόλο."
+     "note_en": "The 4th Regiment takes Kobel; at Alinci the Ottomans leave three guns and a machine gun."
     }
    ],
    "certain": false,
@@ -254,7 +254,7 @@
   {
    "id": "w_serb_1201",
    "kind": "trench",
-   "name_el": "Σερβικά ορύγματα στο διάσελο του 1201",
+   "name_en": "Serbian trenches on the 1201 saddle",
    "side": "serbian",
    "path": [
     [
@@ -271,7 +271,7 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Το 3ο σερβικό Σύνταγμα, που βρέθηκε το βράδυ της 21ης Οκτωβρίου σε διάσελο βορειοανατολικά του υψώματος 1201, οχυρώθηκε εκεί μέσα στη νύχτα και έστησε προφυλακές.",
+   "desc_en": "The Serbian 3rd Regiment, which on the evening of 21 October found itself on a saddle north-east of height 1201, entrenched there during the night and set up outposts.",
    "from_step": 5,
    "fate": [
     {
@@ -284,22 +284,21 @@
    "src": "velikirat.rs (JNA 1959)"
   }
  ],
- "notes_el": "Πηγές: η επίσημη σερβική ιστορία (1959) για τη διάταξη στη Μπαμπούνα και στο Αλίντσι, με ημερομηνίες του νέου ημερολογίου (3–6 Νοεμβρίου = 21–24 Οκτωβρίου π.η.), και ο Πράις, που ανέβηκε στο πέρασμα και γράφει για χαρακώματα και πέτρινους τοίχους και για οχυρωμένο ύψωμα 1200 μπροστά από την κύρια γραμμή. Η σερβική ιστορία δεν περιγράφει τεχνικά έργα στη Μπαμπούνα (αναφέρει μόνο έναν λόχο σκαπανέων ανά μεραρχία και μία «ελλιπή» αμυντική ζώνη) ούτε στο Αλίντσι, που το περιγράφει ως φυσική θέση· ο Πράις μιλά για οθωμανικά χαρακώματα και εκεί. Όλες οι γραμμές σχεδιάζονται μέσα από τα υψώματα που ονομάζουν οι πηγές και είναι σχηματικές. Τα φυλάκια (καραούλια) του Πρίσαντ και του Πλέτβαρ μπαίνουν στα σημεία των περασμάτων· η ακριβής θέση, το υλικό και το μέγεθος των κτισμάτων δεν δίνονται (τα 15 μ. είναι εκτίμηση). Η σερβική ιστορία ονομάζει «καραούλι του Αβδή πασά» το φυλάκιο που κράτησε το 1ο Τάγμα του 45ου· εδώ ταυτίζεται με το φυλάκιο του Πρίσαντ, όπως στο κείμενο της αφήγησης. Οι θέσεις οθωμανικών πυροβολαρχιών στο Νεβροκόπ και στο Τσάβα δεν εντοπίστηκαν. Οι Πύργοι του Μάρκου: θέση από την αγγλική Βικιπαίδεια, μέγεθος από την έκταση του χώρου στον ανοιχτό χάρτη (περίπου 400 × 230 μ.)· καμία πηγή δεν αναφέρει μάχη στο φρούριο. Η μονή Τρεσκάβετς, το άλλο άκρο της θέσης κάλυψης, δεν ήταν οχύρωση και δεν σχεδιάζεται. Τα μεγέθη των πυροβολαρχιών (80 μ.) είναι εκτιμήσεις.",
  "sources": [
   {
-   "title": "Први балкански рат 1912–1913, књ. 1 (Историјски институт ЈНА, 1959): Напредовање српске Прве армије (турски положаји на Бабуни)",
+   "title": "Prvi balkanski rat 1912–1913, knj. 1 (Istorijski institut JNA, 1959): Napredovanje srpske Prve armije (turski položaji na Babuni)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/napredovanje-srpske-prve-armije/"
   },
   {
-   "title": "Ibid.: Борбе на Бабуни 3 и 4 новембра",
+   "title": "Ibid.: Borbe na Babuni 3 i 4 novembra",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/borbe-na-babuni-3-i-4-novembra/"
   },
   {
-   "title": "Ibid.: Ослобођење Прилепа (Тресковац – Марков град)",
+   "title": "Ibid.: Oslobođenje Prilepa (Treskovac – Markov grad)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/oslobodjenje-prilepa/"
   },
   {
-   "title": "Ibid.: Подилажење српских трупа алиначким положајима",
+   "title": "Ibid.: Podilaženje srpskih trupa alinačkim položajima",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/bitoljska-operacija/podilazenje-srpskih-trupa-alinackim-polozajima/"
   },
   {
@@ -311,7 +310,7 @@
    "url": "https://en.wikipedia.org/wiki/Markovi_Kuli"
   },
   {
-   "title": "OpenStreetMap / Nominatim (Маркови Кули)",
+   "title": "OpenStreetMap / Nominatim (Markovi Kuli)",
    "url": "https://nominatim.openstreetmap.org/"
   }
  ]

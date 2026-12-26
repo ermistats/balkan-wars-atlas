@@ -4,7 +4,7 @@
   {
    "id": "w_tr_4corps_trenches",
    "kind": "trench",
-   "name_el": "Χαρακώματα του Δ΄ Σώματος ανατολικά του Λουλέ Μπουργκάς",
+   "name_en": "IV Corps trenches east of Lule Burgas",
    "side": "turkish",
    "path": [
     [
@@ -24,45 +24,45 @@
      41.42
     ]
    ],
-   "desc_el": "Μακριές γραμμές οθωμανικού πεζικού χαρακωμένες στο οροπέδιο πάνω από την πόλη, ενάμισι περίπου χιλιόμετρο ανατολικά, με δύο πυροβολαρχίες. Τις κράτησε το Δ΄ Σώμα ως τις 17 Οκτωβρίου, κάτω από τα πυρά του ανώτερου βουλγαρικού πυροβολικού και με τα πυρομαχικά να τελειώνουν.",
+   "desc_en": "Long lines of Ottoman infantry entrenched on the plateau above the town, about one and a half kilometres to the east, with two batteries. The IV Corps held them until 17 October, under the fire of the superior Bulgarian artillery and with ammunition running out.",
    "fate": [
     {
      "step": 6,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Γύρω στις 3.40 το απόγευμα το Δ΄ Σώμα αρχίζει να υποχωρεί, με τη 1η Μεραρχία στο πλευρό του."
+     "note_en": "At around 3.40 in the afternoon the IV Corps begins to retreat, with the 1st Division on its flank."
     }
    ],
    "certain": false,
-   "src": "Ashmead-Bartlett, Lionel James· διαδρομή σχηματική"
+   "src": "Ashmead-Bartlett, Lionel James; schematic line"
   },
   {
    "id": "w_tr_batteries_karaagac",
    "kind": "battery",
-   "name_el": "Οθωμανικές πυροβολαρχίες στα υψώματα του Καραγάτς",
+   "name_en": "Ottoman batteries on the heights of Karaağaç",
    "side": "turkish",
    "at": "karaagac",
    "shape": "crescent",
    "size_m": 80,
    "face_deg": 270,
    "material": "earth",
-   "guns_el": "36 πυροβόλα, που κυριεύτηκαν στις 16 Οκτωβρίου.",
-   "desc_el": "Οι θέσεις του οθωμανικού πυροβολικού στα υψώματα γύρω από το Καραγάτς, πίσω από τις απότομες όχθες του ρέματος. Η 4η Μεραρχία πέρασε το ρέμα και τις πήρε με τη λόγχη, με βαριές απώλειες· το Β΄ Σώμα κράτησε ανατολικότερα.",
+   "guns_en": "36 guns, captured on 16 October.",
+   "desc_en": "The positions of the Ottoman artillery on the heights around Karaağaç, behind the steep banks of the stream. The 4th Division crossed the stream and took them with the bayonet, with heavy losses; the II Corps held further east.",
    "fate": [
     {
      "step": 3,
      "state": "captured",
      "by": "bulgarian",
-     "note_el": "Η 4η Μεραρχία παίρνει τα 36 πυροβόλα με τη λόγχη."
+     "note_en": "The 4th Division takes the 36 guns with the bayonet."
     }
    ],
    "certain": false,
-   "src": "en.wiki, βουλγαρικές αφηγήσεις· θέση σχηματική"
+   "src": "en.wiki, Bulgarian accounts; schematic position"
   },
   {
    "id": "w_bg_5div_trenches",
    "kind": "trench",
-   "name_el": "Χαρακώματα της 5ης Μεραρχίας ανατολικά του Μπουνάρ Χισάρ",
+   "name_en": "5th Division trenches east of Pınarhisar",
    "side": "bulgarian",
    "path": [
     [
@@ -79,20 +79,19 @@
     ]
    ],
    "from_step": 5,
-   "desc_el": "Χωρίς πυρομαχικά και με πολλούς αξιωματικούς νεκρούς, η 5η Μεραρχία υποχώρησε 6–7 χλμ. στις 17 Οκτωβρίου και οχυρώθηκε στους λόφους ανατολικά του Μπουνάρ Χισάρ. Από εδώ αντεπιτέθηκε τη νύχτα της 18ης προς 19η, και εδώ κράτησε ως την οθωμανική υποχώρηση.",
+   "desc_en": "Out of ammunition and with many officers dead, the 5th Division withdrew 6–7 km on 17 October and dug in on the hills east of Pınarhisar. From here it counter-attacked on the night of 18–19, and here it held until the Ottoman retreat.",
    "fate": [
     {
      "step": 5,
      "state": "built",
      "by": "bulgarian",
-     "note_el": "Σκάβονται μετά την υποχώρηση της 17ης Οκτωβρίου."
+     "note_en": "Dug after the withdrawal of 17 October."
     }
    ],
    "certain": false,
-   "src": "bg.wiki, βουλγαρικές αφηγήσεις· διαδρομή σχηματική"
+   "src": "bg.wiki, Bulgarian accounts; schematic line"
   }
  ],
- "notes_el": "Στο Λουλέ Μπουργκάς δεν υπήρχαν μόνιμες οχυρώσεις· οι δύο στρατοί πολέμησαν σε πρόχειρες θέσεις πεδίου. Σχεδιάζονται μόνο όσες περιγράφουν οι πηγές. Τα οθωμανικά χαρακώματα ανατολικά της πόλης στηρίζονται στον αυτόπτη Άσμιντ-Μπάρτλετ, που είδε από το οροπέδιο το πεζικό χαρακωμένο με δύο πυροβολαρχίες, ενάμισι χιλιόμετρο από την πόλη. Τα επιβεβαιώνει και ο Τζέιμς, που περιγράφει τη μεραρχία του Δ΄ Σώματος να βγαίνει από τα χαρακώματά της μπροστά από το Ούμουρτζα. Η διαδρομή τους περνά σχηματικά από τα υψώματα ανατολικά του Λουλέ Μπουργκάς της ιστορίας. Οι πυροβολαρχίες του Καραγάτς μπήκαν στο χωριό· οι πηγές λένε μόνο «στα υψώματα γύρω από το χωριό». Τα βουλγαρικά χαρακώματα της 5ης Μεραρχίας ακολουθούν τη γραμμή της ιστορίας ανατολικά του Μπουνάρ Χισάρ. Δεν σχεδιάζονται: η οπισθοφυλακή που κράτησε χαρακωμένη μέσα στην πόλη ως τις 2 το μεσημέρι της 16ης Οκτωβρίου, τα κρυμμένα χαρακώματα των φρουρών της γέφυρας στον Εργίνη (Τζέιμς), η γραμμή Τοπτσούκιοϊ–Τατάρλι–Πασάκιοϊ, όπου διατάχτηκε η σύμπτυξη, και τα πρόχειρα έργα βόρεια του Τσορλού μετά τη μάχη. Για αυτά οι πηγές δεν δίνουν αρκετά στοιχεία για τη θέση τους. Διαφωνία: στον Τζέιμς τα οθωμανικά χαρακώματα περιγράφονται στις πλαγιές μιας χαμηλότερης ράχης μπροστά από την κύρια, ενώ ο Άσμιντ-Μπάρτλετ τα βάζει στην κορυφή του οροπεδίου· η γραμμή εδώ περνά ανάμεσα.",
  "sources": [
   {
    "title": "E. Ashmead-Bartlett, With the Turks in Thrace (1913), archive.org",
@@ -103,15 +102,15 @@
    "url": "https://archive.org/stream/withconqueredtur00jamerich/withconqueredtur00jamerich_djvu.txt"
   },
   {
-   "title": "Αγγλική Βικιπαίδεια: Battle of Lule Burgas",
+   "title": "English Wikipedia: Battle of Lule Burgas",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Lule_Burgas"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: Люлебургаско-Бунархисарска операция",
-   "url": "https://bg.wikipedia.org/wiki/Люлебургаско-Бунархисарска_операция"
+   "title": "Bulgarian Wikipedia: Lyuleburgasko-Bunarhisarska operatsia",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9B%D1%8E%D0%BB%D0%B5%D0%B1%D1%83%D1%80%D0%B3%D0%B0%D1%81%D0%BA%D0%BE-%D0%91%D1%83%D0%BD%D0%B0%D1%80%D1%85%D0%B8%D1%81%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F"
   },
   {
-   "title": "OpenStreetMap (Overpass) για τα χωριά",
+   "title": "OpenStreetMap (Overpass) for the villages",
    "url": "https://www.openstreetmap.org/"
   }
  ]

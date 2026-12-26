@@ -93,7 +93,7 @@ body.bstory :is(#g-army, #g-play, #g-sym, #g-stage, #g-tour){opacity:.16;transit
 /* the Stories tab and the battle page */
 .bs-sech{display:flex;align-items:center;gap:7px}
 .bs-sech svg,.bs-ico svg,.bs-go svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;flex:none}
-.bs-intro{margin:2px 4px 8px;color:var(--text-3,#666);font-size:13px;line-height:1.45}
+.bs-intro{margin:2px 16px 8px;color:var(--text-3,#666);font-size:13px;line-height:1.45}
 .bs-row{display:flex;align-items:center;gap:10px}
 .bs-ico{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:8px;background:color-mix(in srgb, #a3360c 10%, transparent);color:#a3360c}
 .bs-go{display:inline-flex;align-items:center;gap:7px}
@@ -130,8 +130,7 @@ body.bstory #g-text{opacity:.55;transition:opacity .5s}
 .bs-loc{width:116px;margin:0}
 .bs-top .bs-loc{float:right;margin:0 0 4px 10px}
 .bs-loc .bl-map{position:relative;width:116px;height:80px;overflow:hidden;border-radius:6px;background:#efe6cf;box-shadow:inset 0 0 0 1px rgba(60,45,20,.18)}
-.bs-loc .bl-tiles{position:absolute;left:0;top:0;transform-origin:0 0}
-.bs-loc .bl-tiles img{position:absolute;display:block;max-width:none}
+.bs-loc .bl-map img{position:absolute;display:block;max-width:none}
 .bs-loc .bl-box{position:absolute;border:2px solid #b91c1c;border-radius:2px;background:rgba(185,28,28,.14);box-shadow:0 0 0 1px #fffdf7}
 .bs-loc figcaption{margin-top:3px;font:700 12px/1.2 "Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;color:#3a2e1c;text-align:center}
 

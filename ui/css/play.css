@@ -17,7 +17,7 @@
 .sym.pl-past{opacity:.8}
 body.playing #stagechip{display:none !important}
 
-/* ---------- the timeline dock (Dec 2026 structure round) ----------
+/* ---------- the timeline dock ----------
    #timeline floats along the bottom of the map, right of the panel (a strip above the sheet on phones). Its frame is
    restated here because these id rules outrank app.css's :where() defaults. Inside: #playbar (play.js pbBar) = a control
    row + the track (phase bands, event clusters, the rail). Idle and playing share the DOM; body.playing shows the
@@ -57,11 +57,8 @@ body:not(.playing) #timeline .pb-date b i{display:none}
 /* playing: today's event chip comes before the long phase title (the phase gives way three times faster) */
 body.playing #timeline .tl-phase{flex:0 3 auto;min-width:120px}
 body.playing #timeline .pb-now{flex:1 1 auto}
-/* the war switch's numeral alone (A΄, B΄, A΄+B΄): while playing, and in a narrow dock (below); the short "A΄+B΄" shows
-   only there */
-#timeline #wbCur .wb-both{display:none}
+/* the war switch's first word alone (First, Second, Both): while playing, and in a narrow dock (below) */
 body.playing #timeline #wbCur b + span{display:none}
-body.playing #timeline #wbCur .wb-both{display:inline}
 /* the playing controls */
 #timeline .pb-ctl{flex:none;display:flex;align-items:center;gap:2px}
 body:not(.playing) #timeline :is(.pb-ctl,.pb-now){display:none}
@@ -176,7 +173,6 @@ body:not(.playing) #timeline .tl-scrub:hover .tl-rail{background:var(--line-2)}
 @container tl (max-width: 820px){
   #timeline .pb-now{display:none}
   #timeline #wbCur b + span{display:none}
-  #timeline #wbCur .wb-both{display:inline}
   #timeline .pb-date{max-width:180px}
 }
 @container tl (max-width: 640px){
@@ -196,7 +192,7 @@ body:not(.playing) #timeline .tl-scrub:hover .tl-rail{background:var(--line-2)}
 #g-play .pb-evm.past{opacity:.5}
 #g-play .pb-evm.past .ring{display:none}
 
-/* ---------- 3.17: the dock hidden when the map opens (body.tl-off); the Χρονολόγιο button brings it up ---------- */
+/* ---------- 3.17: the dock hidden when the map opens (body.tl-off); the Timeline button brings it up ---------- */
 body.tl-off #timeline{display:none!important}
 .tl-show{display:none}
 body.tl-off .tl-show{display:inline-flex;position:absolute;z-index:var(--z-dock);bottom:16px;

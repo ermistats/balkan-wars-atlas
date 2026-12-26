@@ -38,7 +38,7 @@
     const loaf = P.loaf.splice(0), long = P.long.splice(0), fn = P.fn; P.fn = {};
     const sum = {
       t: Math.round((performance.now() - P.t0) / 1000), ua: navigator.userAgent.replace(/^Mozilla\/5\.0 /, '').slice(0, 120), dpr: devicePixelRatio,
-      vw: innerWidth, vh: innerHeight, S: typeof S !== 'undefined' ? +S.toFixed(4) : null, focus: typeof FOCUS !== 'undefined' ? FOCUS : '', mode: typeof MODE !== 'undefined' ? MODE : '',
+      vw: innerWidth, vh: innerHeight, S: typeof S !== 'undefined' ? +S.toFixed(4) : null,
       frames: all.length, med: +pct(all, .5).toFixed(1), p90: +pct(all, .9).toFixed(1), max: +(all[all.length - 1] || 0).toFixed(1),
       movingFrames: mv.length, movingMed: +pct(mv, .5).toFixed(1), movingP90: +pct(mv, .9).toFixed(1), over50: all.filter(x => x > 50).length,
       long: long.slice(0, 12), loaf: loaf.sort((a, b) => b.d - a.d).slice(0, 6),

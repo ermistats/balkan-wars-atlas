@@ -7,28 +7,16 @@
 'use strict';
 
 let BCARDS = {}, BCARD_BY = {};
-const BC_T = {
-  en: {battle: 'Battle', siege: 'Siege', naval: 'Naval action', vs: 'vs', strength: 'Strength', losses: 'Losses', unknown: 'unknown',
+const BC_T = {battle: 'Battle', siege: 'Siege', naval: 'Naval action', vs: 'vs', strength: 'Strength', losses: 'Losses', unknown: 'unknown',
     killed: 'killed', wounded: 'wounded', captured: 'captured', other: 'other / unsplit', sides: 'The sides', commanders: 'Commanders', units: 'Main formations',
     setting: 'The setting', unfold: 'How it unfolded', outcome: 'Outcome', why: 'Why it mattered', after: 'Aftermath', routes: 'Army routes in this fight',
     places: 'Places', watch: '▶ Watch it on the map', watchT: 'Open the day-by-day playback on this date', play: 'Show this day in the playback',
-    conf: 'Confidence', confv: {high: 'high', medium: 'medium', low: 'low'}, numbers: 'About the numbers', sources: 'Card sources', os: 'π.η.',
-    more: 'Also here', partial: 'at least', approx: 'c.'},
-  el: {battle: 'Μάχη', siege: 'Πολιορκία', naval: 'Ναυμαχία', vs: 'εναντίον', strength: 'Δύναμη', losses: 'Απώλειες', unknown: 'άγνωστο',
-    killed: 'νεκροί', wounded: 'τραυματίες', captured: 'αιχμάλωτοι', other: 'άλλες / χωρίς ανάλυση', sides: 'Οι αντίπαλοι', commanders: 'Διοικητές', units: 'Κύριοι σχηματισμοί',
-    setting: 'Το σκηνικό', unfold: 'Η εξέλιξη', outcome: 'Έκβαση', why: 'Γιατί μέτρησε', after: 'Τι ακολούθησε', routes: 'Πορείες στρατών σε αυτή τη μάχη',
-    places: 'Τόποι', watch: '▶ Δείτε τη στον χάρτη', watchT: 'Άνοιγμα της ημερήσιας αναπαραγωγής σε αυτή την ημερομηνία', play: 'Αυτή η μέρα στην αναπαραγωγή',
-    conf: 'Βεβαιότητα', confv: {high: 'υψηλή', medium: 'μέτρια', low: 'χαμηλή'}, numbers: 'Για τους αριθμούς', sources: 'Πηγές της κάρτας', os: 'π.η.',
-    more: 'Επίσης εδώ', partial: 'τουλάχιστον', approx: 'περ.'}
-};
-const BC_SIDE = {
-  en: {greek: 'Greeks', turkish: 'Ottomans', ottoman: 'Ottomans', bulgarian: 'Bulgarians', serbian: 'Serbs', montenegrin: 'Montenegrins', romanian: 'Romanians'},
-  el: {greek: 'Έλληνες', turkish: 'Οθωμανοί', ottoman: 'Οθωμανοί', bulgarian: 'Βούλγαροι', serbian: 'Σέρβοι', montenegrin: 'Μαυροβούνιοι', romanian: 'Ρουμάνοι'}
-};
-const bcT = k => (BC_T[LANG] || BC_T.en)[k];
-const bcTx = (o, base) => o ? (o[base + '_' + LANG] || o[base + '_en'] || o[base + '_el'] || '') : '';
+    numbers: 'About the numbers', sources: 'Card sources', os: 'O.S.',
+    more: 'Also here', partial: 'at least', approx: 'c.'};
+const bcT = k => BC_T[k];
+const bcTx = (o, base) => o && o[base + '_en'] || '';
 const bcLk = s => s ? (typeof lk === 'function' ? lk(s) : esc(s)) : '';
-const bcSideName = a => (BC_SIDE[LANG] || BC_SIDE.en)[a] || ARMY_NAME[a] || a;
+const bcSideName = a => ARMY_NAME[a] || a;
 
 async function initBattleCards(){
   const j = await getJ('history/battle_cards.json', {});
@@ -48,7 +36,7 @@ function bcIndex(){
     if (!c || !c.match) return;
     let re; try { re = new RegExp(c.match, 'i'); } catch (_){ return; }
     const own = !!evById[k];
-    EVENTS.forEach(e => { if (!BCARD_BY[e.id] && (!own || /^r_/.test(e.id)) && re.test([e.title_en, e.title_el].join(' '))) BCARD_BY[e.id] = k; });
+    EVENTS.forEach(e => { if (!BCARD_BY[e.id] && (!own || /^r_/.test(e.id)) && re.test(e.title_en || '')) BCARD_BY[e.id] = k; });
   });
 }
 const battleCardKey = id => BCARD_BY[id] || null;
@@ -63,7 +51,7 @@ function bcNum(v){
   const lo = +m[1], hi = m[2] ? +m[2] : lo;
   return {lo: Math.min(lo, hi), hi: Math.max(lo, hi), approx};
 }
-const bcFmtN = n => Number(n).toLocaleString(LANG === 'el' ? 'el-GR' : 'en-GB');
+const bcFmtN = n => Number(n).toLocaleString('en-GB');
 function bcFmt(x, partial){
   if (!x) return bcT('unknown');
   const v = x.lo === x.hi ? bcFmtN(x.lo) : `${bcFmtN(x.lo)}–${bcFmtN(x.hi)}`;
@@ -108,7 +96,7 @@ function bcStops(camp, from, to){
 
 /* ---------- pieces ---------- */
 function bcCommander(n){
-  // a name that is exactly one person's page: show that page's name in the current language
+  // a name that is exactly one person's page: show that page's name
   if (typeof kbFind === 'function' && typeof KB !== 'undefined'){
     const ms = kbFind(n), len = Array.from(n).length;
     if (ms.length === 1 && ms[0].kind === 'person' && ms[0].i === 0 && ms[0].j === len && KB.people[ms[0].target])
@@ -117,8 +105,8 @@ function bcCommander(n){
   return bcLk(n);
 }
 function bcSideBlock(s){
-  const units = s['units_' + LANG] || s.units_en || s.units_el || [];
-  const L = s.losses || {}, lnote = L['note_' + LANG] || L.note_en || L.note_el, snote = bcTx(s, 'strength_note');
+  const units = s.units_en || [];
+  const L = s.losses || {}, lnote = L.note_en, snote = bcTx(s, 'strength_note');
   return `<div class="bc-sd" style="--sc:${armyCol(s.side)}">
     <div class="bc-sdn"><i></i>${esc(bcSideName(s.side))}</div>
     ${(s.commanders || []).length ? `<div class="bc-cmd">${s.commanders.map(n => `<div>${bcCommander(n)}</div>`).join('')}</div>` : ''}
@@ -164,19 +152,19 @@ const bcCanPlay = () => typeof playSetDate === 'function';
 // "9–10 Oct 1912", "30 Oct – 2 Nov 1912", "16 Oct 1912 – 13 Mar 1913"
 function bcRange(a, b){
   if (!a) return '';
-  if (!b || b === a) return fmtD(a, LANG);
-  const [ya, ma] = a.split('-'), [yb, mb] = b.split('-'), A = fmtD(a, LANG).split(' ');
-  if (ya !== yb) return `${fmtD(a, LANG)} – ${fmtD(b, LANG)}`;
-  if (ma !== mb) return `${A.slice(0, 2).join(' ')} – ${fmtD(b, LANG)}`;
-  return `${A[0]}–${fmtD(b, LANG)}`;
+  if (!b || b === a) return fmtD(a);
+  const [ya, ma] = a.split('-'), [yb, mb] = b.split('-'), A = fmtD(a).split(' ');
+  if (ya !== yb) return `${fmtD(a)} – ${fmtD(b)}`;
+  if (ma !== mb) return `${A.slice(0, 2).join(' ')} – ${fmtD(b)}`;
+  return `${A[0]}–${fmtD(b)}`;
 }
-// short: each phase's one-line version (phases_short_el), else its first sentence
+// short: each phase's one-line version (phases_short_en), else its first sentence
 function bcPhases(c, short){
   const ps = c.phases || []; if (!ps.length) return '';
-  const sh = c['phases_short_' + LANG] || c.phases_short_el || [];
+  const sh = c.phases_short_en || [];
   const txt = (p, i) => !short ? bcTx(p, 'text') : sh[i] || (typeof firstSent === 'function' ? firstSent(bcTx(p, 'text'), 140) : bcTx(p, 'text'));
   const play = bcCanPlay();
-  return `<ol class="bc-tl">${ps.map(p => `<li><span class="bc-tld">${play && p.date_os ? `<button class="bc-day" data-bcplay="${esc(p.date_os)}" title="${esc(bcT('play'))}">${esc(fmtD(p.date_os, LANG))}</button>` : esc(fmtD(p.date_os, LANG))}</span>
+  return `<ol class="bc-tl">${ps.map(p => `<li><span class="bc-tld">${play && p.date_os ? `<button class="bc-day" data-bcplay="${esc(p.date_os)}" title="${esc(bcT('play'))}">${esc(fmtD(p.date_os))}</button>` : esc(fmtD(p.date_os))}</span>
     <b class="bc-tll">${esc(bcTx(p, 'label'))}</b><p>${bcLk(txt(p, ps.indexOf(p)))}</p></li>`).join('')}</ol>`;
 }
 const bcShort = (c, k) => bcTx(c, k + '_brief') || (typeof firstSent === 'function' ? firstSent(bcTx(c, k)) : bcTx(c, k));
@@ -221,8 +209,6 @@ function battleCardParts(eventId){
   const kind = c.kind || 'battle', war = bcWar(c, eventId);
   const campName = camp => camp.map(s => esc(bcSideName(s.side))).join(' <i>&amp;</i> ');
   const campText = camp => camp.map(s => bcSideName(s.side)).join(' & ');
-  const confT = c.confidence ? (bcT('confv') || {})[c.confidence] || c.confidence : '';
-  const conf = '';     // 3.19: the confidence mark was a working note
   const setting = bcTx(c, 'setting'), out = bcTx(c, 'outcome'), why = bcTx(c, 'why'), aft = bcTx(c, 'aftermath'), nn = bcTx(c, 'numbers_note');
   const watch = bcCanPlay() && d0 ? `<button class="btn bc-watch" data-bcplay="${esc(d0)}" title="${esc(bcT('watchT'))}">${esc(bcT('watch'))}</button>` : '';
   const known = (camp, k) => camp.some(s => k === 'str' ? bcNum(s.strength) : bcLoss(s).tot);
@@ -247,13 +233,13 @@ function battleCardParts(eventId){
     whyShort: why ? `<div class="bc-why"><h4>${bcT('why')}</h4><p>${bcLk(bcShort(c, 'why'))}</p></div>` : '',
     aftermathShort: aft ? `<div class="bc-sec"><h4>${bcT('after')}</h4><p class="bc-p">${bcLk(bcShort(c, 'aftermath'))}</p></div>` : '',
     routes, places, nLinks: (c.route_ids || []).length + (c.place_keys || []).filter(k => DOSS[k]).length,
-    watch, conf, foot: `<div class="bc-foot">${watch}${conf}</div>`,
+    watch, foot: `<div class="bc-foot">${watch}</div>`,
     note: nn ? `<details class="bc-nn"><summary>${bcT('numbers')}</summary><p>${esc(nn)}</p></details>` : '',
     sources: bcSources(c),
     tiles: {
       strength: known(A, 'str') || known(B, 'str') ? [bcCampSum(A, 'str'), bcCampSum(B, 'str')] : null,
       losses: known(A, 'loss') || known(B, 'loss') ? [bcCampSum(A, 'loss'), bcCampSum(B, 'loss')] : null,
-      days, conf: confT}
+      days}
   };
 }
 // opts.title: show the card title (default: only when it differs from the event's own title)
@@ -284,7 +270,7 @@ function bcClick(ev){
   if (!b) return;
   ev.preventDefault();
   if (typeof playSetDate !== 'function') return;
-  if (typeof pgWarTo === 'function') pgWarTo(b.dataset.bcplay);     // a 2nd-war day while the switch is on Α΄: switch first
+  if (typeof pgWarTo === 'function') pgWarTo(b.dataset.bcplay);     // a 2nd-war day while the switch is on the first: switch first
   playSetDate(b.dataset.bcplay);
   if (typeof zoomOutChip === 'function') zoomOutChip(viewIsClose());
   if (typeof isNarrow === 'function' && isNarrow() && typeof setSheet === 'function') setSheet('peek');

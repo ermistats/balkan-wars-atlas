@@ -6,18 +6,16 @@
    yet built, held by its side (a flag in that side's colour), taken (the taker's flag), damaged, destroyed (low and
    dark) or abandoned (no flag). A click on a work opens its card (bsunit.js): what it was, how it was built and
    armed, and what became of it, step by step.
-   The models keep a readable size: a fort is drawn at its real size when the camera is close, and never smaller
-   than a set share of the view (the shader takes the larger), so a ring of forts reads from afar too. The ground's
-   heights go to the shader as a texture, and each corner of a model sits on the ground under it, on the same
+   The models keep one size on the ground, whatever the zoom: zooming out makes them smaller along with the land. The
+   ground's heights go to the shader as a texture, and each corner of a model sits on the ground under it, on the same
    triangles as the terrain mesh, so no wall floats or sinks. */
 'use strict';
 
 const W3 = {prog: null, loc: null, vao: null, vbo: null, n: 0, items: [], hover: -1, story: null, idx: -1};
-const W3_KIND = {fort: 'Οχυρό', redoubt: 'Οχύρωμα πεδίου', battery: 'Πυροβολείο', blockhouse: 'Φυλάκιο', castle: 'Κάστρο', tower: 'Πύργος',
-  barracks: 'Στρατώνας', trench: 'Χαρακώματα', wall: 'Τείχος', wire: 'Συρματοπλέγματα', boom: 'Φράγμα λιμανιού', mines: 'Ναρκοπέδιο',
-  fortified: 'Οχυρωμένη γραμμή'};
-const W3_MAT = {earth: 'χωμάτινο', stone: 'πέτρινο', concrete: 'από σκυρόδεμα', mixed: 'μικτής κατασκευής'};
-const W3_STATE = {captured: 'Καταλήφθηκε', destroyed: 'Καταστράφηκε', abandoned: 'Εγκαταλείφθηκε', damaged: 'Υπέστη ζημιές', built: 'Κατασκευάστηκε'};
+const W3_KIND = {fort: 'Fort', redoubt: 'Field redoubt', battery: 'Battery', blockhouse: 'Blockhouse', castle: 'Castle', tower: 'Tower',
+  barracks: 'Barracks', trench: 'Trenches', wall: 'Wall', wire: 'Barbed wire', boom: 'Harbour boom', mines: 'Minefield', fortified: 'Fortified line'};
+const W3_MAT = {earth: 'earth', stone: 'stone', concrete: 'concrete', mixed: 'mixed construction'};
+const W3_STATE = {captured: 'Captured', destroyed: 'Destroyed', abandoned: 'Abandoned', damaged: 'Damaged', built: 'Built'};
 const W3_COL = {earth: [.60, .51, .36], stone: [.70, .67, .60], concrete: [.77, .76, .72], mixed: [.67, .61, .50]};
 const W3_FLOOR = [.72, .66, .52], W3_ROOF = [.58, .34, .25], W3_IRON = [.23, .23, .23];
 // real widths of the line works, in metres (drawn no thinner than the story's own line width, W3.lw)
@@ -386,14 +384,14 @@ function w3Labels(layer, boxes){
   list.sort((a, b) => a.b.d - b.b.d);
   const R = visibleViewRect();
   for (const {it, n, b} of list){
-    const w = it.w, y = b.y + b.r * .55 + 12, tw = Math.min(150, w.name_el.length * 6.2 + 8);
+    const w = it.w, y = b.y + b.r * .55 + 12, tw = Math.min(150, w.name_en.length * 6.2 + 8);
     const box = {x0: b.x - tw / 2, x1: b.x + tw / 2, y0: y - 10, y1: y + 4};
     if (box.x0 < R.x || box.x1 > R.x + R.w || box.y0 < R.y || box.y1 > R.y + R.h) continue;
     if (boxes.some(q => box.x0 < q.x1 && box.x1 > q.x0 && box.y0 < q.y1 && box.y1 > q.y0)) continue;
     boxes.push(box);
     const e = svgEl('g', {class: `t3-w s-${it.s.st}${t3Hidden(t3W(g, w.xy[0], w.xy[1])) ? ' hid' : ''}`, transform: `translate(${b.x.toFixed(1)},${y.toFixed(1)})`}, layer);
     e.dataset.t3w = n;
-    svgEl('text', {class: 't3-wl', 'text-anchor': 'middle'}, e).textContent = w.name_el;
+    svgEl('text', {class: 't3-wl', 'text-anchor': 'middle'}, e).textContent = w.name_en;
   }
 }
 // a work's card: anchored to its place on screen
@@ -418,24 +416,24 @@ function w3HTML(t, i, wid){
   const w = w3Find(t, wid); if (!w) return '';
   const s = w3State(w, i); if (!s) return '';
   const kind = W3_KIND[w.kind] || '', mat = W3_MAT[w.material];
-  const sub = [mat && w.xy ? `${kind} ${mat}` : kind, w.side ? `κατασκευή: ${buSideName(t, w.side)}` : ''].filter(Boolean).join(' · ');
+  const sub = [mat && w.xy ? `${kind} (${mat})` : kind, w.side ? `built by the ${buSideName(t, w.side)}` : ''].filter(Boolean).join(' · ');
   const chips = [], now = s.last && s.last.i === i;
-  if (s.holder && s.st !== 'destroyed' && s.st !== 'abandoned') chips.push(`<span class="uc-st st-holding" style="--c:${armyCol(s.holder) || '#666'}">Στα χέρια: ${esc(buSideName(t, s.holder))}</span>`);
-  if (now) chips.push(`<span class="uc-new">${esc(W3_STATE[s.last.state])}${s.last.by && s.last.state !== 'damaged' ? ' · ' + esc(buSideName(t, s.last.by)) : ''} σε αυτό το βήμα</span>`);
+  if (s.holder && s.st !== 'destroyed' && s.st !== 'abandoned') chips.push(`<span class="uc-st st-holding" style="--c:${armyCol(s.holder) || '#666'}">Held by the ${esc(buSideName(t, s.holder))}</span>`);
+  if (now) chips.push(`<span class="uc-new">${esc(W3_STATE[s.last.state])}${s.last.by && s.last.state !== 'damaged' ? ' · ' + esc(buSideName(t, s.last.by)) : ''} in this step</span>`);
   else if (s.st !== 'held') chips.push(`<span class="uc-st st-${s.st === 'destroyed' ? 'routed' : 'withdrawing'}">${esc(W3_STATE[s.st] || '')}</span>`);
-  if ((w.from || 0) === i && i > 0) chips.push('<span class="uc-new">Νέο έργο σε αυτό το βήμα</span>');
+  if ((w.from || 0) === i && i > 0) chips.push('<span class="uc-new">New in this step</span>');
   const row = (k, v) => v ? `<dt>${k}</dt><dd>${esc(v)}</dd>` : '';
-  const dl = row('Κατασκευή', w.built_el) + row('Οπλισμός', w.guns_el) + row('Φρουρά', w.garrison_el);
-  const fate = (w.fate || []).map(f => `<li><button class="wf-s${f.i === i ? ' on' : ''}" data-uc="go" data-i="${f.i}">Βήμα ${f.i + 1}</button><b>${esc(W3_STATE[f.state] || '')}${f.by && f.state !== 'built' ? ' · ' + esc(buSideName(t, f.by)) : ''}</b>${f.note_el ? `<span>${esc(f.note_el)}</span>` : ''}</li>`).join('');
+  const dl = row('Built', w.built_en) + row('Guns', w.guns_en) + row('Garrison', w.garrison_en);
+  const fate = (w.fate || []).map(f => `<li><button class="wf-s${f.i === i ? ' on' : ''}" data-uc="go" data-i="${f.i}">Step ${f.i + 1}</button><b>${esc(W3_STATE[f.state] || '')}${f.by && f.state !== 'built' ? ' · ' + esc(buSideName(t, f.by)) : ''}</b>${f.note_en ? `<span>${esc(f.note_en)}</span>` : ''}</li>`).join('');
   return `<header class="uc-h"><svg class="uc-sym uc-wk" viewBox="-21 -19 42 34" aria-hidden="true">${w3Glyph(w)}</svg>
-      <div class="uc-tt"><b>${esc(w.name_el)}</b><span>${esc(sub)}</span></div>
-      <button class="uc-x" data-uc="x" title="Κλείσιμο" aria-label="Κλείσιμο"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button></header>
+      <div class="uc-tt"><b>${esc(w.name_en)}</b><span>${esc(sub)}</span></div>
+      <button class="uc-x" data-uc="x" title="Close" aria-label="Close"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button></header>
     <div class="uc-body" style="--c:${armyCol(s.holder || w.side) || '#666'}">
       ${chips.length ? `<div class="uc-chips">${chips.join('')}</div>` : ''}
       ${dl ? `<dl class="uc-dl">${dl}</dl>` : ''}
-      ${w.desc_el ? `<section class="uc-sec"><h4>Στη μάχη</h4><p class="uc-role">${esc(w.desc_el)}</p></section>` : ''}
-      ${fate ? `<section class="uc-sec"><h4>Η τύχη του</h4><ol class="wf">${fate}</ol></section>` : ''}
-      ${w.approx ? '<p class="uc-note">Η θέση και το σχήμα είναι κατά προσέγγιση.</p>' : ''}
+      ${w.desc_en ? `<section class="uc-sec"><h4>In the battle</h4><p class="uc-role">${esc(w.desc_en)}</p></section>` : ''}
+      ${fate ? `<section class="uc-sec"><h4>What became of it</h4><ol class="wf">${fate}</ol></section>` : ''}
+      ${w.approx ? '<p class="uc-note">Its place and shape are approximate.</p>' : ''}
     </div>`;
 }
 // a small plan of the work for the card's head

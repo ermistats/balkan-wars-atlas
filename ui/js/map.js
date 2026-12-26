@@ -1,46 +1,32 @@
-/* map.js: the view (tiles, pan/zoom), overlay groups, label boxes, selection highlight, callout, base mode */
+/* map.js: the view (pan, zoom, the drawn window), the baked squares on their canvas, overlay groups, tooltip, selection
+   highlight and callout */
 'use strict';
 
 const CATS = {
-  C:{n:'Πόλεις και κωμοπόλεις', g:'Πόλεις', col:'#c62828'},
-  P:{n:'Χώρες και περιοχές', g:'Χώρες/περιοχές', col:'#2e7d32'},
-  S:{n:'Θάλασσες, κόλποι, λίμνες', g:'Θάλασσες/λίμνες', col:'#00838f'},
-  R:{n:'Ποταμοί', g:'Ποταμοί', col:'#1565c0'},
-  M:{n:'Όρη', g:'Όρη', col:'#795548'},
-  I:{n:'Νησιά', g:'Νησιά', col:'#00897b'},
-  D:{n:'Ημερομηνίες', g:'Ημερομηνίες', col:'#c2185b'},
-  E:{n:'Ναυμαχίες', g:'Ναυμαχίες', col:'#3949ab'},
-  B:{n:'Σημειώσεις συνόρων και ετών', g:'Σύνορα/έτη', col:'#ef6c00'},
-  L:{n:'Υπόμνημα και τίτλος', g:'Υπόμνημα/τίτλος', col:'#455a64'},
-  G:{n:'Μοίρες καννάβου', g:'Μοίρες', col:'#757575'},
-  Y:{n:'Σύμβολα', g:'Σύμβολα', col:'#8e24aa'},
-  H:{n:'Χειρόγραφα σημάδια', g:'Χειρόγραφα', col:'#f9a825'},
+  C: {n: 'Cities & towns', col: '#c62828'},
+  P: {n: 'Countries & regions', col: '#2e7d32'},
+  S: {n: 'Seas, gulfs, lakes', col: '#00838f'},
+  R: {n: 'Rivers', col: '#1565c0'},
+  M: {n: 'Mountains', col: '#795548'},
+  I: {n: 'Islands', col: '#00897b'},
+  D: {n: 'Dates', col: '#c2185b'},
+  E: {n: 'Naval battles', col: '#3949ab'},
+  B: {n: 'Border-year notes', col: '#ef6c00'},
+  G: {n: 'Grid degrees', col: '#757575'},
 };
-const AREAS = {main:'Κύριος χάρτης', inset1878:'Ένθετο 1878', inset1913:'Ένθετο 1913', title:'Τίτλος'};
-const AREA_LONG = {main:'Κύριος χάρτης', inset1878:'Ένθετο · Συνθήκη του Αγίου Στεφάνου (1878)', inset1913:'Ένθετο · τα σύνορα μετά τους πολέμους (1913)', title:'Τίτλος και στοιχεία έκδοσης'};
-// main-map frame and legend box (from vectors/REPORT.md)
-// bottom extended from 8830 (printed neat line) to the 1913 inset's bottom edge, then (south_ext) beyond the sheet to Crete, the Dodecanese and Kastellorizo,
-// and (east_strip, east_strip.py) right of the printed edge x 11895 to 12950, so the main map is a full rectangle
-const MAIN_FRAME = [[3095,1015],[12950,1015],[12950,11800],[3800,11800],[3800,4440],[3095,4440]];
-// the main map as a full rectangle: in the "Main map" view (sheets.js) the notch under the 1913 inset is drawn too
+// the map's own rectangle in map px: the printed frame, plus the ground drawn beyond it to the south (Crete, the
+// Dodecanese, Kastellorizo) and in a strip to the east. Fitting, zoom limits and clipping all use it.
 const MAIN_RECT = [3095, 1015, 12950, 11800];
-// the drawn world: the sheet plus the southern extension beyond it; fit / zoom limits use it (set in initOverlay)
-const EXT_BOX = [3800, 9109, 12950, 11800], GREECE_BOX = [4250, 4700, 12950, 11780];
-let WORLD_W = 0, WORLD_H = 0;
-const LEGEND_BOX = [10465, 7630, 11895, 8830];
+const WORLD_W = MAIN_RECT[2], WORLD_H = MAIN_RECT[3];
 
 const view = $('#view'), world = $('#world'), ov = $('#ov'), tip = $('#tip');
-let META = null, LABELS = [], byId = {};
+let META = null, LABELS = [], byId = {};          // META: set once the data is in (main.js); nothing draws before
 let S = 1, TX = 0, TY = 0;                     // screen = canvas * S + T
-const onCat = {}, onArea = {};
+const onCat = {};
 let query = '';
-let MODE = sessionStorage.getItem('bw.mode2') || 'digital';  // the digital map is the main view; paper and blend are side options
-if (!['paper', 'digital', 'blend'].includes(MODE)) MODE = 'digital';
-let SCAN_OP = +(localStorage.getItem('bw.scan') || 0.45);
 const G = {};
 
 function initOverlay(){
-  WORLD_W = Math.max(META.W, EXT_BOX[2]); WORLD_H = Math.max(META.H, EXT_BOX[3]);
   ov.setAttribute('width', WORLD_W); ov.setAttribute('height', WORLD_H); ov.setAttribute('viewBox', `0 0 ${WORLD_W} ${WORLD_H}`);
   world.style.width = WORLD_W + 'px'; world.style.height = WORLD_H + 'px';
   world.style.setProperty('--ww', WORLD_W + 'px'); world.style.setProperty('--wh', WORLD_H + 'px');
@@ -48,10 +34,10 @@ function initOverlay(){
   G.bg = document.createElement('div'); G.bg.id = 'wbg'; world.prepend(G.bg);
   G.defs = svgEl('defs', null, ov);
   // 3.18: the filled layers, cut into the grid (carto.js CHUNK_T, chunks.js), in their own SVG under #ov; it mirrors
-  // #ov's classes (mode, stage) like #ovt, and carries no --k
+  // #ov's classes (stage) like #ovt, and carries no --k
   G.fill = svgEl('svg', {id: 'ovf', width: WORLD_W, height: WORLD_H, viewBox: `0 0 ${WORLD_W} ${WORLD_H}`});
   ov.before(G.fill); G.fdefs = svgEl('defs', null, G.fill);
-  // the lettering, label boxes, sheet veil and highlight live in a second SVG (#ovt) right above #ov, promoted to its
+  // the lettering and the highlight live in a second SVG (#ovt) right above #ov, promoted to its
   // own compositor layer (perf.css): while the view zooms, the compositor scales that layer instead of re-rasterising
   // hundreds of haloed glyphs every frame; settle() re-rasterises it once at the final scale. #ovt mirrors #ov's classes.
   G.ovt = svgEl('svg', {id: 'ovt', width: WORLD_W, height: WORLD_H, viewBox: `0 0 ${WORLD_W} ${WORLD_H}`});
@@ -59,54 +45,38 @@ function initOverlay(){
   const mirror = () => { const c = ov.getAttribute('class') || ''; G.ovt.setAttribute('class', c); G.fill.setAttribute('class', c); };
   mirror(); new MutationObserver(mirror).observe(ov, {attributes: true, attributeFilter: ['class']});
   for (const k of ['base', 'stage', 'army', 'nhit', 'sym']) G[k] = svgEl('g', {id: 'g-' + k}, ov);   // nhit: carto.js nameHits
-  for (const k of ['text', 'boxes', 'texts', 'hl']) G[k] = svgEl('g', {id: 'g-' + k}, G.ovt);
+  for (const k of ['text', 'hl']) G[k] = svgEl('g', {id: 'g-' + k}, G.ovt);
+  // every vector layer is clipped to the map's rectangle. The fills' SVG gets its own copy of the clip: a clip taken from
+  // another <svg> is not always refreshed by Chrome, which left land colours cut off at straight lines
+  const [x0, y0, x1, y1] = MAIN_RECT, rect = {x: x0, y: y0, width: x1 - x0, height: y1 - y0};
+  svgEl('rect', rect, svgEl('clipPath', {id: 'clip-frame'}, G.defs)); svgEl('rect', rect, svgEl('clipPath', {id: 'clip-frame-f'}, G.fdefs));
 }
+// the vector layers and the army routes stop at the frame (called once they are drawn)
+function clipToFrame(){
+  VL.forEach(l => { for (const g of [l.g, l.gf, ...(l.gls || [])]) if (g) g.setAttribute('clip-path', `url(#clip-frame${g === l.gf ? '-f' : ''})`); });
+  if (G.army) G.army.setAttribute('clip-path', 'url(#clip-frame)');
+}
+// lettering stays inside the frame
+const inFrame = b => { const [x0, y0, x1, y1] = MAIN_RECT, m = 6; return b[0] + m >= x0 && b[1] + m >= y0 && b[2] - m <= x1 && b[3] - m <= y1; };
 
-/* ---------------- label boxes (paper mode) ---------------- */
-const visible = o => onCat[o.c] && onArea[o.a] && (!query || o.k.includes(query)) && (typeof warOkLabel !== 'function' || warOkLabel(o)) && (typeof playOkLabel !== 'function' || playOkLabel(o)) && (typeof focusOkLabel !== 'function' || focusOkLabel(o));
-function buildBoxes(){
-  const sorted = [...LABELS].sort((a, b) => b.area - a.area);     // small boxes on top
-  for (const o of sorted){
-    const [x0, y0, x1, y1] = o.b, p = 4;
-    const r = svgEl('rect', {x: x0 - p, y: y0 - p, width: x1 - x0 + 2 * p, height: y1 - y0 + 2 * p, rx: 4, class: 'lbox' + (o.u ? ' unc' : '')}, G.boxes);
-    r.style.stroke = CATS[o.c].col; r.style.fill = CATS[o.c].col;
-    r.onmouseenter = e => showTip(o, e); r.onmousemove = moveTip; r.onmouseleave = hideTip;
-    r.onclick = () => { if (!moved) selectLabel(o, false); };
-    o.el = r;
-  }
-}
-function labelText(o){
-  if (o.c === 'D'){ let s = o.t; if ($('#optGreg').checked && o.g) s += '  →  ' + o.g; return s; }
-  if (o.c === 'Y' && !o.t) return 'σύμβολο χάρτη';
-  return o.t;
-}
-// apply search / category / area filters to the map and the lists
+/* ---------------- which names show ---------------- */
+const visible = o => onCat[o.c] && (!query || o.k.includes(query)) && (typeof warOkLabel !== 'function' || warOkLabel(o)) && (typeof playOkLabel !== 'function' || playOkLabel(o));
+const labelText = o => o.c === 'D' && o.g && $('#optGreg').checked ? o.t + '  →  ' + o.g : o.t;
+// apply the search and the category filter to the map and the lists
 function refresh(){
-  const showBoxes = $('#optBoxes').checked, showText = $('#optText').checked;
-  G.texts.textContent = '';
-  let n = 0;
-  for (const o of LABELS){
-    const v = visible(o); if (v) n++;
-    if (o.el) o.el.style.display = (v && showBoxes) || o === SELL ? '' : 'none';
-    if (v && showText && MODE === 'paper'){
-      const [x0, y0, x1, y1] = o.b, h = Math.max(14, Math.min(60, (y1 - y0) * .55, (x1 - x0) * .25 + 10));
-      const t = svgEl('text', {x: x0, y: y0 - 8, 'font-size': h, fill: CATS[o.c].col}, G.texts); t.textContent = labelText(o);
-    }
-  }
-  setHud(`${n} από ${LABELS.length} επιγραφές`);
+  setHud(`${LABELS.reduce((n, o) => n + (visible(o) ? 1 : 0), 0)} of ${LABELS.length} names`);
   if (typeof renderPlaces === 'function') renderPlaces();
+  if (typeof LAY_AT !== 'undefined') LAY_AT = null;   // other names to show: lay them out anew, though the view has not moved
   settleSoon();
 }
 
 /* ---------------- tooltip ---------------- */
-const VERD = {match:'✓ συμφωνεί με την ιστορία', partial:'≈ συμφωνεί εν μέρει', mismatch:'✗ διαφέρει από την ιστορία', not_on_map:'δεν τυπώνεται στον χάρτη', unverified:'? η ημερομηνία δεν έχει ελεγχθεί'};
-const VERD_SHORT = {match:'✓ συμφωνεί', partial:'≈ εν μέρει', mismatch:'✗ διαφέρει', not_on_map:'∅ εκτός χάρτη', unverified:'? ανεπαλήθευτο'};
 function showTip(o, e){
   const c = CATS[o.c];
-  let h = `<div class="c">${c.n} · ${c.g}</div><div class="t">${esc(labelText(o))}</div>`;
-  if (o.c === 'D'){ if (o.p) h += `<div class="n">τόπος: ${esc(o.p)}</div>`; if (o.g) h += `<div class="n">νέο ημερολόγιο: ${esc(fmtD(o.g))}</div>`; }
-  const mn = modernName(o); if (mn) h += `<div class="n">σήμερα: ${esc(mn)}</div>`;
-  if (o.ev && o.ev.length) h += `<div class="n">${esc(typeof evTitle === 'function' ? evTitle(o.ev[0]) : o.ev[0].title_el || o.ev[0].title_en || '')}${o.ev.length > 1 ? ` (+${o.ev.length - 1})` : ''}</div>`;
+  let h = `<div class="c">${esc(c.n)}</div><div class="t">${esc(labelText(o))}</div>`;
+  if (o.c === 'D'){ if (o.p) h += `<div class="n">place: ${esc(o.p)}</div>`; if (o.g) h += `<div class="n">modern calendar: ${esc(fmtD(o.g))}</div>`; }
+  const mn = modernName(o); if (mn) h += `<div class="n">${esc(mn)}</div>`;
+  if (o.ev && o.ev.length) h += `<div class="n">${esc(evTitle(o.ev[0]))}${o.ev.length > 1 ? ` (+${o.ev.length - 1})` : ''}</div>`;
   tipHTML(h, e);
 }
 function tipHTML(h, e){ tip.innerHTML = h; tip.style.display = 'block'; moveTip(e); }
@@ -118,14 +88,17 @@ function moveTip(e){
   tip.style.left = x + 'px'; tip.style.top = y + 'px';
 }
 const hideTip = () => { tip.style.display = 'none'; };
-// 3.19: of a modern name given as "English / local", the Greek form when there is one, else the first
-const mnPick = (...xs) => { const ps = xs.filter(Boolean).flatMap(s => String(s).split(' / ')).map(s => s.trim()).filter(Boolean); return ps.find(s => /[Ͱ-Ͽ]/.test(s)) || ps[0] || ''; };
+// today's name and country of a label, as one phrase: "today Edirne, Turkey", "in Greece today"
 function modernName(o){
-  const d = o.pk && DOSS[o.pk], p = o.place, h = o.hist;
-  if (d && d.names && d.names.modern_en) return mnPick(d.names.modern_en, d.names.modern_local) + (d.country_today ? ', ' + d.country_today : '');
-  if (p && p.modern_name) return mnPick(p.modern_name, p.modern_name_local) + (p.country_today ? ', ' + p.country_today : '') + (p.identified === false ? ' (αβέβαιο)' : '');
-  if (h && h.modern_name && !/^n\/a/.test(h.modern_name)) return h.modern_name + (h.country_today && h.country_today !== 'n/a' ? ', ' + h.country_today : '');
-  return '';
+  const d = o.pk && DOSS[o.pk], p = o.place, h = o.hist, ok = s => s && !/^n\/a/.test(s) ? s : '';
+  let name = '', land = '', q = '';
+  if (d){ name = d.names && d.names.today || ''; land = d.country_today; }
+  else if (p && p.modern_name){ name = p.modern_name; land = p.country_today; if (p.identified === false) q = ' (uncertain)'; }
+  else if (h){ name = h.modern_name; land = h.country_today; }
+  name = ok(name); land = ok(land);
+  if (name && norm(name) === norm(o.t)) name = '';
+  if (land && norm(land) === norm(o.t)) land = '';
+  return name ? `today ${name}${land ? ', ' + land : ''}${q}` : land ? `in ${land.replace(/^the /i, '')} today${q}` : '';
 }
 
 /* ---------------- selection highlight + small callout ---------------- */
@@ -150,7 +123,6 @@ let PICKED = null;
 function pick(el){ unpick(); if (el){ PICKED = el; el.classList.add('picked'); } }
 function unpick(){ if (PICKED){ PICKED.classList.remove('picked'); PICKED = null; } }
 function clearSelection(){
-  if (SELL && SELL.el) SELL.el.classList.remove('sel');
   SELL = null; setHighlight(null); clearRouteHot(); refresh();
 }
 // × on the map: clear the selection and the item open in the History tab
@@ -163,7 +135,7 @@ function closeSelection(){
 // the selection box follows the drawn lettering (its size changes with the zoom), not the box of the print
 let HLL = null;                 // labels the highlight wraps (an event: its name and its date); default: the selected label
 function fitHighlight(){
-  if (!CALL || MODE === 'paper') return;
+  if (!CALL) return;
   const ls = (HLL || (SELL ? [SELL] : [])).filter(o => o && o.dt && o.dt.isConnected && o.dt.style.display !== 'none');
   const boxes = [];
   for (const o of ls){
@@ -188,7 +160,7 @@ function fitHighlight(){
 function paintCallout(){
   const c = $('#callout');
   if (!CALL || !CALL.title){ c.hidden = true; return; }
-  c.innerHTML = `<button class="co-main" title="Λεπτομέρειες στην καρτέλα Γεγονότα"><b>${esc(CALL.title)}</b>${CALL.sub ? `<span>${esc(CALL.sub)}</span>` : ''}</button><button class="co-x" title="Καθαρισμός (Esc)" aria-label="Καθαρισμός">×</button>`;
+  c.innerHTML = `<button class="co-main" title="Open its page in the panel"><b>${esc(CALL.title)}</b>${CALL.sub ? `<span>${esc(CALL.sub)}</span>` : ''}</button><button class="co-x" title="Clear (Esc)" aria-label="Clear">×</button>`;
   c.hidden = false;
   c.querySelector('.co-main').onclick = () => { setTab('info'); if (isNarrow()) setSheet('half'); };   // setTab also opens a collapsed panel
   c.querySelector('.co-x').onclick = () => closeSelection();
@@ -216,53 +188,24 @@ function placeCallout(){
 
 function selectLabel(o, fly = true, opts = {}){
   if (!o) return;
-  if (SELL && SELL.el) SELL.el.classList.remove('sel');
   SELL = o;
-  if (o.el){ o.el.classList.remove('sel'); void o.el.getBBox(); o.el.classList.add('sel'); o.el.parentNode.appendChild(o.el); }
   setHighlight(o.b, labelText(o), shortModern(o));
   setHash('id=' + o.id);
   if (opts.info !== false) showInfo(() => infoLabel(o), {key: 'l' + o.id});
   refresh();
-  if (MODE !== 'paper' && typeof layoutLettering === 'function'){ layoutLettering(); fitHighlight(); }
-  if (fly && o.a !== 'main' && typeof FOCUS !== 'undefined' && FOCUS === 'main') focusMap('all', false);   // a name on an inset: show the whole sheet
+  if (typeof layoutLettering === 'function'){ layoutLettering(); fitHighlight(); }
   if (fly) flyTo(o.b);
 }
+// the callout's second line: today's name where it differs, a printed date's place
 function shortModern(o){
-  const d = o.pk && DOSS[o.pk];
-  if (d && d.names && d.names.modern_en && norm(d.names.modern_en) !== norm(o.t)) return d.names.modern_en;
-  if (o.place && o.place.modern_name) return o.place.modern_name;
-  if (o.hist && o.hist.modern_name && !/^n\/a/.test(o.hist.modern_name)) return o.hist.modern_name;
-  if (o.c === 'D' && o.p) return o.p;
-  return '';
+  const d = o.pk && DOSS[o.pk], n = d ? d.names && d.names.today : o.place ? o.place.modern_name : o.hist && !/^n\/a/.test(o.hist.modern_name || '') ? o.hist.modern_name : '';
+  return n && norm(n) !== norm(o.t) ? n : o.c === 'D' && o.p ? o.p : '';
 }
 function setHash(h){ history.replaceState(null, '', h ? '#' + h : location.pathname + location.search); }
 
-/* ---------------- base mode ---------------- */
+/* ---------------- the paper ground ----------------
+   Under the live drawing (a layer switched off, a search): the squares carry their own. */
 let PAPER_URL = null;
-function setMode(m){
-  if (!['paper', 'digital', 'blend'].includes(m)) m = 'digital';
-  MODE = m; sessionStorage.setItem('bw.mode2', m);
-  document.body.dataset.mode = m;
-  ov.classList.toggle('dig', m !== 'paper'); ov.classList.toggle('blend', m === 'blend'); ov.classList.toggle('paper', m === 'paper');
-  view.classList.toggle('dig', m !== 'paper');
-  world.style.setProperty('--scan', m === 'blend' ? SCAN_OP : 1);
-  $$('#modeSeg [data-mode]').forEach(b => b.classList.toggle('on', b.dataset.mode === m));
-  $('#optBoxes').checked = m === 'paper';
-  if (typeof applyModeLayers === 'function') applyModeLayers();
-  if (m === 'paper' && typeof lodRaw === 'function') lodRaw();
-  const hint = {paper:'Ο φωτογραφημένος χάρτης τοίχου. Άναψε διανυσματικά επίπεδα παρακάτω για να σχεδιαστούν από πάνω.',
-    digital:'Ο χάρτης ξανασχεδιασμένος από τα διανυσματικά επίπεδα και τη μεταγραμμένη γραφή.',
-    blend:'Η σάρωση αχνά κάτω από τον ξανασχεδιασμένο χάρτη.'}[m];
-  $('#modeHint').textContent = hint;
-  $('#scanRow').hidden = m !== 'blend';
-  refresh(); render(); settleSoon(true);
-  if (typeof buildLegend === 'function') buildLegend();
-}
-function setScan(v){
-  SCAN_OP = +v; localStorage.setItem('bw.scan', SCAN_OP);
-  $('#scanOp').value = $('#scanOp2').value = SCAN_OP; $('#scanOut').textContent = Math.round(SCAN_OP * 100) + '%';
-  if (MODE === 'blend') world.style.setProperty('--scan', SCAN_OP);
-}
 async function initPaper(){
   const meta = await getJ('vectors/paper_texture.json', null);
   const im = await imgExists('vectors/paper_texture.jpg');
@@ -279,22 +222,19 @@ async function initPaper(){
   DATA['vectors/paper_texture.jpg'] = im ? 'loaded' : 'missing';
 }
 
-/* ---------------- pan / zoom / tiles ---------------- */
-// the area the whole view shows: the sheet + the drawn extensions, or only the main map's rectangle (sheets.js focus)
-const mainOnly = () => typeof FOCUS !== 'undefined' && FOCUS === 'main';
-function fitBox(){ return mainOnly() ? MAIN_RECT : [0, 0, WORLD_W || META.W, WORLD_H || META.H]; }
+/* ---------------- pan and zoom ---------------- */
 // the whole map, framed inside the free area (shell.js INSETS: not under the panel, the sheet or the timeline dock)
 function fit(){
-  const {x, y, w, h} = visibleViewRect(), [x0, y0, x1, y1] = fitBox(), ww = x1 - x0, wh = y1 - y0;
+  const {x, y, w, h} = visibleViewRect(), [x0, y0, x1, y1] = MAIN_RECT, ww = x1 - x0, wh = y1 - y0;
   S = Math.min(w / ww, h / wh) * .98; TX = x + (w - ww * S) / 2 - x0 * S; TY = y + (h - wh * S) / 2 - y0 * S;
 }
-// zooming out stops at half the whole map (or, in the Main map view, a little beyond its rectangle), measured on the
-// free area (at least half the view, so a tall phone sheet does not let the map shrink to a stamp)
+// zooming out stops where the wider map around the rectangle (extmap.js: Italy to the Caucasus) fills the view; before
+// it is loaded, a little beyond the rectangle, measured on the free area (at least half the view, so a tall phone sheet
+// does not let the map shrink to a stamp)
 function clampS(s){
-  const [x0, y0, x1, y1] = fitBox(), {w, h} = visibleViewRect(), fw = Math.max(w, view.clientWidth * .5), fh = Math.max(h, view.clientHeight * .5);
-  // the main map alone (3.17): out to the whole wider map around it (extmap.js), Italy to the Caucasus
-  const xr = mainOnly() && typeof EXT !== 'undefined' && EXT.j ? EXT.j.rect : null;
-  const mn = xr ? Math.max(view.clientWidth / (xr[2] - xr[0]), view.clientHeight / (xr[3] - xr[1])) : Math.min(fw / (x1 - x0), fh / (y1 - y0)) * (mainOnly() ? .9 : .5);
+  const [x0, y0, x1, y1] = MAIN_RECT, {w, h} = visibleViewRect(), fw = Math.max(w, view.clientWidth * .5), fh = Math.max(h, view.clientHeight * .5);
+  const xr = typeof EXT !== 'undefined' && EXT.j ? EXT.j.rect : null;
+  const mn = xr ? Math.max(view.clientWidth / (xr[2] - xr[0]), view.clientHeight / (xr[3] - xr[1])) : Math.min(fw / (x1 - x0), fh / (y1 - y0)) * .9;
   return Math.max(mn, Math.min(4, s));
 }
 function zoomAt(px, py, f){
@@ -311,9 +251,6 @@ function visibleViewRect(){
 let anim = null, FLYING = false, FLY = null;      // FLY: the running flight's target (shell.js shifts it when the free area changes mid-flight)
 function flyTo(b, opts = {}){
   if (!META) return;
-  // a place outside the main map brings the whole sheet back
-  if (mainOnly() && !opts.keepFocus){ const cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2;
-    if (cx < MAIN_RECT[0] || cx > MAIN_RECT[2] || cy < MAIN_RECT[1] || cy > MAIN_RECT[3]) focusMap('all', false); }
   const [x0, y0, x1, y1] = b, {x: rx, y: ry, w: vw, h: vh} = visibleViewRect();
   const pad = opts.pad != null ? opts.pad : 4;
   const ts = opts.scale ? clampS(opts.scale) : opts.keepScale ? S : clampS(Math.min(vw / ((x1 - x0) * pad + 1400), vh / ((y1 - y0) * pad + 1100), opts.maxS || .6));
@@ -331,7 +268,6 @@ function inView(b){
   const vx0 = -TX / S, vy0 = -TY / S, vx1 = vx0 + view.clientWidth / S, vy1 = vy0 + view.clientHeight / S;
   return b[2] > vx0 && b[0] < vx1 && b[3] > vy0 && b[1] < vy1;
 }
-const tiles = new Map();
 let raf = 0, lastS = 0, lastTX = NaN, lastTY = NaN;
 // 3.20: #world is a promoted layer only while the view moves (pan, zoom, fly): a pan is then compositor work and a
 // zoom scales that raster. At rest the layer is dropped and the map is painted straight into the page at the exact
@@ -394,6 +330,7 @@ function winApply(){
   if (!META || !S || !VW) return;
   const r = WIN = winRect();
   for (const svg of [G.fill, ov, G.ovt]) winSet(svg, ...r);
+  if (typeof chunksCull === 'function') chunksCull(r);
   if (G.bg){ const s = G.bg.style; s.left = r[0] + 'px'; s.top = r[1] + 'px'; s.width = (r[2] - r[0]) + 'px'; s.height = (r[3] - r[1]) + 'px';
     s.backgroundPosition = `${-r[0]}px ${-r[1]}px, ${-r[0]}px ${-r[1]}px`; }
   if (typeof EXT !== 'undefined' && EXT.svg && EXT.j){ const R = EXT.j.rect;
@@ -428,35 +365,30 @@ function crispLetters(){
    the browser only places the squares in view. Live on top: the army routes, fronts, symbols, the playback, the
    highlight, the names that change with date or war (carto.js labLive), and the names' boxes (hover and click). The
    live drawing underneath stays in place unseen (opacity 0: not painted, still clickable). In a state the squares were
-   not made for (a layer switched off, a search, a filtered category, an inset view) the map is drawn live as before. */
+   not made for (a layer switched off, a search, a filtered category) the map is drawn live as before. */
 // two sets of squares: tiles_dig (the map as printed, with the names) and tiles_dig_plain (the map as a timeline period
 // shows it: land untinted, no names, for the period's colours to go over with the names live on top)
 // and for each, the close-in levels (scale 1 and 2) of the main map: tiles_dig_deep, tiles_dig_plain_deep (bake_deep.mjs)
 let BK = null, BKP = null, BKD = null, BKPD = null, BAKED = false, BKPLAIN = false, bkPL = '';
-// where the close-in squares are used: the main map (with the whole sheet shown, not where the 1913 inset overlaps it)
-const BKD_USE = {main: [3095, 1015, 12950, 11800], all: [3708, 1015, 12950, 11800]};
+// the close-in squares cover the map's rectangle (the wider map around it has the five coarser levels only)
 for (const [dir, set] of [['tiles_dig', m => BK = m], ['tiles_dig_plain', m => BKP = m], ['tiles_dig_deep', m => BKD = m], ['tiles_dig_plain_deep', m => BKPD = m]])
-  fetch(dir + '/meta.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).then(m => { if (m && m.levels){ set(m); if (typeof render === 'function' && META) render(); } }).catch(() => {});
+  getJ(dir + '/meta.json', null).then(m => { if (m && m.levels){ set(m); if (META) render(); } });
+// what the squares were drawn with: the base layers that are on, the names, the kinds of name. The map's own state gives
+// the same string while the squares still show it truthfully.
 function bakeKey(){
-  const f = typeof FOCUS !== 'undefined' ? FOCUS : 'all';
   const ls = typeof VL !== 'undefined' ? VL.filter(l => !l.adv && l.g && l.g.parentNode && l.g.parentNode.id === 'g-base').map(l => l.on ? 1 : 0).join('') : '';
-  const lt = $('#optLetter') ? +$('#optLetter').checked : 1;
-  const cats = Object.keys(onCat).sort().map(k => onCat[k] ? 1 : 0).join(''), areas = Object.keys(onArea).sort().map(k => onArea[k] ? 1 : 0).join('');
-  return [f, ls, lt, cats, areas].join('|');
+  return [ls, $('#optLetter') ? +$('#optLetter').checked : 1, Object.keys(onCat).sort().map(k => onCat[k] ? 1 : 0).join('')].join('|');
 }
 // the squares that fit what the map shows now, or null (drawn live)
 function bkWant(){
-  if (MODE !== 'digital' || query) return null;
-  // a timeline period (stages.js) of the main map: the plain squares; of an inset: live
-  // 3.24: a battle story (battlestory.js) shows the plain squares too: land untinted for each side's ground, names live
+  if (query) return null;
+  // a timeline period (stages.js) shows the plain squares; 3.24: a battle story (battlestory.js) too: land untinted for each side's ground, names live
   const bst = document.body.classList.contains('bstory');
   const stg = typeof STG !== 'undefined' && STG.on && STG.cur;
-  if (stg && !bst && !ov.classList.contains('stage-main')) return null;
   const plain = !!stg || bst;
-  const m = plain ? BKP : BK, f = m && m.focus[typeof FOCUS !== 'undefined' ? FOCUS : 'all'], key = bakeKey();
-  if (!f || f.key !== key) return null;
-  const d = plain ? BKPD : BKD, dok = d && d.key === key.split('|').slice(1).join('|');
-  return {m, f, dir: plain ? 'tiles_dig_plain' : 'tiles_dig', plain, d: dok ? d : null};
+  const m = plain ? BKP : BK, d = plain ? BKPD : BKD, key = bakeKey();
+  if (!m || m.key !== key) return null;
+  return {m, dir: plain ? 'tiles_dig_plain' : 'tiles_dig', plain, d: d && d.key === key ? d : null};
 }
 function bkSet(on, plain = false){
   if (on === BAKED && plain === BKPLAIN) return;
@@ -473,17 +405,24 @@ function bkSet(on, plain = false){
 const BKC = {cv: null, cx: null, cache: new Map(), raf: 0, tick: 0, cap: 220, drawn: false};
 const bkDecode = b => typeof createImageBitmap === 'function' ? createImageBitmap(b) : new Promise((res, rej) => {
   const im = new Image(), u = URL.createObjectURL(b); im.onload = () => { URL.revokeObjectURL(u); res(im); }; im.onerror = rej; im.src = u; });
-// a square: decoded (returned), loading, or asked for now
+// a square: decoded (returned), loading, or asked for now. One that failed is asked for again after a wait that doubles
+// (0.6 s … 20 s): marked bad for good, a single dropped request left the coarser level enlarged in its place, and its
+// big soft letters showed through between the sharp ones. Only a 404 is final (there is no such square).
 function bkGet(key, url){
   const t = BKC.cache.get(key);
-  if (t){ t.used = BKC.tick; return t.bmp; }
-  const n = {bmp: null, used: BKC.tick, ac: typeof AbortController === 'function' ? new AbortController() : null, bad: false};
+  if (t){ t.used = BKC.tick; if (t.bmp || t.ac || performance.now() < t.at) return t.bmp; }
+  const n = {bmp: null, used: BKC.tick, ac: new AbortController(), tries: t ? t.tries : 0, at: 0};
   BKC.cache.set(key, n);
-  fetch(url, n.ac ? {signal: n.ac.signal} : {}).then(r => r.ok ? r.blob() : Promise.reject(new Error(r.status))).then(bkDecode)
+  fetch(url, {signal: n.ac.signal}).then(r => { if (r.ok) return r.blob(); if (r.status === 404) n.tries = Infinity; throw new Error('HTTP ' + r.status); }).then(bkDecode)
     .then(bmp => { if (BKC.cache.get(key) !== n){ if (bmp.close) bmp.close(); return; } n.bmp = bmp; n.ac = null; bkPaintSoon(); })
-    .catch(() => { n.ac = null; if (BKC.cache.get(key) === n) n.bad = true; });       // a missing square is not asked again
+    .catch(() => {
+      if (BKC.cache.get(key) !== n) return;                // dropped on purpose: out of view (bkDraw)
+      n.ac = null; const wait = Math.min(20000, 600 * 2 ** n.tries++); n.at = performance.now() + wait;
+      if (isFinite(wait) && n.tries !== Infinity) setTimeout(bkPaintSoon, wait + 30);
+    });
   return null;
 }
+addEventListener('online', () => { for (const t of BKC.cache.values()) if (!t.bmp && !t.ac && t.tries !== Infinity) t.at = 0; bkPaintSoon(); });
 const bkHas = key => { const t = BKC.cache.get(key); if (t && t.bmp){ t.used = BKC.tick; return t.bmp; } return null; };
 function bkPaintSoon(){ if (!BKC.raf) BKC.raf = requestAnimationFrame(() => { BKC.raf = 0; bkDraw(); }); }
 function bkDraw(){
@@ -504,7 +443,7 @@ function bkDraw(){
   const cw = Math.max(1, Math.round(vwp * dpr)), ch = Math.max(1, Math.round(vhp * dpr));
   if (cv.width !== cw || cv.height !== ch){ cv.width = cw; cv.height = ch; } else cx.clearRect(0, 0, cw, ch);
   BKC.drawn = true;
-  const {m, f, dir} = w, levels = m.levels, T = m.tile, fk = typeof FOCUS !== 'undefined' ? FOCUS : 'all', top = levels[levels.length - 1];
+  const {m, dir} = w, levels = m.levels, T = m.tile, top = levels[levels.length - 1];
   // the level whose scale is nearest the view's (squares shown between 0.71x and 1.41x their size)
   const Lr = Math.round(Math.log2(1 / S)), L = Math.max(levels[0], Math.min(top, Lr));
   const vw = vwp / S, vh = vhp / S, x0 = -TX / S, y0 = -TY / S, k = S * dpr, ox = TX * dpr, oy = TY * dpr;
@@ -535,28 +474,28 @@ function bkDraw(){
   };
   const clipTo = r => { cx.save(); cx.beginPath(); cx.rect(sx(r[0]), sy(r[1]), sx(r[2]) - sx(r[0]), sy(r[3]) - sy(r[1])); cx.clip(); };
   // the squares are cut to the region they were made for (beyond it: the view's own background, as before)
-  const ext = m.ext || 'webp', kN = (l, i, j) => `${dir}/${fk}/${l}/${i}_${j}`, uN = (l, i, j) => `${dir}/${fk}/${l}/${i}_${j}.${ext}`;
-  clipTo(f.rect);
+  const ext = m.ext || 'webp', kN = (l, i, j) => `${dir}/${l}/${i}_${j}`, uN = (l, i, j) => `${dir}/${l}/${i}_${j}.${ext}`;
+  clipTo(m.rect);
   // coarse to fine: the coarsest level is always asked for whole (never a blank while the sharp squares load), the
   // levels between it and the view's are painted where they are still decoded
-  for (let l = top; l >= L; l--) level(l, f.rect, kN, uN, l === top || l === L, l === top);
+  for (let l = top; l >= L; l--) level(l, m.rect, kN, uN, l === top || l === L, l === top);
   cx.restore();
   // closer than the finest level: the close-in squares, inside the main map
-  const d = w.d, use = d && BKD_USE[fk];
-  const LD = d && use && Lr < levels[0] ? Math.max(Math.min(...d.levels), Math.min(Math.max(...d.levels), Lr)) : null;
+  const d = w.d;
+  const LD = d && Lr < levels[0] ? Math.max(Math.min(...d.levels), Math.min(Math.max(...d.levels), Lr)) : null;
   if (LD !== null){
     const ddir = dir + '_deep', dext = d.ext || 'webp', kD = (l, i, j) => `${ddir}/${l}/${i}_${j}`, uD = (l, i, j) => `${ddir}/${l}/${i}_${j}.${dext}`;
-    clipTo(use);
-    for (let l = Math.max(...d.levels); l >= LD; l--) level(l, use, kD, uD, l === LD, false);
+    clipTo(d.rect);
+    for (let l = Math.max(...d.levels); l >= LD; l--) level(l, d.rect, kD, uD, l === LD, false);
     cx.restore();
   }
   // which names this level's squares show: their towns' dots go with them (carto.js updateTowns)
-  const PL = LD !== null ? 'd' + LD : fk + L;
+  const PL = LD !== null ? LD : L;
   if (BAKED && !BKPLAIN && bkPL !== PL && typeof LETTER !== 'undefined' && LETTER.length){
-    bkPL = PL; const set = new Set((LD !== null ? d.placed[LD] : f.placed && f.placed[L]) || []);
+    bkPL = PL; const set = new Set((LD !== null ? d : m).placed[PL] || []);
     for (const o of LETTER) o.bkPlaced = set.has(o.id);
     if (typeof updateTowns === 'function') updateTowns();
-    if (typeof nameHits === 'function') nameHits(2 ** -(LD !== null ? LD : L));   // the names in the squares take the click
+    if (typeof nameHits === 'function') nameHits(2 ** -PL);   // the names in the squares take the click
   }
   // squares no longer near the view: a load still running is dropped; decoded ones are kept, the most recently used
   // first, up to the cap
@@ -569,8 +508,8 @@ function bkDraw(){
 function draw(){
   if (!META) return;
   placeCallout();                            // reads layout before the writes below (no forced restyle)
-  // the main map alone (3.17): the view never leaves the wider map drawn around it (extmap.js)
-  if (mainOnly() && !(typeof BAKING !== 'undefined' && BAKING) && typeof EXT !== 'undefined' && EXT.j){
+  // the view never leaves the wider map drawn around it (extmap.js)
+  if (!(typeof BAKING !== 'undefined' && BAKING) && typeof EXT !== 'undefined' && EXT.j){
     const [a, b, c, d] = EXT.j.rect, vw = view.clientWidth, vh = view.clientHeight;
     if (vw - c * S <= -a * S) TX = clamp(TX, vw - c * S, -a * S);
     if (vh - d * S <= -b * S) TY = clamp(TY, vh - d * S, -b * S);
@@ -590,33 +529,6 @@ function draw(){
   if (typeof BS !== 'undefined' && BS.g){ const kv = k.toFixed(4); if (BS.kv !== kv){ BS.kv = kv; BS.g.style.setProperty('--k', kv); } }
   if (S !== lastS){ lastS = S; settleSoon(); }
   bkDraw();
-  if (MODE === 'digital') return;            // no scan in the digital map
-  const top = META.levels.length - 1, T = META.tile;
-  let lv = Math.floor(Math.log2(1 / (S * devicePixelRatio)));
-  lv = Math.max(0, Math.min(top, lv));
-  const need = new Set();
-  const want = (L, all) => {
-    const f = 2 ** L, info = META.levels[L], span = T * f;
-    let i0 = 0, i1 = info.nx - 1, j0 = 0, j1 = info.ny - 1;
-    if (!all){
-      const vx0 = -TX / S, vy0 = -TY / S, vx1 = vx0 + view.clientWidth / S, vy1 = vy0 + view.clientHeight / S;
-      i0 = Math.max(0, Math.floor(vx0 / span)); i1 = Math.min(info.nx - 1, Math.floor(vx1 / span));
-      j0 = Math.max(0, Math.floor(vy0 / span)); j1 = Math.min(info.ny - 1, Math.floor(vy1 / span));
-    }
-    for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++){
-      const key = `${L}/${i}_${j}`; need.add(key);
-      if (!tiles.has(key)){
-        const im = new Image(); im.decoding = 'async'; im.alt = '';
-        im.style.left = i * span + 'px'; im.style.top = j * span + 'px';
-        im.style.width = Math.min(T, info.w - i * T) * f + 'px'; im.style.height = Math.min(T, info.h - j * T) * f + 'px';
-        im.style.zIndex = top - L;
-        im.src = `tiles/${key}.jpg`; tiles.set(key, im); world.insertBefore(im, ov);
-      }
-    }
-  };
-  want(top, true); if (top - 1 >= lv) want(Math.max(lv, top - 1), lv >= top - 1);
-  if (lv < top - 1) want(lv, false);
-  for (const [k, im] of tiles) if (!need.has(k)){ im.remove(); tiles.delete(k); }
 }
 
 /* zoom-dependent work (label declutter, symbol visibility) runs once the view settles */
@@ -644,7 +556,7 @@ function settle(){
 
 let drag = null, moved = false;
 const pts = new Map();
-const UI_SEL = '.ctrl, .zoomctl, .modebar, .mapbar, .warbar, .tools, .tools-tab, #legend, #callout, #stagechip, #playbar, .tour-card, #timeline, [data-ui]';
+const UI_SEL = '.ctrl, .zoomctl, .warbar, .tools, .tools-tab, #legend, #callout, #stagechip, #playbar, .tour-card, #timeline, [data-ui]';
 view.addEventListener('pointerdown', e => {
   if (e.target.closest(UI_SEL)) return;
   pts.set(e.pointerId, {x: e.clientX, y: e.clientY});
@@ -696,7 +608,7 @@ function zoomStop(){ if (ZM.raf){ cancelAnimationFrame(ZM.raf); ZM.raf = 0; } }
 view.addEventListener('pointerdown', zoomStop, true);
 addEventListener('resize', () => { if (typeof shellResize === 'function') shellResize(); render(); placeCallout(); });   // shell.js: keep the centre, refit on a phone ⇄ desktop flip
 
-/* cursor position in degrees (vectors/georef.json), main map only */
+/* cursor position in degrees: a quadratic fit of the sheet's graticule (vectors/georef.json), shown where it holds */
 let GEOREF = null, hudBase = '';
 function px2ll(x, y){
   if (!GEOREF || !GEOREF.coeffs) return null;
@@ -710,11 +622,11 @@ function ll2px(lon, lat){
   const f = c => c.reduce((s, k, i) => s + k * t[i], 0);
   return [f(inv.px_x), f(inv.px_y)];
 }
-function inMain(x, y){ return (x > 3095 && x < 11895 && y > 1015 && y < 9109 && !(x < 3800 && y > 4440)) || (x > EXT_BOX[0] && x < EXT_BOX[2] && y >= EXT_BOX[1] && y < EXT_BOX[3]); }
+const georefOk = (x, y) => (x > 3095 && x < 11895 && y > 1015 && y < 9109 && !(x < 3800 && y > 4440)) || (x > 3800 && x < 12950 && y >= 9109 && y < 11800);
 function updateCoords(e){
   if (!META || !GEOREF) return;
   const r = view.getBoundingClientRect(), x = (e.clientX - r.left - TX) / S, y = (e.clientY - r.top - TY) / S;
-  const ll = inMain(x, y) ? px2ll(x, y) : null;
+  const ll = georefOk(x, y) ? px2ll(x, y) : null;
   $('#hud').innerHTML = esc(hudBase) + (ll ? ` <span class="ll">${ll[1].toFixed(2)}°N ${ll[0].toFixed(2)}°E</span>` : '');
 }
 function setHud(t){ hudBase = t; $('#hud').textContent = t; }
@@ -726,7 +638,6 @@ function zoomCenter(f){
   const {x, y, w, h} = visibleViewRect();
   zoomSmooth(x + w / 2, y + h / 2, f);
 }
-// the whole map again (the map chosen in Map tools), framed in the free area
 // 3.17: a choice that concerns the whole map (a war, a phase, the timeline or the playback, a day, an event with no
 // spot on this map) takes a close view back to the whole map; a view already near the whole map stays as it is
 function viewHomeIfClose(){
@@ -741,7 +652,12 @@ function zoomOutChip(on){
   if (on === undefined) on = !b.hidden && viewIsClose();
   b.hidden = !on;
 }
-function zoomHome(){ zoomOutChip(false); if (typeof focusMap === 'function') focusMap(typeof FOCUS !== 'undefined' ? FOCUS : 'all', true); else { fit(); render(); settleSoon(); } }
+// the whole map again, framed in the free area
+function zoomHome(){
+  zoomOutChip(false);
+  const {w, h} = visibleViewRect(), [x0, y0, x1, y1] = MAIN_RECT;
+  flyTo(MAIN_RECT, {scale: Math.min(w / (x1 - x0), h / (y1 - y0)) * .98});
+}
 function toggleFullscreen(){
   const d = document;
   if (d.fullscreenElement || d.webkitFullscreenElement) (d.exitFullscreen || d.webkitExitFullscreen).call(d);

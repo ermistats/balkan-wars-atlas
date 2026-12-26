@@ -1,5 +1,5 @@
 /* controls.css: the map's own controls, loaded last.
-   Part 1: map rules that belong with the controls (selection glow, focus veil, one-map view). Cartography: do not restyle.
+   Part 1: map rules that belong with the controls (the selection's glow). Cartography: do not restyle.
    Part 2: "map chrome": every control that floats over the map and is not
    the panel or the timeline dock: the right column (Map tools button, zoom column), the Map tools popover, the legend,
    the tooltip and the callout. The panel frame is app.css, the dock and the stage chip are timeline.css/play.css. */
@@ -10,31 +10,24 @@
 /* one box around the word: it glows three times, then stays dashed (map.js hlAge keeps the timing across re-fits) */
 .hl-box,.hl-ring{animation:hlglow 1.1s ease-in-out 3 both}
 @keyframes hlglow{0%,100%{stroke-opacity:1}50%{stroke-opacity:.35;filter:drop-shadow(0 0 calc(6px * var(--k)) rgba(194,65,12,.8))}}
-/* the print's box is only meaningful over the scan: hide it while the digital lettering is shown */
-#ov.dig #g-boxes .lbox.sel,#ovt.dig #g-boxes .lbox.sel{display:none}
 /* a clicked symbol stays lit */
 .sym.picked{filter:drop-shadow(0 0 calc(4px * var(--k)) #fff) drop-shadow(0 0 calc(7px * var(--k)) rgba(194,65,12,.95))}
 
-/* ---------- map: one map alone (sheets.js). The veil's fill follows the backdrop; opacity, geometry and stroke width unchanged ---------- */
-:is(#ov,#ovt) .veil{fill:var(--veil)}
-body:is([data-focus="main"],[data-focus="inset1878"],[data-focus="inset1913"]) :is(#ov,#ovt) .veil{fill:var(--veil);fill-opacity:1;stroke:var(--veil);stroke-width:calc(3px * var(--k))}
-/* the main map alone: the insets (which sit over its south-west corner on the sheet) and the sheet margin are not drawn */
-body[data-focus="main"] #ov :is(.grp-1878,.grp-1913,.gutter,.t-frame),#ov .off-focus{display:none}
 
 
 
 
 /* =====================================================================================================
-   Part 2: map chrome (structure round, Dec 2026).
+   Part 2: map chrome.
    Solid surfaces + --sh-3, 1px rgba(16,24,40,.08) rim, radius 8 (the 40 px column) or 12 (panels). No backdrop-filter.
    Stacking: --z-chrome (column, legend) < --z-callout < dock < panel < --z-pop (Map tools) < --z-tip.
    ===================================================================================================== */
 
-/* ---------- backdrop: a neutral charcoal behind the sheet (#world itself is the map: untouched) ---------- */
+/* ---------- backdrop: a neutral charcoal behind the map (#world itself is the map: untouched) ---------- */
 html,body{background:var(--backdrop)}
-main,main.dig{background:var(--backdrop)}
+main{background:var(--backdrop)}
 
-/* ---------- right column: the labelled Map tools button, then the fixed zoom column (+ − whole map, full screen) ---------- */
+/* ---------- right column: the labelled Map tools button, then the fixed zoom column (+ − whole map) ---------- */
 .ctrl{position:absolute;top:var(--gap);right:var(--gap);left:auto;bottom:auto;z-index:var(--z-chrome);display:flex;flex-direction:column;gap:8px;align-items:flex-end}
 .ctrl button,
 .ctrl button.tools-tab{height:40px;min-width:40px;border:1px solid rgba(16,24,40,.08);border-radius:var(--r);background:var(--surface);
@@ -77,25 +70,8 @@ body.tools-on .ctrl button.tools-tab{background:var(--accent-soft);border-color:
 .tq + .tq{border-top:1px solid var(--line);padding-top:12px}
 .tq-h,.tools .tq-h{margin:0 0 8px;font:600 11px/1.2 var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--text-3)}
 .tools .tq-h.tsub{margin:12px 0 8px}
-.tq .hint:empty,.tq #modeHint{display:none}
 .tools .hint{margin:8px 0 0;font-size:12px;line-height:1.35;color:var(--text-3)}
 
-/* Show: one segmented control in two rows (main map · whole sheet · all Greece / inset 1878 · inset 1913) */
-.tools #mapbar.mapbar-v{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;padding:2px;border-radius:var(--r);background:var(--surface-3)}
-.tools #mapbar.mapbar-v button{grid-column:span 2;min-width:0;height:32px;display:block;padding:0 6px;border:0;border-radius:var(--r-sm);background:none;
-  font:500 12.5px/32px var(--font);color:var(--text-2);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;transition:background-color .12s ease,color .12s ease}
-.tools #mapbar.mapbar-v button:nth-child(n+4){grid-column:span 3}
-.tools #mapbar.mapbar-v button:hover{background:rgba(16,24,40,.05);color:var(--text)}
-.tools #mapbar.mapbar-v button.on{background:var(--surface);color:var(--text);font-weight:600;box-shadow:var(--sh-1),0 0 0 1px rgba(16,24,40,.05)}
-
-/* Map style: segmented control */
-.tools .seg{margin:0;padding:2px;gap:2px;border-radius:var(--r);background:var(--surface-3)}
-.tools .seg button{height:32px;padding:0 8px;border:0;border-radius:var(--r-sm);background:none;font:500 13px/1 var(--font);color:var(--text-2);cursor:pointer;transition:background-color .12s ease}
-.tools .seg button:hover{background:rgba(16,24,40,.05)}
-.tools .seg button.on{background:var(--surface);color:var(--text);font-weight:600;box-shadow:var(--sh-1),0 0 0 1px rgba(16,24,40,.05)}
-.tools .slider-row{margin:10px 0 0;gap:10px;font-size:13px;color:var(--text-2)}
-.tools .slider-row input{height:20px;accent-color:var(--accent)}
-.tools .slider-row output{width:36px;font-size:12px;color:var(--text-3);font-variant-numeric:tabular-nums}
 
 /* On the map: a 2-column grid of toggle tiles (icon, label, checkbox; tools.js buildQuickToggles) */
 .tools .qtog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 8px}
@@ -139,7 +115,7 @@ body.tools-on .ctrl button.tools-tab{background:var(--accent-soft);border-color:
 .tools .tsec .tline button:hover{background:var(--accent-soft)}
 
 /* All layers: the groups are flat sections with hairlines, not cards */
-.tools .lgrp,.tools .lgrp.inset{margin:0;border:0;border-top:1px solid var(--line);border-radius:0;background:none}
+.tools .lgrp{margin:0;border:0;border-top:1px solid var(--line);border-radius:0;background:none}
 .tools .lgrp:first-child{border-top:0}
 .tools .lg-head{display:flex;align-items:center;gap:8px;min-height:40px;padding:0}
 .tools .lg-head label{flex:1;display:flex;align-items:baseline;gap:8px;min-width:0;cursor:pointer}
@@ -156,7 +132,6 @@ body.tools-on .ctrl button.tools-tab{background:var(--accent-soft);border-color:
 .tools .lr{display:flex;align-items:center;gap:10px;min-height:32px;padding:2px 0;font-size:13px;color:var(--text-2);cursor:pointer;min-width:0}
 .tools .lr .sw{width:40px}
 .tools .lr .cnt{flex:none}
-.tools .lg-insets-note{display:none}
 
 /* Names by kind / Names from: chips */
 .tools .chips{display:flex;flex-wrap:wrap;gap:6px}
@@ -199,7 +174,7 @@ body.tools-on #legend{visibility:hidden}
 /* the stage section's title is the stage name: a long sentence, so sentence case and at most two lines */
 .lg-s.stg .lg-st{font:600 12px/1.3 var(--font);letter-spacing:0;text-transform:none;color:var(--text-2);
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-/* rows: swatch column (40 px: the line swatches are drawn 40 px wide, as on the map) + text; the Greek name on its own line */
+/* rows: swatch column (40 px: the line swatches are drawn 40 px wide, as on the map) + text; its note on its own line */
 .lg-i{display:grid;grid-template-columns:40px 1fr;align-items:center;gap:8px;padding:0}
 .lg-i+.lg-i{margin-top:3px}
 .lg-i span{display:block;min-width:0;font:500 12.5px/1.3 var(--font);color:var(--text-2)}
@@ -225,7 +200,7 @@ body.tools-on #legend{visibility:hidden}
 
 /* ---------- keyboard focus ---------- */
 :is(.ctrl button,.tools button,.tools summary,.lg-h,.co-main,.co-x):focus-visible{outline:2px solid var(--focus-c);outline-offset:2px}
-:is(.zoomctl button,.tools .tsec>summary,.tools #mapbar button,.tools .seg button,.lg-h):focus-visible{outline:2px solid var(--focus-c);outline-offset:-2px}
+:is(.zoomctl button,.tools .tsec>summary,.lg-h):focus-visible{outline:2px solid var(--focus-c);outline-offset:-2px}
 
 @media (prefers-reduced-motion:reduce){
   #tools.tools{animation:none}
@@ -248,8 +223,6 @@ body.tools-on #legend{visibility:hidden}
   .tools .lg-head{min-height:44px}
   .tools .chev{width:40px;height:40px}
   .tools .chips .chip{height:32px}
-  .tools .seg button,.tools #mapbar.mapbar-v button{height:36px;line-height:36px}
-  .tools #mapbar.mapbar-v button{font-size:12px;padding:0 4px}
   .tools-h .icon-btn{width:40px;height:40px}
   .tools .qt{min-height:60px}
   /* legend: a folded pill top left; open, it drops down and stays clear of the right column, the strip and the sheet */

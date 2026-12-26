@@ -126,13 +126,22 @@ function chunkClipped(defs, id, lineFs, clipFs, targets, pad = .6){
       cp.firstChild.setAttribute('d', cd);
       targets.forEach((t, n) => {
         let p = cells[n].get(k);
-        if (!p){ p = svgEl('path', null, svgEl('g', {'clip-path': `url(#${id}-${k})`}, t)); cells[n].set(k, p); }
+        if (!p){ const g = svgEl('g', {'clip-path': `url(#${id}-${k})`}, t); p = svgEl('path', null, g); cells[n].set(k, p); CH_CLIPPED.push({g, cx, cy, on: true}); }
         p.setAttribute('d', d);
       });
     }
     for (let n = 0; n < targets.length; n++) for (const [k, p] of cells[n]) if (!L.has(k)) p.setAttribute('d', '');
   }};
   o.set(typeof LOD !== 'undefined' ? LOD.lv : 0); CHUNKS.push(o); return o;
+}
+// Chrome gives every clipped cell a mask layer as large as the view, also for a cell far outside it: 250 cells took 2 GB
+// and tiles went missing. Only the cells that reach into the drawn window (map.js WIN) are left on.
+const CH_CLIPPED = [], CH_REACH = 100;         // a stroke reaches less than this beyond its cell (map px)
+function chunksCull([x0, y0, x1, y1]){
+  for (const c of CH_CLIPPED){
+    const X = c.cx * CH, Y = c.cy * CH, on = X - CH_REACH < x1 && X + CH + CH_REACH > x0 && Y - CH_REACH < y1 && Y + CH + CH_REACH > y0;
+    if (on !== c.on){ c.on = on; c.g.style.display = on ? '' : 'none'; }
+  }
 }
 function chunksLod(lv){ for (const o of CHUNKS) o.set(lv); }
 // cut every level of detail ahead, a few drawings per idle moment, so a zoom to a new level finds its pieces ready

@@ -4,7 +4,7 @@
   {
    "id": "w_drina_line",
    "kind": "trench",
-   "name_el": "Θέση Τεστεμέλτσι – Σούσεβο – Γιέζεβο",
+   "name_en": "Testemelci – Suševo – Ježevo position",
    "side": "serbian",
    "path": [
     [
@@ -25,14 +25,14 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "Μεραρχία Δρίνου Ι",
-   "desc_el": "Η θέση της Μεραρχίας Δρίνου Ι πάνω από τη Μπρεγκάλνιτσα: Τεστεμέλτσι – Σούσεβο – Λοζιάνσκι Ριντ – ύψωμα Γιέζεβο (492). Τα ξημερώματα της 17ης Ιουνίου η 8η Μεραρχία τη χτύπησε· στη Σρέντνι Ριντ πιάστηκαν έξι πυροβόλα την ώρα που έβγαιναν στη θέση τους, και ανακτήθηκαν ως τις 7.30.",
+   "garrison_en": "Drina I Div.",
+   "desc_en": "The position of the Drina I Division above the Bregalnica: Testemelci – Suševo – Lozjanski Rid – Ježevo height (492). At daybreak on 17 June the 8th Division struck it; on the Sredni Rid six guns were captured as they were moving into position, and they were recovered by 7.30.",
    "fate": [
     {
      "step": 2,
      "state": "damaged",
      "by": "bulgarian",
-     "note_el": "Η σερβική δεξιά υποχωρεί 2,5 χλμ. και ξαναπαίρνει τη Σρέντνι Ριντ με αντεπίθεση."
+     "note_en": "The Serbian right falls back 2.5 km and retakes the Sredni Rid by counter-attack."
     }
    ],
    "certain": false,
@@ -41,7 +41,7 @@
   {
    "id": "w_rujan_line",
    "kind": "trench",
-   "name_el": "Θέση Σαρένκοβατς – Ρούγιεν",
+   "name_en": "Šarenkovac – Rujen position",
    "side": "serbian",
    "path": [
     [
@@ -58,20 +58,20 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "Αριστερή πτέρυγα της Μεραρχίας Δρίνου Ι",
-   "desc_el": "Το βόρειο κομμάτι της θέσης της Δρίνου, Σαρένκοβατς – ύψωμα Ρούγιεν (701). Τμήματα της 7ης Μεραρχίας πήραν το Σαρένκοβατς στις 17 Ιουνίου· στις 18 Ιουνίου οι Σέρβοι έριξαν τους Βουλγάρους ανατολικά του Ρούγιεν, πιάνοντας 1.200 αιχμαλώτους και μια πυροβολαρχία.",
+   "garrison_en": "Left wing of the Drina I Division",
+   "desc_en": "The northern part of the Drina's position, Šarenkovac – Rujen height (701). Elements of the 7th Division took Šarenkovac on 17 June; on 18 June the Serbs threw the Bulgarians east of Rujen, taking 1,200 prisoners and a battery.",
    "fate": [
     {
      "step": 2,
      "state": "captured",
      "by": "bulgarian",
-     "note_el": "Το βράδυ της 17ης Ιουνίου οι Βούλγαροι κρατούν το Σαρένκοβατς."
+     "note_en": "On the evening of 17 June the Bulgarians hold Šarenkovac."
     },
     {
      "step": 4,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Στις 18 Ιουνίου οι Σέρβοι ανακτούν τη θέση."
+     "note_en": "On 18 June the Serbs recover the position."
     }
    ],
    "certain": false,
@@ -80,7 +80,7 @@
   {
    "id": "w_sultan_tepe",
    "kind": "trench",
-   "name_el": "Σερβική θέση Σουλτάν Τεπέ – Ρέτκι Μπούκι",
+   "name_en": "Serbian position Sultan Tepe – Retki Buki",
    "side": "serbian",
    "path": [
     [
@@ -101,20 +101,20 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "Μεραρχία Δούναβη Ι· στο Ρέτκι Μπούκι ένα τάγμα του 3ου Συντάγματος",
-   "desc_el": "Η σερβική θέση στην κορυφογραμμή του Οσόγκοβο. Στις 17 Ιουνίου οι Μακεδονοαδριανουπολίτες πήραν το Ρέτκι Μπούκι και τις προσβάσεις, όχι όμως την κορυφή Σουλτάν Τεπέ (2.084 μ.)· στις 21.30 της 18ης Ιουνίου η Μοράβα ΙΙ ξαναπήρε το Ρέτκι Μπούκι.",
+   "garrison_en": "Danube I Division; at Retki Buki a battalion of the 3rd Regiment",
+   "desc_en": "The Serbian position on the Osogovo ridge. On 17 June the Macedonian-Adrianopolitan Volunteers took Retki Buki and the approaches, but not the summit of Sultan Tepe (2,084 m); at 21.30 on 18 June the Morava II retook Retki Buki.",
    "fate": [
     {
      "step": 3,
      "state": "captured",
      "by": "bulgarian",
-     "note_el": "Πέφτει το Ρέτκι Μπούκι· το Σουλτάν Τεπέ κρατά."
+     "note_en": "Retki Buki falls; Sultan Tepe holds."
     },
     {
      "step": 4,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Το Ρέτκι Μπούκι ανακτάται στις 21.30 της 18ης Ιουνίου."
+     "note_en": "Retki Buki is recovered at 21.30 on 18 June."
     }
    ],
    "certain": false,
@@ -123,7 +123,7 @@
   {
    "id": "w_rajcani_ridge",
    "kind": "trench",
-   "name_el": "Βουλγαρική θέση στη ράχη Ράιτσανι",
+   "name_en": "Bulgarian position on the Rajčani ridge",
    "side": "bulgarian",
    "path": [
     [
@@ -140,14 +140,14 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "7η Μεραρχία Ρίλας",
-   "desc_el": "Η θέση της 7ης Μεραρχίας στη ράχη Ράιτσανι, το βόρειο χείλος ενός παλιού ηφαιστειακού κρατήρα (867 μ.) δυτικά του Κότσανι. Γύρω στις 10 το πρωί της 21ης Ιουνίου η Μεραρχία Σουμαντίας έσπασε εδώ το μέτωπο· οι Βούλγαροι υποχώρησαν άτακτα ως 4 χλμ. δυτικά του Κότσανι.",
+   "garrison_en": "7th Rila Division",
+   "desc_en": "The position of the 7th Division on the Rajčani ridge, the northern rim of an old volcanic crater (867 m) west of Kočani. At about 10 in the morning of 21 June the Šumadija Division broke the front here; the Bulgarians retreated in disorder to 4 km west of Kočani.",
    "fate": [
     {
      "step": 6,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Η Σουμαντία καταλαμβάνει τη ράχη στις 21 Ιουνίου."
+     "note_en": "The Šumadija seizes the ridge on 21 June."
     }
    ],
    "certain": false,
@@ -156,7 +156,7 @@
   {
    "id": "w_gorica",
    "kind": "trench",
-   "name_el": "Βουλγαρική θέση στη ράχη Γκόριτσα",
+   "name_en": "Bulgarian position on the Gorica ridge",
    "side": "bulgarian",
    "path": [
     [
@@ -173,13 +173,13 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Βουλγαρική θέση στη ράχη Γκόριτσα (392), δυτικά των Σοκολάρτσι, που έκλεινε τον δρόμο προς το Κότσανι από τη Ζλέτοβσκα. Μετά τη διάσπαση στη ράχη Ράιτσανι την κατέλαβε η σερβική Μεραρχία Ιππικού, που έφτασε ως τα Σοκολάρτσι.",
+   "desc_en": "Bulgarian position on the Gorica ridge (392), west of Sokolarci, which barred the road to Kočani from the Zletovska. After the breakthrough on the Rajčani ridge it was seized by the Serbian Cavalry Division, which reached as far as Sokolarci.",
    "fate": [
     {
      "step": 6,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Την παίρνει η Μεραρχία Ιππικού."
+     "note_en": "The Cavalry Division takes it."
     }
    ],
    "certain": false,
@@ -188,7 +188,7 @@
   {
    "id": "w_kitka_line",
    "kind": "trench",
-   "name_el": "Θέση Κίτκα – Πασάτζικοβο",
+   "name_en": "Kitka – Pašadžikovo position",
    "side": "bulgarian",
    "path": [
     [
@@ -209,14 +209,14 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "Μακεδονοαδριανουπολίτες εθελοντές",
-   "desc_el": "Η γραμμή των Μακεδονοαδριανουπολιτών εθελοντών στη βουλγαρική δεξιά, από την κορυφή Κίτκα του Οσόγκοβο ως το Πασάτζικοβο. Μετά την πτώση της ράχης Ράιτσανι η Μεραρχία Δούναβη Ι κατέλαβε την Κίτκα· η 1η Ταξιαρχία των εθελοντών άργησε να φύγει και έχασε μερικές εκατοντάδες άνδρες.",
+   "garrison_en": "Macedonian-Adrianopolitan Volunteers",
+   "desc_en": "The line of the Macedonian-Adrianopolitan Volunteers on the Bulgarian right, from the Kitka summit on the Osogovo to Pašadžikovo. After the fall of the Rajčani ridge the Danube I Division seized Kitka; the 1st Brigade of the volunteers was slow to leave and lost several hundred men.",
    "fate": [
     {
      "step": 7,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Η Δούναβη Ι παίρνει την Κίτκα."
+     "note_en": "The Danube I takes Kitka."
     }
    ],
    "certain": false,
@@ -225,7 +225,7 @@
   {
    "id": "w_timok_krivolak",
    "kind": "trench",
-   "name_el": "Οχυρώσεις της Μεραρχίας Τίμοκ ΙΙ στο Κριβολάκ",
+   "name_en": "Entrenchments of the Timok II Division at Krivolak",
    "side": "serbian",
    "path": [
     [
@@ -246,20 +246,20 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "Μεραρχία Τίμοκ ΙΙ",
-   "desc_el": "Οι οχυρώσεις της Μεραρχίας Τίμοκ ΙΙ στον νότο, από το Κριβολάκ μέσω του Όρλο Μπαΐρ και των ερειπίων της Σέομπα ως τα υψώματα του Ντραγκόεβο. Τη νύχτα προς τις 21 Ιουνίου τέσσερα βουλγαρικά τάγματα πήραν το Όρλο Μπαΐρ με τη λόγχη και το μεσημέρι έπεσαν τα υψώματα του Ντραγκόεβο.",
+   "garrison_en": "Timok II Div.",
+   "desc_en": "The entrenchments of the Timok II Division in the south, from Krivolak by way of Orlo Bair and the Seoba ruins to the Dragoevo heights. In the night before 21 June four Bulgarian battalions took Orlo Bair with the bayonet and at noon the Dragoevo heights fell.",
    "fate": [
     {
      "step": 5,
      "state": "captured",
      "by": "bulgarian",
-     "note_el": "Η Τίμοκ υποχωρεί προς το Γκράτσκο και το Τόπλικ."
+     "note_en": "The Timok falls back towards Gradsko and Toplik."
     },
     {
      "step": 8,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Η Ταξιαρχία Εθελοντών ξαναπαίρνει το Κριβολάκ στις 24 Ιουνίου."
+     "note_en": "The Volunteer Brigade retakes Krivolak on 24 June."
     }
    ],
    "certain": false,
@@ -268,7 +268,7 @@
   {
    "id": "w_svetinikolska_line",
    "kind": "trench",
-   "name_el": "Σερβική δεύτερη γραμμή στον ποταμό του Σβέτι Νικόλε",
+   "name_en": "Serbian second line on the Sveti Nikole river",
    "side": "serbian",
    "path": [
     [
@@ -293,14 +293,14 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Η δεύτερη σερβική αμυντική γραμμή, οχυρωμένη από πριν, κατά μήκος του ποταμού του Σβέτι Νικόλε και προς το Στράτσιν. Στις 17 Ιουνίου η Ανώτατη Διοίκηση του Πούτνικ αποφάσισε να δώσει τη μάχη στην πρώτη γραμμή και όχι να συμπτυχθεί εδώ.",
+   "desc_en": "The second Serbian defensive line, fortified beforehand, along the Sveti Nikole river and towards Stracin. On 17 June Putnik's Supreme Command decided to give battle on the front line and not to fall back here.",
    "certain": false,
    "src": "Vojna enciklopedija / bg.wiki / osm"
   },
   {
    "id": "w_kalimanci_position",
    "kind": "trench",
-   "name_el": "Θέση του Καλιμάντσι",
+   "name_en": "Kalimanci position",
    "side": "bulgarian",
    "path": [
     [
@@ -321,40 +321,39 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Η θέση ανατολικά του Κότσανι, στη γραμμή Τσρνι Κάμεν – Καλιμάντσι, όπου συμπτύχθηκε η 7η Μεραρχία μετά την πτώση της ράχης Ράιτσανι και όπου στις 24 Ιουνίου ο Κοβάτσεφ διέταξε να συγκεντρωθεί όλη η 4η Στρατιά. Εκεί κράτησε ως την ανακωχή.",
+   "desc_en": "The position east of Kočani, on the Crni Kamen – Kalimanci line, where the 7th Division fell back after the fall of the Rajčani ridge and where on 24 June Kovachev ordered the whole 4th Army to concentrate. It held there until the armistice.",
    "from_step": 7,
    "fate": [
     {
      "step": 7,
      "state": "built",
      "by": "bulgarian",
-     "note_el": "Η 7η Μεραρχία πιάνει τη θέση ανατολικά του Κότσανι."
+     "note_en": "The 7th Division takes up the position east of Kočani."
     }
    ],
    "certain": false,
    "src": "Vojna enciklopedija / bg.wiki"
   }
  ],
- "notes_el": "Οι πηγές ονομάζουν τις θέσεις των δύο πλευρών (κυρίως η γιουγκοσλαβική Στρατιωτική Εγκυκλοπαίδεια του 1970, με ημερομηνίες του νέου ημερολογίου που εδώ έγιναν παλιού), αλλά δεν περιγράφουν τα έργα τους· γι' αυτό σχεδιάζονται ως γραμμές χαρακωμάτων ανάμεσα στα υψώματα και στα χωριά που ονομάζουν. Τα περισσότερα υψώματα δεν υπάρχουν σε χάρτη (Γιέζεβο, Σρέντνι Ριντ, Σαρένκοβατς, Ρούγιεν, Γκόριτσα, Σέομπα, Ρέτκι Μπούκι, Κίτκα, Μπάνια Τσούκα)· οι θέσεις τους είναι οι εκτιμήσεις της ιστορίας. Το Λοζιάνσκι Ριντ δεν εντοπίστηκε. Η ράχη Ράιτσανι σχεδιάστηκε στο βόρειο χείλος της Ράιτσανσκα Κούπα (867 μ.), όπως την περιγράφει η μακεδονική Βικιπαίδεια· η διαδρομή κατά μήκος της είναι εκτίμηση. Η δεύτερη σερβική γραμμή είναι πολύ σχηματική: η πηγή λέει μόνο «κατά μήκος του ποταμού του Σβέτι Νικόλε προς το Στράτσιν»· ακολουθεί την κοίτη του ποταμού και μετά ευθεία προς το Στράτσιν. Η βουλγαρική Βικιπαίδεια μιλά για «οχυρώσεις» της Μεραρχίας Τίμοκ ΙΙ στο Κριβολάκ· η διαδρομή τους ακολουθεί το σερβικό μέτωπο της ιστορίας. Το Τσρνι Κάμεν της θέσης του Καλιμάντσι δεν εντοπίστηκε· η θέση ακολουθεί τη γραμμή της ιστορίας του Καλιμάντσι. Το ύψωμα Όζρεν (584), που κράτησαν οι Βούλγαροι απέναντι στη Σουμαντία, δεν εντοπίστηκε και δεν σχεδιάστηκε.",
  "sources": [
   {
-   "title": "Vojna enciklopedija, 2η έκδ., Βελιγράδι 1970: «Брегалничка битка – 30. VI–9. VII 1913» (αναδημοσίευση ΣΥΜΠΟΡ)",
+   "title": "Vojna enciklopedija, 2nd ed., Belgrade 1970: “Battle of the Bregalnica – 30 June–9 July 1913” (reprinted by SYMPOR)",
    "url": "https://www.subnor.org.rs/bregalnicka-bitka-30-vi-9-vii-1913"
   },
   {
-   "title": "Брегалнишка битка (bg.wikipedia: οι δύο σερβικές γραμμές, οι οχυρώσεις της Τίμοκ ΙΙ)",
-   "url": "https://bg.wikipedia.org/wiki/Брегалнишка_битка"
+   "title": "Bregalnishka bitka (bg.wikipedia: the two Serbian lines, the fortifications of the Timok II)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D1%80%D0%B5%D0%B3%D0%B0%D0%BB%D0%BD%D0%B8%D1%88%D0%BA%D0%B0_%D0%B1%D0%B8%D1%82%D0%BA%D0%B0"
   },
   {
-   "title": "Рајчанска Купа (mk.wikipedia)",
-   "url": "https://mk.wikipedia.org/wiki/Рајчанска_Купа"
+   "title": "Rajčanska Kupa (mk.wikipedia)",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A0%D0%B0%D1%98%D1%87%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D0%9A%D1%83%D0%BF%D0%B0"
   },
   {
-   "title": "Битка при Калиманци (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Калиманци"
+   "title": "Bitka pri Kalimantsi (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9A%D0%B0%D0%BB%D0%B8%D0%BC%D0%B0%D0%BD%D1%86%D0%B8"
   },
   {
-   "title": "OpenStreetMap (ποταμός του Σβέτι Νικόλε, κορυφή Τσάρεβ Βρχ, Όρλοβο Μπρντο, χωριά)",
+   "title": "OpenStreetMap (Sveti Nikole river, Carev Vrh peak, Orlovo Brdo, villages)",
    "url": "https://www.openstreetmap.org"
   }
  ]

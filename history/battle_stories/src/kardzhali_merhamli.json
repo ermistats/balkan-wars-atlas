@@ -1,8 +1,8 @@
 {
  "id": "kardzhali_merhamli",
- "title_el": "Κιρτζαλί – Μερχαμλί: το τέλος του σώματος του Γιαβέρ πασά",
- "subtitle_el": "Ανατολική Ροδόπη και Δυτική Θράκη · 5 Οκτωβρίου – 15 Νοεμβρίου 1912",
- "cover_el": "Στις 5–8 Οκτωβρίου 1912 το Απόσπασμα του Χάσκοβο του συνταγματάρχη Ντέλοφ κατέβηκε στην Ανατολική Ροδόπη και, παρά τη διαταγή για στάση, πήρε το Κιρτζαλί. Τον Νοέμβριο το Απόσπασμα Κιρτζαλί του στρατηγού Γκένεφ, με εθελοντές του Μακεδονο-Αδριανουπολίτικου Σώματος, έσπασε τις θέσεις στο Μπαλκάν Τορεσί και καταδίωξε το σώμα του Γιαβέρ πασά ως τον Έβρο, ενώ το ιππικό του Τάνεφ είχε ήδη φτάσει στο Αιγαίο. Στο Μερχαμλί, παγιδευμένο μπροστά στο πλημμυρισμένο ποτάμι, το σώμα παραδόθηκε με περίπου 9.600 άνδρες και 8 πυροβόλα.",
+ "title_en": "Kardzhali – Merhamli: the end of Yaver Pasha's corps",
+ "subtitle_en": "Eastern Rhodopes and Western Thrace · 5 October – 15 November 1912",
+ "cover_en": "On 5–8 October 1912 Colonel Delov's Haskovo Detachment came down into the Eastern Rhodopes and, despite the order to halt, took Kardzhali. In November General Genev's Kardzhali Detachment, with volunteers of the Macedonian-Adrianopolitan Corps, broke the positions at Balkan Toresi and pursued Yaver Pasha's corps as far as the Maritsa, while Tanev's cavalry had already reached the Aegean. At Merhamli, trapped in front of the flooded river, the corps surrendered with about 9,600 men and 8 guns.",
  "war": 1,
  "event_ids": [
   "r_w1_kardzhali",
@@ -13,27 +13,28 @@
  "sides": [
   {
    "key": "bulgarian",
-   "name_el": "Αποσπάσματα Χάσκοβο και Κιρτζαλί, Ταξιαρχία Ιππικού Τάνεφ",
-   "commander_el": "Βασίλ Ντέλοφ · Νικόλα Γκένεφ · Αλεξάνταρ Τάνεφ"
+   "name_en": "Haskovo and Kardzhali Detachments, Tanev's Cavalry Brigade",
+   "commander_en": "Vasil Delov · Nikola Genev · Aleksandar Tanev"
   },
   {
    "key": "turkish",
-   "name_el": "Σώμα (Απόσπασμα) Κιρτζαλί",
-   "commander_el": "Μεχμέτ Γιαβέρ πασάς"
+   "name_en": "Kardzhali Corps (Detachment)",
+   "commander_en": "Mehmed Yaver Pasha"
   }
  ],
  "places": [
   {
    "id": "haskovo",
-   "name_el": "Χάσκοβο",
+   "name_en": "Haskovo",
    "kind": "town",
    "lon": 25.5556,
    "lat": 41.9347,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 135
   },
   {
    "id": "trakiets",
-   "name_el": "Ελεχτσά (Τρακίετς)",
+   "name_en": "Elehche (Trakiets)",
    "kind": "village",
    "lon": 25.4529,
    "lat": 41.8674,
@@ -41,7 +42,7 @@
   },
   {
    "id": "nikolovo",
-   "name_el": "Εσκί Κιόι (Νικόλοβο)",
+   "name_en": "Eski Köy (Nikolovo)",
    "kind": "village",
    "lon": 25.4098,
    "lat": 41.8282,
@@ -49,7 +50,7 @@
   },
   {
    "id": "shiroka_polyana",
-   "name_el": "Αλάν Μαχαλέ (Σιρόκα Πόλιανα)",
+   "name_en": "Alan Mahalle (Shiroka Polyana)",
    "kind": "village",
    "lon": 25.4095,
    "lat": 41.8135,
@@ -57,7 +58,7 @@
   },
   {
    "id": "kozlets",
-   "name_el": "Κοτσασλί (Κόζλετς)",
+   "name_en": "Koçaşlı (Kozlets)",
    "kind": "village",
    "lon": 25.4636,
    "lat": 41.83,
@@ -65,7 +66,7 @@
   },
   {
    "id": "zornitsa",
-   "name_el": "Αϊντογμούς (Ζόρνιτσα)",
+   "name_en": "Aydoğmuş (Zornitsa)",
    "kind": "village",
    "lon": 25.4425,
    "lat": 41.8073,
@@ -73,7 +74,7 @@
   },
   {
    "id": "beli_plast",
-   "name_el": "Ακτσέ Καϊράκ (Μπέλι Πλαστ)",
+   "name_en": "Akçakayrak (Beli Plast)",
    "kind": "village",
    "lon": 25.4282,
    "lat": 41.7752,
@@ -81,7 +82,7 @@
   },
   {
    "id": "golemantsi",
-   "name_el": "Μπεϊκιόι (Γκολεμάντσι)",
+   "name_en": "Beyköy (Golemantsi)",
    "kind": "village",
    "lon": 25.4815,
    "lat": 41.7849,
@@ -89,7 +90,7 @@
   },
   {
    "id": "maslinovo",
-   "name_el": "Γιαχνάλι (Μασλίνοβο)",
+   "name_en": "Yahnalı (Maslinovo)",
    "kind": "village",
    "lon": 25.5336,
    "lat": 41.7699,
@@ -97,7 +98,7 @@
   },
   {
    "id": "pchelarovo",
-   "name_el": "Κοβανλάκ (Πτσελάροβο)",
+   "name_en": "Kovanlık (Pchelarovo)",
    "kind": "village",
    "lon": 25.3618,
    "lat": 41.7848,
@@ -105,7 +106,7 @@
   },
   {
    "id": "yastreb",
-   "name_el": "Τσακιρλάρ (Γιάστρεμπ)",
+   "name_en": "Çakırlar (Yastreb)",
    "kind": "village",
    "lon": 25.4051,
    "lat": 41.7506,
@@ -113,7 +114,7 @@
   },
   {
    "id": "stremtsi",
-   "name_el": "Γκιοκλεμεζλέρ (Στρέμτσι)",
+   "name_en": "Göklemezler (Stremtsi)",
    "kind": "village",
    "lon": 25.4223,
    "lat": 41.7288,
@@ -121,7 +122,7 @@
   },
   {
    "id": "patitsa",
-   "name_el": "Γιουρντεκλέρ (Πάτιτσα)",
+   "name_en": "Yördekler (Patitsa)",
    "kind": "village",
    "lon": 25.3646,
    "lat": 41.7345,
@@ -129,7 +130,7 @@
   },
   {
    "id": "zheleznik",
-   "name_el": "Καρά Ντεμίρ (Ζέλεζνικ)",
+   "name_en": "Karademir (Zheleznik)",
    "kind": "village",
    "lon": 25.3548,
    "lat": 41.7408,
@@ -137,7 +138,7 @@
   },
   {
    "id": "cherna_skala",
-   "name_el": "Καρά Καγιά (Τσέρνα Σκάλα)",
+   "name_en": "Karakaya (Cherna Skala)",
    "kind": "village",
    "lon": 25.3611,
    "lat": 41.6975,
@@ -145,7 +146,7 @@
   },
   {
    "id": "kalinka",
-   "name_el": "Κερεμιτλέρ (Καλίνκα)",
+   "name_en": "Kiremitler (Kalinka)",
    "kind": "village",
    "lon": 25.3612,
    "lat": 41.6778,
@@ -153,7 +154,7 @@
   },
   {
    "id": "rani_list",
-   "name_el": "Ισχακλάρ (Ράνι Λιστ)",
+   "name_en": "İshaklar (Rani List)",
    "kind": "village",
    "lon": 25.3964,
    "lat": 41.692,
@@ -161,7 +162,7 @@
   },
   {
    "id": "ivantsi",
-   "name_el": "Ισακλάρ (Ιβάντσι)",
+   "name_en": "İsaklar (Ivantsi)",
    "kind": "village",
    "lon": 25.3969,
    "lat": 41.673,
@@ -169,7 +170,7 @@
   },
   {
    "id": "oreshnitsa",
-   "name_el": "Χασαμλάρ (Ορέσνιτσα)",
+   "name_en": "Hasamlar (Oreshnitsa)",
    "kind": "village",
    "lon": 25.4528,
    "lat": 41.6865,
@@ -177,7 +178,7 @@
   },
   {
    "id": "krayno_selo",
-   "name_el": "Αλ Καγιά (Κράινο Σέλο)",
+   "name_en": "Alkaya (Krayno Selo)",
    "kind": "village",
    "lon": 25.3424,
    "lat": 41.6446,
@@ -185,7 +186,7 @@
   },
   {
    "id": "kardzhali",
-   "name_el": "Κιρτζαλί",
+   "name_en": "Kardzhali",
    "kind": "town",
    "lon": 25.375,
    "lat": 41.6447,
@@ -193,25 +194,25 @@
   },
   {
    "id": "arda",
-   "name_el": "π. Άρδας",
+   "name_en": "R. Arda",
    "kind": "river",
    "lon": 25.39,
    "lat": 41.641,
-   "src": "εκτίμηση από osm: η κοίτη μέσα στο Κιρτζαλί",
+   "src": "estimate from osm: the riverbed within Kardzhali",
    "approx": true
   },
   {
    "id": "arda_heights",
-   "name_el": "Υψώματα νότια του Άρδα",
+   "name_en": "Heights south of the Arda",
    "kind": "hill",
    "lon": 25.385,
    "lat": 41.627,
-   "src": "εκτίμηση: νότια όχθη απέναντι από την πόλη, κατά τον εγκυκλοπαιδικό οδηγό του 1997",
+   "src": "estimate: south bank opposite the town, according to the 1997 encyclopaedic guide",
    "approx": true
   },
   {
    "id": "momchilgrad",
-   "name_el": "Μαστανλί (Μομτσίλγκραντ)",
+   "name_en": "Mastanli (Momchilgrad)",
    "kind": "town",
    "lon": 25.4064,
    "lat": 41.5297,
@@ -219,7 +220,7 @@
   },
   {
    "id": "podkova",
-   "name_el": "Ποντκόβα",
+   "name_en": "Podkova",
    "kind": "village",
    "lon": 25.4013,
    "lat": 41.3968,
@@ -227,7 +228,7 @@
   },
   {
    "id": "kirkovo",
-   "name_el": "Κίρκοβο",
+   "name_en": "Kirkovo",
    "kind": "village",
    "lon": 25.365,
    "lat": 41.3295,
@@ -235,7 +236,7 @@
   },
   {
    "id": "strizhba",
-   "name_el": "Στρίζμπα",
+   "name_en": "Strizhba",
    "kind": "village",
    "lon": 25.4478,
    "lat": 41.3061,
@@ -243,7 +244,7 @@
   },
   {
    "id": "makaza",
-   "name_el": "Μπαλκάν Τορεσί (διάσελο Μακάζα)",
+   "name_en": "Balkan Toresi (Makaza pass)",
    "kind": "pass",
    "lon": 25.4292,
    "lat": 41.2652,
@@ -251,7 +252,7 @@
   },
   {
    "id": "nymfaia",
-   "name_el": "Γενίκιοϊ (Νυμφαία)",
+   "name_en": "Yeniköy (Nymfaia)",
    "kind": "village",
    "lon": 25.4521,
    "lat": 41.222,
@@ -259,23 +260,25 @@
   },
   {
    "id": "komotini",
-   "name_el": "Κομοτηνή (Γκιουμουλτζίνα)",
+   "name_en": "Komotini (Gümülcine)",
    "kind": "town",
    "lon": 25.4,
    "lat": 41.1167,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 178
   },
   {
    "id": "xanthi",
-   "name_el": "Ξάνθη",
+   "name_en": "Xanthi",
    "kind": "town",
    "lon": 24.8833,
    "lat": 41.1333,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 561
   },
   {
    "id": "badama",
-   "name_el": "Σταθμός Μπαντάμα (Ποταμός)",
+   "name_en": "Badoma Station (Potamos)",
    "kind": "rail",
    "lon": 25.8883,
    "lat": 40.9024,
@@ -283,23 +286,25 @@
   },
   {
    "id": "dedeagach",
-   "name_el": "Δεδέ Αγάτς (Αλεξανδρούπολη)",
+   "name_en": "Dedeagach",
    "kind": "town",
    "lon": 25.8667,
    "lat": 40.85,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 567
   },
   {
    "id": "feres",
-   "name_el": "Φέρραι (Φέρες)",
+   "name_en": "Feres",
    "kind": "town",
    "lon": 26.1739,
    "lat": 40.8933,
-   "src": "bg.wiki / wikidata"
+   "src": "bg.wiki / wikidata",
+   "label_id": 180
   },
   {
    "id": "vrysoula",
-   "name_el": "Τσεσμετζίκ (Βρυσούλα)",
+   "name_en": "Çeşmecik (Vrysoula)",
    "kind": "village",
    "lon": 26.2403,
    "lat": 40.94,
@@ -307,7 +312,7 @@
   },
   {
    "id": "merhamli",
-   "name_el": "Μερχαμλί (Πέπλος)",
+   "name_en": "Merhamli (Peplos)",
    "kind": "village",
    "lon": 26.2656,
    "lat": 40.9567,
@@ -315,7 +320,7 @@
   },
   {
    "id": "tavri",
-   "name_el": "Τεκέ (Ταύρη)",
+   "name_en": "Teke (Tavri)",
    "kind": "village",
    "lon": 26.2536,
    "lat": 40.9808,
@@ -323,25 +328,25 @@
   },
   {
    "id": "merhamli_heights",
-   "name_el": "Υψώματα βόρεια του Μερχαμλί",
+   "name_en": "Heights north of Merhamli",
    "kind": "hill",
    "lon": 26.262,
    "lat": 40.968,
-   "src": "εκτίμηση: ανάμεσα στο Μερχαμλί και στο Τεκέ (θέσεις κατά τον εγκυκλοπαιδικό οδηγό του 1997)",
+   "src": "estimate: between Merhamli and Teke (positions according to the 1997 encyclopaedic guide)",
    "approx": true
   },
   {
    "id": "evros",
-   "name_el": "π. Έβρος (Μαρίτσα)",
+   "name_en": "R. Maritsa",
    "kind": "river",
    "lon": 26.338,
    "lat": 40.956,
-   "src": "εκτίμηση από wikidata: όχθη στη Γεμιστή (26.331, 40.963) και γέφυρα Κήπων–Υψάλων (26.330, 40.934)",
+   "src": "estimate from wikidata: bank at Gemisti (26.331, 40.963) and Kipoi–İpsala bridge (26.330, 40.934)",
    "approx": true
   },
   {
    "id": "ipsala",
-   "name_el": "Ύψαλα",
+   "name_en": "İpsala",
    "kind": "town",
    "lon": 26.3828,
    "lat": 40.9211,
@@ -349,15 +354,16 @@
   },
   {
    "id": "kesan",
-   "name_el": "Κεσάνη",
+   "name_en": "Keşan",
    "kind": "town",
    "lon": 26.6333,
    "lat": 40.85,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 183
   },
   {
    "id": "soufli",
-   "name_el": "Σοφλού (Σουφλί)",
+   "name_en": "Soflu (Soufli)",
    "kind": "town",
    "lon": 26.3023,
    "lat": 41.1942,
@@ -365,266 +371,267 @@
   },
   {
    "id": "didymoteicho",
-   "name_el": "Διδυμότειχο",
+   "name_en": "Didymoteicho",
    "kind": "town",
    "lon": 26.5,
    "lat": 41.35,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 182
   }
  ],
  "roster": {
   "bg_delov": {
-   "full_el": "Απόσπασμα του Χάσκοβο",
-   "parent_el": "2η Στρατιά (αντιστράτηγος Νικόλα Ιβάνοφ)",
-   "commander_el": "Συνταγματάρχης Βασίλ Ντέλοφ· επιτελάρχης ο λοχαγός Αλέξι Ντιουντιούκοφ",
-   "strength_el": "8½ τάγματα, 9 πυροβολαρχίες, ≈ 10.150 άνδρες (Νένκοφ)· 11.861 άνδρες, 24 πυροβόλα και 8 πολυβόλα κατά τον εγκυκλοπαιδικό οδηγό",
-   "origin_el": "Συγκροτήθηκε τον Σεπτέμβριο 1912 από τη 2η Ταξιαρχία της 2ης Θρακικής Μεραρχίας Πεζικού (28ο και 40ό Σύνταγμα, 3ο Σύνταγμα Ταχυβόλου Πυροβολικού) και ξεκίνησε από το Χάσκοβο μέσω Ελεχτσά (Τρακίετς).",
-   "role_el": "Πήρε το Κιρτζαλί στις 8 Οκτωβρίου, παρά τη διαταγή του Γενικού Στρατηγείου για στάση. Στις 11 Οκτωβρίου άφησε εκεί δύο τάγματα και με 6 τάγματα και 6 πυροβολαρχίες στράφηκε προς την Αδριανούπολη· τον Δεκέμβριο απορροφήθηκε στην 4η Στρατιά."
+   "full_en": "Haskovo Detachment",
+   "parent_en": "2nd Army (Lieutenant General Nikola Ivanov)",
+   "commander_en": "Colonel Vasil Delov; chief of staff Captain Alexi Dyudyukov",
+   "strength_en": "8½ battalions, 9 batteries, ≈ 10,150 men (Nenkov); 11,861 men, 24 guns and 8 machine guns according to the encyclopaedic guide",
+   "origin_en": "It was formed in September 1912 from the 2nd Brigade of the 2nd Thracian Infantry Division (28th and 40th Regiments, 3rd Quick-Firing Artillery Regiment) and set out from Haskovo via Elehche (Trakiets).",
+   "role_en": "It took Kardzhali on 8 October, despite the order of General Headquarters to halt. On 11 October it left two battalions there and with 6 battalions and 6 batteries turned towards Adrianople; in December it was absorbed into the 4th Army."
   },
   "bg_gerov": {
-   "full_el": "Δεξιά πλευροφυλακή του Αποσπάσματος Χάσκοβο",
-   "parent_el": "Απόσπασμα Χάσκοβο",
-   "commander_el": "Ταγματάρχης Γκέροφ",
-   "strength_el": "1 τάγμα του 28ου Συντάγματος και 4 πυροβόλα του 3ου Συντάγματος Πυροβολικού",
-   "role_el": "Στις 5 Οκτωβρίου έφτασε στο Κοβανλάκ· στις 6 Οκτωβρίου, με την πυροβολαρχία του Κεσιάκοφ, απέκρουσε ως τις 14:00 την αντεπίθεση περίπου 5.000 Οθωμανών.",
-   "origin_el": "Τάγμα του 28ου Συντάγματος Στρέμσκι (έδρα το Κάρλοβο), με 4 πυροβόλα του 3ου Συντάγματος Πυροβολικού. Το πρωί της 5ης Οκτωβρίου ξεκίνησε κόντρα στο ρεύμα του ποταμού Ολουντερέ, από το Ελεχτσά (Τρακίετς) προς το Κοβανλάκ (Πτσελάροβο), για να χτυπήσει το Αϊντογμούς από την πλευρά του Ακτσέ Καϊράκ."
+   "full_en": "Right flank guard of the Haskovo Detachment",
+   "parent_en": "Haskovo Detachment",
+   "commander_en": "Major Gerov",
+   "strength_en": "1 battalion of the 28th Regiment and 4 guns of the 3rd Artillery Regiment",
+   "role_en": "On 5 October it reached Kovanlık; on 6 October, with Kesyakov's battery, it repulsed by 14:00 the counter-attack of about 5,000 Ottomans.",
+   "origin_en": "A battalion of the 28th Stremski Regiment (based at Karlovo), with 4 guns of the 3rd Artillery Regiment. On the morning of 5 October it set out upstream along the river Olu Dere, from Elehche (Trakiets) towards Kovanlık (Pchelarovo), to strike Aydoğmuş from the Akçakayrak side."
   },
   "bg_kesyakov": {
-   "full_el": "2η Πυροβολαρχία του 3ου Συντάγματος Ταχυβόλου Πυροβολικού",
-   "parent_el": "Δεξιά πλευροφυλακή (Γκέροφ), Απόσπασμα Χάσκοβο",
-   "commander_el": "Λοχαγός Κεσιάκοφ",
-   "strength_el": "≈ 4 ταχυβόλα πεδινά πυροβόλα (το σύνταγμα είχε 24 σε 6 πυροβολαρχίες)",
-   "role_el": "Στις 5 Οκτωβρίου οι άνδρες της, με τη βοήθεια των χωρικών, ανέβασαν τα πυροβόλα στα υψώματα πάνω από το Κοβανλάκ· στις 6 Οκτωβρίου κράτησε μαζί με τον Γκέροφ την οθωμανική αντεπίθεση.",
-   "origin_el": "Από το 3ο Σύνταγμα Ταχυβόλου Πυροβολικού, με έδρα τη Φιλιππούπολη (2η Θρακική Μεραρχία), που έδωσε την 1η και τη 2η μοίρα του στο Απόσπασμα Χάσκοβο. Στις 5 Οκτωβρίου ακολούθησε την πλευροφυλακή του Γκέροφ από το Ελεχτσά (Τρακίετς) στο Κοβανλάκ."
+   "full_en": "2nd Battery of the 3rd Quick-Firing Artillery Regiment",
+   "parent_en": "Right flank guard (Gerov), Haskovo Detachment",
+   "commander_en": "Captain Kesyakov",
+   "strength_en": "≈ 4 quick-firing field guns (the regiment had 24 in 6 batteries)",
+   "role_en": "On 5 October its men, with the help of the villagers, got the guns up on to the heights above Kovanlık; on 6 October, together with Gerov, it held off the Ottoman counter-attack.",
+   "origin_en": "From the 3rd Quick-Firing Artillery Regiment, based at Plovdiv (2nd Thracian Division), which gave its 1st and 2nd artillery battalions to the Haskovo Detachment. On 5 October it followed Gerov's flank guard from Elehche (Trakiets) to Kovanlık."
   },
   "bg_tsekov": {
-   "full_el": "Δεξιά φάλαγγα του Αποσπάσματος Χάσκοβο (28ο Σύνταγμα Πεζικού Στρέμσκι)",
-   "parent_el": "Απόσπασμα Χάσκοβο",
-   "commander_el": "Συνταγματάρχης Ιβάν Τσέκοφ, διοικητής του 28ου Συντάγματος",
-   "strength_el": "2 τάγματα του 28ου, 2 του 40ού, 2 διμοιρίες σκαπανέων, 12 πυροβόλα",
-   "origin_el": "Το 28ο Σύνταγμα ανήκε στη 2η Ταξιαρχία της 2ης Θρακικής Μεραρχίας· πολλοί από τους στρατιώτες του ήταν από τα χωριά του Καρλόβου. Η φάλαγγα ξεκίνησε από το Εσκί Κιόι (Νικόλοβο).",
-   "role_el": "Στις 5 Οκτωβρίου πήρε με νυχτερινή έφοδο το Αϊντογμούς. Στις 8 Οκτωβρίου κατέβηκε από το Καρά Ντεμίρ και το Καρά Καγιά στο Κερεμιτλέρ, πέρασε τον Άρδα και ως τις 16:00 κρατούσε τα υψώματα νότια του ποταμού."
+   "full_en": "Right column of the Haskovo Detachment (28th Stremski Infantry Regiment)",
+   "parent_en": "Haskovo Detachment",
+   "commander_en": "Colonel Ivan Tsekov, commander of the 28th Regiment",
+   "strength_en": "2 battalions of the 28th, 2 of the 40th, 2 platoons of sappers, 12 guns",
+   "origin_en": "The 28th Regiment belonged to the 2nd Brigade of the 2nd Thracian Division; many of its soldiers came from the villages of the Karlovo area. The column set out from Eski Köy (Nikolovo).",
+   "role_en": "On 5 October it took Aydoğmuş by night assault. On 8 October it came down from Karademir and Karakaya to Kiremitler, crossed the Arda and by 16:00 held the heights south of the river."
   },
   "bg_adzharov": {
-   "full_el": "3ο Τάγμα του 28ου Συντάγματος Πεζικού Στρέμσκι",
-   "parent_el": "28ο Σύνταγμα, Απόσπασμα Χάσκοβο",
-   "commander_el": "Λοχαγός Ατζάροφ",
-   "role_el": "Από το Κοτσασλί χτύπησε το φυλάκιο του Ακτσέ Καϊράκ και το πήρε στις 22:10 της 5ης Οκτωβρίου, ύστερα από νυχτερινή μάχη· στις 8 Οκτωβρίου πέρασε με το σύνταγμα τον Άρδα.",
-   "strength_el": "≈ 1.200 άνδρες (το ένα τέταρτο του 28ου Συντάγματος, που το 1912 είχε 4 τάγματα με 65 αξιωματικούς και 4.744 υπαξιωματικούς και οπλίτες)",
-   "origin_el": "Το 3ο Τάγμα του 28ου Συντάγματος Στρέμσκι, που είχε έδρα το Κάρλοβο και πολλούς άνδρες από τα χωριά του Καρλόβου. Στις 5 Οκτωβρίου κινήθηκε με τη δεξιά φάλαγγα του Τσέκοφ στον τομέα Κοτσασλί (Κόζλετς) – Ακτσέ Καϊράκ (Μπέλι Πλαστ)."
+   "full_en": "3rd Battalion of the 28th Stremski Infantry Regiment",
+   "parent_en": "28th Regiment, Haskovo Detachment",
+   "commander_en": "Captain Adzharov",
+   "role_en": "From Koçaşlı it struck the Akçakayrak post and took it at 22:10 on 5 October, after a night fight; on 8 October it crossed the Arda with the regiment.",
+   "strength_en": "≈ 1,200 men (a quarter of the 28th Regiment, which in 1912 had 4 battalions with 65 officers and 4,744 NCOs and men)",
+   "origin_en": "The 3rd Battalion of the 28th Stremski Regiment, which was based at Karlovo and had many men from the villages of the Karlovo area. On 5 October it moved with Tsekov's right column in the Koçaşlı (Kozlets) – Akçakayrak (Beli Plast) sector."
   },
   "bg_sabov": {
-   "full_el": "Αριστερή φάλαγγα του Αποσπάσματος Χάσκοβο (40ό Σύνταγμα Πεζικού)",
-   "parent_el": "Απόσπασμα Χάσκοβο",
-   "commander_el": "Αντισυνταγματάρχης Χρίστο Σάμποφ, διοικητής του 40ού Συντάγματος",
-   "strength_el": "1 τάγμα του 40ού, 2 διμοιρίες σκαπανέων, 4 πυροβόλα",
-   "origin_el": "Το 40ό Σύνταγμα συγκροτήθηκε τον Σεπτέμβριο 1912 στο Τατάρ Παζαρτζίκ από το 27ο Σύνταγμα Τσέπινο και το 28ο Στρέμσκι.",
-   "role_el": "Από το Μπεϊκιόι και το Γκιοκλεμεζλέρ έφτασε στις 7 Οκτωβρίου στο Ισχακλάρ· στις 8 Οκτωβρίου κατέβηκε στο Ισακλάρ και μπήκε στο Κιρτζαλί."
+   "full_en": "Left column of the Haskovo Detachment (40th Infantry Regiment)",
+   "parent_en": "Haskovo Detachment",
+   "commander_en": "Lieutenant Colonel Hristo Sabov, commander of the 40th Regiment",
+   "strength_en": "1 battalion of the 40th, 2 platoons of sappers, 4 guns",
+   "origin_en": "The 40th Regiment was formed in September 1912 at Tatar Pazardzhik from the 27th Chepino Regiment and the 28th Stremski.",
+   "role_en": "From Beyköy and Göklemezler it reached İshaklar on 7 October; on 8 October it came down to İsaklar and entered Kardzhali."
   },
   "bg_zagorski": {
-   "full_el": "Αριστερή πλευροφυλακή του Αποσπάσματος Χάσκοβο",
-   "parent_el": "Απόσπασμα Χάσκοβο",
-   "commander_el": "Ταγματάρχης Ζαγκόρσκι",
-   "strength_el": "1 τάγμα του 28ου, 1 λόχος του 7ου Συνοριακού Τάγματος και 1 πυροβολαρχία του 3ου Συντάγματος Πυροβολικού",
-   "role_el": "Κάλυψε το αριστερό πλευρό του αποσπάσματος, από το Γιαχνάλι ως το Χασαμλάρ πάνω από το Κιρτζαλί, στις 5–8 Οκτωβρίου.",
-   "origin_el": "Από το Απόσπασμα Χάσκοβο: τάγμα του 28ου Στρέμσκι (έδρα το Κάρλοβο), λόχος του 7ου Συνοριακού Τάγματος και πυροβολαρχία του 3ου Συντάγματος Πυροβολικού (έδρα η Φιλιππούπολη). Στις 5 Οκτωβρίου κινήθηκε προς το Γιαχνάλι (Μασλίνοβο), μέσω Σαρτκιόι (Ζάλτι Μπριαγκ) και Χασομπάς (Τσάρεβα Πολιάνα)."
+   "full_en": "Left flank guard of the Haskovo Detachment",
+   "parent_en": "Haskovo Detachment",
+   "commander_en": "Major Zagorski",
+   "strength_en": "1 battalion of the 28th, 1 company of the 7th Frontier Battalion and 1 battery of the 3rd Artillery Regiment",
+   "role_en": "It covered the left flank of the detachment, from Yahnalı to Hasamlar above Kardzhali, on 5–8 October.",
+   "origin_en": "From the Haskovo Detachment: a battalion of the 28th Stremski (based at Karlovo), a company of the 7th Frontier Battalion and a battery of the 3rd Artillery Regiment (based at Plovdiv). On 5 October it moved towards Yahnalı (Maslinovo), via Sarıköy (Zhalti Bryag) and Hasobas (Tsareva Polyana)."
   },
   "tr_yaver": {
-   "full_el": "Στρατηγείο του Σώματος (Αποσπάσματος) Κιρτζαλί",
-   "parent_el": "Ανατολική Στρατιά",
-   "commander_el": "Μιρλιβάς (ταξίαρχος) Μεχμέτ Γιαβέρ πασάς",
-   "strength_el": "Όλο το σώμα 24.027 άνδρες (Νένκοφ) ή 21 τάγματα και 18 πυροβόλα (εγκυκλοπαιδικός οδηγός): Μεραρχία ρεντίφ Κιρτζαλί, προσωρινή Μεραρχία μουσταχφίζ Κιρτζαλί, 36ο Σύνταγμα Πεζικού",
-   "origin_el": "Συγκροτήθηκε στην περιοχή του Κιρτζαλί για να καλύπτει την Ανατολική Ροδόπη· οι δυνάμεις του ήταν σκορπισμένες σε μεγάλη ζώνη.",
-   "role_el": "Έχασε το Κιρτζαλί στις 8 Οκτωβρίου, το Μαστανλί στις 4 Νοεμβρίου και το Μπαλκάν Τορεσί στις 7 Νοεμβρίου. Παγιδευμένος στο Μερχαμλί, υπέγραψε τη συνθηκολόγηση στις 14 Νοεμβρίου και στις 15 έδωσε το ξίφος του στον Γκένεφ."
+   "full_en": "Headquarters of the Kardzhali Corps (Detachment)",
+   "parent_en": "Eastern Army",
+   "commander_en": "Mirliva (brigadier general) Mehmed Yaver Pasha",
+   "strength_en": "The whole corps 24,027 men (Nenkov) or 21 battalions and 18 guns (encyclopaedic guide): Kardzhali Redif Division, Kardzhali provisional Mustahfız Division, 36th Infantry Regiment",
+   "origin_en": "It was formed in the Kardzhali area to cover the Eastern Rhodopes; its forces were scattered over a wide zone.",
+   "role_en": "It lost Kardzhali on 8 October, Mastanli on 4 November and Balkan Toresi on 7 November. Trapped at Merhamli, its commander signed the capitulation on 14 November and on the 15th gave his sword to Genev."
   },
   "tr_36": {
-   "full_el": "36ο Σύνταγμα Πεζικού (νιζάμ)",
-   "parent_el": "Σώμα Κιρτζαλί",
-   "strength_el": "Γύρω από το Κιρτζαλί 3 τάγματα νιζάμ",
-   "role_el": "Κρατούσε το Κιρτζαλί. Στις 8 Οκτωβρίου, χωρίς ενισχύσεις, υποχώρησε πέρα από τον Άρδα προς το Μαστανλί, αφήνοντας πυρομαχικά και εφόδια.",
-   "origin_el": "Το τακτικό (νιζάμ) σύνταγμα του Σώματος Κιρτζαλί, δίπλα στη Μεραρχία ρεντίφ και στην προσωρινή Μεραρχία μουσταχφίζ Κιρτζαλί (Έρικσον). Στις παραμονές του πολέμου οι Οθωμανοί είχαν συγκεντρώσει στην περιοχή του Κιρτζαλί 3 τάγματα νιζάμ (Νένκοφ)."
+   "full_en": "36th Infantry Regiment (Nizam)",
+   "parent_en": "Kardzhali Corps",
+   "strength_en": "Around Kardzhali 3 Nizam battalions",
+   "role_en": "It held Kardzhali. On 8 October, without reinforcements, it retreated across the Arda towards Mastanli, leaving ammunition and supplies behind.",
+   "origin_en": "The regular (Nizam) regiment of the Kardzhali Corps, alongside the Redif Division and the Kardzhali provisional Mustahfız Division (Erickson). On the eve of the war the Ottomans had concentrated 3 Nizam battalions in the Kardzhali area (Nenkov)."
   },
   "tr_redif": {
-   "full_el": "Μεραρχία ρεντίφ Κιρτζαλί",
-   "parent_el": "Σώμα Κιρτζαλί",
-   "strength_el": "Γύρω από την πόλη 9 τάγματα ρεντίφ και 3 ορειβατικές πυροβολαρχίες· στην αντεπίθεση της 6ης Οκτωβρίου ≈ 5.000 άνδρες",
-   "role_el": "Στις 6 Οκτωβρίου χτύπησε σε τρεις γραμμές από τα υψώματα Χασάν Τεπέ και Γκιουέρενσκο Κουλέ προς το Κοβανλάκ και αποκρούστηκε. Στις 8 Οκτωβρίου απέτυχε να κυκλώσει τους Βουλγάρους από τα δυτικά και πέρασε τον Άρδα.",
-   "origin_el": "Μεραρχία εφέδρων (ρεντίφ) με το όνομα του Κιρτζαλί. Στις παραμονές του πολέμου οι Οθωμανοί είχαν συγκεντρώσει στην περιοχή 9 τάγματα ρεντίφ, 3 ορειβατικές πυροβολαρχίες, μία ίλη και ένα τάγμα σκαπανέων, και είχαν αποθηκεύσει 10.000 τυφέκια Μαρτίνι για να οπλίσουν τον ντόπιο πληθυσμό και να σχηματίσουν άτακτες ομάδες."
+   "full_en": "Kardzhali Redif Division",
+   "parent_en": "Kardzhali Corps",
+   "strength_en": "Around the town 9 Redif battalions and 3 mountain batteries; in the counter-attack of 6 October ≈ 5,000 men",
+   "role_en": "On 6 October it struck in three lines from the Hasan Tepe and Gyuerensko Kule heights towards Kovanlık and was repulsed. On 8 October it failed to envelop the Bulgarians from the west and crossed the Arda.",
+   "origin_en": "A division of reservists (Redif) bearing the name of Kardzhali. On the eve of the war the Ottomans had concentrated in the area 9 Redif battalions, 3 mountain batteries, a squadron and a sapper battalion, and had stored 10,000 Martini rifles to arm the local population and form irregular bands."
   },
   "tr_aydog": {
-   "full_el": "Οθωμανικό φυλάκιο του Αϊντογμούς (Ζόρνιτσα)",
-   "parent_el": "Σώμα Κιρτζαλί",
-   "role_el": "Κράτησε από τις 15:00 ως το βράδυ της 5ης Οκτωβρίου· στη νυχτερινή έφοδο ο διοικητής του ανέφερε ότι οι άνδρες του σκόρπιζαν. Έχασε 2 αξιωματικούς και 6 στρατιώτες νεκρούς και 10 αιχμαλώτους.",
-   "strength_el": "Ένας λόχος («ο λόχος του Αϊντογμούς» στην τηλεφωνική αναφορά του διοικητή του)",
-   "origin_el": "Οθωμανικό φυλάκιο στη γραμμή των συνόρων, στο χωριό Αϊντογμούς (σήμερα Ζόρνιτσα)· ο λόχος του αμυνόταν σε νεόκτιστο κτίριο."
+   "full_en": "Ottoman post of Aydoğmuş (Zornitsa)",
+   "parent_en": "Kardzhali Corps",
+   "role_en": "It held out from 15:00 until the evening of 5 October; in the night assault its commander reported that his men were scattering. He lost 2 officers and 6 soldiers killed and 10 taken prisoner.",
+   "strength_en": "A company (“the Aydoğmuş company” in its commander's telephone report)",
+   "origin_en": "An Ottoman post on the frontier line, in the village of Aydoğmuş (today Zornitsa); its company defended itself in a newly built building."
   },
   "tr_akche": {
-   "full_el": "Οθωμανικό φυλάκιο του Ακτσέ Καϊράκ (Μπέλι Πλαστ)",
-   "parent_el": "Σώμα Κιρτζαλί",
-   "role_el": "Έπεσε στις 22:10 της 5ης Οκτωβρίου στο 3ο Τάγμα του 28ου, ύστερα από νυχτερινή μάχη που άρχισε στις 21:00.",
-   "origin_el": "Οθωμανικό φυλάκιο στη γραμμή των συνόρων, στο χωριό Ακτσέ Καϊράκ (σήμερα Μπέλι Πλαστ). Κατά την αναφορά του διοικητή του Αϊντογμούς, το τάγμα που στάθμευε στο χωριό είχε φύγει πριν από τη μάχη για το Γκιοκλεμεζλέρ."
+   "full_en": "Ottoman post of Akçakayrak (Beli Plast)",
+   "parent_en": "Kardzhali Corps",
+   "role_en": "It fell at 22:10 on 5 October to the 3rd Battalion of the 28th, after a night fight that began at 21:00.",
+   "origin_en": "An Ottoman post on the frontier line, in the village of Akçakayrak (today Beli Plast). According to the report of the commander of Aydoğmuş, the battalion stationed in the village had left for Göklemezler before the battle."
   },
   "bg_reserve": {
-   "full_el": "Εφεδρεία του Αποσπάσματος Χάσκοβο",
-   "parent_el": "Απόσπασμα Χάσκοβο",
-   "strength_el": "1 τάγμα του 40ού και 2 πυροβολαρχίες",
-   "role_el": "Ακολουθούσε τον Ντέλοφ στις 7–8 Οκτωβρίου, στο Γκιοκλεμεζλέρ και στο Ισακλάρ, χωρίς να μπει στη μάχη.",
-   "origin_el": "Από το Απόσπασμα Χάσκοβο: τάγμα του 40ού Συντάγματος, που συγκροτήθηκε τον Σεπτέμβριο 1912 στο Τατάρ Παζαρτζίκ από άνδρες του 27ου και του 28ου Συντάγματος, και 2 πυροβολαρχίες του 3ου Συντάγματος Πυροβολικού. Στις 7 Οκτωβρίου ακολουθούσε τον δρόμο της αριστερής φάλαγγας, στη διάθεση του διοικητή του αποσπάσματος."
+   "full_en": "Reserve of the Haskovo Detachment",
+   "parent_en": "Haskovo Detachment",
+   "strength_en": "1 battalion of the 40th and 2 batteries",
+   "role_en": "It followed Delov on 7–8 October, at Göklemezler and İsaklar, without entering the battle.",
+   "origin_en": "From the Haskovo Detachment: a battalion of the 40th Regiment, which was formed in September 1912 at Tatar Pazardzhik from men of the 27th and 28th Regiments, and 2 batteries of the 3rd Artillery Regiment. On 7 October it was following the road of the left column, at the disposal of the detachment commander."
   },
   "bg_genev": {
-   "full_el": "Απόσπασμα Κιρτζαλί",
-   "parent_el": "Ενεργός Στρατός· διαταγές από τον επιτελάρχη υποστράτηγο Ιβάν Φίτσεφ",
-   "commander_el": "Υποστράτηγος Νικόλα Γκένεφ, επικεφαλής και του Μακεδονο-Αδριανουπολίτικου Εθελοντικού Σώματος",
-   "strength_el": "3η Ταξιαρχία εθελοντών (4.004 άνδρες), 3ο και 4ο Τάγμα του 40ού με λόχο πολυβόλων, 10ο και 16ο τάγμα πολιτοφυλακής, συμπληρωματικά τάγματα (το 10ο· κατά τον εγκυκλοπαιδικό οδηγό και το 32ο και ένα σύνθετο της Σόφιας), συνοριοφύλακες, η 4η Ορειβατική Μοίρα του 2ου Συντάγματος Πυροβολικού και μισή ίλη του 3ου Ιππικού",
-   "origin_el": "Σχηματίστηκε στις 11 Οκτωβρίου 1912 ως φρουρά του Κιρτζαλί από τα τμήματα που άφησε εκεί το Απόσπασμα του Χάσκοβο, και ενισχύθηκε από τις 16 Οκτωβρίου.",
-   "role_el": "Από τις 2 Νοεμβρίου διέσχισε τη Ροδόπη: Μαστανλί, Μπαλκάν Τορεσί, Γκιουμουλτζίνα, Φέρες. Έφτασε στο Μερχαμλί όταν ο Γιαβέρ είχε ήδη συνθηκολογήσει με τον Τάνεφ, και δέχτηκε την παράδοσή του στις 15 Νοεμβρίου."
+   "full_en": "Kardzhali Detachment",
+   "parent_en": "Field Army; orders from the chief of staff, Major General Ivan Fichev",
+   "commander_en": "Major General Nikola Genev, also in command of the Macedonian-Adrianopolitan Volunteer Corps",
+   "strength_en": "3rd Volunteer Brigade (4,004 men), 3rd and 4th Battalions of the 40th with a machine-gun company, 10th and 16th militia battalions, supplementary battalions (the 10th; according to the encyclopaedic guide also the 32nd and a Sofia composite one), frontier guards, the 4th Mountain Artillery Battalion of the 2nd Artillery Regiment and half a squadron of the 3rd Cavalry",
+   "origin_en": "It was formed on 11 October 1912 as the Kardzhali garrison from the units that the Haskovo Detachment left there, and was reinforced from 16 October.",
+   "role_en": "From 2 November it crossed the Rhodopes: Mastanli, Balkan Toresi, Gümülcine, Feres. It reached Merhamli when Yaver had already capitulated to Tanev, and received his surrender on 15 November."
   },
   "bg_garrison": {
-   "full_el": "3ο και 4ο Τάγμα του 40ού Συντάγματος Πεζικού",
-   "parent_el": "Φρουρά (Απόσπασμα) Κιρτζαλί",
-   "strength_el": "2 τάγματα με λόχο πολυβόλων και μικρότερα τμήματα του 40ού",
-   "origin_el": "Έμειναν στο Κιρτζαλί όταν το Απόσπασμα του Χάσκοβο έφυγε στις 11 Οκτωβρίου.",
-   "role_el": "Κράτησαν τη γραμμή του Άρδα και απέκρουσαν τις οθωμανικές επιθέσεις της 14ης Οκτωβρίου και της 1ης Νοεμβρίου· τον Νοέμβριο προχώρησαν με τον Γκένεφ, πιθανότατα μέσα στα δύο σύνθετα συντάγματα."
+   "full_en": "3rd and 4th Battalions of the 40th Infantry Regiment",
+   "parent_en": "Kardzhali Garrison (Detachment)",
+   "strength_en": "2 battalions with a machine-gun company and smaller elements of the 40th",
+   "origin_en": "They remained at Kardzhali when the Haskovo Detachment left on 11 October.",
+   "role_en": "They held the line of the Arda and repulsed the Ottoman attacks of 14 October and 1 November; in November they advanced with Genev, most probably within the two composite regiments."
   },
   "bg_militia": {
-   "full_el": "Τάγματα πολιτοφυλακής, συμπληρωματικά και συνοριοφυλάκων",
-   "parent_el": "Απόσπασμα Κιρτζαλί",
-   "strength_el": "10ο και 16ο τάγμα πολιτοφυλακής, 10ο συμπληρωματικό τάγμα, 4ος Συνοριακός Λόχος και 7ο Συνοριακό Τάγμα (βουλγαρική Βικιπαίδεια)",
-   "origin_el": "Έφτασαν στο Κιρτζαλί στις 16 Οκτωβρίου 1912.",
-   "role_el": "Ενίσχυσαν τη φρουρά στη γραμμή του Άρδα ως την προέλαση του Νοεμβρίου."
+   "full_en": "Militia, supplementary and frontier guard battalions",
+   "parent_en": "Kardzhali Detachment",
+   "strength_en": "10th and 16th militia battalions, 10th supplementary battalion, 4th Frontier Company and 7th Frontier Battalion (Bulgarian Wikipedia)",
+   "origin_en": "They arrived at Kardzhali on 16 October 1912.",
+   "role_en": "They reinforced the garrison on the line of the Arda until the November advance."
   },
   "bg_mart4": {
-   "full_el": "4η Ορειβατική Μοίρα (μη ταχυβόλων) του 2ου Συντάγματος Πυροβολικού",
-   "parent_el": "Απόσπασμα Κιρτζαλί",
-   "origin_el": "Ήταν μέρος της φρουράς που έμεινε στο Κιρτζαλί στις 11 Οκτωβρίου.",
-   "role_el": "Συνόδευσε τον Γκένεφ σε όλη την πορεία μέσα από τη Ροδόπη: στο Μαστανλί, στο Μπαλκάν Τορεσί, στις Φέρες και στο Μερχαμλί.",
-   "strength_el": "≈ 2 πυροβολαρχίες ορειβατικών πυροβόλων Κρουπ 75 χλστ., μη ταχυβόλων (η κανονική σύνθεση μιας ορειβατικής μοίρας το 1912: δύο πυροβολαρχίες)"
+   "full_en": "4th Mountain Artillery Battalion (non-quick-firing) of the 2nd Artillery Regiment",
+   "parent_en": "Kardzhali Detachment",
+   "origin_en": "It was part of the garrison that remained at Kardzhali on 11 October.",
+   "role_en": "It accompanied Genev throughout the march across the Rhodopes: at Mastanli, at Balkan Toresi, at Feres and at Merhamli.",
+   "strength_en": "≈ 2 batteries of Krupp 75 mm mountain guns, not quick-firing (the normal composition of a mountain artillery battalion in 1912: two batteries)"
   },
   "bg_moo3": {
-   "full_el": "3η Ταξιαρχία του Μακεδονο-Αδριανουπολίτικου Εθελοντικού Σώματος",
-   "parent_el": "Μακεδονο-Αδριανουπολίτικο Εθελοντικό Σώμα· στο Απόσπασμα Κιρτζαλί",
-   "commander_el": "Αντισυνταγματάρχης Αλεξάνταρ Πρωτογκέροφ",
-   "strength_el": "4 τάγματα (9ο Βελεσσών, 10ο Πρίλεπου, 11ο Σερρών, 12ο Λοζένγκραντ)· 4.004 άνδρες, 279 άλογα",
-   "origin_el": "Συγκροτήθηκε στη Σόφια στις 26 Σεπτεμβρίου 1912 από εθελοντές και στάλθηκε αργότερα στο Κιρτζαλί.",
-   "role_el": "Ήταν η αιχμή του Γκένεφ: Μαστανλί (4 Νοεμβρίου), μετωπική επίθεση στο Μπαλκάν Τορεσί (7 Νοεμβρίου, 40 νεκροί και 124 τραυματίες), Γκιουμουλτζίνα, Φέρες και Μερχαμλί."
+   "full_en": "3rd Brigade of the Macedonian-Adrianopolitan Volunteer Corps",
+   "parent_en": "Macedonian-Adrianopolitan Volunteer Corps; with the Kardzhali Detachment",
+   "commander_en": "Lieutenant Colonel Aleksandar Protogerov",
+   "strength_en": "4 battalions (9th Veles, 10th Prilep, 11th Serres, 12th Lozengrad); 4,004 men, 279 horses",
+   "origin_en": "It was formed at Sofia on 26 September 1912 from volunteers and was later sent to Kardzhali.",
+   "role_en": "It was Genev's spearhead: Mastanli (4 November), frontal attack at Balkan Toresi (7 November, 40 killed and 124 wounded), Gümülcine, Feres and Merhamli."
   },
   "tr_mastanli": {
-   "full_el": "Ομάδα του Μαστανλί του Σώματος Κιρτζαλί",
-   "parent_el": "Σώμα Κιρτζαλί",
-   "strength_el": "5–6 τάγματα",
-   "role_el": "Επιτέθηκε στο Κιρτζαλί στις 14 Οκτωβρίου και την 1η Νοεμβρίου χωρίς επιτυχία. Στις 4 Νοεμβρίου έχασε το Μαστανλί και τράβηξε νότια, στο διάσελο του Μπαλκάν Τορεσί.",
-   "origin_el": "Μέρος του Σώματος Κιρτζαλί του Γιαβέρ πασά. Στις 8 Οκτωβρίου οι Οθωμανοί άφησαν το Κιρτζαλί χωρίς μάχη και τράβηχτηκαν νότια του Άρδα μαζί με τον μουσουλμανικό πληθυσμό· ο εγκυκλοπαιδικός οδηγός ονομάζει «ομάδα του Μαστανλί» τα 5–6 τάγματα του σώματος που στάθηκαν απέναντι από τους Βουλγάρους του Κιρτζαλί."
+   "full_en": "Mastanli Group of the Kardzhali Corps",
+   "parent_en": "Kardzhali Corps",
+   "strength_en": "5–6 battalions",
+   "role_en": "It attacked Kardzhali on 14 October and 1 November without success. On 4 November it lost Mastanli and made south, to the Balkan Toresi pass.",
+   "origin_en": "Part of Yaver Pasha's Kardzhali Corps. On 8 October the Ottomans left Kardzhali without a fight and drew off south of the Arda together with the Muslim population; the encyclopaedic guide calls “the Mastanli group” the 5–6 battalions of the corps that stood facing the Bulgarians of Kardzhali."
   },
   "bg_arm": {
-   "full_el": "Αρμενικός λόχος του 12ου Τάγματος Λοζένγκραντ",
-   "parent_el": "12ο Τάγμα Λοζένγκραντ, 3η Ταξιαρχία εθελοντών",
-   "commander_el": "Ανθυπολοχαγός Γκαρεγκίν Νζντέχ· βοεβόδας ο Αντρανίκ Οζανιάν",
-   "strength_el": "231 εθελοντές στην αρχή, αργότερα 271–273",
-   "origin_el": "Συγκροτήθηκε στις 8 Οκτωβρίου 1912 στη Σόφια ως αρμενική εθνική μονάδα του Εθελοντικού Σώματος.",
-   "role_el": "Πολέμησε στο Μαστανλί, στα υψώματα Ουζούν Χαμιτλέρ (7 νεκροί και 16 τραυματίες), στη Γκιουμουλτζίνα και στο Μερχαμλί, όπου ο Αντρανίκ ήταν παρών στη συνθηκολόγηση."
+   "full_en": "Armenian company of the 12th Lozengrad Battalion",
+   "parent_en": "12th Lozengrad Battalion, 3rd Volunteer Brigade",
+   "commander_en": "Second Lieutenant Garegin Nzhdeh; voivode Andranik Ozanian",
+   "strength_en": "231 volunteers at first, later 271–273",
+   "origin_en": "It was formed on 8 October 1912 at Sofia as an Armenian national unit of the Volunteer Corps.",
+   "role_en": "It fought at Mastanli, on the Uzun Hamitler heights (7 killed and 16 wounded), at Gümülcine and at Merhamli, where Andranik was present at the capitulation."
   },
   "bg_sbor1": {
-   "full_el": "1ο Σύνθετο Σύνταγμα",
-   "parent_el": "Απόσπασμα Κιρτζαλί",
-   "strength_el": "3 τάγματα",
-   "origin_el": "Σχηματίστηκε από τα τάγματα της φρουράς του Κιρτζαλί (40ό Σύνταγμα, συμπληρωματικά, πολιτοφυλακή)· η ακριβής σύνθεση δεν δίνεται.",
-   "role_el": "Στις 7 Νοεμβρίου κύκλωσε το Μπαλκάν Τορεσί από τα βορειοδυτικά, και με την άφιξή του οι θέσεις πάρθηκαν γύρω στις 21:00. Ακολούθησε τον Γκένεφ ως το Μερχαμλί.",
-   "commander_el": "Αντισυνταγματάρχης Ντιμιτάρ Σβινάροφ (ο εγκυκλοπαιδικός οδηγός τον δίνει διοικητή του «1ου Σύνθετου Συντάγματος του Μακεδονο-Αδριανουπολίτικου Εθελοντικού Σώματος»)"
+   "full_en": "1st Composite Regiment",
+   "parent_en": "Kardzhali Detachment",
+   "strength_en": "3 battalions",
+   "origin_en": "It was formed from the battalions of the Kardzhali garrison (40th Regiment, supplementary, militia); the exact composition is not given.",
+   "role_en": "On 7 November it enveloped Balkan Toresi from the north-west, and with its arrival the positions were taken at around 21:00. It followed Genev as far as Merhamli.",
+   "commander_en": "Lieutenant Colonel Dimitar Svinarov (the encyclopaedic guide gives him as commander of the “1st Composite Regiment of the Macedonian-Adrianopolitan Volunteer Corps”)"
   },
   "bg_sbor2": {
-   "full_el": "2ο Σύνθετο Σύνταγμα",
-   "parent_el": "Απόσπασμα Κιρτζαλί",
-   "strength_el": "3 τάγματα· στο Μπαλκάν Τορεσί επιτέθηκαν τα δύο",
-   "origin_el": "Σχηματίστηκε από τα τάγματα της φρουράς του Κιρτζαλί· η ακριβής σύνθεση δεν δίνεται.",
-   "role_el": "Στις 7 Νοεμβρίου θα χτυπούσε το διάσελο από τα βορειοανατολικά, αλλά έφτασε αργά και δεν πήρε μέρος στη μάχη. Ακολούθησε τον Γκένεφ ως το Μερχαμλί."
+   "full_en": "2nd Composite Regiment",
+   "parent_en": "Kardzhali Detachment",
+   "strength_en": "3 battalions; at Balkan Toresi two attacked",
+   "origin_en": "It was formed from the battalions of the Kardzhali garrison; the exact composition is not given.",
+   "role_en": "On 7 November it was to strike the pass from the north-east, but arrived late and took no part in the battle. It followed Genev as far as Merhamli."
   },
   "bg_tanev": {
-   "full_el": "Σύνθετη Ταξιαρχία Ιππικού",
-   "commander_el": "Συνταγματάρχης Αλεξάνταρ Τάνεφ",
-   "strength_el": "3ο Σύνταγμα Ιππικού (4 ίλες) και 6ο (3 ίλες), με πυροβολικό· κατά τον εγκυκλοπαιδικό οδηγό η ταξιαρχία είχε και το 1ο Σύνταγμα, συνολικά 88 αξιωματικούς, 1.629 υπαξιωματικούς και ιππείς και 1.932 άλογα",
-   "origin_el": "Συγκροτήθηκε στις 18 Σεπτεμβρίου 1912· ο Τάνεφ διοικούσε από το 1909 τη 2η Ταξιαρχία Ιππικού. Έδρασε στην κοιλάδα του Έβρου: πολέμησε στον Άρδα και στο Διδυμότειχο τον Οκτώβριο και στις 2 Νοεμβρίου μπήκε στο Σοφλού.",
-   "role_el": "Στις 5–6 Νοεμβρίου πήρε τις Φέρες και το Δεδέ Αγάτς και γύρισε στο Σοφλού. Στις 14 Νοεμβρίου έκλεισε τον Γιαβέρ στο Μερχαμλί από τα βόρεια και ο Τάνεφ υπέγραψε μαζί του τη συνθηκολόγηση στο Τεκέ.",
-   "parent_el": "2η Στρατιά (αντιστράτηγος Νικόλα Ιβάνοφ)"
+   "full_en": "Composite Cavalry Brigade",
+   "commander_en": "Colonel Aleksandar Tanev",
+   "strength_en": "3rd Cavalry Regiment (4 squadrons) and 6th (3 squadrons), with artillery; according to the encyclopaedic guide the brigade also had the 1st Regiment, in total 88 officers, 1,629 NCOs and troopers and 1,932 horses",
+   "origin_en": "It was formed on 18 September 1912; Tanev had commanded the 2nd Cavalry Brigade since 1909. It operated in the Maritsa valley: it fought on the Arda and at Didymoteicho in October and on 2 November entered Soflu.",
+   "role_en": "On 5–6 November it took Feres and Dedeagach and returned to Soflu. On 14 November it closed Yaver in at Merhamli from the north and Tanev signed the capitulation with him at Teke.",
+   "parent_en": "2nd Army (Lieutenant General Nikola Ivanov)"
   },
   "bg_cav3": {
-   "full_el": "3ο Σύνταγμα Ιππικού",
-   "parent_el": "Σύνθετη Ταξιαρχία Ιππικού (Τάνεφ)",
-   "commander_el": "Συνταγματάρχης Γιόρνταν Βέλτσεφ",
-   "strength_el": "4 ίλες· το 1912 33 αξιωματικοί, 490 υπαξιωματικοί και ιππείς, 618 άλογα, 4 πολυβόλα",
-   "origin_el": "Φρουρά της Φιλιππούπολης από το 1890· τον Σεπτέμβριο 1912 μετακινήθηκε στο Χαρμανλί και στις 5 Οκτωβρίου πέρασε τα σύνορα στο φυλάκιο Μεσελίκα.",
-   "role_el": "Πολέμησε στον Άρδα και στο Διδυμότειχο τον Οκτώβριο. Από τις 10 Νοεμβρίου χτυπούσε από τα βόρεια το σώμα του Γιαβέρ, ως τη συνθηκολόγηση στο Μερχαμλί."
+   "full_en": "3rd Cavalry Regiment",
+   "parent_en": "Composite Cavalry Brigade (Tanev)",
+   "commander_en": "Colonel Yordan Velchev",
+   "strength_en": "4 squadrons; in 1912 33 officers, 490 NCOs and troopers, 618 horses, 4 machine guns",
+   "origin_en": "Garrisoned at Plovdiv since 1890; in September 1912 it moved to Harmanli and on 5 October crossed the frontier at the Meselika post.",
+   "role_en": "It fought on the Arda and at Didymoteicho in October. From 10 November it was striking Yaver's corps from the north, until the capitulation at Merhamli."
   },
   "bg_cav6": {
-   "full_el": "6ο Σύνταγμα Ιππικού",
-   "parent_el": "Σύνθετη Ταξιαρχία Ιππικού (Τάνεφ)",
-   "commander_el": "Αντισυνταγματάρχης Ιλαριόν Τάνεφ (συνταγματάρχης κατά τον εγκυκλοπαιδικό οδηγό)",
-   "strength_el": "3 ίλες",
-   "origin_el": "Φρουρά του Χαρμανλί από τη συγκρότησή του το 1907.",
-   "role_el": "Πολέμησε στο Διδυμότειχο (17 Οκτωβρίου), στις Φέρες (5 Νοεμβρίου) και στο Μερχαμλί (14 Νοεμβρίου)."
+   "full_en": "6th Cavalry Regiment",
+   "parent_en": "Composite Cavalry Brigade (Tanev)",
+   "commander_en": "Lieutenant Colonel Ilarion Tanev (colonel according to the encyclopaedic guide)",
+   "strength_en": "3 squadrons",
+   "origin_en": "Garrisoned at Harmanli since its formation in 1907.",
+   "role_en": "It fought at Didymoteicho (17 October), at Feres (5 November) and at Merhamli (14 November)."
   },
   "tr_main": {
-   "full_el": "Κύριο σώμα του Σώματος Κιρτζαλί",
-   "parent_el": "Σώμα Κιρτζαλί (Γιαβέρ πασάς)",
-   "strength_el": "Στο Μερχαμλί 10.000–11.000 άνδρες",
-   "role_el": "Κατέβηκε από τη Ροδόπη στην πεδιάδα της Γκιουμουλτζίνας και τράβηξε ανατολικά κατά μήκος του σιδηροδρόμου. Στο Μερχαμλί, μπροστά στον πλημμυρισμένο Έβρο, παραδόθηκε στις 15 Νοεμβρίου: 273 αξιωματικοί, 9.363 στρατιώτες, 8 πυροβόλα, 2 πολυβόλα.",
-   "commander_el": "Μιρλιβάς (ταξίαρχος) Μεχμέτ Γιαβέρ πασάς, ο διοικητής του σώματος",
-   "origin_el": "Ο κύριος όγκος του Σώματος Κιρτζαλί. Όταν στις αρχές Νοεμβρίου η βουλγαρική Ανώτατη Διοίκηση διέταξε ομόκεντρη προέλαση προς το Δεδέ Αγάτς, ο Γιαβέρ πασάς οργάνωσε την υποχώρηση του σώματος προς την Καλλίπολη, με μάχες οπισθοφυλακής."
+   "full_en": "Main body of the Kardzhali Corps",
+   "parent_en": "Kardzhali Corps (Yaver Pasha)",
+   "strength_en": "At Merhamli 10,000–11,000 men",
+   "role_en": "It came down from the Rhodopes into the plain of Gümülcine and made east along the railway. At Merhamli, in front of the flooded Maritsa, it surrendered on 15 November: 273 officers, 9,363 soldiers, 8 guns, 2 machine guns.",
+   "commander_en": "Mirliva (brigadier general) Mehmed Yaver Pasha, the corps commander",
+   "origin_en": "The bulk of the Kardzhali Corps. When at the beginning of November the Bulgarian Supreme Command ordered a concentric advance on Dedeagach, Yaver Pasha organised the retreat of the corps towards Gallipoli, with rearguard actions."
   },
   "bg_moo2": {
-   "full_el": "2η Ταξιαρχία του Μακεδονο-Αδριανουπολίτικου Εθελοντικού Σώματος",
-   "parent_el": "Προσκολλημένη στη Σύνθετη Ταξιαρχία Ιππικού του Τάνεφ",
-   "commander_el": "Αντισυνταγματάρχης Αντόν Πτσελάροφ",
-   "strength_el": "4 τάγματα (5ο Αδριανούπολης, 6ο Αχρίδας, 7ο Κουμάνοβου, 8ο Καστοριάς)· 3.679 άνδρες",
-   "origin_el": "Συγκροτήθηκε στη Σόφια στις 26 Σεπτεμβρίου 1912.",
-   "role_el": "Πήρε μαζί με τον Τάνεφ τις Φέρες και το Δεδέ Αγάτς στις 5–6 Νοεμβρίου, άφησε περίπου 150 άνδρες στην πόλη και γύρισε στο Σοφλού. Στις 14 Νοεμβρίου πήρε θέσεις στο Τεκέ, βόρεια του Μερχαμλί."
+   "full_en": "2nd Brigade of the Macedonian-Adrianopolitan Volunteer Corps",
+   "parent_en": "Attached to Tanev's Composite Cavalry Brigade",
+   "commander_en": "Lieutenant Colonel Anton Pchelarov",
+   "strength_en": "4 battalions (5th Adrianople, 6th Ohrid, 7th Kumanovo, 8th Kastoria); 3,679 men",
+   "origin_en": "It was formed at Sofia on 26 September 1912.",
+   "role_en": "Together with Tanev it took Feres and Dedeagach on 5–6 November, left about 150 men in the town and returned to Soflu. On 14 November it took up positions at Teke, north of Merhamli."
   },
   "bg_dede150": {
-   "full_el": "Φρουρά εθελοντών στο Δεδέ Αγάτς",
-   "parent_el": "2η Ταξιαρχία εθελοντών",
-   "strength_el": "≈ 150 εθελοντές",
-   "role_el": "Έμειναν μόνοι στο λιμάνι όταν ο Τάνεφ γύρισε στο Σοφλού. Ο Γιαβέρ, στον σταθμό Μπαντάμα, πείστηκε με ένα στρατήγημα ότι η φρουρά ήταν μεγάλη και δεν μπήκε στην πόλη· στις 13 Νοεμβρίου έφτασε το Απόσπασμα Ροδόπης.",
-   "origin_el": "Από τη 2η Ταξιαρχία του Μακεδονο-Αδριανουπολίτικου Εθελοντικού Σώματος, που συγκροτήθηκε στη Σόφια τον Σεπτέμβριο 1912 και ενίσχυσε την ταξιαρχία ιππικού του Τάνεφ. Μπήκαν μαζί της στο Δεδέ Αγάτς στις 6 Νοεμβρίου και έμειναν εκεί όταν ο Τάνεφ γύρισε στο Σοφλού."
+   "full_en": "Volunteer garrison at Dedeagach",
+   "parent_en": "2nd Volunteer Brigade",
+   "strength_en": "≈ 150 volunteers",
+   "role_en": "They remained alone in the port when Tanev returned to Soflu. Yaver, at Badoma station, was persuaded by a stratagem that the garrison was large and did not enter the town; on 13 November the Rhodope Detachment arrived.",
+   "origin_en": "From the 2nd Brigade of the Macedonian-Adrianopolitan Volunteer Corps, which was formed at Sofia in September 1912 and reinforced Tanev's cavalry brigade. They entered Dedeagach with it on 6 November and remained there when Tanev returned to Soflu."
   },
   "tr_rear": {
-   "full_el": "Οπισθοφυλακή του Σώματος Κιρτζαλί",
-   "parent_el": "Σώμα Κιρτζαλί",
-   "strength_el": "Στο Μπαλκάν Τορεσί 3 τάγματα και 5 ταχυβόλα πυροβόλα",
-   "role_el": "Κράτησε το διάσελο του Μπαλκάν Τορεσί (Μακάζα) ως το βράδυ της 7ης Νοεμβρίου και κέρδισε μία μέρα για το κύριο σώμα· μετά ακολούθησε την υποχώρηση ως τις Φέρες και το Μερχαμλί.",
-   "origin_el": "Οπισθοφυλακή που άφησε ο Γιαβέρ πασάς στο διάσελο του Μπαλκάν Τορεσί, όταν, μετά την απώλεια του Μαστανλί, το σώμα υποχωρούσε προς την Καλλίπολη με μάχες οπισθοφυλακής."
+   "full_en": "Rearguard of the Kardzhali Corps",
+   "parent_en": "Kardzhali Corps",
+   "strength_en": "At Balkan Toresi 3 battalions and 5 quick-firing guns",
+   "role_en": "It held the Balkan Toresi pass (Makaza) until the evening of 7 November and gained a day for the main body; it then followed the retreat as far as Feres and Merhamli.",
+   "origin_en": "A rearguard that Yaver Pasha left at the Balkan Toresi pass when, after the loss of Mastanli, the corps was retreating towards Gallipoli with rearguard actions."
   },
   "bg_rhodope": {
-   "full_el": "Απόσπασμα Ροδόπης",
-   "parent_el": "Σχηματίστηκε από τη 2η Θρακική Μεραρχία Πεζικού",
-   "commander_el": "Υποστράτηγος Στιλιάν Κοβάτσεφ",
-   "strength_el": "1η και 3η Ταξιαρχία της 2ης Θρακικής Μεραρχίας (9ο, 21ο, 27ο και 39ο Σύνταγμα)· 23.190 άνδρες, 16 πολυβόλα, 12 πυροβόλα (εγκυκλοπαιδικός οδηγός)",
-   "origin_el": "Προχώρησε από τον Οκτώβριο μέσα από την κεντρική και τη δυτική Ροδόπη προς την ακτή του Αιγαίου.",
-   "role_el": "Μπήκε στην Ξάνθη στις 7 Νοεμβρίου, ενώθηκε με τον Γκένεφ στη Γκιουμουλτζίνα και στις 13 Νοεμβρίου μπήκε στο Δεδέ Αγάτς. Τον Δεκέμβριο ο Κοβάτσεφ ανέλαβε την 4η Στρατιά."
+   "full_en": "Rhodope Detachment",
+   "parent_en": "Formed from the 2nd Thracian Infantry Division",
+   "commander_en": "Major General Stiliyan Kovachev",
+   "strength_en": "1st and 3rd Brigades of the 2nd Thracian Division (9th, 21st, 27th and 39th Regiments); 23,190 men, 16 machine guns, 12 guns (encyclopaedic guide)",
+   "origin_en": "From October it advanced through the central and western Rhodopes towards the Aegean coast.",
+   "role_en": "It entered Xanthi on 7 November, joined Genev at Gümülcine and on 13 November entered Dedeagach. In December Kovachev took command of the 4th Army."
   },
   "bg_cavart": {
-   "full_el": "Πυροβολικό της Σύνθετης Ταξιαρχίας Ιππικού",
-   "parent_el": "Σύνθετη Ταξιαρχία Ιππικού (Τάνεφ)",
-   "role_el": "Στις 14 Νοεμβρίου πήρε θέσεις στο Τεκέ, 2,5 χλμ. βορειοδυτικά του Μερχαμλί· ύστερα από δίωρη μονομαχία με το οθωμανικό πυροβολικό ο Γιαβέρ ύψωσε λευκές σημαίες στις 14:30."
+   "full_en": "Artillery of the Composite Cavalry Brigade",
+   "parent_en": "Composite Cavalry Brigade (Tanev)",
+   "role_en": "On 14 November it took up positions at Teke, 2.5 km north-west of Merhamli; after a two-hour duel with the Ottoman artillery Yaver raised white flags at 14:30."
   },
   "tr_crossed": {
-   "full_el": "Τμήματα του Σώματος Κιρτζαλί που πέρασαν τον Έβρο",
-   "parent_el": "Σώμα Κιρτζαλί",
-   "strength_el": "≈ 1.500–2.000 άνδρες (περίπου πέντε λόχοι) με 2 ορειβατικά πυροβόλα",
-   "role_el": "Πέρασαν στην αριστερή όχθη του πλημμυρισμένου Έβρου ως το μεσημέρι της 14ης Νοεμβρίου· στις 16 Νοεμβρίου ξέφυγαν κοντά στην Κεσάνη και έφτασαν στη φρουρά της Καλλίπολης.",
-   "origin_el": "Από το Σώμα Κιρτζαλί στο Μερχαμλί. Ο Γιαβέρ πασάς, αντί να παραδοθεί, ήλπιζε να περάσει το σώμα του στην αριστερή όχθη του Έβρου· η πλημμύρα από τις βροχές δυσκόλεψε τη διάβαση, και ως το μεσημέρι πέρασαν μόνο αυτά τα τμήματα."
+   "full_en": "Elements of the Kardzhali Corps that crossed the Maritsa",
+   "parent_en": "Kardzhali Corps",
+   "strength_en": "≈ 1,500–2,000 men (about five companies) with 2 mountain guns",
+   "role_en": "They crossed to the left bank of the flooded Maritsa by midday on 14 November; on 16 November they got away near Keşan and reached the Gallipoli garrison.",
+   "origin_en": "From the Kardzhali Corps at Merhamli. Yaver Pasha, instead of surrendering, hoped to get his corps across to the left bank of the Maritsa; the flood caused by the rains made the crossing difficult, and by midday only these elements had got across."
   }
  },
  "steps": [
   {
    "date_os": "1912-10-05",
    "time": "03:00",
-   "time_el": "ξημερώματα 5 Οκτωβρίου",
-   "title_el": "Ο Ντέλοφ περνά τα σύνορα",
-   "text_el": "Στις 03:00 της 5ης Οκτωβρίου το Απόσπασμα του Χάσκοβο πήρε διαταγή να προχωρήσει προς το Κιρτζαλί. Ο συνταγματάρχης Βασίλ Ντέλοφ είχε τη 2η Ταξιαρχία της 2ης Θρακικής Μεραρχίας: το 28ο Σύνταγμα Στρέμσκι του Ιβάν Τσέκοφ, το εφεδρικό 40ό του Χρίστο Σάμποφ και το 3ο Σύνταγμα Πυροβολικού, 8½ τάγματα και 9 πυροβολαρχίες, περίπου 10.000 άνδρες. Προχώρησε σε πλατύ μέτωπο με τέσσερις φάλαγγες: ο ταγματάρχης Γκέροφ δεξιά προς το Κοβανλάκ· ο Τσέκοφ από το Εσκί Κιόι και το Κοτσασλί προς το Ακτσέ Καϊράκ· ο Σάμποφ προς το Μπεϊκιόι· ο ταγματάρχης Ζαγκόρσκι αριστερά προς το Γιαχνάλι. Απέναντι, το Σώμα Κιρτζαλί του Γιαβέρ πασά, 24.027 άνδρες σκορπισμένοι στην Ανατολική Ροδόπη, κρατούσε φυλάκια στο Αϊντογμούς και στο Ακτσέ Καϊράκ. Γύρω από την πόλη είχε 3 τάγματα νιζάμ, 9 ρεντίφ και 3 ορειβατικές πυροβολαρχίες.",
+   "time_en": "daybreak, 5 October",
+   "title_en": "Delov crosses the frontier",
+   "text_en": "At 03:00 on 5 October the Haskovo Detachment received orders to advance towards Kardzhali. Colonel Vasil Delov had the 2nd Brigade of the 2nd Thracian Division: Ivan Tsekov's 28th Stremski Regiment, Hristo Sabov's reserve 40th and the 3rd Artillery Regiment, 8½ battalions and 9 batteries, about 10,000 men. He advanced on a broad front in four columns: Major Gerov on the right towards Kovanlık; Tsekov from Eski Köy and Koçaşlı towards Akçakayrak; Sabov towards Beyköy; Major Zagorski on the left towards Yahnalı. Facing him, Yaver Pasha's Kardzhali Corps, 24,027 men scattered over the Eastern Rhodopes, held posts at Aydoğmuş and Akçakayrak. Around the town it had 3 Nizam battalions, 9 Redif and 3 mountain batteries.",
    "units": [
     {
      "id": "bg_delov",
      "side": "bulgarian",
-     "name_el": "Ντέλοφ (Απόσπ. Χάσκοβο)",
+     "name_en": "Delov (Haskovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "haskovo",
@@ -633,7 +640,7 @@
     {
      "id": "bg_gerov",
      "side": "bulgarian",
-     "name_el": "Πλευροφ. Γκέροφ",
+     "name_en": "Gerov's flank guard",
      "type": "infantry",
      "echelon": "battalion",
      "at": "trakiets",
@@ -642,7 +649,7 @@
     {
      "id": "bg_kesyakov",
      "side": "bulgarian",
-     "name_el": "Πυρ/χία Κεσιάκοφ",
+     "name_en": "Kesyakov's battery",
      "type": "artillery",
      "echelon": "group",
      "at": "trakiets",
@@ -651,7 +658,7 @@
     {
      "id": "bg_tsekov",
      "side": "bulgarian",
-     "name_el": "Φάλαγγα Τσέκοφ (28ο)",
+     "name_en": "Tsekov Column (28th)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "nikolovo",
@@ -660,7 +667,7 @@
     {
      "id": "bg_adzharov",
      "side": "bulgarian",
-     "name_el": "3ο Τάγμα 28ου",
+     "name_en": "3rd Bn, 28th",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kozlets",
@@ -669,7 +676,7 @@
     {
      "id": "bg_sabov",
      "side": "bulgarian",
-     "name_el": "Φάλαγγα Σάμποφ (40ό)",
+     "name_en": "Sabov Column (40th)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 25.495,
@@ -679,7 +686,7 @@
     {
      "id": "bg_zagorski",
      "side": "bulgarian",
-     "name_el": "Πλευροφ. Ζαγκόρσκι",
+     "name_en": "Zagorski's flank guard",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 25.565,
@@ -689,7 +696,7 @@
     {
      "id": "tr_yaver",
      "side": "turkish",
-     "name_el": "Γιαβέρ πασάς",
+     "name_en": "Yaver Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "kardzhali",
@@ -698,7 +705,7 @@
     {
      "id": "tr_36",
      "side": "turkish",
-     "name_el": "36ο Σύνταγμα (νιζάμ)",
+     "name_en": "36th Regt (Nizam)",
      "type": "infantry",
      "echelon": "regiment",
      "at": "kardzhali",
@@ -707,7 +714,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Κιρτζαλί",
+     "name_en": "Kardzhali Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 25.39,
@@ -717,7 +724,7 @@
     {
      "id": "tr_aydog",
      "side": "turkish",
-     "name_el": "Φυλάκιο Αϊντογμούς",
+     "name_en": "Aydoğmuş post",
      "type": "infantry",
      "echelon": "detachment",
      "at": "zornitsa",
@@ -726,7 +733,7 @@
     {
      "id": "tr_akche",
      "side": "turkish",
-     "name_el": "Φυλάκιο Ακτσέ Καϊράκ",
+     "name_en": "Akçakayrak post",
      "type": "infantry",
      "echelon": "detachment",
      "at": "beli_plast",
@@ -742,7 +749,7 @@
       "trakiets",
       "pchelarovo"
      ],
-     "desc_el": "Στις 5 Οκτωβρίου η δεξιά πλευροφυλακή του ταγματάρχη Γκέροφ ξεκινά από την Ελεχτσά (Τρακίετς) νότια προς το Κοβανλάκ."
+     "desc_en": "On 5 October Major Gerov's right flank guard sets out from Elehche (Trakiets) southwards towards Kovanlık."
     },
     {
      "unit": "bg_tsekov",
@@ -752,7 +759,7 @@
       "nikolovo",
       "shiroka_polyana"
      ],
-     "desc_el": "Η φάλαγγα του Τσέκοφ, δύο τάγματα του 28ου και δύο του 40ού με 12 πυροβόλα, ξεκινά από το Εσκί Κιόι νότια, μέσω Αλάν Μαχαλέ, προς το Κοτσασλί και το Ακτσέ Καϊράκ."
+     "desc_en": "Tsekov's column, two battalions of the 28th and two of the 40th with 12 guns, sets out from Eski Köy southwards, via Alan Mahalle, towards Koçaşlı and Akçakayrak."
     },
     {
      "unit": "bg_adzharov",
@@ -762,7 +769,7 @@
       "kozlets",
       "beli_plast"
      ],
-     "desc_el": "Από το Κοτσασλί το 3ο Τάγμα του 28ου, του λοχαγού Ατζάροφ, προχωρά προς το φυλάκιο του Ακτσέ Καϊράκ."
+     "desc_en": "From Koçaşlı the 3rd Battalion of the 28th, under Captain Adzharov, advances towards the Akçakayrak post."
     },
     {
      "unit": "bg_sabov",
@@ -778,7 +785,7 @@
        41.7849
       ]
      ],
-     "desc_el": "Η φάλαγγα του Σάμποφ, ένα τάγμα του 40ού με 4 πυροβόλα, κατεβαίνει προς το Μπεϊκιόι."
+     "desc_en": "Sabov's column, one battalion of the 40th with 4 guns, comes down towards Beyköy."
     },
     {
      "unit": "bg_zagorski",
@@ -794,7 +801,7 @@
        41.7699
       ]
      ],
-     "desc_el": "Η αριστερή πλευροφυλακή του ταγματάρχη Ζαγκόρσκι κατεβαίνει προς το Γιαχνάλι, καλύπτοντας το ανατολικό πλευρό του αποσπάσματος."
+     "desc_en": "Major Zagorski's left flank guard comes down towards Yahnalı, covering the eastern flank of the detachment."
     }
    ],
    "lines": [
@@ -886,14 +893,14 @@
   {
    "date_os": "1912-10-05",
    "time": "15:00",
-   "time_el": "15:00–22:10, 5 Οκτωβρίου",
-   "title_el": "Αϊντογμούς και Ακτσέ Καϊράκ",
-   "text_el": "Στις 15:00 η φάλαγγα του Τσέκοφ, δύο τάγματα του 28ου, δύο του 40ού και 12 πυροβόλα, χτύπησε το φυλάκιο του Αϊντογμούς. Την ίδια ώρα ο Γκέροφ έφτασε στο Κοβανλάκ και η 2η Πυροβολαρχία του λοχαγού Κεσιάκοφ, με τη βοήθεια των χωρικών, ανέβασε τα πυροβόλα της στα υψώματα. Οι Οθωμανοί άντεξαν ως το βράδυ και ο Ντέλοφ έστρεψε στο Αϊντογμούς και τμήματα που είχαν σταλεί στο Κοτσασλί. Γύρω στις 19:30 άρχισε νυχτερινή έφοδος· ο διοικητής του φυλακίου ανέφερε ότι δεν είχε υποστήριξη και οι άνδρες του σκόρπιζαν. Έχασε 2 αξιωματικούς και 6 στρατιώτες νεκρούς και 10 αιχμαλώτους. Στο Ακτσέ Καϊράκ η νυχτερινή μάχη κράτησε από τις 21:00 ως τις 22:10, όταν το 3ο Τάγμα του 28ου, του λοχαγού Ατζάροφ, κατέλαβε το φυλάκιο.",
+   "time_en": "15:00–22:10, 5 October",
+   "title_en": "Aydoğmuş and Akçakayrak",
+   "text_en": "At 15:00 Tsekov's column, two battalions of the 28th, two of the 40th and 12 guns, struck the Aydoğmuş post. At the same time Gerov reached Kovanlık and Captain Kesyakov's 2nd Battery, with the help of the villagers, got its guns up on to the heights. The Ottomans held out until evening, and Delov also turned against Aydoğmuş the elements that had been sent to Koçaşlı. At around 19:30 a night assault began; the commander of the post reported that he had no support and his men were scattering. He lost 2 officers and 6 soldiers killed and 10 taken prisoner. At Akçakayrak the night fight lasted from 21:00 to 22:10, when the 3rd Battalion of the 28th, under Captain Adzharov, captured the post.",
    "units": [
     {
      "id": "bg_delov",
      "side": "bulgarian",
-     "name_el": "Ντέλοφ (Απόσπ. Χάσκοβο)",
+     "name_en": "Delov (Haskovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "kozlets",
@@ -902,7 +909,7 @@
     {
      "id": "bg_tsekov",
      "side": "bulgarian",
-     "name_el": "Φάλαγγα Τσέκοφ (28ο)",
+     "name_en": "Tsekov Column (28th)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "zornitsa",
@@ -911,7 +918,7 @@
     {
      "id": "bg_adzharov",
      "side": "bulgarian",
-     "name_el": "3ο Τάγμα 28ου",
+     "name_en": "3rd Bn, 28th",
      "type": "infantry",
      "echelon": "battalion",
      "at": "beli_plast",
@@ -920,7 +927,7 @@
     {
      "id": "bg_gerov",
      "side": "bulgarian",
-     "name_el": "Πλευροφ. Γκέροφ",
+     "name_en": "Gerov's flank guard",
      "type": "infantry",
      "echelon": "battalion",
      "at": "pchelarovo",
@@ -929,7 +936,7 @@
     {
      "id": "bg_kesyakov",
      "side": "bulgarian",
-     "name_el": "Πυρ/χία Κεσιάκοφ",
+     "name_en": "Kesyakov's battery",
      "type": "artillery",
      "echelon": "group",
      "at": "pchelarovo",
@@ -938,7 +945,7 @@
     {
      "id": "bg_sabov",
      "side": "bulgarian",
-     "name_el": "Φάλαγγα Σάμποφ (40ό)",
+     "name_en": "Sabov Column (40th)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "golemantsi",
@@ -947,7 +954,7 @@
     {
      "id": "bg_zagorski",
      "side": "bulgarian",
-     "name_el": "Πλευροφ. Ζαγκόρσκι",
+     "name_en": "Zagorski's flank guard",
      "type": "infantry",
      "echelon": "battalion",
      "at": "maslinovo",
@@ -956,7 +963,7 @@
     {
      "id": "tr_aydog",
      "side": "turkish",
-     "name_el": "Φυλάκιο Αϊντογμούς",
+     "name_en": "Aydoğmuş post",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 25.432,
@@ -966,7 +973,7 @@
     {
      "id": "tr_akche",
      "side": "turkish",
-     "name_el": "Φυλάκιο Ακτσέ Καϊράκ",
+     "name_en": "Akçakayrak post",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 25.418,
@@ -976,7 +983,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Κιρτζαλί",
+     "name_en": "Kardzhali Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 25.39,
@@ -986,7 +993,7 @@
     {
      "id": "tr_36",
      "side": "turkish",
-     "name_el": "36ο Σύνταγμα (νιζάμ)",
+     "name_en": "36th Regt (Nizam)",
      "type": "infantry",
      "echelon": "regiment",
      "at": "kardzhali",
@@ -995,7 +1002,7 @@
     {
      "id": "tr_yaver",
      "side": "turkish",
-     "name_el": "Γιαβέρ πασάς",
+     "name_en": "Yaver Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "kardzhali",
@@ -1011,7 +1018,7 @@
       "kozlets",
       "zornitsa"
      ],
-     "desc_el": "Στις 15:00 η φάλαγγα του Τσέκοφ χτυπά από το Κοτσασλί το φυλάκιο του Αϊντογμούς· οι Οθωμανοί αντέχουν ως το βράδυ και η νυχτερινή έφοδος αρχίζει γύρω στις 19:30."
+     "desc_en": "At 15:00 Tsekov's column strikes the Aydoğmuş post from Koçaşlı; the Ottomans hold out until evening and the night assault begins at around 19:30."
     },
     {
      "unit": "bg_adzharov",
@@ -1021,7 +1028,7 @@
       "kozlets",
       "beli_plast"
      ],
-     "desc_el": "Το τάγμα του Ατζάροφ χτυπά τη νύχτα το Ακτσέ Καϊράκ· η μάχη κρατά από τις 21:00 ως τις 22:10, όταν το φυλάκιο πέφτει."
+     "desc_en": "Adzharov's battalion strikes Akçakayrak at night; the fight lasts from 21:00 to 22:10, when the post falls."
     },
     {
      "unit": "bg_gerov",
@@ -1031,7 +1038,7 @@
       "trakiets",
       "pchelarovo"
      ],
-     "desc_el": "Ο Γκέροφ φτάνει στις 15:00 στο Κοβανλάκ, και η πυροβολαρχία του Κεσιάκοφ ανεβάζει με τη βοήθεια των χωρικών τα πυροβόλα στα υψώματα."
+     "desc_en": "Gerov reaches Kovanlık at 15:00, and Kesyakov's battery, with the help of the villagers, gets its guns up on to the heights."
     },
     {
      "unit": "bg_sabov",
@@ -1047,7 +1054,7 @@
        41.7849
       ]
      ],
-     "desc_el": "Η φάλαγγα του Σάμποφ προχωρά προς το Μπεϊκιόι, αριστερά από τον Τσέκοφ."
+     "desc_en": "Sabov's column advances towards Beyköy, to the left of Tsekov."
     },
     {
      "unit": "bg_zagorski",
@@ -1063,7 +1070,7 @@
        41.7699
       ]
      ],
-     "desc_el": "Η πλευροφυλακή του Ζαγκόρσκι φτάνει στο Γιαχνάλι."
+     "desc_en": "Zagorski's flank guard reaches Yahnalı."
     },
     {
      "unit": "tr_aydog",
@@ -1079,7 +1086,7 @@
        41.79
       ]
      ],
-     "desc_el": "Στη νυχτερινή έφοδο οι άνδρες του φυλακίου σκορπίζουν και υποχωρούν νότια, αφήνοντας 8 νεκρούς και 10 αιχμαλώτους."
+     "desc_en": "In the night assault the men of the post scatter and retreat south, leaving 8 dead and 10 prisoners."
     },
     {
      "unit": "tr_akche",
@@ -1095,7 +1102,7 @@
        41.762
       ]
      ],
-     "desc_el": "Μετά τις 22:10 οι υπερασπιστές του Ακτσέ Καϊράκ υποχωρούν νότια, προς το Κιρτζαλί."
+     "desc_en": "After 22:10 the defenders of Akçakayrak retreat south, towards Kardzhali."
     }
    ],
    "lines": [
@@ -1184,14 +1191,14 @@
   {
    "date_os": "1912-10-06",
    "time": "06:00",
-   "time_el": "6 Οκτωβρίου 06:00 – 7 Οκτωβρίου",
-   "title_el": "Η αντεπίθεση στο Κοβανλάκ και η πορεία στη βροχή",
-   "text_el": "Στις 06:00 της 6ης Οκτωβρίου περίπου 5.000 Οθωμανοί, από τα υψώματα Χασάν Τεπέ και Γκιουέρενσκο Κουλέ, επιτέθηκαν σε τρεις γραμμές προς το Κοβανλάκ. Η πλευροφυλακή του Γκέροφ και η πυροβολαρχία του Κεσιάκοφ κράτησαν και ως τις 14:00 η επίθεση είχε αποκρουστεί. Το απόσπασμα πήρε τα υψώματα νότια του Τσακιρλάρ, όπου στήθηκε το στρατηγείο. Το Γενικό Στρατηγείο του Ιβάν Φίτσεφ διέταξε στάση· ο στρατηγός Νικόλα Ιβάνοφ, διοικητής της 2ης Στρατιάς, δεν ανακάλεσε τη δική του διαταγή και ο Ντέλοφ συνέχισε. Στις 7 Οκτωβρίου, μέσα σε δυνατή βροχή, με τα πυροβόλα να τα σέρνουν οι άνδρες, οι προπορείες έφτασαν στη γραμμή Γιουρντεκλέρ–Ισχακλάρ–Χασαμλάρ, πάνω από το Κιρτζαλί. Στην εφεδρεία, κοντά στον Ντέλοφ, έμειναν ένα τάγμα του 40ού και δύο πυροβολαρχίες.",
+   "time_en": "06:00 6 October – 7 October",
+   "title_en": "The counter-attack at Kovanlık and the march in the rain",
+   "text_en": "At 06:00 on 6 October about 5,000 Ottomans, from the Hasan Tepe and Gyuerensko Kule heights, attacked in three lines towards Kovanlık. Gerov's flank guard and Kesyakov's battery held and by 14:00 the attack had been repulsed. The detachment took the heights south of Çakırlar, where the headquarters was set up. Ivan Fichev's General Headquarters ordered a halt; General Nikola Ivanov, commander of the 2nd Army, did not countermand his own order and Delov carried on. On 7 October, in heavy rain, with the men dragging the guns, the leading elements reached the Yördekler–İshaklar–Hasamlar line, above Kardzhali. One battalion of the 40th and two batteries remained in reserve, close to Delov.",
    "units": [
     {
      "id": "bg_delov",
      "side": "bulgarian",
-     "name_el": "Ντέλοφ (Απόσπ. Χάσκοβο)",
+     "name_en": "Delov (Haskovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "yastreb",
@@ -1200,7 +1207,7 @@
     {
      "id": "bg_gerov",
      "side": "bulgarian",
-     "name_el": "Πλευροφ. Γκέροφ",
+     "name_en": "Gerov's flank guard",
      "type": "infantry",
      "echelon": "battalion",
      "at": "patitsa",
@@ -1209,7 +1216,7 @@
     {
      "id": "bg_kesyakov",
      "side": "bulgarian",
-     "name_el": "Πυρ/χία Κεσιάκοφ",
+     "name_en": "Kesyakov's battery",
      "type": "artillery",
      "echelon": "group",
      "lon": 25.372,
@@ -1219,7 +1226,7 @@
     {
      "id": "bg_tsekov",
      "side": "bulgarian",
-     "name_el": "Φάλαγγα Τσέκοφ (28ο)",
+     "name_en": "Tsekov Column (28th)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "zheleznik",
@@ -1228,7 +1235,7 @@
     {
      "id": "bg_adzharov",
      "side": "bulgarian",
-     "name_el": "3ο Τάγμα 28ου",
+     "name_en": "3rd Bn, 28th",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 25.358,
@@ -1238,7 +1245,7 @@
     {
      "id": "bg_sabov",
      "side": "bulgarian",
-     "name_el": "Φάλαγγα Σάμποφ (40ό)",
+     "name_en": "Sabov Column (40th)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "rani_list",
@@ -1247,7 +1254,7 @@
     {
      "id": "bg_zagorski",
      "side": "bulgarian",
-     "name_el": "Πλευροφ. Ζαγκόρσκι",
+     "name_en": "Zagorski's flank guard",
      "type": "infantry",
      "echelon": "battalion",
      "at": "oreshnitsa",
@@ -1256,7 +1263,7 @@
     {
      "id": "bg_reserve",
      "side": "bulgarian",
-     "name_el": "Εφεδρεία Ντέλοφ",
+     "name_en": "Delov's Reserve",
      "type": "infantry",
      "echelon": "detachment",
      "at": "stremtsi",
@@ -1265,7 +1272,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Κιρτζαλί",
+     "name_en": "Kardzhali Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 25.352,
@@ -1275,7 +1282,7 @@
     {
      "id": "tr_36",
      "side": "turkish",
-     "name_el": "36ο Σύνταγμα (νιζάμ)",
+     "name_en": "36th Regt (Nizam)",
      "type": "infantry",
      "echelon": "regiment",
      "at": "kardzhali",
@@ -1284,7 +1291,7 @@
     {
      "id": "tr_yaver",
      "side": "turkish",
-     "name_el": "Γιαβέρ πασάς",
+     "name_en": "Yaver Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "kardzhali",
@@ -1306,7 +1313,7 @@
        41.779
       ]
      ],
-     "desc_el": "Στις 06:00 της 6ης Οκτωβρίου περίπου 5.000 Οθωμανοί κατεβαίνουν από τα υψώματα Χασάν Τεπέ και Γκιουέρενσκο Κουλέ σε τρεις γραμμές προς το Κοβανλάκ."
+     "desc_en": "At 06:00 on 6 October about 5,000 Ottomans come down from the Hasan Tepe and Gyuerensko Kule heights in three lines towards Kovanlık."
     },
     {
      "unit": "tr_redif",
@@ -1322,7 +1329,7 @@
        41.668
       ]
      ],
-     "desc_el": "Ως τις 14:00 η επίθεση αποκρούεται από τον Γκέροφ και τον Κεσιάκοφ, και οι Οθωμανοί γυρίζουν νότια, προς το Κιρτζαλί."
+     "desc_en": "By 14:00 the attack is repulsed by Gerov and Kesyakov, and the Ottomans turn back south, towards Kardzhali."
     },
     {
      "unit": "bg_tsekov",
@@ -1333,7 +1340,7 @@
       "yastreb",
       "zheleznik"
      ],
-     "desc_el": "Η φάλαγγα του Τσέκοφ προχωρά από το Ακτσέ Καϊράκ στο Τσακιρλάρ και στις 7 Οκτωβρίου, μέσα σε δυνατή βροχή, φτάνει στο Καρά Ντεμίρ."
+     "desc_en": "Tsekov's column advances from Akçakayrak to Çakırlar and on 7 October, in heavy rain, reaches Karademir."
     },
     {
      "unit": "bg_gerov",
@@ -1343,7 +1350,7 @@
       "pchelarovo",
       "patitsa"
      ],
-     "desc_el": "Μετά την απόκρουση η πλευροφυλακή του Γκέροφ κατεβαίνει από το Κοβανλάκ στο Γιουρντεκλέρ, στη γραμμή πάνω από το Κιρτζαλί."
+     "desc_en": "After repulsing the attack, Gerov's flank guard comes down from Kovanlık to Yördekler, on the line above Kardzhali."
     },
     {
      "unit": "bg_sabov",
@@ -1354,7 +1361,7 @@
       "stremtsi",
       "rani_list"
      ],
-     "desc_el": "Η φάλαγγα του Σάμποφ περνά από το Γκιοκλεμεζλέρ και στις 7 Οκτωβρίου φτάνει στο Ισχακλάρ, με τα πυροβόλα να τα σέρνουν οι άνδρες."
+     "desc_en": "Sabov's column passes through Göklemezler and on 7 October reaches İshaklar, with the men dragging the guns."
     },
     {
      "unit": "bg_zagorski",
@@ -1374,7 +1381,7 @@
        41.6865
       ]
      ],
-     "desc_el": "Η πλευροφυλακή του Ζαγκόρσκι κατεβαίνει από το Γιαχνάλι στο Χασαμλάρ, στο ανατολικό άκρο της γραμμής πάνω από την πόλη."
+     "desc_en": "Zagorski's flank guard comes down from Yahnalı to Hasamlar, at the eastern end of the line above the town."
     }
    ],
    "lines": [
@@ -1467,14 +1474,14 @@
   {
    "date_os": "1912-10-08",
    "time": "16:00",
-   "time_el": "πρωί ως 16:00, 8 Οκτωβρίου",
-   "title_el": "Η μάχη του Κιρτζαλί",
-   "text_el": "Νωρίς το πρωί της 8ης Οκτωβρίου οι Οθωμανοί, χωρίς ενισχύσεις, αντιμετώπισαν τους Βουλγάρους στις παρυφές της πόλης. Η φάλαγγα του Τσέκοφ κατέβηκε από το Καρά Ντεμίρ και το Καρά Καγιά στο Κερεμιτλέρ, η φάλαγγα του Σάμποφ από το Γκιοκλεμεζλέρ και το Ισχακλάρ στο Ισακλάρ. Το βουλγαρικό πυροβολικό είχε πλήρη υπεροχή και το πεζικό έσπασε την άμυνα με τη λόγχη· μια απόπειρα κύκλωσης από τα δυτικά αποκρούστηκε. Οι Οθωμανοί πέρασαν ξανά τον Άρδα, άφησαν πίσω πυρομαχικά και εφόδια και τράβηξαν για το Μαστανλί, και μαζί τους έφυγε μεγάλο μέρος του μουσουλμανικού πληθυσμού. Ως τις 16:00 το 28ο Σύνταγμα κρατούσε τα υψώματα νότια του ποταμού και το απόσπασμα μπήκε στην πόλη. Οι Βούλγαροι είχαν 9 νεκρούς και 45 τραυματίες, οι Οθωμανοί περίπου 200 νεκρούς και τραυματίες και 19 αιχμαλώτους.",
+   "time_en": "morning to 16:00, 8 October",
+   "title_en": "The battle of Kardzhali",
+   "text_en": "Early on the morning of 8 October the Ottomans, without reinforcements, faced the Bulgarians on the outskirts of the town. Tsekov's column came down from Karademir and Karakaya to Kiremitler, Sabov's column from Göklemezler and İshaklar to İsaklar. The Bulgarian artillery had complete superiority and the infantry broke the defence with the bayonet; an attempted envelopment from the west was repulsed. The Ottomans crossed back over the Arda, left ammunition and supplies behind and made for Mastanli, and a large part of the Muslim population left with them. By 16:00 the 28th Regiment held the heights south of the river and the detachment entered the town. The Bulgarians had 9 killed and 45 wounded, the Ottomans about 200 killed and wounded and 19 prisoners.",
    "units": [
     {
      "id": "bg_delov",
      "side": "bulgarian",
-     "name_el": "Ντέλοφ (Απόσπ. Χάσκοβο)",
+     "name_en": "Delov (Haskovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "kardzhali",
@@ -1483,7 +1490,7 @@
     {
      "id": "bg_tsekov",
      "side": "bulgarian",
-     "name_el": "Φάλαγγα Τσέκοφ (28ο)",
+     "name_en": "Tsekov Column (28th)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "arda_heights",
@@ -1492,7 +1499,7 @@
     {
      "id": "bg_adzharov",
      "side": "bulgarian",
-     "name_el": "3ο Τάγμα 28ου",
+     "name_en": "3rd Bn, 28th",
      "type": "infantry",
      "echelon": "battalion",
      "at": "arda_heights",
@@ -1501,7 +1508,7 @@
     {
      "id": "bg_gerov",
      "side": "bulgarian",
-     "name_el": "Πλευροφ. Γκέροφ",
+     "name_en": "Gerov's flank guard",
      "type": "infantry",
      "echelon": "battalion",
      "at": "krayno_selo",
@@ -1510,7 +1517,7 @@
     {
      "id": "bg_kesyakov",
      "side": "bulgarian",
-     "name_el": "Πυρ/χία Κεσιάκοφ",
+     "name_en": "Kesyakov's battery",
      "type": "artillery",
      "echelon": "group",
      "at": "cherna_skala",
@@ -1519,7 +1526,7 @@
     {
      "id": "bg_sabov",
      "side": "bulgarian",
-     "name_el": "Φάλαγγα Σάμποφ (40ό)",
+     "name_en": "Sabov Column (40th)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kardzhali",
@@ -1528,7 +1535,7 @@
     {
      "id": "bg_zagorski",
      "side": "bulgarian",
-     "name_el": "Πλευροφ. Ζαγκόρσκι",
+     "name_en": "Zagorski's flank guard",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 25.43,
@@ -1538,7 +1545,7 @@
     {
      "id": "bg_reserve",
      "side": "bulgarian",
-     "name_el": "Εφεδρεία Ντέλοφ",
+     "name_en": "Delov's Reserve",
      "type": "infantry",
      "echelon": "detachment",
      "at": "ivantsi",
@@ -1547,7 +1554,7 @@
     {
      "id": "tr_yaver",
      "side": "turkish",
-     "name_el": "Γιαβέρ πασάς",
+     "name_en": "Yaver Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "momchilgrad",
@@ -1556,7 +1563,7 @@
     {
      "id": "tr_36",
      "side": "turkish",
-     "name_el": "36ο Σύνταγμα (νιζάμ)",
+     "name_en": "36th Regt (Nizam)",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 25.4,
@@ -1566,7 +1573,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Κιρτζαλί",
+     "name_en": "Kardzhali Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 25.332,
@@ -1585,7 +1592,7 @@
       "arda",
       "arda_heights"
      ],
-     "desc_el": "Στις 8 Οκτωβρίου η φάλαγγα του Τσέκοφ κατεβαίνει από το Καρά Καγιά στο Κερεμιτλέρ, σπάει με τη λόγχη την άμυνα, περνά τον Άρδα και ως τις 16:00 κρατά τα υψώματα νότια του ποταμού."
+     "desc_en": "On 8 October Tsekov's column comes down from Karakaya to Kiremitler, breaks the defence with the bayonet, crosses the Arda and by 16:00 holds the heights south of the river."
     },
     {
      "unit": "bg_sabov",
@@ -1596,7 +1603,7 @@
       "ivantsi",
       "kardzhali"
      ],
-     "desc_el": "Η φάλαγγα του Σάμποφ κατεβαίνει από το Ισχακλάρ στο Ισακλάρ και ως τις 16:00 μπαίνει στο Κιρτζαλί."
+     "desc_en": "Sabov's column comes down from İshaklar to İsaklar and by 16:00 enters Kardzhali."
     },
     {
      "unit": "bg_zagorski",
@@ -1612,7 +1619,7 @@
        41.655
       ]
      ],
-     "desc_el": "Η πλευροφυλακή του Ζαγκόρσκι κατεβαίνει από το Χασαμλάρ προς την κοιλάδα του Άρδα, ανατολικά της πόλης."
+     "desc_en": "Zagorski's flank guard comes down from Hasamlar towards the Arda valley, east of the town."
     },
     {
      "unit": "tr_redif",
@@ -1628,7 +1635,7 @@
        41.672
       ]
      ],
-     "desc_el": "Οθωμανικά τμήματα επιχειρούν να κυκλώσουν τους Βουλγάρους από τα δυτικά και αποκρούονται."
+     "desc_en": "Ottoman elements attempt to envelop the Bulgarians from the west and are repulsed."
     },
     {
      "unit": "tr_redif",
@@ -1644,7 +1651,7 @@
        41.612
       ]
      ],
-     "desc_el": "Τα τάγματα ρεντίφ περνούν ξανά τον Άρδα και υποχωρούν νότια, αφήνοντας πίσω πυρομαχικά και εφόδια."
+     "desc_en": "The Redif battalions cross back over the Arda and retreat south, leaving ammunition and supplies behind."
     },
     {
      "unit": "tr_36",
@@ -1664,7 +1671,7 @@
        41.59
       ]
      ],
-     "desc_el": "Το 36ο Σύνταγμα αφήνει το Κιρτζαλί και τραβά νότια προς το Μαστανλί."
+     "desc_en": "The 36th Regiment leaves Kardzhali and makes south towards Mastanli."
     },
     {
      "unit": "tr_yaver",
@@ -1674,7 +1681,7 @@
       "kardzhali",
       "momchilgrad"
      ],
-     "desc_el": "Ο Γιαβέρ πασάς μεταφέρει το στρατηγείο του από το Κιρτζαλί στο Μαστανλί· μαζί του φεύγει μεγάλο μέρος του μουσουλμανικού πληθυσμού."
+     "desc_en": "Yaver Pasha moves his headquarters from Kardzhali to Mastanli; a large part of the Muslim population leaves with him."
     }
    ],
    "lines": [
@@ -1757,14 +1764,14 @@
   },
   {
    "date_os": "1912-10-29",
-   "time_el": "11 Οκτωβρίου – 1 Νοεμβρίου",
-   "title_el": "Το Απόσπασμα Κιρτζαλί στη γραμμή του Άρδα",
-   "text_el": "Στις 11 Οκτωβρίου το Απόσπασμα του Χάσκοβο, 6 τάγματα και 6 πυροβολαρχίες, στάλθηκε ανατολικά, προς την Αδριανούπολη. Στο Κιρτζαλί έμειναν το 3ο και το 4ο Τάγμα του 40ού Συντάγματος, ένας λόχος πολυβόλων και η 4η Ορειβατική Μοίρα του 2ου Συντάγματος Πυροβολικού: ήταν ο πυρήνας του Αποσπάσματος Κιρτζαλί, που ανέλαβε ο υποστράτηγος Νικόλα Γκένεφ. Στις 16 Οκτωβρίου ήρθαν ένας λόχος συνοριοφυλάκων, το 10ο και το 16ο τάγμα πολιτοφυλακής και το 10ο συμπληρωματικό τάγμα· αργότερα ήρθε και η 3η Ταξιαρχία εθελοντών του αντισυνταγματάρχη Αλεξάνταρ Πρωτογκέροφ, 4.004 άνδρες. Οθωμανικές επιθέσεις στο Κιρτζαλί στις 14 Οκτωβρίου και την 1η Νοεμβρίου αποκρούστηκαν και το μέτωπο έμεινε στον Άρδα. Στις 29 Οκτωβρίου, στις 12:00, ο Φίτσεφ τηλεγράφησε από τις Σαράντα Εκκλησιές: προέλαση μέσω Μαστανλί και Γκιουμουλτζίνας ως το Δεδέ Αγάτς.",
+   "time_en": "11 October – 1 November",
+   "title_en": "The Kardzhali Detachment on the line of the Arda",
+   "text_en": "On 11 October the Haskovo Detachment, 6 battalions and 6 batteries, was sent east, towards Adrianople. At Kardzhali there remained the 3rd and 4th Battalions of the 40th Regiment, a machine-gun company and the 4th Mountain Artillery Battalion of the 2nd Artillery Regiment: this was the core of the Kardzhali Detachment, of which Major General Nikola Genev took command. On 16 October a company of frontier guards, the 10th and 16th militia battalions and the 10th supplementary battalion arrived; later came also the 3rd Volunteer Brigade of Lieutenant Colonel Aleksandar Protogerov, 4,004 men. Ottoman attacks on Kardzhali on 14 October and 1 November were repulsed and the front remained on the Arda. On 29 October, at 12:00, Fichev telegraphed from Kirk Kilisse: advance via Mastanli and Gümülcine as far as Dedeagach.",
    "units": [
     {
      "id": "bg_delov",
      "side": "bulgarian",
-     "name_el": "Ντέλοφ (Απόσπ. Χάσκοβο)",
+     "name_en": "Delov (Haskovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "lon": 25.5,
@@ -1774,7 +1781,7 @@
     {
      "id": "bg_genev",
      "side": "bulgarian",
-     "name_el": "Γκένεφ (Απόσπ. Κιρτζαλί)",
+     "name_en": "Genev (Kardzhali Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "kardzhali",
@@ -1783,7 +1790,7 @@
     {
      "id": "bg_garrison",
      "side": "bulgarian",
-     "name_el": "3ο-4ο Τάγμα 40ού",
+     "name_en": "3rd-4th Bns, 40th",
      "type": "infantry",
      "echelon": "battalion",
      "at": "arda_heights",
@@ -1792,7 +1799,7 @@
     {
      "id": "bg_militia",
      "side": "bulgarian",
-     "name_el": "Τάγματα πολιτοφυλακής",
+     "name_en": "Militia battalions",
      "type": "infantry",
      "echelon": "group",
      "lon": 25.415,
@@ -1802,7 +1809,7 @@
     {
      "id": "bg_mart4",
      "side": "bulgarian",
-     "name_el": "4η Ορειβ. Μοίρα",
+     "name_en": "4th Mountain Arty Bn",
      "type": "artillery",
      "echelon": "group",
      "at": "kardzhali",
@@ -1811,7 +1818,7 @@
     {
      "id": "bg_moo3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. Εθελοντών",
+     "name_en": "3rd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kardzhali",
@@ -1820,7 +1827,7 @@
     {
      "id": "tr_yaver",
      "side": "turkish",
-     "name_el": "Γιαβέρ πασάς",
+     "name_en": "Yaver Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "momchilgrad",
@@ -1829,7 +1836,7 @@
     {
      "id": "tr_mastanli",
      "side": "turkish",
-     "name_el": "Ομάδα Μαστανλί",
+     "name_en": "Mastanli Group",
      "type": "infantry",
      "echelon": "group",
      "lon": 25.4,
@@ -1856,7 +1863,7 @@
        41.725
       ]
      ],
-     "desc_el": "Στις 11 Οκτωβρίου το Απόσπασμα του Χάσκοβο, 6 τάγματα και 6 πυροβολαρχίες, φεύγει από το Κιρτζαλί ανατολικά, προς την Αδριανούπολη."
+     "desc_en": "On 11 October the Haskovo Detachment, 6 battalions and 6 batteries, leaves Kardzhali eastwards, towards Adrianople."
     },
     {
      "unit": "tr_mastanli",
@@ -1876,7 +1883,7 @@
        41.624
       ]
      ],
-     "desc_el": "Οι Οθωμανοί του Μαστανλί ανεβαίνουν βόρεια και χτυπούν τις θέσεις στον Άρδα στις 14 Οκτωβρίου και την 1η Νοεμβρίου· αποκρούονται και τις δύο φορές."
+     "desc_en": "The Ottomans of Mastanli come north and strike the positions on the Arda on 14 October and 1 November; both times they are repulsed."
     }
    ],
    "lines": [
@@ -1975,14 +1982,14 @@
   },
   {
    "date_os": "1912-11-04",
-   "time_el": "2–4 Νοεμβρίου",
-   "title_el": "Από τον Άρδα στο Μαστανλί",
-   "text_el": "Στις 2 Νοεμβρίου ο Γκένεφ ξεκίνησε νότια. Είχε την 3η Ταξιαρχία εθελοντών, με τα τάγματα 9ο Βελεσσών, 10ο Πρίλεπου, 11ο Σερρών και 12ο Λοζένγκραντ, δύο σύνθετα συντάγματα από τα τάγματα της φρουράς, την 4η Ορειβατική Μοίρα και μισή ίλη του 3ου Ιππικού. Στις 4 Νοεμβρίου χτύπησε στο Μαστανλί την οθωμανική ομάδα των 5–6 ταγμάτων· πολέμησε και ο αρμενικός λόχος του 12ου τάγματος, με τον Γκαρεγκίν Νζντέχ και τον Αντρανίκ. Οι Οθωμανοί τράβηξαν νότια, στη ράχη της Ροδόπης, στο διάσελο του Μπαλκάν Τορεσί. Στον Έβρο, η Σύνθετη Ταξιαρχία Ιππικού του συνταγματάρχη Αλεξάνταρ Τάνεφ, με το 3ο Σύνταγμα Ιππικού (4 ίλες) και το 6ο (3 ίλες), κατέβαινε από το Διδυμότειχο· στις 2 Νοεμβρίου μπήκε στο Σοφλού μαζί με την ομάδα του βοεβόδα Ρούσι Σλάβοφ.",
+   "time_en": "2–4 November",
+   "title_en": "From the Arda to Mastanli",
+   "text_en": "On 2 November Genev set out south. He had the 3rd Volunteer Brigade, with the 9th Veles, 10th Prilep, 11th Serres and 12th Lozengrad battalions, two composite regiments from the garrison battalions, the 4th Mountain Artillery Battalion and half a squadron of the 3rd Cavalry. On 4 November he struck the Ottoman group of 5–6 battalions at Mastanli; the Armenian company of the 12th battalion also fought, with Garegin Nzhdeh and Andranik. The Ottomans made south, on to the crest of the Rhodopes, to the Balkan Toresi pass. On the Maritsa, Colonel Aleksandar Tanev's Composite Cavalry Brigade, with the 3rd Cavalry Regiment (4 squadrons) and the 6th (3 squadrons), was coming down from Didymoteicho; on 2 November it entered Soflu together with the band of the voivode Rusi Slavov.",
    "units": [
     {
      "id": "bg_genev",
      "side": "bulgarian",
-     "name_el": "Γκένεφ (Απόσπ. Κιρτζαλί)",
+     "name_en": "Genev (Kardzhali Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "momchilgrad",
@@ -1991,7 +1998,7 @@
     {
      "id": "bg_moo3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. Εθελοντών",
+     "name_en": "3rd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "momchilgrad",
@@ -2000,7 +2007,7 @@
     {
      "id": "bg_arm",
      "side": "bulgarian",
-     "name_el": "Αρμενικός λόχος",
+     "name_en": "Armenian company",
      "type": "infantry",
      "echelon": "detachment",
      "at": "momchilgrad",
@@ -2009,7 +2016,7 @@
     {
      "id": "bg_sbor1",
      "side": "bulgarian",
-     "name_el": "1ο Σύνθετο Σύντ.",
+     "name_en": "1st Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 25.37,
@@ -2019,7 +2026,7 @@
     {
      "id": "bg_sbor2",
      "side": "bulgarian",
-     "name_el": "2ο Σύνθετο Σύντ.",
+     "name_en": "2nd Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 25.445,
@@ -2029,7 +2036,7 @@
     {
      "id": "bg_mart4",
      "side": "bulgarian",
-     "name_el": "4η Ορειβ. Μοίρα",
+     "name_en": "4th Mountain Arty Bn",
      "type": "artillery",
      "echelon": "group",
      "lon": 25.405,
@@ -2039,7 +2046,7 @@
     {
      "id": "bg_tanev",
      "side": "bulgarian",
-     "name_el": "Τάνεφ (Σύνθ. Ταξ. Ιππικού)",
+     "name_en": "Tanev (Comp. Cav. Bde)",
      "type": "hq",
      "echelon": "brigade",
      "at": "soufli",
@@ -2048,7 +2055,7 @@
     {
      "id": "bg_cav3",
      "side": "bulgarian",
-     "name_el": "3ο Σύντ. Ιππικού",
+     "name_en": "3rd Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "at": "soufli",
@@ -2057,7 +2064,7 @@
     {
      "id": "bg_cav6",
      "side": "bulgarian",
-     "name_el": "6ο Σύντ. Ιππικού",
+     "name_en": "6th Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "at": "soufli",
@@ -2066,7 +2073,7 @@
     {
      "id": "tr_yaver",
      "side": "turkish",
-     "name_el": "Γιαβέρ πασάς",
+     "name_en": "Yaver Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "komotini",
@@ -2075,7 +2082,7 @@
     {
      "id": "tr_main",
      "side": "turkish",
-     "name_el": "Κύριο σώμα Γιαβέρ",
+     "name_en": "Yaver's main body",
      "type": "infantry",
      "echelon": "corps",
      "at": "komotini",
@@ -2084,7 +2091,7 @@
     {
      "id": "tr_mastanli",
      "side": "turkish",
-     "name_el": "Ομάδα Μαστανλί",
+     "name_en": "Mastanli Group",
      "type": "infantry",
      "echelon": "group",
      "at": "podkova",
@@ -2110,7 +2117,7 @@
        41.5297
       ]
      ],
-     "desc_el": "Στις 2 Νοεμβρίου η 3η Ταξιαρχία εθελοντών κατεβαίνει από τον Άρδα νότια και στις 4 Νοεμβρίου χτυπά στο Μαστανλί την οθωμανική ομάδα των 5–6 ταγμάτων."
+     "desc_en": "On 2 November the 3rd Volunteer Brigade comes south from the Arda and on 4 November strikes the Ottoman group of 5–6 battalions at Mastanli."
     },
     {
      "unit": "bg_sbor1",
@@ -2126,7 +2133,7 @@
        41.545
       ]
      ],
-     "desc_el": "Το 1ο Σύνθετο Σύνταγμα κατεβαίνει δυτικά της ταξιαρχίας προς το Μαστανλί."
+     "desc_en": "The 1st Composite Regiment comes down west of the brigade towards Mastanli."
     },
     {
      "unit": "bg_sbor2",
@@ -2142,7 +2149,7 @@
        41.545
       ]
      ],
-     "desc_el": "Το 2ο Σύνθετο Σύνταγμα κατεβαίνει ανατολικά, καλύπτοντας το άλλο πλευρό της ταξιαρχίας."
+     "desc_en": "The 2nd Composite Regiment comes down to the east, covering the other flank of the brigade."
     },
     {
      "unit": "tr_mastanli",
@@ -2152,7 +2159,7 @@
       "momchilgrad",
       "podkova"
      ],
-     "desc_el": "Ύστερα από τη μάχη της 4ης Νοεμβρίου οι Οθωμανοί αφήνουν το Μαστανλί και τραβούν νότια, μέσω Ποντκόβα, προς τη ράχη της Ροδόπης."
+     "desc_en": "After the battle of 4 November the Ottomans leave Mastanli and make south, via Podkova, towards the crest of the Rhodopes."
     },
     {
      "unit": "bg_cav6",
@@ -2162,7 +2169,7 @@
       "didymoteicho",
       "soufli"
      ],
-     "desc_el": "Το 6ο Σύνταγμα Ιππικού κατεβαίνει από το Διδυμότειχο κατά μήκος του Έβρου και στις 2 Νοεμβρίου μπαίνει στο Σοφλού."
+     "desc_en": "The 6th Cavalry Regiment comes down from Didymoteicho along the Maritsa and on 2 November enters Soflu."
     },
     {
      "unit": "bg_cav3",
@@ -2172,7 +2179,7 @@
       "didymoteicho",
       "soufli"
      ],
-     "desc_el": "Το 3ο Σύνταγμα Ιππικού, με τέσσερις ίλες, κατεβαίνει μαζί του από το Διδυμότειχο στο Σοφλού."
+     "desc_en": "The 3rd Cavalry Regiment, with four squadrons, comes down with it from Didymoteicho to Soflu."
     }
    ],
    "lines": [
@@ -2255,14 +2262,14 @@
   },
   {
    "date_os": "1912-11-06",
-   "time_el": "5–6 Νοεμβρίου",
-   "title_el": "Ο Τάνεφ στο Αιγαίο: Φέρες και Δεδέ Αγάτς",
-   "text_el": "Στις 5 Νοεμβρίου η ταξιαρχία του Τάνεφ, μαζί με τη 2η Ταξιαρχία εθελοντών του αντισυνταγματάρχη Αντόν Πτσελάροφ (τάγματα 5ο Αδριανούπολης, 6ο Αχρίδας, 7ο Κουμάνοβου, 8ο Καστοριάς), κατέβηκε κατά μήκος του Έβρου και πήρε τις Φέρες· εκεί πολέμησε το 6ο Σύνταγμα Ιππικού του συνταγματάρχη Ιλαριόν Τάνεφ. Στις 6 Νοεμβρίου έπεσε και το Δεδέ Αγάτς, το λιμάνι του Αιγαίου. Επειδή από τα δυτικά πλησίαζε το σώμα του Γιαβέρ πασά, ο Τάνεφ γύρισε στο Σοφλού και άφησε στην πόλη μόνο περίπου 150 εθελοντές. Στη Ροδόπη, οι άνδρες του Γκένεφ πολέμησαν στις 6 Νοεμβρίου στα υψώματα Μαχμουντλάρ και Ουζούν Χαμιτλέρ και πλησίασαν το διάσελο, όπου ο Γιαβέρ είχε αφήσει οπισθοφυλακή· το κύριο σώμα του κατέβαινε στην πεδιάδα της Γκιουμουλτζίνας.",
+   "time_en": "5–6 November",
+   "title_en": "Tanev on the Aegean: Feres and Dedeagach",
+   "text_en": "On 5 November Tanev's brigade, together with the 2nd Volunteer Brigade of Lieutenant Colonel Anton Pchelarov (5th Adrianople, 6th Ohrid, 7th Kumanovo, 8th Kastoria battalions), came down along the Maritsa and took Feres; Colonel Ilarion Tanev's 6th Cavalry Regiment fought there. On 6 November Dedeagach too, the Aegean port, fell. Because Yaver Pasha's corps was approaching from the west, Tanev returned to Soflu and left only about 150 volunteers in the town. In the Rhodopes, Genev's men fought on 6 November on the Mahmutlar and Uzun Hamitler heights and approached the pass, where Yaver had left a rearguard; his main body was coming down into the plain of Gümülcine.",
    "units": [
     {
      "id": "bg_tanev",
      "side": "bulgarian",
-     "name_el": "Τάνεφ (Σύνθ. Ταξ. Ιππικού)",
+     "name_en": "Tanev (Comp. Cav. Bde)",
      "type": "hq",
      "echelon": "brigade",
      "at": "soufli",
@@ -2271,7 +2278,7 @@
     {
      "id": "bg_cav3",
      "side": "bulgarian",
-     "name_el": "3ο Σύντ. Ιππικού",
+     "name_en": "3rd Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "at": "soufli",
@@ -2280,7 +2287,7 @@
     {
      "id": "bg_cav6",
      "side": "bulgarian",
-     "name_el": "6ο Σύντ. Ιππικού",
+     "name_en": "6th Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "at": "soufli",
@@ -2289,7 +2296,7 @@
     {
      "id": "bg_moo2",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. Εθελοντών",
+     "name_en": "2nd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 26.285,
@@ -2299,7 +2306,7 @@
     {
      "id": "bg_dede150",
      "side": "bulgarian",
-     "name_el": "150 εθελοντές",
+     "name_en": "150 volunteers",
      "type": "infantry",
      "echelon": "detachment",
      "at": "dedeagach",
@@ -2308,7 +2315,7 @@
     {
      "id": "bg_genev",
      "side": "bulgarian",
-     "name_el": "Γκένεφ (Απόσπ. Κιρτζαλί)",
+     "name_en": "Genev (Kardzhali Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "podkova",
@@ -2317,7 +2324,7 @@
     {
      "id": "bg_moo3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. Εθελοντών",
+     "name_en": "3rd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "strizhba",
@@ -2326,7 +2333,7 @@
     {
      "id": "bg_arm",
      "side": "bulgarian",
-     "name_el": "Αρμενικός λόχος",
+     "name_en": "Armenian company",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 25.43,
@@ -2336,7 +2343,7 @@
     {
      "id": "bg_sbor1",
      "side": "bulgarian",
-     "name_el": "1ο Σύνθετο Σύντ.",
+     "name_en": "1st Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "kirkovo",
@@ -2345,7 +2352,7 @@
     {
      "id": "bg_sbor2",
      "side": "bulgarian",
-     "name_el": "2ο Σύνθετο Σύντ.",
+     "name_en": "2nd Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 25.49,
@@ -2355,7 +2362,7 @@
     {
      "id": "bg_mart4",
      "side": "bulgarian",
-     "name_el": "4η Ορειβ. Μοίρα",
+     "name_en": "4th Mountain Arty Bn",
      "type": "artillery",
      "echelon": "group",
      "at": "podkova",
@@ -2364,7 +2371,7 @@
     {
      "id": "tr_yaver",
      "side": "turkish",
-     "name_el": "Γιαβέρ πασάς",
+     "name_en": "Yaver Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "komotini",
@@ -2373,7 +2380,7 @@
     {
      "id": "tr_main",
      "side": "turkish",
-     "name_el": "Κύριο σώμα Γιαβέρ",
+     "name_en": "Yaver's main body",
      "type": "infantry",
      "echelon": "corps",
      "lon": 25.62,
@@ -2383,7 +2390,7 @@
     {
      "id": "tr_rear",
      "side": "turkish",
-     "name_el": "Οπισθοφυλακή",
+     "name_en": "Rearguard",
      "type": "infantry",
      "echelon": "detachment",
      "at": "makaza",
@@ -2400,7 +2407,7 @@
       "feres",
       "dedeagach"
      ],
-     "desc_el": "Στις 5 Νοεμβρίου η 2η Ταξιαρχία εθελοντών κατεβαίνει με το ιππικό από το Σοφλού στις Φέρες και στις 6 φτάνει στο Δεδέ Αγάτς."
+     "desc_en": "On 5 November the 2nd Volunteer Brigade comes down with the cavalry from Soflu to Feres and on the 6th reaches Dedeagach."
     },
     {
      "unit": "bg_cav6",
@@ -2410,7 +2417,7 @@
       "soufli",
       "feres"
      ],
-     "desc_el": "Το 6ο Σύνταγμα Ιππικού του Ιλαριόν Τάνεφ κατεβαίνει από το Σοφλού και πολεμά στις 5 Νοεμβρίου για τις Φέρες."
+     "desc_en": "Ilarion Tanev's 6th Cavalry Regiment comes down from Soflu and fights for Feres on 5 November."
     },
     {
      "unit": "bg_tanev",
@@ -2421,7 +2428,7 @@
       "feres",
       "soufli"
      ],
-     "desc_el": "Επειδή από τα δυτικά πλησιάζει ο Γιαβέρ, ο Τάνεφ γυρίζει από το Δεδέ Αγάτς μέσω Φερών στο Σοφλού, αφήνοντας στο λιμάνι περίπου 150 εθελοντές."
+     "desc_en": "Because Yaver is approaching from the west, Tanev returns from Dedeagach via Feres to Soflu, leaving about 150 volunteers in the port."
     },
     {
      "unit": "tr_main",
@@ -2437,7 +2444,7 @@
        41.03
       ]
      ],
-     "desc_el": "Το κύριο σώμα του Γιαβέρ κατεβαίνει από τη Ροδόπη στην πεδιάδα της Γκιουμουλτζίνας και στρέφεται ανατολικά."
+     "desc_en": "Yaver's main body comes down from the Rhodopes into the plain of Gümülcine and turns east."
     },
     {
      "unit": "bg_moo3",
@@ -2447,7 +2454,7 @@
       "podkova",
       "strizhba"
      ],
-     "desc_el": "Στις 6 Νοεμβρίου οι εθελοντές του Γκένεφ πολεμούν στα υψώματα Μαχμουντλάρ και Ουζούν Χαμιτλέρ και ανεβαίνουν από την Ποντκόβα στη Στρίζμπα, κάτω από το διάσελο."
+     "desc_en": "On 6 November Genev's volunteers fight on the Mahmutlar and Uzun Hamitler heights and climb from Podkova to Strizhba, below the pass."
     }
    ],
    "lines": [
@@ -2547,14 +2554,14 @@
   },
   {
    "date_os": "1912-11-07",
-   "time_el": "χαράματα ως τις 21:00, 7 Νοεμβρίου",
-   "title_el": "Μπαλκάν Τορεσί",
-   "text_el": "Στο διάσελο του Μπαλκάν Τορεσί (Μακάζα, 682 μ.) η οθωμανική οπισθοφυλακή είχε τρία τάγματα και 5 ταχυβόλα. Ο Γκένεφ επιτέθηκε τα χαράματα της 7ης Νοεμβρίου: το 1ο Σύνθετο Σύνταγμα, τρία τάγματα, θα κύκλωνε από τα βορειοδυτικά, δύο τάγματα του 2ου Σύνθετου από τα βορειοανατολικά, και η 3η Ταξιαρχία εθελοντών θα χτυπούσε κατά μέτωπο. Οι κινήσεις δεν συντονίστηκαν· οι εθελοντές δέχτηκαν αντεπιθέσεις και μέρος της ταξιαρχίας υποχώρησε, ώσπου εφεδρείες παρέκαμψαν το διάσελο από τα δεξιά. Με την άφιξη της δεξιάς φάλαγγας οι θέσεις πάρθηκαν γύρω στις 21:00· η αριστερή φάλαγγα έφτασε αργά και δεν πήρε μέρος. Η 3η Ταξιαρχία είχε 40 νεκρούς και 124 τραυματίες. Η καθυστέρηση έδωσε στον Γιαβέρ πασά μία μέρα προβάδισμα. Την ίδια μέρα το Απόσπασμα Ροδόπης μπήκε στην Ξάνθη.",
+   "time_en": "daybreak to 21:00, 7 November",
+   "title_en": "Balkan Toresi",
+   "text_en": "At the Balkan Toresi pass (Makaza, 682 m) the Ottoman rearguard had three battalions and 5 quick-firing guns. Genev attacked at daybreak on 7 November: the 1st Composite Regiment, three battalions, was to envelop from the north-west, two battalions of the 2nd Composite from the north-east, and the 3rd Volunteer Brigade was to strike frontally. The movements were not co-ordinated; the volunteers met counter-attacks and part of the brigade fell back, until reserves outflanked the pass from the right. With the arrival of the right column the positions were taken at around 21:00; the left column arrived late and took no part. The 3rd Brigade had 40 killed and 124 wounded. The delay gave Yaver Pasha a day's start. The same day the Rhodope Detachment entered Xanthi.",
    "units": [
     {
      "id": "bg_genev",
      "side": "bulgarian",
-     "name_el": "Γκένεφ (Απόσπ. Κιρτζαλί)",
+     "name_en": "Genev (Kardzhali Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "strizhba",
@@ -2563,7 +2570,7 @@
     {
      "id": "bg_moo3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. Εθελοντών",
+     "name_en": "3rd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "makaza",
@@ -2572,7 +2579,7 @@
     {
      "id": "bg_arm",
      "side": "bulgarian",
-     "name_el": "Αρμενικός λόχος",
+     "name_en": "Armenian company",
      "type": "infantry",
      "echelon": "detachment",
      "at": "makaza",
@@ -2581,7 +2588,7 @@
     {
      "id": "bg_sbor1",
      "side": "bulgarian",
-     "name_el": "1ο Σύνθετο Σύντ.",
+     "name_en": "1st Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 25.405,
@@ -2591,7 +2598,7 @@
     {
      "id": "bg_sbor2",
      "side": "bulgarian",
-     "name_el": "2ο Σύνθετο Σύντ.",
+     "name_en": "2nd Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 25.478,
@@ -2601,7 +2608,7 @@
     {
      "id": "bg_mart4",
      "side": "bulgarian",
-     "name_el": "4η Ορειβ. Μοίρα",
+     "name_en": "4th Mountain Arty Bn",
      "type": "artillery",
      "echelon": "group",
      "at": "strizhba",
@@ -2610,7 +2617,7 @@
     {
      "id": "bg_rhodope",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Ροδόπης",
+     "name_en": "Rhodope Det.",
      "type": "infantry",
      "echelon": "division",
      "at": "xanthi",
@@ -2619,7 +2626,7 @@
     {
      "id": "bg_tanev",
      "side": "bulgarian",
-     "name_el": "Τάνεφ (Σύνθ. Ταξ. Ιππικού)",
+     "name_en": "Tanev (Comp. Cav. Bde)",
      "type": "hq",
      "echelon": "brigade",
      "at": "soufli",
@@ -2628,7 +2635,7 @@
     {
      "id": "bg_cav3",
      "side": "bulgarian",
-     "name_el": "3ο Σύντ. Ιππικού",
+     "name_en": "3rd Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "at": "soufli",
@@ -2637,7 +2644,7 @@
     {
      "id": "bg_cav6",
      "side": "bulgarian",
-     "name_el": "6ο Σύντ. Ιππικού",
+     "name_en": "6th Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "at": "soufli",
@@ -2646,7 +2653,7 @@
     {
      "id": "bg_moo2",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. Εθελοντών",
+     "name_en": "2nd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "soufli",
@@ -2655,7 +2662,7 @@
     {
      "id": "bg_dede150",
      "side": "bulgarian",
-     "name_el": "150 εθελοντές",
+     "name_en": "150 volunteers",
      "type": "infantry",
      "echelon": "detachment",
      "at": "dedeagach",
@@ -2664,7 +2671,7 @@
     {
      "id": "tr_rear",
      "side": "turkish",
-     "name_el": "Οπισθοφυλακή",
+     "name_en": "Rearguard",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 25.442,
@@ -2674,7 +2681,7 @@
     {
      "id": "tr_yaver",
      "side": "turkish",
-     "name_el": "Γιαβέρ πασάς",
+     "name_en": "Yaver Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "komotini",
@@ -2683,7 +2690,7 @@
     {
      "id": "tr_main",
      "side": "turkish",
-     "name_el": "Κύριο σώμα Γιαβέρ",
+     "name_en": "Yaver's main body",
      "type": "infantry",
      "echelon": "corps",
      "lon": 25.7,
@@ -2710,7 +2717,7 @@
        41.268
       ]
      ],
-     "desc_el": "Τα χαράματα της 7ης Νοεμβρίου το 1ο Σύνθετο Σύνταγμα, τρία τάγματα, κυκλώνει το διάσελο από τα βορειοδυτικά· με την άφιξή του οι θέσεις πέφτουν γύρω στις 21:00."
+     "desc_en": "At daybreak on 7 November the 1st Composite Regiment, three battalions, envelops the pass from the north-west; with its arrival the positions fall at around 21:00."
     },
     {
      "unit": "bg_sbor2",
@@ -2726,7 +2733,7 @@
        41.288
       ]
      ],
-     "desc_el": "Δύο τάγματα του 2ου Σύνθετου θα χτυπούσαν από τα βορειοανατολικά, αλλά φτάνουν αργά και δεν παίρνουν μέρος στη μάχη."
+     "desc_en": "Two battalions of the 2nd Composite were to strike from the north-east, but arrive late and take no part in the battle."
     },
     {
      "unit": "bg_moo3",
@@ -2736,7 +2743,7 @@
       "strizhba",
       "makaza"
      ],
-     "desc_el": "Η 3η Ταξιαρχία εθελοντών χτυπά κατά μέτωπο το διάσελο από τη Στρίζμπα· δέχεται αντεπιθέσεις και μέρος της υποχωρεί, με 40 νεκρούς και 124 τραυματίες."
+     "desc_en": "The 3rd Volunteer Brigade strikes the pass frontally from Strizhba; it meets counter-attacks and part of it falls back, with 40 killed and 124 wounded."
     },
     {
      "unit": "tr_rear",
@@ -2752,7 +2759,7 @@
        41.238
       ]
      ],
-     "desc_el": "Γύρω στις 21:00 η οπισθοφυλακή αφήνει το διάσελο της Μακάζα και κατεβαίνει νότια, προς την πεδιάδα της Γκιουμουλτζίνας."
+     "desc_en": "At around 21:00 the rearguard leaves the Makaza pass and descends southwards, towards the plain of Gümülcine."
     },
     {
      "unit": "bg_rhodope",
@@ -2768,7 +2775,7 @@
        41.1333
       ]
      ],
-     "desc_el": "Το Απόσπασμα Ροδόπης κατεβαίνει από τη δυτική Ροδόπη και στις 7 Νοεμβρίου μπαίνει στην Ξάνθη."
+     "desc_en": "The Rhodope Detachment comes down from the western Rhodopes and on 7 November enters Xanthi."
     }
    ],
    "lines": [],
@@ -2829,14 +2836,14 @@
   },
   {
    "date_os": "1912-11-11",
-   "time_el": "8–11 Νοεμβρίου",
-   "title_el": "Γκιουμουλτζίνα και η φυγή προς τον Έβρο",
-   "text_el": "Στις 8 Νοεμβρίου η 3η Ταξιαρχία εθελοντών κατέβηκε από το Γενίκιοϊ και μπήκε χωρίς μάχη στη Γκιουμουλτζίνα, που οι Οθωμανοί είχαν αφήσει· εκεί ενώθηκε με το Απόσπασμα Ροδόπης του στρατηγού Στιλιάν Κοβάτσεφ. Οι άνδρες του Γκένεφ, εξαντλημένοι από τις πορείες στα βουνά, ξεκουράστηκαν ως τις 10 Νοεμβρίου και ξεκίνησαν ξανά στις 11. Ο Γιαβέρ πασάς τράβηξε ανατολικά, κατά μήκος του σιδηροδρόμου· στον σταθμό Μπαντάμα, 8 χλμ. βόρεια του Δεδέ Αγάτς, σταμάτησε και ρώτησε με τον τηλέγραφο πόσοι Βούλγαροι ήταν στην πόλη. Ένα στρατήγημα τον έκανε να πιστέψει ότι ήταν πολλοί· άφησε το λιμάνι και στράφηκε προς τις Φέρες και τον Έβρο. Από τις 10 Νοεμβρίου τον χτυπούσε από τα βόρεια το 3ο Σύνταγμα Ιππικού.",
+   "time_en": "8–11 November",
+   "title_en": "Gümülcine and the flight to the Maritsa",
+   "text_en": "On 8 November the 3rd Volunteer Brigade came down from Yeniköy and entered Gümülcine, which the Ottomans had left, without a fight; there it joined General Stiliyan Kovachev's Rhodope Detachment. Genev's men, exhausted by the mountain marches, rested until 10 November and set out again on the 11th. Yaver Pasha made east, along the railway; at Badoma station, 8 km north of Dedeagach, he stopped and asked by telegraph how many Bulgarians were in the town. A stratagem led him to believe there were many; he left the port alone and turned towards Feres and the Maritsa. From 10 November the 3rd Cavalry Regiment was striking him from the north.",
    "units": [
     {
      "id": "bg_genev",
      "side": "bulgarian",
-     "name_el": "Γκένεφ (Απόσπ. Κιρτζαλί)",
+     "name_en": "Genev (Kardzhali Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "komotini",
@@ -2845,7 +2852,7 @@
     {
      "id": "bg_moo3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. Εθελοντών",
+     "name_en": "3rd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 25.5,
@@ -2855,7 +2862,7 @@
     {
      "id": "bg_arm",
      "side": "bulgarian",
-     "name_el": "Αρμενικός λόχος",
+     "name_en": "Armenian company",
      "type": "infantry",
      "echelon": "detachment",
      "at": "komotini",
@@ -2864,7 +2871,7 @@
     {
      "id": "bg_sbor1",
      "side": "bulgarian",
-     "name_el": "1ο Σύνθετο Σύντ.",
+     "name_en": "1st Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 25.48,
@@ -2874,7 +2881,7 @@
     {
      "id": "bg_sbor2",
      "side": "bulgarian",
-     "name_el": "2ο Σύνθετο Σύντ.",
+     "name_en": "2nd Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 25.47,
@@ -2884,7 +2891,7 @@
     {
      "id": "bg_mart4",
      "side": "bulgarian",
-     "name_el": "4η Ορειβ. Μοίρα",
+     "name_en": "4th Mountain Arty Bn",
      "type": "artillery",
      "echelon": "group",
      "at": "komotini",
@@ -2893,7 +2900,7 @@
     {
      "id": "bg_rhodope",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Ροδόπης",
+     "name_en": "Rhodope Det.",
      "type": "infantry",
      "echelon": "division",
      "at": "komotini",
@@ -2902,7 +2909,7 @@
     {
      "id": "bg_tanev",
      "side": "bulgarian",
-     "name_el": "Τάνεφ (Σύνθ. Ταξ. Ιππικού)",
+     "name_en": "Tanev (Comp. Cav. Bde)",
      "type": "hq",
      "echelon": "brigade",
      "at": "soufli",
@@ -2911,7 +2918,7 @@
     {
      "id": "bg_cav3",
      "side": "bulgarian",
-     "name_el": "3ο Σύντ. Ιππικού",
+     "name_en": "3rd Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "lon": 26.22,
@@ -2921,7 +2928,7 @@
     {
      "id": "bg_cav6",
      "side": "bulgarian",
-     "name_el": "6ο Σύντ. Ιππικού",
+     "name_en": "6th Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "at": "soufli",
@@ -2930,7 +2937,7 @@
     {
      "id": "bg_moo2",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. Εθελοντών",
+     "name_en": "2nd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "soufli",
@@ -2939,7 +2946,7 @@
     {
      "id": "bg_dede150",
      "side": "bulgarian",
-     "name_el": "150 εθελοντές",
+     "name_en": "150 volunteers",
      "type": "infantry",
      "echelon": "detachment",
      "at": "dedeagach",
@@ -2948,7 +2955,7 @@
     {
      "id": "tr_yaver",
      "side": "turkish",
-     "name_el": "Γιαβέρ πασάς",
+     "name_en": "Yaver Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "badama",
@@ -2957,7 +2964,7 @@
     {
      "id": "tr_main",
      "side": "turkish",
-     "name_el": "Κύριο σώμα Γιαβέρ",
+     "name_en": "Yaver's main body",
      "type": "infantry",
      "echelon": "corps",
      "lon": 26.05,
@@ -2967,7 +2974,7 @@
     {
      "id": "tr_rear",
      "side": "turkish",
-     "name_el": "Οπισθοφυλακή",
+     "name_en": "Rearguard",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 25.78,
@@ -2985,7 +2992,7 @@
       "nymfaia",
       "komotini"
      ],
-     "desc_el": "Στις 8 Νοεμβρίου η 3η Ταξιαρχία κατεβαίνει από το διάσελο μέσω Γενίκιοϊ και μπαίνει χωρίς μάχη στη Γκιουμουλτζίνα, όπου ενώνεται με το Απόσπασμα Ροδόπης."
+     "desc_en": "On 8 November the 3rd Brigade comes down from the pass via Yeniköy and enters Gümülcine without a fight, where it joins the Rhodope Detachment."
     },
     {
      "unit": "bg_moo3",
@@ -3001,7 +3008,7 @@
        41.085
       ]
      ],
-     "desc_el": "Στις 11 Νοεμβρίου, ύστερα από ανάπαυση, οι άνδρες του Γκένεφ ξεκινούν από τη Γκιουμουλτζίνα ανατολικά, πίσω από τον Γιαβέρ."
+     "desc_en": "On 11 November, after a rest, Genev's men set out eastwards from Gümülcine, behind Yaver."
     },
     {
      "unit": "tr_main",
@@ -3011,7 +3018,7 @@
       "komotini",
       "badama"
      ],
-     "desc_el": "Ο Γιαβέρ τραβά ανατολικά κατά μήκος του σιδηροδρόμου ως τον σταθμό Μπαντάμα, 8 χλμ. βόρεια του Δεδέ Αγάτς, και ρωτά με τον τηλέγραφο πόσοι Βούλγαροι είναι στην πόλη."
+     "desc_en": "Yaver makes east along the railway as far as Badoma station, 8 km north of Dedeagach, and asks by telegraph how many Bulgarians are in the town."
     },
     {
      "unit": "tr_main",
@@ -3027,7 +3034,7 @@
        40.912
       ]
      ],
-     "desc_el": "Πεισμένος με ένα στρατήγημα ότι οι Βούλγαροι στο Δεδέ Αγάτς είναι πολλοί, αφήνει το λιμάνι και στρέφεται ανατολικά, προς τις Φέρες και τον Έβρο."
+     "desc_en": "Persuaded by a stratagem that the Bulgarians at Dedeagach are numerous, he leaves the port alone and turns east, towards Feres and the Maritsa."
     },
     {
      "unit": "bg_cav3",
@@ -3043,7 +3050,7 @@
        41.05
       ]
      ],
-     "desc_el": "Από τις 10 Νοεμβρίου το 3ο Σύνταγμα Ιππικού κατεβαίνει από το Σοφλού και χτυπά από τα βόρεια το σώμα του Γιαβέρ."
+     "desc_en": "From 10 November the 3rd Cavalry Regiment comes down from Soflu and strikes Yaver's corps from the north."
     }
    ],
    "lines": [],
@@ -3105,14 +3112,14 @@
   },
   {
    "date_os": "1912-11-13",
-   "time_el": "13 Νοεμβρίου ως μεσημέρι 14 Νοεμβρίου",
-   "title_el": "Στον φουσκωμένο Έβρο",
-   "text_el": "Στις 13 Νοεμβρίου το Απόσπασμα Κιρτζαλί πήρε με μάχη τις Φέρες και ο αρμενικός λόχος πολέμησε στα περίχωρα του Μερχαμλί. Την ίδια μέρα το Απόσπασμα Ροδόπης μπήκε στο Δεδέ Αγάτς. Τα υπολείμματα του Σώματος Κιρτζαλί, περίπου 10.000 άνδρες, συγκεντρώθηκαν στο Μερχαμλί, στη δεξιά όχθη του Έβρου, με θέσεις στα υψώματα βόρεια του χωριού, και άρχισαν να περνούν στην αριστερή όχθη. Ο ποταμός όμως είχε πλημμυρίσει· ως το μεσημέρι της επομένης πέρασαν μόνο περίπου πέντε λόχοι, 1.500–2.000 άνδρες, με δύο ορειβατικά πυροβόλα. Από τα βόρεια η ταξιαρχία του Τάνεφ κατέβαινε ξανά από το Σοφλού κατά μήκος του ποταμού, και από τα νοτιοδυτικά πλησίαζε ο Γκένεφ.",
+   "time_en": "13 November to midday, 14 November",
+   "title_en": "On the swollen Maritsa",
+   "text_en": "On 13 November the Kardzhali Detachment took Feres after a fight and the Armenian company fought in the outskirts of Merhamli. The same day the Rhodope Detachment entered Dedeagach. The remnants of the Kardzhali Corps, about 10,000 men, gathered at Merhamli, on the right bank of the Maritsa, with positions on the heights north of the village, and began crossing to the left bank. But the river was in flood; by midday of the following day only about five companies, 1,500–2,000 men, with two mountain guns, had got across. From the north Tanev's brigade was coming down again from Soflu along the river, and from the south-west Genev was approaching.",
    "units": [
     {
      "id": "bg_genev",
      "side": "bulgarian",
-     "name_el": "Γκένεφ (Απόσπ. Κιρτζαλί)",
+     "name_en": "Genev (Kardzhali Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "feres",
@@ -3121,7 +3128,7 @@
     {
      "id": "bg_moo3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. Εθελοντών",
+     "name_en": "3rd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "feres",
@@ -3130,7 +3137,7 @@
     {
      "id": "bg_arm",
      "side": "bulgarian",
-     "name_el": "Αρμενικός λόχος",
+     "name_en": "Armenian company",
      "type": "infantry",
      "echelon": "detachment",
      "at": "feres",
@@ -3139,7 +3146,7 @@
     {
      "id": "bg_sbor1",
      "side": "bulgarian",
-     "name_el": "1ο Σύνθετο Σύντ.",
+     "name_en": "1st Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.13,
@@ -3149,7 +3156,7 @@
     {
      "id": "bg_sbor2",
      "side": "bulgarian",
-     "name_el": "2ο Σύνθετο Σύντ.",
+     "name_en": "2nd Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.15,
@@ -3159,7 +3166,7 @@
     {
      "id": "bg_mart4",
      "side": "bulgarian",
-     "name_el": "4η Ορειβ. Μοίρα",
+     "name_en": "4th Mountain Arty Bn",
      "type": "artillery",
      "echelon": "group",
      "at": "feres",
@@ -3168,7 +3175,7 @@
     {
      "id": "bg_rhodope",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Ροδόπης",
+     "name_en": "Rhodope Det.",
      "type": "infantry",
      "echelon": "division",
      "at": "dedeagach",
@@ -3177,7 +3184,7 @@
     {
      "id": "bg_dede150",
      "side": "bulgarian",
-     "name_el": "150 εθελοντές",
+     "name_en": "150 volunteers",
      "type": "infantry",
      "echelon": "detachment",
      "at": "dedeagach",
@@ -3186,7 +3193,7 @@
     {
      "id": "bg_tanev",
      "side": "bulgarian",
-     "name_el": "Τάνεφ (Σύνθ. Ταξ. Ιππικού)",
+     "name_en": "Tanev (Comp. Cav. Bde)",
      "type": "hq",
      "echelon": "brigade",
      "lon": 26.29,
@@ -3196,7 +3203,7 @@
     {
      "id": "bg_cav3",
      "side": "bulgarian",
-     "name_el": "3ο Σύντ. Ιππικού",
+     "name_en": "3rd Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "lon": 26.275,
@@ -3206,7 +3213,7 @@
     {
      "id": "bg_cav6",
      "side": "bulgarian",
-     "name_el": "6ο Σύντ. Ιππικού",
+     "name_en": "6th Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "lon": 26.305,
@@ -3216,7 +3223,7 @@
     {
      "id": "bg_cavart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό Τάνεφ",
+     "name_en": "Tanev's artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.292,
@@ -3226,7 +3233,7 @@
     {
      "id": "bg_moo2",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. Εθελοντών",
+     "name_en": "2nd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 26.297,
@@ -3236,7 +3243,7 @@
     {
      "id": "tr_yaver",
      "side": "turkish",
-     "name_el": "Γιαβέρ πασάς",
+     "name_en": "Yaver Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "merhamli",
@@ -3245,7 +3252,7 @@
     {
      "id": "tr_main",
      "side": "turkish",
-     "name_el": "Κύριο σώμα Γιαβέρ",
+     "name_en": "Yaver's main body",
      "type": "infantry",
      "echelon": "corps",
      "at": "merhamli_heights",
@@ -3254,7 +3261,7 @@
     {
      "id": "tr_rear",
      "side": "turkish",
-     "name_el": "Οπισθοφυλακή",
+     "name_en": "Rearguard",
      "type": "infantry",
      "echelon": "detachment",
      "at": "vrysoula",
@@ -3263,7 +3270,7 @@
     {
      "id": "tr_crossed",
      "side": "turkish",
-     "name_el": "Πέρασαν τον Έβρο",
+     "name_en": "Crossed the Maritsa",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 26.352,
@@ -3286,7 +3293,7 @@
        40.8933
       ]
      ],
-     "desc_el": "Στις 13 Νοεμβρίου το Απόσπασμα Κιρτζαλί φτάνει από τα δυτικά και παίρνει με μάχη τις Φέρες· ο αρμενικός λόχος πολεμά στα περίχωρα του Μερχαμλί."
+     "desc_en": "On 13 November the Kardzhali Detachment arrives from the west and takes Feres after a fight; the Armenian company fights in the outskirts of Merhamli."
     },
     {
      "unit": "tr_rear",
@@ -3297,7 +3304,7 @@
       "vrysoula",
       "merhamli"
      ],
-     "desc_el": "Η οθωμανική οπισθοφυλακή αφήνει τις Φέρες και υποχωρεί μέσω Τσεσμετζίκ στο Μερχαμλί, όπου συγκεντρώνεται το σώμα."
+     "desc_en": "The Ottoman rearguard leaves Feres and retreats via Çeşmecik to Merhamli, where the corps is gathering."
     },
     {
      "unit": "tr_crossed",
@@ -3317,7 +3324,7 @@
        40.957
       ]
      ],
-     "desc_el": "Από το Μερχαμλί περίπου πέντε λόχοι, 1.500–2.000 άνδρες με δύο ορειβατικά πυροβόλα, περνούν τον πλημμυρισμένο Έβρο ως το μεσημέρι της 14ης."
+     "desc_en": "From Merhamli about five companies, 1,500–2,000 men with two mountain guns, cross the flooded Maritsa by midday of the 14th."
     },
     {
      "unit": "bg_rhodope",
@@ -3333,7 +3340,7 @@
        40.85
       ]
      ],
-     "desc_el": "Το Απόσπασμα Ροδόπης κατεβαίνει στην ακτή και στις 13 Νοεμβρίου μπαίνει στο Δεδέ Αγάτς."
+     "desc_en": "The Rhodope Detachment comes down to the coast and on 13 November enters Dedeagach."
     },
     {
      "unit": "bg_tanev",
@@ -3349,7 +3356,7 @@
        41.03
       ]
      ],
-     "desc_el": "Η ταξιαρχία του Τάνεφ κατεβαίνει ξανά από το Σοφλού κατά μήκος του Έβρου προς το Μερχαμλί, από τα βόρεια."
+     "desc_en": "Tanev's brigade comes down again from Soflu along the Maritsa towards Merhamli, from the north."
     }
    ],
    "lines": [
@@ -3434,14 +3441,14 @@
   {
    "date_os": "1912-11-14",
    "time": "11:30",
-   "time_el": "11:30–20:00, 14 Νοεμβρίου",
-   "title_el": "Τεκέ: η συνθηκολόγηση",
-   "text_el": "Στις 11:30 της 14ης Νοεμβρίου η Σύνθετη Ταξιαρχία Ιππικού προχώρησε σε φάλαγγα και πήρε θέσεις στο Τεκέ, 2,5 χλμ. βορειοδυτικά του Μερχαμλί· μαζί της ήταν και η 2η Ταξιαρχία εθελοντών. Ακολούθησε δίωρη μονομαχία πυροβολικού. Το Απόσπασμα Κιρτζαλί πλησίαζε από τα δυτικά και τα νότια, αλλά ανέβαλε την επίθεσή του για την επομένη. Στις 14:30 υψώθηκαν λευκές σημαίες στις οθωμανικές θέσεις. Ο Γιαβέρ πασάς ζήτησε 48 ώρες για να απομακρύνει γυναίκες και παιδιά· του δόθηκε προθεσμία ως τις 20:00. Το βράδυ, στη θέση του Τεκέ, ο Τάνεφ και ο Γιαβέρ υπέγραψαν τη συνθηκολόγηση, παρόντων και των Αρμενίων του Αντρανίκ. Τη νύχτα το Απόσπασμα Κιρτζαλί έμαθε ότι το σώμα είχε παραδοθεί.",
+   "time_en": "11:30–20:00, 14 November",
+   "title_en": "Teke: the capitulation",
+   "text_en": "At 11:30 on 14 November the Composite Cavalry Brigade advanced in column and took up positions at Teke, 2.5 km north-west of Merhamli; with it was also the 2nd Volunteer Brigade. A two-hour artillery duel followed. The Kardzhali Detachment was approaching from the west and south, but postponed its attack until the next day. At 14:30 white flags were raised on the Ottoman positions. Yaver Pasha asked for 48 hours to remove women and children; he was given until 20:00. In the evening, at the Teke position, Tanev and Yaver signed the capitulation, with Andranik's Armenians also present. In the night the Kardzhali Detachment learned that the corps had surrendered.",
    "units": [
     {
      "id": "bg_tanev",
      "side": "bulgarian",
-     "name_el": "Τάνεφ (Σύνθ. Ταξ. Ιππικού)",
+     "name_en": "Tanev (Comp. Cav. Bde)",
      "type": "hq",
      "echelon": "brigade",
      "at": "tavri",
@@ -3450,7 +3457,7 @@
     {
      "id": "bg_cav3",
      "side": "bulgarian",
-     "name_el": "3ο Σύντ. Ιππικού",
+     "name_en": "3rd Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "lon": 26.238,
@@ -3460,7 +3467,7 @@
     {
      "id": "bg_cav6",
      "side": "bulgarian",
-     "name_el": "6ο Σύντ. Ιππικού",
+     "name_en": "6th Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "lon": 26.278,
@@ -3470,7 +3477,7 @@
     {
      "id": "bg_cavart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό Τάνεφ",
+     "name_en": "Tanev's artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "tavri",
@@ -3479,7 +3486,7 @@
     {
      "id": "bg_moo2",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. Εθελοντών",
+     "name_en": "2nd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 26.262,
@@ -3489,7 +3496,7 @@
     {
      "id": "bg_arm",
      "side": "bulgarian",
-     "name_el": "Αρμενικός λόχος",
+     "name_en": "Armenian company",
      "type": "infantry",
      "echelon": "detachment",
      "at": "tavri",
@@ -3498,7 +3505,7 @@
     {
      "id": "bg_genev",
      "side": "bulgarian",
-     "name_el": "Γκένεφ (Απόσπ. Κιρτζαλί)",
+     "name_en": "Genev (Kardzhali Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "vrysoula",
@@ -3507,7 +3514,7 @@
     {
      "id": "bg_moo3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. Εθελοντών",
+     "name_en": "3rd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "vrysoula",
@@ -3516,7 +3523,7 @@
     {
      "id": "bg_sbor1",
      "side": "bulgarian",
-     "name_el": "1ο Σύνθετο Σύντ.",
+     "name_en": "1st Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.225,
@@ -3526,7 +3533,7 @@
     {
      "id": "bg_sbor2",
      "side": "bulgarian",
-     "name_el": "2ο Σύνθετο Σύντ.",
+     "name_en": "2nd Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.262,
@@ -3536,7 +3543,7 @@
     {
      "id": "bg_mart4",
      "side": "bulgarian",
-     "name_el": "4η Ορειβ. Μοίρα",
+     "name_en": "4th Mountain Arty Bn",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.232,
@@ -3546,7 +3553,7 @@
     {
      "id": "bg_rhodope",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Ροδόπης",
+     "name_en": "Rhodope Det.",
      "type": "infantry",
      "echelon": "division",
      "at": "dedeagach",
@@ -3555,7 +3562,7 @@
     {
      "id": "tr_yaver",
      "side": "turkish",
-     "name_el": "Γιαβέρ πασάς",
+     "name_en": "Yaver Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "merhamli",
@@ -3564,7 +3571,7 @@
     {
      "id": "tr_main",
      "side": "turkish",
-     "name_el": "Κύριο σώμα Γιαβέρ",
+     "name_en": "Yaver's main body",
      "type": "infantry",
      "echelon": "corps",
      "at": "merhamli_heights",
@@ -3573,7 +3580,7 @@
     {
      "id": "tr_crossed",
      "side": "turkish",
-     "name_el": "Πέρασαν τον Έβρο",
+     "name_en": "Crossed the Maritsa",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 26.362,
@@ -3600,7 +3607,7 @@
        40.9808
       ]
      ],
-     "desc_el": "Στις 11:30 της 14ης Νοεμβρίου η Σύνθετη Ταξιαρχία Ιππικού προχωρά σε φάλαγγα και πιάνει θέσεις στο Τεκέ, 2,5 χλμ. βορειοδυτικά του Μερχαμλί."
+     "desc_en": "At 11:30 on 14 November the Composite Cavalry Brigade advances in column and takes up positions at Teke, 2.5 km north-west of Merhamli."
     },
     {
      "unit": "bg_moo2",
@@ -3616,7 +3623,7 @@
        40.984
       ]
      ],
-     "desc_el": "Μαζί με το ιππικό η 2η Ταξιαρχία εθελοντών κατεβαίνει από τα βόρεια και παίρνει θέσεις κοντά στο Τεκέ."
+     "desc_en": "Together with the cavalry the 2nd Volunteer Brigade comes down from the north and takes up positions near Teke."
     },
     {
      "unit": "bg_moo3",
@@ -3626,7 +3633,7 @@
       "feres",
       "vrysoula"
      ],
-     "desc_el": "Η 3η Ταξιαρχία εθελοντών προχωρά από τις Φέρες στο Τσεσμετζίκ, αλλά το Απόσπασμα Κιρτζαλί αναβάλλει την επίθεσή του για την επομένη."
+     "desc_en": "The 3rd Volunteer Brigade advances from Feres to Çeşmecik, but the Kardzhali Detachment postpones its attack until the next day."
     },
     {
      "unit": "bg_sbor1",
@@ -3642,7 +3649,7 @@
        40.958
       ]
      ],
-     "desc_el": "Το 1ο Σύνθετο Σύνταγμα πλησιάζει το Μερχαμλί από τα δυτικά."
+     "desc_en": "The 1st Composite Regiment approaches Merhamli from the west."
     },
     {
      "unit": "bg_sbor2",
@@ -3658,7 +3665,7 @@
        40.935
       ]
      ],
-     "desc_el": "Το 2ο Σύνθετο Σύνταγμα πλησιάζει το Μερχαμλί από τα νοτιοδυτικά, κατά μήκος του Έβρου."
+     "desc_en": "The 2nd Composite Regiment approaches Merhamli from the south-west, along the Maritsa."
     },
     {
      "unit": "tr_crossed",
@@ -3674,7 +3681,7 @@
        40.942
       ]
      ],
-     "desc_el": "Όσοι έχουν περάσει τον Έβρο απομακρύνονται από την αριστερή όχθη πριν κλείσει ο κλοιός."
+     "desc_en": "Those who have crossed the Maritsa move away from the left bank before the ring closes."
     }
    ],
    "lines": [
@@ -3777,14 +3784,14 @@
   },
   {
    "date_os": "1912-11-15",
-   "time_el": "15–16 Νοεμβρίου",
-   "title_el": "Η παράδοση στο Μερχαμλί",
-   "text_el": "Στις 15 Νοεμβρίου τα οθωμανικά τμήματα κατέθεσαν τα όπλα στο Μερχαμλί και ο Γιαβέρ πασάς παρέδωσε το ξίφος του στον στρατηγό Γκένεφ. Αιχμαλωτίστηκαν 273 αξιωματικοί, 13 αστυνόμοι, 50 υπάλληλοι και 9.363 στρατιώτες, με δύο ορειβατικές πυροβολαρχίες (8 πυροβόλα), 2 πολυβόλα και 1.280 άλογα. Όσοι είχαν περάσει τον Έβρο ξέφυγαν στις 16 Νοεμβρίου κοντά στην Κεσάνη και έφτασαν στη φρουρά της Καλλίπολης. Σε έξι εβδομάδες τα βουλγαρικά αποσπάσματα είχαν διασχίσει την Ανατολική Ροδόπη από το Χάσκοβο ως το Αιγαίο, και η τελευταία μεγάλη οθωμανική δύναμη της Δυτικής Θράκης είχε χαθεί. Τα νώτα της 2ης Στρατιάς μπροστά στην Αδριανούπολη ήταν πια ασφαλή. Πέντε μέρες αργότερα, στις 20 Νοεμβρίου, υπογράφηκε η ανακωχή.",
+   "time_en": "15–16 November",
+   "title_en": "The surrender at Merhamli",
+   "text_en": "On 15 November the Ottoman units laid down their arms at Merhamli and Yaver Pasha handed his sword to General Genev. Taken prisoner were 273 officers, 13 police officers, 50 officials and 9,363 soldiers, with two mountain batteries (8 guns), 2 machine guns and 1,280 horses. Those who had crossed the Maritsa got away on 16 November near Keşan and reached the Gallipoli garrison. In six weeks the Bulgarian detachments had crossed the Eastern Rhodopes from Haskovo to the Aegean, and the last large Ottoman force in Western Thrace had been lost. The rear of the 2nd Army before Adrianople was now secure. Five days later, on 20 November, the armistice was signed.",
    "units": [
     {
      "id": "bg_genev",
      "side": "bulgarian",
-     "name_el": "Γκένεφ (Απόσπ. Κιρτζαλί)",
+     "name_en": "Genev (Kardzhali Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "merhamli",
@@ -3793,7 +3800,7 @@
     {
      "id": "bg_moo3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. Εθελοντών",
+     "name_en": "3rd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "merhamli",
@@ -3802,7 +3809,7 @@
     {
      "id": "bg_arm",
      "side": "bulgarian",
-     "name_el": "Αρμενικός λόχος",
+     "name_en": "Armenian company",
      "type": "infantry",
      "echelon": "detachment",
      "at": "merhamli",
@@ -3811,7 +3818,7 @@
     {
      "id": "bg_sbor1",
      "side": "bulgarian",
-     "name_el": "1ο Σύνθετο Σύντ.",
+     "name_en": "1st Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.245,
@@ -3821,7 +3828,7 @@
     {
      "id": "bg_sbor2",
      "side": "bulgarian",
-     "name_el": "2ο Σύνθετο Σύντ.",
+     "name_en": "2nd Composite Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.272,
@@ -3831,7 +3838,7 @@
     {
      "id": "bg_mart4",
      "side": "bulgarian",
-     "name_el": "4η Ορειβ. Μοίρα",
+     "name_en": "4th Mountain Arty Bn",
      "type": "artillery",
      "echelon": "group",
      "at": "vrysoula",
@@ -3840,7 +3847,7 @@
     {
      "id": "bg_tanev",
      "side": "bulgarian",
-     "name_el": "Τάνεφ (Σύνθ. Ταξ. Ιππικού)",
+     "name_en": "Tanev (Comp. Cav. Bde)",
      "type": "hq",
      "echelon": "brigade",
      "at": "tavri",
@@ -3849,7 +3856,7 @@
     {
      "id": "bg_cav3",
      "side": "bulgarian",
-     "name_el": "3ο Σύντ. Ιππικού",
+     "name_en": "3rd Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "lon": 26.238,
@@ -3859,7 +3866,7 @@
     {
      "id": "bg_cav6",
      "side": "bulgarian",
-     "name_el": "6ο Σύντ. Ιππικού",
+     "name_en": "6th Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "lon": 26.278,
@@ -3869,7 +3876,7 @@
     {
      "id": "bg_cavart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό Τάνεφ",
+     "name_en": "Tanev's artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "tavri",
@@ -3878,7 +3885,7 @@
     {
      "id": "bg_moo2",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. Εθελοντών",
+     "name_en": "2nd Volunteer Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 26.262,
@@ -3888,7 +3895,7 @@
     {
      "id": "bg_rhodope",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Ροδόπης",
+     "name_en": "Rhodope Det.",
      "type": "infantry",
      "echelon": "division",
      "at": "dedeagach",
@@ -3897,7 +3904,7 @@
     {
      "id": "tr_yaver",
      "side": "turkish",
-     "name_el": "Γιαβέρ πασάς",
+     "name_en": "Yaver Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "merhamli",
@@ -3906,7 +3913,7 @@
     {
      "id": "tr_main",
      "side": "turkish",
-     "name_el": "Κύριο σώμα Γιαβέρ",
+     "name_en": "Yaver's main body",
      "type": "infantry",
      "echelon": "corps",
      "at": "merhamli_heights",
@@ -3915,7 +3922,7 @@
     {
      "id": "tr_crossed",
      "side": "turkish",
-     "name_el": "Πέρασαν τον Έβρο",
+     "name_en": "Crossed the Maritsa",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kesan",
@@ -3931,7 +3938,7 @@
       "vrysoula",
       "merhamli"
      ],
-     "desc_el": "Στις 15 Νοεμβρίου η 3η Ταξιαρχία εθελοντών μπαίνει στο Μερχαμλί, όπου τα οθωμανικά τμήματα καταθέτουν τα όπλα και ο Γιαβέρ δίνει το ξίφος του στον Γκένεφ."
+     "desc_en": "On 15 November the 3rd Volunteer Brigade enters Merhamli, where the Ottoman units lay down their arms and Yaver gives his sword to Genev."
     },
     {
      "unit": "tr_crossed",
@@ -3941,7 +3948,7 @@
       "ipsala",
       "kesan"
      ],
-     "desc_el": "Οι Οθωμανοί που πέρασαν τον Έβρο φεύγουν μέσω Ύψαλων και στις 16 Νοεμβρίου ξεφεύγουν κοντά στην Κεσάνη· φτάνουν στη φρουρά της Καλλίπολης."
+     "desc_en": "The Ottomans who crossed the Maritsa flee via İpsala and on 16 November get away near Keşan; they reach the Gallipoli garrison."
     }
    ],
    "lines": [],
@@ -4003,90 +4010,88 @@
  ],
  "sources": [
   {
-   "title": "Πέταρ Νένκοφ, «Το Απόσπασμα του Χάσκοβο και ο συνταγματάρχης Βασίλ Ντέλοφ στον Βαλκανικό πόλεμο», otbrana.com, 15.11.2012: διαταγές, φάλαγγες, ώρες και απώλειες 5–8 Οκτωβρίου",
+   "title": "Petar Nenkov, “The Haskovo Detachment and Colonel Vasil Delov in the Balkan War”, otbrana.com, 15.11.2012: orders, columns, times and losses 5–8 October",
    "url": "https://otbrana.com/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8_3467"
   },
   {
-   "title": "Γιότοφ κ.ά., «Η βουλγαρική στρατιά στον Α΄ Βαλκανικό πόλεμο 1912–1913. Εγκυκλοπαιδικός οδηγός» (1997), πλήρες κείμενο: Αποσπάσματα Χάσκοβο και Κιρτζαλί, Μπαλκάν Τορεσί, Μερχαμλί",
+   "title": "Yotov et al., “The Bulgarian Army in the First Balkan War 1912–1913. Encyclopaedic guide” (1997), full text: Haskovo and Kardzhali Detachments, Balkan Toresi, Merhamli",
    "url": "https://electronic-library.org/books/Book_0074.html"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: Μάχη του Κιρτζαλί",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Кърджали"
+   "title": "Bulgarian Wikipedia: Battle of Kardzhali",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9A%D1%8A%D1%80%D0%B4%D0%B6%D0%B0%D0%BB%D0%B8"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: Μάχη του Μπαλκάν Τορεσί",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Балкан_Тореси"
+   "title": "Bulgarian Wikipedia: Battle of Balkan Toresi",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%91%D0%B0%D0%BB%D0%BA%D0%B0%D0%BD_%D0%A2%D0%BE%D1%80%D0%B5%D1%81%D0%B8"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: Μάχη του Μερχαμλί",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Мерхамли"
+   "title": "Bulgarian Wikipedia: Battle of Merhamli",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9C%D0%B5%D1%80%D1%85%D0%B0%D0%BC%D0%BB%D0%B8"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: Μερχαμλί (αιχμάλωτοι και λάφυρα)",
-   "url": "https://bg.wikipedia.org/wiki/Мерхамли"
+   "title": "Bulgarian Wikipedia: Merhamli (prisoners and booty)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9C%D0%B5%D1%80%D1%85%D0%B0%D0%BC%D0%BB%D0%B8"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: Απόσπασμα Κιρτζαλί (βουλγαρικό)",
-   "url": "https://bg.wikipedia.org/wiki/Кърджалийски_отряд_(български)"
+   "title": "Bulgarian Wikipedia: Kardzhali Detachment (Bulgarian)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9A%D1%8A%D1%80%D0%B4%D0%B6%D0%B0%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8_%D0%BE%D1%82%D1%80%D1%8F%D0%B4_(%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8)"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: Απόσπασμα Χάσκοβο",
-   "url": "https://bg.wikipedia.org/wiki/Хасковски_отряд"
+   "title": "Bulgarian Wikipedia: Haskovo Detachment",
+   "url": "https://bg.wikipedia.org/wiki/%D0%A5%D0%B0%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8_%D0%BE%D1%82%D1%80%D1%8F%D0%B4"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: Αρμενικός λόχος της Μακεδονο-Αδριανουπολίτικης Πολιτοφυλακής",
-   "url": "https://bg.wikipedia.org/wiki/Арменска_рота_на_МОО"
+   "title": "Bulgarian Wikipedia: Armenian company of the Macedonian-Adrianopolitan Militia",
+   "url": "https://bg.wikipedia.org/wiki/%D0%90%D1%80%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%B0_%D1%80%D0%BE%D1%82%D0%B0_%D0%BD%D0%B0_%D0%9C%D0%9E%D0%9E"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: Λεγεώνα Γιουνάκ",
-   "url": "https://bg.wikipedia.org/wiki/Юнашки_легион"
+   "title": "Bulgarian Wikipedia: Yunak Legion",
+   "url": "https://bg.wikipedia.org/wiki/%D0%AE%D0%BD%D0%B0%D1%88%D0%BA%D0%B8_%D0%BB%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: Αλεξάνταρ Τάνεφ (αξιωματικός)",
-   "url": "https://bg.wikipedia.org/wiki/Александър_Танев_(офицер)"
+   "title": "Bulgarian Wikipedia: Aleksandar Tanev (officer)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%8A%D1%80_%D0%A2%D0%B0%D0%BD%D0%B5%D0%B2_(%D0%BE%D1%84%D0%B8%D1%86%D0%B5%D1%80)"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: 3ο και 6ο Σύνταγμα Ιππικού",
-   "url": "https://bg.wikipedia.org/wiki/Шести_конен_полк"
+   "title": "Bulgarian Wikipedia: 3rd and 6th Cavalry Regiments",
+   "url": "https://bg.wikipedia.org/wiki/%D0%A8%D0%B5%D1%81%D1%82%D0%B8_%D0%BA%D0%BE%D0%BD%D0%B5%D0%BD_%D0%BF%D0%BE%D0%BB%D0%BA"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: Τεκέ (Ταύρη), Μπαντάμα, Φέρες",
-   "url": "https://bg.wikipedia.org/wiki/Теке_(село)"
+   "title": "Bulgarian Wikipedia: Teke (Tavri), Badoma, Feres",
+   "url": "https://bg.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BA%D0%B5_(%D1%81%D0%B5%D0%BB%D0%BE)"
   },
   {
-   "title": "Αγγλική Βικιπαίδεια: Battle of Kardzhali",
+   "title": "English Wikipedia: Battle of Kardzhali",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Kardzhali"
   },
   {
-   "title": "Αγγλική Βικιπαίδεια: Battle of Merhamli",
+   "title": "English Wikipedia: Battle of Merhamli",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Merhamli"
   },
   {
-   "title": "Τουρκική Βικιπαίδεια: Kırcaali Muharebesi",
-   "url": "https://tr.wikipedia.org/wiki/Kırcaali_Muharebesi"
+   "title": "Turkish Wikipedia: Kırcaali Muharebesi",
+   "url": "https://tr.wikipedia.org/wiki/K%C4%B1rcaali_Muharebesi"
   },
   {
-   "title": "Τουρκική Βικιπαίδεια: Merhamlı Muharebesi",
-   "url": "https://tr.wikipedia.org/wiki/Merhamlı_Muharebesi"
+   "title": "Turkish Wikipedia: Merhamlı Muharebesi",
+   "url": "https://tr.wikipedia.org/wiki/Merhaml%C4%B1_Muharebesi"
   },
   {
-   "title": "Περιεχόμενα της ιστορίας της Μακεδονο-Αδριανουπολίτικης Πολιτοφυλακής του Ντάρβινγκοφ (μάχες και ημερομηνίες των ταγμάτων)",
+   "title": "Contents of Darvingov's history of the Macedonian-Adrianopolitan Militia (battles and dates of the battalions)",
    "url": "http://macedonia-history.blogspot.com/2007/04/blog-post.html"
   },
   {
-   "title": "Philip Howell, The Campaign in Thrace 1912 (1913), πλήρες κείμενο: ταξιαρχία του Τάνεφ, αιχμαλωσία του Γιαβέρ πασά (archive.org)",
+   "title": "Philip Howell, The Campaign in Thrace 1912 (1913), full text: Tanev's brigade, capture of Yaver Pasha (archive.org)",
    "url": "https://archive.org/stream/the-campaign-in-thrace-1912/The_Campaign_in_Thrace_1912_djvu.txt"
   },
   {
-   "title": "bgwars.net: Η μάχη του Μερχαμλί",
+   "title": "bgwars.net: The battle of Merhamli",
    "url": "https://bgwars.net/p-Bitkata-pri-Merhamli-56"
   },
   {
-   "title": "Συντεταγμένες: Wikidata (ερώτημα SPARQL στην περιοχή), ελληνική και βουλγαρική Βικιπαίδεια",
+   "title": "Coordinates: Wikidata (SPARQL query of the area), Greek and Bulgarian Wikipedia",
    "url": "https://query.wikidata.org/"
   }
- ],
- "date_notes": "Όλες οι ημερομηνίες είναι με το παλαιό ημερολόγιο (νέο = παλαιό + 13). Το r_w1_kardzhali (8 Οκτωβρίου π.η., 21 ν.η.) συμφωνεί με τις πηγές· η είσοδος στην πόλη έγινε στις 16:00, ενώ η επιχείρηση άρχισε στις 5 Οκτωβρίου (18 ν.η.). Για τις βουλγαρικές απώλειες η αγγλική Βικιπαίδεια δίνει 9 νεκρούς και 45 τραυματίες, η βουλγαρική 5 και 41. Το w1_merhamli έχει 15 Νοεμβρίου π.η. (28 ν.η.): είναι η μέρα της παράδοσης· η μάχη και η υπογραφή της συνθηκολόγησης έγιναν στις 14 Νοεμβρίου π.η. (27 ν.η.). Γκιουμουλτζίνα: 8 Νοεμβρίου κατά τη βουλγαρική Βικιπαίδεια και το r_w1_gumuljina, 9 Νοεμβρίου κατά τον εγκυκλοπαιδικό οδηγό και τη σελίδα του αρμενικού λόχου. Μαστανλί: 4 Νοεμβρίου στις περισσότερες πηγές, 5 Νοεμβρίου στη σελίδα της Λεγεώνας Γιουνάκ. Ο εγκυκλοπαιδικός οδηγός τυπώνει «Οκτωβρίου» αντί «Νοεμβρίου» για το Μαστανλί και το Μερχαμλί (τυπογραφικό λάθος). Το w1_dedeagach_bg έχει ημερομηνία 8 Νοεμβρίου, ενώ το κείμενό του και οι πηγές δίνουν την κατάληψη από τον Τάνεφ και τη 2η Ταξιαρχία εθελοντών στις 6 Νοεμβρίου και την είσοδο του Αποσπάσματος Ροδόπης στις 13 Νοεμβρίου. Για τις 8 Οκτωβρίου, το άρθρο του Νένκοφ λέει ότι οι Οθωμανοί άφησαν το Κιρτζαλί χωρίς μάχη· οι Βικιπαίδειες περιγράφουν πρωινή σύγκρουση στις παρυφές, και η ιστορία ακολουθεί αυτές.",
- "notes": "Η πορεία του Αποσπάσματος του Χάσκοβο (φάλαγγες, ώρες, ονόματα χωριών) στηρίζεται κυρίως στο άρθρο του Νένκοφ και στον εγκυκλοπαιδικό οδηγό του 1997· η εκστρατεία του Νοεμβρίου στις βουλγαρικές Βικιπαίδειες (Μπαλκάν Τορεσί, Μερχαμλί, Αρμενικός λόχος, Λεγεώνα Γιουνάκ, Τάνεφ), στον οδηγό και στα περιεχόμενα της ιστορίας του Ντάρβινγκοφ. Τα χωριά δίνονται με τα τότε ονόματα και, σε παρένθεση, τα σημερινά. Σχηματικά είναι: οι αφετηρίες των φαλάγγων Σάμποφ και Ζαγκόρσκι· οι θέσεις των οθωμανικών ταγμάτων τον Οκτώβριο και η κατεύθυνση των αντεπιθέσεων στις 6 και 8 Οκτωβρίου (τα υψώματα Χασάν Τεπέ και Γκιουέρενσκο Κουλέ δεν βρέθηκαν σε χάρτη)· τα υψώματα νότια του Άρδα και βόρεια του Μερχαμλί· οι διαδρομές από το Μαστανλί ως το διάσελο και των πλάγιων φαλάγγων στο Μπαλκάν Τορεσί (τα υψώματα Μαχμουντλάρ και Ουζούν Χαμιτλέρ δεν βρέθηκαν σε χάρτη)· η πορεία του Γιαβέρ από τη Γκιουμουλτζίνα ως το Μερχαμλί· το σημείο διάβασης του Έβρου· οι θέσεις των επιμέρους μονάδων του Τάνεφ και του Γκένεφ γύρω από το Μερχαμλί. Η σύνθεση των δύο σύνθετων συνταγμάτων του Γκένεφ (τρία τάγματα το καθένα, από τα έξι μη εθελοντικά τάγματα του οδηγού: 3ο και 4ο του 40ού, 10ο, 32ο και Σόφιας συμπληρωματικά, 16ο πολιτοφυλακής) είναι συμπέρασμα. Οι Φέρες στις 6–11 Νοεμβρίου δεν δίνονται σε καμία πλευρά, γιατί μετά την αποχώρηση του Τάνεφ η πόλη δεν είχε μόνιμη φρουρά. Οι αριθμοί διαφέρουν: όλο το Σώμα Κιρτζαλί 24.027 άνδρες (Νένκοφ) ή 21 τάγματα και 18 πυροβόλα (οδηγός)· στο Μερχαμλί 10.000–11.000· αιχμάλωτοι 9.130 (οδηγός), περίπου 9.600 (Βικιπαίδειες), 273 αξιωματικοί και 9.363 στρατιώτες (βουλγαρική Βικιπαίδεια, άρθρο Μερχαμλί· η τουρκική δίνει 265 αξιωματικούς)· άλογα 1.280 ή περίπου 1.000."
+ ]
 }

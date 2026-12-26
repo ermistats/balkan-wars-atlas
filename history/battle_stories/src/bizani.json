@@ -1,8 +1,8 @@
 {
  "id": "bizani",
- "title_el": "Μπιζάνι: η άλωση των Ιωαννίνων",
- "subtitle_el": "Ήπειρος · 29 Νοεμβρίου 1912 – 21 Φεβρουαρίου 1913",
- "cover_el": "Τρεις μήνες τα οχυρά του Μπιζανίου έκλειναν στον Στρατό της Ηπείρου τον δρόμο για τα Ιωάννινα και δύο χειμερινές επιθέσεις απέτυχαν. Τον Φεβρουάριο του 1913 ο διάδοχος Κωνσταντίνος καθήλωσε τον Εσάτ πασά με αντιπερισπασμό στα ανατολικά και διέσπασε τη γραμμή στα δυτικά μέσα σε μία μέρα· την επομένη η πόλη παραδόθηκε με περίπου 8.600 αιχμαλώτους. Η νίκη έδωσε στην Ελλάδα την πρωτεύουσα της Ηπείρου.",
+ "title_en": "Bizani: the fall of Ioannina",
+ "subtitle_en": "Epirus · 29 November 1912 – 21 February 1913",
+ "cover_en": "For three months the forts of Bizani barred the Army of Epirus from the road to Ioannina, and two winter offensives failed. In February 1913 the Crown Prince Constantine pinned down Esat Pasha with a diversion in the east and broke through the line in the west within a single day; the next day the city surrendered with about 8,600 prisoners. The victory gave Greece the capital of Epirus.",
  "war": 1,
  "event_ids": [
   "w1_ioannina_siege_start",
@@ -14,27 +14,28 @@
  "sides": [
   {
    "key": "greek",
-   "name_el": "Στρατός Ηπείρου",
-   "commander_el": "Κωνσταντίνος Σαπουντζάκης· από 10 Ιαν. 1913 διάδοχος Κωνσταντίνος"
+   "name_en": "Army of Epirus",
+   "commander_en": "Konstantinos Sapountzakis; from 10 Jan. 1913 Crown Prince Constantine"
   },
   {
    "key": "turkish",
-   "name_el": "Σώμα Ιωαννίνων",
-   "commander_el": "Εσάτ πασάς"
+   "name_en": "Ioannina Corps",
+   "commander_en": "Esat Pasha"
   }
  ],
  "places": [
   {
    "id": "ioannina",
-   "name_el": "Ιωάννινα",
+   "name_en": "Ioannina",
    "kind": "town",
    "lon": 20.8522,
    "lat": 39.6636,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 584
   },
   {
    "id": "lake_pamvotida",
-   "name_el": "Λίμνη Παμβώτιδα",
+   "name_en": "Lake Pamvotis",
    "kind": "lake",
    "lon": 20.885,
    "lat": 39.6625,
@@ -42,7 +43,7 @@
   },
   {
    "id": "mitsikeli",
-   "name_el": "Μιτσικέλι",
+   "name_en": "Mitsikeli",
    "kind": "mountain",
    "lon": 20.9039,
    "lat": 39.7119,
@@ -50,7 +51,7 @@
   },
   {
    "id": "tomaros",
-   "name_el": "Τόμαρος (Ολύτσικας)",
+   "name_en": "Tomaros (Olytsikas)",
    "kind": "mountain",
    "lon": 20.7911,
    "lat": 39.4881,
@@ -58,23 +59,23 @@
   },
   {
    "id": "bizani",
-   "name_el": "Μπιζάνι",
+   "name_en": "Bizani",
    "kind": "fort",
    "lon": 20.877,
    "lat": 39.5678,
-   "src": "osm (ερείπια οχυρού, 766 μ.)"
+   "src": "osm (fort ruins, 766 m)"
   },
   {
    "id": "kastritsa",
-   "name_el": "Καστρίτσα",
+   "name_en": "Kastritsa",
    "kind": "fort",
    "lon": 20.9165,
    "lat": 39.6211,
-   "src": "osm (Λόφος Καστρίτσας, 770 μ.)"
+   "src": "osm (Kastritsa hill, 770 m)"
   },
   {
    "id": "manoliasa",
-   "name_el": "Μανωλιάσα",
+   "name_en": "Manoliasa",
    "kind": "village",
    "lon": 20.8222,
    "lat": 39.5208,
@@ -82,25 +83,25 @@
   },
   {
    "id": "tsouka",
-   "name_el": "Τσούκα",
+   "name_en": "Tsouka",
    "kind": "hill",
    "lon": 20.855,
    "lat": 39.548,
-   "src": "εκτίμηση: δυτικά του Μπιζανίου (en.wiki Kalogeras), άκρο του μετώπου Μανωλιάσα–Τσούκα (ΓΕΣ/stratistoria)",
+   "src": "estimate: west of Bizani (en.wiki Kalogeras), end of the Manoliasa–Tsouka front (GES/stratistoria)",
    "approx": true
   },
   {
    "id": "agios_nikolaos",
-   "name_el": "Άγιος Νικόλαος",
+   "name_en": "Agios Nikolaos",
    "kind": "hill",
    "lon": 20.828,
    "lat": 39.587,
-   "src": "εκτίμηση: ανάμεσα σε Βωτίβιστα και Ραψίστα (stratistoria, bg.wiki)",
+   "src": "estimate: between Votivista and Rapsista (stratistoria, bg.wiki)",
    "approx": true
   },
   {
    "id": "ampelia",
-   "name_el": "Βωτίβιστα (Αμπέλια)",
+   "name_en": "Votivista (Ampelia)",
    "kind": "village",
    "lon": 20.8343,
    "lat": 39.5669,
@@ -108,16 +109,16 @@
   },
   {
    "id": "dourouti",
-   "name_el": "Δουρούτη (Άγ. Γεώργιος)",
+   "name_en": "Dourouti (Ag. Georgios)",
    "kind": "hill",
    "lon": 20.836,
    "lat": 39.614,
-   "src": "osm (Πανεπιστημιούπολη) και el.wiki Πεδινή: λόφος με τις μονές Αγ. Παρασκευής Δουρούτης και Αγ. Γεωργίου Περιστεράς",
+   "src": "osm (University campus) and el.wiki Pedini: hill with the monasteries of Ag. Paraskevi Douroutis and Ag. Georgios Peristeras",
    "approx": true
   },
   {
    "id": "pedini",
-   "name_el": "Ραψίστα (Πεδινή)",
+   "name_en": "Rapsista (Pedini)",
    "kind": "village",
    "lon": 20.8426,
    "lat": 39.5999,
@@ -125,16 +126,16 @@
   },
   {
    "id": "agios_ioannis",
-   "name_el": "Άγιος Ιωάννης",
+   "name_en": "Agios Ioannis",
    "kind": "village",
    "lon": 20.8632,
    "lat": 39.6406,
-   "src": "osm (ναός Αγ. Ιωάννη Ανατολής/Μπονίλα)· οι πηγές: νότια άκρη της πόλης, ανάμεσα σε Μπιζάνι και Ιωάννινα",
+   "src": "osm (church of Ag. Ioannis, Anatoli/Bonila); the sources: southern edge of the town, between Bizani and Ioannina",
    "approx": true
   },
   {
    "id": "melingoi",
-   "name_el": "Μελιγγοί",
+   "name_en": "Melingoi",
    "kind": "village",
    "lon": 20.8006,
    "lat": 39.5211,
@@ -142,7 +143,7 @@
   },
   {
    "id": "dodona",
-   "name_el": "Αρχαία Δωδώνη",
+   "name_en": "Ancient Dodona",
    "kind": "village",
    "lon": 20.7878,
    "lat": 39.5464,
@@ -150,7 +151,7 @@
   },
   {
    "id": "koutselio",
-   "name_el": "Κουτσελιό",
+   "name_en": "Koutselio",
    "kind": "village",
    "lon": 20.9124,
    "lat": 39.5883,
@@ -158,7 +159,7 @@
   },
   {
    "id": "kyparissia",
-   "name_el": "Κυπαρίσσια",
+   "name_en": "Kyparissia",
    "kind": "village",
    "lon": 20.9333,
    "lat": 39.5753,
@@ -166,7 +167,7 @@
   },
   {
    "id": "aetorachi",
-   "name_el": "Αετοράχη",
+   "name_en": "Aetorachi",
    "kind": "village",
    "lon": 20.9437,
    "lat": 39.5196,
@@ -174,7 +175,7 @@
   },
   {
    "id": "lazaina",
-   "name_el": "Λάζαινα",
+   "name_en": "Lazaina",
    "kind": "village",
    "lon": 20.9554,
    "lat": 39.5181,
@@ -182,7 +183,7 @@
   },
   {
    "id": "elliniko",
-   "name_el": "Ελληνικό (Λοζέτσι)",
+   "name_en": "Elliniko (Lozetsi)",
    "kind": "village",
    "lon": 20.9526,
    "lat": 39.5496,
@@ -190,7 +191,7 @@
   },
   {
    "id": "kanetta",
-   "name_el": "Κανέτα",
+   "name_en": "Kaneta",
    "kind": "village",
    "lon": 20.8715,
    "lat": 39.4915,
@@ -198,7 +199,7 @@
   },
   {
    "id": "pesta",
-   "name_el": "Πεστά",
+   "name_en": "Pesta",
    "kind": "village",
    "lon": 20.9181,
    "lat": 39.4608,
@@ -206,15 +207,15 @@
   },
   {
    "id": "emin_aga",
-   "name_el": "Χάνι Εμίν Αγά",
+   "name_en": "Emin Aga (inn)",
    "kind": "camp",
    "lon": 20.8678,
    "lat": 39.4531,
-   "src": "en.wiki (Μουσείο Βαλκανικών Πολέμων 1912–1913)"
+   "src": "en.wiki (Museum of the Balkan Wars 1912–1913)"
   },
   {
    "id": "pente_pigadia",
-   "name_el": "Πέντε Πηγάδια",
+   "name_en": "Pente Pigadia",
    "kind": "pass",
    "lon": 20.9167,
    "lat": 39.3833,
@@ -222,7 +223,7 @@
   },
   {
    "id": "driskos",
-   "name_el": "Δρίσκος",
+   "name_en": "Driskos",
    "kind": "village",
    "lon": 20.9989,
    "lat": 39.6462,
@@ -232,14 +233,14 @@
  "steps": [
   {
    "date_os": "1912-11-29",
-   "time_el": "πρωί",
-   "title_el": "Μπροστά στα οχυρά του Μπιζανίου",
-   "text_el": "Στις 29 Νοεμβρίου, μια καθαρή παγωμένη μέρα, ο Στρατός της Ηπείρου του Κωνσταντίνου Σαπουντζάκη έδιωξε τους Οθωμανούς από τα Πεστά και κυρίευσε τέσσερα πυροβόλα. Μέσα σε δύο ώρες οι αμυνόμενοι ξαναστάθηκαν κάτω από τα κανόνια του Μπιζανίου. Μπροστά στους περίπου 25.000 Έλληνες, μαζί με τη 2η Μεραρχία που μόλις είχε φτάσει, απλωνόταν η οχυρή ζώνη των Ιωαννίνων: το Μπιζάνι και η Καστρίτσα, πέντε μικρότερα οχυρά και περίπου 102 πυροβόλα. Την κρατούσε το Σώμα Ιωαννίνων του Εσάτ πασά, περίπου 35.000 άνδρες. Ανατολικά της λίμνης, στον Δρίσκο, οι Γαριβαλδινοί είχαν αποκρουστεί στις 26–28 Νοεμβρίου.",
+   "time_en": "morning",
+   "title_en": "Before the forts of Bizani",
+   "text_en": "On 29 November, a clear freezing day, Konstantinos Sapountzakis's Army of Epirus drove the Ottomans from Pesta and captured four guns. Within two hours the defenders had made a stand again under the cannon of Bizani. Before the roughly 25,000 Greeks, including the 2nd Division which had only just arrived, stretched the fortified zone of Ioannina: Bizani and Kastritsa, five smaller forts and about 102 guns. It was held by Esat Pasha's Ioannina Corps, about 35,000 men. East of the lake, at Driskos, the Garibaldini had been repulsed on 26–28 November.",
    "units": [
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "pesta",
@@ -248,7 +249,7 @@
     {
      "id": "gr_8div",
      "side": "greek",
-     "name_el": "Τμήματα Ηπείρου",
+     "name_en": "Epirus units",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.895,
@@ -258,7 +259,7 @@
     {
      "id": "gr_garib",
      "side": "greek",
-     "name_el": "Γαριβαλδινοί",
+     "name_en": "Garibaldini",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 21.03,
@@ -268,7 +269,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Εσάτ",
+     "name_en": "Esat's headquarters",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -277,7 +278,7 @@
     {
      "id": "tr_bizani",
      "side": "turkish",
-     "name_el": "Φρούριο Μπιζανίου",
+     "name_en": "Bizani fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "bizani",
@@ -286,7 +287,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -295,7 +296,7 @@
     {
      "id": "tr_manoliasa",
      "side": "turkish",
-     "name_el": "Θέσεις Μανωλιάσας",
+     "name_en": "Manoliasa positions",
      "type": "infantry",
      "echelon": "group",
      "at": "manoliasa",
@@ -304,7 +305,7 @@
     {
      "id": "tr_driskos",
      "side": "turkish",
-     "name_el": "Θέσεις Δρίσκου",
+     "name_en": "Driskos positions",
      "type": "infantry",
      "echelon": "group",
      "at": "driskos",
@@ -313,7 +314,7 @@
     {
      "id": "tr_fuat",
      "side": "turkish",
-     "name_el": "Τμήματα Φουάτ μπέη",
+     "name_en": "Fuat Bey's units",
      "type": "infantry",
      "echelon": "group",
      "lon": 20.905,
@@ -336,7 +337,7 @@
        39.4608
       ]
      ],
-     "desc_el": "Στις 29 Νοεμβρίου, μια καθαρή παγωμένη μέρα, ο Στρατός της Ηπείρου με τη 2η Μεραρχία χτυπά τα Πεστά από τα νότια, διώχνει τους Οθωμανούς και κυριεύει τέσσερα πυροβόλα."
+     "desc_en": "On 29 November, a clear freezing day, the Army of Epirus with the 2nd Division strikes Pesta from the south, drives out the Ottomans and captures four guns."
     },
     {
      "unit": "tr_fuat",
@@ -346,7 +347,7 @@
       "pesta",
       "bizani"
      ],
-     "desc_el": "Οι αμυνόμενοι των Πεστών υποχωρούν βόρεια στον δρόμο των Ιωαννίνων και μέσα σε δύο ώρες ξαναστέκονται κάτω από τα κανόνια του Μπιζανίου."
+     "desc_en": "The defenders of Pesta retire north along the Ioannina road and within two hours make a stand again under the cannon of Bizani."
     },
     {
      "unit": "gr_garib",
@@ -362,7 +363,7 @@
        39.672
       ]
      ],
-     "desc_el": "Ανατολικά της λίμνης οι Γαριβαλδινοί, που αποκρούστηκαν στον Δρίσκο στις 26–28 Νοεμβρίου, αποσύρονται βορειοανατολικά, προς το Μέτσοβο."
+     "desc_en": "East of the lake the Garibaldini, repulsed at Driskos on 26–28 November, withdraw north-eastwards, towards Metsovo."
     }
    ],
    "lines": [
@@ -392,13 +393,13 @@
   {
    "date_os": "1912-12-01",
    "time": "16:00",
-   "title_el": "Μανωλιάσα και Αετοράχη",
-   "text_el": "Την 1η Δεκεμβρίου η ελληνική αριστερή πτέρυγα έφτασε στη νότια είσοδο του στενού της Μανωλιάσας και στις 4 το απόγευμα 200 Κρητικοί του Κωνσταντίνου Μάνου κατέλαβαν το χωριό. Την αυγή της επομένης αντεπιτέθηκαν τα τμήματα του Τζαβίτ πασά και στις 4 Δεκεμβρίου οι Οθωμανοί ξαναπήραν τη Μανωλιάσα· οι ελληνικές μονάδες εκεί είχαν χάσει περίπου τους μισούς άνδρες τους. Στα δεξιά, στην Αετοράχη, τέσσερα τάγματα ευζώνων συγκρούστηκαν με τις φάλαγγες του Φαΐκ μπέη και ως το βράδυ της 2ας Δεκεμβρίου αναγκάστηκαν να συμπτυχθούν. Η οθωμανική γραμμή δεν έσπασε πουθενά.",
+   "title_en": "Manoliasa and Aetorachi",
+   "text_en": "On 1 December the Greek left wing reached the southern entrance of the Manoliasa defile and at 4 in the afternoon 200 Cretans under Konstantinos Manos seized the village. At dawn the next day Djavid Pasha's units counter-attacked, and on 4 December the Ottomans retook Manoliasa; the Greek units there had lost about half their men. On the right, at Aetorachi, four Evzone battalions clashed with Faik Bey's columns and by the evening of 2 December were forced to fall back. The Ottoman line broke nowhere.",
    "units": [
     {
      "id": "gr_cretans",
      "side": "greek",
-     "name_el": "Κρητικοί Μάνου",
+     "name_en": "Manos's Cretans",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.826,
@@ -408,7 +409,7 @@
     {
      "id": "gr_evzE",
      "side": "greek",
-     "name_el": "Εύζωνοι (4 τάγματα)",
+     "name_en": "Evzones (4 bns)",
      "type": "infantry",
      "echelon": "group",
      "at": "aetorachi",
@@ -417,7 +418,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kanetta",
@@ -426,7 +427,7 @@
     {
      "id": "gr_8div",
      "side": "greek",
-     "name_el": "Τμήματα Ηπείρου",
+     "name_en": "Epirus units",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.92,
@@ -436,7 +437,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Εσάτ",
+     "name_en": "Esat's headquarters",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -445,7 +446,7 @@
     {
      "id": "tr_bizani",
      "side": "turkish",
-     "name_el": "Φρούριο Μπιζανίου",
+     "name_en": "Bizani fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "bizani",
@@ -454,7 +455,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -463,7 +464,7 @@
     {
      "id": "tr_djavid",
      "side": "turkish",
-     "name_el": "Τμήματα Τζαβίτ πασά",
+     "name_en": "Djavid Pasha's units",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.832,
@@ -473,7 +474,7 @@
     {
      "id": "tr_faik",
      "side": "turkish",
-     "name_el": "Μεραρχία Φαΐκ μπέη",
+     "name_en": "Faik Bey's division",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.925,
@@ -483,7 +484,7 @@
     {
      "id": "tr_driskos",
      "side": "turkish",
-     "name_el": "Θέσεις Δρίσκου",
+     "name_en": "Driskos positions",
      "type": "infantry",
      "echelon": "group",
      "at": "driskos",
@@ -505,7 +506,7 @@
        39.5208
       ]
      ],
-     "desc_el": "Την 1η Δεκεμβρίου η αριστερή πτέρυγα φτάνει στη νότια είσοδο του στενού και στις 4 το απόγευμα 200 Κρητικοί του Μάνου καταλαμβάνουν το χωριό Μανωλιάσα."
+     "desc_en": "On 1 December the left wing reaches the southern entrance of the defile and at 4 in the afternoon 200 Cretans under Manos seize the village of Manoliasa."
     },
     {
      "unit": "tr_djavid",
@@ -521,7 +522,7 @@
        39.526
       ]
      ],
-     "desc_el": "Την αυγή της 2ας Δεκεμβρίου τα τμήματα του Τζαβίτ πασά κατεβαίνουν από την περιοχή της Τσούκας και αντεπιτίθενται στη Μανωλιάσα· στις 4 Δεκεμβρίου την ξαναπαίρνουν."
+     "desc_en": "At dawn on 2 December Djavid Pasha's units come down from the Tsouka area and counter-attack at Manoliasa; on 4 December they retake it."
     },
     {
      "unit": "tr_faik",
@@ -537,7 +538,7 @@
        39.527
       ]
      ],
-     "desc_el": "Οι φάλαγγες του Φαΐκ μπέη κατεβαίνουν από τα Κυπαρίσσια και χτυπούν τα τέσσερα τάγματα ευζώνων στην Αετοράχη."
+     "desc_en": "Faik Bey's columns come down from Kyparissia and strike the four Evzone battalions at Aetorachi."
     },
     {
      "unit": "gr_evzE",
@@ -553,7 +554,7 @@
        39.497
       ]
      ],
-     "desc_el": "Ύστερα από δύο μέρες μάχης οι εύζωνοι αφήνουν την Αετοράχη και ως το βράδυ της 2ας Δεκεμβρίου συμπτύσσονται νότια."
+     "desc_en": "After two days of fighting the Evzones leave Aetorachi and by the evening of 2 December fall back southwards."
     }
    ],
    "lines": [
@@ -608,13 +609,13 @@
   },
   {
    "date_os": "1913-01-03",
-   "title_el": "Μεραρχίες από τη Μακεδονία",
-   "text_el": "Με τη Μακεδονία κερδισμένη, η Αθήνα έστειλε ενισχύσεις στην Ήπειρο. Στις 12 Δεκεμβρίου οι αρχικές δυνάμεις του μετώπου συγκροτήθηκαν σε Μεραρχία Ηπείρου, τη μετέπειτα 8η. Στα μέσα του μήνα έφτασε η 4η Μεραρχία. Η 6η αποβιβάστηκε στην Πρέβεζα στις 26 Δεκεμβρίου και, ύστερα από πορεία μέσα στην κακοκαιρία, στις 3 Ιανουαρίου πήρε το δεξί άκρο της γραμμής, στη Λάζαινα. Ο Στρατός της Ηπείρου έφτασε περίπου τους 40.000 άνδρες, με 80 πυροβόλα, ανάμεσά τους 12 βαριά, και έξι αεροπλάνα. Απέναντι, το Σώμα Ιωαννίνων είχε πέσει σε περίπου 26.000 άνδρες, από τις απώλειες και τις λιποταξίες Αλβανών στρατιωτών.",
+   "title_en": "Divisions from Macedonia",
+   "text_en": "With Macedonia won, Athens sent reinforcements to Epirus. On 12 December the original forces on the front were formed into the Epirus Division, later the 8th. In the middle of the month the 4th Division arrived. The 6th landed at Preveza on 26 December and, after a march through foul weather, on 3 January took over the right end of the line, at Lazaina. The Army of Epirus reached about 40,000 men, with 80 guns, among them 12 heavy ones, and six aeroplanes. Opposite, the Ioannina Corps had fallen to about 26,000 men, through losses and the desertion of Albanian soldiers.",
    "units": [
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kanetta",
@@ -623,7 +624,7 @@
     {
      "id": "gr_8div",
      "side": "greek",
-     "name_el": "Μεραρχία Ηπείρου",
+     "name_en": "Epirus Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.935,
@@ -633,7 +634,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.85,
@@ -643,7 +644,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "lazaina",
@@ -652,7 +653,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Εσάτ",
+     "name_en": "Esat's headquarters",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -661,7 +662,7 @@
     {
      "id": "tr_bizani",
      "side": "turkish",
-     "name_el": "Φρούριο Μπιζανίου",
+     "name_en": "Bizani fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "bizani",
@@ -670,7 +671,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -679,7 +680,7 @@
     {
      "id": "tr_manoliasa",
      "side": "turkish",
-     "name_el": "Θέσεις Μανωλιάσας",
+     "name_en": "Manoliasa positions",
      "type": "infantry",
      "echelon": "group",
      "at": "manoliasa",
@@ -688,7 +689,7 @@
     {
      "id": "tr_faik",
      "side": "turkish",
-     "name_el": "Μεραρχία Φαΐκ μπέη",
+     "name_en": "Faik Bey's division",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.93,
@@ -698,7 +699,7 @@
     {
      "id": "tr_driskos",
      "side": "turkish",
-     "name_el": "Θέσεις Δρίσκου",
+     "name_en": "Driskos positions",
      "type": "infantry",
      "echelon": "group",
      "at": "driskos",
@@ -720,7 +721,7 @@
        39.5181
       ]
      ],
-     "desc_el": "Η 6η Μεραρχία, που αποβιβάστηκε στην Πρέβεζα στις 26 Δεκεμβρίου, βαδίζει μέσα στην κακοκαιρία ως το Καλέντζι και στις 3 Ιανουαρίου πιάνει τη Λάζαινα, το δεξί άκρο της γραμμής."
+     "desc_en": "The 6th Division, which landed at Preveza on 26 December, marches through foul weather as far as Kalentzi and on 3 January occupies Lazaina, the right end of the line."
     }
    ],
    "lines": [
@@ -776,13 +777,13 @@
   {
    "date_os": "1913-01-07",
    "time": "08:00",
-   "title_el": "Η επίθεση του Ιανουαρίου",
-   "text_el": "Στις 7 Ιανουαρίου, στις 8 το πρωί, ο Σαπουντζάκης εξαπέλυσε νέα επίθεση με στόχο το Μπιζάνι. Τα πυροβόλα από την Κανέτα χτύπησαν τις οθωμανικές θέσεις και στις 8:30 η 4η Μεραρχία κινήθηκε δυτικά, προς τη Μανωλιάσα, ενώ η 2η προχώρησε από την Κανέτα προς το Μπιζάνι. Στα δεξιά οι εύζωνοι πήραν τη Λάζαινα και την Αετοράχη και προχώρησαν ως τα Κυπαρίσσια· εκεί τραυματίστηκε ο ταγματάρχης Βελισσαρίου. Στις 12:30 τα εννέα τάγματα του Φαΐκ μπέη αντεπιτέθηκαν στη δεξιά πτέρυγα, αλλά τα σταμάτησαν τρεις πυροβολαρχίες. Ως τις 7 το βράδυ οι εύζωνοι είχαν φτάσει περίπου 550 μέτρα από το οθωμανικό στήριγμα. Τότε ήρθε διαταγή να σταματήσουν και τη νύχτα άρχισε δυνατή βροχή.",
+   "title_en": "The January offensive",
+   "text_en": "On 7 January, at 8 in the morning, Sapountzakis launched a new offensive with Bizani as its objective. The guns at Kaneta struck the Ottoman positions and at 8:30 the 4th Division moved west, towards Manoliasa, while the 2nd advanced from Kaneta towards Bizani. On the right the Evzones took Lazaina and Aetorachi and advanced as far as Kyparissia; there Major Velissariou was wounded. At 12:30 Faik Bey's nine battalions counter-attacked the right wing, but three batteries stopped them. By 7 in the evening the Evzones had got to within about 550 metres of the Ottoman strongpoint. Then came the order to halt, and during the night heavy rain set in.",
    "units": [
     {
      "id": "gr_art",
      "side": "greek",
-     "name_el": "Πυροβολικό",
+     "name_en": "Artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "kanetta",
@@ -791,7 +792,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kanetta",
@@ -800,7 +801,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.85,
@@ -810,7 +811,7 @@
     {
      "id": "gr_8div",
      "side": "greek",
-     "name_el": "Μεραρχία Ηπείρου",
+     "name_en": "Epirus Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.94,
@@ -820,7 +821,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "lazaina",
@@ -829,7 +830,7 @@
     {
      "id": "gr_evz9",
      "side": "greek",
-     "name_el": "9ο Τάγμα Ευζώνων",
+     "name_en": "9th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kyparissia",
@@ -838,7 +839,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Εσάτ",
+     "name_en": "Esat's headquarters",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -847,7 +848,7 @@
     {
      "id": "tr_bizani",
      "side": "turkish",
-     "name_el": "Φρούριο Μπιζανίου",
+     "name_en": "Bizani fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "bizani",
@@ -856,7 +857,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -865,7 +866,7 @@
     {
      "id": "tr_manoliasa",
      "side": "turkish",
-     "name_el": "Θέσεις Μανωλιάσας",
+     "name_en": "Manoliasa positions",
      "type": "infantry",
      "echelon": "group",
      "at": "manoliasa",
@@ -874,7 +875,7 @@
     {
      "id": "tr_faik",
      "side": "turkish",
-     "name_el": "Μεραρχία Φαΐκ μπέη",
+     "name_en": "Faik Bey's division",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.925,
@@ -897,7 +898,7 @@
        39.516
       ]
      ],
-     "desc_el": "Στις 8:30 της 7ης Ιανουαρίου, μετά τον βομβαρδισμό από την Κανέτα, η 4η Μεραρχία κινείται δυτικά προς τη Μανωλιάσα."
+     "desc_en": "At 8:30 on 7 January, after the bombardment from Kaneta, the 4th Division moves west towards Manoliasa."
     },
     {
      "unit": "gr_2div",
@@ -913,7 +914,7 @@
        39.535
       ]
      ],
-     "desc_el": "Η 2η Μεραρχία προχωρά από την Κανέτα προς το Μπιζάνι, τον στόχο της επίθεσης του Σαπουντζάκη."
+     "desc_en": "The 2nd Division advances from Kaneta towards Bizani, the objective of Sapountzakis's offensive."
     },
     {
      "unit": "gr_8div",
@@ -929,7 +930,7 @@
        39.5196
       ]
      ],
-     "desc_el": "Η Μεραρχία Ηπείρου επιτίθεται στα δεξιά προς την Αετοράχη, που οι εύζωνοι την παίρνουν την ίδια μέρα μαζί με τη Λάζαινα."
+     "desc_en": "The Epirus Division attacks on the right towards Aetorachi, which the Evzones take the same day together with Lazaina."
     },
     {
      "unit": "gr_evz9",
@@ -949,7 +950,7 @@
        39.5753
       ]
      ],
-     "desc_el": "Οι εύζωνοι του Βελισσαρίου ξεκινούν από τη Λάζαινα και φτάνουν ως τα Κυπαρίσσια, όπου τραυματίζεται ο ταγματάρχης· ως τις 7 το βράδυ βρίσκονται περίπου 550 μέτρα από το οθωμανικό στήριγμα."
+     "desc_en": "Velissariou's Evzones set out from Lazaina and get as far as Kyparissia, where the major is wounded; by 7 in the evening they are about 550 metres from the Ottoman strongpoint."
     },
     {
      "unit": "tr_faik",
@@ -965,7 +966,7 @@
        39.538
       ]
      ],
-     "desc_el": "Στις 12:30 τα εννέα τάγματα του Φαΐκ μπέη αντεπιτίθενται από τα Κυπαρίσσια στη δεξιά ελληνική πτέρυγα· τα σταματούν τρεις πυροβολαρχίες."
+     "desc_en": "At 12:30 Faik Bey's nine battalions counter-attack the Greek right wing from Kyparissia; three batteries stop them."
     }
    ],
    "lines": [
@@ -1022,14 +1023,14 @@
   },
   {
    "date_os": "1913-02-17",
-   "time_el": "17–19 Φεβρουαρίου",
-   "title_el": "Ο διάδοχος αλλάζει σχέδιο",
-   "text_el": "Στις 10 Ιανουαρίου τη διοίκηση ανέλαβε ο διάδοχος Κωνσταντίνος, με στρατηγείο στο Χάνι Εμίν Αγά. Ακολούθησε ένας μήνας αψιμαχιών και μονομαχιών πυροβολικού. Στις 15 Φεβρουαρίου το στρατηγείο άλλαξε το σχέδιο: αντιπερισπασμός στα ανατολικά και κύρια επίθεση στο δυτικό πλευρό, οχυρό αλλά πιο αραιά επανδρωμένο. Από τις 17 ως τις 19 Φεβρουαρίου συγκεντρώθηκαν κρυφά στα αριστερά 23 τάγματα και 8 ορειβατικές πυροβολαρχίες: το Β΄ Τμήμα Στρατιάς του Μοσχόπουλου, σε τρεις φάλαγγες, δύο στην κοιλάδα της Μανωλιάσας και μία πιο δυτικά. Ανατολικά έμεινε το Α΄ Τμήμα του Σαπουντζάκη, με την 6η, την 8η Μεραρχία και την Ταξιαρχία Μετσόβου, και στο κέντρο η 2η Μεραρχία. Συνολικά περίπου 41.000 άνδρες.",
+   "time_en": "17–19 February",
+   "title_en": "The Crown Prince changes the plan",
+   "text_en": "On 10 January the Crown Prince Constantine took command, with his headquarters at the Emin Aga inn. A month of skirmishes and artillery duels followed. On 15 February headquarters changed the plan: a diversion in the east and the main attack on the western flank, strong but more thinly manned. From 17 to 19 February 23 battalions and 8 mountain batteries were secretly concentrated on the left: Moschopoulos's Second Army Section, in three columns, two in the Manoliasa valley and one further west. In the east remained Sapountzakis's First Section, with the 6th and 8th Divisions and the Metsovo Brigade, and in the centre the 2nd Division. About 41,000 men in all.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Γενικό Στρατηγείο",
+     "name_en": "General Headquarters",
      "type": "hq",
      "echelon": "army",
      "at": "emin_aga",
@@ -1038,7 +1039,7 @@
     {
      "id": "gr_col1",
      "side": "greek",
-     "name_el": "1η Φάλαγγα",
+     "name_en": "1st Column",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 20.85,
@@ -1048,7 +1049,7 @@
     {
      "id": "gr_col2",
      "side": "greek",
-     "name_el": "2η Φάλαγγα",
+     "name_en": "2nd Column",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 20.833,
@@ -1058,7 +1059,7 @@
     {
      "id": "gr_evz8",
      "side": "greek",
-     "name_el": "8ο Τάγμα Ευζώνων",
+     "name_en": "8th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.827,
@@ -1068,7 +1069,7 @@
     {
      "id": "gr_evz9",
      "side": "greek",
-     "name_el": "9ο Τάγμα Ευζώνων",
+     "name_en": "9th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.833,
@@ -1078,7 +1079,7 @@
     {
      "id": "gr_col3",
      "side": "greek",
-     "name_el": "3η Φάλαγγα",
+     "name_en": "3rd Column",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 20.8,
@@ -1088,7 +1089,7 @@
     {
      "id": "gr_olytsika",
      "side": "greek",
-     "name_el": "Απόσπ. Ολύτσικα",
+     "name_en": "Olytsikas Det.",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.79,
@@ -1098,7 +1099,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kanetta",
@@ -1107,7 +1108,7 @@
     {
      "id": "gr_art",
      "side": "greek",
-     "name_el": "Πυροβολικό Στρατιάς",
+     "name_en": "Army artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.876,
@@ -1117,7 +1118,7 @@
     {
      "id": "gr_8div",
      "side": "greek",
-     "name_el": "8η Μεραρχία",
+     "name_en": "8th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.944,
@@ -1127,7 +1128,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "elliniko",
@@ -1136,7 +1137,7 @@
     {
      "id": "gr_metsovo",
      "side": "greek",
-     "name_el": "Ταξ. Μετσόβου",
+     "name_en": "Metsovo Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 21.035,
@@ -1146,7 +1147,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Σ. Ιππικού Ηπείρου",
+     "name_en": "Epirus Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "lon": 20.865,
@@ -1156,7 +1157,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Εσάτ",
+     "name_en": "Esat's headquarters",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -1165,7 +1166,7 @@
     {
      "id": "tr_bizani",
      "side": "turkish",
-     "name_el": "Φρούριο Μπιζανίου",
+     "name_en": "Bizani fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "bizani",
@@ -1174,7 +1175,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -1183,7 +1184,7 @@
     {
      "id": "tr_manoliasa",
      "side": "turkish",
-     "name_el": "Θέσεις Μανωλιάσας",
+     "name_en": "Manoliasa positions",
      "type": "infantry",
      "echelon": "group",
      "at": "manoliasa",
@@ -1192,7 +1193,7 @@
     {
      "id": "tr_tsouka",
      "side": "turkish",
-     "name_el": "Θέσεις Τσούκας",
+     "name_en": "Tsouka positions",
      "type": "infantry",
      "echelon": "group",
      "at": "tsouka",
@@ -1201,7 +1202,7 @@
     {
      "id": "tr_agnik",
      "side": "turkish",
-     "name_el": "Πυροβολεία Αγ. Νικολάου",
+     "name_en": "Ag. Nikolaos gun posts",
      "type": "artillery",
      "echelon": "group",
      "at": "agios_nikolaos",
@@ -1210,7 +1211,7 @@
     {
      "id": "tr_dourouti",
      "side": "turkish",
-     "name_el": "Θέσεις Δουρούτης",
+     "name_en": "Dourouti positions",
      "type": "infantry",
      "echelon": "group",
      "at": "dourouti",
@@ -1219,7 +1220,7 @@
     {
      "id": "tr_koutselio",
      "side": "turkish",
-     "name_el": "Θέσεις Κουτσελιού",
+     "name_en": "Koutselio positions",
      "type": "infantry",
      "echelon": "group",
      "at": "koutselio",
@@ -1228,7 +1229,7 @@
     {
      "id": "tr_driskos",
      "side": "turkish",
-     "name_el": "Θέσεις Δρίσκου",
+     "name_en": "Driskos positions",
      "type": "infantry",
      "echelon": "group",
      "at": "driskos",
@@ -1237,7 +1238,7 @@
     {
      "id": "tr_reserve",
      "side": "turkish",
-     "name_el": "Εφεδρείες Εσάτ",
+     "name_en": "Esat's reserves",
      "type": "infantry",
      "echelon": "group",
      "lon": 20.856,
@@ -1260,7 +1261,7 @@
        39.499
       ]
      ],
-     "desc_el": "Από τις 17 ως τις 19 Φεβρουαρίου η 2η Φάλαγγα μετακινείται κρυφά από την περιοχή της Κανέτας στην κοιλάδα της Μανωλιάσας, για την κύρια επίθεση στο δυτικό πλευρό."
+     "desc_en": "From 17 to 19 February the 2nd Column moves secretly from the Kaneta area into the Manoliasa valley, for the main attack on the western flank."
     }
    ],
    "lines": [
@@ -1333,14 +1334,14 @@
   },
   {
    "date_os": "1913-02-19",
-   "time_el": "όλη μέρα",
-   "title_el": "Βομβαρδισμός και αντιπερισπασμός",
-   "text_el": "Το πρωί της 19ης Φεβρουαρίου τα ελληνικά πυροβόλα άρχισαν τον προπαρασκευαστικό βομβαρδισμό του Μπιζανίου και της Καστρίτσας και τον συνέχισαν όλη μέρα· κάθε πυροβόλο έριξε περίπου 150 βλήματα. Οι οθωμανικές πυροβολαρχίες, με λίγα πυρομαχικά, απαντούσαν αδύναμα. Στα ανατολικά το πεζικό του Α΄ Τμήματος επιτέθηκε στον τομέα Μπιζάνι–Κουτσελιό–Καστρίτσα, για να τραβήξει εκεί την προσοχή του Εσάτ πασά. Στο άκρο δεξιό, ανατολικά της λίμνης, η Ταξιαρχία Μετσόβου κατέλαβε τον Δρίσκο και το Κοντοβράκι. Στο μεταξύ οι φάλαγγες του Μοσχόπουλου περίμεναν κρυμμένες γύρω από τη Μανωλιάσα.",
+   "time_en": "all day",
+   "title_en": "Bombardment and diversion",
+   "text_en": "On the morning of 19 February the Greek guns began the preparatory bombardment of Bizani and Kastritsa and continued it all day; each gun fired about 150 shells. The Ottoman batteries, short of ammunition, replied feebly. In the east the infantry of the First Section attacked in the Bizani–Koutselio–Kastritsa sector, to draw Esat Pasha's attention there. On the extreme right, east of the lake, the Metsovo Brigade seized Driskos and Kontovraki. Meanwhile Moschopoulos's columns waited hidden around Manoliasa.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Γενικό Στρατηγείο",
+     "name_en": "General Headquarters",
      "type": "hq",
      "echelon": "army",
      "at": "emin_aga",
@@ -1349,7 +1350,7 @@
     {
      "id": "gr_art",
      "side": "greek",
-     "name_el": "Πυροβολικό Στρατιάς",
+     "name_en": "Army artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.876,
@@ -1359,7 +1360,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kanetta",
@@ -1368,7 +1369,7 @@
     {
      "id": "gr_8div",
      "side": "greek",
-     "name_el": "8η Μεραρχία",
+     "name_en": "8th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.944,
@@ -1378,7 +1379,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "elliniko",
@@ -1387,7 +1388,7 @@
     {
      "id": "gr_metsovo",
      "side": "greek",
-     "name_el": "Ταξ. Μετσόβου",
+     "name_en": "Metsovo Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 21.02,
@@ -1397,7 +1398,7 @@
     {
      "id": "gr_col1",
      "side": "greek",
-     "name_el": "1η Φάλαγγα",
+     "name_en": "1st Column",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 20.85,
@@ -1407,7 +1408,7 @@
     {
      "id": "gr_col2",
      "side": "greek",
-     "name_el": "2η Φάλαγγα",
+     "name_en": "2nd Column",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 20.833,
@@ -1417,7 +1418,7 @@
     {
      "id": "gr_evz8",
      "side": "greek",
-     "name_el": "8ο Τάγμα Ευζώνων",
+     "name_en": "8th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.827,
@@ -1427,7 +1428,7 @@
     {
      "id": "gr_evz9",
      "side": "greek",
-     "name_el": "9ο Τάγμα Ευζώνων",
+     "name_en": "9th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.833,
@@ -1437,7 +1438,7 @@
     {
      "id": "gr_col3",
      "side": "greek",
-     "name_el": "3η Φάλαγγα",
+     "name_en": "3rd Column",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 20.8,
@@ -1447,7 +1448,7 @@
     {
      "id": "gr_olytsika",
      "side": "greek",
-     "name_el": "Απόσπ. Ολύτσικα",
+     "name_en": "Olytsikas Det.",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.79,
@@ -1457,7 +1458,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Εσάτ",
+     "name_en": "Esat's headquarters",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -1466,7 +1467,7 @@
     {
      "id": "tr_bizani",
      "side": "turkish",
-     "name_el": "Φρούριο Μπιζανίου",
+     "name_en": "Bizani fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "bizani",
@@ -1475,7 +1476,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -1484,7 +1485,7 @@
     {
      "id": "tr_manoliasa",
      "side": "turkish",
-     "name_el": "Θέσεις Μανωλιάσας",
+     "name_en": "Manoliasa positions",
      "type": "infantry",
      "echelon": "group",
      "at": "manoliasa",
@@ -1493,7 +1494,7 @@
     {
      "id": "tr_tsouka",
      "side": "turkish",
-     "name_el": "Θέσεις Τσούκας",
+     "name_en": "Tsouka positions",
      "type": "infantry",
      "echelon": "group",
      "at": "tsouka",
@@ -1502,7 +1503,7 @@
     {
      "id": "tr_agnik",
      "side": "turkish",
-     "name_el": "Πυροβολεία Αγ. Νικολάου",
+     "name_en": "Ag. Nikolaos gun posts",
      "type": "artillery",
      "echelon": "group",
      "at": "agios_nikolaos",
@@ -1511,7 +1512,7 @@
     {
      "id": "tr_dourouti",
      "side": "turkish",
-     "name_el": "Θέσεις Δουρούτης",
+     "name_en": "Dourouti positions",
      "type": "infantry",
      "echelon": "group",
      "at": "dourouti",
@@ -1520,7 +1521,7 @@
     {
      "id": "tr_koutselio",
      "side": "turkish",
-     "name_el": "Θέσεις Κουτσελιού",
+     "name_en": "Koutselio positions",
      "type": "infantry",
      "echelon": "group",
      "at": "koutselio",
@@ -1529,7 +1530,7 @@
     {
      "id": "tr_driskos",
      "side": "turkish",
-     "name_el": "Θέσεις Δρίσκου",
+     "name_en": "Driskos positions",
      "type": "infantry",
      "echelon": "group",
      "at": "driskos",
@@ -1538,7 +1539,7 @@
     {
      "id": "tr_reserve",
      "side": "turkish",
-     "name_el": "Εφεδρείες Εσάτ",
+     "name_en": "Esat's reserves",
      "type": "infantry",
      "echelon": "group",
      "lon": 20.856,
@@ -1561,7 +1562,7 @@
        39.545
       ]
      ],
-     "desc_el": "Στις 19 Φεβρουαρίου, ενώ τα πυροβόλα βομβαρδίζουν όλη μέρα τα οχυρά, η 2η Μεραρχία κινείται από την Κανέτα προς το Μπιζάνι, για να καθηλώσει τον Εσάτ."
+     "desc_en": "On 19 February, while the guns bombard the forts all day, the 2nd Division moves from Kaneta towards Bizani, to pin Esat down."
     },
     {
      "unit": "gr_8div",
@@ -1577,7 +1578,7 @@
        39.582
       ]
      ],
-     "desc_el": "Η 8η Μεραρχία του Α΄ Τμήματος χτυπά προς το Κουτσελιό, για να τραβήξει εκεί την προσοχή του Εσάτ πασά."
+     "desc_en": "The 8th Division of the First Section strikes towards Koutselio, to draw Esat Pasha's attention there."
     },
     {
      "unit": "gr_6div",
@@ -1593,7 +1594,7 @@
        39.612
       ]
      ],
-     "desc_el": "Η 6η Μεραρχία του Α΄ Τμήματος επιτίθεται από το Ελληνικό προς την Καστρίτσα, στον αντιπερισπασμό των ανατολικών."
+     "desc_en": "The 6th Division of the First Section attacks from Elliniko towards Kastritsa, in the diversion in the east."
     },
     {
      "unit": "gr_metsovo",
@@ -1609,7 +1610,7 @@
        39.6462
       ]
      ],
-     "desc_el": "Στο άκρο δεξιό, ανατολικά της λίμνης, η Ταξιαρχία Μετσόβου κατεβαίνει από τα βορειοανατολικά και καταλαμβάνει τον Δρίσκο και το Κοντοβράκι."
+     "desc_en": "On the extreme right, east of the lake, the Metsovo Brigade comes down from the north-east and seizes Driskos and Kontovraki."
     }
    ],
    "lines": [
@@ -1685,14 +1686,14 @@
   },
   {
    "date_os": "1913-02-20",
-   "time_el": "αυγή – μεσημέρι",
-   "title_el": "Το χτύπημα στα δυτικά",
-   "text_el": "Με το πρώτο φως της 20ής Φεβρουαρίου οι τρεις φάλαγγες του Μοσχόπουλου χτύπησαν το μέτωπο Μανωλιάσα–Τσούκα, με υποστήριξη βαριού πυροβολικού. Η γραμμή υποχώρησε πρώτα στον τομέα της Τσούκας και τελικά έσπασε σε πέντε σημεία. Στο στενό της Μανωλιάσας η εμπροσθοφυλακή της 2ης Φάλαγγας, το 1ο Σύνταγμα Ευζώνων του αντισυνταγματάρχη Διονυσίου Παπαδόπουλου, σταμάτησε από πυρά νότια από το ύψωμα 788 και ύστερα πέρασε το στενό. Το μεσημέρι το 8ο Τάγμα του Γεωργίου Ιατρίδη έφτασε στον αυχένα ανατολικά από τους Μελιγγούς και στράφηκε προς την κοιλάδα της Δωδώνης· το 9ο του Βελισσαρίου το κάλυπτε. Η Ταξιαρχία Μετσόβου πίεζε από τα βορειοανατολικά και ο Εσάτ κράτησε πίσω τις εφεδρείες του.",
+   "time_en": "dawn – midday",
+   "title_en": "The blow in the west",
+   "text_en": "At first light on 20 February Moschopoulos's three columns struck the Manoliasa–Tsouka front, supported by heavy artillery. The line gave way first in the Tsouka sector and finally broke at five points. In the Manoliasa defile the vanguard of the 2nd Column, Lieutenant Colonel Dionysios Papadopoulos's 1st Evzone Regiment, was halted by fire south of Height 788 and then got through the defile. At midday Georgios Iatridis's 8th Battalion reached the saddle east of Melingoi and turned towards the Dodona valley; Velissariou's 9th covered it. The Metsovo Brigade was pressing from the north-east and Esat held back his reserves.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Γενικό Στρατηγείο",
+     "name_en": "General Headquarters",
      "type": "hq",
      "echelon": "army",
      "at": "emin_aga",
@@ -1701,7 +1702,7 @@
     {
      "id": "gr_art",
      "side": "greek",
-     "name_el": "Πυροβολικό Στρατιάς",
+     "name_en": "Army artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.876,
@@ -1711,7 +1712,7 @@
     {
      "id": "gr_col1",
      "side": "greek",
-     "name_el": "1η Φάλαγγα",
+     "name_en": "1st Column",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 20.852,
@@ -1721,7 +1722,7 @@
     {
      "id": "gr_col2",
      "side": "greek",
-     "name_el": "2η Φάλαγγα",
+     "name_en": "2nd Column",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 20.826,
@@ -1731,7 +1732,7 @@
     {
      "id": "gr_evz8",
      "side": "greek",
-     "name_el": "8ο Τάγμα Ευζώνων",
+     "name_en": "8th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.81,
@@ -1741,7 +1742,7 @@
     {
      "id": "gr_evz9",
      "side": "greek",
-     "name_el": "9ο Τάγμα Ευζώνων",
+     "name_en": "9th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.814,
@@ -1751,7 +1752,7 @@
     {
      "id": "gr_col3",
      "side": "greek",
-     "name_el": "3η Φάλαγγα",
+     "name_en": "3rd Column",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 20.805,
@@ -1761,7 +1762,7 @@
     {
      "id": "gr_olytsika",
      "side": "greek",
-     "name_el": "Απόσπ. Ολύτσικα",
+     "name_en": "Olytsikas Det.",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.79,
@@ -1771,7 +1772,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kanetta",
@@ -1780,7 +1781,7 @@
     {
      "id": "gr_8div",
      "side": "greek",
-     "name_el": "8η Μεραρχία",
+     "name_en": "8th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.935,
@@ -1790,7 +1791,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "elliniko",
@@ -1799,7 +1800,7 @@
     {
      "id": "gr_metsovo",
      "side": "greek",
-     "name_el": "Ταξ. Μετσόβου",
+     "name_en": "Metsovo Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "driskos",
@@ -1808,7 +1809,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Εσάτ",
+     "name_en": "Esat's headquarters",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -1817,7 +1818,7 @@
     {
      "id": "tr_bizani",
      "side": "turkish",
-     "name_el": "Φρούριο Μπιζανίου",
+     "name_en": "Bizani fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "bizani",
@@ -1826,7 +1827,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -1835,7 +1836,7 @@
     {
      "id": "tr_manoliasa",
      "side": "turkish",
-     "name_el": "Θέσεις Μανωλιάσας",
+     "name_en": "Manoliasa positions",
      "type": "infantry",
      "echelon": "group",
      "at": "manoliasa",
@@ -1844,7 +1845,7 @@
     {
      "id": "tr_tsouka",
      "side": "turkish",
-     "name_el": "Θέσεις Τσούκας",
+     "name_en": "Tsouka positions",
      "type": "infantry",
      "echelon": "group",
      "at": "tsouka",
@@ -1853,7 +1854,7 @@
     {
      "id": "tr_agnik",
      "side": "turkish",
-     "name_el": "Πυροβολεία Αγ. Νικολάου",
+     "name_en": "Ag. Nikolaos gun posts",
      "type": "artillery",
      "echelon": "group",
      "at": "agios_nikolaos",
@@ -1862,7 +1863,7 @@
     {
      "id": "tr_dourouti",
      "side": "turkish",
-     "name_el": "Θέσεις Δουρούτης",
+     "name_en": "Dourouti positions",
      "type": "infantry",
      "echelon": "group",
      "at": "dourouti",
@@ -1871,7 +1872,7 @@
     {
      "id": "tr_koutselio",
      "side": "turkish",
-     "name_el": "Θέσεις Κουτσελιού",
+     "name_en": "Koutselio positions",
      "type": "infantry",
      "echelon": "group",
      "at": "koutselio",
@@ -1880,7 +1881,7 @@
     {
      "id": "tr_reserve",
      "side": "turkish",
-     "name_el": "Εφεδρείες Εσάτ",
+     "name_en": "Esat's reserves",
      "type": "infantry",
      "echelon": "group",
      "lon": 20.856,
@@ -1903,7 +1904,7 @@
        39.548
       ]
      ],
-     "desc_el": "Με το πρώτο φως της 20ής Φεβρουαρίου η 1η Φάλαγγα χτυπά προς την Τσούκα, με υποστήριξη βαριού πυροβολικού· η οθωμανική γραμμή υποχωρεί εκεί πρώτη."
+     "desc_en": "At first light on 20 February the 1st Column strikes towards Tsouka, supported by heavy artillery; the Ottoman line gives way there first."
     },
     {
      "unit": "gr_col3",
@@ -1919,7 +1920,7 @@
        39.523
       ]
      ],
-     "desc_el": "Η 3η Φάλαγγα χτυπά από τα δυτικά, από την πλευρά των Μελιγγών, τις θέσεις της Μανωλιάσας."
+     "desc_en": "The 3rd Column strikes the Manoliasa positions from the west, from the Melingoi side."
     },
     {
      "unit": "gr_evz8",
@@ -1943,7 +1944,7 @@
        39.535
       ]
      ],
-     "desc_el": "Το 8ο Τάγμα του Ιατρίδη περνά το στενό της Μανωλιάσας, το μεσημέρι φτάνει στον αυχένα ανατολικά από τους Μελιγγούς και στρέφεται προς την κοιλάδα της Δωδώνης."
+     "desc_en": "Iatridis's 8th Battalion passes through the Manoliasa defile, at midday reaches the saddle east of Melingoi and turns towards the Dodona valley."
     },
     {
      "unit": "gr_metsovo",
@@ -1959,7 +1960,7 @@
        39.655
       ]
      ],
-     "desc_el": "Από τον Δρίσκο η Ταξιαρχία Μετσόβου πιέζει από τα βορειοανατολικά προς την Καστρίτσα, και ο Εσάτ κρατά πίσω τις εφεδρείες του."
+     "desc_en": "From Driskos the Metsovo Brigade presses from the north-east towards Kastritsa, and Esat holds back his reserves."
     }
    ],
    "lines": [
@@ -2035,13 +2036,13 @@
   {
    "date_os": "1913-02-20",
    "time": "18:00",
-   "title_el": "Οι εύζωνοι πίσω από τα οχυρά",
-   "text_el": "Οι εύζωνοι πέρασαν βόρεια από τα ερείπια της Δωδώνης και πήραν το μονοπάτι για τη Ραψίστα. Στις 3 το απόγευμα οι Οθωμανοί άρχισαν να συμπτύσσονται σε όλο το μέτωπο, από τη Μανωλιάσα ως την Τσούκα, προς τον κάμπο των Ιωαννίνων. Τα δύο τάγματα τους καταδίωξαν μέσα από βάλτους και πήραν τον Άγιο Νικόλαο και τη Ραψίστα. Στις 4 το Μπιζάνι και η Καστρίτσα είχαν αποκοπεί. Από τα υψώματα του Αγίου Ιωάννη τους χτυπούσε πυροβολικό· με παρότρυνση του Βελισσαρίου, χωρίς διαταγή, όρμησαν με το νερό ως τη μέση. Στις 6 το απόγευμα, με πρώτο το 9ο, κατέλαβαν τον Άγιο Ιωάννη και έκοψαν τις τηλεφωνικές γραμμές Ιωαννίνων–Μπιζανίου. Τη νύχτα αιχμαλώτισαν 37 αξιωματικούς και 935 στρατιώτες.",
+   "title_en": "The Evzones behind the forts",
+   "text_en": "The Evzones passed north of the ruins of Dodona and took the path to Rapsista. At 3 in the afternoon the Ottomans began to fall back along the whole front, from Manoliasa to Tsouka, towards the Ioannina plain. The two battalions pursued them through marshes and took Agios Nikolaos and Rapsista. At 4 Bizani and Kastritsa had been cut off. From the heights of Agios Ioannis artillery was firing on them; at Velissariou's urging, without orders, they charged with the water up to their waists. At 6 in the evening, with the 9th leading, they seized Agios Ioannis and cut the Ioannina–Bizani telephone lines. During the night they took prisoner 37 officers and 935 soldiers.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Γενικό Στρατηγείο",
+     "name_en": "General Headquarters",
      "type": "hq",
      "echelon": "army",
      "at": "emin_aga",
@@ -2050,7 +2051,7 @@
     {
      "id": "gr_evz9",
      "side": "greek",
-     "name_el": "9ο Τάγμα Ευζώνων",
+     "name_en": "9th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_ioannis",
@@ -2059,7 +2060,7 @@
     {
      "id": "gr_evz8",
      "side": "greek",
-     "name_el": "8ο Τάγμα Ευζώνων",
+     "name_en": "8th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.856,
@@ -2069,7 +2070,7 @@
     {
      "id": "gr_col2",
      "side": "greek",
-     "name_el": "2η Φάλαγγα",
+     "name_en": "2nd Column",
      "type": "infantry",
      "echelon": "brigade",
      "at": "pedini",
@@ -2078,7 +2079,7 @@
     {
      "id": "gr_col1",
      "side": "greek",
-     "name_el": "1η Φάλαγγα",
+     "name_en": "1st Column",
      "type": "infantry",
      "echelon": "brigade",
      "at": "tsouka",
@@ -2087,7 +2088,7 @@
     {
      "id": "gr_col3",
      "side": "greek",
-     "name_el": "3η Φάλαγγα",
+     "name_en": "3rd Column",
      "type": "infantry",
      "echelon": "brigade",
      "at": "manoliasa",
@@ -2096,7 +2097,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kanetta",
@@ -2105,7 +2106,7 @@
     {
      "id": "gr_8div",
      "side": "greek",
-     "name_el": "8η Μεραρχία",
+     "name_en": "8th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.935,
@@ -2115,7 +2116,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "elliniko",
@@ -2124,7 +2125,7 @@
     {
      "id": "gr_metsovo",
      "side": "greek",
-     "name_el": "Ταξ. Μετσόβου",
+     "name_en": "Metsovo Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 20.975,
@@ -2134,7 +2135,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Εσάτ",
+     "name_en": "Esat's headquarters",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -2143,7 +2144,7 @@
     {
      "id": "tr_bizani",
      "side": "turkish",
-     "name_el": "Φρούριο Μπιζανίου",
+     "name_en": "Bizani fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "bizani",
@@ -2152,7 +2153,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -2161,7 +2162,7 @@
     {
      "id": "tr_manoliasa",
      "side": "turkish",
-     "name_el": "Θέσεις Μανωλιάσας",
+     "name_en": "Manoliasa positions",
      "type": "infantry",
      "echelon": "group",
      "at": "manoliasa",
@@ -2170,7 +2171,7 @@
     {
      "id": "tr_tsouka",
      "side": "turkish",
-     "name_el": "Θέσεις Τσούκας",
+     "name_en": "Tsouka positions",
      "type": "infantry",
      "echelon": "group",
      "at": "tsouka",
@@ -2179,7 +2180,7 @@
     {
      "id": "tr_agnik",
      "side": "turkish",
-     "name_el": "Πυροβολεία Αγ. Νικολάου",
+     "name_en": "Ag. Nikolaos gun posts",
      "type": "artillery",
      "echelon": "group",
      "at": "agios_nikolaos",
@@ -2188,7 +2189,7 @@
     {
      "id": "tr_dourouti",
      "side": "turkish",
-     "name_el": "Θέσεις Δουρούτης",
+     "name_en": "Dourouti positions",
      "type": "infantry",
      "echelon": "group",
      "at": "dourouti",
@@ -2197,7 +2198,7 @@
     {
      "id": "tr_koutselio",
      "side": "turkish",
-     "name_el": "Θέσεις Κουτσελιού",
+     "name_en": "Koutselio positions",
      "type": "infantry",
      "echelon": "group",
      "at": "koutselio",
@@ -2206,7 +2207,7 @@
     {
      "id": "tr_reserve",
      "side": "turkish",
-     "name_el": "Εφεδρείες Εσάτ",
+     "name_en": "Esat's reserves",
      "type": "infantry",
      "echelon": "group",
      "lon": 20.856,
@@ -2241,7 +2242,7 @@
        39.6406
       ]
      ],
-     "desc_el": "Οι εύζωνοι περνούν βόρεια από τη Δωδώνη, παίρνουν τη Ραψίστα και, χωρίς διαταγή, ορμούν μέσα από τους βάλτους· στις 6 το απόγευμα το 9ο καταλαμβάνει πρώτο τον Άγιο Ιωάννη."
+     "desc_en": "The Evzones pass north of Dodona, take Rapsista and, without orders, charge through the marshes; at 6 in the evening the 9th is first to seize Agios Ioannis."
     },
     {
      "unit": "tr_manoliasa",
@@ -2261,7 +2262,7 @@
        39.612
       ]
      ],
-     "desc_el": "Από τις 3 το απόγευμα οι Οθωμανοί αφήνουν τις θέσεις της Μανωλιάσας και συμπτύσσονται προς τον κάμπο των Ιωαννίνων, στη Δουρούτη."
+     "desc_en": "From 3 in the afternoon the Ottomans leave the Manoliasa positions and fall back towards the Ioannina plain, at Dourouti."
     },
     {
      "unit": "tr_tsouka",
@@ -2277,7 +2278,7 @@
        39.605
       ]
      ],
-     "desc_el": "Από τις 3 το απόγευμα οι αμυνόμενοι της Τσούκας συμπτύσσονται κι αυτοί προς τον κάμπο, προς τη Ραψίστα."
+     "desc_en": "From 3 in the afternoon the defenders of Tsouka also fall back towards the plain, towards Rapsista."
     },
     {
      "unit": "tr_bizani",
@@ -2293,7 +2294,7 @@
        39.632
       ]
      ],
-     "desc_el": "Τμήματα από τον τομέα του Μπιζανίου συμπτύσσονται βόρεια, προς την πόλη· στις 4 το απόγευμα το Μπιζάνι και η Καστρίτσα έχουν αποκοπεί."
+     "desc_en": "Units from the Bizani sector fall back north, towards the city; at 4 in the afternoon Bizani and Kastritsa have been cut off."
     }
    ],
    "lines": [
@@ -2324,13 +2325,13 @@
   {
    "date_os": "1913-02-20",
    "time": "23:00",
-   "title_el": "Δύο φανοί μέσα στη νύχτα",
-   "text_el": "Γύρω στις 11 το βράδυ ο Βελισσαρίου και ο Ιατρίδης είδαν από τον Άγιο Ιωάννη δύο μεγάλους φανούς να πλησιάζουν. Πίσω τους ερχόταν ο επίσκοπος Δωδώνης με δύο Τούρκους αξιωματικούς, τον υπολοχαγό Ρεούφ και τον ανθυπολοχαγό Ταλαάτ. Έφερναν επιστολή των προξένων και του Εσάτ πασά: η φρουρά ζητούσε να παραδοθεί. Ο Εσάτ, κομμένος από τα οχυρά του, δεν ήξερε ότι το Μπιζάνι και ο ανατολικός τομέας κρατούσαν ακόμη και πίστευε ότι έξω από την πόλη βρισκόταν μεγάλη ελληνική δύναμη. Ο Βελισσαρίου συνόδευσε ο ίδιος τους απεσταλμένους στο Γενικό Στρατηγείο, στο Χάνι Εμίν Αγά, όπου έφτασαν γύρω στις 4 τα ξημερώματα.",
+   "title_en": "Two lanterns in the night",
+   "text_en": "At about 11 at night Velissariou and Iatridis saw from Agios Ioannis two large lanterns approaching. Behind them came the Bishop of Dodona with two Turkish officers, Lieutenant Reuf and Second Lieutenant Talat. They were carrying a letter from the consuls and Esat Pasha: the garrison was asking to surrender. Esat, cut off from his forts, did not know that Bizani and the eastern sector were still holding and believed that there was a large Greek force outside the city. Velissariou himself escorted the envoys to General Headquarters, at the Emin Aga inn, where they arrived at about 4 in the morning.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Γενικό Στρατηγείο",
+     "name_en": "General Headquarters",
      "type": "hq",
      "echelon": "army",
      "at": "emin_aga",
@@ -2339,7 +2340,7 @@
     {
      "id": "gr_evz9",
      "side": "greek",
-     "name_el": "9ο Τάγμα Ευζώνων",
+     "name_en": "9th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_ioannis",
@@ -2348,7 +2349,7 @@
     {
      "id": "gr_evz8",
      "side": "greek",
-     "name_el": "8ο Τάγμα Ευζώνων",
+     "name_en": "8th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.856,
@@ -2358,7 +2359,7 @@
     {
      "id": "gr_col2",
      "side": "greek",
-     "name_el": "2η Φάλαγγα",
+     "name_en": "2nd Column",
      "type": "infantry",
      "echelon": "brigade",
      "at": "pedini",
@@ -2367,7 +2368,7 @@
     {
      "id": "tr_envoys",
      "side": "turkish",
-     "name_el": "Απεσταλμένοι Εσάτ",
+     "name_en": "Esat's envoys",
      "type": "hq",
      "echelon": "group",
      "lon": 20.858,
@@ -2377,7 +2378,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Εσάτ",
+     "name_en": "Esat's headquarters",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -2386,7 +2387,7 @@
     {
      "id": "tr_bizani",
      "side": "turkish",
-     "name_el": "Φρούριο Μπιζανίου",
+     "name_en": "Bizani fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "bizani",
@@ -2395,7 +2396,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -2404,7 +2405,7 @@
     {
      "id": "tr_koutselio",
      "side": "turkish",
-     "name_el": "Θέσεις Κουτσελιού",
+     "name_en": "Koutselio positions",
      "type": "infantry",
      "echelon": "group",
      "at": "koutselio",
@@ -2421,7 +2422,7 @@
       "agios_ioannis",
       "emin_aga"
      ],
-     "desc_el": "Γύρω στις 11 το βράδυ οι απεσταλμένοι, με δύο μεγάλους φανούς και τον επίσκοπο Δωδώνης, φτάνουν από την πόλη στον Άγιο Ιωάννη· ο Βελισσαρίου τους οδηγεί στο Χάνι Εμίν Αγά, όπου φτάνουν γύρω στις 4."
+     "desc_en": "At about 11 at night the envoys, with two large lanterns and the Bishop of Dodona, arrive from the city at Agios Ioannis; Velissariou leads them to the Emin Aga inn, where they arrive at about 4."
     }
    ],
    "lines": [
@@ -2449,13 +2450,13 @@
   {
    "date_os": "1913-02-21",
    "time": "05:50",
-   "title_el": "Η παράδοση των Ιωαννίνων",
-   "text_el": "Στο Χάνι Εμίν Αγά η συμφωνία έκλεισε μέσα σε μισή ώρα. Πριν από την ανατολή οι λοχαγοί Ιωάννης Μεταξάς και Ξενοφών Στρατηγός υπέγραψαν με τον αντισυνταγματάρχη Βεχήπ το πρωτόκολλο 1527/Β΄: η οχυρή θέση παραδιδόταν και η φρουρά γινόταν αιχμάλωτη πολέμου, παραδίδοντας όπλα, άλογα και σημαίες. Στις 5:50 ο διάδοχος διέταξε να υψωθούν λευκές σημαίες. Στις 9 μπήκε στην πόλη το Σύνταγμα Ιππικού Ηπείρου και γύρω στις 10 ο στρατηγός Σούτσος. Το 10ο Τάγμα Ευζώνων παρέλαβε το Μπιζάνι, όπου παραδόθηκαν 5.700 άνδρες. Συνολικά αιχμαλωτίστηκαν περίπου 8.600 Οθωμανοί με 108 πυροβόλα· οι ελληνικές απώλειες ήταν 264 έως 500 νεκροί και τραυματίες.",
+   "title_en": "The surrender of Ioannina",
+   "text_en": "At the Emin Aga inn the agreement was concluded within half an hour. Before sunrise Captains Ioannis Metaxas and Xenofon Stratigos signed with Lieutenant Colonel Vehib protocol 1527/B: the fortified position was surrendered and the garrison became prisoners of war, handing over arms, horses and colours. At 5:50 the Crown Prince ordered white flags to be raised. At 9 the Epirus Cavalry Regiment entered the city and at about 10 General Soutsos. The 10th Evzone Battalion took over Bizani, where 5,700 men surrendered. In all about 8,600 Ottomans with 108 guns were taken prisoner; Greek losses were 264 to 500 dead and wounded.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Γενικό Στρατηγείο",
+     "name_en": "General Headquarters",
      "type": "hq",
      "echelon": "army",
      "at": "emin_aga",
@@ -2464,7 +2465,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Σ. Ιππικού Ηπείρου",
+     "name_en": "Epirus Cav. Regt",
      "type": "cavalry",
      "echelon": "regiment",
      "at": "ioannina",
@@ -2473,7 +2474,7 @@
     {
      "id": "gr_evz10",
      "side": "greek",
-     "name_el": "10ο Τάγμα Ευζώνων",
+     "name_en": "10th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "at": "bizani",
@@ -2482,7 +2483,7 @@
     {
      "id": "gr_evz9",
      "side": "greek",
-     "name_el": "9ο Τάγμα Ευζώνων",
+     "name_en": "9th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "at": "agios_ioannis",
@@ -2491,7 +2492,7 @@
     {
      "id": "gr_evz8",
      "side": "greek",
-     "name_el": "8ο Τάγμα Ευζώνων",
+     "name_en": "8th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.856,
@@ -2501,7 +2502,7 @@
     {
      "id": "gr_col2",
      "side": "greek",
-     "name_el": "2η Φάλαγγα",
+     "name_en": "2nd Column",
      "type": "infantry",
      "echelon": "brigade",
      "at": "pedini",
@@ -2510,7 +2511,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Εσάτ",
+     "name_en": "Esat's headquarters",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -2519,7 +2520,7 @@
     {
      "id": "tr_bizani",
      "side": "turkish",
-     "name_el": "Φρούριο Μπιζανίου",
+     "name_en": "Bizani fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "bizani",
@@ -2528,7 +2529,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -2537,7 +2538,7 @@
     {
      "id": "tr_koutselio",
      "side": "turkish",
-     "name_el": "Θέσεις Κουτσελιού",
+     "name_en": "Koutselio positions",
      "type": "infantry",
      "echelon": "group",
      "at": "koutselio",
@@ -2559,7 +2560,7 @@
        39.6636
       ]
      ],
-     "desc_el": "Στις 9 το πρωί της 21ης Φεβρουαρίου το Σύνταγμα Ιππικού Ηπείρου μπαίνει πρώτο στα Ιωάννινα· γύρω στις 10 ακολουθεί ο στρατηγός Σούτσος."
+     "desc_en": "At 9 in the morning on 21 February the Epirus Cavalry Regiment is the first to enter Ioannina; at about 10 General Soutsos follows."
     },
     {
      "unit": "gr_evz10",
@@ -2575,7 +2576,7 @@
        39.5678
       ]
      ],
-     "desc_el": "Το 10ο Τάγμα Ευζώνων ανεβαίνει στο Μπιζάνι και παραλαμβάνει το οχυρό, όπου παραδίδονται 5.700 άνδρες."
+     "desc_en": "The 10th Evzone Battalion climbs to Bizani and takes over the fort, where 5,700 men surrender."
     }
    ],
    "lines": [],
@@ -2597,19 +2598,19 @@
    "url": "https://en.wikipedia.org/wiki/Battle_of_Bizani"
   },
   {
-   "title": "Μάχη του Μπιζανίου (el.wikipedia)",
-   "url": "https://el.wikipedia.org/wiki/Μάχη_του_Μπιζανίου"
+   "title": "Battle of Bizani (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%AC%CF%87%CE%B7_%CF%84%CE%BF%CF%85_%CE%9C%CF%80%CE%B9%CE%B6%CE%B1%CE%BD%CE%AF%CE%BF%CF%85"
   },
   {
    "title": "Bizani Muharebesi (tr.wikipedia)",
    "url": "https://tr.wikipedia.org/wiki/Bizani_Muharebesi"
   },
   {
-   "title": "Битка при Бизани (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Бизани"
+   "title": "Bitka pri Bizani (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%91%D0%B8%D0%B7%D0%B0%D0%BD%D0%B8"
   },
   {
-   "title": "Army of Epirus, διάταξη μάχης (en.wikipedia)",
+   "title": "Army of Epirus, order of battle (en.wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Army_of_Epirus"
   },
   {
@@ -2617,23 +2618,23 @@
    "url": "https://en.wikipedia.org/wiki/Yanya_Corps"
   },
   {
-   "title": "Απελευθέρωση Ιωαννίνων – Παράδοση Οχυρού Μπιζάνι, 21 Φεβ 1913 (stratistoria, κατά ΓΕΣ/ΔΙΣ)",
+   "title": "Liberation of Ioannina – Surrender of the Bizani fort, 21 Feb 1913 (stratistoria, after the Hellenic Army General Staff / Army History Directorate)",
    "url": "https://stratistoria.wordpress.com/1901-1950/1912-1913-valkanikoi-polemoi/1912-a-valkanikos/1913-ioannina/"
   },
   {
-   "title": "Βελισσαρίου Ιωάννης, ταγματάρχης Πεζικού (stratistoria)",
+   "title": "Velissariou Ioannis, Infantry major (stratistoria)",
    "url": "https://stratistoria.wordpress.com/2010/07/15/velissariou-ioannis/"
   },
   {
-   "title": "Ιωάννης Βελισσαρίου (el.wikipedia)",
-   "url": "https://el.wikipedia.org/wiki/Ιωάννης_Βελισσαρίου"
+   "title": "Ioannis Velissariou (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/%CE%99%CF%89%CE%AC%CE%BD%CE%BD%CE%B7%CF%82_%CE%92%CE%B5%CE%BB%CE%B9%CF%83%CF%83%CE%B1%CF%81%CE%AF%CE%BF%CF%85"
   },
   {
    "title": "Ioannis Velissariou (en.wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Ioannis_Velissariou"
   },
   {
-   "title": "Ioannis Kalogeras (en.wikipedia): ο λόφος της Τσούκας",
+   "title": "Ioannis Kalogeras (en.wikipedia): the hill of Tsouka",
    "url": "https://en.wikipedia.org/wiki/Ioannis_Kalogeras"
   },
   {
@@ -2641,11 +2642,11 @@
    "url": "https://en.wikipedia.org/wiki/Konstantinos_Moschopoulos"
   },
   {
-   "title": "A. H. Trapmann, The Greeks Triumphant (1915), με την αναφορά του διαδόχου (archive.org)",
+   "title": "A. H. Trapmann, The Greeks Triumphant (1915), with the Crown Prince's report (archive.org)",
    "url": "https://archive.org/stream/greekstriumphan00trap/greekstriumphan00trap_djvu.txt"
   },
   {
-   "title": "Ιωάννινα 21-2-1913: το τέλος της οθωμανικής κατοχής (in.gr)",
+   "title": "Ioannina 21-2-1913: the end of Ottoman occupation (in.gr)",
    "url": "https://www.in.gr/2019/02/21/life/stories/features/iwannina-21-2-1913-to-telos-tis-othwmanikis-katoxis/"
   },
   {
@@ -2653,7 +2654,7 @@
    "url": "https://en.protothema.gr/2025/02/22/february-21-1913-the-unknown-facts-of-ioanninas-liberation"
   },
   {
-   "title": "Ίδρυμα Ιωάννη Μεταξά: απελευθέρωση των Ιωαννίνων (μόνο απόσπασμα αποτελέσματος αναζήτησης)",
+   "title": "Ioannis Metaxas Foundation: liberation of Ioannina (search-result extract only)",
    "url": "https://www.ioannismetaxas.gr/"
   },
   {
@@ -2661,276 +2662,274 @@
    "url": "https://army.gr/en/?p=39064"
   },
   {
-   "title": "21 Φεβρουαρίου 1913: η απελευθέρωση των Ιωαννίνων (offlinepost)",
+   "title": "21 February 1913: the liberation of Ioannina (offlinepost)",
    "url": "https://www.offlinepost.gr/?p=198092"
   },
   {
-   "title": "1912–1913 War Museum / Χάνι Εμίν Αγά (en.wikipedia)",
+   "title": "1912–1913 War Museum / Emin Aga inn (en.wikipedia)",
    "url": "https://en.wikipedia.org/wiki/1912%E2%80%931913_War_Museum"
   },
   {
-   "title": "Πεδινή Ιωαννίνων (el.wikipedia): Δουρούτη, Αγ. Γεώργιος Περιστεράς",
-   "url": "https://el.wikipedia.org/wiki/Πεδινή_Ιωαννίνων"
+   "title": "Pedini, Ioannina (el.wikipedia): Douroutis, Ag. Georgios Peristeras",
+   "url": "https://el.wikipedia.org/wiki/%CE%A0%CE%B5%CE%B4%CE%B9%CE%BD%CE%AE_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD"
   },
   {
-   "title": "Αμπέλια Μπιζανίου (el.wikipedia): παλαιά Βωτίβιστα",
-   "url": "https://el.wikipedia.org/wiki/Αμπέλια_Μπιζανίου_Ιωαννίνων"
+   "title": "Ampelia Bizaniou (el.wikipedia): formerly Votivista",
+   "url": "https://el.wikipedia.org/wiki/%CE%91%CE%BC%CF%80%CE%AD%CE%BB%CE%B9%CE%B1_%CE%9C%CF%80%CE%B9%CE%B6%CE%B1%CE%BD%CE%AF%CE%BF%CF%85_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD"
   },
   {
-   "title": "Μανωλιάσσα (el.wikipedia)",
-   "url": "https://el.wikipedia.org/wiki/Μανωλιάσσα"
+   "title": "Manoliasa (el.wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%B1%CE%BD%CF%89%CE%BB%CE%B9%CE%AC%CF%83%CF%83%CE%B1"
   },
   {
-   "title": "Ελληνική Βικιπαίδεια, γεωαναζήτηση γύρω από το Μπιζάνι (συντεταγμένες οικισμών)",
+   "title": "Greek Wikipedia, geosearch around Bizani (coordinates of settlements)",
    "url": "https://el.wikipedia.org/w/api.php?action=query&list=geosearch&gscoord=39.58|20.86&gsradius=10000&gslimit=200&format=json"
   },
   {
-   "title": "OpenStreetMap: ερείπια Μπιζανίου, Λόφος Καστρίτσας, Πανεπιστημιούπολη Δουρούτης, ναός Αγ. Ιωάννη Ανατολής",
+   "title": "OpenStreetMap: ruins of Bizani, Kastritsa Hill, Dourouti University Campus, church of Ag. Ioannis, Anatoli",
    "url": "https://www.openstreetmap.org/"
   },
   {
-   "title": "SearchCulture: λιθογραφίες ΕΙΜ για τη Μανωλιάσα και τα πυροβόλα του Αγ. Νικολάου",
+   "title": "SearchCulture: ELIA lithographs for Manoliasa and the guns of Ag. Nikolaos",
    "url": "https://www.searchculture.gr/aggregator/portal/ekt-places/geonames-places-earth/263449"
   }
  ],
- "date_notes": "1) w1_bizani: το events.json (και ο χάρτης, «18/19-2-13») δίνει 18–19 Φεβρ. π.η. Οι πηγές δίνουν συγκέντρωση 17–19 Φεβρ., βομβαρδισμό και κατάληψη του Δρίσκου στις 19, γενική επίθεση στις 20 και παράδοση στις 21 Φεβρ. π.η. (αγγλική και ελληνική Βικιπαίδεια· αναφορά του διαδόχου στον Trapmann: 2–4, 4, 5 και 6 Μαρτ. ν.η.· ΓΕΣ μέσω stratistoria). Ακολουθούνται οι πηγές. Μόνο η βουλγαρική Βικιπαίδεια δίνει 18–19 Φεβρ. π.η., μία μέρα νωρίτερα, όπως ο χάρτης. 2) Δεκέμβριος: ΓΕΣ/stratistoria 1–3 Δεκ.· Trapmann 14–17 Δεκ. ν.η. (1–4 Δεκ. π.η.) για τη Μανωλιάσα· η κάρτα (Erickson) 1–9 Δεκ. 3) Ιανουάριος: 7 Ιαν. π.η. = 20 Ιαν. ν.η. (Trapmann, αγγλ. Βικιπαίδεια, Μοσχόπουλος)· ΓΕΣ 7–10 Ιαν.· ο διάδοχος ανέλαβε στις 10 Ιαν. π.η. (23 Ιαν. ν.η.). 4) Ώρες της 20ής Φεβρ.: η αναφορά του διαδόχου (Trapmann) λέει ότι ως τις 7 π.μ. είχαν πέσει ο Άγιος Νικόλαος, η Δουρούτη και η Μανωλιάσα, και η κάρτα w1_bizani το επαναλαμβάνει. Η αφήγηση του ΓΕΣ (stratistoria) έχει την εμπροσθοφυλακή σταματημένη νότια από το ύψωμα 788 το πρωί, το 8ο Τάγμα στον αυχένα των Μελιγγών το μεσημέρι, γενική οθωμανική σύμπτυξη από Μανωλιάσα ως Τσούκα στις 15:00 και κατάληψη του Αγ. Νικολάου και της Ραψίστας κατά την καταδίωξη. Ακολουθείται ο ΓΕΣ. Η el.wiki (Βελισσαρίου) δίνει έναρξη προέλασης περίπου 07:45. Άγιος Ιωάννης: 18:00 (ΓΕΣ, en.wiki) ή περίπου 19:00 (βιογραφία στο stratistoria). Αιχμάλωτοι τη νύχτα: 37 αξιωματικοί (ΓΕΣ, el.wiki) ή 35 (en.wiki, κάρτα), και 935 οπλίτες. 5) Αίτημα για όρους: 23:00 της 20ής (el.wiki, ΓΕΣ). Η en.wiki και η tr.wiki γράφουν «6 Μαρτίου, 23:00» (21 Φεβρ. π.η.), που δεν συμβιβάζεται με τα υπόλοιπα. Οι απεσταλμένοι έφτασαν στο Εμίν Αγά στις 04:00 (Ίδρυμα Μεταξά) ή 04:30 (ΓΕΣ/stratistoria). Trapmann: παράδοση στις 5 π.μ. της 6ης Μαρτ. ν.η. Διαταγή 1505/Β για λευκές σημαίες στις 05:50 (Protothema). Το πρωτόκολλο έχει χρονολογία «Ιωάννινα, 21 Φεβρουαρίου 1913» και υπογράφηκε «τα ξημερώματα» (Protothema)· το in.gr γράφει ότι η συμφωνία έκλεισε τη νύχτα στο Χάνι Εμίν Αγά και ότι οι Μεταξάς και Στρατηγός μπήκαν στην πόλη με τον Σούτσο γύρω στις 10:00 ως πληρεξούσιοι για το πρωτόκολλο. Είσοδος του διαδόχου: 22 Φεβρ. π.η. (in.gr)· παρέλαση 7 Μαρτ. ν.η. (en.wiki). 6) Μεραρχίες: Μεραρχία Ηπείρου 12 Δεκ. π.η. (en.wiki)· 4η «27 Δεκ.» στην en.wiki, κατά πάσα πιθανότητα ν.η. (14 Δεκ. π.η.)· 6η: Πρέβεζα 26 Δεκ., Λάζαινα 3 Ιαν. (βιογραφία Βελισσαρίου στο stratistoria, μάλλον π.η.).",
- "notes": "Σχηματικές θέσεις (approx): Τσούκα, ύψωμα δυτικά του Μπιζανίου, στο ανατολικό άκρο του μετώπου Μανωλιάσα–Τσούκα· Άγιος Νικόλαος, ανάμεσα σε Βωτίβιστα και Ραψίστα (ο ΓΕΣ τον δίνει ως στόχο της 2ης Φάλαγγας, η βιογραφία Βελισσαρίου τον βάζει δίπλα στη Ραψίστα, η bg.wiki τον αναφέρει μαζί με Δουρούτη και Βωτίβιστα)· Δουρούτη, ο λόφος δυτικά της Πεδινής με τις μονές Αγ. Παρασκευής και Αγ. Γεωργίου Περιστεράς, όπου συγχωνεύονται η Δουρούτη και τα υψώματα του Αγ. Γεωργίου· Άγιος Ιωάννης, στον ναό Αγ. Ιωάννη Ανατολής (Μπονίλα) του OSM, γιατί οι πηγές λένε μόνο «στη νότια άκρη της πόλης, ανάμεσα σε Μπιζάνι και Ιωάννινα» και «2 χλμ. από τους στρατώνες πυροβολικού». Η οθωμανική εσωτερική γραμμή Βωτίβιστα–Άγ. Νικόλαος–Δουρούτη είναι σχηματική. Φάλαγγες: δύο στην κοιλάδα/στενό της Μανωλιάσας (ΓΕΣ: Καλογερίτσα–στενωπός Μανωλιάσας) και η 3η «στην Πλέσσα» (Trapmann), τοποθεσία που δεν εντοπίστηκε· μπήκε σχηματικά δυτικά, κοντά στους Μελιγγούς, με το Απόσπασμα Ολύτσικα στον Τόμαρο. Τεκμηριωμένη είναι μόνο η πορεία της 2ης Φάλαγγας και των ευζώνων (στενό Μανωλιάσας – αυχένας ανατολικά των Μελιγγών – βόρεια της αρχαίας Δωδώνης – μονοπάτι προς Ραψίστα – Άγιος Ιωάννης)· τα βέλη της 1ης προς την Τσούκα και της 3ης προς τη Μανωλιάσα είναι συμπέρασμα (η αναφορά του διαδόχου λέει ότι «η τρίτη φάλαγγα» πήρε τη Μανωλιάσα). Θέσεις της 2ης, 6ης και 8ης Μεραρχίας, της Ταξ. Μετσόβου, του πυροβολικού και του ιππικού, καθώς και τα βέλη αντιπερισπασμού στα ανατολικά, είναι σχηματικά: η el.wiki δίνει μόνο τον τομέα Μπιζάνι–Κουτσελιό–Καστρίτσα. Ο Trapmann γράφει «μικτή μεραρχία» για την κατάληψη του Δρίσκου και του Κοντοβρακίου, η en.wiki για αντιπερισπασμό της Μικτής Ταξιαρχίας Μετσόβου από βορρά· εδώ αποδίδεται στην Ταξ. Μετσόβου. Οι οθωμανικές μονάδες δίνονται ανά τομέα, όχι ανά μεραρχία, γιατί οι πηγές δεν λένε ποια μεραρχία κρατούσε ποιον τομέα. Δεν εντοπίστηκαν: Κοντοβράκι, Σαδοβίτσα/«Sadovista» (ίσως η Βωτίβιστα), οχυρό Χιντζηρέλι (κατά τον ΓΕΣ κρατούσε ακόμη μαζί με Μπιζάνι και Καστρίτσα), «Sugarloaf Hill», «Valchora», Καλογερίτσα, ύψωμα 788. Ιανουάριος: ο Trapmann στέλνει την 4η Μεραρχία δυτικά προς τη Μανωλιάσα (όπως η κάρτα), ενώ η en.wiki γράφει ότι ο Μοσχόπουλος είχε τη δεξιά πτέρυγα με την 4η και τη Μεραρχία Ηπείρου· κρατήθηκε ο Trapmann. Η βιογραφία Βελισσαρίου (stratistoria) βάζει το 1ο Σύνταγμα Ευζώνων (6η Μεραρχία) στη δεξιά πτέρυγα, με προέλαση Λάζαινα–Αετοράχη–Κυπαρίσσια και τραυματισμό του Βελισσαρίου· η ίδια πηγή αναφέρει ώρα «23:00» για την κίνηση του 9ου Τάγματος, που δεν ταιριάζει με την έναρξη στις 8 π.μ. του Trapmann. Ο Trapmann γράφει ότι οι εύζωνοι έφτασαν «600 γιάρδες» από το οθωμανικό στήριγμα (περίπου 550 μ.). Το βέλος άφιξης της 6ης Μεραρχίας ξεκινά από το Καλέντζι (20.979, 39.491), όπου έφτασε το βράδυ της 3ης Ιανουαρίου. Τα 5.700 άνδρες στο Μπιζάνι (in.gr) είναι μέρος των περίπου 8.600 αιχμαλώτων· οι ελληνικές απώλειες της τελικής μάχης: 264 (el.wiki) ή περίπου 500 (Hall μέσω en.wiki).",
  "roster": {
   "gr_2div": {
-   "full_el": "2η Μεραρχία Πεζικού",
-   "parent_el": "Στρατός Ηπείρου",
-   "commander_el": "Υποστράτηγος Κωνσταντίνος Καλλάρης",
-   "strength_el": "1ο, 3ο και 7ο Σύνταγμα Πεζικού· στα Πεστά ≈ 7.000 πεζοί (Τράπμαν)· τον Φεβρουάριο ≈ 4,5 τάγματα, 8 πολυβόλα, 12 πεδινά πυροβόλα και μισή ίλη ιππικού",
-   "origin_el": "Έδρα της η Αθήνα. Αποβιβάστηκε στην Πρέβεζα στις 19–25 Νοεμβρίου 1912 χωρίς το 7ο Σύνταγμα, που έφτασε από τη Χίο στις 29 Δεκεμβρίου (ΓΕΣ).",
-   "role_el": "Στις 29 Νοεμβρίου πήρε μέρος στην κατάληψη των Πεστών και ύστερα κράτησε το κέντρο, στην Κανέτα, απέναντι από το Μπιζάνι. Στις 7 Ιανουαρίου προχώρησε προς το Μπιζάνι και στις 19 Φεβρουαρίου έκανε αντιπερισπασμό στον ίδιο τομέα."
+   "full_en": "2nd Infantry Division",
+   "parent_en": "Army of Epirus",
+   "commander_en": "Major General Konstantinos Kallaris",
+   "strength_en": "1st, 3rd and 7th Infantry Regiments; at Pesta ≈ 7,000 infantry (Trapmann); in February ≈ 4.5 battalions, 8 machine guns, 12 field guns and half a squadron of cavalry",
+   "origin_en": "Its base was Athens. It landed at Preveza on 19–25 November 1912 without the 7th Regiment, which arrived from Chios on 29 December (Hellenic Army General Staff).",
+   "role_en": "On 29 November it took part in the capture of Pesta and then held the centre, at Kaneta, facing Bizani. On 7 January it advanced towards Bizani and on 19 February made a diversion in the same sector."
   },
   "gr_8div": {
-   "full_el": "Τμήματα Ηπείρου· από τις 12 Δεκεμβρίου 1912 Μεραρχία Ηπείρου και από τον Φεβρουάριο 1913 8η Μεραρχία",
-   "parent_el": "Στρατός Ηπείρου· τον Φεβρουάριο στο Α΄ Τμήμα Στρατιάς (αντιστράτηγος Κωνσταντίνος Σαπουντζάκης)",
-   "commander_el": "Τον Φεβρουάριο 1913 συνταγματάρχης Δημήτριος Ματθαιόπουλος",
-   "strength_el": "Τον Φεβρουάριο Κρητικό Σύνταγμα (3 τάγματα, 4 πολυβόλα) και 2ο Σύνταγμα Ευζώνων (2 τάγματα, 8 πολυβόλα), με 8 πεδινά πυροβόλα",
-   "origin_el": "Οι αρχικές δυνάμεις του Στρατού Ηπείρου, που πολεμούσαν από τον Οκτώβριο στην Άρτα, στα Πέντε Πηγάδια και στα Πεστά, μαζί με τους Κρητικούς εθελοντές.",
-   "role_el": "Στις 7 Ιανουαρίου επιτέθηκε στα δεξιά, προς την Αετοράχη. Στις 19–20 Φεβρουαρίου, ως 8η Μεραρχία, έκανε αντιπερισπασμό προς το Κουτσελιό."
+   "full_en": "Epirus units; from 12 December 1912 the Epirus Division and from February 1913 the 8th Division",
+   "parent_en": "Army of Epirus; in February in the First Army Section (Lieutenant General Konstantinos Sapountzakis)",
+   "commander_en": "In February 1913 Colonel Dimitrios Matthaiopoulos",
+   "strength_en": "In February the Cretan Regiment (3 battalions, 4 machine guns) and the 2nd Evzone Regiment (2 battalions, 8 machine guns), with 8 field guns",
+   "origin_en": "The original forces of the Army of Epirus, which had been fighting since October at Arta, Pente Pigadia and Pesta, together with the Cretan volunteers.",
+   "role_en": "On 7 January it attacked on the right, towards Aetorachi. On 19–20 February, as the 8th Division, it made a diversion towards Koutselio."
   },
   "gr_garib": {
-   "full_el": "Λεγεώνα των Γαριβαλδινών (ερυθροχίτωνες εθελοντές)",
-   "parent_el": "Απόσπασμα Μετσόβου",
-   "commander_el": "Ριτσιότι Γαριβάλδης",
-   "strength_el": "≈ 2.200 άνδρες σε 4 τάγματα, Έλληνες και Ιταλοί εθελοντές",
-   "origin_el": "Οργανώθηκαν στην Αθήνα τον Οκτώβριο και τον Νοέμβριο του 1912 και πέρασαν από τη Θεσσαλία στο Μέτσοβο, ανατολικά της λίμνης των Ιωαννίνων.",
-   "role_el": "Στις 26–28 Νοεμβρίου κατέλαβαν τον Δρίσκο, αλλά η οθωμανική αντεπίθεση τους απέκρουσε με βαριές απώλειες και γύρισαν στο Μέτσοβο."
+   "full_en": "Garibaldian Legion (red-shirted volunteers)",
+   "parent_en": "Metsovo Detachment",
+   "commander_en": "Ricciotti Garibaldi",
+   "strength_en": "≈ 2,200 men in 4 battalions, Greek and Italian volunteers",
+   "origin_en": "Organised in Athens in October and November 1912, they crossed from Thessaly to Metsovo, east of the lake of Ioannina.",
+   "role_en": "On 26–28 November they seized Driskos, but the Ottoman counter-attack repulsed them with heavy losses and they returned to Metsovo."
   },
   "tr_hq": {
-   "full_el": "Στρατηγείο του Σώματος Ιωαννίνων",
-   "commander_el": "Υποστράτηγος Εσάτ πασάς",
-   "strength_el": "≈ 35.000 άνδρες τον Δεκέμβριο και ≈ 26.000 τον Ιανουάριο· ≈ 102 πυροβόλα στην οχυρή ζώνη",
-   "origin_el": "Η μόνιμη διοίκηση της Ηπείρου, με έδρα τα Ιωάννινα. Τον Νοέμβριο ενισχύθηκε με τμήματα που υποχώρησαν από το μέτωπο του Μοναστηριού (Τζαβίτ πασάς, Φαΐκ μπέης).",
-   "role_el": "Κράτησε τρεις μήνες την οχυρή ζώνη και απέκρουσε τις επιθέσεις του Δεκεμβρίου και του Ιανουαρίου. Το βράδυ της 20ής Φεβρουαρίου, κομμένος από τα οχυρά, ζήτησε να παραδοθεί· στις 21 αιχμαλωτίστηκαν περίπου 8.600 άνδρες με 108 πυροβόλα.",
-   "parent_el": "Δυτική Στρατιά (Αλή Ριζά πασάς)· στην πράξη το Σώμα Ιωαννίνων πολεμούσε αποκομμένο από τον υπόλοιπο οθωμανικό στρατό (Τράπμαν)"
+   "full_en": "Headquarters of the Ioannina Corps",
+   "commander_en": "Major General Esat Pasha",
+   "strength_en": "≈ 35,000 men in December and ≈ 26,000 in January; ≈ 102 guns in the fortified zone",
+   "origin_en": "The permanent command of Epirus, with its headquarters at Ioannina. In November it was reinforced with units that had retreated from the Monastir front (Djavid Pasha, Faik Bey).",
+   "role_en": "Held the fortified zone for three months and repulsed the attacks of December and January. On the evening of 20 February, cut off from the forts, it asked to surrender; on the 21st about 8,600 men with 108 guns were taken prisoner.",
+   "parent_en": "Western Army (Ali Rıza Pasha); in practice the Ioannina Corps fought cut off from the rest of the Ottoman army (Trapmann)"
   },
   "tr_bizani": {
-   "full_el": "Οχυρό συγκρότημα του Μπιζανίου",
-   "parent_el": "Οχυρή Περιοχή Ιωαννίνων (αντισυνταγματάρχης Βεχήπ μπέης), Σώμα Ιωαννίνων",
-   "commander_el": "Φουάτ μπέης (Τράπμαν)",
-   "strength_el": "Τη μέρα της τελικής επίθεσης 50 από τα ≈ 102 πυροβόλα της οχυρής ζώνης (Τράπμαν)· 5.700 άνδρες παραδόθηκαν εκεί",
-   "origin_el": "Το κύριο οχυρό της ζώνης των Ιωαννίνων, στα υψώματα νότια της πόλης, πάνω στον δρόμο Άρτας–Ιωαννίνων.",
-   "role_el": "Έκλεινε τρεις μήνες στον Στρατό της Ηπείρου τον δρόμο για τα Ιωάννινα. Στις 20 Φεβρουαρίου αποκόπηκε από την πόλη και στις 21 το παρέλαβε το 10ο Τάγμα Ευζώνων."
+   "full_en": "Bizani fort complex",
+   "parent_en": "Ioannina Fortified Area (Lieutenant Colonel Vehib Bey), Ioannina Corps",
+   "commander_en": "Fuat Bey (Trapmann)",
+   "strength_en": "On the day of the final attack 50 of the ≈ 102 guns of the fortified zone (Trapmann); 5,700 men surrendered there",
+   "origin_en": "The main fort of the Ioannina zone, on the heights south of the city, on the Arta–Ioannina road.",
+   "role_en": "For three months it barred the Army of Epirus from the road to Ioannina. On 20 February it was cut off from the city and on the 21st the 10th Evzone Battalion took it over."
   },
   "tr_kastritsa": {
-   "full_el": "Οχυρό της Καστρίτσας",
-   "parent_el": "Οχυρή Περιοχή Ιωαννίνων, Σώμα Ιωαννίνων",
-   "origin_el": "Το δεύτερο μεγάλο οχυρό της ζώνης, στο ανατολικό άκρο της, πάνω από τη λίμνη.",
-   "role_el": "Δέχτηκε τον βομβαρδισμό και τον αντιπερισπασμό της 19ης Φεβρουαρίου. Στις 20 αποκόπηκε από την πόλη και στις 21 παραδόθηκε."
+   "full_en": "Kastritsa fort",
+   "parent_en": "Ioannina Fortified Area, Ioannina Corps",
+   "origin_en": "The second large fort of the zone, at its eastern end, above the lake.",
+   "role_en": "Underwent the bombardment and the diversion of 19 February. On the 20th it was cut off from the city and on the 21st it surrendered."
   },
   "tr_manoliasa": {
-   "full_el": "Οχυρωμένες θέσεις της Μανωλιάσας",
-   "parent_el": "Σώμα Ιωαννίνων",
-   "origin_el": "Τα υψώματα στο δυτικό πλευρό της οχυρής ζώνης· την 1η Δεκεμβρίου τα κρατούσε το τάγμα Ρεντίφ της Αυλώνας (Τράπμαν).",
-   "role_el": "Χάθηκαν την 1η Δεκεμβρίου και ξανακερδήθηκαν στις 4. Στις 20 Φεβρουαρίου τα χτύπησε η 3η Φάλαγγα και από τις 3 το απόγευμα οι αμυνόμενοι συμπτύχθηκαν προς τον κάμπο των Ιωαννίνων.",
-   "strength_el": "Την 1η Δεκεμβρίου μόνο το τάγμα Ρεντίφ της Αυλώνας· στις 2 αντεπιτέθηκαν δύο τάγματα του Τζαβίτ πασά (Τράπμαν)"
+   "full_en": "Fortified positions of Manoliasa",
+   "parent_en": "Ioannina Corps",
+   "origin_en": "The heights on the western flank of the fortified zone; on 1 December they were held by the Redif battalion of Vlora (Trapmann).",
+   "role_en": "Lost on 1 December and regained on the 4th. On 20 February the 3rd Column struck them, and from 3 in the afternoon the defenders fell back towards the Ioannina plain.",
+   "strength_en": "On 1 December only the Redif battalion of Vlora; on the 2nd two of Djavid Pasha's battalions counter-attacked (Trapmann)"
   },
   "tr_driskos": {
-   "full_el": "Οθωμανικές θέσεις στον Δρίσκο",
-   "parent_el": "Σώμα Ιωαννίνων",
-   "origin_el": "Τα υψώματα ανατολικά της λίμνης, πάνω στον δρόμο από το Μέτσοβο.",
-   "role_el": "Τον Νοέμβριο απέκρουσαν τους Γαριβαλδινούς. Στις 19 Φεβρουαρίου τα κατέλαβε η Ταξιαρχία Μετσόβου.",
-   "strength_el": "Στις 26 Νοεμβρίου ≈ 600 άνδρες με 2 πυροβόλα (αγγλική Βικιπαίδεια)· για τον Φεβρουάριο δεν δίνεται αριθμός"
+   "full_en": "Ottoman positions at Driskos",
+   "parent_en": "Ioannina Corps",
+   "origin_en": "The heights east of the lake, on the road from Metsovo.",
+   "role_en": "In November they repulsed the Garibaldini. On 19 February the Metsovo Brigade seized them.",
+   "strength_en": "On 26 November ≈ 600 men with 2 guns (English Wikipedia); no figure is given for February"
   },
   "tr_fuat": {
-   "full_el": "Οθωμανικά τμήματα των Πεστών",
-   "parent_el": "Σώμα Ιωαννίνων",
-   "commander_el": "Φουάτ μπέης",
-   "role_el": "Στις 29 Νοεμβρίου έχασαν τα Πεστά και τέσσερα πυροβόλα· μέσα σε δύο ώρες ξαναστάθηκαν κάτω από τα κανόνια του Μπιζανίου.",
-   "strength_el": "8 τάγματα Νιζάμ, τα τάγματα Ρεντίφ του Αϊδονάτ και του Τεπελενίου και 4 πεδινές πυροβολαρχίες (Τράπμαν)· η 23η Μεραρχία είχε στα τέλη Νοεμβρίου ≈ 3.900 άνδρες",
-   "origin_el": "Τα τμήματα που υποχώρησαν από τα Πέντε Πηγάδια στα τέλη Οκτωβρίου· είχαν πέντε εβδομάδες για να οχυρώσουν τη γραμμή Πεστά–Χάνι Εμίν Αγά. Η Μεραρχία Ρεντίφ, εκτός από τα δύο τάγματα, είχε σταλεί πίσω στο Μπιζάνι (Τράπμαν)."
+   "full_en": "Ottoman units at Pesta",
+   "parent_en": "Ioannina Corps",
+   "commander_en": "Fuat Bey",
+   "role_en": "On 29 November they lost Pesta and four guns; within two hours they had made a stand again under the cannon of Bizani.",
+   "strength_en": "8 Nizam battalions, the Redif battalions of Aydonat and Tepelenë and 4 field batteries (Trapmann); at the end of November the 23rd Division had ≈ 3,900 men",
+   "origin_en": "The units that had retreated from Pente Pigadia at the end of October; they had five weeks to fortify the Pesta–Emin Aga inn line. The Redif Division, apart from the two battalions, had been sent back to Bizani (Trapmann)."
   },
   "gr_cretans": {
-   "full_el": "Κρητικοί εθελοντές του Κωνσταντίνου Μάνου",
-   "parent_el": "Στρατός Ηπείρου (αριστερή πτέρυγα)",
-   "commander_el": "Κωνσταντίνος Μάνος",
-   "strength_el": "200 άνδρες στη Μανωλιάσα",
-   "origin_el": "Πολεμούσαν με τον Στρατό της Ηπείρου από τη μάχη της Νικόπολης, στις 20 Οκτωβρίου.",
-   "role_el": "Στις 4 το απόγευμα της 1ης Δεκεμβρίου κατέλαβαν το χωριό Μανωλιάσα. Μετά την οθωμανική αντεπίθεση το χωριό χάθηκε στις 4 Δεκεμβρίου, και οι ελληνικές μονάδες εκεί είχαν χάσει περίπου τους μισούς άνδρες τους."
+   "full_en": "Cretan volunteers of Konstantinos Manos",
+   "parent_en": "Army of Epirus (left wing)",
+   "commander_en": "Konstantinos Manos",
+   "strength_en": "200 men at Manoliasa",
+   "origin_en": "Had been fighting with the Army of Epirus since the battle of Nicopolis, on 20 October.",
+   "role_en": "At 4 in the afternoon on 1 December they seized the village of Manoliasa. After the Ottoman counter-attack the village was lost on 4 December, and the Greek units there had lost about half their men."
   },
   "gr_evzE": {
-   "full_el": "Ταξιαρχία ευζώνων της δεξιάς πτέρυγας",
-   "parent_el": "Στρατός Ηπείρου",
-   "commander_el": "Συνταγματάρχης Ιωάννου (Τράπμαν)",
-   "strength_el": "4 τάγματα ευζώνων",
-   "origin_el": "Τα ευζωνικά τάγματα που πολεμούσαν από τον Οκτώβριο στην Άρτα και στα Πέντε Πηγάδια.",
-   "role_el": "Στις 1–2 Δεκεμβρίου συγκρούστηκαν στην Αετοράχη με τις φάλαγγες του Φαΐκ μπέη και ως το βράδυ της 2ας αναγκάστηκαν να συμπτυχθούν."
+   "full_en": "Evzone brigade of the right wing",
+   "parent_en": "Army of Epirus",
+   "commander_en": "Colonel Ioannou (Trapmann)",
+   "strength_en": "4 Evzone battalions",
+   "origin_en": "The Evzone battalions that had been fighting since October at Arta and Pente Pigadia.",
+   "role_en": "On 1–2 December they clashed at Aetorachi with Faik Bey's columns and by the evening of the 2nd were forced to fall back."
   },
   "tr_djavid": {
-   "full_el": "Τμήματα του Τζαβίτ πασά (κατά τον Τράπμαν από την 20ή και την 21η Μεραρχία)",
-   "parent_el": "Σώμα Ιωαννίνων",
-   "commander_el": "Τζαβίτ πασάς",
-   "strength_el": "≈ 6.000 άνδρες (Τράπμαν)",
-   "origin_el": "Τμήματα που ήρθαν στα Ιωάννινα από το μέτωπο του Μοναστηριού, μετά την ήττα στη Μακεδονία (Τράπμαν).",
-   "role_el": "Την αυγή της 2ας Δεκεμβρίου αντεπιτέθηκαν στη Μανωλιάσα και στις 4 την ξαναπήραν. Ο Τζαβίτ σκοτώθηκε τον Δεκέμβριο σε οθωμανική επίθεση στη Μανωλιάσα (Τράπμαν)."
+   "full_en": "Djavid Pasha's units (according to Trapmann from the 20th and 21st Divisions)",
+   "parent_en": "Ioannina Corps",
+   "commander_en": "Djavid Pasha",
+   "strength_en": "≈ 6,000 men (Trapmann)",
+   "origin_en": "Units that came to Ioannina from the Monastir front, after the defeat in Macedonia (Trapmann).",
+   "role_en": "At dawn on 2 December they counter-attacked at Manoliasa and on the 4th retook it. Djavid was killed in December in an Ottoman attack on Manoliasa (Trapmann)."
   },
   "tr_faik": {
-   "full_el": "19η Μεραρχία Πεζικού",
-   "parent_el": "Από τα τέλη Νοεμβρίου στο Σώμα Ιωαννίνων· πριν στο 7ο Σώμα Στρατού, στη Μακεδονία",
-   "commander_el": "Αντισυνταγματάρχης Αχμέτ Φαΐκ μπέης",
-   "strength_el": "Τον Ιανουάριο 9 τάγματα σε 3 φάλαγγες, 6 δικά της, ένα από το Μπιζάνι και δύο από τη φρουρά, χωρίς πυροβολικό (Τράπμαν)",
-   "origin_el": "Πολέμησε στο Κουμάνοβο. Μετά την ήττα πέρασε από την Κορυτσά και έφτασε στα Ιωάννινα το βράδυ της 26ης Νοεμβρίου.",
-   "role_el": "Την 1η–2α Δεκεμβρίου ανάγκασε τους ευζώνους να αφήσουν την Αετοράχη. Στις 7 Ιανουαρίου, στις 12:30, αντεπιτέθηκε στη δεξιά ελληνική πτέρυγα· τη σταμάτησαν τρεις πυροβολαρχίες και, κατά τον Τράπμαν, έχασε 1.600 άνδρες και γύρισε στο Κουτσελιό."
+   "full_en": "19th Infantry Division",
+   "parent_en": "From late November in the Ioannina Corps; previously in VII Corps, in Macedonia",
+   "commander_en": "Lieutenant Colonel Ahmed Faik Bey",
+   "strength_en": "In January 9 battalions in 3 columns, 6 of its own, one from Bizani and two from the garrison, without artillery (Trapmann)",
+   "origin_en": "Fought at Kumanovo. After the defeat it passed through Korytsa and arrived at Ioannina on the evening of 26 November.",
+   "role_en": "On 1–2 December it forced the Evzones to leave Aetorachi. On 7 January, at 12:30, it counter-attacked the Greek right wing; three batteries stopped it and, according to Trapmann, it lost 1,600 men and returned to Koutselio."
   },
   "gr_4div": {
-   "full_el": "4η Μεραρχία Πεζικού",
-   "parent_el": "Στρατός Ηπείρου",
-   "commander_el": "Υποστράτηγος Κωνσταντίνος Μοσχόπουλος",
-   "strength_el": "8ο, 9ο και 11ο Σύνταγμα Πεζικού",
-   "origin_el": "Έδρα της το Ναύπλιο· πολέμησε στο Σαραντάπορο και στα Γιαννιτσά. Μεταφέρθηκε με πλοία από τη Θεσσαλονίκη και έφτασε στο μέτωπο της Ηπείρου στα μέσα Δεκεμβρίου.",
-   "role_el": "Στις 7 Ιανουαρίου κινήθηκε δυτικά, προς τη Μανωλιάσα, χωρίς να σπάσει τη γραμμή. Τον Φεβρουάριο ο Μοσχόπουλος ανέλαβε το Β΄ Τμήμα Στρατιάς, που διέσπασε το δυτικό πλευρό στις 20 Φεβρουαρίου."
+   "full_en": "4th Infantry Division",
+   "parent_en": "Army of Epirus",
+   "commander_en": "Major General Konstantinos Moschopoulos",
+   "strength_en": "8th, 9th and 11th Infantry Regiments",
+   "origin_en": "Its base was Nafplio; it fought at Sarantaporo and Giannitsa. It was carried by ship from Thessaloniki and reached the Epirus front in mid-December.",
+   "role_en": "On 7 January it moved west, towards Manoliasa, without breaking the line. In February Moschopoulos took over the Second Army Section, which broke through the western flank on 20 February."
   },
   "gr_6div": {
-   "full_el": "6η Μεραρχία Πεζικού",
-   "parent_el": "Στρατός Ηπείρου· τον Φεβρουάριο στο Α΄ Τμήμα Στρατιάς (αντιστράτηγος Κωνσταντίνος Σαπουντζάκης)",
-   "commander_el": "Συνταγματάρχης Κωνσταντίνος Μηλιώτης-Κομνηνός",
-   "strength_el": "Τον Φεβρουάριο 3 τάγματα και 12 πεδινά πυροβόλα· το 1ο Σύνταγμα Ευζώνων της πέρασε στη 2η Φάλαγγα",
-   "origin_el": "Σχηματίστηκε στην επιστράτευση του 1912. Μεταφέρθηκε με πλοία από τη Θεσσαλονίκη, αποβιβάστηκε στην Πρέβεζα στις 26 Δεκεμβρίου και στις 3 Ιανουαρίου έφτασε στη Λάζαινα.",
-   "role_el": "Πήρε το δεξί άκρο της γραμμής. Στις 7 Ιανουαρίου οι εύζωνοί της έφτασαν από τη Λάζαινα και την Αετοράχη ως τα Κυπαρίσσια· στις 19 Φεβρουαρίου έκανε αντιπερισπασμό προς την Καστρίτσα."
+   "full_en": "6th Infantry Division",
+   "parent_en": "Army of Epirus; in February in the First Army Section (Lieutenant General Konstantinos Sapountzakis)",
+   "commander_en": "Colonel Konstantinos Miliotis-Komninos",
+   "strength_en": "In February 3 battalions and 12 field guns; its 1st Evzone Regiment passed to the 2nd Column",
+   "origin_en": "Formed at the mobilisation of 1912. It was carried by ship from Thessaloniki, landed at Preveza on 26 December and on 3 January reached Lazaina.",
+   "role_en": "Took over the right end of the line. On 7 January its Evzones got from Lazaina and Aetorachi as far as Kyparissia; on 19 February it made a diversion towards Kastritsa."
   },
   "gr_art": {
-   "full_el": "Πυροβολικό του Στρατού Ηπείρου",
-   "parent_el": "Στρατός Ηπείρου",
-   "strength_el": "Στην Κανέτα 3 βαριές πυροβολαρχίες· τον Φεβρουάριο το πυροβολικό στρατιάς είχε 6 πεδινές και 2 βαριές πυροβολαρχίες, 34 πυροβόλα, και όλος ο Στρατός Ηπείρου 93 πυροβόλα",
-   "role_el": "Στις 7 Ιανουαρίου χτύπησε από την Κανέτα τις οθωμανικές θέσεις και τρεις πυροβολαρχίες σταμάτησαν την αντεπίθεση του Φαΐκ. Στις 19 Φεβρουαρίου βομβάρδισε όλη μέρα το Μπιζάνι και την Καστρίτσα, περίπου 150 βλήματα το κάθε πυροβόλο, και στις 20 στήριξε την επίθεση.",
-   "origin_el": "Στην αρχή του πολέμου ο Στρατός Ηπείρου είχε 24 πυροβόλα σε 6 πυροβολαρχίες, στημένες πρόχειρα από μονάδες εμπέδων (Τράπμαν). Ενισχύθηκε με το πυροβολικό των μεραρχιών που ήρθαν από τη Μακεδονία· στα τέλη Δεκεμβρίου 1912 σχηματίστηκε πυροβολικό στρατιάς με δύο βαριές πυροβολαρχίες, το 2ο Σύνταγμα Πεδινού Πυροβολικού και μία πυροβολαρχία του 3ου Συντάγματος (ΓΕΣ)."
+   "full_en": "Artillery of the Army of Epirus",
+   "parent_en": "Army of Epirus",
+   "strength_en": "At Kaneta 3 heavy batteries; in February the army artillery had 6 field and 2 heavy batteries, 34 guns, and the whole Army of Epirus 93 guns",
+   "role_en": "On 7 January it struck the Ottoman positions from Kaneta, and three batteries stopped Faik's counter-attack. On 19 February it bombarded Bizani and Kastritsa all day, about 150 shells from each gun, and on the 20th supported the attack.",
+   "origin_en": "At the start of the war the Army of Epirus had 24 guns in 6 batteries, improvised by depot units (Trapmann). It was reinforced with the artillery of the divisions that came from Macedonia; at the end of December 1912 an army artillery was formed with two heavy batteries, the 2nd Field Artillery Regiment and one battery of the 3rd Regiment (Hellenic Army General Staff)."
   },
   "gr_evz9": {
-   "parent_el": "1ο Σύνταγμα Ευζώνων (αντισυνταγματάρχης Διονύσιος Παπαδόπουλος), 6η Μεραρχία· τον Φεβρουάριο στη 2η Φάλαγγα",
-   "commander_el": "Ταγματάρχης Ιωάννης Βελισσαρίου",
-   "origin_el": "Ανεξάρτητο τάγμα ευζώνων που το 1912 μπήκε στο 1ο Σύνταγμα Ευζώνων, συγκροτημένο στην Καρδίτσα. Ήρθε στην Ήπειρο με την 6η Μεραρχία.",
-   "role_el": "Στις 7 Ιανουαρίου έφτασε από τη Λάζαινα ως τα Κυπαρίσσια, όπου τραυματίστηκε ο Βελισσαρίου. Στις 20 Φεβρουαρίου μπήκε πρώτο στον Άγιο Ιωάννη, πίσω από τα οχυρά, και με το 8ο αιχμαλώτισε τη νύχτα 37 αξιωματικούς και 935 στρατιώτες.",
-   "strength_el": "≈ 1.000 άνδρες (η κανονική σύνθεση ενός τάγματος)"
+   "parent_en": "1st Evzone Regiment (Lieutenant Colonel Dionysios Papadopoulos), 6th Division; in February in the 2nd Column",
+   "commander_en": "Major Ioannis Velissariou",
+   "origin_en": "An independent Evzone battalion which in 1912 joined the 1st Evzone Regiment, formed at Karditsa. It came to Epirus with the 6th Division.",
+   "role_en": "On 7 January it got from Lazaina as far as Kyparissia, where Velissariou was wounded. On 20 February it was first into Agios Ioannis, behind the forts, and with the 8th took prisoner 37 officers and 935 soldiers during the night.",
+   "strength_en": "≈ 1,000 men (the standard establishment of a battalion)"
   },
   "gr_hq": {
-   "full_el": "Γενικό Στρατηγείο του Στρατού Ηπείρου",
-   "commander_el": "Διάδοχος Κωνσταντίνος, από τις 10 Ιανουαρίου 1913",
-   "strength_el": "Τον Φεβρουάριο όλος ο Στρατός Ηπείρου ≈ 41.400 άνδρες, 48 πολυβόλα και 93 πυροβόλα",
-   "origin_el": "Ο διάδοχος ανέλαβε στις 10 Ιανουαρίου και εγκατέστησε το στρατηγείο στο Χάνι Εμίν Αγά, πάνω στον δρόμο Άρτας–Ιωαννίνων.",
-   "role_el": "Στις 15 Φεβρουαρίου άλλαξε το σχέδιο: αντιπερισπασμός στα ανατολικά και κύρια επίθεση στα δυτικά. Τα ξημερώματα της 21ης δέχτηκε τους απεσταλμένους του Εσάτ· οι λοχαγοί Ιωάννης Μεταξάς και Ξενοφών Στρατηγός υπέγραψαν το πρωτόκολλο της παράδοσης.",
-   "parent_el": "Ελληνικός Στρατός· ο διάδοχος Κωνσταντίνος, αρχιστράτηγος, ανέλαβε ο ίδιος τη διοίκηση του Στρατού Ηπείρου"
+   "full_en": "General Headquarters of the Army of Epirus",
+   "commander_en": "Crown Prince Constantine, from 10 January 1913",
+   "strength_en": "In February the whole Army of Epirus ≈ 41,400 men, 48 machine guns and 93 guns",
+   "origin_en": "The Crown Prince took over on 10 January and set up his headquarters at the Emin Aga inn, on the Arta–Ioannina road.",
+   "role_en": "On 15 February he changed the plan: a diversion in the east and the main attack in the west. In the early hours of the 21st he received Esat's envoys; Captains Ioannis Metaxas and Xenofon Stratigos signed the protocol of surrender.",
+   "parent_en": "Hellenic Army; the Crown Prince Constantine, commander-in-chief, himself took over command of the Army of Epirus"
   },
   "gr_col1": {
-   "full_el": "1η Φάλαγγα του Β΄ Τμήματος Στρατιάς",
-   "parent_el": "Β΄ Τμήμα Στρατιάς (υποστράτηγος Κωνσταντίνος Μοσχόπουλος)",
-   "commander_el": "Συνταγματάρχης Δημήτριος Αντωνιάδης",
-   "strength_el": "6 τάγματα, 8 πολυβόλα, 8 ορειβατικά πυροβόλα",
-   "origin_el": "Συγκεντρώθηκε κρυφά στο δυτικό πλευρό στις 17–19 Φεβρουαρίου.",
-   "role_el": "Την αυγή της 20ής Φεβρουαρίου χτύπησε προς την Τσούκα, όπου η οθωμανική γραμμή υποχώρησε πρώτη, και ως το απόγευμα έφτασε στην Τσούκα."
+   "full_en": "1st Column of the Second Army Section",
+   "parent_en": "Second Army Section (Major General Konstantinos Moschopoulos)",
+   "commander_en": "Colonel Dimitrios Antoniadis",
+   "strength_en": "6 battalions, 8 machine guns, 8 mountain guns",
+   "origin_en": "Concentrated secretly on the western flank on 17–19 February.",
+   "role_en": "At dawn on 20 February it struck towards Tsouka, where the Ottoman line gave way first, and by the afternoon reached Tsouka."
   },
   "gr_col2": {
-   "full_el": "2η Φάλαγγα του Β΄ Τμήματος Στρατιάς",
-   "parent_el": "Β΄ Τμήμα Στρατιάς (υποστράτηγος Κωνσταντίνος Μοσχόπουλος)",
-   "commander_el": "Συνταγματάρχης Ιωάννης Γιαννακίτσας",
-   "strength_el": "8 τάγματα, 14 πολυβόλα, 8 ορειβατικά πυροβόλα· ανάμεσά τους το 1ο Σύνταγμα Ευζώνων",
-   "origin_el": "Συγκεντρώθηκε κρυφά από την περιοχή της Κανέτας στην κοιλάδα της Μανωλιάσας στις 17–19 Φεβρουαρίου.",
-   "role_el": "Η εμπροσθοφυλακή της, το 1ο Σύνταγμα Ευζώνων, πέρασε το στενό της Μανωλιάσας και βγήκε πίσω από τα οχυρά, ως τον Άγιο Ιωάννη. Η φάλαγγα έφτασε στη Ραψίστα (Πεδινή)."
+   "full_en": "2nd Column of the Second Army Section",
+   "parent_en": "Second Army Section (Major General Konstantinos Moschopoulos)",
+   "commander_en": "Colonel Ioannis Giannakitsas",
+   "strength_en": "8 battalions, 14 machine guns, 8 mountain guns; among them the 1st Evzone Regiment",
+   "origin_en": "Concentrated secretly from the Kaneta area into the Manoliasa valley on 17–19 February.",
+   "role_en": "Its vanguard, the 1st Evzone Regiment, passed through the Manoliasa defile and came out behind the forts, as far as Agios Ioannis. The column reached Rapsista (Pedini)."
   },
   "gr_evz8": {
-   "parent_el": "1ο Σύνταγμα Ευζώνων (αντισυνταγματάρχης Διονύσιος Παπαδόπουλος), 2η Φάλαγγα",
-   "commander_el": "Ταγματάρχης Γεώργιος Ιατρίδης",
-   "origin_el": "Ανεξάρτητο τάγμα ευζώνων που το 1912 μπήκε στο 1ο Σύνταγμα Ευζώνων, συγκροτημένο στην Καρδίτσα. Ήρθε στην Ήπειρο με την 6η Μεραρχία.",
-   "role_el": "Το μεσημέρι της 20ής Φεβρουαρίου έφτασε στον αυχένα ανατολικά από τους Μελιγγούς και στράφηκε προς την κοιλάδα της Δωδώνης· με το 9ο πέρασε τους βάλτους ως τον Άγιο Ιωάννη.",
-   "strength_el": "≈ 1.000 άνδρες (η κανονική σύνθεση ενός τάγματος)"
+   "parent_en": "1st Evzone Regiment (Lieutenant Colonel Dionysios Papadopoulos), 2nd Column",
+   "commander_en": "Major Georgios Iatridis",
+   "origin_en": "An independent Evzone battalion which in 1912 joined the 1st Evzone Regiment, formed at Karditsa. It came to Epirus with the 6th Division.",
+   "role_en": "At midday on 20 February it reached the saddle east of Melingoi and turned towards the Dodona valley; with the 9th it crossed the marshes to Agios Ioannis.",
+   "strength_en": "≈ 1,000 men (the standard establishment of a battalion)"
   },
   "gr_col3": {
-   "full_el": "3η Φάλαγγα του Β΄ Τμήματος Στρατιάς",
-   "parent_el": "Β΄ Τμήμα Στρατιάς (υποστράτηγος Κωνσταντίνος Μοσχόπουλος)",
-   "commander_el": "Συνταγματάρχης Νικόλαος Δελαγραμμάτικας",
-   "strength_el": "6 τάγματα, μαζί με το Απόσπασμα Ολύτσικα, 8 πολυβόλα, 10 ορειβατικά πυροβόλα και μισή ίλη ιππικού",
-   "origin_el": "Συγκεντρώθηκε κρυφά στις 17–19 Φεβρουαρίου, η πιο δυτική από τις τρεις φάλαγγες.",
-   "role_el": "Την αυγή της 20ής Φεβρουαρίου χτύπησε τις θέσεις της Μανωλιάσας από τα δυτικά· κατά την αναφορά του διαδόχου, η τρίτη φάλαγγα πήρε τη Μανωλιάσα."
+   "full_en": "3rd Column of the Second Army Section",
+   "parent_en": "Second Army Section (Major General Konstantinos Moschopoulos)",
+   "commander_en": "Colonel Nikolaos Delagrammatikas",
+   "strength_en": "6 battalions, including the Olytsikas Detachment, 8 machine guns, 10 mountain guns and half a squadron of cavalry",
+   "origin_en": "Concentrated secretly on 17–19 February, the westernmost of the three columns.",
+   "role_en": "At dawn on 20 February it struck the Manoliasa positions from the west; according to the Crown Prince's report, the third column took Manoliasa."
   },
   "gr_olytsika": {
-   "full_el": "Απόσπασμα Ολύτσικα",
-   "parent_el": "3η Φάλαγγα (συνταγματάρχης Νικόλαος Δελαγραμμάτικας)",
-   "strength_el": "3 τάγματα",
-   "role_el": "Στεκόταν στο βουνό Ολύτσικας (Τόμαρος), στο δυτικό άκρο της παράταξης, ως μέρος της 3ης Φάλαγγας.",
-   "origin_el": "Σχηματίστηκε στις 11 Νοεμβρίου 1912 ως Απόσπασμα Μαλάμου (Ολύτσικα), με ένα τάγμα του 11ου Συντάγματος, έναν λόχο ευζώνων από την περιοχή της Άρτας, τον 6ο Λόχο του 15ου Συντάγματος, τρεις λόχους εθνοφυλακής, το Σώμα Εθελοντών Δυτικής Ηπείρου και έναν ουλαμό ορειβατικού πυροβολικού (ΓΕΣ)."
+   "full_en": "Olytsikas Detachment",
+   "parent_en": "3rd Column (Colonel Nikolaos Delagrammatikas)",
+   "strength_en": "3 battalions",
+   "role_en": "Stood on Mount Olytsikas (Tomaros), at the western end of the line, as part of the 3rd Column.",
+   "origin_en": "Formed on 11 November 1912 as the Malamos (Olytsikas) Detachment, with one battalion of the 11th Regiment, an Evzone company from the Arta area, the 6th Company of the 15th Regiment, three National Guard companies, the Western Epirus Volunteer Corps and a section of mountain artillery (Hellenic Army General Staff)."
   },
   "gr_metsovo": {
-   "full_el": "Μικτή Ταξιαρχία Μετσόβου",
-   "parent_el": "Α΄ Τμήμα Στρατιάς (αντιστράτηγος Κωνσταντίνος Σαπουντζάκης)",
-   "commander_el": "Συνταγματάρχης Ιωάννης Παπακυριαζής",
-   "strength_el": "6 τάγματα, 6 πολυβόλα, 8 ορειβατικά πυροβόλα",
-   "origin_el": "Σχηματίστηκε από το 4ο Σύνταγμα Πεζικού και το Απόσπασμα Μετσόβου του αντισυνταγματάρχη Μήτσα, που κρατούσε το Μέτσοβο.",
-   "role_el": "Στις 19 Φεβρουαρίου, ανατολικά της λίμνης, κατέλαβε τον Δρίσκο και το Κοντοβράκι. Στις 20 πίεζε από τα βορειοανατολικά, και ο Εσάτ κράτησε πίσω τις εφεδρείες του."
+   "full_en": "Metsovo Mixed Brigade",
+   "parent_en": "First Army Section (Lieutenant General Konstantinos Sapountzakis)",
+   "commander_en": "Colonel Ioannis Papakyriazis",
+   "strength_en": "6 battalions, 6 machine guns, 8 mountain guns",
+   "origin_en": "Formed from the 4th Infantry Regiment and Lieutenant Colonel Mitsas's Metsovo Detachment, which was holding Metsovo.",
+   "role_en": "On 19 February, east of the lake, it seized Driskos and Kontovraki. On the 20th it pressed from the north-east, and Esat held back his reserves."
   },
   "gr_cav": {
-   "full_el": "Σύνταγμα Ιππικού Ηπείρου",
-   "parent_el": "Στρατός Ηπείρου",
-   "strength_el": "3 ίλες, 2 πολυβόλα",
-   "role_el": "Στις 9 το πρωί της 21ης Φεβρουαρίου μπήκε πρώτο στα Ιωάννινα.",
-   "origin_el": "Στην αρχή του πολέμου ο Στρατός Ηπείρου είχε μόνο μία ίλη ιππικού (Τράπμαν). Στις 13 Ιανουαρίου 1913 έφτασε ως ενίσχυση σύνταγμα ιππικού με δύο ίλες (ΓΕΣ), και τον Φεβρουάριο το Σύνταγμα Ιππικού Ηπείρου είχε τρεις."
+   "full_en": "Epirus Cavalry Regiment",
+   "parent_en": "Army of Epirus",
+   "strength_en": "3 squadrons, 2 machine guns",
+   "role_en": "At 9 in the morning on 21 February it was the first to enter Ioannina.",
+   "origin_en": "At the start of the war the Army of Epirus had only one squadron of cavalry (Trapmann). On 13 January 1913 a cavalry regiment with two squadrons arrived as reinforcement (Hellenic Army General Staff), and in February the Epirus Cavalry Regiment had three."
   },
   "tr_tsouka": {
-   "full_el": "Οθωμανικές θέσεις στην Τσούκα",
-   "parent_el": "Σώμα Ιωαννίνων",
-   "origin_el": "Το ύψωμα δυτικά του Μπιζανίου, στο ανατολικό άκρο του μετώπου Μανωλιάσα–Τσούκα.",
-   "role_el": "Στις 20 Φεβρουαρίου η γραμμή υποχώρησε εδώ πρώτη· από τις 3 το απόγευμα οι αμυνόμενοι συμπτύχθηκαν προς τον κάμπο των Ιωαννίνων."
+   "full_en": "Ottoman positions at Tsouka",
+   "parent_en": "Ioannina Corps",
+   "origin_en": "The height west of Bizani, at the eastern end of the Manoliasa–Tsouka front.",
+   "role_en": "On 20 February the line gave way here first; from 3 in the afternoon the defenders fell back towards the Ioannina plain."
   },
   "tr_agnik": {
-   "full_el": "Πυροβολεία του Αγίου Νικολάου",
-   "parent_el": "Σώμα Ιωαννίνων",
-   "origin_el": "Πυροβολεία της εσωτερικής γραμμής, ανάμεσα στη Βωτίβιστα και στη Ραψίστα.",
-   "role_el": "Τα κατέλαβαν οι εύζωνοι στην καταδίωξη του απογεύματος της 20ής Φεβρουαρίου."
+   "full_en": "Agios Nikolaos gun emplacements",
+   "parent_en": "Ioannina Corps",
+   "origin_en": "Gun emplacements of the inner line, between Votivista and Rapsista.",
+   "role_en": "The Evzones seized them in the pursuit on the afternoon of 20 February."
   },
   "tr_dourouti": {
-   "full_el": "Οθωμανικές θέσεις στη Δουρούτη",
-   "parent_el": "Σώμα Ιωαννίνων",
-   "origin_el": "Ο λόφος δυτικά της Πεδινής, στην εσωτερική γραμμή της άμυνας.",
-   "role_el": "Έπεσαν στις 20 Φεβρουαρίου, όταν οι Οθωμανοί συμπτύχθηκαν από το δυτικό μέτωπο προς τον κάμπο."
+   "full_en": "Ottoman positions at Dourouti",
+   "parent_en": "Ioannina Corps",
+   "origin_en": "The hill west of Pedini, on the inner line of the defence.",
+   "role_en": "Fell on 20 February, when the Ottomans fell back from the western front towards the plain."
   },
   "tr_koutselio": {
-   "full_el": "Οθωμανικές θέσεις στο Κουτσελιό",
-   "parent_el": "Σώμα Ιωαννίνων",
-   "origin_el": "Ο τομέας ανάμεσα στο Μπιζάνι και στην Καστρίτσα· εκεί γύρισε η μεραρχία του Φαΐκ μετά την αντεπίθεση της 7ης Ιανουαρίου (Τράπμαν).",
-   "role_el": "Δέχτηκε τον αντιπερισπασμό της 19ης Φεβρουαρίου και κράτησε ως το τέλος· παραδόθηκε στις 21 Φεβρουαρίου."
+   "full_en": "Ottoman positions at Koutselio",
+   "parent_en": "Ioannina Corps",
+   "origin_en": "The sector between Bizani and Kastritsa; Faik's division returned there after the counter-attack of 7 January (Trapmann).",
+   "role_en": "Underwent the diversion of 19 February and held to the end; surrendered on 21 February."
   },
   "tr_reserve": {
-   "full_el": "Εφεδρείες του Σώματος Ιωαννίνων",
-   "parent_el": "Σώμα Ιωαννίνων",
-   "role_el": "Στις 20 Φεβρουαρίου, με την Ταξιαρχία Μετσόβου να πιέζει από τα βορειοανατολικά, ο Εσάτ τις κράτησε πίσω και δεν τις έριξε στο δυτικό πλευρό που έσπαγε.",
-   "strength_el": "Τον Ιανουάριο η γενική εφεδρεία ήταν δύο τάγματα, το 23ο Τάγμα Κυνηγών και το τάγμα Ρεντίφ των Ιωαννίνων (Τράπμαν)· για τον Φεβρουάριο δεν δίνεται αριθμός",
-   "origin_el": "Μονάδες της φρουράς των Ιωαννίνων· το τάγμα Ρεντίφ των Ιωαννίνων είχε μείνει στην πόλη από την αρχή του πολέμου και το 23ο Τάγμα Κυνηγών ήταν η μόνιμη φρουρά της (Τράπμαν)."
+   "full_en": "Reserves of the Ioannina Corps",
+   "parent_en": "Ioannina Corps",
+   "role_en": "On 20 February, with the Metsovo Brigade pressing from the north-east, Esat held them back and did not throw them onto the western flank that was breaking.",
+   "strength_en": "In January the general reserve was two battalions, the 23rd Rifle Battalion and the Ioannina Redif Battalion (Trapmann); no figure is given for February",
+   "origin_en": "Units of the Ioannina garrison; the Ioannina Redif Battalion had remained in the city since the start of the war and the 23rd Rifle Battalion was its permanent garrison (Trapmann)."
   },
   "tr_envoys": {
-   "full_el": "Οι απεσταλμένοι του Εσάτ πασά",
-   "parent_el": "Στρατηγείο του Σώματος Ιωαννίνων",
-   "strength_el": "Ο υπολοχαγός Ρεούφ και ο ανθυπολοχαγός Ταλαάτ, με τον επίσκοπο Δωδώνης",
-   "role_el": "Γύρω στις 11 το βράδυ της 20ής Φεβρουαρίου έφεραν στον Άγιο Ιωάννη επιστολή των προξένων και του Εσάτ ότι η φρουρά ζητούσε να παραδοθεί. Γύρω στις 4 τα ξημερώματα έφτασαν στο Χάνι Εμίν Αγά.",
-   "commander_el": "Υπολοχαγός Ρεούφ, ο ανώτερος στον βαθμό από τους δύο αξιωματικούς",
-   "origin_el": "Ήρθαν από τα Ιωάννινα, από το στρατηγείο του Εσάτ, το βράδυ της 20ής Φεβρουαρίου, μαζί με τον επίσκοπο Δωδώνης, με επιστολή των προξένων και του Εσάτ."
+   "full_en": "Esat Pasha's envoys",
+   "parent_en": "Headquarters of the Ioannina Corps",
+   "strength_en": "Lieutenant Reuf and Second Lieutenant Talat, with the Bishop of Dodona",
+   "role_en": "At about 11 on the night of 20 February they brought to Agios Ioannis a letter from the consuls and Esat stating that the garrison was asking to surrender. At about 4 in the morning they arrived at the Emin Aga inn.",
+   "commander_en": "Lieutenant Reuf, the senior in rank of the two officers",
+   "origin_en": "They came from Ioannina, from Esat's headquarters, on the evening of 20 February, together with the Bishop of Dodona, with a letter from the consuls and Esat."
   },
   "gr_evz10": {
-   "role_el": "Στις 21 Φεβρουαρίου παρέλαβε το οχυρό του Μπιζανίου, όπου παραδόθηκαν 5.700 άνδρες.",
-   "strength_el": "≈ 1.000 άνδρες (η κανονική σύνθεση ενός τάγματος)",
-   "origin_el": "Εφεδρικό τάγμα ευζώνων από την επιστράτευση του Σεπτεμβρίου 1912· πολεμούσε στην Ήπειρο από την αρχή του πολέμου, στο Γρίμποβο και στα Πέντε Πηγάδια (ΓΕΣ).",
-   "parent_el": "2ο Σύνταγμα Ευζώνων, 8η Μεραρχία (συνταγματάρχης Δημήτριος Ματθαιόπουλος)· το σύνταγμα σχηματίστηκε στις 23 Ιανουαρίου 1913 από τα τέσσερα ευζωνικά τάγματα της μεραρχίας, ανάμεσά τους το 10ο (ΓΕΣ)"
+   "role_en": "On 21 February it took over the Bizani fort, where 5,700 men surrendered.",
+   "strength_en": "≈ 1,000 men (the standard establishment of a battalion)",
+   "origin_en": "A reserve Evzone battalion from the mobilisation of September 1912; it had been fighting in Epirus since the start of the war, at Grimpovo and Pente Pigadia (Hellenic Army General Staff).",
+   "parent_en": "2nd Evzone Regiment, 8th Division (Colonel Dimitrios Matthaiopoulos); the regiment was formed on 23 January 1913 from the division's four Evzone battalions, among them the 10th (Hellenic Army General Staff)"
   }
  }
 }

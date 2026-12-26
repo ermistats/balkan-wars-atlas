@@ -4,7 +4,7 @@
   {
    "id": "w_bizani",
    "kind": "fort",
-   "name_el": "Οχυρό Μπιζανίου (Μεγάλο Μπιζάνι)",
+   "name_en": "Bizani fort (Great Bizani)",
    "side": "turkish",
    "lon": 20.8911,
    "lat": 39.5668,
@@ -12,16 +12,16 @@
    "size_m": 600,
    "face_deg": 190,
    "material": "concrete",
-   "guns_el": "Την ημέρα της γενικής επίθεσης περίπου 50 από τα 102 πυροβόλα της οχυρής θέσης ήταν στο Μπιζάνι, κατά την αναφορά του διαδόχου. Ο Τράπμαν σημειώνει τρεις πυροβολαρχίες στην κορυφή του Μεγάλου Μπιζανίου.",
-   "built_el": "Σε σχέδια της γερμανικής στρατιωτικής αποστολής του φον ντερ Γκολτς. Ο Γκολτς ήρθε στα Ιωάννινα το 1909. Τα μόνιμα έργα από σκυρόδεμα χτίστηκαν από το 1909–1910 ως το 1912, με συμπληρώσεις και στη διάρκεια του πολέμου.",
-   "garrison_el": "Στο Μπιζάνι παραδόθηκαν 5.700 άνδρες. Κατά τον Τράπμαν, από τους 1.200 πυροβολητές της οχυρής θέσης είχαν μείνει μόνο 107 τη μέρα της παράδοσης.",
-   "desc_el": "Το κύριο οχυρό της θέσης των Ιωαννίνων, στην κορυφή του Μπιζανίου (858 μ.). Ήταν μια σειρά από τσιμεντένια πυροβολεία σε τόξο, με καταφύγια, στοές, δεξαμενές, συρματοπλέγματα και προβολείς. Τα περισσότερα πυροβόλα έβλεπαν νότια, προς τον δρόμο από την Άρτα και την Πρέβεζα.",
+   "guns_en": "On the day of the general attack about 50 of the 102 guns of the fortified position were at Bizani, according to the Crown Prince's report. Trapmann notes three batteries on the summit of Great Bizani.",
+   "built_en": "To the plans of von der Goltz's German military mission. Goltz came to Ioannina in 1909. The permanent concrete works were built from 1909–1910 to 1912, with additions also during the war.",
+   "garrison_en": "At Bizani 5,700 men surrendered. According to Trapmann, of the 1,200 gunners of the fortified position only 107 were left on the day of the surrender.",
+   "desc_en": "The main fort of the Ioannina position, on the summit of Bizani (858 m). It was a series of concrete gun emplacements in an arc, with shelters, galleries, cisterns, barbed-wire entanglements and searchlights. Most of the guns faced south, towards the road from Arta and Preveza.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "greek",
-     "note_el": "Παραδόθηκε τα ξημερώματα της 21ης Φεβρουαρίου και το παρέλαβε το 10ο Τάγμα Ευζώνων. Εκεί παραδόθηκαν 5.700 άνδρες."
+     "note_en": "Surrendered in the early hours of 21 February and was taken over by the 10th Evzone Battalion. 5,700 men surrendered there."
     }
    ],
    "certain": true,
@@ -30,7 +30,7 @@
   {
    "id": "w_little_bizani",
    "kind": "redoubt",
-   "name_el": "Μικρό Μπιζάνι (το στήριγμα)",
+   "name_en": "Little Bizani (the strongpoint)",
    "side": "turkish",
    "lon": 20.9058,
    "lat": 39.5619,
@@ -38,23 +38,23 @@
    "size_m": 150,
    "face_deg": 160,
    "material": "mixed",
-   "guns_el": "Κατά τον Τράπμαν, κοντά του υπήρχαν τέσσερα παλιά πεδινά Κρουπ, τέσσερα πυροβόλα των 15 εκ. (από τα οποία τα τρία είχαν αχρηστευθεί) και δύο ταχυβόλα πεδινά.",
-   "desc_el": "Το στήριγμα στο Μικρό Μπιζάνι, ανατολικά από το κύριο οχυρό. Στις 7 Ιανουαρίου οι εύζωνοι έφτασαν περίπου 550 μ. από αυτό. Ο Βεχήπ μπέης διέταξε να το εγκαταλείψουν, αλλά ύστερα ανακάλεσε τη διαταγή.",
+   "guns_en": "According to Trapmann, near it there were four old Krupp field guns, four 15 cm guns (of which three had been put out of action) and two quick-firing field guns.",
+   "desc_en": "The strongpoint on Little Bizani, east of the main fort. On 7 January the Evzones got to within about 550 m of it. Vehib Bey ordered it to be abandoned, but then revoked the order.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "greek",
-     "note_el": "Παραδόθηκε μαζί με όλη την οχυρή θέση στις 21 Φεβρουαρίου."
+     "note_en": "Surrendered together with the whole fortified position on 21 February."
     }
    ],
    "certain": false,
-   "src": "Trapmann (περιγραφή και χάρτης)· θέση στην κορυφή 710 μ. του OSM"
+   "src": "Trapmann (description and map); position on the 710 m peak in OSM"
   },
   {
    "id": "w_saint_elias",
    "kind": "redoubt",
-   "name_el": "Θέσεις του Προφήτη Ηλία",
+   "name_en": "Prophitis Ilias positions",
    "side": "turkish",
    "lon": 20.9296,
    "lat": 39.5445,
@@ -62,135 +62,135 @@
    "size_m": 200,
    "face_deg": 160,
    "material": "earth",
-   "garrison_el": "Δύο τάγματα της μικτής μεραρχίας του Χουσνή Τζαβίτ, κατά τον Τράπμαν.",
-   "desc_el": "Οθωμανική προκεχωρημένη θέση στα υψώματα του Προφήτη Ηλία, νοτιοανατολικά του Μπιζανίου. Στις 7 Ιανουαρίου την κανονιοβόλησαν τα ελληνικά πυροβόλα από την Κανέτα, και οι υπερασπιστές της απωθήθηκαν.",
+   "garrison_en": "Two battalions of Hüsnü Djavid's mixed division, according to Trapmann.",
+   "desc_en": "An Ottoman advanced position on the Prophitis Ilias heights, south-east of Bizani. On 7 January the Greek guns at Kaneta bombarded it, and its defenders were driven back.",
    "fate": [
     {
      "step": 4,
      "state": "captured",
      "by": "greek",
-     "note_el": "Οι Οθωμανοί απωθήθηκαν από τα υψώματα στην επίθεση της 7ης Ιανουαρίου."
+     "note_en": "The Ottomans were driven from the heights in the attack of 7 January."
     }
    ],
    "certain": false,
-   "src": "Trapmann· θέση στο εκκλησάκι του Προφήτη Ηλία (OSM)"
+   "src": "Trapmann; position at the chapel of Prophitis Ilias (OSM)"
   },
   {
    "id": "w_kastritsa",
    "kind": "fort",
-   "name_el": "Οχυρό Καστρίτσας",
+   "name_en": "Kastritsa fort",
    "side": "turkish",
    "at": "kastritsa",
    "shape": "irregular",
    "size_m": 300,
    "face_deg": 135,
    "material": "mixed",
-   "built_el": "Μέρος της οχύρωσης των Ιωαννίνων που έγινε με σχέδια της γερμανικής αποστολής, από το 1909 ως το 1912.",
-   "desc_el": "Το δεύτερο μεγάλο οχυρό της θέσης, στον λόφο της Καστρίτσας (770 μ.) πάνω από τη λίμνη. Κάλυπτε την ανατολική πλευρά, τον κάμπο του Κουτσελιού και τον δρόμο του Μετσόβου. Στις 20 Φεβρουαρίου αποκόπηκε μαζί με το Μπιζάνι.",
+   "built_en": "Part of the fortification of Ioannina carried out to the plans of the German mission, from 1909 to 1912.",
+   "desc_en": "The second large fort of the position, on the hill of Kastritsa (770 m) above the lake. It covered the eastern side, the Koutselio plain and the Metsovo road. On 20 February it was cut off together with Bizani.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "greek",
-     "note_el": "Παραδόθηκε με το πρωτόκολλο της 21ης Φεβρουαρίου."
+     "note_en": "Surrendered under the protocol of 21 February."
     }
    ],
    "certain": false,
-   "src": "en.wiki Battle of Bizani; el.wiki· κορυφή Λόφος Καστρίτσας (OSM)"
+   "src": "en.wiki Battle of Bizani; el.wiki; Kastritsa hill summit (OSM)"
   },
   {
    "id": "w_manoliasa",
    "kind": "redoubt",
-   "name_el": "Θέσεις Μανωλιάσας",
+   "name_en": "Manoliasa positions",
    "side": "turkish",
    "at": "manoliasa",
    "shape": "irregular",
    "size_m": 250,
    "face_deg": 200,
    "material": "earth",
-   "desc_el": "Οχυρωμένα υψώματα στο στενό της Μανωλιάσας, στο δυτικό άκρο της γραμμής. Εδώ απέτυχε η ελληνική επίθεση του Δεκεμβρίου. Στις 20 Φεβρουαρίου τα χτύπησαν οι φάλαγγες του Μοσχόπουλου.",
+   "desc_en": "Fortified heights in the Manoliasa defile, at the western end of the line. The Greek attack of December failed here. On 20 February Moschopoulos's columns struck them.",
    "fate": [
     {
      "step": 7,
      "state": "captured",
      "by": "greek",
-     "note_el": "Κατά την αναφορά του διαδόχου, η Μανωλιάσα είχε πέσει ως τις 7 το πρωί της 20ής Φεβρουαρίου."
+     "note_en": "According to the Crown Prince's report, Manoliasa had fallen by 7 in the morning on 20 February."
     }
    ],
    "certain": false,
-   "src": "ΓΕΣ/ΔΙΣ; Trapmann (αναφορά του διαδόχου); en.wiki"
+   "src": "Hellenic Army History Directorate (GES/DIS); Trapmann (Crown Prince's report); en.wiki"
   },
   {
    "id": "w_tsouka",
    "kind": "redoubt",
-   "name_el": "Θέσεις Τσούκας",
+   "name_en": "Tsouka positions",
    "side": "turkish",
    "at": "tsouka",
    "shape": "irregular",
    "size_m": 250,
    "face_deg": 200,
    "material": "earth",
-   "desc_el": "Οχυρωμένα υψώματα της Μεγάλης Τσούκας, ανάμεσα στη Μανωλιάσα και το Μπιζάνι. Ήταν ο κύριος στόχος του δυτικού τμήματος στις 20 Φεβρουαρίου, και εδώ υποχώρησε πρώτη η οθωμανική γραμμή.",
+   "desc_en": "Fortified heights of Great Tsouka, between Manoliasa and Bizani. It was the main objective of the western section on 20 February, and here the Ottoman line gave way first.",
    "fate": [
     {
      "step": 7,
      "state": "captured",
      "by": "greek",
-     "note_el": "Η γραμμή υποχώρησε πρώτα στον τομέα της Τσούκας το πρωί της 20ής Φεβρουαρίου."
+     "note_en": "The line gave way first in the Tsouka sector on the morning of 20 February."
     }
    ],
    "certain": false,
-   "src": "ΓΕΣ/ΔΙΣ; en.wiki Battle of Bizani"
+   "src": "Hellenic Army History Directorate (GES/DIS); en.wiki Battle of Bizani"
   },
   {
    "id": "w_agnik",
    "kind": "battery",
-   "name_el": "Πυροβολεία Αγίου Νικολάου",
+   "name_en": "Agios Nikolaos gun emplacements",
    "side": "turkish",
    "at": "agios_nikolaos",
    "shape": "crescent",
    "size_m": 100,
    "face_deg": 220,
    "material": "earth",
-   "guns_el": "Κατά την αναφορά του διαδόχου, στη διάσπαση ανάμεσα στον Άγιο Νικόλαο και τη Σαδοβίστα πάρθηκαν 20 πυροβόλα.",
-   "desc_el": "Πυροβολεία στο ύψωμα του Αγίου Νικολάου, βορειοδυτικά του Μπιζανίου, πάνω από την κοιλάδα της Δωδώνης. Ήταν μέρος της δεύτερης γραμμής, που κάλυπτε τα Ιωάννινα από τα δυτικά.",
+   "guns_en": "According to the Crown Prince's report, 20 guns were taken in the breakthrough between Agios Nikolaos and Sadovista.",
+   "desc_en": "Gun emplacements on the height of Agios Nikolaos, north-west of Bizani, above the Dodona valley. They were part of the second line, which covered Ioannina from the west.",
    "fate": [
     {
      "step": 8,
      "state": "captured",
      "by": "greek",
-     "note_el": "Οι εύζωνοι πήραν τον Άγιο Νικόλαο και τη Ραψίστα το απόγευμα της 20ής Φεβρουαρίου."
+     "note_en": "The Evzones took Agios Nikolaos and Rapsista on the afternoon of 20 February."
     }
    ],
    "certain": false,
-   "src": "ΓΕΣ/ΔΙΣ; Trapmann (αναφορά του διαδόχου); bg.wiki"
+   "src": "Hellenic Army History Directorate (GES/DIS); Trapmann (Crown Prince's report); bg.wiki"
   },
   {
    "id": "w_dourouti",
    "kind": "redoubt",
-   "name_el": "Θέσεις Δουρούτης",
+   "name_en": "Dourouti positions",
    "side": "turkish",
    "at": "dourouti",
    "shape": "irregular",
    "size_m": 200,
    "face_deg": 240,
    "material": "earth",
-   "desc_el": "Οχυρωμένος λόφος δυτικά της Πεδινής, στη βόρεια άκρη της δεύτερης γραμμής. Μαζί με το Χιντζιρέλι ήταν από τους στόχους του δυτικού τμήματος στις 20 Φεβρουαρίου.",
+   "desc_en": "A fortified hill west of Pedini, at the northern edge of the second line. Together with Hintzireli it was among the objectives of the western section on 20 February.",
    "fate": [
     {
      "step": 8,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Οι υπερασπιστές συμπτύχθηκαν προς τον κάμπο των Ιωαννίνων το απόγευμα της 20ής Φεβρουαρίου."
+     "note_en": "The defenders fell back towards the Ioannina plain on the afternoon of 20 February."
     }
    ],
    "certain": false,
-   "src": "ΓΕΣ/ΔΙΣ; Trapmann (αναφορά του διαδόχου); bg.wiki"
+   "src": "Hellenic Army History Directorate (GES/DIS); Trapmann (Crown Prince's report); bg.wiki"
   },
   {
    "id": "w_line_west",
    "kind": "trench",
-   "name_el": "Οχυρωμένη γραμμή Μανωλιάσας – Τσούκας – Μπιζανίου",
+   "name_en": "Manoliasa – Tsouka – Bizani fortified line",
    "side": "turkish",
    "path": [
     [
@@ -211,22 +211,22 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Χαρακώματα με συρματοπλέγματα στη δυτική πλευρά της οχυρής ζώνης. Ο Τράπμαν τα βρήκε πρωτόγονα: χωρίς εγκάρσια αναχώματα και χωρίς κάλυψη από πάνω, με τεντωμένα συρματοπλέγματα μπροστά. Στις 20 Φεβρουαρίου η γραμμή έσπασε σε πέντε σημεία.",
+   "desc_en": "Trenches with barbed wire on the western side of the fortified zone. Trapmann found them primitive: without traverses and without overhead cover, with stretched barbed wire in front. On 20 February the line broke at five points.",
    "fate": [
     {
      "step": 7,
      "state": "captured",
      "by": "greek",
-     "note_el": "Η γραμμή υποχώρησε πρώτα στην Τσούκα και έσπασε σε πέντε σημεία."
+     "note_en": "The line gave way first at Tsouka and broke at five points."
     }
    ],
    "certain": false,
-   "src": "ΓΕΣ/ΔΙΣ; en.wiki; Trapmann (παράρτημα)· διαδρομή σχηματική"
+   "src": "Hellenic Army History Directorate (GES/DIS); en.wiki; Trapmann (appendix); schematic line"
   },
   {
    "id": "w_line_east",
    "kind": "trench",
-   "name_el": "Οχυρωμένη γραμμή Μπιζανίου – Κουτσελιού – Καστρίτσας",
+   "name_en": "Bizani – Koutselio – Kastritsa fortified line",
    "side": "turkish",
    "path": [
     [
@@ -247,22 +247,22 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Χαρακώματα και συρματοπλέγματα που ένωναν το Μπιζάνι με την Καστρίτσα, μέσα από το Μικρό Μπιζάνι και τον κάμπο του Κουτσελιού. Στις 19 Φεβρουαρίου εδώ έγινε ο αντιπερισπασμός του ελληνικού πεζικού, και η γραμμή κράτησε ως την παράδοση.",
+   "desc_en": "Trenches and barbed wire joining Bizani to Kastritsa, by way of Little Bizani and the Koutselio plain. On 19 February the diversion by the Greek infantry took place here, and the line held until the surrender.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "greek",
-     "note_el": "Παραδόθηκε με την υπόλοιπη οχυρή θέση στις 21 Φεβρουαρίου."
+     "note_en": "Surrendered with the rest of the fortified position on 21 February."
     }
    ],
    "certain": false,
-   "src": "el.wiki (τομέας Μπιζάνι–Κουτσελιό–Καστρίτσα); en.wiki· διαδρομή σχηματική"
+   "src": "el.wiki (Bizani–Koutselio–Kastritsa sector); en.wiki; schematic line"
   },
   {
    "id": "w_line_inner",
    "kind": "trench",
-   "name_el": "Δεύτερη γραμμή Βωτίβιστας – Αγίου Νικολάου – Δουρούτης",
+   "name_en": "Second line Votivista – Agios Nikolaos – Dourouti",
    "side": "turkish",
    "path": [
     [
@@ -279,35 +279,35 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Οθωμανικές θέσεις πίσω από τη Μανωλιάσα και την Τσούκα, που έκλειναν τον δρόμο από την κοιλάδα της Δωδώνης προς τα Ιωάννινα. Το απόγευμα της 20ής Φεβρουαρίου οι Οθωμανοί συμπτύχθηκαν προς τον κάμπο, και οι εύζωνοι πήραν τον Άγιο Νικόλαο.",
+   "desc_en": "Ottoman positions behind Manoliasa and Tsouka, which barred the road from the Dodona valley to Ioannina. On the afternoon of 20 February the Ottomans fell back towards the plain, and the Evzones took Agios Nikolaos.",
    "fate": [
     {
      "step": 8,
      "state": "captured",
      "by": "greek",
-     "note_el": "Οι εύζωνοι πήραν τον Άγιο Νικόλαο και τη Ραψίστα, ενώ οι υπερασπιστές της Δουρούτης συμπτύσσονταν."
+     "note_en": "The Evzones took Agios Nikolaos and Rapsista, while the defenders of Dourouti were falling back."
     }
    ],
    "certain": false,
-   "src": "bg.wiki; ΓΕΣ/ΔΙΣ; Trapmann· διαδρομή σχηματική"
+   "src": "bg.wiki; Hellenic Army History Directorate (GES/DIS); Trapmann; schematic line"
   },
   {
    "id": "w_driskos",
    "kind": "redoubt",
-   "name_el": "Θέσεις Δρίσκου",
+   "name_en": "Driskos positions",
    "side": "turkish",
    "at": "driskos",
    "shape": "irregular",
    "size_m": 200,
    "face_deg": 60,
    "material": "earth",
-   "desc_el": "Οθωμανικές θέσεις στο βουνό Δρίσκος, ανατολικά της λίμνης, που έκλειναν τον δρόμο του Μετσόβου. Τις είχαν ξαναπάρει οι Οθωμανοί στα τέλη Νοεμβρίου.",
+   "desc_en": "Ottoman positions on Mount Driskos, east of the lake, which barred the Metsovo road. The Ottomans had retaken them at the end of November.",
    "fate": [
     {
      "step": 6,
      "state": "captured",
      "by": "greek",
-     "note_el": "Στις 19 Φεβρουαρίου η Ταξιαρχία Μετσόβου κατέλαβε τον Δρίσκο και το Κοντοβράκι."
+     "note_en": "On 19 February the Metsovo Brigade seized Driskos and Kontovraki."
     }
    ],
    "certain": false,
@@ -316,7 +316,7 @@
   {
    "id": "w_castle_ioannina",
    "kind": "castle",
-   "name_el": "Κάστρο Ιωαννίνων (με το Ιτς Καλέ)",
+   "name_en": "Ioannina Castle (with the Its Kale)",
    "side": "turkish",
    "lon": 20.8604,
    "lat": 39.6712,
@@ -324,24 +324,23 @@
    "size_m": 600,
    "face_deg": 250,
    "material": "stone",
-   "built_el": "Βυζαντινό κάστρο, που το ξανάχτισε ο Αλής πασάς. Οι εργασίες του ολοκληρώθηκαν το 1815.",
-   "desc_el": "Το τειχισμένο κάστρο της πόλης πάνω στη χερσόνησο της λίμνης, με δύο ακροπόλεις: το Ιτς Καλέ στα νοτιοανατολικά και την ακρόπολη του Ασλάν πασά στα βορειοανατολικά. Βρισκόταν μέσα στην πόλη, πίσω από τη ζώνη των οχυρών.",
+   "built_en": "A Byzantine castle, rebuilt by Ali Pasha. His works on it were completed in 1815.",
+   "desc_en": "The walled castle of the city on the peninsula in the lake, with two citadels: the Its Kale in the south-east and the citadel of Aslan Pasha in the north-east. It lay inside the city, behind the zone of forts.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "greek",
-     "note_el": "Η πόλη παραδόθηκε στις 21 Φεβρουαρίου. Στις 9 το πρωί μπήκε το Σύνταγμα Ιππικού Ηπείρου."
+     "note_en": "The city surrendered on 21 February. At 9 in the morning the Epirus Cavalry Regiment entered."
     }
    ],
    "certain": true,
-   "src": "OSM relation 3359316, 3364724; el.wiki Κάστρο Ιωαννίνων"
+   "src": "OSM relation 3359316, 3364724; el.wiki Ioannina Castle"
   }
  ],
- "notes_el": "Θέσεις. Το οχυρό του Μπιζανίου μπαίνει στο κέντρο των τεσσάρων τσιμεντένιων πυροβολείων που σώζονται και είναι καταγεγραμμένα στον ελεύθερο χάρτη Όπεν Στριτ Μαπ ως «Οχυρά Μπιζανίου» (διατηρητέο μνημείο), περίπου 1,2 χλμ. ανατολικά από το σημείο του Μπιζανίου στην ιστορία. Δείχνεται ως ένα τόξο περίπου 600 μ., γιατί έτσι το περιγράφουν οι πηγές (ημικυκλικό τόξο με τα πυροβόλα στραμμένα κυρίως νότια). Η κάτοψη κάθε πυροβολείου δεν αποδίδεται. Το Κάστρο Ιωαννίνων δίνεται με το κέντρο και τη διάσταση του περιβόλου του στον ίδιο χάρτη. Κατά προσέγγιση: το Μικρό Μπιζάνι (ο Τράπμαν το βάζει ανατολικά από το Μεγάλο Μπιζάνι, πίσω από μια ρεματιά, και εδώ μπαίνει στην κορυφή των 710 μ. του χάρτη), τα υψώματα του Προφήτη Ηλία (ο Τράπμαν δεν δίνει θέση· μπαίνουν στο ομώνυμο εκκλησάκι νοτιοανατολικά του Μπιζανίου, στον δρόμο της προέλασης της 7ης Ιανουαρίου προς τα Κυπαρίσσια), το οχυρό της Καστρίτσας (στην κορυφή του λόφου, χωρίς γνωστή κάτοψη), καθώς και οι θέσεις της Μανωλιάσας, της Τσούκας, του Αγίου Νικολάου, της Δουρούτης και του Δρίσκου, που μπαίνουν στα σημεία της ιστορίας, τα περισσότερα επίσης κατά προσέγγιση. Οι τρεις γραμμές χαρακωμάτων είναι σχηματικές: ακολουθούν τα σημεία της ιστορίας, γιατί καμία πηγή δεν δίνει τη διαδρομή τους. Τα συρματοπλέγματα αναφέρονται από όλες τις πηγές, όμως χωρίς διαδρομή, γι' αυτό περιγράφονται μέσα στις γραμμές και δεν σχεδιάζονται χωριστά. Το μέγεθος, ο προσανατολισμός και το υλικό των μικρότερων θέσεων είναι εκτιμήσεις. Οι πηγές λένε μόνο ότι υπήρχαν «πέντε μικρότερα οχυρά» στα δυτικά και βορειοδυτικά. Δεν εντοπίστηκαν: το οχυρό Χιντζιρέλι (ο ΓΕΣ γράφει ότι κρατούσε ακόμη μαζί με το Μπιζάνι και την Καστρίτσα), το Κοντοβράκι (κατά τον χάρτη του Τράπμαν το κρατούσαν δύο τάγματα ρεντίφ), η Σαδοβίστα (ίσως η Βωτίβιστα) και οι θέσεις Μάρμαρα και Γαρδίκι, που αναφέρει η «Εφημερίδα των Συντακτών». Διαφωνίες. Κατασκευή: σχέδια του Γκολτς για τα Ιωάννινα πριν από το 1897, υπόμνημα του Γκολτς το 1909 και έργα τα επόμενα χρόνια («Εφημερίδα των Συντακτών»)· έναρξη τον Μάιο του 1910 με 600 απολυμένους στρατιώτες («Εξερευνώντας την Ελλάδα»)· 1909–1912 και στη διάρκεια του πολέμου (τουριστικός οδηγός των Ιωαννίνων). Η τουρκική και η αγγλική Βικιπαίδεια ονομάζουν τον Γκολτς πότε Κόλμαρ και πότε Ρούντιγκερ. Πυροβόλα: 102 (αγγλική Βικιπαίδεια, αναφορά του διαδόχου), 112 (ΓΕΣ), 128 σε 21 πυροβολαρχίες (τουρκική Βικιπαίδεια)· 108 παραδόθηκαν. Τέλος των οχυρών: η αγγλική Βικιπαίδεια γράφει πότε ότι οι φρουρές τα εγκατέλειψαν με τη νύχτα της 20ής, πότε ότι αντιστάθηκαν ως την παράδοση. Η ιστορία ακολουθεί το δεύτερο (το Μπιζάνι παραδόθηκε το πρωί της 21ης). Ο Άγιος Νικόλαος, η Δουρούτη και η Μανωλιάσα είχαν πέσει «ως τις 7 το πρωί» κατά την αναφορά του διαδόχου. Ο ΓΕΣ βάζει την κατάληψη του Αγίου Νικολάου γύρω στο μεσημέρι, ενώ η ιστορία τη βάζει το απόγευμα, στο βήμα 8. Αιχμάλωτοι της νύχτας: 37 αξιωματικοί και 935 στρατιώτες στην ιστορία, 35 αξιωματικοί στην τουρκική Βικιπαίδεια. Τα δύο τάγματα στον Προφήτη Ηλία και το στήριγμα του Μικρού Μπιζανίου προέρχονται μόνο από τον Τράπμαν.",
  "sources": [
   {
-   "title": "OpenStreetMap: Οχυρά Μπιζανίου (relation 17039677)",
+   "title": "OpenStreetMap: Bizani forts (relation 17039677)",
    "url": "https://www.openstreetmap.org/relation/17039677"
   },
   {
@@ -349,7 +348,7 @@
    "url": "https://www.wikidata.org/wiki/Q56397983"
   },
   {
-   "title": "OpenStreetMap: Κάστρο Ιωαννίνων (relation 3359316)",
+   "title": "OpenStreetMap: Ioannina Castle (relation 3359316)",
    "url": "https://www.openstreetmap.org/relation/3359316"
   },
   {
@@ -357,23 +356,23 @@
    "url": "https://en.wikipedia.org/wiki/Battle_of_Bizani"
   },
   {
-   "title": "Μάχη του Μπιζανίου (el.wiki)",
-   "url": "https://el.wikipedia.org/wiki/Μάχη_του_Μπιζανίου"
+   "title": "Battle of Bizani (el.wiki)",
+   "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%AC%CF%87%CE%B7_%CF%84%CE%BF%CF%85_%CE%9C%CF%80%CE%B9%CE%B6%CE%B1%CE%BD%CE%AF%CE%BF%CF%85"
   },
   {
    "title": "Bizani Muharebesi (tr.wiki)",
    "url": "https://tr.wikipedia.org/wiki/Bizani_Muharebesi"
   },
   {
-   "title": "Битка при Бизани (bg.wiki)",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Бизани"
+   "title": "Bitka pri Bizani (bg.wiki)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%91%D0%B8%D0%B7%D0%B0%D0%BD%D0%B8"
   },
   {
-   "title": "Κάστρο Ιωαννίνων (el.wiki)",
-   "url": "https://el.wikipedia.org/wiki/Κάστρο_Ιωαννίνων"
+   "title": "Ioannina Castle (el.wiki)",
+   "url": "https://el.wikipedia.org/wiki/%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD"
   },
   {
-   "title": "ΓΕΣ/ΔΙΣ, Συνοπτική ιστορία των Βαλκανικών Πολέμων 1912–1913",
+   "title": "Hellenic Army History Directorate (GES/DIS), Concise history of the Balkan Wars 1912–1913",
    "url": "https://archive.org/details/u-1912-1913"
   },
   {
@@ -381,15 +380,15 @@
    "url": "https://archive.org/details/greekstriumphan00trap"
   },
   {
-   "title": "Travel Ioannina: Οχυρά Μπιζανίου",
+   "title": "Travel Ioannina: Bizani forts",
    "url": "https://www.travelioannina.com/en/sights/ocura-10/17-ocura-mpizaniou"
   },
   {
-   "title": "Exploring Greece: Τα οχυρά του Μπιζανίου",
+   "title": "Exploring Greece: The forts of Bizani",
    "url": "https://exploringgreece.tv/?p=13939"
   },
   {
-   "title": "Εφημερίδα των Συντακτών: για τα οχυρά του Μπιζανίου",
+   "title": "Efimerida ton Syntakton: on the forts of Bizani",
    "url": "https://www.efsyn.gr/?p=913399"
   }
  ]

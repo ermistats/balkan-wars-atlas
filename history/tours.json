@@ -1,24 +1,19 @@
 {
  "version": 1,
- "note": "Guided story tours (ui/js/tours.js). Dates are Old Style (Julian); Gregorian = OS + 13 days. Built by tours generator; ids validated against events.json, dossiers.json, advances.geojson, stages.json.",
+ "note": "Guided story tours (ui/js/tours.js). Dates are Old Style (Julian); Gregorian = OS + 13 days.",
  "tours": [
   {
    "id": "first_war_12",
    "main": true,
    "war": "1",
    "title_en": "The First Balkan War in 12 moments",
-   "title_el": "Ο Α΄ Βαλκανικός Πόλεμος σε 12 στιγμές",
    "subtitle_en": "October 1912 – May 1913",
-   "subtitle_el": "Οκτώβριος 1912 – Μάιος 1913",
    "cover_en": "Four small kingdoms against an empire. In eight months the Balkan League drove the Ottomans almost out of Europe: follow the war from the first shots in Montenegro to the Treaty of London.",
-   "cover_el": "Τέσσερα μικρά βασίλεια απέναντι σε μια αυτοκρατορία. Σε οκτώ μήνες η Βαλκανική Συμμαχία έδιωξε σχεδόν ολόκληρη την Οθωμανική Αυτοκρατορία από την Ευρώπη: από τους πρώτους πυροβολισμούς στο Μαυροβούνιο ως τη Συνθήκη του Λονδίνου.",
    "steps": [
     {
      "date_os": "1912-09-25",
      "title_en": "Montenegro fires first",
-     "title_el": "Το Μαυροβούνιο ανοίγει πυρ",
      "text_en": "King Nicholas I of Montenegro did not wait for his allies. His army crossed the border around Podgorica and struck toward Shkodër, the great prize of the north. Within days Serbia, Bulgaria and Greece followed.",
-     "text_el": "Ο βασιλιάς Νικόλαος Α΄ του Μαυροβουνίου δεν περίμενε τους συμμάχους του. Ο στρατός του πέρασε τα σύνορα γύρω από την Ποδγορίτσα και κινήθηκε προς τη Σκόδρα, το μεγάλο έπαθλο του βορρά. Μέσα σε λίγες μέρες ακολούθησαν η Σερβία, η Βουλγαρία και η Ελλάδα.",
      "focus": {
       "place_keys": [
        "podgorica",
@@ -31,9 +26,7 @@
     {
      "date_os": "1912-10-09",
      "title_en": "Sarantaporo: the gate to Macedonia",
-     "title_el": "Σαραντάπορο: η πύλη της Μακεδονίας",
      "text_en": "Crown Prince Constantine led the Army of Thessaly from Larissa into the mountains. At the pass of Sarantaporo the Ottoman defenders, outflanked through Servia, abandoned their lines in the night. The road into Macedonia lay open.",
-     "text_el": "Ο διάδοχος Κωνσταντίνος οδήγησε τη Στρατιά Θεσσαλίας από τη Λάρισα στα βουνά. Στο Σαραντάπορο οι Οθωμανοί, υπερφαλαγγισμένοι από τα Σέρβια, εγκατέλειψαν τις θέσεις τους μέσα στη νύχτα. Ο δρόμος για τη Μακεδονία άνοιξε.",
      "focus": {
       "place_keys": [
        "sarantaporo",
@@ -50,9 +43,7 @@
     {
      "date_os": "1912-10-10",
      "title_en": "Kirk Kilisse: the Thracian front breaks",
-     "title_el": "Σαράντα Εκκλησιές: σπάει το μέτωπο της Θράκης",
      "text_en": "In Thrace the Bulgarian 1st and 3rd Armies under Vasil Kutinchev and Radko Dimitriev fell on the Ottoman Eastern Army. At Kirk Kilisse the defence of Mahmud Muhtar Pasha collapsed into a panicked retreat toward the south.",
-     "text_el": "Στη Θράκη η 1η και η 3η βουλγαρική στρατιά, με τον Βασίλ Κουτίντσεφ και τον Ράντκο Ντιμιτρίεφ, χτύπησαν την οθωμανική Ανατολική Στρατιά. Στις Σαράντα Εκκλησιές η άμυνα του Μαχμούτ Μουχτάρ πασά κατέρρευσε σε άτακτη υποχώρηση προς τα νότια.",
      "focus": {
       "place_keys": [
        "kirklareli",
@@ -68,9 +59,7 @@
     {
      "date_os": "1912-10-11",
      "title_en": "Kumanovo: Serbia wins its battle",
-     "title_el": "Κουμάνοβο: η νίκη της Σερβίας",
      "text_en": "Zeki Pasha attacked the Serbian 1st Army of Crown Prince Alexander north of Skopje, hoping to catch it before it deployed. After two days of fighting at Kumanovo the Vardar Army broke, and Skopje fell without a fight.",
-     "text_el": "Ο Ζεκί πασάς επιτέθηκε στην 1η σερβική στρατιά του διαδόχου Αλεξάνδρου βόρεια των Σκοπίων, ελπίζοντας να την αιφνιδιάσει. Μετά από δύο μέρες μάχης στο Κουμάνοβο η Στρατιά του Βαρδάρη διαλύθηκε και τα Σκόπια παραδόθηκαν αμαχητί.",
      "focus": {
       "place_keys": [
        "kumanovo",
@@ -86,9 +75,7 @@
     {
      "date_os": "1912-10-17",
      "title_en": "Lule Burgas: the largest battle in Europe",
-     "title_el": "Λουλεμπουργάς: η μεγαλύτερη μάχη στην Ευρώπη",
      "text_en": "On a front of some fifty kilometres from Lule Burgas to Bunar Hisar, the Bulgarians fought the regrouped army of Abdullah Pasha for five days. It was the largest battle fought in Europe between 1870 and 1914, and it ended with the Ottomans falling back to the Çatalca lines before Constantinople.",
-     "text_el": "Σε μέτωπο περίπου πενήντα χιλιομέτρων, από τον Λουλεμπουργά ως το Μπουναρχισάρ, οι Βούλγαροι πολέμησαν πέντε μέρες τη στρατιά του Αμπντουλάχ πασά. Ήταν η μεγαλύτερη μάχη στην Ευρώπη από το 1870 ως το 1914 και τελείωσε με την υποχώρηση των Οθωμανών στις γραμμές της Τσατάλτζας, μπροστά στην Κωνσταντινούπολη.",
      "focus": {
       "place_keys": [
        "luleburgaz",
@@ -105,9 +92,7 @@
     {
      "date_os": "1912-10-26",
      "title_en": "Thessaloniki surrenders",
-     "title_el": "Η Θεσσαλονίκη παραδίδεται",
      "text_en": "After the victory at Giannitsa the Greek army stood before Thessaloniki. Hasan Tahsin Pasha signed the surrender to the Greeks on the feast of Saint Demetrius, the city's patron, hours before a Bulgarian division arrived from the north.",
-     "text_el": "Μετά τη νίκη στα Γιαννιτσά ο ελληνικός στρατός βρέθηκε μπροστά στη Θεσσαλονίκη. Ο Χασάν Ταχσίν πασάς υπέγραψε την παράδοση στους Έλληνες ανήμερα του Αγίου Δημητρίου, πολιούχου της πόλης, λίγες ώρες πριν φτάσει μια βουλγαρική μεραρχία από τον βορρά.",
      "focus": {
       "place_keys": [
        "thessaloniki",
@@ -124,9 +109,7 @@
     {
      "date_os": "1912-11-04",
      "title_en": "Çatalca: the walls hold",
-     "title_el": "Τσατάλτζα: οι γραμμές αντέχουν",
      "text_en": "The Bulgarians hurled their exhausted, cholera-stricken army at the Çatalca lines, the last defence of Constantinople. Nazım Pasha's guns and the warships in the Sea of Marmara stopped them. The Ottoman capital was saved.",
-     "text_el": "Οι Βούλγαροι έριξαν τον εξαντλημένο, χτυπημένο από χολέρα στρατό τους στις γραμμές της Τσατάλτζας, την τελευταία άμυνα της Κωνσταντινούπολης. Τα πυροβόλα του Ναζίμ πασά και τα πολεμικά στην Προποντίδα τους σταμάτησαν. Η οθωμανική πρωτεύουσα σώθηκε.",
      "focus": {
       "place_keys": [
        "catalca",
@@ -142,9 +125,7 @@
     {
      "date_os": "1912-12-03",
      "title_en": "Elli: the Averof rules the Aegean",
-     "title_el": "Έλλη: ο Αβέρωφ κυριαρχεί στο Αιγαίο",
      "text_en": "The Ottoman fleet sailed out of the Dardanelles to break the Greek blockade. Rear Admiral Pavlos Kountouriotis signalled independent action and drove the cruiser Averof alone at full speed across their line. The Ottoman ships turned back into the strait.",
-     "text_el": "Ο οθωμανικός στόλος βγήκε από τα Δαρδανέλλια για να σπάσει τον ελληνικό αποκλεισμό. Ο υποναύαρχος Παύλος Κουντουριώτης σήκωσε το σήμα της ανεξάρτητης ενέργειας και όρμησε μόνος με τον Αβέρωφ ολοταχώς πάνω στη γραμμή τους. Τα οθωμανικά πλοία γύρισαν πίσω στα Στενά.",
      "focus": {
       "place_keys": [
        "dardanelles",
@@ -157,9 +138,7 @@
     {
      "date_os": "1913-02-21",
      "title_en": "Ioannina falls",
-     "title_el": "Η πτώση των Ιωαννίνων",
      "text_en": "For three months the forts of Bizani had held the Greek Army of Epirus. Constantine, now in command, feinted in the east and broke through in the west; Esat Pasha surrendered Ioannina and its whole garrison.",
-     "text_el": "Επί τρεις μήνες τα οχυρά του Μπιζανίου κρατούσαν τη Στρατιά της Ηπείρου. Ο Κωνσταντίνος, πλέον επικεφαλής, έκανε αντιπερισπασμό στα ανατολικά και διέσπασε το μέτωπο στα δυτικά· ο Εσάτ πασάς παρέδωσε τα Ιωάννινα με όλη τη φρουρά.",
      "focus": {
       "place_keys": [
        "ioannina",
@@ -175,9 +154,7 @@
     {
      "date_os": "1913-03-13",
      "title_en": "Adrianople falls",
-     "title_el": "Η πτώση της Αδριανούπολης",
      "text_en": "After five months of siege, Bulgarian and Serbian troops stormed the forts of Adrianople. Şükrü Pasha surrendered the city, the old Ottoman capital in Europe, and with it the war in Thrace was decided.",
-     "text_el": "Μετά από πέντε μήνες πολιορκίας, βουλγαρικά και σερβικά στρατεύματα κατέλαβαν με έφοδο τα οχυρά της Αδριανούπολης. Ο Σουκρή πασάς παρέδωσε την πόλη, την παλιά οθωμανική πρωτεύουσα στην Ευρώπη, και ο πόλεμος στη Θράκη κρίθηκε.",
      "focus": {
       "place_keys": [
        "edirne"
@@ -193,9 +170,7 @@
     {
      "date_os": "1913-04-09",
      "title_en": "Scutari: a victory the Powers took away",
-     "title_el": "Σκόδρα: μια νίκη που πήραν οι Δυνάμεις",
      "text_en": "Essad Pasha Toptani surrendered Shkodër to the Montenegrins after a six-month siege. But the Great Powers had already given the town to the new Albania, and their warships off the coast forced Nicholas I to hand it over within weeks.",
-     "text_el": "Ο Εσάτ πασάς Τοπτάνι παρέδωσε τη Σκόδρα στους Μαυροβούνιους μετά από έξι μήνες πολιορκίας. Οι Μεγάλες Δυνάμεις όμως είχαν ήδη δώσει την πόλη στη νέα Αλβανία, και τα πολεμικά τους στα ανοιχτά ανάγκασαν τον Νικόλαο Α΄ να την παραδώσει μέσα σε λίγες εβδομάδες.",
      "focus": {
       "place_keys": [
        "shkoder",
@@ -211,9 +186,7 @@
     {
      "date_os": "1913-05-17",
      "title_en": "The Treaty of London",
-     "title_el": "Η Συνθήκη του Λονδίνου",
      "text_en": "In London the Ottoman Empire gave up everything west of a line from Enos on the Aegean to Midia on the Black Sea. The allies had won, but they could not agree how to divide Macedonia, and the peace held for barely a month.",
-     "text_el": "Στο Λονδίνο η Οθωμανική Αυτοκρατορία παραχώρησε ό,τι βρισκόταν δυτικά μιας γραμμής από την Αίνο στο Αιγαίο ως τη Μήδεια στον Εύξεινο. Οι σύμμαχοι νίκησαν, αλλά δεν μπορούσαν να συμφωνήσουν πώς θα μοιράσουν τη Μακεδονία, και η ειρήνη κράτησε μόλις έναν μήνα.",
      "focus": {
       "place_keys": [
        "enez",
@@ -231,18 +204,13 @@
    "id": "race_thessaloniki",
    "war": "1",
    "title_en": "The race for Thessaloniki",
-   "title_el": "Ο αγώνας δρόμου για τη Θεσσαλονίκη",
    "subtitle_en": "Greeks and Bulgarians race for the great port, October 1912",
-   "subtitle_el": "Έλληνες και Βούλγαροι τρέχουν για το μεγάλο λιμάνι, Οκτώβριος 1912",
    "cover_en": "Allies on paper, rivals in fact: while Constantine's army fought its way north from Thessaly, a Bulgarian division hurried down the Struma. Whoever entered Thessaloniki first was likely to keep it.",
-   "cover_el": "Σύμμαχοι στα χαρτιά, αντίπαλοι στην πράξη: ενώ ο στρατός του Κωνσταντίνου ανέβαινε μαχόμενος από τη Θεσσαλία, μια βουλγαρική μεραρχία κατέβαινε βιαστικά τον Στρυμόνα. Όποιος έμπαινε πρώτος στη Θεσσαλονίκη θα την κρατούσε.",
    "steps": [
     {
      "date_os": "1912-10-05",
      "title_en": "The Army of Thessaly marches",
-     "title_el": "Η Στρατιά Θεσσαλίας ξεκινά",
      "text_en": "On the day Greece declared war, Crown Prince Constantine led seven divisions north from Larissa toward the Meluna pass and the frontier of 1881. Few expected a quick advance through the mountains around Olympus.",
-     "text_el": "Τη μέρα που η Ελλάδα κήρυξε τον πόλεμο, ο διάδοχος Κωνσταντίνος οδήγησε επτά μεραρχίες από τη Λάρισα προς τα Μελούνα και τα σύνορα του 1881. Λίγοι περίμεναν γρήγορη προέλαση μέσα από τα βουνά γύρω από τον Όλυμπο.",
      "focus": {
       "place_keys": [
        "larissa",
@@ -258,9 +226,7 @@
     {
      "date_os": "1912-10-06",
      "title_en": "Elassona",
-     "title_el": "Ελασσόνα",
      "text_en": "The Ottoman outposts fell back without a serious fight, and the Greeks entered Elassona on the second day of the war. Ahead lay the narrow defile of Sarantaporo, held by the troops of Hasan Tahsin Pasha.",
-     "text_el": "Τα οθωμανικά φυλάκια υποχώρησαν χωρίς σοβαρή μάχη και οι Έλληνες μπήκαν στην Ελασσόνα τη δεύτερη μέρα του πολέμου. Μπροστά τους βρισκόταν η στενωπός του Σαρανταπόρου, που την κρατούσαν τα στρατεύματα του Χασάν Ταχσίν πασά.",
      "focus": {
       "place_keys": [
        "elassona",
@@ -276,9 +242,7 @@
     {
      "date_os": "1912-10-09",
      "title_en": "Through the pass of Sarantaporo",
-     "title_el": "Μέσα από τα στενά του Σαρανταπόρου",
      "text_en": "The Greek divisions attacked the pass head-on while a column worked round through the mountains toward Servia. Fearing to be cut off, the defenders slipped away in the night and left their guns behind.",
-     "text_el": "Οι ελληνικές μεραρχίες επιτέθηκαν κατά μέτωπο στα στενά, ενώ μια φάλαγγα κύκλωνε από τα βουνά προς τα Σέρβια. Φοβούμενοι την περικύκλωση, οι αμυνόμενοι αποχώρησαν μέσα στη νύχτα αφήνοντας πίσω τα πυροβόλα τους.",
      "focus": {
       "place_keys": [
        "sarantaporo",
@@ -295,9 +259,7 @@
     {
      "date_os": "1912-10-12",
      "title_en": "Kozani, and a choice of roads",
-     "title_el": "Κοζάνη και το δίλημμα",
      "text_en": "Kozani welcomed the Greek army. Constantine was tempted to wheel north-west toward Monastir, but Prime Minister Eleftherios Venizelos pressed him to make for Thessaloniki before the Bulgarians. The army turned east.",
-     "text_el": "Η Κοζάνη υποδέχτηκε τον ελληνικό στρατό. Ο Κωνσταντίνος σκεφτόταν να στραφεί βορειοδυτικά προς το Μοναστήρι, αλλά ο πρωθυπουργός Ελευθέριος Βενιζέλος τον πίεζε να βαδίσει στη Θεσσαλονίκη πριν από τους Βουλγάρους. Ο στρατός στράφηκε ανατολικά.",
      "focus": {
       "place_keys": [
        "kozani",
@@ -313,9 +275,7 @@
     {
      "date_os": "1912-10-15",
      "title_en": "Along the coast: Katerini",
-     "title_el": "Στην ακτή: Κατερίνη",
      "text_en": "An eastern column came down through the Petra pass to the plain of Pieria and freed Katerini. It opened the coastal road to Thessaloniki along the Thermaic Gulf.",
-     "text_el": "Μια ανατολική φάλαγγα κατέβηκε από τα Στενά της Πέτρας στον κάμπο της Πιερίας και απελευθέρωσε την Κατερίνη. Άνοιξε ο παραλιακός δρόμος προς τη Θεσσαλονίκη, κατά μήκος του Θερμαϊκού.",
      "focus": {
       "place_keys": [
        "katerini",
@@ -331,9 +291,7 @@
     {
      "date_os": "1912-10-16",
      "title_en": "Veria",
-     "title_el": "Βέροια",
      "text_en": "The main army crossed the Aliakmonas and entered Veria, cutting the railway between Thessaloniki and Monastir. Only the marshes and hills around Giannitsa now stood between Constantine and the city.",
-     "text_el": "Ο κύριος όγκος πέρασε τον Αλιάκμονα και μπήκε στη Βέροια, κόβοντας τον σιδηρόδρομο Θεσσαλονίκης–Μοναστηρίου. Πλέον μόνο τα έλη και οι λόφοι γύρω από τα Γιαννιτσά χώριζαν τον Κωνσταντίνο από την πόλη.",
      "focus": {
       "place_keys": [
        "veria",
@@ -349,9 +307,7 @@
     {
      "date_os": "1912-10-20",
      "title_en": "Giannitsa",
-     "title_el": "Γιαννιτσά",
      "text_en": "Hasan Tahsin Pasha made his stand at Giannitsa, with the lake and its marshes guarding his flank. After two days of hard fighting in rain and mud the Greeks broke his line, and the road to Thessaloniki lay open.",
-     "text_el": "Ο Χασάν Ταχσίν πασάς οχυρώθηκε στα Γιαννιτσά, με τη λίμνη και τα έλη να καλύπτουν το πλευρό του. Μετά από δύο μέρες σκληρής μάχης μέσα στη βροχή και τη λάσπη οι Έλληνες διέσπασαν τη γραμμή του και ο δρόμος για τη Θεσσαλονίκη άνοιξε.",
      "focus": {
       "place_keys": [
        "giannitsa"
@@ -366,9 +322,7 @@
     {
      "date_os": "1912-10-22",
      "title_en": "Meanwhile, disaster at Sorovich",
-     "title_el": "Στο μεταξύ, η καταστροφή του Σόροβιτς",
      "text_en": "The lone 5th Division of Dimitrios Matthaiopoulos had pushed north toward Florina to guard the army's flank. At Sorovich it was struck by Ottoman forces from Monastir and scattered, a sharp reminder of the risks of the race.",
-     "text_el": "Η μοναχική 5η Μεραρχία του Δημητρίου Ματθαιόπουλου είχε προωθηθεί βόρεια προς τη Φλώρινα για να καλύψει το πλευρό του στρατού. Στο Σόροβιτς δέχτηκε επίθεση οθωμανικών δυνάμεων από το Μοναστήρι και διαλύθηκε, μια σκληρή υπενθύμιση του κινδύνου.",
      "focus": {
       "place_keys": [
        "amyntaio",
@@ -384,9 +338,7 @@
     {
      "date_os": "1912-10-24",
      "title_en": "The Bulgarians race down the Struma",
-     "title_el": "Οι Βούλγαροι κατεβαίνουν τον Στρυμόνα",
      "text_en": "From the north the 7th Rila Division of General Georgi Todorov marched hard down the Struma valley and entered Serres. Its goal was the same city, and it was now only days away.",
-     "text_el": "Από τον βορρά η 7η Μεραρχία Ρίλας του στρατηγού Γκεόργκι Τοντόροφ κατέβαινε με ταχύτητα την κοιλάδα του Στρυμόνα και μπήκε στις Σέρρες. Ο στόχος της ήταν η ίδια πόλη, που απείχε πια λίγες μόνο μέρες.",
      "focus": {
       "place_keys": [
        "serres",
@@ -403,9 +355,7 @@
     {
      "date_os": "1912-10-26",
      "title_en": "Thessaloniki surrenders to the Greeks",
-     "title_el": "Η Θεσσαλονίκη παραδίδεται στους Έλληνες",
      "text_en": "Greek officers rode into Thessaloniki to negotiate, and Hasan Tahsin Pasha signed the surrender of the city and its garrison to Constantine. It was the feast of Saint Demetrius, patron of the city; Greek troops marched in the next morning.",
-     "text_el": "Έλληνες αξιωματικοί μπήκαν στη Θεσσαλονίκη για διαπραγματεύσεις και ο Χασάν Ταχσίν πασάς υπέγραψε την παράδοση της πόλης και της φρουράς στον Κωνσταντίνο. Ήταν η γιορτή του Αγίου Δημητρίου, πολιούχου της πόλης· ο ελληνικός στρατός μπήκε το επόμενο πρωί.",
      "focus": {
       "place_keys": [
        "thessaloniki"
@@ -420,9 +370,7 @@
     {
      "date_os": "1912-10-27",
      "title_en": "Two armies in one city",
-     "title_el": "Δύο στρατοί σε μία πόλη",
      "text_en": "Todorov's division arrived a day too late. Constantine let two Bulgarian battalions in to rest, many more followed, and an uneasy joint occupation of Thessaloniki began between allies who now distrusted each other.",
-     "text_el": "Η μεραρχία του Τοντόροφ έφτασε μία μέρα αργότερα. Ο Κωνσταντίνος επέτρεψε σε δύο βουλγαρικά τάγματα να μπουν για ανάπαυση, ακολούθησαν πολύ περισσότερα, και άρχισε μια δύσκολη συγκατοίκηση στη Θεσσαλονίκη ανάμεσα σε συμμάχους που πια δεν εμπιστεύονταν ο ένας τον άλλον.",
      "focus": {
       "place_keys": [
        "thessaloniki",
@@ -438,9 +386,7 @@
     {
      "date_os": "1913-03-05",
      "title_en": "A king murdered",
-     "title_el": "Η δολοφονία του βασιλιά",
      "text_en": "King George I, who had moved to Thessaloniki to mark it as Greek, was shot dead by Alexandros Schinas during his afternoon walk near the White Tower. His son Constantine became king.",
-     "text_el": "Ο βασιλιάς Γεώργιος Α΄, που είχε εγκατασταθεί στη Θεσσαλονίκη για να σφραγίσει την ελληνικότητά της, δολοφονήθηκε από τον Αλέξανδρο Σχινά στον απογευματινό του περίπατο κοντά στον Λευκό Πύργο. Βασιλιάς έγινε ο γιος του Κωνσταντίνος.",
      "focus": {
       "place_keys": [
        "thessaloniki"
@@ -452,9 +398,7 @@
     {
      "date_os": "1913-06-17",
      "title_en": "The showdown in the city",
-     "title_el": "Η αναμέτρηση στην πόλη",
      "text_en": "When Bulgaria attacked its allies in June 1913, Greek troops surrounded the Bulgarian garrison in Thessaloniki. After a night of fighting it surrendered, and the city's fate was sealed.",
-     "text_el": "Όταν η Βουλγαρία επιτέθηκε στους συμμάχους της τον Ιούνιο του 1913, ελληνικά στρατεύματα περικύκλωσαν τη βουλγαρική φρουρά της Θεσσαλονίκης. Μετά από μια νύχτα μάχης παραδόθηκε, και η τύχη της πόλης κρίθηκε οριστικά.",
      "focus": {
       "place_keys": [
        "thessaloniki"
@@ -471,18 +415,13 @@
    "id": "epirus_ioannina",
    "war": "1",
    "title_en": "Epirus and the siege of Ioannina",
-   "title_el": "Η Ήπειρος και η πολιορκία των Ιωαννίνων",
    "subtitle_en": "From the bridge of Arta to the forts of Bizani",
-   "subtitle_el": "Από το γεφύρι της Άρτας στα οχυρά του Μπιζανίου",
    "cover_en": "A small army, mountain passes, Italian volunteers and a winter siege. The war in Epirus was slow and hard, and its prize, Ioannina, fell only after four and a half months.",
-   "cover_el": "Ένας μικρός στρατός, ορεινά περάσματα, Ιταλοί εθελοντές και μια χειμωνιάτικη πολιορκία. Ο πόλεμος στην Ήπειρο ήταν αργός και σκληρός, και το έπαθλό του, τα Ιωάννινα, έπεσε μόνο ύστερα από τεσσεράμισι μήνες.",
    "steps": [
     {
      "date_os": "1912-10-05",
      "title_en": "Across the bridge of Arta",
-     "title_el": "Πέρα από το γεφύρι της Άρτας",
      "text_en": "General Konstantinos Sapountzakis led the small Army of Epirus over the Arachthos at Arta, the border since 1881. His orders were mainly to hold, but he pushed north at once.",
-     "text_el": "Ο στρατηγός Κωνσταντίνος Σαπουντζάκης οδήγησε τη μικρή Στρατιά της Ηπείρου πέρα από τον Άραχθο στην Άρτα, το σύνορο από το 1881. Οι διαταγές του ήταν κυρίως αμυντικές, αλλά προχώρησε αμέσως βόρεια.",
      "focus": {
       "place_keys": [
        "arta"
@@ -497,9 +436,7 @@
     {
      "date_os": "1912-10-12",
      "title_en": "Philippiada",
-     "title_el": "Φιλιππιάδα",
      "text_en": "The Greeks took Philippiada, the crossroads at the head of the Louros valley. From here one road climbed north toward Ioannina and another ran south-west to Preveza.",
-     "text_el": "Οι Έλληνες κατέλαβαν τη Φιλιππιάδα, το σταυροδρόμι στην αρχή της κοιλάδας του Λούρου. Από εδώ ένας δρόμος ανέβαινε βόρεια προς τα Ιωάννινα και ένας άλλος κατέβαινε νοτιοδυτικά προς την Πρέβεζα.",
      "focus": {
       "place_keys": [
        "filippiada",
@@ -515,9 +452,7 @@
     {
      "date_os": "1912-10-21",
      "title_en": "Nicopolis and Preveza",
-     "title_el": "Νικόπολη και Πρέβεζα",
      "text_en": "After a fight among the ruins of ancient Nicopolis, Greek troops entered Preveza. The town at the mouth of the Ambracian Gulf had stayed Ottoman in 1881, when Arta went to Greece.",
-     "text_el": "Μετά από μάχη ανάμεσα στα ερείπια της αρχαίας Νικόπολης, ελληνικά στρατεύματα μπήκαν στην Πρέβεζα. Η πόλη στο στόμιο του Αμβρακικού είχε μείνει οθωμανική το 1881, όταν η Άρτα δόθηκε στην Ελλάδα.",
      "focus": {
       "place_keys": [
        "preveza",
@@ -533,9 +468,7 @@
     {
      "date_os": "1912-10-24",
      "title_en": "The Five Wells",
-     "title_el": "Πέντε Πηγάδια",
      "text_en": "On the mountain road to Ioannina the Greeks seized the heights of Pente Pigadia, the Five Wells. For days they held them in cold and rain against Ottoman counter-attacks; it was the gateway to the plateau of Ioannina.",
-     "text_el": "Στον ορεινό δρόμο προς τα Ιωάννινα οι Έλληνες κατέλαβαν τα υψώματα στα Πέντε Πηγάδια. Επί μέρες τα κράτησαν μέσα στο κρύο και τη βροχή απέναντι σε οθωμανικές αντεπιθέσεις· ήταν η πύλη προς το οροπέδιο των Ιωαννίνων.",
      "focus": {
       "place_keys": [
        "pente_pigadia",
@@ -551,9 +484,7 @@
     {
      "date_os": "1912-11-05",
      "title_en": "Spyromilios lands at Himara",
-     "title_el": "Ο Σπυρομήλιος στη Χειμάρρα",
      "text_en": "Spyros Spyromilios, a gendarmerie officer born in Himara, sailed from Corfu with a band of volunteers and landed on the coast of his home town. Himara rose with him and held the coast for Greece through the winter.",
-     "text_el": "Ο Σπύρος Σπυρομήλιος, αξιωματικός της χωροφυλακής γεννημένος στη Χειμάρρα, ξεκίνησε από την Κέρκυρα με εθελοντές και αποβιβάστηκε στην ακτή της πατρίδας του. Η Χειμάρρα ξεσηκώθηκε μαζί του και κράτησε την ακτή για την Ελλάδα όλο τον χειμώνα.",
      "focus": {
       "place_keys": [
        "himare",
@@ -569,9 +500,7 @@
     {
      "date_os": "1912-11-26",
      "title_en": "Driskos: the red shirts",
-     "title_el": "Δρίσκος: οι ερυθροχίτωνες",
      "text_en": "East of Ioannina, Italian volunteers under Ricciotti Garibaldi, son of the hero of Italian unity, fought beside Greek troops on the ridge of Driskos. Among the dead was the Corfiot poet Lorenzos Mavilis.",
-     "text_el": "Ανατολικά των Ιωαννίνων, Ιταλοί εθελοντές με τον Ριτσιότι Γαριβάλδη, γιο του ήρωα της ιταλικής ενοποίησης, πολέμησαν μαζί με τους Έλληνες στον Δρίσκο. Ανάμεσα στους νεκρούς ήταν ο Κερκυραίος ποιητής Λορέντζος Μαβίλης.",
      "focus": {
       "place_keys": [
        "driskos",
@@ -587,9 +516,7 @@
     {
      "date_os": "1912-11-29",
      "title_en": "Before the forts of Bizani",
-     "title_el": "Μπροστά στα οχυρά του Μπιζανίου",
      "text_en": "South of Ioannina the road was barred by the fortified heights of Bizani, with concrete works and heavy guns. Esat Pasha held them with a strong garrison, and the Greek army settled down to a siege.",
-     "text_el": "Νότια των Ιωαννίνων τον δρόμο έφραζαν τα οχυρωμένα υψώματα του Μπιζανίου, με τσιμεντένια έργα και βαρύ πυροβολικό. Ο Εσάτ πασάς τα κρατούσε με ισχυρή φρουρά και ο ελληνικός στρατός άρχισε την πολιορκία.",
      "focus": {
       "place_keys": [
        "bizani",
@@ -606,9 +533,7 @@
     {
      "date_os": "1913-01-08",
      "title_en": "Winter: the January assault fails",
-     "title_el": "Χειμώνας: η αποτυχημένη επίθεση του Ιανουαρίου",
      "text_en": "Reinforced by divisions from Macedonia, the Greeks attacked Bizani in snow and freezing rain and were thrown back with heavy losses. Crown Prince Constantine came to take command himself.",
-     "text_el": "Ενισχυμένοι με μεραρχίες από τη Μακεδονία, οι Έλληνες επιτέθηκαν στο Μπιζάνι μέσα στο χιόνι και την παγωμένη βροχή και αποκρούστηκαν με βαριές απώλειες. Ο διάδοχος Κωνσταντίνος ήρθε να αναλάβει ο ίδιος τη διοίκηση.",
      "focus": {
       "place_keys": [
        "bizani"
@@ -620,9 +545,7 @@
     {
      "date_os": "1913-02-19",
      "title_en": "The battle of Bizani",
-     "title_el": "Η μάχη του Μπιζανίου",
      "text_en": "Constantine shelled Bizani heavily to pin down the defenders, then struck on the western side. In the night Evzone battalions under Major Ioannis Velissariou slipped through the lines to the heights behind the city.",
-     "text_el": "Ο Κωνσταντίνος βομβάρδισε σφοδρά το Μπιζάνι για να καθηλώσει τους αμυνόμενους και χτύπησε από τα δυτικά. Μέσα στη νύχτα τάγματα ευζώνων με τον ταγματάρχη Ιωάννη Βελισσαρίου πέρασαν τις γραμμές ως τα υψώματα πίσω από την πόλη.",
      "focus": {
       "place_keys": [
        "bizani",
@@ -638,9 +561,7 @@
     {
      "date_os": "1913-02-21",
      "title_en": "Ioannina surrenders",
-     "title_el": "Η παράδοση των Ιωαννίνων",
      "text_en": "Cut off and outflanked, Esat Pasha sent envoys and surrendered Ioannina and its garrison to Constantine. After three months of siege the capital of Epirus was Greek.",
-     "text_el": "Αποκομμένος και υπερφαλαγγισμένος, ο Εσάτ πασάς έστειλε απεσταλμένους και παρέδωσε τα Ιωάννινα και τη φρουρά τους στον Κωνσταντίνο. Ύστερα από τρεις μήνες πολιορκίας η πρωτεύουσα της Ηπείρου ήταν ελληνική.",
      "focus": {
       "place_keys": [
        "ioannina"
@@ -652,9 +573,7 @@
     {
      "date_os": "1913-03-03",
      "title_en": "Into Northern Epirus",
-     "title_el": "Στη Βόρεια Ήπειρο",
      "text_en": "The army pressed north. Greek troops entered Përmet and Gjirokastër and pushed on to Tepelenë, deep in lands with a large Greek Orthodox population that Albania also claimed.",
-     "text_el": "Ο στρατός προχώρησε βόρεια. Ελληνικά στρατεύματα μπήκαν στην Πρεμετή και το Αργυρόκαστρο και έφτασαν ως το Τεπελένι, βαθιά σε περιοχές με μεγάλο ορθόδοξο ελληνικό πληθυσμό που τις διεκδικούσε και η Αλβανία.",
      "focus": {
       "place_keys": [
        "gjirokaster",
@@ -672,9 +591,7 @@
     {
      "date_os": "1913-12-04",
      "title_en": "The Powers draw the line",
-     "title_el": "Οι Δυνάμεις χαράζουν τη γραμμή",
      "text_en": "At Florence the Great Powers gave Gjirokastër and Korçë to the new Albania. Greece had to withdraw its troops from Northern Epirus, and the question would trouble the region for decades.",
-     "text_el": "Στη Φλωρεντία οι Μεγάλες Δυνάμεις έδωσαν το Αργυρόκαστρο και την Κορυτσά στη νέα Αλβανία. Η Ελλάδα έπρεπε να αποσύρει τον στρατό της από τη Βόρεια Ήπειρο, και το ζήτημα θα ταλαιπωρούσε την περιοχή για δεκαετίες.",
      "focus": {
       "place_keys": [
        "gjirokaster",
@@ -692,18 +609,13 @@
    "id": "thrace",
    "war": "1",
    "title_en": "Thrace: Kirk Kilisse, Lule Burgas, Çatalca, Adrianople",
-   "title_el": "Θράκη: Σαράντα Εκκλησιές, Λουλεμπουργάς, Τσατάλτζα, Αδριανούπολη",
    "subtitle_en": "The road to Constantinople",
-   "subtitle_el": "Ο δρόμος προς την Κωνσταντινούπολη",
    "cover_en": "The decisive front of the First Balkan War. In three weeks the Bulgarian armies drove the Ottomans back to the gates of Constantinople; then came cholera, a coup, a five-month siege and a stunning reversal.",
-   "cover_el": "Το αποφασιστικό μέτωπο του Α΄ Βαλκανικού Πολέμου. Σε τρεις εβδομάδες οι βουλγαρικές στρατιές έφτασαν τους Οθωμανούς ως τις πύλες της Κωνσταντινούπολης· ακολούθησαν χολέρα, πραξικόπημα, πολιορκία πέντε μηνών και μια εντυπωσιακή ανατροπή.",
    "steps": [
     {
      "date_os": "1912-10-05",
      "title_en": "Bulgaria marches into Thrace",
-     "title_el": "Η Βουλγαρία εισβάλλει στη Θράκη",
      "text_en": "Bulgaria sent the bulk of its army against Thrace, the road to Constantinople. Directed by General Mihail Savov, three armies crossed the frontier between Yambol and Harmanli, heading for Adrianople and Kirk Kilisse.",
-     "text_el": "Η Βουλγαρία έριξε τον κύριο όγκο του στρατού της στη Θράκη, τον δρόμο προς την Κωνσταντινούπολη. Υπό τη διεύθυνση του στρατηγού Μιχαήλ Σάβοφ τρεις στρατιές πέρασαν τα σύνορα ανάμεσα στη Γιάμπολη και το Χαρμανλί, με στόχο την Αδριανούπολη και τις Σαράντα Εκκλησιές.",
      "focus": {
       "place_keys": [
        "yambol",
@@ -723,9 +635,7 @@
     {
      "date_os": "1912-10-10",
      "title_en": "Kirk Kilisse",
-     "title_el": "Σαράντα Εκκλησιές",
      "text_en": "Radko Dimitriev's 3rd Army and Vasil Kutinchev's 1st Army met the Ottoman Eastern Army at Kirk Kilisse. Rain, poor supply and raw reservists told: the Ottoman line broke and the retreat became a rout.",
-     "text_el": "Η 3η στρατιά του Ράντκο Ντιμιτρίεφ και η 1η του Βασίλ Κουτίντσεφ συγκρούστηκαν με την οθωμανική Ανατολική Στρατιά στις Σαράντα Εκκλησιές. Η βροχή, ο κακός ανεφοδιασμός και οι άπειροι έφεδροι έκριναν τη μάχη: η οθωμανική γραμμή έσπασε και η υποχώρηση έγινε φυγή.",
      "focus": {
       "place_keys": [
        "kirklareli"
@@ -740,9 +650,7 @@
     {
      "date_os": "1912-10-16",
      "title_en": "Adrianople encircled",
-     "title_el": "Η Αδριανούπολη περικυκλώνεται",
      "text_en": "Nikola Ivanov's 2nd Army closed the ring around Adrianople, defended by Şükrü Pasha. That same day a Bulgarian aircraft flown by Radul Milkov dropped bombs near the city's railway station, one of the first air raids in history.",
-     "text_el": "Η 2η στρατιά του Νικολά Ιβάνοφ έκλεισε τον κλοιό γύρω από την Αδριανούπολη, που την υπερασπιζόταν ο Σουκρή πασάς. Την ίδια μέρα ένα βουλγαρικό αεροπλάνο με πιλότο τον Ραντούλ Μίλκοφ έριξε βόμβες κοντά στον σιδηροδρομικό σταθμό της πόλης, μία από τις πρώτες αεροπορικές επιδρομές της ιστορίας.",
      "focus": {
       "place_keys": [
        "edirne",
@@ -758,9 +666,7 @@
     {
      "date_os": "1912-10-17",
      "title_en": "Lule Burgas–Bunar Hisar",
-     "title_el": "Λουλεμπουργάς–Μπουναρχισάρ",
      "text_en": "Abdullah Pasha turned to fight along the line from Lule Burgas to Bunar Hisar. For five days hundreds of thousands of men fought on a front of fifty kilometres; then the Ottoman army collapsed and streamed back toward the capital.",
-     "text_el": "Ο Αμπντουλάχ πασάς στράφηκε να πολεμήσει στη γραμμή από τον Λουλεμπουργά ως το Μπουναρχισάρ. Επί πέντε μέρες εκατοντάδες χιλιάδες άνδρες πολέμησαν σε μέτωπο πενήντα χιλιομέτρων· μετά ο οθωμανικός στρατός κατέρρευσε και υποχώρησε άτακτα προς την πρωτεύουσα.",
      "focus": {
       "place_keys": [
        "luleburgaz",
@@ -778,9 +684,7 @@
     {
      "date_os": "1912-11-04",
      "title_en": "Çatalca",
-     "title_el": "Τσατάλτζα",
      "text_en": "Some fifty kilometres from Constantinople the Ottomans held the fortified lines of Çatalca between the Black Sea and the Sea of Marmara. Nazım Pasha's reorganised army and the fire of warships threw back the Bulgarian assault, while cholera spread through the attackers' camps.",
-     "text_el": "Περίπου πενήντα χιλιόμετρα από την Κωνσταντινούπολη οι Οθωμανοί κρατούσαν τις οχυρές γραμμές της Τσατάλτζας ανάμεσα στον Εύξεινο και την Προποντίδα. Ο αναδιοργανωμένος στρατός του Ναζίμ πασά και τα πυρά των πολεμικών απέκρουσαν τη βουλγαρική έφοδο, ενώ η χολέρα εξαπλωνόταν στα στρατόπεδα των επιτιθέμενων.",
      "focus": {
       "place_keys": [
        "catalca",
@@ -797,9 +701,7 @@
     {
      "date_os": "1912-11-08",
      "title_en": "Bulgaria reaches the Aegean",
-     "title_el": "Η Βουλγαρία φτάνει στο Αιγαίο",
      "text_en": "Bulgarian cavalry rode down the Maritsa valley through Didymoteicho and Feres and reached the sea at Dedeagach. For the first time Bulgaria touched the Aegean.",
-     "text_el": "Το βουλγαρικό ιππικό κατέβηκε την κοιλάδα του Έβρου μέσω Διδυμοτείχου και Φερρών και έφτασε στη θάλασσα στο Δεδέ Αγάτς. Για πρώτη φορά η Βουλγαρία άγγιζε το Αιγαίο.",
      "focus": {
       "place_keys": [
        "alexandroupoli",
@@ -816,9 +718,7 @@
     {
      "date_os": "1912-11-15",
      "title_en": "Trapped at Merhamli",
-     "title_el": "Παγιδευμένοι στο Μερχαμλί",
      "text_en": "Mehmed Yaver Pasha's detachment, retreating from the Rhodopes, was caught against the flooded Maritsa near Feres. Pressed by Nikola Genev's volunteers and Bulgarian troops, it laid down its arms.",
-     "text_el": "Το απόσπασμα του Μεχμέτ Γιαβέρ πασά, που υποχωρούσε από τη Ροδόπη, παγιδεύτηκε στον πλημμυρισμένο Έβρο κοντά στις Φέρρες. Πιεσμένο από τους εθελοντές του Νικολά Γκένεφ και βουλγαρικά στρατεύματα, κατέθεσε τα όπλα.",
      "focus": {
       "place_keys": [
        "feres",
@@ -831,9 +731,7 @@
     {
      "date_os": "1912-11-20",
      "title_en": "Armistice at Çatalca",
-     "title_el": "Ανακωχή στην Τσατάλτζα",
      "text_en": "Exhausted, Bulgaria agreed an armistice with the Ottomans, together with Serbia and Montenegro. Greece did not sign: its fleet kept the Dardanelles blockaded and its army stayed before Ioannina. Peace talks opened in London.",
-     "text_el": "Εξαντλημένη, η Βουλγαρία υπέγραψε ανακωχή με τους Οθωμανούς, μαζί με τη Σερβία και το Μαυροβούνιο. Η Ελλάδα δεν υπέγραψε: ο στόλος της συνέχισε τον αποκλεισμό των Δαρδανελλίων και ο στρατός της έμεινε μπροστά στα Ιωάννινα. Οι ειρηνευτικές συνομιλίες άρχισαν στο Λονδίνο.",
      "focus": {
       "place_keys": [
        "catalca"
@@ -845,9 +743,7 @@
     {
      "date_os": "1913-01-10",
      "title_en": "A coup in Constantinople",
-     "title_el": "Πραξικόπημα στην Κωνσταντινούπολη",
      "text_en": "As the government seemed ready to give up Adrianople, Enver and the Young Turks stormed the Sublime Porte. The war minister Nazım Pasha was shot dead, Mahmud Şevket Pasha became grand vizier, and the war resumed.",
-     "text_el": "Καθώς η κυβέρνηση έμοιαζε έτοιμη να παραχωρήσει την Αδριανούπολη, ο Ενβέρ και οι Νεότουρκοι εισέβαλαν στην Υψηλή Πύλη. Ο υπουργός Στρατιωτικών Ναζίμ πασάς σκοτώθηκε, μεγάλος βεζίρης έγινε ο Μαχμούτ Σεβκέτ πασάς και ο πόλεμος ξανάρχισε.",
      "focus": {
       "place_keys": [
        "istanbul"
@@ -859,9 +755,7 @@
     {
      "date_os": "1913-01-26",
      "title_en": "Bulair and Şarköy",
-     "title_el": "Μπουλαΐρ και Σαρκιόι",
      "text_en": "The Ottomans tried to break out of the Gallipoli peninsula at Bulair and to land behind the Bulgarians at Şarköy. Stiliyan Kovachev's 4th Army beat back both attacks with heavy Ottoman losses.",
-     "text_el": "Οι Οθωμανοί επιχείρησαν να βγουν από τη χερσόνησο της Καλλίπολης στο Μπουλαΐρ και να αποβιβαστούν πίσω από τους Βουλγάρους στο Σαρκιόι. Η 4η στρατιά του Στιλιάν Κοβάτσεφ απέκρουσε και τις δύο επιθέσεις με βαριές οθωμανικές απώλειες.",
      "focus": {
       "place_keys": [
        "gelibolu",
@@ -875,9 +769,7 @@
     {
      "date_os": "1913-03-13",
      "title_en": "Adrianople falls",
-     "title_el": "Η Αδριανούπολη πέφτει",
      "text_en": "After a night assault on the eastern forts, Bulgarian and Serbian troops broke into Adrianople. Şükrü Pasha surrendered his starving garrison; the old Ottoman capital in Europe had fallen after five months.",
-     "text_el": "Μετά από νυχτερινή έφοδο στα ανατολικά οχυρά, βουλγαρικά και σερβικά στρατεύματα μπήκαν στην Αδριανούπολη. Ο Σουκρή πασάς παρέδωσε την πεινασμένη φρουρά του· η παλιά οθωμανική πρωτεύουσα στην Ευρώπη έπεσε ύστερα από πέντε μήνες.",
      "focus": {
       "place_keys": [
        "edirne"
@@ -893,9 +785,7 @@
     {
      "date_os": "1913-07-09",
      "title_en": "Enver retakes Adrianople",
-     "title_el": "Ο Ενβέρ ξαναπαίρνει την Αδριανούπολη",
      "text_en": "Four months later Bulgaria was fighting all its neighbours. The Ottoman army crossed the Enos–Midia line almost unopposed, and Enver rode into Adrianople. The prize of the first war was lost in the second.",
-     "text_el": "Τέσσερις μήνες αργότερα η Βουλγαρία πολεμούσε με όλους τους γείτονές της. Ο οθωμανικός στρατός πέρασε τη γραμμή Αίνου–Μήδειας σχεδόν χωρίς αντίσταση και ο Ενβέρ μπήκε έφιππος στην Αδριανούπολη. Το έπαθλο του πρώτου πολέμου χάθηκε στον δεύτερο.",
      "focus": {
       "place_keys": [
        "edirne",
@@ -912,9 +802,7 @@
     {
      "date_os": "1913-09-16",
      "title_en": "The Treaty of Constantinople",
-     "title_el": "Η Συνθήκη της Κωνσταντινούπολης",
      "text_en": "Bulgaria made peace with the Ottoman Empire and gave up Adrianople and Kirk Kilisse for good. Of its conquests in Thrace it kept only part of the Rhodopes and a strip of coast around Dedeagach.",
-     "text_el": "Η Βουλγαρία έκλεισε ειρήνη με την Οθωμανική Αυτοκρατορία και παραιτήθηκε οριστικά από την Αδριανούπολη και τις Σαράντα Εκκλησιές. Από τις κατακτήσεις της στη Θράκη κράτησε μόνο ένα μέρος της Ροδόπης και μια λωρίδα ακτής γύρω από το Δεδέ Αγάτς.",
      "focus": {
       "place_keys": [
        "edirne",
@@ -933,18 +821,13 @@
    "id": "war_at_sea",
    "war": "1",
    "title_en": "The war at sea",
-   "title_el": "Ο πόλεμος στη θάλασσα",
    "subtitle_en": "Elli, Lemnos, the islands and the Hamidiye",
-   "subtitle_el": "Έλλη, Λήμνος, τα νησιά και το Χαμιδιέ",
    "cover_en": "One new cruiser changed the war. With the Averof and a forward base at Moudros, the Greek fleet sealed the Dardanelles, took the islands of the northern Aegean and kept Ottoman troops in Asia from crossing to Europe.",
-   "cover_el": "Ένα καινούργιο θωρακισμένο άλλαξε τον πόλεμο. Με τον Αβέρωφ και προκεχωρημένη βάση στον Μούδρο, ο ελληνικός στόλος έκλεισε τα Δαρδανέλλια, πήρε τα νησιά του βόρειου Αιγαίου και εμπόδισε τα οθωμανικά στρατεύματα της Ασίας να περάσουν στην Ευρώπη.",
    "steps": [
     {
      "date_os": "1912-10-05",
      "title_en": "The fleet sails",
-     "title_el": "Ο στόλος αποπλέει",
      "text_en": "In Phaleron Bay the declaration of war was read to the crews. King George I inspected the fleet, promoted Pavlos Kountouriotis to rear admiral, and that afternoon the ships, led by the armoured cruiser Averof, sailed for the northern Aegean.",
-     "text_el": "Στον όρμο του Φαλήρου διαβάστηκε στα πληρώματα η κήρυξη του πολέμου. Ο βασιλιάς Γεώργιος Α΄ επιθεώρησε τον στόλο, προήγαγε τον Παύλο Κουντουριώτη σε υποναύαρχο, και το ίδιο απόγευμα τα πλοία με επικεφαλής το θωρακισμένο Αβέρωφ απέπλευσαν για το βόρειο Αιγαίο.",
      "focus": {
       "place_keys": [
        "piraeus",
@@ -957,9 +840,7 @@
     {
      "date_os": "1912-10-07",
      "title_en": "Lemnos and the bay of Moudros",
-     "title_el": "Η Λήμνος και ο κόλπος του Μούδρου",
      "text_en": "The fleet seized Lemnos without a fight. Its great natural harbour at Moudros, a few hours from the mouth of the Dardanelles, became the base from which the Greeks watched the strait for the rest of the war.",
-     "text_el": "Ο στόλος κατέλαβε τη Λήμνο χωρίς μάχη. Το μεγάλο φυσικό λιμάνι του Μούδρου, λίγες ώρες από το στόμιο των Δαρδανελλίων, έγινε η βάση από την οποία οι Έλληνες φρουρούσαν τα Στενά ως το τέλος του πολέμου.",
      "focus": {
       "place_keys": [
        "moudros",
@@ -973,9 +854,7 @@
     {
      "date_os": "1912-10-18",
      "title_en": "The islands of the north",
-     "title_el": "Τα νησιά του βορρά",
      "text_en": "Landing parties from the Averof and other ships went ashore on Thasos, Imbros and Agios Efstratios, and Samothrace followed. One by one the islands of the northern Aegean passed under the Greek flag.",
-     "text_el": "Αγήματα από τον Αβέρωφ και άλλα πλοία αποβιβάστηκαν στη Θάσο, την Ίμβρο και τον Άγιο Ευστράτιο, και ακολούθησε η Σαμοθράκη. Ένα ένα τα νησιά του βόρειου Αιγαίου πέρασαν κάτω από την ελληνική σημαία.",
      "focus": {
       "place_keys": [
        "thasos",
@@ -990,9 +869,7 @@
     {
      "date_os": "1912-10-24",
      "title_en": "Tenedos, at the mouth of the strait",
-     "title_el": "Η Τένεδος, στο στόμιο των Στενών",
      "text_en": "Greek sailors occupied Tenedos, within sight of the Dardanelles. Kountouriotis then sent the Ottoman commander word that Greece held the island, and offered him coal if he needed it to come out and fight.",
-     "text_el": "Έλληνες ναύτες κατέλαβαν την Τένεδο, σε απόσταση αναπνοής από τα Δαρδανέλλια. Ο Κουντουριώτης ειδοποίησε τότε τον Οθωμανό διοικητή ότι η Ελλάδα κατείχε το νησί και του πρόσφερε κάρβουνο, αν το χρειαζόταν για να βγει να πολεμήσει.",
      "focus": {
       "place_keys": [
        "bozcaada",
@@ -1005,9 +882,7 @@
     {
      "date_os": "1912-11-02",
      "title_en": "The Holy Mountain",
-     "title_el": "Το Άγιον Όρος",
      "text_en": "A landing party from the destroyer Thyella raised the Greek flag at Dafni on Mount Athos and marched up to Karyes, where the Ottoman officials surrendered. The monastic republic passed to Greece without a shot.",
-     "text_el": "Ένα άγημα από το αντιτορπιλικό Θύελλα ύψωσε την ελληνική σημαία στη Δάφνη του Αγίου Όρους και ανέβηκε στις Καρυές, όπου οι Οθωμανοί αξιωματούχοι παραδόθηκαν. Η μοναστική πολιτεία πέρασε στην Ελλάδα χωρίς να πέσει ντουφεκιά.",
      "focus": {
       "place_keys": [
        "mount_athos",
@@ -1020,9 +895,7 @@
     {
      "date_os": "1912-11-08",
      "title_en": "Landing at Mytilene",
-     "title_el": "Απόβαση στη Μυτιλήνη",
      "text_en": "Covered by the fleet, Greek troops landed at dawn at Mytilene and took the town without a fight. The Ottoman garrison withdrew into the hills of Lesbos and held out for another month.",
-     "text_el": "Με την κάλυψη του στόλου, ελληνικά στρατεύματα αποβιβάστηκαν τα ξημερώματα στη Μυτιλήνη και κατέλαβαν την πόλη αμαχητί. Η οθωμανική φρουρά αποσύρθηκε στα βουνά της Λέσβου και αντιστάθηκε για έναν ακόμη μήνα.",
      "focus": {
       "place_keys": [
        "mytilene",
@@ -1035,9 +908,7 @@
     {
      "date_os": "1912-11-08",
      "title_en": "Meanwhile, in the Black Sea",
-     "title_el": "Στο μεταξύ, στη Μαύρη Θάλασσα",
      "text_en": "The same night, off Cape Kaliakra near Varna, four Bulgarian torpedo boats attacked the Ottoman cruiser Hamidiye. The little Drazki closed to about a hundred metres and put a torpedo into her bow; the cruiser limped back to the Bosporus.",
-     "text_el": "Την ίδια νύχτα, ανοιχτά του ακρωτηρίου Καλιάκρα κοντά στη Βάρνα, τέσσερα βουλγαρικά τορπιλοβόλα επιτέθηκαν στο οθωμανικό καταδρομικό Χαμιδιέ. Το μικρό Ντράζκι πλησίασε στα εκατό περίπου μέτρα και το τορπίλισε στην πλώρη· το καταδρομικό επέστρεψε με δυσκολία στον Βόσπορο.",
      "focus": {
       "place_keys": [
        "varna"
@@ -1055,9 +926,7 @@
     {
      "date_os": "1912-11-11",
      "title_en": "Chios",
-     "title_el": "Χίος",
      "text_en": "A Greek force landed on Chios, a few miles off the Anatolian coast. The Ottoman garrison fought on in the mountains until the end of December before it surrendered.",
-     "text_el": "Ελληνική δύναμη αποβιβάστηκε στη Χίο, λίγα μίλια από τα μικρασιατικά παράλια. Η οθωμανική φρουρά συνέχισε να μάχεται στα βουνά ως τα τέλη Δεκεμβρίου πριν παραδοθεί.",
      "focus": {
       "place_keys": [
        "chios",
@@ -1070,9 +939,7 @@
     {
      "date_os": "1912-12-03",
      "title_en": "The battle of Elli",
-     "title_el": "Η ναυμαχία της Έλλης",
      "text_en": "Ramiz Bey led the Ottoman battleships out of the Dardanelles. Kountouriotis hoisted the signal for independent action and took the Averof ahead alone at about twenty knots, threatening to cross their line; the Ottoman squadron turned back into the strait.",
-     "text_el": "Ο Ραμίζ μπέης οδήγησε τα οθωμανικά θωρηκτά έξω από τα Δαρδανέλλια. Ο Κουντουριώτης ύψωσε το σήμα της ανεξάρτητης ενέργειας και όρμησε μόνος με τον Αβέρωφ με είκοσι περίπου κόμβους, απειλώντας να κόψει τη γραμμή τους· η οθωμανική μοίρα γύρισε πίσω στα Στενά.",
      "focus": {
       "place_keys": [
        "dardanelles",
@@ -1086,9 +953,7 @@
     {
      "date_os": "1913-01-02",
      "title_en": "The Hamidiye breaks out",
-     "title_el": "Το Χαμιδιέ διαφεύγει",
      "text_en": "Repaired, the Hamidiye under Rauf Bey slipped through the blockade on a dark night. The next day she appeared off Syros, shelled the harbour of Ermoupoli and sank the Greek auxiliary cruiser Makedonia, then vanished toward the eastern Mediterranean.",
-     "text_el": "Επισκευασμένο, το Χαμιδιέ με κυβερνήτη τον Ραούφ μπέη ξέφυγε από τον αποκλεισμό μια σκοτεινή νύχτα. Την επομένη εμφανίστηκε στη Σύρο, βομβάρδισε το λιμάνι της Ερμούπολης και βύθισε το ελληνικό βοηθητικό καταδρομικό Μακεδονία, και χάθηκε προς την ανατολική Μεσόγειο.",
      "focus": {
       "place_keys": [
        "dardanelles"
@@ -1105,9 +970,7 @@
     {
      "date_os": "1913-01-05",
      "title_en": "The battle of Lemnos",
-     "title_el": "Η ναυμαχία της Λήμνου",
      "text_en": "The Ottoman fleet came out once more, aiming at Moudros. Off Lemnos the Averof and the old ironclads hit the flagship Barbaros Hayreddin hard, and Ramiz Bey's ships ran back into the strait. They did not come out again for the rest of the war.",
-     "text_el": "Ο οθωμανικός στόλος βγήκε ξανά, με στόχο τον Μούδρο. Ανοιχτά της Λήμνου ο Αβέρωφ και τα παλιά θωρηκτά χτύπησαν σοβαρά τη ναυαρχίδα Μπαρμπαρός Χαϊρεντίν και τα πλοία του Ραμίζ μπέη κατέφυγαν στα Στενά. Δεν ξαναβγήκαν ως το τέλος του πολέμου.",
      "focus": {
       "place_keys": [
        "lemnos",
@@ -1120,9 +983,7 @@
     {
      "date_os": "1913-01-24",
      "title_en": "Eyes in the sky",
-     "title_el": "Μάτια στον ουρανό",
      "text_en": "From Moudros, Lieutenant Michael Moutoussis and Ensign Aristeidis Moraitinis flew a Farman seaplane over the Dardanelles, reported the position of the Ottoman fleet and dropped a few small bombs. It is remembered as one of the first naval air missions in history.",
-     "text_el": "Από τον Μούδρο ο υπολοχαγός Μιχαήλ Μουτούσης και ο σημαιοφόρος Αριστείδης Μωραϊτίνης πέταξαν με υδροπλάνο Farman πάνω από τα Δαρδανέλλια, εντόπισαν τον οθωμανικό στόλο και έριξαν μερικές μικρές βόμβες. Θεωρείται μία από τις πρώτες ναυτικές αεροπορικές αποστολές της ιστορίας.",
      "focus": {
       "place_keys": [
        "moudros",
@@ -1134,9 +995,7 @@
     {
      "date_os": "1913-02-27",
      "title_en": "The Hamidiye in the Adriatic",
-     "title_el": "Το Χαμιδιέ στην Αδριατική",
      "text_en": "Far to the west, the Hamidiye caught Greek transports unloading Serbian troops at San Giovanni di Medua in Albania and sank or wrecked six of them. Chased by Greek destroyers, she escaped south and sat out the rest of the war in the Red Sea.",
-     "text_el": "Μακριά στα δυτικά, το Χαμιδιέ αιφνιδίασε ελληνικά μεταγωγικά που αποβίβαζαν σερβικά στρατεύματα στον Άγιο Ιωάννη της Μεδούης στην Αλβανία και βύθισε ή κατέστρεψε έξι από αυτά. Καταδιωκόμενο από ελληνικά αντιτορπιλικά, διέφυγε νότια και πέρασε το υπόλοιπο του πολέμου στην Ερυθρά Θάλασσα.",
      "focus": {
       "lonlat": [
        [
@@ -1158,18 +1017,13 @@
    "id": "serbia_montenegro_adriatic",
    "war": "1",
    "title_en": "Serbia and Montenegro to the Adriatic",
-   "title_el": "Σερβία και Μαυροβούνιο ως την Αδριατική",
    "subtitle_en": "Kumanovo, Scutari, Durrës",
-   "subtitle_el": "Κουμάνοβο, Σκόδρα, Δυρράχιο",
    "cover_en": "Serbia wanted a window on the sea, Montenegro wanted Shkodër. Their armies swept through Kosovo and Macedonia and crossed the Albanian mountains in winter, only to find the Great Powers waiting on the shore.",
-   "cover_el": "Η Σερβία ήθελε έξοδο στη θάλασσα, το Μαυροβούνιο ήθελε τη Σκόδρα. Οι στρατοί τους σάρωσαν το Κόσοβο και τη Μακεδονία και πέρασαν χειμώνα τα αλβανικά βουνά, για να βρουν τις Μεγάλες Δυνάμεις να τους περιμένουν στην ακτή.",
    "steps": [
     {
      "date_os": "1912-09-25",
      "title_en": "The first shots",
-     "title_el": "Οι πρώτοι πυροβολισμοί",
      "text_en": "Little Montenegro opened the war ten days before its allies. The army of King Nicholas I advanced from Podgorica on both sides of Lake Skadar, aiming for Shkodër, the old capital of the Zeta that Nicholas had long coveted.",
-     "text_el": "Το μικρό Μαυροβούνιο άνοιξε τον πόλεμο δέκα μέρες πριν από τους συμμάχους του. Ο στρατός του βασιλιά Νικολάου Α΄ προχώρησε από την Ποδγορίτσα κι από τις δύο πλευρές της λίμνης της Σκόδρας, με στόχο τη Σκόδρα, που ο Νικόλαος την ποθούσε από καιρό.",
      "focus": {
       "place_keys": [
        "podgorica",
@@ -1187,9 +1041,7 @@
     {
      "date_os": "1912-10-09",
      "title_en": "Into Kosovo: Pristina",
-     "title_el": "Στο Κόσοβο: Πρίστινα",
      "text_en": "General Božidar Janković's 3rd Army marched from Kuršumlija into Kosovo, the land of the medieval Serbian kingdom and of the battle of 1389. Pristina fell after a short fight.",
-     "text_el": "Η 3η στρατιά του στρατηγού Μπόζινταρ Γιάνκοβιτς βάδισε από το Κούρσουμλιγια στο Κόσοβο, τη γη του μεσαιωνικού σερβικού βασιλείου και της μάχης του 1389. Η Πρίστινα έπεσε μετά από σύντομη μάχη.",
      "focus": {
       "place_keys": [
        "pristina",
@@ -1205,9 +1057,7 @@
     {
      "date_os": "1912-10-10",
      "title_en": "Novi Pazar: the Sanjak",
-     "title_el": "Νόβι Παζάρ: το Σαντζάκι",
      "text_en": "The Serbian Ibar Army under Mihailo Živković took Novi Pazar, while Montenegrins came in from the west. The thin Ottoman corridor of the Sanjak that had kept the two Serb states apart was gone.",
-     "text_el": "Η σερβική Στρατιά του Ίμπαρ με τον Μιχάιλο Ζίβκοβιτς κατέλαβε το Νόβι Παζάρ, ενώ οι Μαυροβούνιοι έμπαιναν από τα δυτικά. Ο στενός οθωμανικός διάδρομος του Σαντζακίου, που χώριζε τα δύο σερβικά κράτη, χάθηκε.",
      "focus": {
       "place_keys": [
        "novi_pazar"
@@ -1222,9 +1072,7 @@
     {
      "date_os": "1912-10-11",
      "title_en": "Kumanovo",
-     "title_el": "Κουμάνοβο",
      "text_en": "Zeki Pasha's Vardar Army attacked the Serbian 1st Army of Crown Prince Alexander, hoping to strike before the Serbs were ready. In two days of fighting the Serbs, directed by Radomir Putnik, held and then broke the Ottoman army.",
-     "text_el": "Η Στρατιά του Βαρδάρη του Ζεκί πασά επιτέθηκε στην 1η σερβική στρατιά του διαδόχου Αλεξάνδρου, ελπίζοντας να προλάβει την ανάπτυξή της. Σε δύο μέρες μάχης οι Σέρβοι, υπό τη διεύθυνση του Ραντομίρ Πούτνικ, άντεξαν και στη συνέχεια συνέτριψαν τον οθωμανικό στρατό.",
      "focus": {
       "place_keys": [
        "kumanovo"
@@ -1240,9 +1088,7 @@
     {
      "date_os": "1912-10-13",
      "title_en": "Skopje",
-     "title_el": "Σκόπια",
      "text_en": "The Serbs entered Skopje without a fight. It was here that Stefan Dušan had been crowned emperor of the Serbs and Greeks in 1346, and the city's fall was celebrated in Belgrade as the return of a lost capital.",
-     "text_el": "Οι Σέρβοι μπήκαν αμαχητί στα Σκόπια. Εδώ είχε στεφθεί ο Στέφανος Δουσάν αυτοκράτορας Σέρβων και Ρωμαίων το 1346, και η πτώση της πόλης γιορτάστηκε στο Βελιγράδι ως επιστροφή μιας χαμένης πρωτεύουσας.",
      "focus": {
       "place_keys": [
        "skopje"
@@ -1257,9 +1103,7 @@
     {
      "date_os": "1912-10-15",
      "title_en": "The siege of Scutari begins",
-     "title_el": "Αρχίζει η πολιορκία της Σκόδρας",
      "text_en": "The Montenegrins closed in on Shkodër from both sides of the lake. Hasan Rıza Pasha had fortified the heights around the town, above all the mountain of Tarabosh, and the siege would last six months.",
-     "text_el": "Οι Μαυροβούνιοι έσφιξαν τον κλοιό γύρω από τη Σκόδρα κι από τις δύο πλευρές της λίμνης. Ο Χασάν Ριζά πασάς είχε οχυρώσει τα υψώματα γύρω από την πόλη, πάνω απ' όλα το όρος Ταραμπός, και η πολιορκία θα κρατούσε έξι μήνες.",
      "focus": {
       "place_keys": [
        "shkoder",
@@ -1276,9 +1120,7 @@
     {
      "date_os": "1912-10-17",
      "title_en": "Peć and Prizren",
-     "title_el": "Πεκίο και Πρισρένη",
      "text_en": "Montenegrin troops took Peć, seat of the old Serbian patriarchate, while the Serbian 3rd Army entered Prizren, Dušan's favourite town. Kosovo was in Serbian and Montenegrin hands within three weeks.",
-     "text_el": "Μαυροβούνια στρατεύματα κατέλαβαν το Πεκίο, έδρα του παλιού σερβικού πατριαρχείου, ενώ η 3η σερβική στρατιά μπήκε στην Πρισρένη, την αγαπημένη πόλη του Δουσάν. Μέσα σε τρεις εβδομάδες το Κόσοβο ήταν στα χέρια Σέρβων και Μαυροβουνίων.",
      "focus": {
       "place_keys": [
        "peja",
@@ -1295,9 +1137,7 @@
     {
      "date_os": "1912-10-21",
      "title_en": "Prilep",
-     "title_el": "Πρίλεπ",
      "text_en": "Pushing south through Veles, the Serbian 1st Army met the retreating Ottomans in the hills before Prilep. After three days of fighting in cold rain the town, home of the legendary Prince Marko, was taken.",
-     "text_el": "Προχωρώντας νότια μέσω Βελεσά, η 1η σερβική στρατιά συνάντησε τους Οθωμανούς στους λόφους μπροστά στο Περλεπέ. Μετά από τρεις μέρες μάχης μέσα σε κρύα βροχή κατέλαβε την πόλη του θρυλικού Κράλη Μάρκου.",
      "focus": {
       "place_keys": [
        "prilep",
@@ -1313,9 +1153,7 @@
     {
      "date_os": "1912-11-04",
      "title_en": "Monastir",
-     "title_el": "Μοναστήρι",
      "text_en": "The remnants of the Vardar Army made a last stand before Monastir. The Serbs stormed the heights, the Ottoman army of Macedonia dissolved, and its survivors fled toward Albania.",
-     "text_el": "Τα υπολείμματα της Στρατιάς του Βαρδάρη έδωσαν την τελευταία τους μάχη μπροστά στο Μοναστήρι. Οι Σέρβοι κατέλαβαν με έφοδο τα υψώματα, ο οθωμανικός στρατός της Μακεδονίας διαλύθηκε και όσοι γλίτωσαν κατέφυγαν προς την Αλβανία.",
      "focus": {
       "place_keys": [
        "bitola"
@@ -1330,9 +1168,7 @@
     {
      "date_os": "1912-11-15",
      "title_en": "Albania proclaimed",
-     "title_el": "Ανακηρύσσεται η Αλβανία",
      "text_en": "At Vlorë, Ismail Qemali and Albanian delegates proclaimed independence and raised a red flag with a black eagle. Austria-Hungary and Italy backed the new state, and it blocked Serbia's road to the sea.",
-     "text_el": "Στην Αυλώνα ο Ισμαήλ Κεμάλ και Αλβανοί αντιπρόσωποι κήρυξαν την ανεξαρτησία και ύψωσαν κόκκινη σημαία με μαύρο αετό. Η Αυστροουγγαρία και η Ιταλία στήριξαν το νέο κράτος, που έφραζε τον δρόμο της Σερβίας προς τη θάλασσα.",
      "focus": {
       "place_keys": [
        "vlore"
@@ -1344,9 +1180,7 @@
     {
      "date_os": "1912-11-16",
      "title_en": "The Serbs reach the Adriatic",
-     "title_el": "Οι Σέρβοι φτάνουν στην Αδριατική",
      "text_en": "After a winter march over the Albanian mountains, a column of the Serbian 3rd Army came down to the coast at Lezhë and entered Durrës. Serbia had its port, but Vienna threatened war, and the Powers would make Serbia give it up.",
-     "text_el": "Μετά από χειμωνιάτικη πορεία στα αλβανικά βουνά, μια φάλαγγα της 3ης σερβικής στρατιάς κατέβηκε στην ακτή και μπήκε στο Δυρράχιο. Η Σερβία είχε το λιμάνι της, αλλά η Βιέννη απειλούσε με πόλεμο και οι Δυνάμεις θα την ανάγκαζαν να το εγκαταλείψει.",
      "focus": {
       "place_keys": [
        "durres",
@@ -1362,9 +1196,7 @@
     {
      "date_os": "1913-01-26",
      "title_en": "Assault on Scutari",
-     "title_el": "Έφοδος στη Σκόδρα",
      "text_en": "Days after Hasan Rıza Pasha was murdered inside the town, Montenegrins and a Serbian corps stormed the defences of Shkodër, among them the heights of Bardanjolt and Tarabosh. The attack failed with heavy losses.",
-     "text_el": "Λίγες μέρες αφότου δολοφονήθηκε μέσα στην πόλη ο Χασάν Ριζά πασάς, Μαυροβούνιοι και ένα σερβικό σώμα επιτέθηκαν στις άμυνες της Σκόδρας, ανάμεσά τους στα υψώματα Μπαρντάνιολτ και Ταραμπός. Η επίθεση απέτυχε με βαριές απώλειες.",
      "focus": {
       "place_keys": [
        "shkoder"
@@ -1379,9 +1211,7 @@
     {
      "date_os": "1913-04-09",
      "title_en": "Scutari surrenders",
-     "title_el": "Η Σκόδρα παραδίδεται",
      "text_en": "With an international fleet already blockading the Montenegrin coast, Essad Pasha Toptani surrendered Shkodër to the Montenegrins and marched out with his troops. Cetinje celebrated wildly.",
-     "text_el": "Ενώ ένας διεθνής στόλος είχε ήδη αποκλείσει τις μαυροβουνιώτικες ακτές, ο Εσάτ πασάς Τοπτάνι παρέδωσε τη Σκόδρα στους Μαυροβούνιους και αποχώρησε με τα στρατεύματά του. Η Κετίγνη πανηγύριζε.",
      "focus": {
       "place_keys": [
        "shkoder",
@@ -1397,9 +1227,7 @@
     {
      "date_os": "1913-05-01",
      "title_en": "Montenegro gives up Scutari",
-     "title_el": "Το Μαυροβούνιο παραχωρεί τη Σκόδρα",
      "text_en": "Faced with the warships of the Great Powers and the threat of an Austrian invasion, Nicholas I gave way. Shkodër was handed over to an international force and went to Albania; Serbia and Montenegro were left without the sea they had fought for.",
-     "text_el": "Μπροστά στα πολεμικά των Μεγάλων Δυνάμεων και την απειλή αυστριακής εισβολής, ο Νικόλαος Α΄ υποχώρησε. Η Σκόδρα παραδόθηκε σε διεθνή δύναμη και δόθηκε στην Αλβανία· Σερβία και Μαυροβούνιο έμειναν χωρίς τη θάλασσα για την οποία πολέμησαν.",
      "focus": {
       "place_keys": [
        "shkoder",
@@ -1418,18 +1246,13 @@
    "main": true,
    "war": "2",
    "title_en": "The Second Balkan War: Kilkis–Lachanas to Kresna",
-   "title_el": "Ο Β΄ Βαλκανικός Πόλεμος: από το Κιλκίς–Λαχανά στην Κρέσνα",
    "subtitle_en": "Allies turn on each other, June–July 1913",
-   "subtitle_el": "Οι σύμμαχοι στρέφονται ο ένας κατά του άλλου, Ιούνιος–Ιούλιος 1913",
    "cover_en": "Bulgaria struck at its former allies to settle Macedonia by force. In one month the Greeks and Serbs threw it back, Romania and the Ottomans joined in, and a Greek army that had driven deep up the Struma found itself nearly trapped in the Kresna gorge.",
-   "cover_el": "Η Βουλγαρία χτύπησε τους πρώην συμμάχους της για να λύσει με τα όπλα το Μακεδονικό. Σε έναν μήνα Έλληνες και Σέρβοι την απώθησαν, μπήκαν στον πόλεμο η Ρουμανία και οι Οθωμανοί, και ο ελληνικός στρατός που είχε προχωρήσει βαθιά στον Στρυμόνα βρέθηκε σχεδόν παγιδευμένος στα στενά της Κρέσνας.",
    "steps": [
     {
      "date_os": "1913-05-19",
      "title_en": "An alliance against an ally",
-     "title_el": "Συμμαχία εναντίον συμμάχου",
      "text_en": "Two days after the Treaty of London, Greece and Serbia signed a secret alliance in Thessaloniki. Both faced Bulgarian claims to Macedonia, and they agreed to share the land between them and to stand together if attacked.",
-     "text_el": "Δύο μέρες μετά τη Συνθήκη του Λονδίνου, η Ελλάδα και η Σερβία υπέγραψαν μυστική συμμαχία στη Θεσσαλονίκη. Και οι δύο αντιμετώπιζαν βουλγαρικές διεκδικήσεις στη Μακεδονία και συμφώνησαν να μοιραστούν τη γη και να αμυνθούν από κοινού.",
      "focus": {
       "place_keys": [
        "thessaloniki",
@@ -1442,9 +1265,7 @@
     {
      "date_os": "1913-06-16",
      "title_en": "The night attack",
-     "title_el": "Η νυχτερινή επίθεση",
      "text_en": "Without a declaration of war, General Mihail Savov sent the Bulgarian armies against the Serbian and Greek lines on the night of 16–17 June. Bulgaria hoped a quick blow would decide Macedonia before the Powers stepped in.",
-     "text_el": "Χωρίς κήρυξη πολέμου, ο στρατηγός Μιχαήλ Σάβοφ έριξε τις βουλγαρικές στρατιές κατά των σερβικών και ελληνικών γραμμών τη νύχτα της 16ης προς 17η Ιουνίου. Η Βουλγαρία ήλπιζε ότι ένα γρήγορο χτύπημα θα έκρινε τη Μακεδονία πριν επέμβουν οι Δυνάμεις.",
      "focus": {
       "place_keys": [
        "stip",
@@ -1463,9 +1284,7 @@
     {
      "date_os": "1913-06-17",
      "title_en": "Thessaloniki secured",
-     "title_el": "Η Θεσσαλονίκη εξασφαλίζεται",
      "text_en": "In Thessaloniki Greek troops surrounded the Bulgarian battalions quartered in the city. After a night of fighting the garrison surrendered, and Constantine's rear was safe.",
-     "text_el": "Στη Θεσσαλονίκη ελληνικά στρατεύματα περικύκλωσαν τα βουλγαρικά τάγματα που στάθμευαν στην πόλη. Μετά από μια νύχτα μάχης η φρουρά παραδόθηκε και τα νώτα του Κωνσταντίνου ήταν ασφαλή.",
      "focus": {
       "place_keys": [
        "thessaloniki"
@@ -1477,9 +1296,7 @@
     {
      "date_os": "1913-06-18",
      "title_en": "Bregalnica",
-     "title_el": "Βρεγαλνίτσα",
      "text_en": "On the Bregalnica and the plateau of Ovče Pole the Serbs under Radomir Putnik held the Bulgarian 4th Army and then counter-attacked. After a week of fighting the Bulgarian offensive against Serbia had failed.",
-     "text_el": "Στη Βρεγαλνίτσα και το οροπέδιο του Όβτσε Πόλε οι Σέρβοι του Ραντομίρ Πούτνικ ανέκοψαν την 4η βουλγαρική στρατιά και αντεπιτέθηκαν. Ύστερα από μια εβδομάδα μαχών η βουλγαρική επίθεση κατά της Σερβίας είχε αποτύχει.",
      "focus": {
       "place_keys": [
        "river_bregalnica",
@@ -1496,9 +1313,7 @@
     {
      "date_os": "1913-06-20",
      "title_en": "Kilkis",
-     "title_el": "Κιλκίς",
      "text_en": "Constantine, now king, threw the Greek army against Nikola Ivanov's 2nd Army, dug in on the hills around Kilkis. The Greeks attacked across open ground under artillery fire and took the town at a heavy cost.",
-     "text_el": "Ο Κωνσταντίνος, πλέον βασιλιάς, έριξε τον ελληνικό στρατό κατά της 2ης στρατιάς του Νικολά Ιβάνοφ, οχυρωμένης στους λόφους γύρω από το Κιλκίς. Οι Έλληνες επιτέθηκαν σε ανοιχτό έδαφος κάτω από πυρά πυροβολικού και κατέλαβαν την πόλη με βαρύ τίμημα.",
      "focus": {
       "place_keys": [
        "kilkis"
@@ -1513,9 +1328,7 @@
     {
      "date_os": "1913-06-21",
      "title_en": "Lachanas",
-     "title_el": "Λαχανάς",
      "text_en": "Further east the Greek divisions broke the Bulgarian line at Lachanas on the road to Serres. Together, Kilkis and Lachanas were the costliest Greek battle of the Balkan Wars, and they sent the Bulgarians reeling back to the north.",
-     "text_el": "Ανατολικότερα οι ελληνικές μεραρχίες διέσπασαν τη βουλγαρική γραμμή στον Λαχανά, στον δρόμο προς τις Σέρρες. Μαζί, το Κιλκίς και ο Λαχανάς ήταν η πιο αιματηρή ελληνική μάχη των Βαλκανικών Πολέμων και έστειλαν τους Βουλγάρους σε υποχώρηση προς τα βόρεια.",
      "focus": {
       "place_keys": [
        "lachanas",
@@ -1528,9 +1341,7 @@
     {
      "date_os": "1913-06-22",
      "title_en": "Doiran",
-     "title_el": "Δοϊράνη",
      "text_en": "Pursuing northward, the Greeks drove the Bulgarians from the heights by Lake Doiran. The way up to Strumica and the junction with the Serbian army lay open.",
-     "text_el": "Καταδιώκοντας προς τα βόρεια, οι Έλληνες έδιωξαν τους Βουλγάρους από τα υψώματα στη λίμνη της Δοϊράνης. Ο δρόμος προς τη Στρώμνιτσα και τη σύνδεση με τον σερβικό στρατό άνοιξε.",
      "focus": {
       "place_keys": [
        "star_dojran",
@@ -1546,9 +1357,7 @@
     {
      "date_os": "1913-06-27",
      "title_en": "Up the Struma: Sidirokastro",
-     "title_el": "Στον Στρυμόνα: Σιδηρόκαστρο",
      "text_en": "Greek divisions pushed up the Struma valley and took Sidirokastro, then known as Demir Hisar. The retreating Bulgarians left behind burned villages and murdered civilians, and the war took on a darker face.",
-     "text_el": "Ελληνικές μεραρχίες προχώρησαν στην κοιλάδα του Στρυμόνα και κατέλαβαν το Σιδηρόκαστρο, τότε Ντεμίρ Ισάρ. Οι Βούλγαροι υποχωρώντας άφηναν πίσω τους καμένα χωριά και σφαγμένους αμάχους, και ο πόλεμος πήρε σκοτεινότερη όψη.",
      "focus": {
       "place_keys": [
        "sidirokastro",
@@ -1564,9 +1373,7 @@
     {
      "date_os": "1913-06-28",
      "title_en": "Serres burns",
-     "title_el": "Οι Σέρρες καίγονται",
      "text_en": "As Greek troops approached Serres, Bulgarian soldiers and irregulars set much of the town on fire. The Greeks entered a city in ruins; days later the massacre at nearby Doxato shocked Europe.",
-     "text_el": "Καθώς τα ελληνικά στρατεύματα πλησίαζαν τις Σέρρες, Βούλγαροι στρατιώτες και άτακτοι έβαλαν φωτιά σε μεγάλο μέρος της πόλης. Οι Έλληνες μπήκαν σε μια κατεστραμμένη πόλη· λίγες μέρες αργότερα η σφαγή στο κοντινό Δοξάτο συγκλόνισε την Ευρώπη.",
      "focus": {
       "place_keys": [
        "serres",
@@ -1583,9 +1390,7 @@
     {
      "date_os": "1913-07-06",
      "title_en": "Deeper into the mountains",
-     "title_el": "Βαθύτερα στα βουνά",
      "text_en": "Constantine hoped to end the war in Sofia and drove his army north. Greek troops entered Nevrokop, while the main columns pushed up the narrow Struma toward the Kresna gorge, ever further from their supplies.",
-     "text_el": "Ο Κωνσταντίνος ήλπιζε να τελειώσει τον πόλεμο στη Σόφια και οδήγησε τον στρατό του βόρεια. Ελληνικά στρατεύματα μπήκαν στο Νευροκόπι, ενώ οι κύριες φάλαγγες ανέβαιναν τη στενή κοιλάδα του Στρυμόνα προς τα στενά της Κρέσνας, όλο και μακρύτερα από τον ανεφοδιασμό τους.",
      "focus": {
       "place_keys": [
        "gotse_delchev",
@@ -1603,9 +1408,7 @@
     {
      "date_os": "1913-07-13",
      "title_en": "The Kresna gorge",
-     "title_el": "Τα στενά της Κρέσνας",
      "text_en": "In the Kresna gorge the Greeks met fierce resistance. Regrouped Bulgarian armies, freed from the Serbian front, began to close in from the heights on both flanks of the Greek army.",
-     "text_el": "Στα στενά της Κρέσνας οι Έλληνες συνάντησαν σφοδρή αντίσταση. Ανασυνταγμένες βουλγαρικές στρατιές, που είχαν αποδεσμευτεί από το σερβικό μέτωπο, άρχισαν να κλείνουν τον κλοιό από τα υψώματα και στα δύο πλευρά του ελληνικού στρατού.",
      "focus": {
       "place_keys": [
        "kresna",
@@ -1621,9 +1424,7 @@
     {
      "date_os": "1913-07-16",
      "title_en": "At the edge: Dzhumaya",
-     "title_el": "Στα όρια: Τζουμαγιά",
      "text_en": "The Greek vanguard reached Gorna Dzhumaya, the furthest point of its advance. But its flanks were threatened and its men exhausted, and Constantine telegraphed Venizelos in Bucharest to seek an armistice.",
-     "text_el": "Η ελληνική εμπροσθοφυλακή έφτασε στην Άνω Τζουμαγιά, το βορειότερο σημείο της προέλασης. Τα πλευρά της όμως απειλούνταν και οι άνδρες ήταν εξαντλημένοι, και ο Κωνσταντίνος τηλεγράφησε στον Βενιζέλο στο Βουκουρέστι να ζητήσει ανακωχή.",
      "focus": {
       "place_keys": [
        "blagoevgrad",
@@ -1639,9 +1440,7 @@
     {
      "date_os": "1913-07-18",
      "title_en": "Armistice",
-     "title_el": "Ανακωχή",
      "text_en": "Surrounded by Serbs, Greeks, Romanians and Ottomans, Bulgaria accepted an armistice. The guns fell silent in the gorge, and at the Treaty of Bucharest ten days later Greece kept Kavala and the coast of Eastern Macedonia.",
-     "text_el": "Περικυκλωμένη από Σέρβους, Έλληνες, Ρουμάνους και Οθωμανούς, η Βουλγαρία δέχτηκε ανακωχή. Τα όπλα σίγησαν στα στενά και με τη Συνθήκη του Βουκουρεστίου, δέκα μέρες αργότερα, η Ελλάδα κράτησε την Καβάλα και τα παράλια της Ανατολικής Μακεδονίας.",
      "focus": {
       "place_keys": [
        "kresna",
@@ -1659,18 +1458,13 @@
    "id": "romania_bucharest",
    "war": "2",
    "title_en": "Romania's march and the Treaty of Bucharest",
-   "title_el": "Η πορεία της Ρουμανίας και η Συνθήκη του Βουκουρεστίου",
    "subtitle_en": "A war almost without battles, July 1913",
-   "subtitle_el": "Ένας πόλεμος σχεδόν χωρίς μάχες, Ιούλιος 1913",
    "cover_en": "Romania had stayed out of the first war. In the second it crossed the Danube with a huge army, met almost no resistance, and rode to the gates of Sofia. Then it hosted the peace that redrew the Balkans.",
-   "cover_el": "Η Ρουμανία είχε μείνει έξω από τον πρώτο πόλεμο. Στον δεύτερο πέρασε τον Δούναβη με τεράστιο στρατό, δεν συνάντησε σχεδόν καμία αντίσταση και έφτασε ως τις πύλες της Σόφιας. Έπειτα φιλοξένησε την ειρήνη που ξανασχεδίασε τα Βαλκάνια.",
    "steps": [
     {
      "date_os": "1913-04-26",
      "title_en": "A fortress as compensation",
-     "title_el": "Ένα φρούριο ως αντιστάθμισμα",
      "text_en": "Romania demanded a reward for its neutrality while Bulgaria grew. At a conference in St Petersburg the Powers gave it the Danube fortress of Silistra, but Bucharest, led by Titu Maiorescu, wanted all of Southern Dobruja.",
-     "text_el": "Η Ρουμανία ζητούσε ανταμοιβή για την ουδετερότητά της καθώς η Βουλγαρία μεγάλωνε. Σε διάσκεψη στην Αγία Πετρούπολη οι Δυνάμεις της έδωσαν το φρούριο της Σιλίστριας στον Δούναβη, αλλά το Βουκουρέστι, με τον Τίτου Μαγιορέσκου, ήθελε ολόκληρη τη Νότια Δοβρουτσά.",
      "focus": {
       "place_keys": [
        "silistra",
@@ -1683,9 +1477,7 @@
     {
      "date_os": "1913-06-16",
      "title_en": "Bulgaria turns west",
-     "title_el": "Η Βουλγαρία στρέφεται δυτικά",
      "text_en": "When Bulgaria attacked Serbia and Greece, almost its whole army was in Macedonia. Its long northern frontier on the Danube, facing Romania, was left nearly bare.",
-     "text_el": "Όταν η Βουλγαρία επιτέθηκε στη Σερβία και την Ελλάδα, σχεδόν όλος ο στρατός της βρισκόταν στη Μακεδονία. Τα μακριά βόρεια σύνορά της στον Δούναβη, απέναντι στη Ρουμανία, έμειναν σχεδόν αφύλαχτα.",
      "focus": {
       "place_keys": [
        "vidin",
@@ -1700,9 +1492,7 @@
     {
      "date_os": "1913-06-27",
      "title_en": "Romania declares war",
-     "title_el": "Η Ρουμανία κηρύσσει τον πόλεμο",
      "text_en": "King Carol I declared war on Bulgaria. Without firing a shot, the Romanian 5th Corps marched into Southern Dobruja and occupied it up to the line from Turtucaia to Balchik.",
-     "text_el": "Ο βασιλιάς Κάρολος Α΄ κήρυξε τον πόλεμο στη Βουλγαρία. Χωρίς να πέσει ντουφεκιά, το 5ο ρουμανικό σώμα μπήκε στη Νότια Δοβρουτσά και την κατέλαβε ως τη γραμμή Τουρτουκάια–Μπαλτσίκ.",
      "focus": {
       "place_keys": [
        "silistra",
@@ -1719,9 +1509,7 @@
     {
      "date_os": "1913-07-01",
      "title_en": "Across the Danube",
-     "title_el": "Πέρα από τον Δούναβη",
      "text_en": "Crown Prince Ferdinand's Danube Army crossed the river on pontoon bridges at Corabia and Turnu Măgurele, opposite Nikopol and Oryahovo. Alexandru Averescu, its chief of staff, had planned a march straight on Sofia.",
-     "text_el": "Η Στρατιά του Δούναβη του διαδόχου Φερδινάνδου πέρασε τον ποταμό με πλωτές γέφυρες στην Κοράμπια και το Τούρνου Μαγκουρέλε, απέναντι από τη Νικόπολη και το Οριάχοβο. Ο επιτελάρχης της Αλεξάντρου Αβερέσκου είχε σχεδιάσει πορεία κατευθείαν προς τη Σόφια.",
      "focus": {
       "place_keys": [
        "nikopol",
@@ -1739,9 +1527,7 @@
     {
      "date_os": "1913-07-07",
      "title_en": "Pleven",
-     "title_el": "Πλέβνα",
      "text_en": "The Romanian columns fanned out over the plain without meeting an army. They entered Pleven, where Romanian troops had fought beside the Russians in 1877, and Byala Slatina further west.",
-     "text_el": "Οι ρουμανικές φάλαγγες απλώθηκαν στην πεδιάδα χωρίς να συναντήσουν στρατό. Μπήκαν στην Πλέβνα, όπου Ρουμάνοι είχαν πολεμήσει στο πλευρό των Ρώσων το 1877, και στη Σλάτινα δυτικότερα.",
      "focus": {
       "place_keys": [
        "pleven",
@@ -1759,9 +1545,7 @@
     {
      "date_os": "1913-07-09",
      "title_en": "A second front in Thrace",
-     "title_el": "Ένα δεύτερο μέτωπο στη Θράκη",
      "text_en": "Seeing Bulgaria helpless, the Ottomans marched too. Enver led their troops back into Adrianople, and Bulgaria now faced four enemies at once.",
-     "text_el": "Βλέποντας τη Βουλγαρία ανήμπορη, κινήθηκαν και οι Οθωμανοί. Ο Ενβέρ οδήγησε τα στρατεύματά τους πίσω στην Αδριανούπολη, και η Βουλγαρία είχε πλέον να αντιμετωπίσει ταυτόχρονα τέσσερις εχθρούς.",
      "focus": {
       "place_keys": [
        "edirne",
@@ -1777,9 +1561,7 @@
     {
      "date_os": "1913-07-10",
      "title_en": "Cavalry at the gates of Sofia",
-     "title_el": "Ιππικό στις πύλες της Σόφιας",
      "text_en": "Romanian cavalry crossed the Balkan passes and rode as far as Vrazhdebna, a village a few kilometres from Sofia. The Bulgarian capital lay defenceless before an army that had barely fought.",
-     "text_el": "Ρουμανικό ιππικό πέρασε τα περάσματα του Αίμου και έφτασε ως τη Βραζντέμπνα, ένα χωριό λίγα χιλιόμετρα από τη Σόφια. Η βουλγαρική πρωτεύουσα βρισκόταν ανυπεράσπιστη μπροστά σε έναν στρατό που σχεδόν δεν είχε πολεμήσει.",
      "focus": {
       "place_keys": [
        "sofia",
@@ -1795,9 +1577,7 @@
     {
      "date_os": "1913-07-12",
      "title_en": "Romanians and Serbs join hands",
-     "title_el": "Ρουμάνοι και Σέρβοι ενώνονται",
      "text_en": "In the north-west Romanian troops met Serbian forces at Belogradchik, while Serbs besieged Vidin on the Danube. North-western Bulgaria was cut off.",
-     "text_el": "Στα βορειοδυτικά ρουμανικά στρατεύματα συναντήθηκαν με σερβικές δυνάμεις στο Μπελογκράντσικ, ενώ οι Σέρβοι πολιορκούσαν το Βιδίνιο στον Δούναβη. Η βορειοδυτική Βουλγαρία αποκόπηκε.",
      "focus": {
       "place_keys": [
        "belogradchik",
@@ -1814,9 +1594,7 @@
     {
      "date_os": "1913-07-17",
      "title_en": "Peace talks in Bucharest",
-     "title_el": "Ειρηνευτικές συνομιλίες στο Βουκουρέστι",
      "text_en": "Bulgaria asked for peace. Delegates of the five Balkan states gathered in Bucharest under the chairmanship of Titu Maiorescu; Eleftherios Venizelos and Nikola Pašić led the Greek and Serbian sides.",
-     "text_el": "Η Βουλγαρία ζήτησε ειρήνη. Αντιπρόσωποι των πέντε βαλκανικών κρατών συγκεντρώθηκαν στο Βουκουρέστι υπό την προεδρία του Τίτου Μαγιορέσκου· ο Ελευθέριος Βενιζέλος και ο Νίκολα Πάσιτς ηγούνταν της ελληνικής και της σερβικής πλευράς.",
      "focus": {
       "place_keys": [
        "bucharest"
@@ -1828,9 +1606,7 @@
     {
      "date_os": "1913-07-18",
      "title_en": "Where the armistice found them",
-     "title_el": "Εκεί που τους βρήκε η ανακωχή",
      "text_en": "When the armistice came, Romanian troops stood at Vratsa, Etropole and Zlatitsa, deep inside Bulgaria. Their worst enemy had been cholera, which killed far more Romanian soldiers than Bulgarian bullets.",
-     "text_el": "Όταν ήρθε η ανακωχή, τα ρουμανικά στρατεύματα βρίσκονταν στη Βράτσα, το Ετροπόλ και τη Σλάτιτσα, βαθιά μέσα στη Βουλγαρία. Ο χειρότερος εχθρός τους ήταν η χολέρα, που σκότωσε πολύ περισσότερους Ρουμάνους στρατιώτες από τις βουλγαρικές σφαίρες.",
      "focus": {
       "place_keys": [
        "vratsa",
@@ -1849,9 +1625,7 @@
     {
      "date_os": "1913-07-21",
      "title_en": "On the Black Sea: Varna",
-     "title_el": "Στον Εύξεινο: Βάρνα",
      "text_en": "In the east Romanian cavalry from Dobruja pushed south past Dobrich toward Varna, Bulgaria's main port, before the talks in Bucharest fixed the new frontier.",
-     "text_el": "Στα ανατολικά ρουμανικό ιππικό από τη Δοβρουτσά προχώρησε νότια, πέρα από το Ντόμπριτς, προς τη Βάρνα, το κύριο λιμάνι της Βουλγαρίας, πριν οι συνομιλίες στο Βουκουρέστι καθορίσουν τα νέα σύνορα.",
      "focus": {
       "place_keys": [
        "varna",
@@ -1867,9 +1641,7 @@
     {
      "date_os": "1913-07-28",
      "title_en": "The Treaty of Bucharest",
-     "title_el": "Η Συνθήκη του Βουκουρεστίου",
      "text_en": "The treaty gave Romania Southern Dobruja, Serbia most of Vardar Macedonia, and Greece southern Macedonia with Thessaloniki and Kavala. Bulgaria kept only the Pirin region and a stretch of Aegean coast, a bitter peace it would try to undo in 1915.",
-     "text_el": "Η συνθήκη έδωσε στη Ρουμανία τη Νότια Δοβρουτσά, στη Σερβία το μεγαλύτερο μέρος της Μακεδονίας του Βαρδάρη και στην Ελλάδα τη νότια Μακεδονία με τη Θεσσαλονίκη και την Καβάλα. Η Βουλγαρία κράτησε μόνο την περιοχή του Πιρίν και ένα κομμάτι της ακτής του Αιγαίου, μια πικρή ειρήνη που θα προσπαθούσε να ανατρέψει το 1915.",
      "focus": {
       "box": [
        3400,

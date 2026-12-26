@@ -1,8 +1,8 @@
 {
  "id": "scutari",
- "title_el": "Σκόδρα: η εξάμηνη πολιορκία",
- "subtitle_el": "Βόρεια Αλβανία · Οκτώβριος 1912 – 10 Απριλίου 1913",
- "cover_el": "Η Σκόδρα ήταν ο μεγάλος στόχος του βασιλιά Νικολάου. Έξι μήνες εφόδων στο Ταραμπός, στο Μπαρντάνιολτ και στη Μπρντίτσα κόστισαν στο Μαυροβούνιο σχεδόν 9.500 νεκρούς και τραυματίες· η πόλη παραδόθηκε από πείνα τη νύχτα της 9ης προς 10η Απριλίου 1913, ενώ ο στόλος των Μεγάλων Δυνάμεων απέκλειε ήδη τις ακτές. Τρεις εβδομάδες αργότερα το Μαυροβούνιο την παρέδωσε στις Δυνάμεις και η Σκόδρα έγινε αλβανική.",
+ "title_en": "Scutari: the six-month siege",
+ "subtitle_en": "Northern Albania · October 1912 – 10 April 1913",
+ "cover_en": "Scutari was King Nikola's great objective. Six months of assaults on Tarabosh, Bardanjolt and Bërdica cost Montenegro almost 9,500 killed and wounded; the town surrendered from hunger on the night of 9 to 10 April 1913, while the fleet of the Great Powers was already blockading the coast. Three weeks later Montenegro handed it over to the Powers and Scutari became Albanian.",
  "war": 1,
  "event_ids": [
   "w1_scutari_siege_start",
@@ -17,37 +17,38 @@
  "sides": [
   {
    "key": "montenegrin",
-   "name_el": "Μαυροβουνιανός στρατός",
-   "commander_el": "Βασιλιάς Νικόλαος· διάδοχος Δανίλος (Ζέτα), Μίταρ Μαρτίνοβιτς (Παράλια), Γιάνκο Βούκοτιτς"
+   "name_en": "Montenegrin army",
+   "commander_en": "King Nikola; Crown Prince Danilo (Zeta), Mitar Martinović (Littoral), Janko Vukotić"
   },
   {
    "key": "serbian",
-   "name_el": "Σερβικές δυνάμεις Παραλίων",
-   "commander_el": "Ντάμιαν Πόποβιτς, από τον Φεβρουάριο Πέταρ Μπόγιοβιτς"
+   "name_en": "Serbian Littoral forces",
+   "commander_en": "Damjan Popović, from February Petar Bojović"
   },
   {
    "key": "turkish",
-   "name_el": "Οθωμανική φρουρά της Σκόδρας",
-   "commander_el": "Χασάν Ριζά πασάς, από τις 17 Ιανουαρίου Εσάτ πασάς Τοπτάνι"
+   "name_en": "Ottoman garrison of Scutari",
+   "commander_en": "Hasan Rıza Pasha, from 17 January Essad Pasha Toptani"
   },
   {
    "key": "powers",
-   "name_el": "Μοίρα των Μεγάλων Δυνάμεων",
-   "commander_el": "αντιναύαρχος Σέσιλ Μπέρνεϊ"
+   "name_en": "Squadron of the Great Powers",
+   "commander_en": "Vice-Admiral Cecil Burney"
   }
  ],
  "places": [
   {
    "id": "shkoder",
-   "name_el": "Σκόδρα",
+   "name_en": "Scutari",
    "kind": "town",
    "lon": 19.5121,
    "lat": 42.0681,
-   "src": "osm (Photon)"
+   "src": "osm (Photon)",
+   "label_id": 161
   },
   {
    "id": "rozafa",
-   "name_el": "Κάστρο Ροζάφα",
+   "name_en": "Rozafa castle",
    "kind": "fort",
    "lon": 19.4939,
    "lat": 42.0465,
@@ -55,16 +56,16 @@
   },
   {
    "id": "tepe",
-   "name_el": "Τεπέ",
+   "name_en": "Tepe",
    "kind": "hill",
    "lon": 19.5147,
    "lat": 42.0516,
-   "src": "osm (συνοικία Tepe)",
+   "src": "osm (Tepe quarter)",
    "approx": true
   },
   {
    "id": "bojana_bridge",
-   "name_el": "Γέφυρα του Μπογιάνα",
+   "name_en": "Bojana Bridge",
    "kind": "bridge",
    "lon": 19.4912,
    "lat": 42.0508,
@@ -72,7 +73,7 @@
   },
   {
    "id": "bahcallek",
-   "name_el": "Γέφυρα Μπαχτσαλέκ",
+   "name_en": "Bahçallëk Bridge",
    "kind": "bridge",
    "lon": 19.4925,
    "lat": 42.042,
@@ -80,7 +81,7 @@
   },
   {
    "id": "lake",
-   "name_el": "Λίμνη της Σκόδρας",
+   "name_en": "Lake Scutari",
    "kind": "lake",
    "lon": 19.435,
    "lat": 42.095,
@@ -89,7 +90,7 @@
   },
   {
    "id": "bojana",
-   "name_el": "π. Μπογιάνας",
+   "name_en": "R. Bojana",
    "kind": "river",
    "lon": 19.4779,
    "lat": 42.0329,
@@ -97,7 +98,7 @@
   },
   {
    "id": "drin",
-   "name_el": "π. Δρίνος",
+   "name_en": "R. Drin",
    "kind": "river",
    "lon": 19.5343,
    "lat": 42.0225,
@@ -105,7 +106,7 @@
   },
   {
    "id": "kiri",
-   "name_el": "π. Κίρι",
+   "name_en": "R. Kiri",
    "kind": "river",
    "lon": 19.5381,
    "lat": 42.085,
@@ -113,7 +114,7 @@
   },
   {
    "id": "tarabosh",
-   "name_el": "Μεγάλο Ταραμπός (593 μ.)",
+   "name_en": "Great Tarabosh (593 m)",
    "kind": "hill",
    "lon": 19.4498,
    "lat": 42.0465,
@@ -121,7 +122,7 @@
   },
   {
    "id": "golish",
-   "name_el": "Δυτική κορυφή Ταραμπός (651 μ.)",
+   "name_en": "Western summit of Tarabosh (651 m)",
    "kind": "hill",
    "lon": 19.4225,
    "lat": 42.0556,
@@ -129,7 +130,7 @@
   },
   {
    "id": "shiroka",
-   "name_el": "Σιρόκα",
+   "name_en": "Shirokë",
    "kind": "village",
    "lon": 19.4575,
    "lat": 42.059,
@@ -137,7 +138,7 @@
   },
   {
    "id": "zogaj",
-   "name_el": "Ζόγκαϊ",
+   "name_en": "Zogaj",
    "kind": "village",
    "lon": 19.4001,
    "lat": 42.071,
@@ -145,7 +146,7 @@
   },
   {
    "id": "oblika_s",
-   "name_el": "Άνω Όμπλικα",
+   "name_en": "Upper Oblika",
    "kind": "village",
    "lon": 19.4307,
    "lat": 42.0442,
@@ -153,7 +154,7 @@
   },
   {
    "id": "oblika",
-   "name_el": "Όμπλικα",
+   "name_en": "Oblika",
    "kind": "village",
    "lon": 19.4417,
    "lat": 42.0164,
@@ -161,7 +162,7 @@
   },
   {
    "id": "muriqan",
-   "name_el": "Μουρίκαν",
+   "name_en": "Muriqan",
    "kind": "village",
    "lon": 19.4003,
    "lat": 42.0157,
@@ -169,7 +170,7 @@
   },
   {
    "id": "brdica",
-   "name_el": "Μπρντίτσα (166 μ.)",
+   "name_en": "Bërdica (166 m)",
    "kind": "hill",
    "lon": 19.4969,
    "lat": 42.0156,
@@ -177,7 +178,7 @@
   },
   {
    "id": "beltoja",
-   "name_el": "Μπελτόγια",
+   "name_en": "Beltoja",
    "kind": "village",
    "lon": 19.5146,
    "lat": 42.0135,
@@ -185,7 +186,7 @@
   },
   {
    "id": "vukatane",
-   "name_el": "Βουκατάνε",
+   "name_en": "Bukatanë",
    "kind": "village",
    "lon": 19.548,
    "lat": 42.0279,
@@ -193,7 +194,7 @@
   },
   {
    "id": "ashte",
-   "name_el": "Άστε",
+   "name_en": "Ashta",
    "kind": "village",
    "lon": 19.5334,
    "lat": 42.0111,
@@ -201,7 +202,7 @@
   },
   {
    "id": "melgushe",
-   "name_el": "Μελγκούσε",
+   "name_en": "Melgushë",
    "kind": "village",
    "lon": 19.5186,
    "lat": 41.9799,
@@ -209,7 +210,7 @@
   },
   {
    "id": "bushat",
-   "name_el": "Μπούσατ",
+   "name_en": "Bushat",
    "kind": "village",
    "lon": 19.5346,
    "lat": 41.9596,
@@ -217,16 +218,16 @@
   },
   {
    "id": "barbullush",
-   "name_el": "Μπαρμπαλούσι (πεδίο αεροπλάνων)",
+   "name_en": "Barbullush (airfield)",
    "kind": "camp",
    "lon": 19.5509,
    "lat": 41.9265,
-   "src": "osm (χωριό Barbullush· θέση του πεδίου εκτίμηση)",
+   "src": "osm (village of Barbullush; position of the airfield estimated)",
    "approx": true
   },
   {
    "id": "renc",
-   "name_el": "Ρεντς",
+   "name_en": "Renc",
    "kind": "village",
    "lon": 19.5545,
    "lat": 42.058,
@@ -234,25 +235,25 @@
   },
   {
    "id": "bardanjolt_m",
-   "name_el": "Μικρό Μπαρντάνιολτ",
+   "name_en": "Little Bardanjolt",
    "kind": "hill",
    "lon": 19.5535,
    "lat": 42.0767,
-   "src": "osm (ύψωμα 91 μ. νότια του Bardhaj· ταύτιση εκτίμηση)",
+   "src": "osm (91 m height south of Bardhaj; identification estimated)",
    "approx": true
   },
   {
    "id": "bardanjolt_v",
-   "name_el": "Μεγάλο Μπαρντάνιολτ",
+   "name_en": "Great Bardanjolt",
    "kind": "hill",
    "lon": 19.5731,
    "lat": 42.0871,
-   "src": "osm (ύψωμα 158 μ. ανατολικά του Bardhaj· ταύτιση εκτίμηση)",
+   "src": "osm (158 m height east of Bardhaj; identification estimated)",
    "approx": true
   },
   {
    "id": "muselim",
-   "name_el": "Μουσελίμ",
+   "name_en": "Müsellim",
    "kind": "village",
    "lon": 19.5628,
    "lat": 42.1005,
@@ -260,7 +261,7 @@
   },
   {
    "id": "mes_bridge",
-   "name_el": "Γέφυρα του Μες",
+   "name_en": "Mes bridge",
    "kind": "bridge",
    "lon": 19.5751,
    "lat": 42.1145,
@@ -268,7 +269,7 @@
   },
   {
    "id": "boks",
-   "name_el": "Μποκς",
+   "name_en": "Boks",
    "kind": "village",
    "lon": 19.5733,
    "lat": 42.1202,
@@ -276,7 +277,7 @@
   },
   {
    "id": "golem",
-   "name_el": "Γκόλεμ",
+   "name_en": "Golem",
    "kind": "village",
    "lon": 19.5247,
    "lat": 42.092,
@@ -284,7 +285,7 @@
   },
   {
    "id": "shtoj",
-   "name_el": "Στόι",
+   "name_en": "Stoj",
    "kind": "village",
    "lon": 19.507,
    "lat": 42.1046,
@@ -292,15 +293,15 @@
   },
   {
    "id": "vrake",
-   "name_el": "Βράκα",
+   "name_en": "Vraka",
    "kind": "village",
    "lon": 19.4897,
    "lat": 42.133,
-   "src": "osm (Vrakë, εκκλησία)"
+   "src": "osm (Vrakë, church)"
   },
   {
    "id": "gruemire",
-   "name_el": "Γκρουεμίρ",
+   "name_en": "Gruemirë",
    "kind": "village",
    "lon": 19.5178,
    "lat": 42.1592,
@@ -308,7 +309,7 @@
   },
   {
    "id": "koplik",
-   "name_el": "Κόπλικ",
+   "name_en": "Koplik",
    "kind": "town",
    "lon": 19.4372,
    "lat": 42.2113,
@@ -316,7 +317,7 @@
   },
   {
    "id": "tuzi",
-   "name_el": "Τούζι",
+   "name_en": "Tuzi",
    "kind": "town",
    "lon": 19.3301,
    "lat": 42.3662,
@@ -324,7 +325,7 @@
   },
   {
    "id": "shengjin",
-   "name_el": "Μεντούα (Σενγκγίν)",
+   "name_en": "Medua (Shëngjin)",
    "kind": "town",
    "lon": 19.599,
    "lat": 41.8098,
@@ -332,7 +333,7 @@
   },
   {
    "id": "lezhe",
-   "name_el": "Λέζε (Αλέσιο)",
+   "name_en": "Lezhë (Alessio)",
    "kind": "town",
    "lon": 19.6434,
    "lat": 41.7817,
@@ -340,288 +341,289 @@
   },
   {
    "id": "bar",
-   "name_el": "Αντίβαρι (Μπαρ)",
+   "name_en": "Bar (Antivari)",
    "kind": "town",
    "lon": 19.0955,
    "lat": 42.098,
-   "src": "osm (Bar)"
+   "src": "osm (Bar)",
+   "label_id": 160
   },
   {
    "id": "sea_bar",
-   "name_el": "Αδριατική, ανοιχτά του Αντίβαρι",
+   "name_en": "Adriatic, off Bar",
    "kind": "sea",
    "lon": 19.03,
    "lat": 42.03,
-   "src": "εκτίμηση",
+   "src": "estimate",
    "approx": true
   },
   {
    "id": "sea_drin",
-   "name_el": "Κόλπος του Δρίνου",
+   "name_en": "Gulf of the Drin",
    "kind": "sea",
    "lon": 19.5,
    "lat": 41.79,
-   "src": "εκτίμηση",
+   "src": "estimate",
    "approx": true
   }
  ],
  "roster": {
   "me_zeta": {
-   "full_el": "Απόσπασμα (Μεραρχία) Ζέτας",
-   "parent_el": "Μαυροβουνιανός στρατός",
-   "commander_el": "Διάδοχος Δανίλος",
-   "strength_el": "≈ 15.000 άνδρες και 40 πυροβόλα (21 τάγματα στην αρχή του πολέμου)",
-   "origin_el": "Ξεκίνησε από την Ποντγκόριτσα στις 25 Σεπτεμβρίου 1912, πήρε το Τούζι την 1η Οκτωβρίου και κατέβηκε μέσω Κόπλικ στη βόρεια πλευρά της Σκόδρας (ιστορία «Ντέτσιτς – Τούζι»).",
-   "role_el": "Κράτησε τον βόρειο και ανατολικό τομέα του κλοιού. Απέτυχε στο Γκόλεμ και στο Μπαρντάνιολτ τον Οκτώβριο, πήρε το Μεγάλο Μπαρντάνιολτ στις 25 Ιανουαρίου 1913 και στις 11 Απριλίου μπήκε πρώτη στη Σκόδρα."
+   "full_en": "Zeta Detachment (Division)",
+   "parent_en": "Montenegrin army",
+   "commander_en": "Crown Prince Danilo",
+   "strength_en": "≈ 15,000 men and 40 guns (21 battalions at the start of the war)",
+   "origin_en": "It set out from Podgorica on 25 September 1912, took Tuzi on 1 October and came down by way of Koplik to the northern side of Scutari (story 'Dečić – Tuzi').",
+   "role_en": "It held the northern and eastern sector of the ring. It failed at Golem and Bardanjolt in October, took Great Bardanjolt on 25 January 1913 and on 11 April was the first to enter Scutari."
   },
   "tr_tuzi": {
-   "full_el": "Φρουρά της οχυρής περιοχής του Τούζι",
-   "parent_el": "24η Μεραρχία νιζάμ, Σώμα Σκόδρας",
-   "commander_el": "Αντισυνταγματάρχης Χαμίτ μπέης, διοικητής του 72ου Συντάγματος",
-   "strength_el": "72ο Σύνταγμα, τάγματα του 70ού και του 71ου, δύο τάγματα ρεντίφ, 17 πυροβόλα, 4 πολυβόλα· ≈ 6.000 μαζί με τους εθελοντές",
-   "origin_el": "Η 24η Μεραρχία της Σκόδρας συγκροτήθηκε τον Μάρτιο 1911· το 72ο Σύνταγμά της κρατούσε τον συνοριακό οχυρό τομέα του Τούζι, απέναντι από την Ποντγκόριτσα, με θέσεις στο Ντέτσιτς, στην Πλανίνιτσα, στο Χουμ, στο Βράνι και στο Σιπτσάνικ.",
-   "role_el": "Παραδόθηκε την 1η Οκτωβρίου 1912. Μαζί με τα συνοριακά φυλάκια οι Μαυροβούνιοι αιχμαλώτισαν σε πέντε μέρες περίπου 5.000 άνδρες (Ντάραμ)."
+   "full_en": "Garrison of the fortified district of Tuzi",
+   "parent_en": "24th Nizam Division, Scutari Corps",
+   "commander_en": "Lieutenant Colonel Hamid Bey, commander of the 72nd Regiment",
+   "strength_en": "72nd Regiment, battalions of the 70th and 71st, two redif battalions, 17 guns, 4 machine guns; ≈ 6,000 including the volunteers",
+   "origin_en": "The 24th Division of Scutari was formed in March 1911; its 72nd Regiment held the fortified frontier sector of Tuzi, opposite Podgorica, with positions on Dečić, Planinica, Hum, Vranj and Šipčanik.",
+   "role_en": "It surrendered on 1 October 1912. Together with the frontier posts the Montenegrins captured about 5,000 men in five days (Durham)."
   },
   "me_coastal": {
-   "full_el": "Παράλιο Απόσπασμα (Μεραρχία)",
-   "parent_el": "Μαυροβουνιανός στρατός",
-   "commander_el": "Ταξίαρχος Μίταρ Μαρτίνοβιτς· επιτελάρχης ο Πάβλε Πλάμενατς",
-   "strength_el": "15 τάγματα, ≈ 8.000 άνδρες, 34 πυροβόλα",
-   "origin_el": "Από το Αντίβαρι πέρασε τα σύνορα στις 26 Σεπτεμβρίου 1912 και ως τις 9 Οκτωβρίου έφτασε απέναντι στο Ταραμπός (ιστορία «Ντέτσιτς – Τούζι»).",
-   "role_el": "Πολιόρκησε το Ταραμπός από τα δυτικά, έστειλε απόσπασμα στη Μεντούα και επιτέθηκε στο Ταραμπός τον Ιανουάριο και στις 18 Μαρτίου 1913, χωρίς να το πάρει· μετά τη συνθηκολόγηση ανέβηκε στις θέσεις του."
+   "full_en": "Littoral Detachment (Division)",
+   "parent_en": "Montenegrin army",
+   "commander_en": "Brigadier Mitar Martinović; chief of staff Pavle Plamenac",
+   "strength_en": "15 battalions, ≈ 8,000 men, 34 guns",
+   "origin_en": "From Bar it crossed the frontier on 26 September 1912 and by 9 October had arrived facing Tarabosh (story 'Dečić – Tuzi').",
+   "role_en": "It besieged Tarabosh from the west, sent a detachment to Medua and attacked Tarabosh in January and on 18 March 1913, without taking it; after the capitulation it moved up into its positions."
   },
   "tr_hq": {
-   "full_el": "Σώμα Σκόδρας και φρουρά της Σκόδρας",
-   "parent_el": "Δυτική Στρατιά",
-   "commander_el": "Μιραλάι (συνταγματάρχης) Χασάν Ριζά μπέης, ο «Χασάν Ριζά πασάς» των πηγών, βαλής της Σκόδρας· από τις 17 Ιανουαρίου 1913 ο Εσάτ πασάς Τοπτάνι",
-   "strength_el": "Σώμα Σκόδρας ≈ 13.600 άνδρες και 96 πυροβόλα· ≈ 18.000 στις 9 Οκτωβρίου 1912· 20.000–26.000 με τους εθελοντές",
-   "origin_el": "Η 24η Μεραρχία είχε έδρα τη Σκόδρα. Τον Οκτώβριο 1912 έφτασαν περίπου 8.000 ενισχύσεις από τον νότο, που κατά τη Ντάραμ τις έφερε ο Εσάτ πασάς.",
-   "role_el": "Κράτησε τη Σκόδρα έξι μήνες. Στις 8 Απριλίου 1913 ο Εσάτ πρότεινε παράδοση, και μετά τη συνθηκολόγηση της 10ης Απριλίου η φρουρά έφυγε για τα Τίρανα με στρατιωτικές τιμές και τον οπλισμό της, εκτός από τα βαριά πυροβόλα."
+   "full_en": "Scutari Corps and garrison of Scutari",
+   "parent_en": "Western Army",
+   "commander_en": "Miralay (Colonel) Hasan Rıza Bey, the 'Hasan Rıza Pasha' of the sources, vali of Scutari; from 17 January 1913 Essad Pasha Toptani",
+   "strength_en": "Scutari Corps ≈ 13,600 men and 96 guns; ≈ 18,000 on 9 October 1912; 20,000–26,000 with the volunteers",
+   "origin_en": "The 24th Division had its headquarters at Scutari. In October 1912 about 8,000 reinforcements arrived from the south, brought, according to Durham, by Essad Pasha.",
+   "role_en": "It held Scutari for six months. On 8 April 1913 Essad proposed surrender, and after the capitulation of 10 April the garrison left for Tirana with military honours and its arms, except the heavy guns."
   },
   "tr_tarabosh": {
-   "full_el": "Οχυρό Ταραμπός (Μεγάλο Ταραμπός, 593 μ.)",
-   "parent_el": "Σώμα Σκόδρας",
-   "commander_el": "Αντισυνταγματάρχης Μαχμούτ Καμίλ μπέης, διοικητής της φρουράς του Ταραμπός στην έφοδο του Ιανουαρίου 1913 (σερβική επίσημη ιστορία)",
-   "strength_el": "Στην αρχή του πολέμου ≈ 3.500 άνδρες, οι μισοί εθελοντές και συνοριοφύλακες, με 24 πυροβόλα και δύο λόχους πολυβόλων",
-   "origin_el": "Οχυρωμένο βουνό δυτικά του Μπογιάνα, το κλειδί της Σκόδρας.",
-   "role_el": "Άντεξε τον βομβαρδισμό από το Μουρίκαν, τον αντιπερισπασμό του Ιανουαρίου και την έφοδο του «Τάγματος του Θανάτου» στις 18 Μαρτίου 1913· παραδόθηκε μόνο με τη συνθηκολόγηση."
+   "full_en": "Tarabosh fort (Great Tarabosh, 593 m)",
+   "parent_en": "Scutari Corps",
+   "commander_en": "Lieutenant Colonel Mahmut Kamil Bey, commander of the Tarabosh garrison in the assault of January 1913 (Serbian official history)",
+   "strength_en": "At the start of the war ≈ 3,500 men, half of them volunteers and frontier guards, with 24 guns and two machine-gun companies",
+   "origin_en": "A fortified mountain west of the Bojana, the key to Scutari.",
+   "role_en": "It withstood the bombardment from Muriqan, the January diversion and the assault of the 'Battalion of Death' on 18 March 1913; it surrendered only with the capitulation."
   },
   "tr_brdica": {
-   "full_el": "Οχυρό Μπρντίτσα (166 μ.)",
-   "parent_el": "Σώμα Σκόδρας",
-   "strength_el": "Στην αρχή του πολέμου ≈ 3.000 άνδρες: 2 τάγματα νιζάμ, 2 ρεντίφ, ≈ 500 εθελοντές, 20 πυροβόλα· πέντε οχυρά σημεία",
-   "origin_el": "Ύψωμα νότια του Δρίνου, πάνω στον δρόμο προς τον Λέζε.",
-   "role_el": "Τη νύχτα 25/26 Ιανουαρίου 1913 απέκρουσε τη νυχτερινή επίθεση του 4ου Τάγματος του σερβικού 11ου Συντάγματος. Παραδόθηκε με τη συνθηκολόγηση του Απριλίου."
+   "full_en": "Bërdica fort (166 m)",
+   "parent_en": "Scutari Corps",
+   "strength_en": "At the start of the war ≈ 3,000 men: 2 Nizam battalions, 2 redif, ≈ 500 volunteers, 20 guns; five strongpoints",
+   "origin_en": "A height south of the Drin, on the road to Lezhë.",
+   "role_en": "On the night of 25/26 January 1913 it repulsed the night attack of the 4th Battalion of the Serbian 11th Regiment. It surrendered with the April capitulation."
   },
   "tr_shtoj": {
-   "full_el": "Τομέας Στόι (Όβα)",
-   "parent_el": "Σώμα Σκόδρας",
-   "strength_el": "Στην αρχή του πολέμου 2 τάγματα νιζάμ, 3 ρεντίφ, 1 μουσταχφίζ, ≈ 500 εθελοντές, 4 πολυβόλα, 16 πυροβόλα",
-   "origin_el": "Η βόρεια γραμμή της άμυνας, στην πεδιάδα Όβα (Στόι) ανάμεσα στη λίμνη και στον Κίρι. Τα τάγματα ρεντίφ και μουσταχφίζ ήταν από τα Τίρανα, το Έρζεν και την Κάτω Δίβρα, και οι εθελοντές από τη Σκόδρα, το Μαρτινάι και την Ποστρίπα.",
-   "role_el": "Η βόρεια γραμμή της άμυνας, απέναντι στη Μεραρχία Ζέτα· κράτησε ως την παράδοση."
+   "full_en": "Stoj sector (Ova)",
+   "parent_en": "Scutari Corps",
+   "strength_en": "At the start of the war 2 Nizam battalions, 3 redif, 1 mustahfız, ≈ 500 volunteers, 4 machine guns, 16 guns",
+   "origin_en": "The northern line of the defences, on the Ova (Stoj) plain between the lake and the Kiri. The redif and mustahfız battalions were from Tirana, Erzen and Lower Dibra, and the volunteers from Scutari, Martinaj and Postribë.",
+   "role_en": "The northern line of the defences, facing the Zeta Division; it held until the surrender."
   },
   "tr_golem": {
-   "full_el": "Οχυρό Γκόλεμ",
-   "parent_el": "Βόρεια γραμμή της άμυνας της Σκόδρας",
-   "origin_el": "Οχυρό με αντιβομβικά καταφύγια και μακρύ χαράκωμα ως τη λίμνη.",
-   "role_el": "Στις 16 Οκτωβρίου 1912 απέκρουσε δέκα μαυροβουνιανά τάγματα, που έπαθαν βαριές απώλειες· παραδόθηκε στις 10 Απριλίου 1913."
+   "full_en": "Golem fort",
+   "parent_en": "Northern line of the defences of Scutari",
+   "origin_en": "A fort with bomb-proof shelters and a long trench to the lake.",
+   "role_en": "On 16 October 1912 it repulsed ten Montenegrin battalions, which suffered heavy losses; it surrendered on 10 April 1913."
   },
   "tr_tepe": {
-   "full_el": "Πυροβολεία του Τεπέ",
-   "parent_el": "Δεύτερη γραμμή της άμυνας της Σκόδρας",
-   "strength_el": "Στην αρχή του πολέμου ο τομέας Ντερβίς Τεπέ είχε έναν λόχο τάγματος φρουρίου, εθελοντές της Σκόδρας και 3 πυροβόλα Μπρόντγουελ (σερβική επίσημη ιστορία)",
-   "origin_el": "Οχυρώθηκε για να κλείσει τον δρόμο μιας επίθεσης μέσα από τους βάλτους όπου ο Κίρι σμίγει με τη Ντρινιάτσα: κοντά στον Τεπέ και στην Αγιάσμα χτίστηκε οχυρό σημείο, με χαρακώματα στη ράχη ως την Αγιάσμα και τα Ταμπάνι, πυροβολεία, θέσεις πολυβόλων και συρματοπλέγματα.",
-   "role_el": "Μέρος της εσωτερικής γραμμής Τεπέ–Μικρό Μπαρντάνιολτ, ανατολικά του κάστρου· παραδόθηκε στις 10 Απριλίου 1913."
+   "full_en": "Tepe batteries",
+   "parent_en": "Second line of the defences of Scutari",
+   "strength_en": "At the start of the war the Dervish Tepe sector had one company of a fortress battalion, Scutari volunteers and 3 Broadwell guns (Serbian official history)",
+   "origin_en": "It was fortified to bar the way to an attack through the marshes where the Kiri joins the Drinjača: near Tepe and Ajazma a strongpoint was built, with trenches on the ridge as far as Ajazma and Tabani, batteries, machine-gun positions and barbed wire.",
+   "role_en": "Part of the inner line Tepe–Little Bardanjolt, east of the castle; it surrendered on 10 April 1913."
   },
   "tr_mbard": {
-   "full_el": "Οχυρό Μικρό Μπαρντάνιολτ",
-   "parent_el": "Τομέας Κίρι, Σώμα Σκόδρας",
-   "commander_el": "Διοικητής του τομέα Κίρι τον Οκτώβριο 1912 ήταν ο συνταγματάρχης Τζεμάλ μπέης (σερβική επίσημη ιστορία)",
-   "strength_el": "Στην αρχή του πολέμου είχε μόνο λίγα χαρακώματα και θέση για μία ορειβατική πυροβολαρχία κοντά στο ύψωμα 184· όλος ο τομέας Κίρι είχε 3 τάγματα νιζάμ, 2 ρεντίφ και 13 πυροβόλα",
-   "origin_el": "Μετά την κήρυξη του πολέμου και στη διάρκεια της ανακωχής οχυρώθηκε η κύρια γραμμή στις βόρειες, ανατολικές και νοτιοανατολικές πλαγιές: χαρακώματα λαξευμένα στον βράχο με σάκους άμμου, καταφύγια, συρματοπλέγματα, ένα κυκλικό οχυρό σημείο με πολυβόλο και χωριστό οχυρό σημείο στο ύψωμα 163.",
-   "role_el": "Στη δεύτερη γραμμή, πίσω από το Μεγάλο Μπαρντάνιολτ· από εδώ ξεκίνησαν οι αντεπιθέσεις του Οκτωβρίου 1912. Έμεινε οθωμανικό ως την παράδοση."
+   "full_en": "Little Bardanjolt fort",
+   "parent_en": "Kiri sector, Scutari Corps",
+   "commander_en": "The commander of the Kiri sector in October 1912 was Colonel Cemal Bey (Serbian official history)",
+   "strength_en": "At the start of the war it had only a few trenches and a position for one mountain battery near height 184; the whole Kiri sector had 3 Nizam battalions, 2 redif and 13 guns",
+   "origin_en": "After the declaration of war and during the armistice the main line was fortified on the northern, eastern and south-eastern slopes: trenches cut in the rock with sandbags, shelters, barbed wire, a circular strongpoint with a machine gun and a separate strongpoint on height 163.",
+   "role_en": "In the second line, behind Great Bardanjolt; from here the counter-attacks of October 1912 set out. It remained Ottoman until the surrender."
   },
   "me_art_n": {
-   "full_el": "Μαυροβουνιανή πυροβολαρχία στη Βράκα",
-   "parent_el": "Μεραρχία Ζέτα",
-   "role_el": "Στήθηκε στη Βράκα τον Οκτώβριο 1912 και χτυπούσε το Γκόλεμ και τη βόρεια γραμμή· πήρε μέρος στον γενικό βομβαρδισμό της 1ης–4ης Απριλίου 1913."
+   "full_en": "Montenegrin battery at Vraka",
+   "parent_en": "Zeta Division",
+   "role_en": "It was emplaced at Vraka in October 1912 and shelled Golem and the northern line; it took part in the general bombardment of 1–4 April 1913."
   },
   "me_vucedol": {
-   "full_el": "Ταξιαρχία Βούτσεντολ",
-   "parent_el": "Μεραρχία Ζέτα",
-   "commander_el": "Κομαντίρ Μάρκο Ράντοβιτς",
-   "strength_el": "4 τάγματα (Οκτώβριος 1912)",
-   "origin_el": "Ήταν η εφεδρεία της Ζέτας στο Τούζι και στις αρχές Οκτωβρίου κατέβηκε στο Μαράναϊ (ιστορία «Ντέτσιτς – Τούζι»).",
-   "role_el": "Στις 15 Οκτωβρίου πέρασε τον Κίρι από τη γέφυρα του Μες και πήρε το Μεγάλο Μπαρντάνιολτ, αλλά οι αντεπιθέσεις την έδιωξαν· στις 17 γύρισε στο Μποκς."
+   "full_en": "Vučedol Brigade",
+   "parent_en": "Zeta Division",
+   "commander_en": "Komandir Marko Radović",
+   "strength_en": "4 battalions (October 1912)",
+   "origin_en": "It was the Zeta reserve at Tuzi and in early October came down to Maranaj (story 'Dečić – Tuzi').",
+   "role_en": "On 15 October it crossed the Kiri by the Mes bridge and took Great Bardanjolt, but the counter-attacks drove it off; on the 17th it returned to Boks."
   },
   "me_malsor": {
-   "full_el": "Αλβανοί εθελοντές της φυλής Γκρούντα",
-   "parent_el": "Πολέμησαν μαζί με τη Μεραρχία Ζέτα",
-   "commander_el": "Σοκόλ Μπάτσι",
-   "origin_el": "Πολεμούσαν με τους Μαυροβουνίους από την αρχή του πολέμου, στο Ντέτσιτς και στο Μίλιες.",
-   "role_el": "Τη νύχτα της 17ης Οκτωβρίου άφησαν μαζί με το επιτελείο το Μποκς και πέρασαν από τα βουνά στο Γκρουεμίρ."
+   "full_en": "Albanian volunteers of the Gruda tribe",
+   "parent_en": "Fought alongside the Zeta Division",
+   "commander_en": "Sokol Baci",
+   "origin_en": "They had been fighting with the Montenegrins since the start of the war, at Dečić and at Milješ.",
+   "role_en": "On the night of 17 October they left Boks together with the staff and crossed the mountains to Gruemirë."
   },
   "me_art_w": {
-   "full_el": "Πυροβολικό της Παράλιας Μεραρχίας στο Μουρίκαν (Μουριτσάνσκα Γκλάβιτσα)",
-   "parent_el": "Παράλια Μεραρχία",
-   "commander_el": "Κομαντίρ Πέταρ Μαρτίνοβιτς, διοικητής του Αποσπάσματος Πυροβολικού του Παράλιου Αποσπάσματος τον Φεβρουάριο 1913 (κατά τον Μ. Σέκιτς, από έγγραφα του μαυροβουνιανού κρατικού αρχείου)",
-   "strength_el": "Η μεραρχία είχε 34 πυροβόλα",
-   "origin_el": "Στήθηκε στη ράχη πάνω από το Μουρίκαν ως τις 9 Οκτωβρίου 1912.",
-   "role_el": "Βομβάρδιζε το Ταραμπός σε όλη την πολιορκία, υποστήριξε την έφοδο της 18ης Μαρτίου και πήρε μέρος στον γενικό βομβαρδισμό του Απριλίου."
+   "full_en": "Artillery of the Littoral Division at Muriqan (Muričanska Glavica)",
+   "parent_en": "Littoral Division",
+   "commander_en": "Komandir Petar Martinović, commander of the Artillery Detachment of the Littoral Detachment in February 1913 (according to M. Šekić, from documents of the Montenegrin state archive)",
+   "strength_en": "The division had 34 guns",
+   "origin_en": "It was emplaced on the ridge above Muriqan by 9 October 1912.",
+   "role_en": "It bombarded Tarabosh throughout the siege, supported the assault of 18 March and took part in the general bombardment of April."
   },
   "tr_shiroka": {
-   "full_el": "Οθωμανική θέση στη Σιρόκα",
-   "parent_el": "Άμυνα του Ταραμπός",
-   "origin_el": "Χωριό στην όχθη της λίμνης, στους βόρειους πρόποδες του Ταραμπός. Νότια και νοτιοδυτικά του οι Οθωμανοί έχτισαν στις ράχεις χαρακώματα με τοίχους, μέρος της γραμμής που ένωνε τα οχυρά σημεία του Ταραμπός ως τον Μπογιάνα.",
-   "role_el": "Θέση στην όχθη της λίμνης, στους βόρειους πρόποδες του Ταραμπός· κάλυπτε το πλευρό του βουνού από τη μεριά της λίμνης."
+   "full_en": "Ottoman position at Shirokë",
+   "parent_en": "Defences of Tarabosh",
+   "origin_en": "A village on the lake shore, at the northern foot of Tarabosh. South and south-west of it the Ottomans built walled trenches on the ridges, part of the line that linked the strongpoints of Tarabosh as far as the Bojana.",
+   "role_en": "A position on the lake shore, at the northern foot of Tarabosh; it covered the lake-side flank of the mountain."
   },
   "tr_bard": {
-   "full_el": "Μεγάλο Μπαρντάνιολτ: φυλάκιο, από τον Νοέμβριο 1912 οχυρό",
-   "parent_el": "Τομέας Κίρι, Σώμα Σκόδρας",
-   "commander_el": "Διοικητής του τομέα Κίρι τον Οκτώβριο 1912 ήταν ο συνταγματάρχης Τζεμάλ μπέης (σερβική επίσημη ιστορία)",
-   "strength_el": "Ο τομέας Κίρι είχε στην αρχή του πολέμου 3 τάγματα νιζάμ, 2 ρεντίφ και 13 πυροβόλα",
-   "origin_el": "Στην αρχή του πολέμου ήταν ανοχύρωτο. Μετά τον Οκτώβριο 1912 οχυρώθηκε με πέντε οχυρά σημεία στις κορυφές, ανάμεσά τους η Μουσελίμοβα Γκλάβιτσα, με κυκλικά χαρακώματα, συρματοπλέγματα, πυροβόλα και καταφύγια, συνδεδεμένα με τηλέφωνο με τον διοικητή του τομέα, που είχε το επιτελείο του σε παράπηγμα στις βορειοδυτικές πλαγιές.",
-   "role_el": "Ανοχύρωτο τον Οκτώβριο 1912, χάθηκε και ξαναπάρθηκε· ο Χασάν Ριζά το έκανε ισχυρό οχυρό. Έπεσε στη μεγάλη έφοδο της 25ης Ιανουαρίου 1913, ύστερα από τρεις βομβαρδισμούς."
+   "full_en": "Great Bardanjolt: a post, from November 1912 a fort",
+   "parent_en": "Kiri sector, Scutari Corps",
+   "commander_en": "The commander of the Kiri sector in October 1912 was Colonel Cemal Bey (Serbian official history)",
+   "strength_en": "At the start of the war the Kiri sector had 3 Nizam battalions, 2 redif and 13 guns",
+   "origin_en": "At the start of the war it was unfortified. After October 1912 it was fortified with five strongpoints on the summits, among them Muselimova Glavica, with circular trenches, barbed wire, guns and shelters, linked by telephone to the sector commander, who had his staff in a hut on the north-western slopes.",
+   "role_en": "Unfortified in October 1912, it was lost and retaken; Hasan Rıza made it a strong fort. It fell in the great assault of 25 January 1913, after three bombardments."
   },
   "tr_counter": {
-   "full_el": "Τμήματα της φρουράς στην αντεπίθεση της 17ης Οκτωβρίου",
-   "parent_el": "Τομέας Κίρι, Σώμα Σκόδρας",
-   "commander_el": "Συνταγματάρχης Τζεμάλ μπέης, διοικητής του τομέα Κίρι, με επιτελάρχη τον λοχαγό Ασίμ μπέη· τις τρεις φάλαγγες οδηγούσαν ο αντισυνταγματάρχης Ομέρ Λουτφί μπέης, ο Αμπντουραχμάν Ναφίζ μπέης και ο συνταγματάρχης Σαντίκ μπέης (σερβική επίσημη ιστορία)",
-   "strength_el": "≈ 4.330 άνδρες σε τρεις φάλαγγες, κατά τους Οθωμανούς συγγραφείς της άμυνας της Σκόδρας· τους υποστήριζε το πυροβολικό του Μικρού Μπαρντάνιολτ και του Γκόλεμ",
-   "origin_el": "Ειδικό απόσπασμα που συγκροτήθηκε στη Σκόδρα από τις δυνάμεις του τομέα Κίρι, την εφεδρεία του σώματος και τμήματα από τα αναχώματα του Κίρι, το Στόι και το Ταραμπός.",
-   "role_el": "Βγήκαν από το Μικρό Μπαρντάνιολτ, πέρασαν από το Μουσελίμ ως τη γέφυρα του Μες και ανάγκασαν το επιτελείο της Ζέτας να αφήσει το Μποκς τη νύχτα."
+   "full_en": "Units of the garrison in the counter-attack of 17 October",
+   "parent_en": "Kiri sector, Scutari Corps",
+   "commander_en": "Colonel Cemal Bey, commander of the Kiri sector, with Captain Asım Bey as chief of staff; the three columns were led by Lieutenant Colonel Ömer Lütfi Bey, Abdurrahman Nafiz Bey and Colonel Sadık Bey (Serbian official history)",
+   "strength_en": "≈ 4,330 men in three columns, according to the Ottoman writers on the defence of Scutari; they were supported by the artillery of Little Bardanjolt and Golem",
+   "origin_en": "A special detachment formed at Scutari from the forces of the Kiri sector, the corps reserve and units from the Kiri embankments, Stoj and Tarabosh.",
+   "role_en": "They came out of Little Bardanjolt, passed by Muselim as far as the Mes bridge and forced the Zeta staff to leave Boks during the night."
   },
   "me_east": {
-   "full_el": "Δυνάμεις του Ανατολικού Αποσπάσματος του μαυροβουνιανού στρατού",
-   "parent_el": "Μαυροβουνιανός στρατός",
-   "commander_el": "Σερντάρης Γιάνκο Βούκοτιτς (ταξίαρχος το 1912· τον Απρίλιο 1913 οι πηγές τον λένε στρατηγό)",
-   "strength_el": "≈ 10.000 άνδρες (Ντάραμ)",
-   "origin_el": "Ήρθε από το ανατολικό μέτωπο, όπου τον Οκτώβριο 1912 το Ανατολικό Απόσπασμα είχε πάρει το Μπιέλο Πόλιε και το Μπεράνε (ιστορία «Ντέτσιτς – Τούζι»).",
-   "role_el": "Στον χάρτη κρατά τον τομέα πέρα από τον Κίρι, απέναντι στο Μπαρντάνιολτ· η απόδοση αυτού του τομέα στον Βούκοτιτς είναι υπόθεση. Στις 8 Απριλίου 1913 ο Εσάτ πασάς έστειλε στον Βούκοτιτς τους όρους της παράδοσης."
+   "full_en": "Forces of the Eastern Detachment of the Montenegrin army",
+   "parent_en": "Montenegrin army",
+   "commander_en": "Serdar Janko Vukotić (brigadier in 1912; in April 1913 the sources call him general)",
+   "strength_en": "≈ 10,000 men (Durham)",
+   "origin_en": "It came from the eastern front, where in October 1912 the Eastern Detachment had taken Bijelo Polje and Berane (story 'Dečić – Tuzi').",
+   "role_en": "On the map it holds the sector beyond the Kiri, facing Bardanjolt; the assignment of this sector to Vukotić is an assumption. On 8 April 1913 Essad Pasha sent Vukotić the terms of surrender."
   },
   "me_medua": {
-   "full_el": "Μαυροβουνιανό απόσπασμα προς τη Μεντούα",
-   "parent_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
-   "commander_el": "Ταξίαρχος Μίταρ Μαρτίνοβιτς, ο ίδιος ο διοικητής του Παράλιου Αποσπάσματος (σερβική επίσημη ιστορία)",
-   "strength_el": "Ταξιαρχία Ριέκας–Λιέσανι, τάγματα Κετίγνιου και Πιέσιβτσι της Ταξιαρχίας Κατούνι, τάγμα Μπιελογκόρσκι, η ορειβατική πυροβολαρχία της Ταξιαρχίας Κατούνι και ο ορειβατικός ουλαμός του Αντίβαρι, και από τις 31 Οκτωβρίου το Εθελοντικό Τάγμα· μετά την κατάληψη του Λέζε έμειναν στη Μεντούα 3 τάγματα",
-   "origin_el": "Από τις θέσεις απέναντι στο Ταραμπός συγκεντρώθηκε ως τις 31 Οκτωβρίου 1912 στη Λουάρζα, πέρα από τον Μπογιάνα, όπου ήρθε και το Εθελοντικό Τάγμα, με εθελοντές από όλες τις νοτιοσλαβικές χώρες· αυτό μπήκε πρώτο στη Μεντούα.",
-   "role_el": "Στις 4 Νοεμβρίου 1912 μπήκε στη Μεντούα (Σενγκγίν) και μαζί με σερβικές φάλαγγες πήρε τον Λέζε, κόβοντας τον δρόμο Σκόδρας–Δυρραχίου."
+   "full_en": "Montenegrin detachment to Medua",
+   "parent_en": "Littoral Div. (Martinović)",
+   "commander_en": "Brigadier Mitar Martinović, the commander of the Littoral Detachment himself (Serbian official history)",
+   "strength_en": "Rijeka–Lješani Brigade, the Cetinje and Pješivci battalions of the Katun Brigade, the Bjelogorski Battalion, the mountain battery of the Katun Brigade and the Bar mountain section, and from 31 October the Volunteer Battalion; after the capture of Lezhë 3 battalions remained at Medua",
+   "origin_en": "From the positions facing Tarabosh it assembled by 31 October 1912 at Luarzë, beyond the Bojana, where the Volunteer Battalion also arrived, with volunteers from all the South Slav lands; this was the first to enter Medua.",
+   "role_en": "On 4 November 1912 it entered Medua (Shëngjin) and together with Serbian columns took Lezhë, cutting the Scutari–Durrës road."
   },
   "rs_det3": {
-   "full_el": "Σερβικές φάλαγγες της 3ης Στρατιάς",
-   "parent_el": "3η Σερβική Στρατιά (στρατηγός Μποζιντάρ Γιάνκοβιτς)",
-   "commander_el": "Συνταγματάρχης Πάβλε Πάουνοβιτς, διοικητής του Αποσπάσματος Δρίνου–Αλβανίας, από τη Μεραρχία Δρίνου ΙΙ (σερβική επίσημη ιστορία)",
-   "strength_el": "Απόσπασμα Δρίνου–Αλβανίας: ενισχυμένο 5ο και 6ο Σύνταγμα Πεζικού, ιππικό, ορειβατικό πυροβολικό, σκαπανείς και τηλεγραφικό τμήμα· η εμπροσθοφυλακή του, το «Ιπτάμενο Απόσπασμα», είχε 2 τάγματα του 5ου Συντάγματος, μία ίλη ≈ 60 ιππέων, 2 ορειβατικά πυροβόλα και μία διμοιρία σκαπανέων. Στον Λέζε πολέμησαν και τμήματα του Αποσπάσματος Σουμαδίας–Αλβανίας.",
-   "origin_el": "Από το Πρίζρεν διέσχισαν τα βουνά της βόρειας Αλβανίας και της Μιρδίτας προς την Αδριατική τον Νοέμβριο 1912.",
-   "role_el": "Πήραν τον Λέζε μαζί με τους Μαυροβουνίους της Μεντούας και κατέβηκαν ως το Δυρράχιο, κόβοντας τη Σκόδρα από τον νότο."
+   "full_en": "Serbian columns of the 3rd Army",
+   "parent_en": "3rd Serbian Army (General Božidar Janković)",
+   "commander_en": "Colonel Pavle Paunović, commander of the Drina–Albania Detachment, from the Drina Division II (Serbian official history)",
+   "strength_en": "Drina–Albania Detachment: reinforced 5th and 6th Infantry Regiments, cavalry, mountain artillery, engineers and a telegraph section; its advance guard, the 'Flying Detachment', had 2 battalions of the 5th Regiment, a squadron of ≈ 60 horsemen, 2 mountain guns and an engineer platoon. Units of the Šumadija–Albania Detachment also fought at Lezhë.",
+   "origin_en": "From Prizren they crossed the mountains of northern Albania and Mirdita towards the Adriatic in November 1912.",
+   "role_en": "They took Lezhë together with the Montenegrins of Medua and went down as far as Durrës, cutting Scutari off from the south."
   },
   "rs_coastal": {
-   "full_el": "Σερβικό Παράλιο Απόσπασμα, από τον Φεβρουάριο 1913 Παράλιο Σώμα",
-   "parent_el": "Σερβικός στρατός",
-   "commander_el": "Συνταγματάρχης Ντάμιαν Πόποβιτς (Ιανουάριος 1913)· μετά την αποτυχία της Μπρντίτσας ο στρατηγός Πέταρ Μπόγιοβιτς",
-   "strength_el": "Παράλιο Σώμα: σχεδιαζόμενη δύναμη πάνω από 30.000 άνδρες, 41 πυροβόλα, 20 πολυβόλα και 4 αεροπλάνα· στις αρχές Απριλίου ≈ 17.000 Σέρβοι γύρω από τη Σκόδρα",
-   "origin_el": "Ο Πόποβιτς, απόστρατος, ανακλήθηκε την 1η Ιανουαρίου 1913 και λίγες μέρες μετά ανέλαβε τα σερβικά στρατεύματα των παραλίων. Οι ενισχύσεις ήρθαν με τον σιδηρόδρομο και με ελληνικά πλοία από τη Θεσσαλονίκη στη Μεντούα.",
-   "role_el": "Πήρε το Μπούσατ και έκλεισε τον κλοιό από τα νότια. Η επίθεση στη Μπρντίτσα κόστισε 1.000–1.800 άνδρες και ο Πόποβιτς απομακρύνθηκε. Με τον αποκλεισμό των Δυνάμεων η Σερβία διέταξε την αποχώρηση, αφήνοντας τα βαριά πυροβόλα."
+   "full_en": "Serbian Littoral Detachment, from February 1913 the Littoral Corps",
+   "parent_en": "Serbian army",
+   "commander_en": "Colonel Damjan Popović (January 1913); after the Bërdica failure General Petar Bojović",
+   "strength_en": "Littoral Corps: planned strength of more than 30,000 men, 41 guns, 20 machine guns and 4 aeroplanes; in early April ≈ 17,000 Serbs around Scutari",
+   "origin_en": "Popović, a retired officer, was recalled on 1 January 1913 and a few days later took over the Serbian troops on the coast. The reinforcements came by rail and in Greek ships from Thessaloniki to Medua.",
+   "role_en": "It took Bushat and closed the ring from the south. The attack on Bërdica cost 1,000–1,800 men and Popović was removed. With the Powers' blockade Serbia ordered the withdrawal, leaving the heavy guns."
   },
   "me_gojnic": {
-   "full_el": "Μαυροβουνιανό απόσπασμα του Λούκα Γκόινιτς",
-   "parent_el": "Υπό τις διαταγές του σερβικού Παράλιου Αποσπάσματος (Πόποβιτς)",
-   "commander_el": "Λούκα Γκόινιτς",
-   "strength_el": "Τάγματα Τσέκλιν–Ντόμπρσκο και Μπιελογκόρσκι, με ουλαμό ορειβατικών πυροβόλων και ομάδα πολυβόλων (σερβική επίσημη ιστορία)",
-   "origin_el": "Ο Γκόινιτς ήταν τον Οκτώβριο 1912 επιτελάρχης του Παράλιου Αποσπάσματος. Τα δύο τάγματά του ήταν από το Παράλιο Απόσπασμα και είχαν πάρει μέρος τον Νοέμβριο 1912 στην κατάληψη της Μεντούας και του Λέζε· στις 23 Ιανουαρίου 1913 ήρθαν από το Ρέντσιτ στον Λέζε για την επίθεση στο Μπούσατ.",
-   "role_el": "Τον Ιανουάριο 1913 πήρε μαζί με τους Σέρβους το Μπούσατ, ένα νησί μέσα στους βάλτους νότια της Σκόδρας."
+   "full_en": "Luka Gojnić's Montenegrin detachment",
+   "parent_en": "Under the orders of the Serbian Littoral Detachment (Popović)",
+   "commander_en": "Luka Gojnić",
+   "strength_en": "Ceklin–Dobrsko and Bjelogorski battalions, with a section of mountain guns and a machine-gun group (Serbian official history)",
+   "origin_en": "In October 1912 Gojnić was chief of staff of the Littoral Detachment. His two battalions were from the Littoral Detachment and had taken part in November 1912 in the capture of Medua and Lezhë; on 23 January 1913 they came from Renc to Lezhë for the attack on Bushat.",
+   "role_en": "In January 1913 it took Bushat, an island amid the marshes south of Scutari, together with the Serbs."
   },
   "me_vucinic": {
-   "full_el": "Μικτή Ταξιαρχία (πρώτη φάλαγγα της εφόδου)",
-   "parent_el": "Μεραρχία Ζέτα",
-   "commander_el": "Ταξίαρχος Μιλούτιν Βούτσινιτς",
-   "strength_el": "Στην έφοδο της 25ης Ιανουαρίου 1913 στην πρώτη γραμμή τα τάγματα Πίπερι και Μπρατονόζιτσι, με δύο λόχους του τάγματος Κάτω Κούτσι ως ενίσχυση και το τάγμα Σπουζ σε εφεδρεία· τον Σεπτέμβριο 1912 η Μικτή Ταξιαρχία είχε 5 τάγματα και 1 ορειβατική πυροβολαρχία (σερβική επίσημη ιστορία)",
-   "origin_el": "Ήταν μία από τις ταξιαρχίες του Αποσπάσματος Ζέτας από την αρχή του πολέμου: τον Σεπτέμβριο 1912 πήρε το Τζέλεβικ στο Τούζι, και στις 16 Οκτωβρίου ο Βούτσινιτς οδήγησε τρία τάγματά της στις μάχες του Μπαρντάνιολτ (σερβική επίσημη ιστορία).",
-   "role_el": "Στις 25 Ιανουαρίου 1913 οδήγησε την πρώτη από τις τρεις φάλαγγες που χτύπησαν το Μεγάλο Μπαρντάνιολτ· το τάγμα των Πίπερι της ταξιαρχίας πήρε τον λόφο του Μουσελίμ."
+   "full_en": "Mixed Brigade (first column of the assault)",
+   "parent_en": "Zeta Division",
+   "commander_en": "Brigadier Milutin Vučinić",
+   "strength_en": "In the assault of 25 January 1913 the Piperi and Bratonožići battalions were in the first line, with two companies of the Lower Kuči Battalion as reinforcement and the Spuž Battalion in reserve; in September 1912 the Mixed Brigade had 5 battalions and 1 mountain battery (Serbian official history)",
+   "origin_en": "It was one of the brigades of the Zeta Detachment from the start of the war: in September 1912 it took Đelevik at Tuzi, and on 16 October Vučinić led three of its battalions in the fighting for Bardanjolt (Serbian official history).",
+   "role_en": "On 25 January 1913 he led the first of the three columns that struck Great Bardanjolt; the brigade's Piperi battalion took Muselim hill."
   },
   "me_vesovic": {
-   "full_el": "Ταξιαρχία Βασόγεβιτς",
-   "parent_el": "Μεραρχία Ζέτα (δεύτερη φάλαγγα της εφόδου)",
-   "commander_el": "Ταξίαρχος Ραντόμιρ Βέσοβιτς (κατά την αγγλική Βικιπαίδεια στρατηγός από την 1η Νοεμβρίου 1912)",
-   "strength_el": "Στην αρχή του πολέμου 6 τάγματα, ορειβατική πυροβολαρχία και τμήμα πολυβόλων, ≈ 3.000 άνδρες· στην έφοδο της 25ης Ιανουαρίου 1913 στην πρώτη γραμμή τα τάγματα Λιέβα Ριέκα, Κράλιε και Αντρίγεβιτσα (σερβική επίσημη ιστορία)",
-   "origin_el": "Από την Αντρίγεβιτσα· τον Οκτώβριο 1912 πήρε το Βισίτορ, το Πλαβ και το Γκούσινιε (ιστορία «Ντέτσιτς – Τούζι») και μετά ήρθε στη Σκόδρα.",
-   "role_el": "Δεύτερη φάλαγγα της εφόδου της 25ης Ιανουαρίου 1913 στο Μεγάλο Μπαρντάνιολτ, που το κράτησε ως το τέλος· ο Βέσοβιτς τραυματίστηκε δύο φορές στην πολιορκία."
+   "full_en": "Vasojevići Brigade",
+   "parent_en": "Zeta Division (second column of the assault)",
+   "commander_en": "Brigadier Radomir Vešović (according to the English Wikipedia a general from 1 November 1912)",
+   "strength_en": "At the start of the war 6 battalions, a mountain battery and a machine-gun section, ≈ 3,000 men; in the assault of 25 January 1913 the Lijeva Rijeka, Kralje and Andrijevica battalions were in the first line (Serbian official history)",
+   "origin_en": "From Andrijevica; in October 1912 it took Visitor, Plav and Gusinje (story 'Dečić – Tuzi') and then came to Scutari.",
+   "role_en": "Second column of the assault of 25 January 1913 on Great Bardanjolt, which it held to the end; Vešović was wounded twice in the siege."
   },
   "me_petrovic": {
-   "full_el": "Μικτή ταξιαρχία (τρίτη φάλαγγα της εφόδου)",
-   "parent_el": "Μεραρχία Ζέτα",
-   "commander_el": "Βοεβόδας Τζούρο Πέτροβιτς",
-   "role_el": "Στις 25 Ιανουαρίου 1913 χτύπησε ως τρίτη φάλαγγα το Μεγάλο Μπαρντάνιολτ."
+   "full_en": "Mixed brigade (third column of the assault)",
+   "parent_en": "Zeta Division",
+   "commander_en": "Vojvoda Đuro Petrović",
+   "role_en": "On 25 January 1913 it struck Great Bardanjolt as the third column."
   },
   "me_piper": {
-   "full_el": "Τάγμα των Πίπερι",
-   "parent_el": "Μικτή Ταξιαρχία (Βούτσινιτς), Μεραρχία Ζέτα",
-   "strength_el": "≈ 640 άνδρες κατά μέσο όρο ανά τάγμα (ο μαυροβουνιανός στρατός είχε πριν από τον πόλεμο 35.636 άνδρες σε 56 ταγματικές περιφέρειες)",
-   "origin_el": "Από τη φυλή των Πίπερι, βόρεια της Ποντγκόριτσας.",
-   "role_el": "Στις 25 Ιανουαρίου 1913 πήρε τον λόφο του Μουσελίμ, δίπλα στο Μεγάλο Μπαρντάνιολτ."
+   "full_en": "Piperi Battalion",
+   "parent_en": "Mixed Brigade (Vučinić), Zeta Division",
+   "strength_en": "≈ 640 men on average per battalion (before the war the Montenegrin army had 35,636 men in 56 battalion districts)",
+   "origin_en": "From the Piperi tribe, north of Podgorica.",
+   "role_en": "On 25 January 1913 it took Muselim hill, next to Great Bardanjolt."
   },
   "rs_art": {
-   "full_el": "Σερβικό πυροβολικό στη Σκόδρα",
-   "parent_el": "Παράλιο Απόσπασμα, μετά Παράλιο Σώμα",
-   "strength_el": "Στο Παράλιο Σώμα σχεδιάζονταν 41 πυροβόλα, ανάμεσά τους βαριά",
-   "origin_el": "Δώδεκα ταχυβόλα πυροβόλα Κρουπ ήρθαν από τη Σερβία στα τέλη Δεκεμβρίου 1912 και δόθηκαν στο Απόσπασμα Ζέτας για την έφοδο στο Μπαρντάνιολτ· τα οβιδοβόλα και οι πυροβολαρχίες πολιορκίας των 120 χλστ. του Παράλιου Σώματος έφτασαν τον Φεβρουάριο και τον Μάρτιο 1913 με ελληνικά πλοία από τη Θεσσαλονίκη στη Μεντούα.",
-   "role_el": "Από τις 19:00 της 24ης Ιανουαρίου 1913 σφυροκόπησε το Μπαρντάνιολτ και αργότερα υποστήριξε την έφοδο στο Ταραμπός. Όταν η Σερβία απέσυρε τον στρατό της, τα βαριά πυροβόλα έμειναν στη Σκόδρα."
+   "full_en": "Serbian artillery at Scutari",
+   "parent_en": "Littoral Detachment, then Littoral Corps",
+   "strength_en": "41 guns, among them heavy ones, were planned for the Littoral Corps",
+   "origin_en": "Twelve quick-firing Krupp guns came from Serbia at the end of December 1912 and were given to the Zeta Detachment for the assault on Bardanjolt; the howitzers and 120 mm siege batteries of the Littoral Corps arrived in February and March 1913 in Greek ships from Thessaloniki to Medua.",
+   "role_en": "From 19:00 on 24 January 1913 it pounded Bardanjolt and later supported the assault on Tarabosh. When Serbia withdrew its army, the heavy guns remained at Scutari."
   },
   "rs_11": {
-   "full_el": "4ο Τάγμα του 11ου Συντάγματος Πεζικού «Καραγιώργης»",
-   "parent_el": "11ο Σύνταγμα (α΄ εκφώνησης), Μεραρχία Σουμαδίας Ι· στη Σκόδρα στο Παράλιο Απόσπασμα του Πόποβιτς",
-   "strength_el": "Πάνω από 1.000 άνδρες και 15 αξιωματικοί",
-   "origin_el": "Το σύνταγμα είχε έδρα το Κραγκούγεβατς και το 1912 πολέμησε με την 3η Στρατιά.",
-   "role_el": "Τη νύχτα 25/26 Ιανουαρίου 1913 επιτέθηκε στη Μπρντίτσα μέσα στη λάσπη, χωρίς να λάβει τη διαταγή αναβολής· από τους 15 αξιωματικούς γύρισαν 2 και από τους άνδρες περίπου 150."
+   "full_en": "4th Battalion of the 11th Infantry Regiment 'Karađorđe'",
+   "parent_en": "11th Regiment (first levy), Šumadija Division I; at Scutari in Popović's Littoral Detachment",
+   "strength_en": "More than 1,000 men and 15 officers",
+   "origin_en": "The regiment had its depot at Kragujevac and in 1912 fought with the 3rd Army.",
+   "role_en": "On the night of 25/26 January 1913 it attacked Bërdica through the mud, without having received the order of postponement; of the 15 officers 2 returned and of the men about 150."
   },
   "rs_land": {
-   "full_el": "Σερβικές ενισχύσεις από τη Θεσσαλονίκη",
-   "parent_el": "Παράλιο Σώμα (Μπόγιοβιτς)",
-   "strength_el": "Το Παράλιο Σώμα, που ιδρύθηκε στις 8 Φεβρουαρίου 1913: Μεραρχία Δρίνου Ι χωρίς τη 2η μοίρα πυροβολικού της, μία μοίρα του Συντάγματος Πεδινού Πυροβολικού Δούναβη, μία μοίρα οβιδοβόλων 120 χλστ., μία πυροβολαρχία πολιορκίας 120 χλστ., λόχος υπονόμων, γεφυροποιοί, προβολείς και τμήμα αεροπλάνων· σχεδιαζόμενη δύναμη 30.450 άνδρες, 41 πυροβόλα, 20 πολυβόλα και 4 αεροπλάνα. Επειδή το τέταρτο κλιμάκιο σταμάτησε, το σώμα έμεινε με ≈ 17.000 άνδρες, 40 πυροβόλα και 4 αεροπλάνα (σερβική επίσημη ιστορία).",
-   "origin_el": "Μεταφέρθηκαν από τη Σερβία με τον σιδηρόδρομο στη Θεσσαλονίκη και από εκεί κυρίως με ελληνικά πλοία στη Μεντούα.",
-   "role_el": "Αποβιβάζονταν στη Μεντούα τον Φεβρουάριο και τον Μάρτιο 1913· στις 27 Φεβρουαρίου το «Χαμιδιέ» χτύπησε τα μεταγωγικά, αλλά οι αποβιβάσεις συνεχίστηκαν ως τον αποκλεισμό της 28ης Μαρτίου."
+   "full_en": "Serbian reinforcements from Thessaloniki",
+   "parent_en": "Littoral Corps (Bojović)",
+   "strength_en": "The Littoral Corps, established on 8 February 1913: Drina Division I without its 2nd artillery battalion, one battalion of the Danube Field Artillery Regiment, one battalion of 120 mm howitzers, one 120 mm siege battery, a sapper company, bridge builders, searchlights and an aeroplane section; planned strength 30,450 men, 41 guns, 20 machine guns and 4 aeroplanes. Because the fourth echelon was halted, the corps was left with ≈ 17,000 men, 40 guns and 4 aeroplanes (Serbian official history).",
+   "origin_en": "They were carried from Serbia by rail to Thessaloniki and from there mainly in Greek ships to Medua.",
+   "role_en": "They disembarked at Medua in February and March 1913; on 27 February the Hamidiye struck the transports, but the landings continued until the blockade of 28 March."
   },
   "tr_hamidiye": {
-   "full_el": "Θωρακισμένο καταδρομικό «Χαμιδιέ»",
-   "parent_el": "Οθωμανικό ναυτικό",
-   "commander_el": "Ραούφ μπέης (ο μετέπειτα Ραούφ Ορμπάι)",
-   "strength_el": "3.904 τόνοι· 2 πυροβόλα των 150 χλστ., 8 των 120 χλστ., μικρότερα πυροβόλα και 2 τορπιλοσωλήνες",
-   "origin_el": "Ξέφυγε τη νύχτα της 1ης Ιανουαρίου 1913 από τον ελληνικό αποκλεισμό των Δαρδανελίων, βύθισε στη Σύρο τη «Μακεδονία» και, ύστερα από στάσεις στη Βηρυτό και στο Πορτ Σάιντ, μπήκε στην Αδριατική.",
-   "role_el": "Στις 26 Φεβρουαρίου βομβάρδισε το Δυρράχιο και στις 27 χτύπησε στη Μεντούα τα ελληνικά πλοία που αποβίβαζαν Σέρβους, βυθίζοντας ή βλάπτοντας έξι. Μετά κατέφυγε στην Ερυθρά Θάλασσα."
+   "full_en": "Protected cruiser Hamidiye",
+   "parent_en": "Ottoman navy",
+   "commander_en": "Rauf Bey (the later Rauf Orbay)",
+   "strength_en": "3,904 tons; 2 × 150 mm guns, 8 × 120 mm, smaller guns and 2 torpedo tubes",
+   "origin_en": "On the night of 1 January 1913 it slipped through the Greek blockade of the Dardanelles, sank the Makedonia at Syros and, after calls at Beirut and Port Said, entered the Adriatic.",
+   "role_en": "On 26 February it bombarded Durrës and on the 27th at Medua it struck the Greek ships that were disembarking Serbs, sinking or damaging six. It then took refuge in the Red Sea."
   },
   "me_plamenac": {
-   "full_el": "«Τάγμα του Θανάτου»",
-   "parent_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
-   "commander_el": "Πάβλε Πλάμενατς, επιτελάρχης του Μαρτίνοβιτς, που πρότεινε τη συγκρότησή του",
-   "strength_el": "600 επίλεκτοι άνδρες",
-   "origin_el": "Συγκροτήθηκε για την έφοδο του Μαρτίου 1913 με πρόταση του Πλάμενατς.",
-   "role_el": "Στις 18 Μαρτίου πέρασε δύο ζώνες συρματοπλεγμάτων στο Μεγάλο Ταραμπός και πήρε δύο χαρακώματα με δύο πολυβόλα, αλλά σταμάτησε στην τρίτη. Ο Πλάμενατς τραυματίστηκε θανάσιμα· οι νεκροί και τραυματίες ήταν 400–500."
+   "full_en": "'Battalion of Death'",
+   "parent_en": "Littoral Div. (Martinović)",
+   "commander_en": "Pavle Plamenac, Martinović's chief of staff, who proposed its formation",
+   "strength_en": "600 picked men",
+   "origin_en": "Formed for the assault of March 1913 on Plamenac's proposal.",
+   "role_en": "On 18 March it passed two belts of barbed wire on Great Tarabosh and took two trenches with two machine guns, but halted at the third. Plamenac was mortally wounded; the killed and wounded numbered 400–500."
   },
   "pw_fleet": {
-   "full_el": "Διεθνής μοίρα των Μεγάλων Δυνάμεων",
-   "parent_el": "Αυστροουγγαρία, Βρετανία, Γαλλία, Γερμανία, Ιταλία",
-   "commander_el": "Αντιναύαρχος Σέσιλ Μπέρνεϊ (Βρετανία)",
-   "strength_el": "Κατά τον κατάλογο της αγγλικής Βικιπαίδειας: 6 αυστροουγγρικά πλοία, 8 βρετανικά θωρηκτά της 3ης Μοίρας Μάχης και 2 καταδρομικά, 2 γαλλικά, 1 γερμανικό («Μπρέσλαου») και 2 ιταλικά",
-   "origin_el": "Εμφανίστηκε έξω από το Αντίβαρι στις 23 Μαρτίου 1913.",
-   "role_el": "Στις 28 Μαρτίου κήρυξε αποκλεισμό της ακτής από το Αντίβαρι ως τις εκβολές του Δρίνου, που έκοψε τις σερβικές ενισχύσεις· στις 10 Απριλίου τον επέκτεινε ως το Δυρράχιο και τον ήρε την 1η Μαΐου."
+   "full_en": "International squadron of the Great Powers",
+   "parent_en": "Austria-Hungary, Britain, France, Germany, Italy",
+   "commander_en": "Vice-Admiral Cecil Burney (Britain)",
+   "strength_en": "According to the list of the English Wikipedia: 6 Austro-Hungarian ships, 8 British battleships of the 3rd Battle Squadron and 2 cruisers, 2 French, 1 German (Breslau) and 2 Italian",
+   "origin_en": "It appeared off Bar on 23 March 1913.",
+   "role_en": "On 28 March it declared a blockade of the coast from Bar to the mouth of the Drin, which cut off the Serbian reinforcements; on 10 April it extended it as far as Durrës and lifted it on 1 May."
   },
   "pw_drin": {
-   "full_el": "Πλοία του αποκλεισμού στον κόλπο του Δρίνου",
-   "parent_el": "Διεθνής μοίρα (Μπέρνεϊ)",
-   "role_el": "Φύλαγαν το νότιο άκρο του αποκλεισμού, στις εκβολές του Δρίνου κοντά στη Μεντούα, όπου αποβιβάζονταν οι Σέρβοι."
+   "full_en": "Blockading ships in the Gulf of the Drin",
+   "parent_en": "International squadron (Burney)",
+   "role_en": "They guarded the southern end of the blockade, at the mouth of the Drin near Medua, where the Serbs were disembarking."
   }
  },
  "steps": [
   {
    "date_os": "1912-10-02",
-   "time_el": "25 Σεπτεμβρίου – 2 Οκτωβρίου 1912",
-   "title_el": "Η οχυρωμένη Σκόδρα και η κάθοδος των Μαυροβουνίων",
-   "text_el": "Η Σκόδρα, στη νοτιοανατολική άκρη της λίμνης, φυλαγόταν από οχυρωμένα υψώματα: το Ταραμπός (593 μ.) πέρα από τον Μπογιάνα, τη Μπρντίτσα νότια του Δρίνου, τη γραμμή Στόι–Γκόλεμ στα βόρεια και, πιο μέσα, τον Τεπέ και το Μικρό Μπαρντάνιολτ. Ο Χασάν Ριζά πασάς είχε το Σώμα της Σκόδρας, περίπου 13.600 άνδρες και 96 πυροβόλα, και ο Εσάτ πασάς έφερε ενισχύσεις. Το Μαυροβούνιο κήρυξε τον πόλεμο στις 25 Σεπτεμβρίου. Η Μεραρχία Ζέτα (περίπου 15.000 άνδρες, 40 πυροβόλα) πήρε τα υψώματα του Ντέτσιτς και την 1η–2 Οκτωβρίου αιχμαλώτισε τη φρουρά του Τούζι, περίπου 5.000 άνδρες. Δυτικά της λίμνης η Παράλια Μεραρχία του Μαρτίνοβιτς (8.000 άνδρες, 34 πυροβόλα) προχώρησε προς το Ταραμπός και έπαθε βαριές απώλειες σε νυχτερινή ενέδρα στο Ζόγκαϊ.",
+   "time_en": "25 September – 2 October 1912",
+   "title_en": "Fortified Scutari and the descent of the Montenegrins",
+   "text_en": "Scutari, at the south-eastern end of the lake, was guarded by fortified heights: Tarabosh (593 m) across the Bojana, Bërdica south of the Drin, the Stoj–Golem line to the north and, further in, Tepe and Little Bardanjolt. Hasan Rıza Pasha had the Scutari Corps, about 13,600 men and 96 guns, and Essad Pasha brought reinforcements. Montenegro declared war on 25 September. The Zeta Division (about 15,000 men, 40 guns) took the heights of Dečić and on 1–2 October captured the garrison of Tuzi, about 5,000 men. West of the lake Martinović's Littoral Division (8,000 men, 34 guns) advanced towards Tarabosh and suffered heavy losses in a night ambush at Zogaj.",
    "units": [
     {
      "id": "me_zeta",
      "side": "montenegrin",
-     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "name_en": "Zeta Division (Danilo)",
      "type": "infantry",
      "echelon": "division",
      "at": "tuzi",
@@ -630,7 +632,7 @@
     {
      "id": "tr_tuzi",
      "side": "turkish",
-     "name_el": "Φρουρά Τούζι",
+     "name_en": "Tuzi garrison",
      "type": "infantry",
      "echelon": "detachment",
      "at": "tuzi",
@@ -639,7 +641,7 @@
     {
      "id": "me_coastal",
      "side": "montenegrin",
-     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "name_en": "Littoral Div. (Martinović)",
      "type": "infantry",
      "echelon": "division",
      "at": "muriqan",
@@ -648,7 +650,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Χασάν Ριζά πασάς",
+     "name_en": "Hasan Rıza Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "shkoder",
@@ -657,7 +659,7 @@
     {
      "id": "tr_tarabosh",
      "side": "turkish",
-     "name_el": "Οχυρό Ταραμπός",
+     "name_en": "Tarabosh fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tarabosh",
@@ -666,7 +668,7 @@
     {
      "id": "tr_brdica",
      "side": "turkish",
-     "name_el": "Οχυρό Μπρντίτσα",
+     "name_en": "Bërdica fort",
      "type": "fort",
      "echelon": "fort",
      "at": "brdica",
@@ -675,7 +677,7 @@
     {
      "id": "tr_shtoj",
      "side": "turkish",
-     "name_el": "Γραμμή Στόι",
+     "name_en": "Stoj line",
      "type": "fort",
      "echelon": "group",
      "at": "shtoj",
@@ -684,7 +686,7 @@
     {
      "id": "tr_golem",
      "side": "turkish",
-     "name_el": "Οχυρό Γκόλεμ",
+     "name_en": "Golem fort",
      "type": "fort",
      "echelon": "fort",
      "at": "golem",
@@ -693,7 +695,7 @@
     {
      "id": "tr_tepe",
      "side": "turkish",
-     "name_el": "Πυροβολεία Τεπέ",
+     "name_en": "Tepe batteries",
      "type": "fort",
      "echelon": "fort",
      "at": "tepe",
@@ -702,7 +704,7 @@
     {
      "id": "tr_mbard",
      "side": "turkish",
-     "name_el": "Μικρό Μπαρντάνιολτ",
+     "name_en": "Little Bardanjolt",
      "type": "fort",
      "echelon": "fort",
      "at": "bardanjolt_m",
@@ -718,7 +720,7 @@
       "tuzi",
       "koplik"
      ],
-     "desc_el": "Μετά την παράδοση του Τούζι, την 1η–2 Οκτωβρίου 1912, η Μεραρχία Ζέτα κατεβαίνει κατά μήκος της ανατολικής όχθης της λίμνης προς το Κόπλικ."
+     "desc_en": "After the surrender of Tuzi, on 1–2 October 1912, the Zeta Division comes down along the eastern shore of the lake towards Koplik."
     },
     {
      "unit": "me_coastal",
@@ -734,7 +736,7 @@
        42.0157
       ]
      ],
-     "desc_el": "Δυτικά της λίμνης η Παράλια Μεραρχία προχωρά προς το Ταραμπός· σε νυχτερινή ενέδρα στο Ζόγκαϊ παθαίνει βαριές απώλειες."
+     "desc_en": "West of the lake the Littoral Division advances towards Tarabosh; in a night ambush at Zogaj it suffers heavy losses."
     }
    ],
    "lines": [
@@ -872,14 +874,14 @@
   },
   {
    "date_os": "1912-10-15",
-   "time_el": "14–16 Οκτωβρίου 1912",
-   "title_el": "Η πρώτη έφοδος: Γκόλεμ και Μπαρντάνιολτ",
-   "text_el": "Από το Κόπλικ η Μεραρχία Ζέτα κατέβηκε στο Γκρουεμίρ και έστησε πυροβολαρχία στη Βράκα· μαζί της πολεμούσαν Μαλσόροι της Γκρούντα με αρχηγό τον Σοκόλ Μπάτσι. Στις 15 Οκτωβρίου, ενώ τα πυροβόλα χτυπούσαν το Γκόλεμ με τα αντιβομβικά του καταφύγια, η Ταξιαρχία Βούτσεντολ πέρασε τον Κίρι και κατέλαβε το Μεγάλο Μπαρντάνιολτ, αλλά οι οθωμανικές αντεπιθέσεις την έδιωξαν. Στις 16 Οκτωβρίου δέκα τάγματα επιτέθηκαν στο Γκόλεμ και αποκρούστηκαν με βαριές απώλειες· το τάγμα του Νίκσιτς σχεδόν διαλύθηκε. Δυτικά της λίμνης, τα πυροβόλα του Μαρτίνοβιτς στο Μουρίκαν βομβάρδιζαν το Ταραμπός.",
+   "time_en": "14–16 October 1912",
+   "title_en": "The first assault: Golem and Bardanjolt",
+   "text_en": "From Koplik the Zeta Division came down to Gruemirë and emplaced a battery at Vraka; Malësors of Gruda under Sokol Baci fought with it. On 15 October, while the guns were shelling Golem with its bomb-proof shelters, the Vučedol Brigade crossed the Kiri and captured Great Bardanjolt, but the Ottoman counter-attacks drove it off. On 16 October ten battalions attacked Golem and were repulsed with heavy losses; the Nikšić battalion was almost destroyed. West of the lake, Martinović's guns at Muriqan were bombarding Tarabosh.",
    "units": [
     {
      "id": "me_zeta",
      "side": "montenegrin",
-     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "name_en": "Zeta Division (Danilo)",
      "type": "infantry",
      "echelon": "division",
      "lon": 19.512,
@@ -889,7 +891,7 @@
     {
      "id": "me_art_n",
      "side": "montenegrin",
-     "name_el": "Πυροβολαρχία Βράκας",
+     "name_en": "Vraka battery",
      "type": "artillery",
      "echelon": "group",
      "at": "vrake",
@@ -898,7 +900,7 @@
     {
      "id": "me_vucedol",
      "side": "montenegrin",
-     "name_el": "Ταξ. Βούτσεντολ",
+     "name_en": "Vučedol Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "boks",
@@ -907,7 +909,7 @@
     {
      "id": "me_malsor",
      "side": "montenegrin",
-     "name_el": "Μαλσόροι (Γκρούντα)",
+     "name_en": "Malësors (Gruda)",
      "type": "irregulars",
      "echelon": "group",
      "lon": 19.548,
@@ -917,7 +919,7 @@
     {
      "id": "me_coastal",
      "side": "montenegrin",
-     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "name_en": "Littoral Div. (Martinović)",
      "type": "infantry",
      "echelon": "division",
      "at": "zogaj",
@@ -926,7 +928,7 @@
     {
      "id": "me_art_w",
      "side": "montenegrin",
-     "name_el": "Πυροβολικό Παράλιας",
+     "name_en": "Littoral artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "muriqan",
@@ -935,7 +937,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Χασάν Ριζά πασάς",
+     "name_en": "Hasan Rıza Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "shkoder",
@@ -944,7 +946,7 @@
     {
      "id": "tr_tarabosh",
      "side": "turkish",
-     "name_el": "Οχυρό Ταραμπός",
+     "name_en": "Tarabosh fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tarabosh",
@@ -953,7 +955,7 @@
     {
      "id": "tr_shiroka",
      "side": "turkish",
-     "name_el": "Θέση Σιρόκα",
+     "name_en": "Shirokë position",
      "type": "infantry",
      "echelon": "detachment",
      "at": "shiroka",
@@ -962,7 +964,7 @@
     {
      "id": "tr_brdica",
      "side": "turkish",
-     "name_el": "Οχυρό Μπρντίτσα",
+     "name_en": "Bërdica fort",
      "type": "fort",
      "echelon": "fort",
      "at": "brdica",
@@ -971,7 +973,7 @@
     {
      "id": "tr_shtoj",
      "side": "turkish",
-     "name_el": "Γραμμή Στόι",
+     "name_en": "Stoj line",
      "type": "fort",
      "echelon": "group",
      "at": "shtoj",
@@ -980,7 +982,7 @@
     {
      "id": "tr_golem",
      "side": "turkish",
-     "name_el": "Οχυρό Γκόλεμ",
+     "name_en": "Golem fort",
      "type": "fort",
      "echelon": "fort",
      "at": "golem",
@@ -989,7 +991,7 @@
     {
      "id": "tr_tepe",
      "side": "turkish",
-     "name_el": "Πυροβολεία Τεπέ",
+     "name_en": "Tepe batteries",
      "type": "fort",
      "echelon": "fort",
      "at": "tepe",
@@ -998,7 +1000,7 @@
     {
      "id": "tr_mbard",
      "side": "turkish",
-     "name_el": "Μικρό Μπαρντάνιολτ",
+     "name_en": "Little Bardanjolt",
      "type": "fort",
      "echelon": "fort",
      "at": "bardanjolt_m",
@@ -1007,7 +1009,7 @@
     {
      "id": "tr_bard",
      "side": "turkish",
-     "name_el": "Φυλάκιο Μπαρντάνιολτ",
+     "name_en": "Bardanjolt post",
      "type": "infantry",
      "echelon": "detachment",
      "at": "bardanjolt_v",
@@ -1024,7 +1026,7 @@
       "mes_bridge",
       "bardanjolt_v"
      ],
-     "desc_el": "Στις 15 Οκτωβρίου η Ταξιαρχία Βούτσεντολ περνά τον Κίρι από τη γέφυρα του Μες και καταλαμβάνει το Μεγάλο Μπαρντάνιολτ, που δεν είναι ακόμη οχυρωμένο."
+     "desc_en": "On 15 October the Vučedol Brigade crosses the Kiri by the Mes bridge and captures Great Bardanjolt, which is not yet fortified."
     },
     {
      "unit": "tr_bard",
@@ -1034,7 +1036,7 @@
       "bardanjolt_m",
       "bardanjolt_v"
      ],
-     "desc_el": "Από το Μικρό Μπαρντάνιολτ οι Οθωμανοί αντεπιτίθενται και διώχνουν τους Μαυροβουνίους από το Μεγάλο Μπαρντάνιολτ."
+     "desc_en": "From Little Bardanjolt the Ottomans counter-attack and drive the Montenegrins off Great Bardanjolt."
     },
     {
      "unit": "me_zeta",
@@ -1054,7 +1056,7 @@
        42.092
       ]
      ],
-     "desc_el": "Στις 16 Οκτωβρίου δέκα τάγματα της Ζέτας χτυπούν το Γκόλεμ από τα βόρεια· αποκρούονται με βαριές απώλειες και το τάγμα του Νίκσιτς σχεδόν διαλύεται."
+     "desc_en": "On 16 October ten Zeta battalions strike Golem from the north; they are repulsed with heavy losses and the Nikšić battalion is almost destroyed."
     }
    ],
    "lines": [
@@ -1244,14 +1246,14 @@
   },
   {
    "date_os": "1912-10-17",
-   "time_el": "17 Οκτωβρίου – αρχές Νοεμβρίου 1912",
-   "title_el": "Η αντεπίθεση και οι βροχές",
-   "text_el": "Στις 17 Οκτωβρίου οι Μαυροβούνιοι ξαναχτύπησαν το Μπαρντάνιολτ, που δεν είχε ακόμη οχυρωθεί, και απέτυχαν. Το απόγευμα οι Οθωμανοί αντεπιτέθηκαν πέρα από τον Κίρι· τη νύχτα το επιτελείο και οι Μαλσόροι εγκατέλειψαν το Μποκς και πέρασαν από τα βουνά στο Γκρουεμίρ. Οι Οθωμανοί δεν τους καταδίωξαν. Τις επόμενες μέρες οι Μαυροβούνιοι ξαναπήραν το έδαφος και πάτησαν πάλι στο Μπαρντάνιολτ, αλλά με τις φθινοπωρινές βροχές το άφησαν. Ο Χασάν Ριζά το ξανακατέλαβε και το έκανε ισχυρό οχυρό. Ο βασιλιάς Νικόλαος απαγόρευσε νέες εφόδους ως την άφιξη ενισχύσεων· ο Κίρι, ο Δρίνος και ο Μπογιάνας πλημμύρισαν και ο στρατός χαρακώθηκε μέσα στη λάσπη.",
+   "time_en": "17 October – early November 1912",
+   "title_en": "The counter-attack and the rains",
+   "text_en": "On 17 October the Montenegrins struck Bardanjolt again, which had not yet been fortified, and failed. In the afternoon the Ottomans counter-attacked across the Kiri; during the night the staff and the Malësors abandoned Boks and crossed the mountains to Gruemirë. The Ottomans did not pursue them. In the following days the Montenegrins retook the ground and set foot on Bardanjolt again, but with the autumn rains they left it. Hasan Rıza reoccupied it and made it a strong fort. King Nikola forbade further assaults until reinforcements arrived; the Kiri, the Drin and the Bojana flooded and the army entrenched in the mud.",
    "units": [
     {
      "id": "me_zeta",
      "side": "montenegrin",
-     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "name_en": "Zeta Division (Danilo)",
      "type": "infantry",
      "echelon": "division",
      "lon": 19.512,
@@ -1261,7 +1263,7 @@
     {
      "id": "me_art_n",
      "side": "montenegrin",
-     "name_el": "Πυροβολαρχία Βράκας",
+     "name_en": "Vraka battery",
      "type": "artillery",
      "echelon": "group",
      "at": "vrake",
@@ -1270,7 +1272,7 @@
     {
      "id": "me_vucedol",
      "side": "montenegrin",
-     "name_el": "Ταξ. Βούτσεντολ",
+     "name_en": "Vučedol Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "boks",
@@ -1279,7 +1281,7 @@
     {
      "id": "me_malsor",
      "side": "montenegrin",
-     "name_el": "Μαλσόροι (Γκρούντα)",
+     "name_en": "Malësors (Gruda)",
      "type": "irregulars",
      "echelon": "group",
      "at": "gruemire",
@@ -1288,7 +1290,7 @@
     {
      "id": "me_coastal",
      "side": "montenegrin",
-     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "name_en": "Littoral Div. (Martinović)",
      "type": "infantry",
      "echelon": "division",
      "at": "oblika_s",
@@ -1297,7 +1299,7 @@
     {
      "id": "me_art_w",
      "side": "montenegrin",
-     "name_el": "Πυροβολικό Παράλιας",
+     "name_en": "Littoral artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "muriqan",
@@ -1306,7 +1308,7 @@
     {
      "id": "tr_counter",
      "side": "turkish",
-     "name_el": "Αντεπίθεση της φρουράς",
+     "name_en": "Garrison counter-attack",
      "type": "infantry",
      "echelon": "group",
      "at": "muselim",
@@ -1315,7 +1317,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Χασάν Ριζά πασάς",
+     "name_en": "Hasan Rıza Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "shkoder",
@@ -1324,7 +1326,7 @@
     {
      "id": "tr_tarabosh",
      "side": "turkish",
-     "name_el": "Οχυρό Ταραμπός",
+     "name_en": "Tarabosh fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tarabosh",
@@ -1333,7 +1335,7 @@
     {
      "id": "tr_shiroka",
      "side": "turkish",
-     "name_el": "Θέση Σιρόκα",
+     "name_en": "Shirokë position",
      "type": "infantry",
      "echelon": "detachment",
      "at": "shiroka",
@@ -1342,7 +1344,7 @@
     {
      "id": "tr_brdica",
      "side": "turkish",
-     "name_el": "Οχυρό Μπρντίτσα",
+     "name_en": "Bërdica fort",
      "type": "fort",
      "echelon": "fort",
      "at": "brdica",
@@ -1351,7 +1353,7 @@
     {
      "id": "tr_shtoj",
      "side": "turkish",
-     "name_el": "Γραμμή Στόι",
+     "name_en": "Stoj line",
      "type": "fort",
      "echelon": "group",
      "at": "shtoj",
@@ -1360,7 +1362,7 @@
     {
      "id": "tr_golem",
      "side": "turkish",
-     "name_el": "Οχυρό Γκόλεμ",
+     "name_en": "Golem fort",
      "type": "fort",
      "echelon": "fort",
      "at": "golem",
@@ -1369,7 +1371,7 @@
     {
      "id": "tr_tepe",
      "side": "turkish",
-     "name_el": "Πυροβολεία Τεπέ",
+     "name_en": "Tepe batteries",
      "type": "fort",
      "echelon": "fort",
      "at": "tepe",
@@ -1378,7 +1380,7 @@
     {
      "id": "tr_mbard",
      "side": "turkish",
-     "name_el": "Μικρό Μπαρντάνιολτ",
+     "name_en": "Little Bardanjolt",
      "type": "fort",
      "echelon": "fort",
      "at": "bardanjolt_m",
@@ -1387,7 +1389,7 @@
     {
      "id": "tr_bard",
      "side": "turkish",
-     "name_el": "Οχυρό Μπαρντάνιολτ",
+     "name_en": "Bardanjolt fort",
      "type": "fort",
      "echelon": "fort",
      "at": "bardanjolt_v",
@@ -1405,7 +1407,7 @@
       "muselim",
       "mes_bridge"
      ],
-     "desc_el": "Το απόγευμα της 17ης Οκτωβρίου η φρουρά βγαίνει από το Μικρό Μπαρντάνιολτ, περνά από το Μουσελίμ και φτάνει ως τη γέφυρα του Μες."
+     "desc_en": "On the afternoon of 17 October the garrison comes out of Little Bardanjolt, passes by Muselim and reaches the Mes bridge."
     },
     {
      "unit": "me_vucedol",
@@ -1416,7 +1418,7 @@
       "mes_bridge",
       "boks"
      ],
-     "desc_el": "Μετά την αποτυχημένη έφοδο της 17ης η Ταξιαρχία Βούτσεντολ γυρίζει από το Μπαρντάνιολτ, μέσω της γέφυρας του Μες, στο Μποκς."
+     "desc_en": "After the failed assault of the 17th the Vučedol Brigade returns from Bardanjolt, by way of the Mes bridge, to Boks."
     },
     {
      "unit": "me_malsor",
@@ -1436,7 +1438,7 @@
        42.1592
       ]
      ],
-     "desc_el": "Τη νύχτα της 17ης οι Μαλσόροι, μαζί με το επιτελείο, αφήνουν το Μποκς και περνούν από τα βουνά στο Γκρουεμίρ· οι Οθωμανοί δεν τους καταδιώκουν."
+     "desc_en": "On the night of the 17th the Malësors, together with the staff, leave Boks and cross the mountains to Gruemirë; the Ottomans do not pursue them."
     },
     {
      "unit": "me_zeta",
@@ -1452,7 +1454,7 @@
        42.135
       ]
      ],
-     "desc_el": "Η Μεραρχία Ζέτα τραβιέται βόρεια, προς το Γκρουεμίρ, και με τις φθινοπωρινές βροχές χαρακώνεται μέσα στη λάσπη."
+     "desc_en": "The Zeta Division draws back north, towards Gruemirë, and with the autumn rains entrenches in the mud."
     }
    ],
    "lines": [
@@ -1669,14 +1671,14 @@
   },
   {
    "date_os": "1912-11-20",
-   "time_el": "Νοέμβριος – Δεκέμβριος 1912",
-   "title_el": "Ο χειμερινός κλοιός",
-   "text_el": "Τον Οκτώβριο η πόλη δεν είχε κυκλωθεί: στα νότια, πέρα από τον Δρίνο και τον Μπογιάνα, ο δρόμος προς το Δυρράχιο έμενε ανοιχτός. Στις 4 Νοεμβρίου τμήματα του Μαρτίνοβιτς μπήκαν στη Μεντούα και, μαζί με σερβικές φάλαγγες της 3ης Στρατιάς που είχαν διασχίσει τα βουνά της Μιρδίτας, πήραν τον Λέζε, πάνω στον δρόμο αυτό. Ο Γιάνκο Βούκοτιτς έφερε περίπου 10.000 άνδρες από το ανατολικό μέτωπο, και μια δεύτερη μαυροβουνιανή ομάδα κράτησε θέσεις πέρα από τον Κίρι, απέναντι στο Μπαρντάνιολτ. Με την ανακωχή της 20ής Νοεμβρίου οι έφοδοι σταμάτησαν, αλλά οι σύμμαχοι κράτησαν τον αποκλεισμό και μέσα στην πόλη άρχισε η πείνα.",
+   "time_en": "November – December 1912",
+   "title_en": "The winter ring",
+   "text_en": "In October the town had not been encircled: to the south, beyond the Drin and the Bojana, the road to Durrës remained open. On 4 November detachments of Martinović's entered Medua and, together with Serbian columns of the 3rd Army that had crossed the mountains of Mirdita, took Lezhë, on that road. Janko Vukotić brought about 10,000 men from the eastern front, and a second Montenegrin group held positions beyond the Kiri, facing Bardanjolt. With the armistice of 20 November the assaults stopped, but the allies maintained the blockade and inside the town hunger began.",
    "units": [
     {
      "id": "me_zeta",
      "side": "montenegrin",
-     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "name_en": "Zeta Division (Danilo)",
      "type": "infantry",
      "echelon": "division",
      "lon": 19.505,
@@ -1686,7 +1688,7 @@
     {
      "id": "me_east",
      "side": "montenegrin",
-     "name_el": "Ανατολική ομάδα (Βούκοτιτς)",
+     "name_en": "Eastern group (Vukotić)",
      "type": "infantry",
      "echelon": "division",
      "lon": 19.59,
@@ -1696,7 +1698,7 @@
     {
      "id": "me_coastal",
      "side": "montenegrin",
-     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "name_en": "Littoral Div. (Martinović)",
      "type": "infantry",
      "echelon": "division",
      "at": "oblika_s",
@@ -1705,7 +1707,7 @@
     {
      "id": "me_art_w",
      "side": "montenegrin",
-     "name_el": "Πυροβολικό Παράλιας",
+     "name_en": "Littoral artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "muriqan",
@@ -1714,7 +1716,7 @@
     {
      "id": "me_medua",
      "side": "montenegrin",
-     "name_el": "Απόσπασμα Μεντούας",
+     "name_en": "Medua detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "shengjin",
@@ -1723,7 +1725,7 @@
     {
      "id": "rs_det3",
      "side": "serbian",
-     "name_el": "Σερβική φάλαγγα (3η Στρατιά)",
+     "name_en": "Serbian column (3rd Army)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "lezhe",
@@ -1732,7 +1734,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Χασάν Ριζά πασάς",
+     "name_en": "Hasan Rıza Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "shkoder",
@@ -1741,7 +1743,7 @@
     {
      "id": "tr_tarabosh",
      "side": "turkish",
-     "name_el": "Οχυρό Ταραμπός",
+     "name_en": "Tarabosh fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tarabosh",
@@ -1750,7 +1752,7 @@
     {
      "id": "tr_brdica",
      "side": "turkish",
-     "name_el": "Οχυρό Μπρντίτσα",
+     "name_en": "Bërdica fort",
      "type": "fort",
      "echelon": "fort",
      "at": "brdica",
@@ -1759,7 +1761,7 @@
     {
      "id": "tr_shtoj",
      "side": "turkish",
-     "name_el": "Γραμμή Στόι",
+     "name_en": "Stoj line",
      "type": "fort",
      "echelon": "group",
      "at": "shtoj",
@@ -1768,7 +1770,7 @@
     {
      "id": "tr_golem",
      "side": "turkish",
-     "name_el": "Οχυρό Γκόλεμ",
+     "name_en": "Golem fort",
      "type": "fort",
      "echelon": "fort",
      "at": "golem",
@@ -1777,7 +1779,7 @@
     {
      "id": "tr_tepe",
      "side": "turkish",
-     "name_el": "Πυροβολεία Τεπέ",
+     "name_en": "Tepe batteries",
      "type": "fort",
      "echelon": "fort",
      "at": "tepe",
@@ -1786,7 +1788,7 @@
     {
      "id": "tr_mbard",
      "side": "turkish",
-     "name_el": "Μικρό Μπαρντάνιολτ",
+     "name_en": "Little Bardanjolt",
      "type": "fort",
      "echelon": "fort",
      "at": "bardanjolt_m",
@@ -1795,7 +1797,7 @@
     {
      "id": "tr_bard",
      "side": "turkish",
-     "name_el": "Οχυρό Μπαρντάνιολτ",
+     "name_en": "Bardanjolt fort",
      "type": "fort",
      "echelon": "fort",
      "at": "bardanjolt_v",
@@ -1825,7 +1827,7 @@
        41.8098
       ]
      ],
-     "desc_el": "Στις 4 Νοεμβρίου τμήματα του Μαρτίνοβιτς κατεβαίνουν από την Όμπλικα κατά μήκος της ακτής και μπαίνουν στη Μεντούα."
+     "desc_en": "On 4 November detachments of Martinović's come down from Oblika along the coast and enter Medua."
     },
     {
      "unit": "rs_det3",
@@ -1845,7 +1847,7 @@
        41.7817
       ]
      ],
-     "desc_el": "Σερβικές φάλαγγες της 3ης Στρατιάς βγαίνουν από τα βουνά της Μιρδίτας και, μαζί με τους Μαυροβουνίους της Μεντούας, παίρνουν τον Λέζε, πάνω στον δρόμο του Δυρραχίου."
+     "desc_en": "Serbian columns of the 3rd Army emerge from the mountains of Mirdita and, together with the Montenegrins of Medua, take Lezhë, on the Durrës road."
     }
    ],
    "lines": [
@@ -2099,14 +2101,14 @@
   },
   {
    "date_os": "1913-01-17",
-   "time_el": "Ιανουάριος 1913",
-   "title_el": "Δολοφονία στη φρουρά, Σέρβοι στο Μπούσατ",
-   "text_el": "Τον Ιανουάριο η Σερβία έστειλε στη Σκόδρα το Παράλιο Απόσπασμα του συνταγματάρχη Ντάμιαν Πόποβιτς. Πρώτος στόχος του ήταν το Μπούσατ, ένα νησί μέσα στους βάλτους, έδρα των παλιών πασάδων Μπουσάτι· το πήρε μαζί με το μαυροβουνιανό απόσπασμα του Λούκα Γκόινιτς, και ο κλοιός άρχισε να κλείνει και από τα νότια. Μέσα στην πόλη, στις 17 Ιανουαρίου, ο Χασάν Ριζά πασάς σκοτώθηκε καθώς έβγαινε μετά το δείπνο από το σπίτι του Εσάτ πασά· τον χτύπησαν δύο υπηρέτες του Εσάτ. Τη διοίκηση της φρουράς ανέλαβε ο ίδιος ο Εσάτ πασάς Τοπτάνι.",
+   "time_en": "January 1913",
+   "title_en": "Murder in the garrison, Serbs at Bushat",
+   "text_en": "In January Serbia sent Colonel Damjan Popović's Littoral Detachment to Scutari. Its first objective was Bushat, an island amid the marshes, seat of the old Bushati pashas; it took it together with Luka Gojnić's Montenegrin detachment, and the ring began to close from the south as well. Inside the town, on 17 January, Hasan Rıza Pasha was killed as he was leaving Essad Pasha's house after dinner; two of Essad's servants shot him. Essad Pasha Toptani himself took command of the garrison.",
    "units": [
     {
      "id": "me_zeta",
      "side": "montenegrin",
-     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "name_en": "Zeta Division (Danilo)",
      "type": "infantry",
      "echelon": "division",
      "lon": 19.505,
@@ -2116,7 +2118,7 @@
     {
      "id": "me_east",
      "side": "montenegrin",
-     "name_el": "Ανατολική ομάδα (Βούκοτιτς)",
+     "name_en": "Eastern group (Vukotić)",
      "type": "infantry",
      "echelon": "division",
      "lon": 19.59,
@@ -2126,7 +2128,7 @@
     {
      "id": "me_coastal",
      "side": "montenegrin",
-     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "name_en": "Littoral Div. (Martinović)",
      "type": "infantry",
      "echelon": "division",
      "at": "oblika_s",
@@ -2135,7 +2137,7 @@
     {
      "id": "me_art_w",
      "side": "montenegrin",
-     "name_el": "Πυροβολικό Παράλιας",
+     "name_en": "Littoral artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "muriqan",
@@ -2144,7 +2146,7 @@
     {
      "id": "rs_coastal",
      "side": "serbian",
-     "name_el": "Παράλιο Απόσπασμα (Πόποβιτς)",
+     "name_en": "Littoral Det. (Popović)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "bushat",
@@ -2153,7 +2155,7 @@
     {
      "id": "me_gojnic",
      "side": "montenegrin",
-     "name_el": "Απόσπασμα Γκόινιτς",
+     "name_en": "Gojnić detachment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 19.553,
@@ -2163,7 +2165,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς",
+     "name_en": "Esat Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "shkoder",
@@ -2172,7 +2174,7 @@
     {
      "id": "tr_tarabosh",
      "side": "turkish",
-     "name_el": "Οχυρό Ταραμπός",
+     "name_en": "Tarabosh fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tarabosh",
@@ -2181,7 +2183,7 @@
     {
      "id": "tr_brdica",
      "side": "turkish",
-     "name_el": "Οχυρό Μπρντίτσα",
+     "name_en": "Bërdica fort",
      "type": "fort",
      "echelon": "fort",
      "at": "brdica",
@@ -2190,7 +2192,7 @@
     {
      "id": "tr_shtoj",
      "side": "turkish",
-     "name_el": "Γραμμή Στόι",
+     "name_en": "Stoj line",
      "type": "fort",
      "echelon": "group",
      "at": "shtoj",
@@ -2199,7 +2201,7 @@
     {
      "id": "tr_golem",
      "side": "turkish",
-     "name_el": "Οχυρό Γκόλεμ",
+     "name_en": "Golem fort",
      "type": "fort",
      "echelon": "fort",
      "at": "golem",
@@ -2208,7 +2210,7 @@
     {
      "id": "tr_tepe",
      "side": "turkish",
-     "name_el": "Πυροβολεία Τεπέ",
+     "name_en": "Tepe batteries",
      "type": "fort",
      "echelon": "fort",
      "at": "tepe",
@@ -2217,7 +2219,7 @@
     {
      "id": "tr_mbard",
      "side": "turkish",
-     "name_el": "Μικρό Μπαρντάνιολτ",
+     "name_en": "Little Bardanjolt",
      "type": "fort",
      "echelon": "fort",
      "at": "bardanjolt_m",
@@ -2226,7 +2228,7 @@
     {
      "id": "tr_bard",
      "side": "turkish",
-     "name_el": "Οχυρό Μπαρντάνιολτ",
+     "name_en": "Bardanjolt fort",
      "type": "fort",
      "echelon": "fort",
      "at": "bardanjolt_v",
@@ -2252,7 +2254,7 @@
        41.9596
       ]
      ],
-     "desc_el": "Τον Ιανουάριο 1913 το Παράλιο Απόσπασμα του Πόποβιτς ανεβαίνει από τον Λέζε προς τη Σκόδρα και, μαζί με τους άνδρες του Γκόινιτς, παίρνει το Μπούσατ μέσα στους βάλτους."
+     "desc_en": "In January 1913 Popović's Littoral Detachment moves up from Lezhë towards Scutari and, together with Gojnić's men, takes Bushat amid the marshes."
     }
    ],
    "lines": [
@@ -2529,14 +2531,14 @@
   },
   {
    "date_os": "1913-01-25",
-   "time_el": "24–26 Ιανουαρίου 1913",
-   "title_el": "Η μεγάλη έφοδος: Μπαρντάνιολτ και Μπρντίτσα",
-   "text_el": "Στις 7 το βράδυ της 24ης Ιανουαρίου το σερβικό πυροβολικό άρχισε να σφυροκοπά το Μπαρντάνιολτ. Την αυγή τρεις φάλαγγες της Ζέτας, του Μιλούτιν Βούτσινιτς, του Ραντόμιρ Βέσοβιτς με την Ταξιαρχία Βασόγεβιτς και του Τζούρο Πέτροβιτς, όρμησαν στο Μεγάλο Μπαρντάνιολτ, και το τάγμα των Πίπερι πήρε τον λόφο του Μουσελίμ. Τρία τάγματα όρμησαν πρόωρα μέσα στα σερβικά πυρά και αποδεκατίστηκαν· χρειάστηκαν δύο ακόμη βομβαρδισμοί για να πέσει το ύψωμα, με περίπου 3.000 μαυροβουνιανές απώλειες. Νότια, τη νύχτα της 25ης προς 26η, το 4ο Τάγμα του σερβικού 11ου Συντάγματος «Καραγιώργης» επιτέθηκε στη Μπρντίτσα μέσα στη λάσπη· η διαταγή αναβολής δεν το έφτασε, και από πάνω από 1.000 άνδρες γύρισαν περίπου 150. Ο αντιπερισπασμός στο Ταραμπός απέτυχε επίσης.",
+   "time_en": "24–26 January 1913",
+   "title_en": "The great assault: Bardanjolt and Bërdica",
+   "text_en": "At 7 in the evening of 24 January the Serbian artillery began to pound Bardanjolt. At dawn three columns of the Zeta, those of Milutin Vučinić, of Radomir Vešović with the Vasojevići Brigade and of Đuro Petrović, rushed Great Bardanjolt, and the Piperi battalion took Muselim hill. Three battalions charged prematurely into the Serbian fire and were decimated; two more bombardments were needed for the height to fall, with about 3,000 Montenegrin casualties. To the south, on the night of 25 to 26, the 4th Battalion of the Serbian 11th 'Karađorđe' Regiment attacked Bërdica through the mud; the order of postponement did not reach it, and of more than 1,000 men about 150 returned. The diversion against Tarabosh also failed.",
    "units": [
     {
      "id": "me_zeta",
      "side": "montenegrin",
-     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "name_en": "Zeta Division (Danilo)",
      "type": "infantry",
      "echelon": "division",
      "lon": 19.505,
@@ -2546,7 +2548,7 @@
     {
      "id": "me_vucinic",
      "side": "montenegrin",
-     "name_el": "Ταξ. Βούτσινιτς",
+     "name_en": "Vučinić Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 19.582,
@@ -2556,7 +2558,7 @@
     {
      "id": "me_vesovic",
      "side": "montenegrin",
-     "name_el": "Ταξ. Βασόγεβιτς (Βέσοβιτς)",
+     "name_en": "Vasojevići Bde (Vešović)",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 19.597,
@@ -2566,7 +2568,7 @@
     {
      "id": "me_petrovic",
      "side": "montenegrin",
-     "name_el": "Ταξ. Τζ. Πέτροβιτς",
+     "name_en": "Đ. Petrović Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 19.594,
@@ -2576,7 +2578,7 @@
     {
      "id": "me_piper",
      "side": "montenegrin",
-     "name_el": "Τάγμα Πίπερι",
+     "name_en": "Piperi Battalion",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 19.574,
@@ -2586,7 +2588,7 @@
     {
      "id": "rs_art",
      "side": "serbian",
-     "name_el": "Σερβικό πυροβολικό",
+     "name_en": "Serbian artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 19.606,
@@ -2596,7 +2598,7 @@
     {
      "id": "me_coastal",
      "side": "montenegrin",
-     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "name_en": "Littoral Div. (Martinović)",
      "type": "infantry",
      "echelon": "division",
      "at": "oblika_s",
@@ -2605,7 +2607,7 @@
     {
      "id": "me_art_w",
      "side": "montenegrin",
-     "name_el": "Πυροβολικό Παράλιας",
+     "name_en": "Littoral artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "muriqan",
@@ -2614,7 +2616,7 @@
     {
      "id": "rs_coastal",
      "side": "serbian",
-     "name_el": "Παράλιο Απόσπασμα (Πόποβιτς)",
+     "name_en": "Littoral Det. (Popović)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 19.522,
@@ -2624,7 +2626,7 @@
     {
      "id": "rs_11",
      "side": "serbian",
-     "name_el": "4ο Τάγμα 11ου Συντ.",
+     "name_en": "4th Bn, 11th Regt",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 19.5,
@@ -2634,7 +2636,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς",
+     "name_en": "Esat Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "shkoder",
@@ -2643,7 +2645,7 @@
     {
      "id": "tr_tarabosh",
      "side": "turkish",
-     "name_el": "Οχυρό Ταραμπός",
+     "name_en": "Tarabosh fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tarabosh",
@@ -2652,7 +2654,7 @@
     {
      "id": "tr_brdica",
      "side": "turkish",
-     "name_el": "Οχυρό Μπρντίτσα",
+     "name_en": "Bërdica fort",
      "type": "fort",
      "echelon": "fort",
      "at": "brdica",
@@ -2661,7 +2663,7 @@
     {
      "id": "tr_shtoj",
      "side": "turkish",
-     "name_el": "Γραμμή Στόι",
+     "name_en": "Stoj line",
      "type": "fort",
      "echelon": "group",
      "at": "shtoj",
@@ -2670,7 +2672,7 @@
     {
      "id": "tr_golem",
      "side": "turkish",
-     "name_el": "Οχυρό Γκόλεμ",
+     "name_en": "Golem fort",
      "type": "fort",
      "echelon": "fort",
      "at": "golem",
@@ -2679,7 +2681,7 @@
     {
      "id": "tr_tepe",
      "side": "turkish",
-     "name_el": "Πυροβολεία Τεπέ",
+     "name_en": "Tepe batteries",
      "type": "fort",
      "echelon": "fort",
      "at": "tepe",
@@ -2688,7 +2690,7 @@
     {
      "id": "tr_mbard",
      "side": "turkish",
-     "name_el": "Μικρό Μπαρντάνιολτ",
+     "name_en": "Little Bardanjolt",
      "type": "fort",
      "echelon": "fort",
      "at": "bardanjolt_m",
@@ -2697,7 +2699,7 @@
     {
      "id": "tr_bard",
      "side": "turkish",
-     "name_el": "Οχυρό Μπαρντάνιολτ",
+     "name_en": "Bardanjolt fort",
      "type": "fort",
      "echelon": "fort",
      "at": "bardanjolt_v",
@@ -2719,7 +2721,7 @@
        42.0871
       ]
      ],
-     "desc_el": "Την αυγή της 25ης Ιανουαρίου, μετά τον νυχτερινό βομβαρδισμό, η φάλαγγα του Βούτσινιτς ορμά στο Μεγάλο Μπαρντάνιολτ."
+     "desc_en": "At dawn on 25 January, after the night bombardment, Vučinić's column rushes Great Bardanjolt."
     },
     {
      "unit": "me_vesovic",
@@ -2735,7 +2737,7 @@
        42.0871
       ]
      ],
-     "desc_el": "Η φάλαγγα του Βέσοβιτς με την Ταξιαρχία Βασόγεβιτς χτυπά το Μεγάλο Μπαρντάνιολτ· χρειάζονται δύο ακόμη βομβαρδισμοί για να πέσει."
+     "desc_en": "Vešović's column with the Vasojevići Brigade strikes Great Bardanjolt; two more bombardments are needed for it to fall."
     },
     {
      "unit": "me_petrovic",
@@ -2751,7 +2753,7 @@
        42.0871
       ]
      ],
-     "desc_el": "Η τρίτη φάλαγγα, του Τζούρο Πέτροβιτς, ανεβαίνει κι αυτή στο Μεγάλο Μπαρντάνιολτ· οι μαυροβουνιανές απώλειες της εφόδου φτάνουν τις 3.000."
+     "desc_en": "The third column, Đuro Petrović's, also climbs Great Bardanjolt; the Montenegrin casualties of the assault reach 3,000."
     },
     {
      "unit": "me_piper",
@@ -2767,7 +2769,7 @@
        42.1005
       ]
      ],
-     "desc_el": "Το τάγμα των Πίπερι της Μικτής Ταξιαρχίας παίρνει τον λόφο του Μουσελίμ, δίπλα στο Μεγάλο Μπαρντάνιολτ."
+     "desc_en": "The Piperi battalion of the Mixed Brigade takes Muselim hill, next to Great Bardanjolt."
     },
     {
      "unit": "rs_11",
@@ -2783,7 +2785,7 @@
        42.0156
       ]
      ],
-     "desc_el": "Τη νύχτα της 25ης προς 26η το 4ο Τάγμα του 11ου επιτίθεται στη Μπρντίτσα μέσα στη λάσπη· η διαταγή αναβολής δεν το φτάνει, και από πάνω από 1.000 άνδρες γυρίζουν περίπου 150."
+     "desc_en": "On the night of 25 to 26 the 4th Battalion of the 11th attacks Bërdica through the mud; the order of postponement does not reach it, and of more than 1,000 men about 150 return."
     },
     {
      "unit": "me_coastal",
@@ -2793,7 +2795,7 @@
       "oblika_s",
       "tarabosh"
      ],
-     "desc_el": "Για αντιπερισπασμό η Παράλια Μεραρχία χτυπά από την Άνω Όμπλικα το Ταραμπός· η επίθεση αποτυγχάνει."
+     "desc_en": "As a diversion the Littoral Division strikes Tarabosh from Upper Oblika; the attack fails."
     }
    ],
    "lines": [
@@ -3074,14 +3076,14 @@
   },
   {
    "date_os": "1913-02-27",
-   "time_el": "Φεβρουάριος – Μάρτιος 1913",
-   "title_el": "Το Παράλιο Σώμα και ο δρόμος της θάλασσας",
-   "text_el": "Μετά την αποτυχία η Σερβία συγκρότησε το Παράλιο Σώμα του στρατηγού Πέταρ Μπόγιοβιτς, με σχεδιαζόμενη δύναμη πάνω από 30.000 άνδρες, 41 πυροβόλα, 20 πολυβόλα και 4 αεροπλάνα. Οι ενισχύσεις έρχονταν από τη Θεσσαλονίκη με ελληνικά πλοία και αποβιβάζονταν στη Μεντούα. Στις 27 Φεβρουαρίου το οθωμανικό καταδρομικό «Χαμιδιέ» χτύπησε τα μεταγωγικά στο αγκυροβόλιο και σκοτώθηκαν πολλοί Σέρβοι στρατιώτες, αλλά οι αποβιβάσεις συνεχίστηκαν. Οι Σέρβοι άνοιξαν δρόμους, γέφυρες και τηλέγραφο και έστησαν πεδίο αεροπλάνων στο Μπαρμπαλούσι· από τις 22 Φεβρουαρίου σερβικά αεροπλάνα πετούσαν πάνω από τη Σκόδρα. Ως τις αρχές Απριλίου γύρω από την πόλη είχαν συγκεντρωθεί περίπου 28.000 Μαυροβούνιοι και 17.000 Σέρβοι.",
+   "time_en": "February – March 1913",
+   "title_en": "The Littoral Corps and the sea route",
+   "text_en": "After the failure Serbia formed General Petar Bojović's Littoral Corps, with a planned strength of more than 30,000 men, 41 guns, 20 machine guns and 4 aeroplanes. The reinforcements came from Thessaloniki in Greek ships and disembarked at Medua. On 27 February the Ottoman cruiser Hamidiye struck the transports at the anchorage and many Serbian soldiers were killed, but the landings continued. The Serbs opened roads, bridges and a telegraph and laid out an airfield at Barbullush; from 22 February Serbian aeroplanes flew over Scutari. By early April about 28,000 Montenegrins and 17,000 Serbs had gathered around the town.",
    "units": [
     {
      "id": "rs_coastal",
      "side": "serbian",
-     "name_el": "Παράλιο Σώμα (Μπόγιοβιτς)",
+     "name_en": "Littoral Corps (Bojović)",
      "type": "infantry",
      "echelon": "corps",
      "at": "bushat",
@@ -3090,7 +3092,7 @@
     {
      "id": "rs_land",
      "side": "serbian",
-     "name_el": "Ενισχύσεις από τη Θεσσαλονίκη",
+     "name_en": "Reinforcements from Thessaloniki",
      "type": "infantry",
      "echelon": "group",
      "at": "shengjin",
@@ -3099,7 +3101,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "Καταδρομικό «Χαμιδιέ»",
+     "name_en": "Cruiser Hamidiye",
      "type": "ship",
      "echelon": "ship",
      "lon": 19.54,
@@ -3109,7 +3111,7 @@
     {
      "id": "rs_art",
      "side": "serbian",
-     "name_el": "Σερβικό πυροβολικό",
+     "name_en": "Serbian artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 19.606,
@@ -3119,7 +3121,7 @@
     {
      "id": "me_vesovic",
      "side": "montenegrin",
-     "name_el": "Ταξ. Βασόγεβιτς (Βέσοβιτς)",
+     "name_en": "Vasojevići Bde (Vešović)",
      "type": "infantry",
      "echelon": "brigade",
      "at": "bardanjolt_v",
@@ -3128,7 +3130,7 @@
     {
      "id": "me_zeta",
      "side": "montenegrin",
-     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "name_en": "Zeta Division (Danilo)",
      "type": "infantry",
      "echelon": "division",
      "lon": 19.505,
@@ -3138,7 +3140,7 @@
     {
      "id": "me_coastal",
      "side": "montenegrin",
-     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "name_en": "Littoral Div. (Martinović)",
      "type": "infantry",
      "echelon": "division",
      "at": "oblika_s",
@@ -3147,7 +3149,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς",
+     "name_en": "Esat Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "shkoder",
@@ -3156,7 +3158,7 @@
     {
      "id": "tr_tarabosh",
      "side": "turkish",
-     "name_el": "Οχυρό Ταραμπός",
+     "name_en": "Tarabosh fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tarabosh",
@@ -3165,7 +3167,7 @@
     {
      "id": "tr_brdica",
      "side": "turkish",
-     "name_el": "Οχυρό Μπρντίτσα",
+     "name_en": "Bërdica fort",
      "type": "fort",
      "echelon": "fort",
      "at": "brdica",
@@ -3174,7 +3176,7 @@
     {
      "id": "tr_shtoj",
      "side": "turkish",
-     "name_el": "Γραμμή Στόι",
+     "name_en": "Stoj line",
      "type": "fort",
      "echelon": "group",
      "at": "shtoj",
@@ -3183,7 +3185,7 @@
     {
      "id": "tr_golem",
      "side": "turkish",
-     "name_el": "Οχυρό Γκόλεμ",
+     "name_en": "Golem fort",
      "type": "fort",
      "echelon": "fort",
      "at": "golem",
@@ -3192,7 +3194,7 @@
     {
      "id": "tr_tepe",
      "side": "turkish",
-     "name_el": "Πυροβολεία Τεπέ",
+     "name_en": "Tepe batteries",
      "type": "fort",
      "echelon": "fort",
      "at": "tepe",
@@ -3201,7 +3203,7 @@
     {
      "id": "tr_mbard",
      "side": "turkish",
-     "name_el": "Μικρό Μπαρντάνιολτ",
+     "name_en": "Little Bardanjolt",
      "type": "fort",
      "echelon": "fort",
      "at": "bardanjolt_m",
@@ -3223,7 +3225,7 @@
        41.8098
       ]
      ],
-     "desc_el": "Ελληνικά πλοία φέρνουν από τη Θεσσαλονίκη σερβικά τμήματα, που αποβιβάζονται στη Μεντούα τον Φεβρουάριο και τον Μάρτιο 1913."
+     "desc_en": "Greek ships bring Serbian units from Thessaloniki, which disembark at Medua in February and March 1913."
     },
     {
      "unit": "tr_hamidiye",
@@ -3239,7 +3241,7 @@
        41.8
       ]
      ],
-     "desc_el": "Στις 27 Φεβρουαρίου το «Χαμιδιέ» μπαίνει στο αγκυροβόλιο της Μεντούας και χτυπά τα μεταγωγικά· σκοτώνονται πολλοί Σέρβοι στρατιώτες, αλλά οι αποβιβάσεις συνεχίζονται."
+     "desc_en": "On 27 February the Hamidiye enters the Medua anchorage and strikes the transports; many Serbian soldiers are killed, but the landings continue."
     },
     {
      "unit": "rs_land",
@@ -3259,7 +3261,7 @@
        41.9596
       ]
      ],
-     "desc_el": "Από τη Μεντούα οι ενισχύσεις ανεβαίνουν από τους νέους δρόμους και τις γέφυρες προς το Μπούσατ και τον κλοιό της Σκόδρας."
+     "desc_en": "From Medua the reinforcements move up by the new roads and bridges towards Bushat and the ring around Scutari."
     }
    ],
    "lines": [
@@ -3550,14 +3552,14 @@
   },
   {
    "date_os": "1913-03-18",
-   "time_el": "18 Μαρτίου 1913",
-   "title_el": "Το «Τάγμα του Θανάτου» στο Ταραμπός",
-   "text_el": "Στις 18 Μαρτίου ο Μαρτίνοβιτς επιτέθηκε στο Μεγάλο Ταραμπός με την υποστήριξη μαυροβουνιανών και σερβικών πυροβόλων. Μπροστά πήγε το «Τάγμα του Θανάτου», 600 επίλεκτοι άνδρες που είχε προτείνει ο επιτελάρχης του, Πάβλε Πλάμενατς. Πέρασαν δύο ζώνες συρματοπλεγμάτων και κατέλαβαν δύο χαρακώματα και δύο πολυβόλα, αλλά σταμάτησαν στην τρίτη ζώνη, πλάτους 12 μέτρων. Ο Πλάμενατς τραυματίστηκε θανάσιμα και τα χαρακώματα ξαναχάθηκαν, με 400–500 νεκρούς και τραυματίες. Οι επίσημες ανακοινώσεις μιλούσαν για κατάληψη «πέντε από τα οκτώ οχυρά» του Ταραμπός· τόσα οχυρά δεν υπήρχαν. Το βουνό, το κλειδί της Σκόδρας, έμεινε οθωμανικό ως το τέλος.",
+   "time_en": "18 March 1913",
+   "title_en": "The 'Battalion of Death' on Tarabosh",
+   "text_en": "On 18 March Martinović attacked Great Tarabosh with the support of Montenegrin and Serbian guns. In front went the 'Battalion of Death', 600 picked men that his chief of staff, Pavle Plamenac, had proposed. They passed two belts of barbed wire and captured two trenches and two machine guns, but halted at the third belt, 12 metres wide. Plamenac was mortally wounded and the trenches were lost again, with 400–500 killed and wounded. The official communiqués spoke of the capture of 'five of the eight forts' of Tarabosh; there were not that many forts. The mountain, the key to Scutari, remained Ottoman to the end.",
    "units": [
     {
      "id": "me_plamenac",
      "side": "montenegrin",
-     "name_el": "Τάγμα του Θανάτου (Πλάμενατς)",
+     "name_en": "Bn of Death (Plamenac)",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 19.434,
@@ -3567,7 +3569,7 @@
     {
      "id": "me_coastal",
      "side": "montenegrin",
-     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "name_en": "Littoral Div. (Martinović)",
      "type": "infantry",
      "echelon": "division",
      "at": "oblika_s",
@@ -3576,7 +3578,7 @@
     {
      "id": "me_art_w",
      "side": "montenegrin",
-     "name_el": "Πυροβολικό Παράλιας",
+     "name_en": "Littoral artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "muriqan",
@@ -3585,7 +3587,7 @@
     {
      "id": "me_zeta",
      "side": "montenegrin",
-     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "name_en": "Zeta Division (Danilo)",
      "type": "infantry",
      "echelon": "division",
      "lon": 19.505,
@@ -3595,7 +3597,7 @@
     {
      "id": "me_vesovic",
      "side": "montenegrin",
-     "name_el": "Ταξ. Βασόγεβιτς (Βέσοβιτς)",
+     "name_en": "Vasojevići Bde (Vešović)",
      "type": "infantry",
      "echelon": "brigade",
      "at": "bardanjolt_v",
@@ -3604,7 +3606,7 @@
     {
      "id": "rs_coastal",
      "side": "serbian",
-     "name_el": "Παράλιο Σώμα (Μπόγιοβιτς)",
+     "name_en": "Littoral Corps (Bojović)",
      "type": "infantry",
      "echelon": "corps",
      "at": "bushat",
@@ -3613,7 +3615,7 @@
     {
      "id": "rs_art",
      "side": "serbian",
-     "name_el": "Σερβικό πυροβολικό",
+     "name_en": "Serbian artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 19.606,
@@ -3623,7 +3625,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς",
+     "name_en": "Esat Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "shkoder",
@@ -3632,7 +3634,7 @@
     {
      "id": "tr_tarabosh",
      "side": "turkish",
-     "name_el": "Οχυρό Ταραμπός",
+     "name_en": "Tarabosh fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tarabosh",
@@ -3641,7 +3643,7 @@
     {
      "id": "tr_shiroka",
      "side": "turkish",
-     "name_el": "Θέση Σιρόκα",
+     "name_en": "Shirokë position",
      "type": "infantry",
      "echelon": "detachment",
      "at": "shiroka",
@@ -3650,7 +3652,7 @@
     {
      "id": "tr_brdica",
      "side": "turkish",
-     "name_el": "Οχυρό Μπρντίτσα",
+     "name_en": "Bërdica fort",
      "type": "fort",
      "echelon": "fort",
      "at": "brdica",
@@ -3659,7 +3661,7 @@
     {
      "id": "tr_shtoj",
      "side": "turkish",
-     "name_el": "Γραμμή Στόι",
+     "name_en": "Stoj line",
      "type": "fort",
      "echelon": "group",
      "at": "shtoj",
@@ -3668,7 +3670,7 @@
     {
      "id": "tr_golem",
      "side": "turkish",
-     "name_el": "Οχυρό Γκόλεμ",
+     "name_en": "Golem fort",
      "type": "fort",
      "echelon": "fort",
      "at": "golem",
@@ -3677,7 +3679,7 @@
     {
      "id": "tr_tepe",
      "side": "turkish",
-     "name_el": "Πυροβολεία Τεπέ",
+     "name_en": "Tepe batteries",
      "type": "fort",
      "echelon": "fort",
      "at": "tepe",
@@ -3686,7 +3688,7 @@
     {
      "id": "tr_mbard",
      "side": "turkish",
-     "name_el": "Μικρό Μπαρντάνιολτ",
+     "name_en": "Little Bardanjolt",
      "type": "fort",
      "echelon": "fort",
      "at": "bardanjolt_m",
@@ -3712,7 +3714,7 @@
        42.0465
       ]
      ],
-     "desc_el": "Στις 18 Μαρτίου το Τάγμα του Θανάτου ανεβαίνει τη δυτική πλαγιά του Μεγάλου Ταραμπός, περνά δύο ζώνες συρματοπλεγμάτων και σταματά στην τρίτη, πλάτους 12 μέτρων."
+     "desc_en": "On 18 March the Battalion of Death climbs the western slope of Great Tarabosh, passes two belts of barbed wire and halts at the third, 12 metres wide."
     },
     {
      "unit": "me_coastal",
@@ -3728,7 +3730,7 @@
        42.042
       ]
      ],
-     "desc_el": "Πίσω του η Παράλια Μεραρχία επιτίθεται στο Ταραμπός· τα χαρακώματα που πάρθηκαν ξαναχάνονται, με 400–500 νεκρούς και τραυματίες."
+     "desc_en": "Behind it the Littoral Division attacks Tarabosh; the trenches that had been taken are lost again, with 400–500 killed and wounded."
     }
    ],
    "lines": [
@@ -4070,14 +4072,14 @@
   },
   {
    "date_os": "1913-04-01",
-   "time_el": "23 Μαρτίου – 4 Απριλίου 1913",
-   "title_el": "Ο αποκλεισμός και ο τελευταίος βομβαρδισμός",
-   "text_el": "Οι Μεγάλες Δυνάμεις είχαν δώσει τη Σκόδρα στην Αλβανία. Στις 20 Μαρτίου το Μαυροβούνιο απέρριψε την απαίτησή τους να αποσυρθεί και στις 23 Μαρτίου πολεμικά πλοία της Αυστροουγγαρίας, της Βρετανίας, της Γαλλίας, της Γερμανίας και της Ιταλίας εμφανίστηκαν έξω από το Αντίβαρι. Στις 28 Μαρτίου ο αντιναύαρχος Σέσιλ Μπέρνεϊ κήρυξε αποκλεισμό της ακτής από το Αντίβαρι ως τις εκβολές του Δρίνου, που έκοψε τις σερβικές ενισχύσεις. Η Σερβία διέταξε τα στρατεύματά της να αποσυρθούν, αφήνοντας όμως τα βαριά πυροβόλα. Το Μαυροβούνιο απάντησε με γενικό βομβαρδισμό της πόλης από την 1η ως τις 4 Απριλίου. Μέσα στη Σκόδρα πέθαιναν 30–40 άνθρωποι τη μέρα και οι στρατιώτες ζούσαν με ένα παξιμάδι.",
+   "time_en": "23 March – 4 April 1913",
+   "title_en": "The blockade and the last bombardment",
+   "text_en": "The Great Powers had given Scutari to Albania. On 20 March Montenegro rejected their demand that it withdraw and on 23 March warships of Austria-Hungary, Britain, France, Germany and Italy appeared off Bar. On 28 March Vice-Admiral Cecil Burney declared a blockade of the coast from Bar to the mouth of the Drin, which cut off the Serbian reinforcements. Serbia ordered its troops to withdraw, leaving behind, however, the heavy guns. Montenegro replied with a general bombardment of the town from 1 to 4 April. Inside Scutari 30–40 people were dying a day and the soldiers were living on one rusk.",
    "units": [
     {
      "id": "pw_fleet",
      "side": "powers",
-     "name_el": "Διεθνής μοίρα (Μπέρνεϊ)",
+     "name_en": "International squadron (Burney)",
      "type": "fleet",
      "echelon": "group",
      "at": "sea_bar",
@@ -4086,7 +4088,7 @@
     {
      "id": "pw_drin",
      "side": "powers",
-     "name_el": "Πλοία αποκλεισμού",
+     "name_en": "Blockading ships",
      "type": "ship",
      "echelon": "ship",
      "at": "sea_drin",
@@ -4095,7 +4097,7 @@
     {
      "id": "me_art_w",
      "side": "montenegrin",
-     "name_el": "Πυροβολικό Παράλιας",
+     "name_en": "Littoral artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "muriqan",
@@ -4104,7 +4106,7 @@
     {
      "id": "me_art_n",
      "side": "montenegrin",
-     "name_el": "Πυροβολαρχία Βράκας",
+     "name_en": "Vraka battery",
      "type": "artillery",
      "echelon": "group",
      "at": "vrake",
@@ -4113,7 +4115,7 @@
     {
      "id": "rs_art",
      "side": "serbian",
-     "name_el": "Σερβικό πυροβολικό",
+     "name_en": "Serbian artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 19.606,
@@ -4123,7 +4125,7 @@
     {
      "id": "me_zeta",
      "side": "montenegrin",
-     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "name_en": "Zeta Division (Danilo)",
      "type": "infantry",
      "echelon": "division",
      "lon": 19.505,
@@ -4133,7 +4135,7 @@
     {
      "id": "me_vesovic",
      "side": "montenegrin",
-     "name_el": "Ταξ. Βασόγεβιτς (Βέσοβιτς)",
+     "name_en": "Vasojevići Bde (Vešović)",
      "type": "infantry",
      "echelon": "brigade",
      "at": "bardanjolt_v",
@@ -4142,7 +4144,7 @@
     {
      "id": "me_coastal",
      "side": "montenegrin",
-     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "name_en": "Littoral Div. (Martinović)",
      "type": "infantry",
      "echelon": "division",
      "at": "oblika_s",
@@ -4151,7 +4153,7 @@
     {
      "id": "rs_coastal",
      "side": "serbian",
-     "name_el": "Παράλιο Σώμα (Μπόγιοβιτς)",
+     "name_en": "Littoral Corps (Bojović)",
      "type": "infantry",
      "echelon": "corps",
      "at": "bushat",
@@ -4160,7 +4162,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς",
+     "name_en": "Esat Pasha",
      "type": "hq",
      "echelon": "corps",
      "at": "shkoder",
@@ -4169,7 +4171,7 @@
     {
      "id": "tr_tarabosh",
      "side": "turkish",
-     "name_el": "Οχυρό Ταραμπός",
+     "name_en": "Tarabosh fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tarabosh",
@@ -4178,7 +4180,7 @@
     {
      "id": "tr_brdica",
      "side": "turkish",
-     "name_el": "Οχυρό Μπρντίτσα",
+     "name_en": "Bërdica fort",
      "type": "fort",
      "echelon": "fort",
      "at": "brdica",
@@ -4187,7 +4189,7 @@
     {
      "id": "tr_shtoj",
      "side": "turkish",
-     "name_el": "Γραμμή Στόι",
+     "name_en": "Stoj line",
      "type": "fort",
      "echelon": "group",
      "at": "shtoj",
@@ -4196,7 +4198,7 @@
     {
      "id": "tr_golem",
      "side": "turkish",
-     "name_el": "Οχυρό Γκόλεμ",
+     "name_en": "Golem fort",
      "type": "fort",
      "echelon": "fort",
      "at": "golem",
@@ -4205,7 +4207,7 @@
     {
      "id": "tr_tepe",
      "side": "turkish",
-     "name_el": "Πυροβολεία Τεπέ",
+     "name_en": "Tepe batteries",
      "type": "fort",
      "echelon": "fort",
      "at": "tepe",
@@ -4214,7 +4216,7 @@
     {
      "id": "tr_mbard",
      "side": "turkish",
-     "name_el": "Μικρό Μπαρντάνιολτ",
+     "name_en": "Little Bardanjolt",
      "type": "fort",
      "echelon": "fort",
      "at": "bardanjolt_m",
@@ -4511,14 +4513,14 @@
   },
   {
    "date_os": "1913-04-10",
-   "time_el": "8–11 Απριλίου 1913",
-   "title_el": "Η παράδοση",
-   "text_el": "Με τα πυρομαχικά των πυροβόλων σχεδόν τελειωμένα και τάγματα να ζητούν παράδοση, ο Εσάτ πασάς έστειλε στις 8 Απριλίου τους όρους του στον στρατηγό Βούκοτιτς. Η συνθηκολόγηση συμφωνήθηκε τη νύχτα της 9ης προς 10η Απριλίου και υπογράφηκε στη λίμνη στις 10 Απριλίου. Η φρουρά έφυγε για τα Τίρανα με στρατιωτικές τιμές και όλο τον οπλισμό της εκτός από τα βαριά πυροβόλα. Στις 11 Απριλίου ο διάδοχος Δανίλος μπήκε στο κάστρο και ύψωσε τη μαυροβουνιανή σημαία. Η πολιορκία είχε κοστίσει στο Μαυροβούνιο 2.836 νεκρούς και 6.602 τραυματίες. Υπό την πίεση των Δυνάμεων, την 1η Μαΐου η πόλη παραδόθηκε σε διεθνή δύναμη και πέρασε στο αλβανικό κράτος.",
+   "time_en": "8–11 April 1913",
+   "title_en": "The surrender",
+   "text_en": "With the artillery ammunition almost exhausted and battalions demanding surrender, Essad Pasha sent his terms to General Vukotić on 8 April. The capitulation was agreed on the night of 9 to 10 April and signed on the lake on 10 April. The garrison left for Tirana with military honours and all its arms except the heavy guns. On 11 April Crown Prince Danilo entered the castle and raised the Montenegrin flag. The siege had cost Montenegro 2,836 killed and 6,602 wounded. Under the pressure of the Powers, on 1 May the town was handed over to an international force and passed to the Albanian state.",
    "units": [
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς και η φρουρά",
+     "name_en": "Essad Pasha and the garrison",
      "type": "hq",
      "echelon": "corps",
      "lon": 19.505,
@@ -4528,7 +4530,7 @@
     {
      "id": "tr_tarabosh",
      "side": "turkish",
-     "name_el": "Οχυρό Ταραμπός",
+     "name_en": "Tarabosh fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tarabosh",
@@ -4537,7 +4539,7 @@
     {
      "id": "tr_brdica",
      "side": "turkish",
-     "name_el": "Οχυρό Μπρντίτσα",
+     "name_en": "Bërdica fort",
      "type": "fort",
      "echelon": "fort",
      "at": "brdica",
@@ -4546,7 +4548,7 @@
     {
      "id": "tr_golem",
      "side": "turkish",
-     "name_el": "Οχυρό Γκόλεμ",
+     "name_en": "Golem fort",
      "type": "fort",
      "echelon": "fort",
      "at": "golem",
@@ -4555,7 +4557,7 @@
     {
      "id": "tr_tepe",
      "side": "turkish",
-     "name_el": "Πυροβολεία Τεπέ",
+     "name_en": "Tepe batteries",
      "type": "fort",
      "echelon": "fort",
      "at": "tepe",
@@ -4564,7 +4566,7 @@
     {
      "id": "me_zeta",
      "side": "montenegrin",
-     "name_el": "Μεραρχία Ζέτα (Δανίλος)",
+     "name_en": "Zeta Division (Danilo)",
      "type": "infantry",
      "echelon": "division",
      "at": "shkoder",
@@ -4573,7 +4575,7 @@
     {
      "id": "me_vesovic",
      "side": "montenegrin",
-     "name_el": "Ταξ. Βασόγεβιτς (Βέσοβιτς)",
+     "name_en": "Vasojevići Bde (Vešović)",
      "type": "infantry",
      "echelon": "brigade",
      "at": "bardanjolt_v",
@@ -4582,7 +4584,7 @@
     {
      "id": "me_coastal",
      "side": "montenegrin",
-     "name_el": "Παράλια Μεραρχία (Μαρτίνοβιτς)",
+     "name_en": "Littoral Div. (Martinović)",
      "type": "infantry",
      "echelon": "division",
      "at": "shiroka",
@@ -4591,7 +4593,7 @@
     {
      "id": "rs_coastal",
      "side": "serbian",
-     "name_el": "Παράλιο Σώμα (Μπόγιοβιτς)",
+     "name_en": "Littoral Corps (Bojović)",
      "type": "infantry",
      "echelon": "corps",
      "at": "bushat",
@@ -4600,7 +4602,7 @@
     {
      "id": "rs_art",
      "side": "serbian",
-     "name_el": "Σερβικό πυροβολικό",
+     "name_en": "Serbian artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 19.606,
@@ -4610,7 +4612,7 @@
     {
      "id": "pw_fleet",
      "side": "powers",
-     "name_el": "Διεθνής μοίρα (Μπέρνεϊ)",
+     "name_en": "International squadron (Burney)",
      "type": "fleet",
      "echelon": "group",
      "at": "sea_bar",
@@ -4640,7 +4642,7 @@
        41.93
       ]
      ],
-     "desc_el": "Μετά τη συνθηκολόγηση της 10ης Απριλίου ο Εσάτ πασάς και η φρουρά βγαίνουν νότια από τη Σκόδρα, περνούν τον Δρίνο και τραβούν για τα Τίρανα με στρατιωτικές τιμές και τον οπλισμό τους."
+     "desc_en": "After the capitulation of 10 April Essad Pasha and the garrison march out southwards from Scutari, cross the Drin and make for Tirana with military honours and their arms."
     },
     {
      "unit": "me_zeta",
@@ -4664,7 +4666,7 @@
        42.0465
       ]
      ],
-     "desc_el": "Στις 11 Απριλίου η Μεραρχία Ζέτα κατεβαίνει από τα βόρεια στη Σκόδρα· ο διάδοχος Δανίλος μπαίνει στο κάστρο και υψώνει τη μαυροβουνιανή σημαία."
+     "desc_en": "On 11 April the Zeta Division comes down from the north into Scutari; Crown Prince Danilo enters the castle and raises the Montenegrin flag."
     },
     {
      "unit": "me_coastal",
@@ -4684,7 +4686,7 @@
        42.059
       ]
      ],
-     "desc_el": "Η Παράλια Μεραρχία ανεβαίνει στο Ταραμπός, που παραδίδεται χωρίς μάχη, και κατεβαίνει στη Σιρόκα, στην όχθη της λίμνης."
+     "desc_en": "The Littoral Division climbs Tarabosh, which surrenders without a fight, and comes down to Shirokë, on the lake shore."
     }
    ],
    "lines": [],
@@ -4734,54 +4736,52 @@
  ],
  "sources": [
   {
-   "title": "Опсада Скадра (1912—1913), sr.wikipedia (γραμμές άμυνας, ταξιαρχίες και φάλαγγες, Μπρντίτσα, Τάγμα του Θανάτου, Παράλιο Σώμα, ημερομηνίες ν.η.)",
-   "url": "https://sr.wikipedia.org/wiki/Опсада_Скадра_(1912—1913)"
+   "title": "Opsada Skadra (1912—1913), sr.wikipedia (defence lines, brigades and columns, Bërdica, Battalion of Death, Littoral Corps, dates NS)",
+   "url": "https://sr.wikipedia.org/wiki/%D0%9E%D0%BF%D1%81%D0%B0%D0%B4%D0%B0_%D0%A1%D0%BA%D0%B0%D0%B4%D1%80%D0%B0_(1912%E2%80%941913)"
   },
   {
-   "title": "M. E. Durham, The Struggle for Scutari (1914), archive.org (ημερολόγιο αυτόπτη μάρτυρα, ημερομηνίες ν.η.: Τούζι, Γκόλεμ, Μπαρντάνιολτ, Φεβρουάριος, παράδοση)",
+   "title": "M. E. Durham, The Struggle for Scutari (1914), archive.org (eyewitness diary, dates NS: Tuzi, Golem, Bardanjolt, February, surrender)",
    "url": "https://archive.org/stream/struggleforscuta00durhuoft/struggleforscuta00durhuoft_djvu.txt"
   },
   {
-   "title": "Siege of Scutari (1912–1913), en.wikipedia (δυνάμεις, απώλειες, όροι παράδοσης)",
-   "url": "https://en.wikipedia.org/wiki/Siege_of_Scutari_(1912–1913)"
+   "title": "Siege of Scutari (1912–1913), en.wikipedia (strengths, losses, terms of surrender)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Scutari_(1912%E2%80%931913)"
   },
   {
-   "title": "Осада Шкодера (1912—1913), ru.wikipedia (Στόι και Μπαρντάνιολτ τον Οκτώβριο, απώλειες Φεβρουαρίου και Ταραμπός)",
-   "url": "https://ru.wikipedia.org/wiki/Осада_Шкодера_(1912—1913)"
+   "title": "Osada Shkodera (1912—1913), ru.wikipedia (Stoj and Bardanjolt in October, losses of February and Tarabosh)",
+   "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%B0%D0%B4%D0%B0_%D0%A8%D0%BA%D0%BE%D0%B4%D0%B5%D1%80%D0%B0_(1912%E2%80%941913)"
   },
   {
-   "title": "Rrethimi i Shkodrës (1912-13), sq.wikipedia (ζώνες άμυνας, Ζόγκαϊ, Μουρίκαν, Βράκα, Κίρι)",
-   "url": "https://sq.wikipedia.org/wiki/Rrethimi_i_Shkodrës_(1912-13)"
+   "title": "Rrethimi i Shkodrës (1912-13), sq.wikipedia (defence zones, Zogaj, Muriqan, Vraka, Kiri)",
+   "url": "https://sq.wikipedia.org/wiki/Rrethimi_i_Shkodr%C3%ABs_(1912-13)"
   },
   {
-   "title": "İşkodra Kuşatması, tr.wikipedia (οθωμανικές και αλβανικές δυνάμεις)",
-   "url": "https://tr.wikipedia.org/wiki/İşkodra_Kuşatması"
+   "title": "İşkodra Kuşatması, tr.wikipedia (Ottoman and Albanian forces)",
+   "url": "https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fkodra_Ku%C5%9Fatmas%C4%B1"
   },
   {
-   "title": "Scutari Corps, en.wikipedia (οθωμανική διάταξη μάχης, 19 Οκτ. 1912)",
+   "title": "Scutari Corps, en.wikipedia (Ottoman order of battle, 19 Oct. 1912)",
    "url": "https://en.wikipedia.org/wiki/Scutari_Corps"
   },
   {
-   "title": "Blockade of Montenegro, en.wikipedia (πλοία, έκταση και διάρκεια του αποκλεισμού)",
+   "title": "Blockade of Montenegro, en.wikipedia (ships, extent and duration of the blockade)",
    "url": "https://en.wikipedia.org/wiki/Blockade_of_Montenegro"
   },
   {
-   "title": "Serbia in the Balkan Wars, en.wikipedia (αποχώρηση των Σέρβων, το βαρύ πυροβολικό μένει)",
+   "title": "Serbia in the Balkan Wars, en.wikipedia (departure of the Serbs, the heavy artillery remains)",
    "url": "https://en.wikipedia.org/wiki/Serbia_in_the_Balkan_Wars"
   },
   {
-   "title": "Ali Hasani, άρθρο για την άμυνα της Σκόδρας, balkanweb.com (πέντε τομείς, δύο γραμμές: Ταραμπός–Μπρντίτσα–Βουκατάνε και Τεπέ–Μπάρνταϊ–Κίρι–Γκόλεμ)",
+   "title": "Ali Hasani, article on the defence of Shkodër, balkanweb.com (five sectors, two lines: Tarabosh–Bërdica–Bukatanë and Tepe–Bardhaj–Kiri–Golem)",
    "url": "https://www.balkanweb.com/?p=2989214"
   },
   {
-   "title": "E. Varfi, The Siege of Shkodër (1912–1913), κατά τον G. Berri, L'assedio di Scutari (θέσεις των τριών πλευρών κατά την παράδοση)",
+   "title": "E. Varfi, The Siege of Shkodër (1912–1913), after G. Berri, L'assedio di Scutari (positions of the three sides at the surrender)",
    "url": "https://varfielton.blogspot.com/2025/03/the-siege-of-shkoder-1912-1913.html"
   },
   {
-   "title": "OpenStreetMap (Photon, Overpass): χωριά, υψώματα, γέφυρες και κοίτες του Κίρι, του Δρίνου και του Μπογιάνα",
+   "title": "OpenStreetMap (Photon, Overpass): villages, heights, bridges and beds of the Kiri, the Drin and the Bojana",
    "url": "https://www.openstreetmap.org/#map=12/42.05/19.50"
   }
- ],
- "date_notes": "Ημερομηνίες βημάτων π.η. Αρχή της πολιορκίας (w1_scutari_siege_start, 15 Οκτ. π.η.): η sr.wiki δίνει την κατάληψη του Μεγάλου Μπαρντάνιολτ από την Ταξιαρχία Βούτσεντολ στις 15 Οκτ. π.η./28 Οκτ. ν.η., όπως και η κάρτα· τα infobox της sr/bg.wiki αρχίζουν την πολιορκία από 9 Οκτ. ν.η. (26 Σεπτ. π.η., διάβαση των συνόρων), της en/ru/tr/sq.wiki από 28 Οκτ. ν.η. Η Durham (ν.η.) γράφει ότι τα πυροβόλα άνοιξαν πυρ στο Γκόλεμ στις 28 Οκτ. ν.η. (15 π.η.), ότι δέκα τάγματα απέτυχαν στο Γκόλεμ στις 29 Οκτ. ν.η. (16 π.η.) και ότι η μεγάλη μάχη για το Μπαρντάνιολτ έγινε στις 30 Οκτ. ν.η. (17 π.η.), με νυχτερινή υποχώρηση στις 31 Οκτ. ν.η.· τα βήματα 2–3 συνδυάζουν τις δύο εκδοχές (κατάληψη και απώλεια στις 15, Γκόλεμ στις 16, αποτυχία και αντεπίθεση στις 17 Οκτ. π.η.). Η ru.wiki δίνει κατάληψη στις 28 Οκτ. ν.η. και ανακατάληψη την επομένη. Τούζι: η Durham δίνει παράδοση στις 14 Οκτ. ν.η. (1 Οκτ. π.η.)· το people.json 1–2/14–15 Οκτ. Μεντούα: 17 Νοε. ν.η. = 4 Νοε. π.η. (Durham). Δολοφονία του Χασάν Ριζά: 30 Ιαν. ν.η. = 17 Ιαν. π.η. (en.wiki, people.json)· η ru.wiki γράφει «13 Ιανουαρίου». Έφοδος Φεβρουαρίου (w1_scutari_february, 25–27 Ιαν. π.η.): ο βομβαρδισμός άρχισε στις 19:00 της 6 Φεβ. ν.η. = 24 Ιαν. π.η. (Erickson κατά την κάρτα), μία μέρα πριν από το date_os του events.json· η sr.wiki δίνει την έφοδο στο Μπαρντάνιολτ στις 7 Φεβ. ν.η. (25 Ιαν. π.η.) και τη νυχτερινή επίθεση στη Μπρντίτσα «τη νύχτα 25–26 Ιανουαρίου» (π.η.), με σάλπισμα στις 4:00· τα νέα της κατάληψης έφτασαν το βράδυ της 8 Φεβ. ν.η. (26 Ιαν. π.η.). Χαμιδιέ (r_w1_hamidiye_medua, 27 Φεβ. π.η.): η sr.wiki γράφει ότι βομβάρδισε το Δυρράχιο στις 11 Μαρτ. ν.η. (26 Φεβ. π.η.) και τις αποβιβάσεις στη Μεντούα· κρατήθηκε η ημερομηνία του events.json. Πρώτες πτήσεις: 7 Μαρτ. ν.η. = 22 Φεβ. π.η. (sr.wiki). Ταραμπός: 31 Μαρτ. ν.η. = 18 Μαρτ. π.η. (sr.wiki, ru.wiki, κάρτα). Αποκλεισμός (w1_scutari_naval_demonstration, 28 Μαρτ. π.η.): κατά τη Durham τα πλοία έφτασαν έξω από το Αντίβαρι στις 5 Απρ. ν.η. (23 Μαρτ. π.η.) και ο αποκλεισμός ανακοινώθηκε «στις 11» (Απρ. ν.η. = 29 Μαρτ. π.η.)· η en.wiki και το events.json δίνουν 10 Απρ. ν.η. (28 Μαρτ. π.η.). Γενικός βομβαρδισμός: διατάχθηκε 14 Απρ. ν.η. και κράτησε τέσσερις μέρες (sr.wiki) = 1–4 Απρ. π.η. Παράδοση (w1_scutari, 9 Απρ. π.η.): όροι του Εσάτ 21 Απρ. ν.η. = 8 Απρ. π.η. (sr/en.wiki)· συμφωνία τη νύχτα 22/23 Απρ. ν.η. = 9/10 Απρ. π.η. (η Durham άκουσε τους χαιρετιστήριους κανονιοβολισμούς στο Κετίγνιο στις 2:15)· υπογραφή στη λίμνη 23 Απρ. ν.η. = 10 Απρ. π.η.· είσοδος του Δανίλου 24 Απρ. ν.η. = 11 Απρ. π.η. Το βήμα 10 χρονολογείται 10 Απρ. π.η., μία μέρα μετά το date_os του events.json (που ταιριάζει με τη νύχτα της συνθηκολόγησης). Παράδοση στη διεθνή δύναμη (w1_scutari_handover, 1 Μαΐου π.η.): η sr.wiki δίνει αρχή της διεθνούς διοίκησης 5 Μαΐου ν.η. (22 Απρ. π.η.) και αποχώρηση των Μαυροβουνίων 14 Μαΐου ν.η. (1 Μαΐου π.η.).",
- "notes": "Συντεταγμένες χωριών, υψωμάτων και γεφυρών από το OpenStreetMap (Photon, Overpass). Το Μεγάλο Ταραμπός είναι η Maja Taraboshit (593 μ.)· η δυτική κορυφή (651 μ.) είναι η Maja Golishit, κατά προσέγγιση τα «υψώματα 661 και 570» που κατά την περιγραφή θέσεων της παράδοσης (Berri, μέσω Varfi) κρατούσαν οι Μαυροβούνιοι. Η Μπρντίτσα είναι η Maja Kalasë Bërdicës (166 μ.), νότια του Δρίνου. Το Μεγάλο και το Μικρό Μπαρντάνιολτ δεν έχουν λήμμα σε γαζετέερ: τοποθετήθηκαν σε υψώματα ανατολικά και νότια του χωριού Bardhaj (Bardhanjor), πέρα από τον Κίρι, κατά προσέγγιση· το Μουσελίμ είναι το χωριό Myselim, ανάμεσα στη γέφυρα του Μες και στο Bardhaj. Ο Τεπέ τοποθετήθηκε στη συνοικία Tepe ανατολικά του κάστρου. Οι οθωμανικές οχυρωμένες γραμμές ακολουθούν τους ορισμούς των πηγών (α΄ γραμμή Ταραμπός–Μπρντίτσα–Μπαρντάνιολτ–Στόι, β΄ γραμμή Τεπέ–Μικρό Μπαρντάνιολτ· «Γκόλεμ με μακρύ χαράκωμα ως τη λίμνη»· Βουκατάνε στην α΄ γραμμή) και είναι σχηματικές, όπως και οι τρεις ζώνες συρματοπλεγμάτων στη δυτική πλαγιά του Ταραμπός (βήμα 8). Οι μαυροβουνιανές και σερβικές γραμμές κλοιού χαράχτηκαν από τα χωριά που αναφέρουν οι πηγές (Ζόγκαϊ, Όμπλικα, Μουρίκαν, Βράκα, Μες· σερβικές θέσεις κατά την παράδοση: Βουκατάνε, Άστε, Κουτς, Μπούσατ, Μελγκούσε), όχι από χάρτη. Θέσεις μονάδων: η Μεραρχία Ζέτα στον βόρειο τομέα και η «Ανατολική ομάδα» πέρα από τον Κίρι (η sq.wiki λέει ότι μια δεύτερη μαυροβουνιανή μεραρχία βρισκόταν πέρα από τον Κίρι τον Νοέμβριο· η απόδοσή της στον Βούκοτιτς, που έφερε 10.000 άνδρες κατά τη Durham, είναι υπόθεση)· οι τρεις φάλαγγες της 25ης Ιανουαρίου και το τάγμα των Πίπερι σχεδιάστηκαν σχηματικά γύρω από το Μεγάλο Μπαρντάνιολτ, γιατί οι πηγές δεν λένε από πού επιτέθηκε η καθεμία. Η θέση του σερβικού πυροβολικού που βομβάρδισε το Μπαρντάνιολτ δεν βρέθηκε· σχεδιάστηκε ανατολικά του Κίρι. Η ημερομηνία κατάληψης του Μπούσατ δεν δίνεται (sr.wiki)· τοποθετήθηκε τον Ιανουάριο. Τα βέλη προς τη Μεντούα και τον Λέζε (βήμα 4), την πορεία των σερβικών ενισχύσεων (βήμα 7), την είσοδο του Δανίλου και την αποχώρηση του Εσάτ προς τα Τίρανα (βήμα 10) είναι σχηματικά. Τα πλοία του αποκλεισμού δίνονται ως «Μοίρα των Μεγάλων Δυνάμεων» (κλειδί powers, χωρίς δικό του χρώμα στον χάρτη). Δεν λύθηκαν: η ημερομηνία κατάληψης του Ζόγκαϊ (η Durham την τοποθετεί πριν από την πτώση του Τούζι, η sq.wiki στις 26 Οκτ., πιθανώς ν.η.)· ποιος κράτησε τη Μπρντίτσα αμέσως μετά την παράδοση (έμεινε έξω από το held του βήματος 10)· η δύναμη της φρουράς (περίπου 13.600 άνδρες του Σώματος της Σκόδρας, 20.000–26.000 μαζί με τους εθελοντές)· οι σερβικές απώλειες στη Μπρντίτσα (1.000 κατά τη Durham, 1.592 κατά τη ru.wiki, 1.800 κατά τον Hall)· η σύνθεση των σερβικών δυνάμεων σε μεραρχίες (ένα αλβανικό άρθρο αναφέρει τις μεραρχίες Σουμαδίας και Δρίνου ΙΙ από τον Νοέμβριο). Η σειρά με την οποία τα σερβικά χωριά νότια της πόλης μπαίνουν στο held (Μπούσατ, Μελγκούσε από το βήμα 5, Άστε από το 6, Βουκατάνε από το 9) βγαίνει από τις θέσεις κατά την παράδοση και από τον τόπο της επίθεσης στη Μπρντίτσα· οι ακριβείς ημερομηνίες δεν βρέθηκαν. Το ίδιο ισχύει για το Μουσελίμ, που δίνεται οθωμανικό από το βήμα 3 ως το 5 και μαυροβουνιανό από το βήμα 6."
+ ]
 }

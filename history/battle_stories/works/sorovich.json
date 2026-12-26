@@ -4,7 +4,7 @@
   {
    "id": "w_trench_i23",
    "kind": "trench",
-   "name_el": "Ταχύσκαπτα του Ι/23 (λίμνη Πετρών – σιδηρόδρομος)",
+   "name_en": "Shelter trenches of I/23 (Lake Petron – railway)",
    "side": "greek",
    "path": [
     [
@@ -25,129 +25,128 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Πρόχειρα χαρακώματα (ταχύσκαπτα) του Ι/23, ανοιγμένα στις 23 Οκτωβρίου περίπου 500 μ. πέρα από τη σιδηροδρομική γραμμή, στο τμήμα από τη νότια όχθη της λίμνης Πετρών ως τον σιδηρόδρομο. Κατά το ημερολόγιο του Τζάνου, η άμυνα από την πλευρά της λίμνης ήταν άριστα οργανωμένη.",
+   "desc_en": "Hasty entrenchments (shelter trenches) of I/23, dug on 23 October about 500 m beyond the railway line, in the sector from the southern shore of Lake Petron to the railway. According to Tzanos's diary, the defence on the side of the lake was excellently organised.",
    "from_step": 6,
    "fate": [
     {
      "step": 6,
      "state": "built",
      "by": "greek",
-     "note_el": "Σκάφτηκαν στις 23 Οκτωβρίου."
+     "note_en": "Dug on 23 October."
     },
     {
      "step": 8,
      "state": "abandoned",
      "by": "greek",
-     "note_el": "Το Ι/23 έμεινε τελευταίο μέσα στα χαρακώματα και ύστερα συμπτύχθηκε."
+     "note_en": "I/23 remained last in the trenches and then withdrew."
     }
    ],
    "certain": false,
-   "src": "e-ptolemeos.gr (ημερολόγιο Τζάνου); galanoleykoblog (Μελάς)"
+   "src": "e-ptolemeos.gr (Tzanos's diary); galanoleykoblog (Melas)"
   },
   {
    "id": "w_bty_sotiras",
    "kind": "battery",
-   "name_el": "Θέσεις του πυροβολικού στον Σωτήρα",
+   "name_en": "Artillery positions at Sotiras",
    "side": "greek",
    "at": "sotiras",
    "shape": "crescent",
    "face_deg": 320,
-   "guns_el": "20 πυροβόλα της 5ης Μεραρχίας",
-   "desc_el": "Μετά τη σύμπτυξη της 21ης Οκτωβρίου τα 20 πυροβόλα της μεραρχίας τάχθηκαν στον Σωτήρα. Στις 22 σταμάτησαν τη φάλαγγα που κατέβαινε από το Ανεμόδαρτο προς το Εξί Σου και ως το βράδυ μονομάχησαν με το οθωμανικό πυροβολικό. Κατά τον Μελά ήταν σε ακατάλληλες θέσεις και πολύ μακριά.",
+   "guns_en": "20 guns of the 5th Division",
+   "desc_en": "After the withdrawal of 21 October the division's 20 guns were emplaced at Sotiras. On the 22nd they stopped the column that was coming down from Anemodarto towards Ekshi Su and until evening duelled with the Ottoman artillery. According to Melas they were in unsuitable positions and very far off.",
    "from_step": 4,
    "fate": [
     {
      "step": 8,
      "state": "abandoned",
      "by": "greek",
-     "note_el": "Εγκαταλείφθηκαν στον πανικό της 24ης Οκτωβρίου."
+     "note_en": "Abandoned in the panic of 24 October."
     }
    ],
    "certain": false,
-   "src": "en.wiki; galanoleykoblog (Μελάς); e-ptolemeos.gr"
+   "src": "en.wiki; galanoleykoblog (Melas); e-ptolemeos.gr"
   },
   {
    "id": "w_bty_51",
    "kind": "battery",
-   "name_el": "Πυροβολαρχία 5/1 (ύψωμα 640)",
+   "name_en": "Battery 5/1 (Height 640)",
    "side": "greek",
    "lon": 21.6505,
    "lat": 40.6705,
    "shape": "crescent",
    "face_deg": 270,
-   "desc_el": "Η 5/1 Πυροβολαρχία στο ύψωμα 640, στο αριστερό της ελληνικής διάταξης, με τον Λόχο Μηχανικού για κάλυψη. Στις 6:30 της 24ης Οκτωβρίου τα πολυβόλα του Εσάτ την αιφνιδίασαν· έριξε λιγότερες από δέκα βολές και ο λοχαγός Σπυρίδων Δελαπόρτας σκοτώθηκε.",
+   "desc_en": "Battery 5/1 on Height 640, on the left of the Greek array, with the Engineer Company as cover. At 6:30 on 24 October Esat's machine guns surprised it; it fired fewer than ten rounds and Captain Spyridon Delaportas was killed.",
    "from_step": 7,
    "fate": [
     {
      "step": 8,
      "state": "captured",
      "by": "turkish",
-     "note_el": "Κυριεύτηκε τα ξημερώματα της 24ης Οκτωβρίου."
+     "note_en": "Captured at daybreak on 24 October."
     }
    ],
    "certain": false,
-   "src": "galanoleykoblog (Μελάς); cognoscoteam"
+   "src": "galanoleykoblog (Melas); cognoscoteam"
   },
   {
    "id": "w_bty_koskinas",
    "kind": "battery",
-   "name_el": "Πυροβολαρχία Κοσκινά (6/Ι)",
+   "name_en": "Koskinas battery (6/I)",
    "side": "greek",
    "lon": 21.6715,
    "lat": 40.6815,
    "shape": "crescent",
    "face_deg": 300,
-   "desc_el": "Η 6η Πυροβολαρχία της μοίρας Ταμπακόπουλου, του λοχαγού Θεόδωρου Κοσκινά, αντικατέστησε στο κέντρο της διάταξης την πυροβολαρχία Κλαδά–Χατζηανέστη. Στις 24 Οκτωβρίου ο Κοσκινάς δεν άφησε τα πυροβόλα χωρίς γραπτή διαταγή και χάθηκε με τους ανθυπολοχαγούς του.",
+   "desc_en": "The 6th Battery of Tabakopoulos's battalion, under Captain Theodoros Koskinas, replaced the Kladas–Chatzianestis battery in the centre of the array. On 24 October Koskinas would not leave the guns without a written order and perished with his second lieutenants.",
    "from_step": 7,
    "fate": [
     {
      "step": 8,
      "state": "captured",
      "by": "turkish",
-     "note_el": "Τα πυροβόλα πήγαν μέσω Κορυτσάς στα Ιωάννινα και ξαναβρέθηκαν εκεί το 1913."
+     "note_en": "The guns went by way of Korçë to Ioannina and were found again there in 1913."
     }
    ],
    "certain": false,
-   "src": "galanoleykoblog (Μελάς); cognoscoteam; el.wiki"
+   "src": "galanoleykoblog (Melas); cognoscoteam; el.wiki"
   },
   {
    "id": "w_bty_anemodarto",
    "kind": "battery",
-   "name_el": "Ορειβατικό πυροβολικό στο Ανεμόδαρτο",
+   "name_en": "Mountain artillery on Anemodarto",
    "side": "turkish",
    "at": "anemodarto",
    "shape": "crescent",
    "face_deg": 120,
-   "desc_el": "Οθωμανικό ορειβατικό πυροβολικό στο ύψωμα Ανεμόδαρτο, βορειοδυτικά του Εξί Σου (Ξινό Νερό). Υποστήριξε τις επιθέσεις της 18ης Μεραρχίας στις 22 Οκτωβρίου· στις 9 το πρωί της 23ης άνοιξε πάλι πυρ, αλλά οι ελληνικές πυροβολαρχίες το σίγησαν.",
+   "desc_en": "Ottoman mountain artillery on Anemodarto height, north-west of Ekshi Su (Xino Nero). It supported the attacks of the 18th Division on 22 October; at 9 on the morning of the 23rd it opened fire again, but the Greek batteries silenced it.",
    "from_step": 5,
    "certain": false,
    "src": "cognoscoteam"
   }
  ],
- "notes_el": "Η μόνη πηγή που αναφέρει σκαμμένα έργα στο Σόροβιτς είναι το ημερολόγιο του Στέφανου Τζάνου (23ο Σύνταγμα): στις 23 Οκτωβρίου το Ι/23 έφτιαξε ταχύσκαπτα 500 μ. πέρα από τη σιδηροδρομική γραμμή και στις 24 έμεινε τελευταίο μέσα σε αυτά. Η χάραξη ακολουθεί τη θέση του 23ου Συντάγματος «από τη νότια όχθη της λίμνης Πετρών ως τη σιδηροδρομική γραμμή δυτικά του Αμυνταίου» (Μελάς) και τη γραμμή της ιστορίας· είναι σχηματική. Οι άλλες πηγές (αγγλική Βικιπαίδεια, ο ιστότοπος για τις μάχες της Δυτικής Μακεδονίας, Μελάς) μιλούν μόνο για «αμυντική θέση» στη γραμμή Σωτήρα–Σόροβιτς χωρίς χαρακώματα, γι' αυτό δεν σχεδιάστηκε συνεχής γραμμή σε όλο το μέτωπο. Ούτε οι θέσεις της 20ής Οκτωβρίου στα υψώματα του Προφήτη Ηλία και του Κιρλί Δερβέν ούτε οι οθωμανικές θέσεις στο Κιρλί Δερβέν περιγράφονται ως οχυρωμένες. Πυροβολαρχίες: ο Σωτήρας (20 πυροβόλα, αγγλική Βικιπαίδεια) είναι το χωριό· η 5/1 μπήκε δίπλα στο ύψωμα 640 και η πυροβολαρχία Κοσκινά «στο κεντρικό σημείο», όπως στην ιστορία· το ύψωμα 640 και το Ανεμόδαρτο είναι κι αυτά κατ' εκτίμηση. Οι πηγές δεν δίνουν αριθμό πυροβόλων ανά πυροβολαρχία ούτε διαστάσεις. Διαφωνίες: για τον Κοσκινά, οι περισσότερες πηγές γράφουν ότι σκοτώθηκε στις θέσεις των πυροβόλων, ενώ μία ελληνική ιστοσελίδα ότι πιάστηκε και εκτελέστηκε· χαμένα πυροβόλα: μία πυροβολαρχία (αγγλική Βικιπαίδεια), εννέα πυροβόλα (Κασσαβέτης) ή δύο πυροβολαρχίες (τοπικές πηγές).",
  "sources": [
   {
-   "title": "Το πολεμικό ημερολόγιο του Στέφανου Τζάνου, 23ο Σύνταγμα (e-ptolemeos.gr): ταχύσκαπτα του Ι/23, 23–24 Οκτωβρίου",
+   "title": "The war diary of Stefanos Tzanos, 23rd Regiment (e-ptolemeos.gr): hasty trenches of I/23, 23–24 October",
    "url": "https://e-ptolemeos.gr/oi-valkanikoi-polemoi-1912-1913-kai-to-polemikon-imerologion-tou-stefanou-tzanou-grafei-i-marina-kagka"
   },
   {
-   "title": "Η μάχη του Σόροβιτς και η θυσία της πυροβολαρχίας Κοσκινά (κατά Μελά): ύψωμα 640, 5/1 και 6/Ι Πυροβολαρχία",
+   "title": "The battle of Sorovich and the sacrifice of the Koskinas battery (according to Melas): Height 640, 5/1 and 6/I Battery",
    "url": "https://galanoleykoblog.wordpress.com/2014/10/24/%CE%B7-%CE%BC%CE%B1%CF%87%CE%B7-%CF%84%CE%BF%CF%85-%CF%83%CE%BF%CF%81%CE%BF%CE%B2%CE%B9%CF%84%CF%83-%CE%BA%CE%B1%CE%B9-%CE%B7-%CE%B8%CF%85%CF%83%CE%B9%CE%B1-%CF%84%CE%B7%CF%83-%CF%80%CF%85%CF%81%CE%BF/"
   },
   {
-   "title": "Η μάχη του Σόροβιτς (cognoscoteam.gr): ορειβατικό πυροβολικό στο Ανεμόδαρτο, τύχη των πυροβόλων",
+   "title": "The battle of Sorovich (cognoscoteam.gr): mountain artillery on Anemodarto, fate of the guns",
    "url": "https://cognoscoteam.gr/archives/15291"
   },
   {
-   "title": "Wikipedia (en): Battle of Sorovich (20 πυροβόλα στον Σωτήρα)",
+   "title": "Wikipedia (en): Battle of Sorovich (20 guns at Sotiras)",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Sorovich"
   },
   {
-   "title": "Βικιπαίδεια, Θεόδωρος Κοσκινάς",
-   "url": "https://el.wikipedia.org/wiki/Θεόδωρος_Κοσκινάς"
+   "title": "Greek Wikipedia, Theodoros Koskinas",
+   "url": "https://el.wikipedia.org/wiki/%CE%98%CE%B5%CF%8C%CE%B4%CF%89%CF%81%CE%BF%CF%82_%CE%9A%CE%BF%CF%83%CE%BA%CE%B9%CE%BD%CE%AC%CF%82"
   },
   {
-   "title": "Μάχη Σόροβιτς – Εξί Σου (maxesditikismakedonias.gr)",
+   "title": "Battle of Sorovich – Ekshi Su (maxesditikismakedonias.gr)",
    "url": "https://maxesditikismakedonias.gr/en/simeio-machon/21-machi-sorovits-eksi-sou/"
   }
  ]

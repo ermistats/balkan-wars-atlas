@@ -4,7 +4,7 @@
   {
    "id": "w_kilkis_arc",
    "kind": "trench",
-   "name_el": "Οχυρωμένο ημικύκλιο του Κιλκίς",
+   "name_en": "Fortified semicircle of Kilkis",
    "side": "bulgarian",
    "path": [
     [
@@ -25,30 +25,30 @@
     ]
    ],
    "material": "earth",
-   "built_el": "Από το φθινόπωρο του 1912 ως τον Ιούνιο του 1913· κατά τον Πράις, εννέα μήνες εργασίας",
-   "garrison_el": "Η 2η Ταξιαρχία της 3ης Μεραρχίας (8 τάγματα) και άλλα τμήματα, συνολικά 18–19 τάγματα, με την Ταξιαρχία Σερρών από τις 20 Ιουνίου",
-   "desc_el": "Η κύρια βουλγαρική θέση γύρω από το Κιλκίς, στη γραμμή Γιάνες–Ντουρασανλή–Σαρή Γκιόλ–Σαρή Κιόι (Μεταλλικό–Μεσιανό–Κρηστώνη–Άνω Ποταμιά): βαθιά και στενά χαρακώματα, σχεδόν αόρατα, με τις αποστάσεις μετρημένες από πριν πάνω στον γυμνό κάμπο.",
+   "built_en": "From the autumn of 1912 to June 1913; according to Price, nine months' work",
+   "garrison_en": "The 2nd Brigade of the 3rd Division (8 battalions) and other units, 18–19 battalions in all, with the Serres Brigade from 20 June",
+   "desc_en": "The main Bulgarian position around Kilkis, on the line Gianes–Dourasanli–Sari Giol–Sari Kioi (Metalliko–Mesiano–Kristoni–Ano Potamia): deep, narrow trenches, almost invisible, with the ranges measured in advance across the bare plain.",
    "fate": [
     {
      "step": 6,
      "state": "damaged",
      "by": "greek",
-     "note_el": "Η 5η Μεραρχία παίρνει τον σταθμό και το νότιο άκρο της Κρηστώνης στις 20 Ιουνίου."
+     "note_en": "The 5th Division takes the station and the southern edge of Kristoni on 20 June."
     },
     {
      "step": 8,
      "state": "captured",
      "by": "greek",
-     "note_el": "Η γραμμή σπάει γύρω στις 9:30 της 21ης Ιουνίου."
+     "note_en": "The line breaks at about 9:30 on 21 June."
     }
    ],
    "certain": false,
-   "src": "Price 1914; bg.wiki; stratistoria (ΓΕΣ)"
+   "src": "Price 1914; bg.wiki; stratistoria (GES)"
   },
   {
    "id": "w_kilkis_east",
    "kind": "trench",
-   "name_el": "Τρεις σειρές χαρακωμάτων ανατολικά του Κιλκίς",
+   "name_en": "Three lines of trenches east of Kilkis",
    "side": "bulgarian",
    "path": [
     [
@@ -65,51 +65,51 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Τα υψώματα Σαρή Κιόι–Στρέζοβο (Άνω Ποταμιά–Αργυρούπολη) ανατολικά της πόλης, με τρεις διαδοχικές γραμμές άμυνας. Στις 3:30 της 21ης Ιουνίου η 2η Μεραρχία πέρασε τον Γαλλικό και πήρε την πρώτη σειρά· με το χάραμα πήρε τη δεύτερη και την τρίτη.",
+   "desc_en": "The Sari Kioi–Strezovo (Ano Potamia–Argyroupoli) heights east of the town, with three successive lines of defence. At 3:30 on 21 June the 2nd Division crossed the Gallikos and took the first line; at daybreak it took the second and third.",
    "fate": [
     {
      "step": 7,
      "state": "damaged",
      "by": "greek",
-     "note_el": "Η πρώτη σειρά πέφτει στις 3:30 της 21ης Ιουνίου."
+     "note_en": "The first line falls at 3:30 on 21 June."
     },
     {
      "step": 8,
      "state": "captured",
      "by": "greek",
-     "note_el": "Η δεύτερη και η τρίτη σειρά πέφτουν το πρωί."
+     "note_en": "The second and third lines fall in the morning."
     }
    ],
    "certain": false,
-   "src": "Price 1914; en.wiki; stratistoria (ΓΕΣ)"
+   "src": "Price 1914; en.wiki; stratistoria (GES)"
   },
   {
    "id": "w_kilkis_hills",
    "kind": "battery",
-   "name_el": "Πυροβολεία στους λόφους του Κιλκίς",
+   "name_en": "Gun emplacements on the Kilkis hills",
    "side": "bulgarian",
    "at": "agios_georgios",
    "shape": "crescent",
    "size_m": 100,
    "face_deg": 190,
    "material": "earth",
-   "guns_el": "Αρκετές πυροβολαρχίες και, κατά την αγγλική Βικιπαίδεια, αιχμάλωτα οθωμανικά πυροβόλα",
-   "desc_el": "Ο Πράις, μετά τη μάχη, περιγράφει πυκνά χαρακώματα, «τρομερά» οχυρώματα και θέσεις πυροβόλων στους λόφους, που έλεγχαν τον κάμπο από νότο. Ο λόφος του Αγίου Γεωργίου ήταν ο στόχος των δύο ομοβροντιών που έδωσαν το σύνθημα της εφόδου στις 20 Ιουνίου.",
+   "guns_en": "Several batteries and, according to the English Wikipedia, captured Ottoman guns",
+   "desc_en": "Price, after the battle, describes dense trenches, \"formidable\" earthworks and gun positions on the hills, which commanded the plain from the south. St George's Hill was the target of the two salvoes that gave the signal for the assault on 20 June.",
    "fate": [
     {
      "step": 8,
      "state": "captured",
      "by": "greek",
-     "note_el": "Στις 11:20 της 21ης Ιουνίου ένα τάγμα του 22ου Συντάγματος μπαίνει στην πόλη."
+     "note_en": "At 11:20 on 21 June a battalion of the 22nd Regiment enters the town."
     }
    ],
    "certain": false,
-   "src": "Price 1914; en.wiki; stratistoria (ΓΕΣ)"
+   "src": "Price 1914; en.wiki; stratistoria (GES)"
   },
   {
    "id": "w_kalinovo",
    "kind": "trench",
-   "name_el": "Χαρακώματα των υψωμάτων του Καλίνοβου",
+   "name_en": "Trenches on the Kalinovo heights",
    "side": "bulgarian",
    "path": [
     [
@@ -126,13 +126,13 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Οχυρωμένη βουλγαρική θέση στα υψώματα του Καλίνοβου, βόρεια του Πολυκάστρου, που κάλυπτε τον δρόμο προς τη Δοϊράνη. Ο Πράις γράφει για χαρακώματα «ανάμεσα στο Καλίνοβο και το Μιχάλοβο», που οι εύζωνοι της 10ης Μεραρχίας πήραν με μεγάλες απώλειες.",
+   "desc_en": "A fortified Bulgarian position on the Kalinovo heights, north of Polykastro, covering the road to Doiran. Price writes of trenches \"between Kalinovo and Mihalovo\", which the Evzones of the 10th Division took with heavy losses.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "greek",
-     "note_el": "Το απόγευμα της 21ης Ιουνίου η 10η Μεραρχία παίρνει τα υψώματα."
+     "note_en": "On the afternoon of 21 June the 10th Division takes the heights."
     }
    ],
    "certain": false,
@@ -141,7 +141,7 @@
   {
    "id": "w_dichalo_klepe",
    "kind": "trench",
-   "name_el": "Γραμμή Δίχαλο–Κλέπε (ύψ. 480–Γερμανικό)",
+   "name_en": "Dichalo–Klepe line (Hgt 480–Germaniko)",
    "side": "bulgarian",
    "path": [
     [
@@ -158,14 +158,14 @@
     ]
    ],
    "material": "earth",
-   "garrison_el": "1η Ταξιαρχία της 10ης βουλγαρικής Μεραρχίας",
-   "desc_el": "Η προκεχωρημένη θέση νότια του Λαχανά. Ο Πράις γράφει ότι οι Βούλγαροι ήταν οχυρωμένοι στα υψώματα 440 και 395. Η 6η Μεραρχία, από τη Λητή μέσω Ασσήρου, πήρε τη γραμμή ως το βράδυ της 19ης Ιουνίου, χάνοντας περίπου 530 άνδρες.",
+   "garrison_en": "1st Brigade of the Bulgarian 10th Division",
+   "desc_en": "The advanced position south of Lachanas. Price writes that the Bulgarians were entrenched on Heights 440 and 395. The 6th Division, from Liti by way of Assiros, took the line by the evening of 19 June, losing about 530 men.",
    "fate": [
     {
      "step": 5,
      "state": "captured",
      "by": "greek",
-     "note_el": "Η 6η Μεραρχία παίρνει το Γερμανικό το βράδυ της 19ης Ιουνίου."
+     "note_en": "The 6th Division takes Germaniko on the evening of 19 June."
     }
    ],
    "certain": false,
@@ -174,7 +174,7 @@
   {
    "id": "w_lachanas_line",
    "kind": "trench",
-   "name_el": "Οχυρωμένη θέση του Λαχανά",
+   "name_en": "Fortified position of Lachanas",
    "side": "bulgarian",
    "path": [
     [
@@ -191,23 +191,22 @@
     ]
    ],
    "material": "earth",
-   "built_el": "Μήνες πριν από τον πόλεμο, όπως και του Κιλκίς (Πράις)",
-   "guns_el": "Τρεις πεδινές, μία βαριά και μία ορειβατική πυροβολαρχία· πιάστηκαν 16 πυροβόλα (21 κατά τον Πράις)",
-   "garrison_el": "20–21 τάγματα",
-   "desc_el": "Τα χαρακώματα στη ράχη του Λαχανά, πάνω από το πέρασμα του δρόμου Θεσσαλονίκης–Σερρών, με πεδινά πυροβόλα και πολυβόλα και εξαιρετικό πεδίο βολής. Η 1η και η 6η Μεραρχία έφτασαν στα 800–1.000 μ. και τα πήραν με τη λόγχη το απόγευμα της 21ης Ιουνίου.",
+   "built_en": "Months before the war, like that of Kilkis (Price)",
+   "guns_en": "Three field batteries, one heavy and one mountain battery; 16 guns were captured (21 according to Price)",
+   "garrison_en": "20–21 battalions",
+   "desc_en": "The trenches on the Lachanas ridge, above the pass of the Thessaloniki–Serres road, with field guns and machine guns and an excellent field of fire. The 1st and 6th Divisions reached 800–1,000 m and took them with the bayonet on the afternoon of 21 June.",
    "fate": [
     {
      "step": 9,
      "state": "captured",
      "by": "greek",
-     "note_el": "Στις 3:45 της 21ης Ιουνίου πέφτει ο Προφήτης Ηλίας και ως τις 4 ο Λαχανάς."
+     "note_en": "At 3:45 on 21 June Profitis Ilias falls and by 4 Lachanas."
     }
    ],
    "certain": false,
-   "src": "Price 1914; stratistoria (ΓΕΣ); en.wiki"
+   "src": "Price 1914; stratistoria (GES); en.wiki"
   }
  ],
- "notes_el": "Πηγές: ο Πράις, που είδε τις θέσεις μετά τη μάχη (εννέα μήνες εργασίας, βαθιά και στενά χαρακώματα, οχυρώματα και θέσεις πυροβόλων στους λόφους, αποστάσεις μετρημένες από πριν), η αγγλική και η βουλγαρική Βικιπαίδεια και η ιστορία του ΓΕΣ όπως τη δίνει η «Στρατιωτική Ιστορία». Οι ημερομηνίες του Πράις (2–4 Ιουλίου) είναι του νέου ημερολογίου (19–21 Ιουνίου π.η.). Καμία πηγή δεν δίνει σχέδιο των έργων. Το ημικύκλιο του Κιλκίς σχεδιάζεται μέσα από τα χωριά που ονομάζουν οι πηγές: Γιάνεσεβο–Σαρή Γκιόλ–Σεκερλί (βουλγαρική Βικιπαίδεια) και Σαρή Κιόι–Σαρή Γκιόλ–Ντουρασανλή, την «προκεχωρημένη άμυνα» του Πράις, όπως και η γραμμή της αφήγησης. Οι τρεις σειρές ανατολικά της πόλης μπαίνουν στα υψώματα Σαρή Κιόι–Στρέζοβο, που κατά τον Πράις πήρε η 2η Μεραρχία, και κλείνουν στο Σεκερλί. Ο λόφος του Αγίου Γεωργίου μπαίνει ως ενδεικτική θέση πυροβόλων· οι πηγές λένε μόνο «λόφοι του Κιλκίς». Το ύψωμα 197 βόρεια της πόλης του Πράις δεν εντοπίστηκε. Στον Λαχανά ο Πράις δίνει τα υψώματα 663 (πάνω από το πέρασμα) και 502 (τρία μίλια νοτιοδυτικά) και η ελληνική ιστορία ράχη επτά χιλιομέτρων· σχεδιάζεται στα Παλιόκαστρο–Προφήτης Ηλίας–υψώματα Λαχανά. Η γραμμή Δίχαλο–Κλέπε ενώνει το ύψωμα 480 με το Γερμανικό. Όλες οι διαδρομές είναι σχηματικές. Διαφωνίες: ο Πράις βάζει την έφοδο της 10ης Μεραρχίας στα χαρακώματα του Καλίνοβου στις 20 Ιουνίου, η αφήγηση την κατάληψη των υψωμάτων στις 21· τα πυροβόλα που πιάστηκαν στον Λαχανά είναι 16 (ΓΕΣ, αγγλική Βικιπαίδεια) ή 21 (Πράις). Στη Θεσσαλονίκη η βουλγαρική φρουρά κράτησε κτίρια, όχι οχυρωματικά έργα, και ο Λευκός Πύργος δεν πήρε μέρος στη μάχη· γι' αυτό δεν σχεδιάζεται τίποτα εκεί.",
  "sources": [
   {
    "title": "W. H. Crawfurd Price, The Balkan Cockpit (1914), archive.org",
@@ -218,20 +217,20 @@
    "url": "https://en.wikipedia.org/wiki/Battle_of_Kilkis%E2%80%93Lachanas"
   },
   {
-   "title": "Уикипедия: Битка при Кукуш",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Кукуш"
+   "title": "Uikipediya: Bitka pri Kukush",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9A%D1%83%D0%BA%D1%83%D1%88"
   },
   {
-   "title": "Στρατιωτική Ιστορία (stratistoria): Μάχη του Κιλκίς (ΓΕΣ/ΔΙΣ)",
+   "title": "Military History (stratistoria): Battle of Kilkis (Hellenic Army History Directorate, GES/DIS)",
    "url": "https://stratistoria.wordpress.com/1901-1950/1912-1913-valkanikoi-polemoi/b-valkanikos/1913-kilkis/"
   },
   {
-   "title": "Στρατιωτική Ιστορία (stratistoria): Μάχη Λαχανά (ΓΕΣ/ΔΙΣ)",
+   "title": "Military History (stratistoria): Battle of Lachanas (Hellenic Army History Directorate, GES/DIS)",
    "url": "https://stratistoria.wordpress.com/1901-1950/1912-1913-valkanikoi-polemoi/b-valkanikos/1913-lahana/"
   },
   {
-   "title": "Βικιπαίδεια: Μάχη Κιλκίς-Λαχανά",
-   "url": "https://el.wikipedia.org/wiki/Μάχη_Κιλκίς-Λαχανά"
+   "title": "Greek Wikipedia: Battle of Kilkis-Lachanas",
+   "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%AC%CF%87%CE%B7_%CE%9A%CE%B9%CE%BB%CE%BA%CE%AF%CF%82-%CE%9B%CE%B1%CF%87%CE%B1%CE%BD%CE%AC"
   }
  ]
 }

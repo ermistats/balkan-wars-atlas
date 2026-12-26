@@ -1,8 +1,8 @@
 {
  "id": "nicopolis",
- "title_el": "Νικόπολη: η απελευθέρωση της Πρέβεζας",
- "subtitle_el": "Ήπειρος · 4–21 Οκτωβρίου 1912",
- "cover_el": "Στις 20 Οκτωβρίου 1912 ένα μικρό απόσπασμα του Στρατού της Ηπείρου υπό τον ταγματάρχη Παναγιώτη Σπηλιάδη, με ένα τάγμα του 15ου Συντάγματος, Κρητικούς και Ηπειρώτες εθελοντές, έσπασε σε έξι ώρες τη γραμμή των Οθωμανών στα ερείπια της αρχαίας Νικόπολης, στον ισθμό της Πρέβεζας, ενώ κανονιοφόροι της Μοίρας του Ιονίου είχαν ήδη κλείσει τον Αμβρακικό. Τη νύχτα, με τη μεσολάβηση των προξένων, ο φρούραρχος υπέγραψε την παράδοση και στις 21 Οκτωβρίου στρατός και ναυτικό μπήκαν στην πόλη με 810 αιχμαλώτους. Η Πρέβεζα έδωσε στην Ελλάδα το στόμιο του Αμβρακικού και λιμάνι ανεφοδιασμού για τον αγώνα προς τα Ιωάννινα.",
+ "title_en": "Nicopolis: the liberation of Preveza",
+ "subtitle_en": "Epirus · 4–21 October 1912",
+ "cover_en": "On 20 October 1912 a small detachment of the Army of Epirus under Major Panagiotis Spiliadis, with one battalion of the 15th Regiment and Cretan and Epirote volunteers, broke the Ottoman line in six hours at the ruins of ancient Nicopolis, on the isthmus of Preveza, while gunboats of the Ionian Squadron had already closed the Ambracian Gulf. During the night, through the mediation of the consuls, the garrison commander signed the surrender, and on 21 October army and navy entered the town with 810 prisoners. Preveza gave Greece the mouth of the Ambracian Gulf and a supply port for the struggle towards Ioannina.",
  "war": 1,
  "event_ids": [
   "w1_nicopolis",
@@ -13,133 +13,135 @@
  "sides": [
   {
    "key": "greek",
-   "name_el": "Απόσπασμα Σπηλιάδη και Μοίρα Ιονίου",
-   "commander_el": "Ταγματάρχης Παναγιώτης Σπηλιάδης· πλοίαρχος Ιωάννης Δαμιανός"
+   "name_en": "Spiliadis Det. & Fleet",
+   "commander_en": "Major Panagiotis Spiliadis; Captain Ioannis Damianos (Navy)"
   },
   {
    "key": "turkish",
-   "name_el": "Οθωμανική φρουρά της Πρέβεζας",
-   "commander_el": "Ταγματάρχης Μεχμέτ Ασάφ"
+   "name_en": "Preveza garrison",
+   "commander_en": "Major Mehmed Asaf"
   }
  ],
  "places": [
   {
    "id": "lefkada_fort",
-   "name_el": "Κάστρο Αγίας Μαύρας (Λευκάδα)",
+   "name_en": "Agia Mavra castle",
    "kind": "fort",
    "lon": 20.7203,
    "lat": 38.8445,
-   "src": "el.wiki (Κάστρο της Αγίας Μαύρας)"
+   "src": "el.wiki (Castle of Agia Mavra)"
   },
   {
    "id": "off_preveza",
-   "name_el": "Ανοιχτά της Πρέβεζας",
+   "name_en": "Off Preveza",
    "kind": "sea",
    "lon": 20.693,
    "lat": 38.931,
-   "src": "estimate: Ionian Sea about 4.6 km WSW of Pantokrator castle (wikidata Q56397434), the stand-off distance of «Άκτιον» on 4 Oct (methormisakathektou.blog)",
+   "src": "estimate: Ionian Sea about 4.6 km WSW of Pantokrator castle (wikidata Q56397434), the stand-off distance of 'Aktion' on 4 Oct (methormisakathektou.blog)",
    "approx": true
   },
   {
    "id": "strait",
-   "name_el": "Στενό της Πρέβεζας",
+   "name_en": "Preveza strait",
    "kind": "sea",
    "lon": 20.7531,
    "lat": 38.9417,
-   "src": "wikidata (Στενό Πρεβέζης, Q24992883)"
+   "src": "wikidata (Preveza Strait, Q24992883)"
   },
   {
    "id": "fort_pantokrator",
-   "name_el": "Κάστρο Παντοκράτορα",
+   "name_en": "Pantokrator castle",
    "kind": "fort",
    "lon": 20.7388,
    "lat": 38.9451,
-   "src": "wikidata (Φρούριο του Παντοκράτορα, Q56397434)"
+   "src": "wikidata (Pantokrator Fortress, Q56397434)"
   },
   {
    "id": "fort_georgios",
-   "name_el": "Κάστρο Αγίου Γεωργίου",
+   "name_en": "Castle of St George",
    "kind": "fort",
    "lon": 20.7504,
    "lat": 38.9493,
-   "src": "wikidata (Φρούριο Αγίου Γεωργίου, Q56397401)"
+   "src": "wikidata (Agios Georgios Fortress, Q56397401)"
   },
   {
    "id": "fort_andreas",
-   "name_el": "Κάστρο Αγίου Ανδρέα",
+   "name_en": "Castle of St Andrew",
    "kind": "fort",
    "lon": 20.7535,
    "lat": 38.9601,
-   "src": "wikidata (Κάστρο αγίου Αντρέα Πρέβεζας, Q56397452)"
+   "src": "wikidata (Agios Andreas Castle, Preveza, Q56397452)"
   },
   {
    "id": "preveza",
-   "name_el": "Πρέβεζα",
+   "name_en": "Preveza",
    "kind": "town",
    "lon": 20.7517,
    "lat": 38.9575,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 605
   },
   {
    "id": "vrysoula",
-   "name_el": "Προμαχώνας Βρυσούλας",
+   "name_en": "Vrysoula bastion",
    "kind": "fort",
    "lon": 20.7556,
    "lat": 38.965,
-   "src": "wikidata (Προμαχώνας Βρυσούλας, Q108612742)"
+   "src": "wikidata (Vrysoula bastion, Q108612742)"
   },
   {
    "id": "aktio",
-   "name_el": "Άκτιο (φρούριο)",
+   "name_en": "Aktion (fort)",
    "kind": "fort",
    "lon": 20.7611,
    "lat": 38.9454,
-   "src": "wikidata (Φρούριο Ακτίου, Q56259632)"
+   "src": "wikidata (Aktion Fortress, Q56259632)"
   },
   {
    "id": "agios_thomas",
-   "name_el": "Άγιος Θωμάς",
+   "name_en": "Agios Thomas",
    "kind": "village",
    "lon": 20.7889,
    "lat": 38.9739,
-   "src": "el.wiki (Άγιος Θωμάς Πρέβεζας); the Skafidaki fort stood near it"
+   "src": "el.wiki (Agios Thomas, Preveza); the Skafidaki fort stood near it"
   },
   {
    "id": "vonitsa",
-   "name_el": "Βόνιτσα",
+   "name_en": "Vonitsa",
    "kind": "town",
    "lon": 20.8911,
    "lat": 38.9153,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 653
   },
   {
    "id": "vathy",
-   "name_el": "Όρμος Βαθύ",
+   "name_en": "Vathy bay",
    "kind": "sea",
    "lon": 20.7561,
    "lat": 38.9781,
-   "src": "wikidata (Όρμος Βαθύ, Q24888383)"
+   "src": "wikidata (Vathy bay, Q24888383)"
   },
   {
    "id": "gulf_nic",
-   "name_el": "Αμβρακικός, ανοιχτά της Νικόπολης",
+   "name_en": "Gulf off Nicopolis",
    "kind": "sea",
    "lon": 20.79,
    "lat": 39.0,
-   "src": "estimate: gulf water east of the Mazoma barrier and north of Neochori (el.wiki 20.781/38.984); position of gunboats Α΄ and Δ΄ not given by the sources",
+   "src": "estimate: gulf water east of the Mazoma barrier and north of Neochori (el.wiki 20.781/38.984); position of gunboats A and D not given by the sources",
    "approx": true
   },
   {
    "id": "mazoma",
-   "name_el": "Λιμνοθάλασσα Μάζωμα",
+   "name_en": "Mazoma lagoon",
    "kind": "lake",
    "lon": 20.75,
    "lat": 39.0119,
-   "src": "wikidata (λιμνοθάλασσα Μάζωμα, Q25017982)"
+   "src": "wikidata (Mazoma lagoon, Q25017982)"
   },
   {
    "id": "nicopolis",
-   "name_el": "Νικόπολη (ερείπια)",
+   "name_en": "Nicopolis (ruins)",
    "kind": "fort",
    "lon": 20.7361,
    "lat": 39.008,
@@ -147,7 +149,7 @@
   },
   {
    "id": "michalitsi_hill",
-   "name_el": "Λόφος Μιχαλιτσίου (Μνημείο Οκταβιανού)",
+   "name_en": "Michalitsi hill",
    "kind": "hill",
    "lon": 20.7357,
    "lat": 39.028,
@@ -155,23 +157,23 @@
   },
   {
    "id": "michalitsi",
-   "name_el": "Μιχαλίτσι",
+   "name_en": "Michalitsi",
    "kind": "village",
    "lon": 20.7472,
    "lat": 39.0375,
-   "src": "wikidata (Μιχαλίτσι Πρέβεζας, Q21500679); osm"
+   "src": "wikidata (Michalitsi, Preveza, Q21500679); osm"
   },
   {
    "id": "flampoura",
-   "name_el": "Φλάμπουρα",
+   "name_en": "Flamboura",
    "kind": "village",
    "lon": 20.7517,
    "lat": 39.0614,
-   "src": "wikidata (Φλάμπουρα Πρέβεζας, Q21500693); osm (road «Φιλιππιάδα - Πρέβεζα» through Φλάμπουρα)"
+   "src": "wikidata (Flamboura, Preveza, Q21500693); osm (road 'Filippiada - Preveza' through Flamboura)"
   },
   {
    "id": "ak_heights",
-   "name_el": "Υψώματα Αγ. Κωνσταντίνου (Κονίσματα)",
+   "name_en": "Konismata heights",
    "kind": "hill",
    "lon": 20.752,
    "lat": 39.079,
@@ -180,65 +182,67 @@
   },
   {
    "id": "monolithi",
-   "name_el": "Μονολίθι (ακτή)",
+   "name_en": "Monolithi (shore)",
    "kind": "village",
    "lon": 20.715,
    "lat": 39.0226,
-   "src": "wikidata (Μονολίθι Πρέβεζας, Q24911668)"
+   "src": "wikidata (Monolithi, Preveza, Q24911668)"
   },
   {
    "id": "mytikas",
-   "name_el": "Μύτικας",
+   "name_en": "Mytikas",
    "kind": "village",
    "lon": 20.7064,
    "lat": 38.9975,
-   "src": "el.wiki (Μύτικας Πρέβεζας); wikidata Q21500686"
+   "src": "el.wiki (Mytikas, Preveza); wikidata Q21500686"
   },
   {
    "id": "kanali",
-   "name_el": "Κανάλι",
+   "name_en": "Kanali",
    "kind": "village",
    "lon": 20.69,
    "lat": 39.069,
-   "src": "el.wiki (Κανάλι Πρέβεζας)"
+   "src": "el.wiki (Kanali, Preveza)"
   },
   {
    "id": "louros",
-   "name_el": "Λούρος",
+   "name_en": "Louros",
    "kind": "town",
    "lon": 20.75,
    "lat": 39.1667,
-   "src": "el.wiki (Λούρος Πρέβεζας)"
+   "src": "el.wiki (Louros, Preveza)"
   },
   {
    "id": "filippiada",
-   "name_el": "Φιλιππιάδα",
+   "name_en": "Filippiada",
    "kind": "town",
    "lon": 20.8842,
    "lat": 39.2028,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 599
   },
   {
    "id": "arta",
-   "name_el": "Άρτα",
+   "name_en": "Arta",
    "kind": "town",
    "lon": 20.9875,
    "lat": 39.165,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 601
   }
  ],
  "steps": [
   {
    "date_os": "1912-10-04",
    "time": "03:00",
-   "time_el": "νύχτα 3/4 Οκτωβρίου",
-   "title_el": "Οι κανονιοφόροι περνούν το στενό της Πρέβεζας",
-   "text_el": "Πριν ακόμη κηρυχθεί ο πόλεμος, ο πλοίαρχος Ιωάννης Δαμιανός, αρχηγός της Μοίρας του Ιονίου με βάση τη Λευκάδα, έστειλε δύο κανονιοφόρους στον Αμβρακικό. Γύρω στη 1 μετά τα μεσάνυχτα της 4ης Οκτωβρίου η «Α΄» του υποπλοιάρχου Ν. Μακκά και η «Δ΄» του υποπλοιάρχου Κοσμά Μπούμπουλη ξεκίνησαν με σβηστά φώτα, ενώ οι ατμοβάριδες «Άκτιον» και «Αμβρακία» στέκονταν 4.650 μέτρα από το κάστρο του Παντοκράτορα, με τα πυροβόλα στραμμένα πάνω του. Στις 2:40 οι κανονιοφόροι πέρασαν 350 μέτρα από το κάστρο του Αγίου Γεωργίου, λίγο πριν από τις 3 μπροστά από την Πρέβεζα και στις 3:40 από το τελευταίο οθωμανικό οχυρό, το Σκαφιδάκι κοντά στον Άγιο Θωμά. Στις 4:10 άραξαν στη Βόνιτσα. Από εκεί προστάτευαν τις μεταφορές του στρατού και κρατούσαν κλεισμένα στην Πρέβεζα το τορπιλοβόλο «Αττάλεια» και δύο ατμακάτους.",
+   "time_en": "night of 3/4 October",
+   "title_en": "The gunboats pass the strait of Preveza",
+   "text_en": "Even before war was declared, Captain Ioannis Damianos, commander of the Ionian Squadron based at Lefkada, sent two gunboats into the Ambracian Gulf. At about 1 a.m. on 4 October the \"A\" of Lieutenant N. Makkas and the \"D\" of Lieutenant Kosmas Boumboulis set out with lights extinguished, while the steam gunvessels \"Aktion\" and \"Amvrakia\" stood 4,650 metres from the Pantokrator castle with their guns trained on it. At 2:40 the gunboats passed 350 metres from the Castle of St George, shortly before 3 in front of Preveza, and at 3:40 past the last Ottoman fort, Skafidaki near Agios Thomas. At 4:10 they anchored at Vonitsa. From there they protected the army's transports and kept the torpedo boat \"Antalya\" and two steam launches shut up in Preveza.",
    "units": [
     {
      "id": "gr_gb_a",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Α΄» (Μακκάς)",
+     "name_en": "Gunboat \"A\" (Makkas)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.884,
@@ -248,7 +252,7 @@
     {
      "id": "gr_gb_d",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Δ΄» (Μπούμπουλης)",
+     "name_en": "Gunboat \"D\" (Boumboulis)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.879,
@@ -258,7 +262,7 @@
     {
      "id": "gr_aktion",
      "side": "greek",
-     "name_el": "«Άκτιον» (Δαμιανός)",
+     "name_en": "\"Aktion\" (Damianos)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.693,
@@ -268,7 +272,7 @@
     {
      "id": "gr_ambrakia",
      "side": "greek",
-     "name_el": "«Αμβρακία»",
+     "name_en": "\"Amvrakia\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.699,
@@ -278,7 +282,7 @@
     {
      "id": "gr_sweepers",
      "side": "greek",
-     "name_el": "Ατμομυοδρόμωνες Μοίρας Ιονίου",
+     "name_en": "Ionian Sqn steam sloops",
      "type": "fleet",
      "echelon": "group",
      "lon": 20.698,
@@ -288,7 +292,7 @@
     {
      "id": "gr_aktio_fort",
      "side": "greek",
-     "name_el": "Φρουρά Ακτίου",
+     "name_en": "Aktion garrison",
      "type": "fort",
      "echelon": "fort",
      "at": "aktio",
@@ -297,7 +301,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Μεχμέτ Ασάφ (φρούραρχος)",
+     "name_en": "Mehmed Asaf (garrison)",
      "type": "hq",
      "echelon": "detachment",
      "at": "preveza",
@@ -306,7 +310,7 @@
     {
      "id": "tr_bn",
      "side": "turkish",
-     "name_el": "Τάγμα φρουράς Πρέβεζας",
+     "name_en": "Preveza garrison bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.749,
@@ -316,7 +320,7 @@
     {
      "id": "tr_attaleia",
      "side": "turkish",
-     "name_el": "Τορπιλοβόλο «Αττάλεια»",
+     "name_en": "TB \"Antalya\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.7575,
@@ -326,7 +330,7 @@
     {
      "id": "tr_launch1",
      "side": "turkish",
-     "name_el": "Ατμάκατος α΄",
+     "name_en": "1st steam launch",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.7585,
@@ -336,7 +340,7 @@
     {
      "id": "tr_launch2",
      "side": "turkish",
-     "name_el": "Ατμάκατος β΄",
+     "name_en": "2nd steam launch",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.759,
@@ -346,7 +350,7 @@
     {
      "id": "tr_fort_andreas",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Ανδρέα",
+     "name_en": "St Andrew's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_andreas",
@@ -355,7 +359,7 @@
     {
      "id": "tr_fort_georgios",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Γεωργίου",
+     "name_en": "St George's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_georgios",
@@ -364,7 +368,7 @@
     {
      "id": "tr_fort_pantokrator",
      "side": "turkish",
-     "name_el": "Κάστρο Παντοκράτορα",
+     "name_en": "Pantokrator castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_pantokrator",
@@ -373,7 +377,7 @@
     {
      "id": "tr_skafidaki",
      "side": "turkish",
-     "name_el": "Οχυρό Σκαφιδάκι",
+     "name_en": "Skafidaki fort",
      "type": "fort",
      "echelon": "fort",
      "at": "agios_thomas",
@@ -427,7 +431,7 @@
        38.921
       ]
      ],
-     "desc_el": "Γύρω στη 1 μετά τα μεσάνυχτα της 4ης Οκτωβρίου ξεκινά από τη Λευκάδα με σβηστά φώτα, περνά στις 2:40 σε 350 μ. από τον Άγιο Γεώργιο και στις 3:40 το Σκαφιδάκι· στις 4:10 αράζει στη Βόνιτσα."
+     "desc_en": "At about 1 a.m. on 4 October she sets out from Lefkada with lights extinguished, passes 350 m from St George at 2:40 and Skafidaki at 3:40; at 4:10 she anchors at Vonitsa."
     },
     {
      "unit": "gr_gb_d",
@@ -475,7 +479,7 @@
        38.924
       ]
      ],
-     "desc_el": "Ακολουθεί την «Α΄» με σβηστά φώτα μέσα από το στενό, περνά μπροστά από την Πρέβεζα λίγο πριν από τις 3 και στις 4:10 αράζει κι αυτή στη Βόνιτσα, μέσα στον Αμβρακικό."
+     "desc_en": "She follows \"A\" through the strait with lights extinguished, passes in front of Preveza shortly before 3 and at 4:10 she too anchors at Vonitsa, inside the Ambracian Gulf."
     }
    ],
    "lines": [],
@@ -517,14 +521,14 @@
   },
   {
    "date_os": "1912-10-19",
-   "time_el": "μεσημέρι – απόγευμα",
-   "title_el": "Η φάλαγγα Σπηλιάδη απέναντι από τη Νικόπολη",
-   "text_el": "Στις 12 Οκτωβρίου το ελληνικό ιππικό είχε πάρει τη Φιλιππιάδα και τον Λούρο, και ο δρόμος για την Πρέβεζα άνοιξε. Στις 19 Οκτωβρίου οι Κρητικοί εθελοντές που έφτασαν στην Άρτα αντικατέστησαν στο μέτωπο ένα τάγμα του 15ου Συντάγματος, και το μεσημέρι αποφασίστηκε επίθεση στη Νικόπολη. Το απόσπασμα του ταγματάρχη Παναγιώτη Σπηλιάδη, με το ΙΙΙ/15 Τάγμα του ταγματάρχη Δούλη, 300 Κρητικοί του Κωνσταντίνου Μάνου, 200–300 Ηπειρώτες πρόσκοποι του Κώστα Τζώρτζη και οι πυροβολαρχίες Χαβίνη και Μπούφη, έφτασε το απόγευμα στα υψώματα του Αγίου Κωνσταντίνου, απέναντι από την οθωμανική γραμμή. Ο ταγματάρχης Μεχμέτ Ασάφ είχε περίπου 600 τακτικούς και 300 Τσάμηδες άτακτους: φυλάκια στη Φλάμπουρα, χαρακώματα 700 μέτρων στα αρχαία χαντάκια μπροστά από τα τείχη της Νικόπολης, πέντε πεδινά πυροβόλα και δύο ατμακάτους με πολυβόλα.",
+   "time_en": "midday – afternoon",
+   "title_en": "The Spiliadis column faces Nicopolis",
+   "text_en": "On 12 October the Greek cavalry had taken Filippiada and Louros, and the road to Preveza was open. On 19 October the Cretan volunteers who had arrived at Arta relieved a battalion of the 15th Regiment at the front, and at midday an attack on Nicopolis was decided. Major Panagiotis Spiliadis's detachment, with the III/15 Battalion of Major Doulis, 300 Cretans under Konstantinos Manos, 200–300 Epirote scouts under Kostas Tzortzis and the Chavinis and Boufis batteries, reached the Agios Konstantinos heights in the afternoon, facing the Ottoman line. Major Mehmed Asaf had about 600 regulars and 300 Cham irregulars: outposts at Flamboura, 700 metres of trenches in the ancient ditches in front of the walls of Nicopolis, five field guns and two steam launches with machine guns.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Σπηλιάδης (επιτελείο)",
+     "name_en": "Spiliadis (staff)",
      "type": "hq",
      "echelon": "detachment",
      "at": "ak_heights",
@@ -533,7 +537,7 @@
     {
      "id": "gr_iii15",
      "side": "greek",
-     "name_el": "ΙΙΙ/15 Τάγμα (Δούλης)",
+     "name_en": "III/15 Bn (Doulis)",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.757,
@@ -543,7 +547,7 @@
     {
      "id": "gr_10coy",
      "side": "greek",
-     "name_el": "10ος Λόχος (Φιλιππόπουλος)",
+     "name_en": "10th Coy (Filippopoulos)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.7535,
@@ -553,7 +557,7 @@
     {
      "id": "gr_cretans",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές (Μάνος)",
+     "name_en": "Cretan vols (Manos)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.746,
@@ -563,7 +567,7 @@
     {
      "id": "gr_scouts",
      "side": "greek",
-     "name_el": "Ηπειρώτες πρόσκοποι (Τζώρτζης)",
+     "name_en": "Epirote scouts",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "kanali",
@@ -572,7 +576,7 @@
     {
      "id": "gr_bat_chavinis",
      "side": "greek",
-     "name_el": "6η Πεδ. Πυροβολαρχία (Χαβίνης)",
+     "name_en": "6th Field Bty (Chavinis)",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.756,
@@ -582,7 +586,7 @@
     {
      "id": "gr_bat_boufis",
      "side": "greek",
-     "name_el": "Πυροβολαρχία Μπούφη",
+     "name_en": "Boufis battery",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.7505,
@@ -592,7 +596,7 @@
     {
      "id": "gr_gb_a",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Α΄» (Μακκάς)",
+     "name_en": "Gunboat \"A\" (Makkas)",
      "type": "ship",
      "echelon": "ship",
      "at": "gulf_nic",
@@ -601,7 +605,7 @@
     {
      "id": "gr_gb_d",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Δ΄» (Μπούμπουλης)",
+     "name_en": "Gunboat \"D\" (Boumboulis)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.796,
@@ -611,7 +615,7 @@
     {
      "id": "gr_aktion",
      "side": "greek",
-     "name_el": "«Άκτιον» (Δαμιανός)",
+     "name_en": "\"Aktion\" (Damianos)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.693,
@@ -621,7 +625,7 @@
     {
      "id": "gr_ambrakia",
      "side": "greek",
-     "name_el": "«Αμβρακία»",
+     "name_en": "\"Amvrakia\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.699,
@@ -631,7 +635,7 @@
     {
      "id": "gr_gb_b",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Β΄»",
+     "name_en": "Gunboat \"B\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.705,
@@ -641,7 +645,7 @@
     {
      "id": "gr_sweepers",
      "side": "greek",
-     "name_el": "Ατμομυοδρόμωνες Μοίρας Ιονίου",
+     "name_en": "Ionian Sqn steam sloops",
      "type": "fleet",
      "echelon": "group",
      "lon": 20.698,
@@ -651,7 +655,7 @@
     {
      "id": "tr_outpost",
      "side": "turkish",
-     "name_el": "Φυλάκια Φλάμπουρας",
+     "name_en": "Flamboura outposts",
      "type": "infantry",
      "echelon": "detachment",
      "at": "flampoura",
@@ -660,7 +664,7 @@
     {
      "id": "tr_bn",
      "side": "turkish",
-     "name_el": "Τάγμα φρουράς Πρέβεζας",
+     "name_en": "Preveza garrison bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.737,
@@ -670,7 +674,7 @@
     {
      "id": "tr_chams",
      "side": "turkish",
-     "name_el": "Τσάμηδες άτακτοι",
+     "name_en": "Cham irregulars",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.7285,
@@ -680,7 +684,7 @@
     {
      "id": "tr_guns",
      "side": "turkish",
-     "name_el": "Πυροβόλα Νικόπολης",
+     "name_en": "Nicopolis guns",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.741,
@@ -690,7 +694,7 @@
     {
      "id": "tr_mytikas",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Μύτικα",
+     "name_en": "Mytikas battery",
      "type": "artillery",
      "echelon": "group",
      "at": "mytikas",
@@ -699,7 +703,7 @@
     {
      "id": "tr_launch1",
      "side": "turkish",
-     "name_el": "Ατμάκατος α΄",
+     "name_en": "1st steam launch",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.751,
@@ -709,7 +713,7 @@
     {
      "id": "tr_launch2",
      "side": "turkish",
-     "name_el": "Ατμάκατος β΄",
+     "name_en": "2nd steam launch",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.748,
@@ -719,7 +723,7 @@
     {
      "id": "tr_attaleia",
      "side": "turkish",
-     "name_el": "Τορπιλοβόλο «Αττάλεια»",
+     "name_en": "TB \"Antalya\"",
      "type": "ship",
      "echelon": "ship",
      "at": "vathy",
@@ -728,7 +732,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Μεχμέτ Ασάφ (φρούραρχος)",
+     "name_en": "Mehmed Asaf (garrison)",
      "type": "hq",
      "echelon": "detachment",
      "at": "preveza",
@@ -737,7 +741,7 @@
     {
      "id": "tr_fort_andreas",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Ανδρέα",
+     "name_en": "St Andrew's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_andreas",
@@ -746,7 +750,7 @@
     {
      "id": "tr_fort_georgios",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Γεωργίου",
+     "name_en": "St George's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_georgios",
@@ -755,7 +759,7 @@
     {
      "id": "tr_fort_pantokrator",
      "side": "turkish",
-     "name_el": "Κάστρο Παντοκράτορα",
+     "name_en": "Pantokrator castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_pantokrator",
@@ -771,7 +775,7 @@
       "louros",
       "ak_heights"
      ],
-     "desc_el": "Το απόγευμα της 19ης Οκτωβρίου το τάγμα, που το είχαν αντικαταστήσει οι Κρητικοί στο μέτωπο, κατεβαίνει από τον Λούρο στα υψώματα του Αγίου Κωνσταντίνου, απέναντι από την οθωμανική γραμμή."
+     "desc_en": "On the afternoon of 19 October the battalion, relieved at the front by the Cretans, comes down from Louros to the Agios Konstantinos heights, facing the Ottoman line."
     },
     {
      "unit": "gr_scouts",
@@ -787,7 +791,7 @@
        39.069
       ]
      ],
-     "desc_el": "Οι Ηπειρώτες πρόσκοποι του Τζώρτζη κατεβαίνουν χωριστά προς το Κανάλι, για να βγουν στο οθωμανικό πλευρό από την πλευρά του Ιονίου."
+     "desc_en": "Tzortzis's Epirote scouts descend separately towards Kanali, to come out on the Ottoman flank from the Ionian side."
     }
    ],
    "lines": [
@@ -874,14 +878,14 @@
   {
    "date_os": "1912-10-20",
    "time": "07:00",
-   "time_el": "03:00–07:00",
-   "title_el": "Πορεία μέσα στη βροχή και τα φυλάκια της Φλάμπουρας",
-   "text_el": "Στις 3 τα ξημερώματα του Σαββάτου 20 Οκτωβρίου, με συνεχή βροχή και ομίχλη, το απόσπασμα κατέβηκε τον δρόμο Φιλιππιάδας–Πρέβεζας· ο Μελάς σημειώνει αναχώρηση στις 5. Πήρε πρώτα θέσεις στα υψώματα Κονίσματα και, ύστερα από σύντομη συμπλοκή, έδιωξε τα οθωμανικά φυλάκια από τη Φλάμπουρα. Οι Οθωμανοί υποχώρησαν περίπου ενάμισι χιλιόμετρο, πυροβολώντας χωρίς αποτέλεσμα, ενώ οι Ηπειρώτες πρόσκοποι, που κατέβαιναν χωριστά, από το Κανάλι προς την ακτή του Ιονίου, τους έβγαιναν ξανά και ξανά στο πλευρό. Γύρω στις 7 φάνηκαν τα ερείπια της Νικόπολης, 3,5 χιλιόμετρα νοτιότερα. Ο Σπηλιάδης έδωσε τη διαταγή της επίθεσης: στο ύψος του Μιχαλιτσίου το ΙΙΙ/15 πήρε το κέντρο, πάνω στον δρόμο, οι Κρητικοί τα δεξιά, προς τους Ηπειρώτες, και οι δύο πυροβολαρχίες στάθηκαν πίσω από το πεζικό.",
+   "time_en": "03:00–07:00",
+   "title_en": "A march in the rain and the Flamboura outposts",
+   "text_en": "At 3 a.m. on Saturday 20 October, in continuous rain and mist, the detachment went down the Filippiada–Preveza road; Melas records departure at 5. It first took up positions on the Konismata heights and, after a brief skirmish, drove the Ottoman outposts from Flamboura. The Ottomans retreated about one and a half kilometres, firing without effect, while the Epirote scouts, who were descending separately from Kanali towards the Ionian shore, came out on their flank again and again. At about 7 the ruins of Nicopolis came into view, 3.5 kilometres further south. Spiliadis gave the order to attack: level with Michalitsi the III/15 took the centre, on the road, the Cretans the right, towards the Epirotes, and the two batteries took station behind the infantry.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Σπηλιάδης (επιτελείο)",
+     "name_en": "Spiliadis (staff)",
      "type": "hq",
      "echelon": "detachment",
      "lon": 20.7455,
@@ -891,7 +895,7 @@
     {
      "id": "gr_iii15",
      "side": "greek",
-     "name_el": "ΙΙΙ/15 Τάγμα (Δούλης)",
+     "name_en": "III/15 Bn (Doulis)",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.7465,
@@ -901,7 +905,7 @@
     {
      "id": "gr_10coy",
      "side": "greek",
-     "name_el": "10ος Λόχος (Φιλιππόπουλος)",
+     "name_en": "10th Coy (Filippopoulos)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.741,
@@ -911,7 +915,7 @@
     {
      "id": "gr_cretans",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές (Μάνος)",
+     "name_en": "Cretan vols (Manos)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.7325,
@@ -921,7 +925,7 @@
     {
      "id": "gr_scouts",
      "side": "greek",
-     "name_el": "Ηπειρώτες πρόσκοποι (Τζώρτζης)",
+     "name_en": "Epirote scouts",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.712,
@@ -931,7 +935,7 @@
     {
      "id": "gr_bat_chavinis",
      "side": "greek",
-     "name_el": "6η Πεδ. Πυροβολαρχία (Χαβίνης)",
+     "name_en": "6th Field Bty (Chavinis)",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.7475,
@@ -941,7 +945,7 @@
     {
      "id": "gr_bat_boufis",
      "side": "greek",
-     "name_el": "Πυροβολαρχία Μπούφη",
+     "name_en": "Boufis battery",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.7415,
@@ -951,7 +955,7 @@
     {
      "id": "gr_gb_a",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Α΄» (Μακκάς)",
+     "name_en": "Gunboat \"A\" (Makkas)",
      "type": "ship",
      "echelon": "ship",
      "at": "gulf_nic",
@@ -960,7 +964,7 @@
     {
      "id": "gr_gb_d",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Δ΄» (Μπούμπουλης)",
+     "name_en": "Gunboat \"D\" (Boumboulis)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.796,
@@ -970,7 +974,7 @@
     {
      "id": "gr_aktion",
      "side": "greek",
-     "name_el": "«Άκτιον» (Δαμιανός)",
+     "name_en": "\"Aktion\" (Damianos)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.693,
@@ -980,7 +984,7 @@
     {
      "id": "gr_ambrakia",
      "side": "greek",
-     "name_el": "«Αμβρακία»",
+     "name_en": "\"Amvrakia\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.699,
@@ -990,7 +994,7 @@
     {
      "id": "gr_gb_b",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Β΄»",
+     "name_en": "Gunboat \"B\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.705,
@@ -1000,7 +1004,7 @@
     {
      "id": "gr_sweepers",
      "side": "greek",
-     "name_el": "Ατμομυοδρόμωνες Μοίρας Ιονίου",
+     "name_en": "Ionian Sqn steam sloops",
      "type": "fleet",
      "echelon": "group",
      "lon": 20.698,
@@ -1010,7 +1014,7 @@
     {
      "id": "tr_outpost",
      "side": "turkish",
-     "name_el": "Φυλάκια Φλάμπουρας",
+     "name_en": "Flamboura outposts",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.742,
@@ -1020,7 +1024,7 @@
     {
      "id": "tr_bn",
      "side": "turkish",
-     "name_el": "Τάγμα φρουράς Πρέβεζας",
+     "name_en": "Preveza garrison bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.737,
@@ -1030,7 +1034,7 @@
     {
      "id": "tr_chams",
      "side": "turkish",
-     "name_el": "Τσάμηδες άτακτοι",
+     "name_en": "Cham irregulars",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.7285,
@@ -1040,7 +1044,7 @@
     {
      "id": "tr_guns",
      "side": "turkish",
-     "name_el": "Πυροβόλα Νικόπολης",
+     "name_en": "Nicopolis guns",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.741,
@@ -1050,7 +1054,7 @@
     {
      "id": "tr_mytikas",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Μύτικα",
+     "name_en": "Mytikas battery",
      "type": "artillery",
      "echelon": "group",
      "at": "mytikas",
@@ -1059,7 +1063,7 @@
     {
      "id": "tr_launch1",
      "side": "turkish",
-     "name_el": "Ατμάκατος α΄",
+     "name_en": "1st steam launch",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.751,
@@ -1069,7 +1073,7 @@
     {
      "id": "tr_launch2",
      "side": "turkish",
-     "name_el": "Ατμάκατος β΄",
+     "name_en": "2nd steam launch",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.748,
@@ -1079,7 +1083,7 @@
     {
      "id": "tr_attaleia",
      "side": "turkish",
-     "name_el": "Τορπιλοβόλο «Αττάλεια»",
+     "name_en": "TB \"Antalya\"",
      "type": "ship",
      "echelon": "ship",
      "at": "vathy",
@@ -1088,7 +1092,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Μεχμέτ Ασάφ (φρούραρχος)",
+     "name_en": "Mehmed Asaf (garrison)",
      "type": "hq",
      "echelon": "detachment",
      "at": "preveza",
@@ -1097,7 +1101,7 @@
     {
      "id": "tr_fort_andreas",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Ανδρέα",
+     "name_en": "St Andrew's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_andreas",
@@ -1106,7 +1110,7 @@
     {
      "id": "tr_fort_georgios",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Γεωργίου",
+     "name_en": "St George's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_georgios",
@@ -1115,7 +1119,7 @@
     {
      "id": "tr_fort_pantokrator",
      "side": "turkish",
-     "name_el": "Κάστρο Παντοκράτορα",
+     "name_en": "Pantokrator castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_pantokrator",
@@ -1141,7 +1145,7 @@
        39.045
       ]
      ],
-     "desc_el": "Από τις 3 τα ξημερώματα, μέσα στη βροχή, το τάγμα κατεβαίνει τον δρόμο προς την Πρέβεζα, διώχνει τα φυλάκια της Φλάμπουρας και γύρω στις 7, στο ύψος του Μιχαλιτσίου, παίρνει το κέντρο πάνω στον δρόμο."
+     "desc_en": "From 3 a.m., in the rain, the battalion goes down the road towards Preveza, drives off the Flamboura outposts and at about 7, level with Michalitsi, takes the centre on the road."
     },
     {
      "unit": "gr_cretans",
@@ -1161,7 +1165,7 @@
        39.0465
       ]
      ],
-     "desc_el": "Οι Κρητικοί του Μάνου προχωρούν δυτικά από τον δρόμο και στις 7 πιάνουν τα δεξιά της παράταξης, προς τους Ηπειρώτες."
+     "desc_en": "Manos's Cretans advance west of the road and at 7 take up the right of the line, towards the Epirotes."
     },
     {
      "unit": "gr_scouts",
@@ -1181,7 +1185,7 @@
        39.0405
       ]
      ],
-     "desc_el": "Οι πρόσκοποι κατεβαίνουν από το Κανάλι προς την ακτή του Ιονίου και βγαίνουν ξανά και ξανά στο πλευρό των Οθωμανών που υποχωρούν."
+     "desc_en": "The scouts descend from Kanali towards the Ionian shore and come out again and again on the flank of the retreating Ottomans."
     },
     {
      "unit": "tr_outpost",
@@ -1201,7 +1205,7 @@
        39.031
       ]
      ],
-     "desc_el": "Ύστερα από σύντομη συμπλοκή τα φυλάκια αφήνουν τη Φλάμπουρα και υποχωρούν περίπου ενάμισι χιλιόμετρο προς τη Νικόπολη, πυροβολώντας χωρίς αποτέλεσμα."
+     "desc_en": "After a brief skirmish the outposts leave Flamboura and retreat about one and a half kilometres towards Nicopolis, firing without effect."
     }
    ],
    "lines": [
@@ -1291,14 +1295,14 @@
   {
    "date_os": "1912-10-20",
    "time": "11:00",
-   "time_el": "08:00–11:00",
-   "title_el": "Πυρά από τρεις μεριές και η ατμάκατος της λιμνοθάλασσας",
-   "text_el": "Μία ώρα μετά την έναρξη ο Σπηλιάδης έριξε στην επίθεση τον 10ο Λόχο του λοχαγού Φιλιππόπουλου. Οι Έλληνες δέχονταν πυρά από τρεις μεριές: από το πεζικό στα χαρακώματα, από τα πυροβόλα της Νικόπολης και από δύο ατμακάτους με πολυβόλα Μαξίμ στη λιμνοθάλασσα Μάζωμα. Ο Σπηλιάδης, ο ίλαρχος Γαβριελάκης και ο ανθυπίλαρχος Γεώργιος Μελάς στέκονταν έφιπποι σε ύψωμα πάνω από τη Νικόπολη για να εμψυχώνουν τους άνδρες· γύρω στις 10 τραυματίστηκαν τα άλογα των δύο πρώτων και του Μελά σκοτώθηκε. Στις 11 η πυροβολαρχία του Χαβίνη, από περίπου 3.400 μέτρα, χτύπησε με περίπου δέκα βολές τη δεξαμενή καυσίμου της μιας ατμακάτου, που τινάχτηκε στον αέρα· η άλλη αποσύρθηκε. Από τον κόλπο οι κανονιοφόροι «Α΄» και «Δ΄» χτυπούσαν την ακτή της Νικόπολης.",
+   "time_en": "08:00–11:00",
+   "title_en": "Fire from three sides and the launch on the lagoon",
+   "text_en": "An hour after the start Spiliadis committed Captain Filippopoulos's 10th Company to the attack. The Greeks were under fire from three sides: from the infantry in the trenches, from the guns of Nicopolis and from two steam launches with Maxim machine guns on the Mazoma lagoon. Spiliadis, Cavalry Captain Gavrielakis and Cavalry Second Lieutenant Georgios Melas stood on horseback on a height above Nicopolis to encourage the men; at about 10 the horses of the first two were wounded and Melas's was killed. At 11 Chavinis's battery, from about 3,400 metres, hit the fuel tank of one launch with about ten rounds and it blew up; the other withdrew. From the gulf the gunboats \"A\" and \"D\" shelled the Nicopolis shore.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Σπηλιάδης (επιτελείο)",
+     "name_en": "Spiliadis (staff)",
      "type": "hq",
      "echelon": "detachment",
      "at": "michalitsi_hill",
@@ -1307,7 +1311,7 @@
     {
      "id": "gr_iii15",
      "side": "greek",
-     "name_el": "ΙΙΙ/15 Τάγμα (Δούλης)",
+     "name_en": "III/15 Bn (Doulis)",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.7425,
@@ -1317,7 +1321,7 @@
     {
      "id": "gr_10coy",
      "side": "greek",
-     "name_el": "10ος Λόχος (Φιλιππόπουλος)",
+     "name_en": "10th Coy (Filippopoulos)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.7375,
@@ -1327,7 +1331,7 @@
     {
      "id": "gr_cretans",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές (Μάνος)",
+     "name_en": "Cretan vols (Manos)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.727,
@@ -1337,7 +1341,7 @@
     {
      "id": "gr_scouts",
      "side": "greek",
-     "name_el": "Ηπειρώτες πρόσκοποι (Τζώρτζης)",
+     "name_en": "Epirote scouts",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.7155,
@@ -1347,7 +1351,7 @@
     {
      "id": "gr_bat_chavinis",
      "side": "greek",
-     "name_el": "6η Πεδ. Πυροβολαρχία (Χαβίνης)",
+     "name_en": "6th Field Bty (Chavinis)",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.7475,
@@ -1357,7 +1361,7 @@
     {
      "id": "gr_bat_boufis",
      "side": "greek",
-     "name_el": "Πυροβολαρχία Μπούφη",
+     "name_en": "Boufis battery",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.7415,
@@ -1367,7 +1371,7 @@
     {
      "id": "gr_gb_a",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Α΄» (Μακκάς)",
+     "name_en": "Gunboat \"A\" (Makkas)",
      "type": "ship",
      "echelon": "ship",
      "at": "gulf_nic",
@@ -1376,7 +1380,7 @@
     {
      "id": "gr_gb_d",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Δ΄» (Μπούμπουλης)",
+     "name_en": "Gunboat \"D\" (Boumboulis)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.796,
@@ -1386,7 +1390,7 @@
     {
      "id": "gr_aktion",
      "side": "greek",
-     "name_el": "«Άκτιον» (Δαμιανός)",
+     "name_en": "\"Aktion\" (Damianos)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.693,
@@ -1396,7 +1400,7 @@
     {
      "id": "gr_ambrakia",
      "side": "greek",
-     "name_el": "«Αμβρακία»",
+     "name_en": "\"Amvrakia\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.699,
@@ -1406,7 +1410,7 @@
     {
      "id": "gr_gb_b",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Β΄»",
+     "name_en": "Gunboat \"B\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.705,
@@ -1416,7 +1420,7 @@
     {
      "id": "gr_sweepers",
      "side": "greek",
-     "name_el": "Ατμομυοδρόμωνες Μοίρας Ιονίου",
+     "name_en": "Ionian Sqn steam sloops",
      "type": "fleet",
      "echelon": "group",
      "lon": 20.698,
@@ -1426,7 +1430,7 @@
     {
      "id": "tr_outpost",
      "side": "turkish",
-     "name_el": "Φυλάκια Φλάμπουρας",
+     "name_en": "Flamboura outposts",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.7395,
@@ -1436,7 +1440,7 @@
     {
      "id": "tr_bn",
      "side": "turkish",
-     "name_el": "Τάγμα φρουράς Πρέβεζας",
+     "name_en": "Preveza garrison bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.737,
@@ -1446,7 +1450,7 @@
     {
      "id": "tr_chams",
      "side": "turkish",
-     "name_el": "Τσάμηδες άτακτοι",
+     "name_en": "Cham irregulars",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.7285,
@@ -1456,7 +1460,7 @@
     {
      "id": "tr_guns",
      "side": "turkish",
-     "name_el": "Πυροβόλα Νικόπολης",
+     "name_en": "Nicopolis guns",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.741,
@@ -1466,7 +1470,7 @@
     {
      "id": "tr_mytikas",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Μύτικα",
+     "name_en": "Mytikas battery",
      "type": "artillery",
      "echelon": "group",
      "at": "mytikas",
@@ -1475,7 +1479,7 @@
     {
      "id": "tr_launch1",
      "side": "turkish",
-     "name_el": "Ατμάκατος α΄",
+     "name_en": "1st steam launch",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.751,
@@ -1485,7 +1489,7 @@
     {
      "id": "tr_launch2",
      "side": "turkish",
-     "name_el": "Ατμάκατος β΄",
+     "name_en": "2nd steam launch",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.7525,
@@ -1495,7 +1499,7 @@
     {
      "id": "tr_attaleia",
      "side": "turkish",
-     "name_el": "Τορπιλοβόλο «Αττάλεια»",
+     "name_en": "TB \"Antalya\"",
      "type": "ship",
      "echelon": "ship",
      "at": "vathy",
@@ -1504,7 +1508,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Μεχμέτ Ασάφ (φρούραρχος)",
+     "name_en": "Mehmed Asaf (garrison)",
      "type": "hq",
      "echelon": "detachment",
      "at": "preveza",
@@ -1513,7 +1517,7 @@
     {
      "id": "tr_fort_andreas",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Ανδρέα",
+     "name_en": "St Andrew's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_andreas",
@@ -1522,7 +1526,7 @@
     {
      "id": "tr_fort_georgios",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Γεωργίου",
+     "name_en": "St George's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_georgios",
@@ -1531,7 +1535,7 @@
     {
      "id": "tr_fort_pantokrator",
      "side": "turkish",
-     "name_el": "Κάστρο Παντοκράτορα",
+     "name_en": "Pantokrator castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_pantokrator",
@@ -1557,7 +1561,7 @@
        39.0215
       ]
      ],
-     "desc_el": "Μία ώρα μετά την έναρξη ο Σπηλιάδης ρίχνει στην επίθεση τον 10ο Λόχο του Φιλιππόπουλου, που προχωρά πέρα από τον λόφο του Μιχαλιτσίου κάτω από πυρά από τρεις μεριές."
+     "desc_en": "An hour after the start Spiliadis commits Filippopoulos's 10th Company to the attack; it advances beyond Michalitsi hill under fire from three sides."
     },
     {
      "unit": "gr_iii15",
@@ -1573,7 +1577,7 @@
        39.0275
       ]
      ],
-     "desc_el": "Το τάγμα πλησιάζει τα χαρακώματα μπροστά από τα τείχη της Νικόπολης, χτυπημένο από το πεζικό, τα πυροβόλα και τα πολυβόλα των ατμακάτων."
+     "desc_en": "The battalion approaches the trenches in front of the walls of Nicopolis, under fire from the infantry, the guns and the machine guns of the launches."
     },
     {
      "unit": "gr_cretans",
@@ -1589,7 +1593,7 @@
        39.03
       ]
      ],
-     "desc_el": "Οι Κρητικοί προχωρούν στα δεξιά προς την άκρη των ερειπίων, κάτω από τα πυρά του πεζικού και των πυροβόλων της Νικόπολης."
+     "desc_en": "The Cretans advance on the right towards the edge of the ruins, under fire from the infantry and guns of Nicopolis."
     },
     {
      "unit": "gr_scouts",
@@ -1605,7 +1609,7 @@
        39.0285
       ]
      ],
-     "desc_el": "Οι Ηπειρώτες προχωρούν κατά μήκος της ακτής του Ιονίου, στο δυτικό άκρο της επίθεσης."
+     "desc_en": "The Epirotes advance along the Ionian shore, at the western end of the attack."
     },
     {
      "unit": "tr_launch2",
@@ -1621,7 +1625,7 @@
        39.0045
       ]
      ],
-     "desc_el": "Όταν στις 11 η πυροβολαρχία του Χαβίνη ανατινάζει τη μία ατμάκατο, η δεύτερη αποσύρεται στο νότιο μέρος της λιμνοθάλασσας Μάζωμα."
+     "desc_en": "When at 11 Chavinis's battery blows up one launch, the second withdraws to the southern part of the Mazoma lagoon."
     },
     {
      "unit": "tr_outpost",
@@ -1637,7 +1641,7 @@
        39.0195
       ]
      ],
-     "desc_el": "Οι άνδρες των φυλακίων μαζεύονται πίσω, στη γραμμή των χαρακωμάτων μπροστά από τη Νικόπολη."
+     "desc_en": "The men of the outposts gather back on the line of trenches in front of Nicopolis."
     }
    ],
    "lines": [
@@ -1728,14 +1732,14 @@
   {
    "date_os": "1912-10-20",
    "time": "14:00",
-   "time_el": "12:00–14:00",
-   "title_el": "Η έφοδος στα ερείπια της Νικόπολης",
-   "text_el": "Το μεσημέρι τα φυσίγγια τελείωσαν και μοιράστηκαν ξανά μέσα σε μισή ώρα. Στα δεξιά οι Κρητικοί του Μάνου πέρασαν περίπου 800 μέτρα ακάλυπτο έδαφος και έδιωξαν τους Οθωμανούς από την άκρη των ερειπίων, με 14 τραυματίες, ανάμεσά τους τον οπλαρχηγό Π. Παρασκάκη· ο Μάνος χτυπήθηκε ελαφρά τρεις φορές. Οι αμυνόμενοι βρέθηκαν σε διασταυρούμενα πυρά. Τότε ο Σπηλιάδης, έφιππος, και ο Δούλης οδήγησαν τρεις λόχους του ΙΙΙ/15 σε έφοδο στο κέντρο, και οι πρόσκοποι του Τζώρτζη κατέλαβαν την πυροβολαρχία του όρμου του Μύτικα. Γύρω στις 2 τα ερείπια έπεσαν και οι Οθωμανοί, πετώντας τα όπλα, έφυγαν μέσα από τον ελαιώνα προς την Πρέβεζα. Το πλήρωμα της δεύτερης ατμακάτου τη βούλιαξε και το τορπιλοβόλο «Αττάλεια» βυθίστηκε από τους δικούς του.",
+   "time_en": "12:00–14:00",
+   "title_en": "The assault on the ruins of Nicopolis",
+   "text_en": "At midday the cartridges ran out and were redistributed within half an hour. On the right Manos's Cretans crossed about 800 metres of open ground and drove the Ottomans from the edge of the ruins, with 14 wounded, among them the chieftain P. Paraskakis; Manos was lightly hit three times. The defenders found themselves in a crossfire. Then Spiliadis, on horseback, and Doulis led three companies of the III/15 in an assault in the centre, and Tzortzis's scouts seized the battery at Mytikas bay. At about 2 the ruins fell and the Ottomans, throwing down their arms, fled through the olive grove towards Preveza. The crew of the second launch scuttled it and the torpedo boat \"Antalya\" was sunk by its own side.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Σπηλιάδης (επιτελείο)",
+     "name_en": "Spiliadis (staff)",
      "type": "hq",
      "echelon": "detachment",
      "lon": 20.7385,
@@ -1745,7 +1749,7 @@
     {
      "id": "gr_iii15",
      "side": "greek",
-     "name_el": "ΙΙΙ/15 Τάγμα (Δούλης)",
+     "name_en": "III/15 Bn (Doulis)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "nicopolis",
@@ -1754,7 +1758,7 @@
     {
      "id": "gr_10coy",
      "side": "greek",
-     "name_el": "10ος Λόχος (Φιλιππόπουλος)",
+     "name_en": "10th Coy (Filippopoulos)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.7415,
@@ -1764,7 +1768,7 @@
     {
      "id": "gr_cretans",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές (Μάνος)",
+     "name_en": "Cretan vols (Manos)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.7245,
@@ -1774,7 +1778,7 @@
     {
      "id": "gr_scouts",
      "side": "greek",
-     "name_el": "Ηπειρώτες πρόσκοποι (Τζώρτζης)",
+     "name_en": "Epirote scouts",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "mytikas",
@@ -1783,7 +1787,7 @@
     {
      "id": "gr_bat_chavinis",
      "side": "greek",
-     "name_el": "6η Πεδ. Πυροβολαρχία (Χαβίνης)",
+     "name_en": "6th Field Bty (Chavinis)",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.7475,
@@ -1793,7 +1797,7 @@
     {
      "id": "gr_bat_boufis",
      "side": "greek",
-     "name_el": "Πυροβολαρχία Μπούφη",
+     "name_en": "Boufis battery",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.7415,
@@ -1803,7 +1807,7 @@
     {
      "id": "gr_gb_a",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Α΄» (Μακκάς)",
+     "name_en": "Gunboat \"A\" (Makkas)",
      "type": "ship",
      "echelon": "ship",
      "at": "gulf_nic",
@@ -1812,7 +1816,7 @@
     {
      "id": "gr_gb_d",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Δ΄» (Μπούμπουλης)",
+     "name_en": "Gunboat \"D\" (Boumboulis)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.796,
@@ -1822,7 +1826,7 @@
     {
      "id": "gr_aktion",
      "side": "greek",
-     "name_el": "«Άκτιον» (Δαμιανός)",
+     "name_en": "\"Aktion\" (Damianos)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.693,
@@ -1832,7 +1836,7 @@
     {
      "id": "gr_ambrakia",
      "side": "greek",
-     "name_el": "«Αμβρακία»",
+     "name_en": "\"Amvrakia\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.699,
@@ -1842,7 +1846,7 @@
     {
      "id": "gr_gb_b",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Β΄»",
+     "name_en": "Gunboat \"B\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.705,
@@ -1852,7 +1856,7 @@
     {
      "id": "gr_sweepers",
      "side": "greek",
-     "name_el": "Ατμομυοδρόμωνες Μοίρας Ιονίου",
+     "name_en": "Ionian Sqn steam sloops",
      "type": "fleet",
      "echelon": "group",
      "lon": 20.698,
@@ -1862,7 +1866,7 @@
     {
      "id": "tr_bn",
      "side": "turkish",
-     "name_el": "Τάγμα φρουράς Πρέβεζας",
+     "name_en": "Preveza garrison bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.744,
@@ -1872,7 +1876,7 @@
     {
      "id": "tr_chams",
      "side": "turkish",
-     "name_el": "Τσάμηδες άτακτοι",
+     "name_en": "Cham irregulars",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.7335,
@@ -1882,7 +1886,7 @@
     {
      "id": "tr_outpost",
      "side": "turkish",
-     "name_el": "Φυλάκια Φλάμπουρας",
+     "name_en": "Flamboura outposts",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.7385,
@@ -1892,7 +1896,7 @@
     {
      "id": "tr_guns",
      "side": "turkish",
-     "name_el": "Πυροβόλα Νικόπολης",
+     "name_en": "Nicopolis guns",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.741,
@@ -1902,7 +1906,7 @@
     {
      "id": "tr_mytikas",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Μύτικα",
+     "name_en": "Mytikas battery",
      "type": "artillery",
      "echelon": "group",
      "at": "mytikas",
@@ -1911,7 +1915,7 @@
     {
      "id": "tr_launch2",
      "side": "turkish",
-     "name_el": "Ατμάκατος β΄",
+     "name_en": "2nd steam launch",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.7525,
@@ -1921,7 +1925,7 @@
     {
      "id": "tr_attaleia",
      "side": "turkish",
-     "name_el": "Τορπιλοβόλο «Αττάλεια»",
+     "name_en": "TB \"Antalya\"",
      "type": "ship",
      "echelon": "ship",
      "at": "vathy",
@@ -1930,7 +1934,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Μεχμέτ Ασάφ (φρούραρχος)",
+     "name_en": "Mehmed Asaf (garrison)",
      "type": "hq",
      "echelon": "detachment",
      "at": "preveza",
@@ -1939,7 +1943,7 @@
     {
      "id": "tr_fort_andreas",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Ανδρέα",
+     "name_en": "St Andrew's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_andreas",
@@ -1948,7 +1952,7 @@
     {
      "id": "tr_fort_georgios",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Γεωργίου",
+     "name_en": "St George's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_georgios",
@@ -1957,7 +1961,7 @@
     {
      "id": "tr_fort_pantokrator",
      "side": "turkish",
-     "name_el": "Κάστρο Παντοκράτορα",
+     "name_en": "Pantokrator castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_pantokrator",
@@ -1983,7 +1987,7 @@
        39.0115
       ]
      ],
-     "desc_el": "Το μεσημέρι οι Κρητικοί περνούν περίπου 800 μέτρα ακάλυπτο έδαφος και διώχνουν τους Οθωμανούς από την άκρη των ερειπίων, με 14 τραυματίες."
+     "desc_en": "At midday the Cretans cross about 800 metres of open ground and drive the Ottomans from the edge of the ruins, with 14 wounded."
     },
     {
      "unit": "gr_iii15",
@@ -2003,7 +2007,7 @@
        39.008
       ]
      ],
-     "desc_el": "Ο Σπηλιάδης, έφιππος, και ο Δούλης οδηγούν τρεις λόχους του τάγματος σε έφοδο στο κέντρο· γύρω στις 2 τα ερείπια της Νικόπολης πέφτουν."
+     "desc_en": "Spiliadis, on horseback, and Doulis lead three companies of the battalion in an assault in the centre; at about 2 the ruins of Nicopolis fall."
     },
     {
      "unit": "gr_10coy",
@@ -2019,7 +2023,7 @@
        39.0115
       ]
      ],
-     "desc_el": "Ο 10ος Λόχος ορμά μαζί με το τάγμα στα χαρακώματα μπροστά από τα τείχη."
+     "desc_en": "The 10th Company charges with the battalion into the trenches in front of the walls."
     },
     {
      "unit": "gr_scouts",
@@ -2039,7 +2043,7 @@
        38.9975
       ]
      ],
-     "desc_el": "Οι πρόσκοποι του Τζώρτζη κατεβαίνουν στην ακτή του Ιονίου και καταλαμβάνουν την πυροβολαρχία του όρμου του Μύτικα."
+     "desc_en": "Tzortzis's scouts descend to the Ionian shore and seize the battery at Mytikas bay."
     },
     {
      "unit": "tr_bn",
@@ -2059,7 +2063,7 @@
        38.9905
       ]
      ],
-     "desc_el": "Γύρω στις 2 οι τακτικοί, πετώντας τα όπλα, φεύγουν από τη γραμμή μέσα από τον ελαιώνα προς την Πρέβεζα."
+     "desc_en": "At about 2 the regulars, throwing down their arms, flee from the line through the olive grove towards Preveza."
     },
     {
      "unit": "tr_chams",
@@ -2079,7 +2083,7 @@
        38.992
       ]
      ],
-     "desc_el": "Οι Τσάμηδες εγκαταλείπουν κι αυτοί τη γραμμή και φεύγουν μέσα από τον ελαιώνα προς την πόλη."
+     "desc_en": "The Chams too abandon the line and flee through the olive grove towards the town."
     }
    ],
    "lines": [],
@@ -2125,14 +2129,14 @@
   {
    "date_os": "1912-10-20",
    "time": "16:00",
-   "time_el": "15:00–17:00",
-   "title_el": "Καταδίωξη ως τα κάστρα της Πρέβεζας",
-   "text_el": "Οι Έλληνες ακολούθησαν κατά πόδας τους φυγάδες σχεδόν ως τις πύλες των οχυρώσεων της Πρέβεζας και σταμάτησαν μόνο όταν άνοιξαν πυρ τα κάστρα. Γύρω στις 4 ο Μάνος ύψωσε τις σημαίες των Κρητικών στις οθωμανικές πυροβολαρχίες της Ανάληψης και της Βρύσης Πασά. Πέντε πεδινά πυροβόλα, πυρομαχικά και καμιά εικοσαριά σκηνές έμειναν στους νικητές, και στις 5 τα πυρά έπαψαν. Το απόσπασμα διανυκτέρευσε στη Νικόπολη, και από την Ανάληψη ελληνικά πυροβόλα έριξαν τέσσερις οβίδες στο φρούριο· η μία το βρήκε και σκόρπισε πανικό. Η μάχη κόστισε στους Έλληνες περίπου 10 νεκρούς, ανάμεσά τους τον έφεδρο ανθυπολοχαγό Κωνσταντίνο Μπάλκο, και 56 τραυματίες. Ο Μελάς στάλθηκε με αυτοκίνητο στην Άρτα, για να κανονίσει τον βομβαρδισμό της πόλης.",
+   "time_en": "15:00–17:00",
+   "title_en": "Pursuit as far as the castles of Preveza",
+   "text_en": "The Greeks followed hard on the heels of the fugitives almost to the gates of the Preveza fortifications and stopped only when the castles opened fire. At about 4 Manos raised the Cretan flags on the Ottoman batteries of Analipsi and Vrysi Pasha. Five field guns, ammunition and some twenty tents fell to the victors, and at 5 the firing ceased. The detachment spent the night at Nicopolis, and from Analipsi Greek guns fired four shells at the fortress; one hit it and spread panic. The battle cost the Greeks about 10 dead, among them Reserve Second Lieutenant Konstantinos Balkos, and 56 wounded. Melas was sent by motor car to Arta to arrange the bombardment of the town.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Σπηλιάδης (επιτελείο)",
+     "name_en": "Spiliadis (staff)",
      "type": "hq",
      "echelon": "detachment",
      "at": "nicopolis",
@@ -2141,7 +2145,7 @@
     {
      "id": "gr_iii15",
      "side": "greek",
-     "name_el": "ΙΙΙ/15 Τάγμα (Δούλης)",
+     "name_en": "III/15 Bn (Doulis)",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.7385,
@@ -2151,7 +2155,7 @@
     {
      "id": "gr_10coy",
      "side": "greek",
-     "name_el": "10ος Λόχος (Φιλιππόπουλος)",
+     "name_en": "10th Coy (Filippopoulos)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.7465,
@@ -2161,7 +2165,7 @@
     {
      "id": "gr_cretans",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές (Μάνος)",
+     "name_en": "Cretan vols (Manos)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.7395,
@@ -2171,7 +2175,7 @@
     {
      "id": "gr_scouts",
      "side": "greek",
-     "name_el": "Ηπειρώτες πρόσκοποι (Τζώρτζης)",
+     "name_en": "Epirote scouts",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "mytikas",
@@ -2180,7 +2184,7 @@
     {
      "id": "gr_bat_chavinis",
      "side": "greek",
-     "name_el": "6η Πεδ. Πυροβολαρχία (Χαβίνης)",
+     "name_en": "6th Field Bty (Chavinis)",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.743,
@@ -2190,7 +2194,7 @@
     {
      "id": "gr_bat_boufis",
      "side": "greek",
-     "name_el": "Πυροβολαρχία Μπούφη",
+     "name_en": "Boufis battery",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.7425,
@@ -2200,7 +2204,7 @@
     {
      "id": "gr_gb_a",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Α΄» (Μακκάς)",
+     "name_en": "Gunboat \"A\" (Makkas)",
      "type": "ship",
      "echelon": "ship",
      "at": "gulf_nic",
@@ -2209,7 +2213,7 @@
     {
      "id": "gr_gb_d",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Δ΄» (Μπούμπουλης)",
+     "name_en": "Gunboat \"D\" (Boumboulis)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.796,
@@ -2219,7 +2223,7 @@
     {
      "id": "gr_aktion",
      "side": "greek",
-     "name_el": "«Άκτιον» (Δαμιανός)",
+     "name_en": "\"Aktion\" (Damianos)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.693,
@@ -2229,7 +2233,7 @@
     {
      "id": "gr_ambrakia",
      "side": "greek",
-     "name_el": "«Αμβρακία»",
+     "name_en": "\"Amvrakia\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.699,
@@ -2239,7 +2243,7 @@
     {
      "id": "gr_gb_b",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Β΄»",
+     "name_en": "Gunboat \"B\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.705,
@@ -2249,7 +2253,7 @@
     {
      "id": "gr_sweepers",
      "side": "greek",
-     "name_el": "Ατμομυοδρόμωνες Μοίρας Ιονίου",
+     "name_en": "Ionian Sqn steam sloops",
      "type": "fleet",
      "echelon": "group",
      "lon": 20.698,
@@ -2259,7 +2263,7 @@
     {
      "id": "tr_guns",
      "side": "turkish",
-     "name_el": "Πυροβόλα Νικόπολης",
+     "name_en": "Nicopolis guns",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.741,
@@ -2269,7 +2273,7 @@
     {
      "id": "tr_mytikas",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Μύτικα",
+     "name_en": "Mytikas battery",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.7085,
@@ -2279,7 +2283,7 @@
     {
      "id": "tr_bn",
      "side": "turkish",
-     "name_el": "Τάγμα φρουράς Πρέβεζας",
+     "name_en": "Preveza garrison bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.7495,
@@ -2289,7 +2293,7 @@
     {
      "id": "tr_chams",
      "side": "turkish",
-     "name_el": "Τσάμηδες άτακτοι",
+     "name_en": "Cham irregulars",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.7445,
@@ -2299,7 +2303,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Μεχμέτ Ασάφ (φρούραρχος)",
+     "name_en": "Mehmed Asaf (garrison)",
      "type": "hq",
      "echelon": "detachment",
      "at": "preveza",
@@ -2308,7 +2312,7 @@
     {
      "id": "tr_fort_andreas",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Ανδρέα",
+     "name_en": "St Andrew's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_andreas",
@@ -2317,7 +2321,7 @@
     {
      "id": "tr_fort_georgios",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Γεωργίου",
+     "name_en": "St George's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_georgios",
@@ -2326,7 +2330,7 @@
     {
      "id": "tr_fort_pantokrator",
      "side": "turkish",
-     "name_el": "Κάστρο Παντοκράτορα",
+     "name_en": "Pantokrator castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_pantokrator",
@@ -2352,7 +2356,7 @@
        38.9725
       ]
      ],
-     "desc_el": "Τα ελληνικά τμήματα ακολουθούν κατά πόδας τους φυγάδες σχεδόν ως τις πύλες των οχυρώσεων της Πρέβεζας και σταματούν μόνο όταν ανοίγουν πυρ τα κάστρα· στις 5 τα πυρά παύουν."
+     "desc_en": "The Greek units follow hard on the heels of the fugitives almost to the gates of the Preveza fortifications and stop only when the castles open fire; at 5 the firing ceases."
     },
     {
      "unit": "gr_cretans",
@@ -2372,7 +2376,7 @@
        39.0185
       ]
      ],
-     "desc_el": "Γύρω στις 4 οι Κρητικοί ανεβαίνουν στις οθωμανικές πυροβολαρχίες της Ανάληψης και της Βρύσης Πασά, όπου ο Μάνος υψώνει τις σημαίες τους."
+     "desc_en": "At about 4 the Cretans climb onto the Ottoman batteries of Analipsi and Vrysi Pasha, where Manos raises their flags."
     },
     {
      "unit": "tr_bn",
@@ -2392,7 +2396,7 @@
        38.9615
       ]
      ],
-     "desc_el": "Το τάγμα κλείνεται πίσω από την τάφρο και τα κάστρα της Πρέβεζας, ενώ τα πυροβόλα των κάστρων σταματούν την καταδίωξη."
+     "desc_en": "The battalion shuts itself behind the moat and castles of Preveza, while the guns of the castles halt the pursuit."
     },
     {
      "unit": "tr_chams",
@@ -2412,7 +2416,7 @@
        38.9605
       ]
      ],
-     "desc_el": "Οι Τσάμηδες καταφεύγουν κι αυτοί μέσα στην πόλη."
+     "desc_en": "The Chams too take refuge inside the town."
     }
    ],
    "lines": [
@@ -2503,14 +2507,14 @@
   {
    "date_os": "1912-10-21",
    "time": "03:00",
-   "time_el": "νύχτα 20/21 Οκτωβρίου",
-   "title_el": "Οι πρόξενοι στη Νικόπολη: το πρωτόκολλο των 3 π.μ.",
-   "text_el": "Μέσα στην Πρέβεζα ο Μεχμέτ Ασάφ διέταξε να αδειάσουν τα σπίτια κοντά στην τάφρο της πόλης, για να αμυνθεί «μέχρις ενός». Οι πρόκριτοι των χριστιανών, των μουσουλμάνων και των Εβραίων, ο μητροπολίτης Ιωακείμ και ο δήμαρχος Χαλίλ εφέντης πίεσαν για παράδοση, και οι πρόξενοι Κονεμένος (Αγγλίας), Σκεφέρης (Ρωσίας) και Μάισνερ (Αυστρίας) έστειλαν κοινό διάβημα. Σε σύσκεψη στο Λιμεναρχείο ο διοικητής υποχώρησε. Οι πρόξενοι, με λευκή σημαία και Τούρκο σαλπιγκτή, πήγαν πεζοί στη Νικόπολη, όπου τους οδήγησαν στον Δούλη και ύστερα στον Σπηλιάδη. Στις 3 τα ξημερώματα υπογράφηκε το πρωτόκολλο: παραδίδονταν όλοι οι αξιωματικοί, στρατιώτες και άτακτοι, οι αξιωματικοί κρατούσαν τα ξίφη τους ως την επιβίβαση, και η ζωή, η τιμή και η περιουσία όλων των κατοίκων έμεναν απαραβίαστες.",
+   "time_en": "night of 20/21 October",
+   "title_en": "The consuls at Nicopolis: the protocol of 3 a.m.",
+   "text_en": "Inside Preveza Mehmed Asaf ordered the houses near the town moat to be emptied, so as to defend himself \"to the last man\". The notables of the Christians, Muslims and Jews, Metropolitan Ioakeim and the mayor Halil Efendi pressed for surrender, and the consuls Konemenos (Britain), Skeferis (Russia) and Meissner (Austria) made a joint representation. At a conference in the Harbour Master's office the commandant gave way. The consuls, with a white flag and a Turkish bugler, went on foot to Nicopolis, where they were taken to Doulis and then to Spiliadis. At 3 a.m. the protocol was signed: all officers, soldiers and irregulars surrendered, the officers kept their swords until embarkation, and the life, honour and property of all inhabitants remained inviolable.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Σπηλιάδης (επιτελείο)",
+     "name_en": "Spiliadis (staff)",
      "type": "hq",
      "echelon": "detachment",
      "at": "nicopolis",
@@ -2519,7 +2523,7 @@
     {
      "id": "gr_iii15",
      "side": "greek",
-     "name_el": "ΙΙΙ/15 Τάγμα (Δούλης)",
+     "name_en": "III/15 Bn (Doulis)",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.7385,
@@ -2529,7 +2533,7 @@
     {
      "id": "gr_10coy",
      "side": "greek",
-     "name_el": "10ος Λόχος (Φιλιππόπουλος)",
+     "name_en": "10th Coy (Filippopoulos)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.7465,
@@ -2539,7 +2543,7 @@
     {
      "id": "gr_cretans",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές (Μάνος)",
+     "name_en": "Cretan vols (Manos)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.7395,
@@ -2549,7 +2553,7 @@
     {
      "id": "gr_scouts",
      "side": "greek",
-     "name_el": "Ηπειρώτες πρόσκοποι (Τζώρτζης)",
+     "name_en": "Epirote scouts",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "mytikas",
@@ -2558,7 +2562,7 @@
     {
      "id": "gr_bat_chavinis",
      "side": "greek",
-     "name_el": "6η Πεδ. Πυροβολαρχία (Χαβίνης)",
+     "name_en": "6th Field Bty (Chavinis)",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.743,
@@ -2568,7 +2572,7 @@
     {
      "id": "gr_bat_boufis",
      "side": "greek",
-     "name_el": "Πυροβολαρχία Μπούφη",
+     "name_en": "Boufis battery",
      "type": "artillery",
      "echelon": "group",
      "lon": 20.7425,
@@ -2578,7 +2582,7 @@
     {
      "id": "gr_gb_a",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Α΄» (Μακκάς)",
+     "name_en": "Gunboat \"A\" (Makkas)",
      "type": "ship",
      "echelon": "ship",
      "at": "gulf_nic",
@@ -2587,7 +2591,7 @@
     {
      "id": "gr_gb_d",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Δ΄» (Μπούμπουλης)",
+     "name_en": "Gunboat \"D\" (Boumboulis)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.796,
@@ -2597,7 +2601,7 @@
     {
      "id": "gr_aktion",
      "side": "greek",
-     "name_el": "«Άκτιον» (Δαμιανός)",
+     "name_en": "\"Aktion\" (Damianos)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.693,
@@ -2607,7 +2611,7 @@
     {
      "id": "gr_ambrakia",
      "side": "greek",
-     "name_el": "«Αμβρακία»",
+     "name_en": "\"Amvrakia\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.699,
@@ -2617,7 +2621,7 @@
     {
      "id": "gr_gb_b",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Β΄»",
+     "name_en": "Gunboat \"B\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.705,
@@ -2627,7 +2631,7 @@
     {
      "id": "gr_sweepers",
      "side": "greek",
-     "name_el": "Ατμομυοδρόμωνες Μοίρας Ιονίου",
+     "name_en": "Ionian Sqn steam sloops",
      "type": "fleet",
      "echelon": "group",
      "lon": 20.698,
@@ -2637,7 +2641,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Μεχμέτ Ασάφ (φρούραρχος)",
+     "name_en": "Mehmed Asaf (garrison)",
      "type": "hq",
      "echelon": "detachment",
      "at": "preveza",
@@ -2646,7 +2650,7 @@
     {
      "id": "tr_bn",
      "side": "turkish",
-     "name_el": "Τάγμα φρουράς Πρέβεζας",
+     "name_en": "Preveza garrison bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.7495,
@@ -2656,7 +2660,7 @@
     {
      "id": "tr_chams",
      "side": "turkish",
-     "name_el": "Τσάμηδες άτακτοι",
+     "name_en": "Cham irregulars",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.7445,
@@ -2666,7 +2670,7 @@
     {
      "id": "tr_fort_andreas",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Ανδρέα",
+     "name_en": "St Andrew's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_andreas",
@@ -2675,7 +2679,7 @@
     {
      "id": "tr_fort_georgios",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Γεωργίου",
+     "name_en": "St George's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_georgios",
@@ -2684,7 +2688,7 @@
     {
      "id": "tr_fort_pantokrator",
      "side": "turkish",
-     "name_el": "Κάστρο Παντοκράτορα",
+     "name_en": "Pantokrator castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_pantokrator",
@@ -2779,14 +2783,14 @@
   {
    "date_os": "1912-10-21",
    "time": "14:00",
-   "time_el": "12:45–16:00",
-   "title_el": "Η είσοδος στην Πρέβεζα",
-   "text_el": "Την ίδια μέρα ο πλοίαρχος Δαμιανός μπήκε στο λιμάνι της Πρέβεζας με την «Αμβρακία» και την κανονιοφόρο «Β΄», και ο σημαιοφόρος Ρίτσος αποβίβασε ναυτικό άγημα, που ανέλαβε τη φρούρηση της πόλης. Στις 12:45 το ΙΙΙ/15 με τον 9ο, τον 10ο και τον 12ο Λόχο και την 6η Πεδινή Πυροβολαρχία ξεκίνησε από τη Νικόπολη και στις 2 μ.μ. μπήκε στη σημαιοστολισμένη πόλη, με τον Σπηλιάδη έφιππο μπροστά. Στην παραλία 810 Οθωμανοί, ανάμεσά τους 58 αξιωματικοί και 150 Τσάμηδες, κατέθεσαν τα όπλα και επιβιβάστηκαν σε ελληνικά πλοία για τη Λευκάδα. Μετά τις 4 μπήκαν οι Κρητικοί και οι πρόσκοποι, και από την Άρτα έφτασε ο στρατηγός Σαπουντζάκης. Πάρθηκαν περίπου 20 πυροβόλα, ανάμεσά τους τέσσερα των 6 ιντσών, 2 πολυβόλα, 15.000 τουφέκια και 8.000 σακιά αλεύρι.",
+   "time_en": "12:45–16:00",
+   "title_en": "The entry into Preveza",
+   "text_en": "The same day Captain Damianos entered Preveza harbour with the \"Amvrakia\" and the gunboat \"B\", and Ensign Ritsos landed a naval party, which took over the guarding of the town. At 12:45 the III/15, with the 9th, 10th and 12th Companies and the 6th Field Battery, set out from Nicopolis and at 2 p.m. entered the flag-decked town, with Spiliadis on horseback at its head. On the waterfront 810 Ottomans, among them 58 officers and 150 Chams, laid down their arms and boarded Greek ships for Lefkada. After 4 the Cretans and the scouts entered, and General Sapountzakis arrived from Arta. About 20 guns were taken, among them four 6-inch guns, 2 machine guns, 15,000 rifles and 8,000 sacks of flour.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Σπηλιάδης (επιτελείο)",
+     "name_en": "Spiliadis (staff)",
      "type": "hq",
      "echelon": "detachment",
      "at": "preveza",
@@ -2795,7 +2799,7 @@
     {
      "id": "gr_iii15",
      "side": "greek",
-     "name_el": "ΙΙΙ/15 Τάγμα (Δούλης)",
+     "name_en": "III/15 Bn (Doulis)",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.7535,
@@ -2805,7 +2809,7 @@
     {
      "id": "gr_10coy",
      "side": "greek",
-     "name_el": "10ος Λόχος (Φιλιππόπουλος)",
+     "name_en": "10th Coy (Filippopoulos)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.7505,
@@ -2815,7 +2819,7 @@
     {
      "id": "gr_bat_chavinis",
      "side": "greek",
-     "name_el": "6η Πεδ. Πυροβολαρχία (Χαβίνης)",
+     "name_en": "6th Field Bty (Chavinis)",
      "type": "artillery",
      "echelon": "group",
      "at": "fort_georgios",
@@ -2824,7 +2828,7 @@
     {
      "id": "gr_bat_boufis",
      "side": "greek",
-     "name_el": "Πυροβολαρχία Μπούφη",
+     "name_en": "Boufis battery",
      "type": "artillery",
      "echelon": "group",
      "at": "nicopolis",
@@ -2833,7 +2837,7 @@
     {
      "id": "gr_cretans",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές (Μάνος)",
+     "name_en": "Cretan vols (Manos)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "vrysoula",
@@ -2842,7 +2846,7 @@
     {
      "id": "gr_scouts",
      "side": "greek",
-     "name_el": "Ηπειρώτες πρόσκοποι (Τζώρτζης)",
+     "name_en": "Epirote scouts",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.742,
@@ -2852,7 +2856,7 @@
     {
      "id": "gr_landing",
      "side": "greek",
-     "name_el": "Ναυτικό άγημα (Ρίτσος)",
+     "name_en": "Naval party (Ritsos)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "fort_andreas",
@@ -2861,7 +2865,7 @@
     {
      "id": "gr_sapountzakis",
      "side": "greek",
-     "name_el": "Σαπουντζάκης (Στρατός Ηπείρου)",
+     "name_en": "Sapountzakis (Epirus)",
      "type": "hq",
      "echelon": "army",
      "lon": 20.7485,
@@ -2871,7 +2875,7 @@
     {
      "id": "gr_ambrakia",
      "side": "greek",
-     "name_el": "«Αμβρακία»",
+     "name_en": "\"Amvrakia\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.7585,
@@ -2881,7 +2885,7 @@
     {
      "id": "gr_gb_b",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Β΄»",
+     "name_en": "Gunboat \"B\"",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.759,
@@ -2891,7 +2895,7 @@
     {
      "id": "gr_aktion",
      "side": "greek",
-     "name_el": "«Άκτιον» (Δαμιανός)",
+     "name_en": "\"Aktion\" (Damianos)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.693,
@@ -2901,7 +2905,7 @@
     {
      "id": "gr_sweepers",
      "side": "greek",
-     "name_el": "Ατμομυοδρόμωνες Μοίρας Ιονίου",
+     "name_en": "Ionian Sqn steam sloops",
      "type": "fleet",
      "echelon": "group",
      "lon": 20.698,
@@ -2911,7 +2915,7 @@
     {
      "id": "gr_gb_a",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Α΄» (Μακκάς)",
+     "name_en": "Gunboat \"A\" (Makkas)",
      "type": "ship",
      "echelon": "ship",
      "at": "gulf_nic",
@@ -2920,7 +2924,7 @@
     {
      "id": "gr_gb_d",
      "side": "greek",
-     "name_el": "Κανονιοφόρος «Δ΄» (Μπούμπουλης)",
+     "name_en": "Gunboat \"D\" (Boumboulis)",
      "type": "ship",
      "echelon": "ship",
      "lon": 20.796,
@@ -2930,7 +2934,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Μεχμέτ Ασάφ (φρούραρχος)",
+     "name_en": "Mehmed Asaf (garrison)",
      "type": "hq",
      "echelon": "detachment",
      "at": "preveza",
@@ -2939,7 +2943,7 @@
     {
      "id": "tr_bn",
      "side": "turkish",
-     "name_el": "Τάγμα φρουράς Πρέβεζας",
+     "name_en": "Preveza garrison bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.7555,
@@ -2949,7 +2953,7 @@
     {
      "id": "tr_chams",
      "side": "turkish",
-     "name_el": "Τσάμηδες άτακτοι",
+     "name_en": "Cham irregulars",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.7545,
@@ -2959,7 +2963,7 @@
     {
      "id": "tr_fort_andreas",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Ανδρέα",
+     "name_en": "St Andrew's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_andreas",
@@ -2968,7 +2972,7 @@
     {
      "id": "tr_fort_georgios",
      "side": "turkish",
-     "name_el": "Κάστρο Αγ. Γεωργίου",
+     "name_en": "St George's castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_georgios",
@@ -2977,7 +2981,7 @@
     {
      "id": "tr_fort_pantokrator",
      "side": "turkish",
-     "name_el": "Κάστρο Παντοκράτορα",
+     "name_en": "Pantokrator castle",
      "type": "fort",
      "echelon": "fort",
      "at": "fort_pantokrator",
@@ -3007,7 +3011,7 @@
        38.9625
       ]
      ],
-     "desc_el": "Στις 12:45 το τάγμα, με τον 9ο, τον 10ο και τον 12ο Λόχο, ξεκινά από τη Νικόπολη και στις 2 μ.μ. μπαίνει στη σημαιοστολισμένη Πρέβεζα, με τον Σπηλιάδη έφιππο μπροστά."
+     "desc_en": "At 12:45 the battalion, with the 9th, 10th and 12th Companies, sets out from Nicopolis and at 2 p.m. enters flag-decked Preveza, with Spiliadis on horseback at its head."
     },
     {
      "unit": "gr_ambrakia",
@@ -3035,7 +3039,7 @@
        38.9575
       ]
      ],
-     "desc_el": "Ο πλοίαρχος Δαμιανός περνά με την «Αμβρακία» το στενό και μπαίνει στο λιμάνι της Πρέβεζας· ο σημαιοφόρος Ρίτσος αποβιβάζει ναυτικό άγημα για τη φρούρηση της πόλης."
+     "desc_en": "Captain Damianos passes the strait with the \"Amvrakia\" and enters Preveza harbour; Ensign Ritsos lands a naval party to guard the town."
     },
     {
      "unit": "gr_gb_b",
@@ -3059,7 +3063,7 @@
        38.9545
       ]
      ],
-     "desc_el": "Η κανονιοφόρος «Β΄» ακολουθεί την «Αμβρακία» μέσα από το στενό ως το λιμάνι της Πρέβεζας."
+     "desc_en": "The gunboat \"B\" follows the \"Amvrakia\" through the strait to Preveza harbour."
     },
     {
      "unit": "gr_cretans",
@@ -3079,7 +3083,7 @@
        38.965
       ]
      ],
-     "desc_el": "Μετά τις 4 το απόγευμα οι Κρητικοί, μαζί με τους προσκόπους, έρχονται από τη Νικόπολη και μπαίνουν στην πόλη."
+     "desc_en": "After 4 in the afternoon the Cretans, together with the scouts, come from Nicopolis and enter the town."
     },
     {
      "unit": "gr_bat_chavinis",
@@ -3103,7 +3107,7 @@
        38.9493
       ]
      ],
-     "desc_el": "Η 6η Πεδινή Πυροβολαρχία ακολουθεί το ΙΙΙ/15 από τη Νικόπολη στην Πρέβεζα, ως το κάστρο του Αγίου Γεωργίου."
+     "desc_en": "The 6th Field Battery follows the III/15 from Nicopolis to Preveza, as far as the Castle of St George."
     }
    ],
    "lines": [],
@@ -3148,64 +3152,64 @@
  ],
  "sources": [
   {
-   "title": "A. H. Trapmann, The Greeks Triumphant (1915), κεφ. III και VII «Battle of Nikopolis and Fall of Preveza», με το ημερολόγιο του ανθυπίλαρχου Μελά (archive.org, κείμενο OCR)",
+   "title": "A. H. Trapmann, The Greeks Triumphant (1915), ch. III and VII \"Battle of Nikopolis and Fall of Preveza\", with the diary of Cavalry Second Lieutenant Melas (archive.org, OCR text)",
    "url": "https://archive.org/stream/greekstriumphan00trap/greekstriumphan00trap_djvu.txt"
   },
   {
-   "title": "20–21 Οκτωβρίου 1912: η απελευθέρωση της Πρέβεζας (Τα Νέα της Μικροσπηλιάς· ακολουθεί την έκθεση Σπηλιάδη)",
+   "title": "20–21 October 1912: the liberation of Preveza (Ta Nea tis Mikrospilias; follows Spiliadis's report)",
    "url": "https://www.taneatismikrospilias24.com/alpharhochiiotakappaeta-sigmaepsilonlambdaiotadeltaalpha/20-21-1912-1509"
   },
   {
-   "title": "Οι Τούρκοι προσκυνούν τον έφιππο Σχη Ιππικού Π. Σπηλιάδη και παραδίδουν την Πρέβεζα (tapantareinews)",
+   "title": "The Turks bow before the mounted Lieutenant Colonel of Cavalry P. Spiliadis and surrender Preveza (tapantareinews)",
    "url": "https://www.tapantareinews.gr/2019/09/blog-post_47.html"
   },
   {
-   "title": "Το ίδιο κείμενο (ellinondiktyo)",
+   "title": "The same text (ellinondiktyo)",
    "url": "https://ellinondiktyo.blogspot.com/2016/10/blog-post_70.html"
   },
   {
-   "title": "21/10/1912: Η απελευθέρωση της Πρέβεζας (Greek Military Voice· κατά τα αρχεία της ΔΙΣ και τον ανταποκριτή της «Εσπερινής»)",
-   "url": "https://greekmilitaryvoice.wordpress.com/2015/10/21/21101912-η-απελευθέρωση-της-πρέβεζας/"
+   "title": "21/10/1912: The liberation of Preveza (Greek Military Voice; after the archives of the Army History Directorate and the correspondent of \"Esperini\")",
+   "url": "https://greekmilitaryvoice.wordpress.com/2015/10/21/21101912-%CE%B7-%CE%B1%CF%80%CE%B5%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CF%89%CF%83%CE%B7-%CF%84%CE%B7%CF%82-%CF%80%CF%81%CE%AD%CE%B2%CE%B5%CE%B6%CE%B1%CF%82/"
   },
   {
-   "title": "Η απελευθέρωση της Πρέβεζας – 21 Οκτωβρίου 1912 (Cognosco Team)",
+   "title": "The liberation of Preveza – 21 October 1912 (Cognosco Team)",
    "url": "https://cognoscoteam.gr/archives/29605"
   },
   {
-   "title": "Α΄ Βαλκανικός Πόλεμος 1912, μέρος Γ΄ (Ιστορία Ελληνική και Παγκόσμια)",
+   "title": "First Balkan War 1912, part 3 (Greek and World History)",
    "url": "http://greekworldhistory.blogspot.com/2013/10/3-1912.html"
   },
   {
-   "title": "21 Οκτωβρίου 1912: απελευθέρωση της Πρέβεζας (in.gr, κατά τα ΓΑΚ Πρέβεζας)",
+   "title": "21 October 1912: liberation of Preveza (in.gr, after the General State Archives of Preveza)",
    "url": "https://www.in.gr/2020/10/21/stories/features/21-oktovriou-1912-apeleytherosi-tis-prevezas/"
   },
   {
-   "title": "21 Οκτωβρίου 1912, η απελευθέρωση της Πρέβεζας (olympia.gr, κατά τον Χ. Γκούβα)",
+   "title": "21 October 1912, the liberation of Preveza (olympia.gr, after Ch. Gkouvas)",
    "url": "https://www.olympia.gr/1566529/istoria/21-oktovrioy-1912-i-apeleytherosi-tis-prevezas-3/"
   },
   {
-   "title": "Κείμενα Δημοτών: Χ. Γκούβας και Ι. Ρέντζος για την απελευθέρωση (prevezablog)",
+   "title": "Citizens' writings: Ch. Gkouvas and I. Rentzos on the liberation (prevezablog)",
    "url": "https://prevezablog.blogspot.com/p/ke.html?m=1"
   },
   {
-   "title": "Η ελληνική ναυτική επιχείρηση στον Αμβρακικό κατά την παραμονή του Α΄ Βαλκανικού Πολέμου (Μεθ' Ορμής Ακαθέκτου)",
+   "title": "The Greek naval operation in the Ambracian Gulf on the eve of the First Balkan War (Meth' Ormis Akathektou)",
    "url": "https://methormisakathektou.blog/greek-history/%CE%B7-%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AE-%CE%BD%CE%B1%CF%85%CF%84%CE%B9%CE%BA%CE%AE-%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%B7-%CF%83%CF%84%CE%BF%CE%BD-%CE%B1%CE%BC/11/01/2025/"
   },
   {
-   "title": "Ι. Παλούμπης, Η δράση της Ναυτικής Μοίρας Ιονίου Πελάγους κατά τους Βαλκανικούς Πολέμους (Αιώνια Ελληνική Πίστη)",
+   "title": "I. Paloumbis, The action of the Ionian Sea Naval Squadron during the Balkan Wars (Aionia Elliniki Pisti)",
    "url": "https://aioniaellinikipisti.blogspot.com/2012/07/blog-post_2698.html"
   },
   {
-   "title": "Ι. Θ. Φακής, για τη Μοίρα του Ιονίου (navalhistory.gr)",
+   "title": "I. Th. Fakis, on the Ionian Squadron (navalhistory.gr)",
    "url": "https://navalhistory.gr/?p=28320"
   },
   {
-   "title": "ΓΕΣ/ΔΙΣ, Βαλκανικοί Πόλεμοι 1912–1913, συνοπτική στρατιωτική ιστορία (archive.org)",
+   "title": "Hellenic Army General Staff / Army History Directorate, The Balkan Wars 1912–1913, concise military history (archive.org)",
    "url": "https://archive.org/details/u-1912-1913"
   },
   {
-   "title": "Πρέβεζα (el.wikipedia), ενότητα «Ένταξη της Πρέβεζας στο Ελληνικό Κράτος»",
-   "url": "https://el.wikipedia.org/wiki/Πρέβεζα"
+   "title": "Preveza (el.wikipedia), section \"Incorporation of Preveza into the Greek State\"",
+   "url": "https://el.wikipedia.org/wiki/%CE%A0%CF%81%CE%AD%CE%B2%CE%B5%CE%B6%CE%B1"
   },
   {
    "title": "List of wrecked or lost ships of the Ottoman steam navy (en.wikipedia)",
@@ -3220,222 +3224,220 @@
    "url": "https://en.wikipedia.org/wiki/Battle_of_Pente_Pigadia"
   },
   {
-   "title": "Wikidata: τοποθεσίες σε ακτίνα 12 χλμ. από τη Νικόπολη (ερώτημα SPARQL, συντεταγμένες P625)",
+   "title": "Wikidata: locations within a 12 km radius of Nicopolis (SPARQL query, P625 coordinates)",
    "url": "https://query.wikidata.org/"
   }
  ],
- "date_notes": "Καμία διαφωνία με το events.json: το w1_nicopolis έχει 20 Οκτωβρίου 1912 π.η. (2 Νοεμβρίου ν.η.) και το w1_preveza 21 Οκτωβρίου π.η. (3 Νοεμβρίου ν.η.). Συμφωνούν η έκθεση Σπηλιάδη (όπως τη συνοψίζουν τα taneatismikrospilias24 και tapantareinews), το greekmilitaryvoice, το in.gr, ο Χ. Γκούβας (olympia.gr, prevezablog) και η συνοπτική ιστορία του ΓΕΣ («στις 20 τη Νικόπολη και στις 21 την Πρέβεζα»)· ο Trapmann (ν.η.) έχει τη μάχη στις 2 Νοεμβρίου, τη συμφωνία παράδοσης γύρω στα μεσάνυχτα 2/3 Νοεμβρίου και την είσοδο στις 3 Νοεμβρίου. Μικρές διαφορές μέσα στις δύο μέρες: αναχώρηση στις 03:00 (greekmilitaryvoice, κατά τον ανταποκριτή της «Εσπερινής») ή γύρω στις 05:00 (ημερολόγιο Μελά στον Trapmann)· τέλος της μάχης γύρω στις 14:00, όταν έπεσαν τα ερείπια (Μελάς· η έκθεση έχει την «κρίσιμη καμπή» στις 14:00), γύρω στις 15:00 (greekmilitaryvoice), παύση πυρός στις 17:00 (Μελάς)· πρωτόκολλο παράδοσης στις 03:00 της 21ης στη Νικόπολη (Γκούβας, greekmilitaryvoice, έκθεση), «μετά τα μεσάνυχτα» (in.gr), «γύρω στα μεσάνυχτα» (Trapmann), ενώ οι αναμνήσεις του Ι. Ρέντζου (prevezablog) έχουν σύσκεψη προκρίτων τα μεσάνυχτα στο Διοικητήριο· είσοδος στην Πρέβεζα στις 14:00 (έκθεση, in.gr· η φάλαγγα ξεκίνησε από τη Νικόπολη στις 12:45) ή το μεσημέρι (Γκούβας στο olympia.gr). Η αφήγηση κρατά τις 14:00. Το en.wiki (Battle of Pente Pigadia) γράφει ότι ο Στρατός της Ηπείρου επιτέθηκε στην Πρέβεζα στις 19 Οκτωβρίου· οι ελληνικές πηγές βάζουν στις 19 την απόφαση και την προσέγγιση και στις 20 τη μάχη, όπως στα βήματα 2–3. Οι κανονιοφόροι μπήκαν στον κόλπο τη νύχτα 3/4 Οκτωβρίου π.η., πριν από την κήρυξη του πολέμου στις 5 Οκτωβρίου π.η. (methormisakathektou.blog, Παλούμπης, ΓΕΣ)· ο Παλούμπης χρονολογεί τα πυρά των κανονιοφόρων υπέρ του Σπηλιάδη στις «21 Οκτωβρίου», προφανώς αντί για 20. Οθωμανικά σκάφη: ο κατάλογος του en.wiki για τα χαμένα οθωμανικά πλοία έχει τις κανονιοφόρους «αρ. 9» και «αρ. 10» βυθισμένες από τα πληρώματά τους στην Πρέβεζα στις 20 Οκτωβρίου 1912 (ταιριάζουν με τις δύο ατμακάτους της αφήγησης), αλλά το τορπιλοβόλο Antalya («Αττάλεια») βυθισμένο μετά την ιταλική επιδρομή της 29ης Σεπτεμβρίου 1911 και ανελκυσμένο από τους Έλληνες στις 29 Νοεμβρίου 1912. Οι ελληνικές ναυτικές πηγές (Παλούμπης, greekmilitaryvoice) το θέλουν να βυθίζεται από το πλήρωμά του στη Νικόπολη τον Οκτώβριο του 1912 και να ανελκύεται στις 7 Νοεμβρίου 1912 π.η., ως το ελληνικό «Νικόπολις». Η αφήγηση ακολουθεί τις ελληνικές πηγές και βάζει τη βύθισή του στο βήμα 5, χωρίς ώρα.",
- "notes": "Θέσεις. Τα «υψώματα Αγίου Κωνσταντίνου» (έκθεση Σπηλιάδη) και τα «Κονίσματα» (κείμενα που στηρίζονται στη ΔΙΣ) δεν βρέθηκαν σε τοπωνυμικό ευρετήριο· θεωρούνται μία ομάδα υψωμάτων βόρεια από το φυλάκιο της Φλάμπουρας, πάνω στον δρόμο Φιλιππιάδας–Πρέβεζας, και τοποθετούνται κατά προσέγγιση. Η οθωμανική γραμμή (μέτωπο 700 μ. σε αρχαία χαντάκια μπροστά από τα τείχη κατά την έκθεση· «ανάμεσα στα ερείπια της παλιάς ακρόπολης» κατά τον Trapmann) σχεδιάζεται σχηματικά στον ισθμό, λίγο βόρεια από την περιτειχισμένη πόλη. Οι οθωμανικές πυροβολαρχίες «Ανάληψη» και «Βρύση Πασά» δεν εντοπίστηκαν· δείχνονται ως μία μονάδα πυροβολικού μπροστά από τα χαρακώματα (η έκθεση: πέντε πεδινά πυροβόλα μπροστά από τα χαρακώματα), και στο ίδιο περίπου σημείο μπαίνουν τα ελληνικά πυροβόλα που έβαλαν «από την Ανάληψη» κατά του φρουρίου. Η «λίμνη» του Trapmann με τις οθωμανικές βενζινακάτους ταυτίζεται με τη λιμνοθάλασσα Μάζωμα (λίμνη κλεισμένη με φράγμα, με τον δρόμο να περνά από τη δυτική της άκρη)· οι ελληνικές πηγές λένε μόνο «από την πλευρά της θάλασσας» και ότι τα άλλα σκάφη κρύφτηκαν στον όρμο του Αγίου Σπυρίδωνα, που δεν εντοπίστηκε, γι' αυτό το βέλος της απόσυρσης είναι σύντομο και σχηματικό. Η απόσταση των 3.400 μ. είναι του Trapmann (3.700 γιάρδες)· ο Μελάς γράφει ότι η δεύτερη βολή κατέστρεψε μια ατμάκατο από 2.500 γιάρδες περίπου, και η έκθεση μιλά για δέκα περίπου βολές. Η «Αττάλεια» μπαίνει στον όρμο Βαθύ ελλείψει καλύτερης θέσης (η έκθεση: «ημιβυθισμένη στη Νικόπολη»). Το «ύψωμα 500 ποδών» του Trapmann, όπου χτυπήθηκαν τα άλογα, ταυτίζεται κατ' εικασία με τον λόφο του Μιχαλιτσίου (Μνημείο Οκταβιανού). Η διαδρομή των Ηπειρωτών από το Κανάλι είναι σχηματική (Trapmann: «από άλλο δρόμο, κατά μήκος της ακτής του Ιονίου»). Το βέλος της καταδίωξης δίνεται στον 10ο Λόχο μόνο ως αντιπρόσωπος των «ελληνικών τμημάτων» των πηγών· η διανυκτέρευση στη Νικόπολη συνάγεται από τη συνάντηση των προξένων με τον Δούλη και τον Σπηλιάδη εκεί και από την αναχώρηση της φάλαγγας από τη Νικόπολη στις 12:45 της επομένης. Πλευρά: η περίληψη της έκθεσης βάζει τους Κρητικούς δεξιά και «Ηπειρωτικά τμήματα» αριστερά· ο Trapmann έχει τους Κρητικούς να απλώνονται δεξιά για να ενωθούν με τους Ηπειρώτες, που ήρθαν από την ακτή του Ιονίου, και τα κείμενα της ΔΙΣ έχουν τους προσκόπους του Τζώρτζη να παίρνουν την πυροβολαρχία του όρμου του Μύτικα, στα δυτικά. Η αφήγηση ακολουθεί τον Trapmann και την κατάληψη του Μύτικα και βάζει τους Ηπειρώτες στο δυτικό (δεξί) πλευρό· η πυροβολαρχία τοποθετείται στον οικισμό Μύτικα. Ναυτικό: οι ναυτικές πηγές (greekmilitaryvoice, Παλούμπης, navalhistory.gr) γράφουν ότι οι κανονιοφόροι Α΄ και Δ΄ χτύπησαν τη Νικόπολη και την παράκτια πυροβολαρχία της στις 20 Οκτωβρίου, ενώ το ημερολόγιο του Μελά (Trapmann) λέει ότι οι κανονιοφόροι που είχαν υποσχεθεί δεν φάνηκαν· η θέση τους στον κόλπο είναι εκτίμηση. Τα πλοία του αποκλεισμού έξω από την Πρέβεζα («Άκτιον», «Αμβρακία», κανονιοφόρος Β΄, ατμομυοδρόμωνες Αλφειός, Πηνειός, Αχελώος, Ευρώτας) τοποθετούνται σχηματικά· το navalhistory.gr δίνει κυβερνήτη της Β΄ τον υποπλοίαρχο Ιωάννη Δεμέστιχα. Το οθωμανικό οχυρό «Χαμηδιέ», απέναντι από το οποίο στάθηκαν οι ατμομυοδρόμωνες στις 4 Οκτωβρίου, δεν εντοπίστηκε. Τα πυρά των κάστρων στις 20 Οκτωβρίου δείχνονται από τον Άγιο Ανδρέα και τον Άγιο Γεώργιο· οι πηγές λένε μόνο «οι πυροβολαρχίες των φρουρίων». Η χερσαία γραμμή της Πρέβεζας περνά από τον προμαχώνα της Βρυσούλας (Wikidata), ως προσέγγιση της τάφρου της πόλης. Αριθμοί: οθωμανική δύναμη 600 τακτικοί και 300 Αλβανοί (Trapmann), περίπου 600 τακτικοί με Τσάμηδες και ένοπλους κατοίκους, γύρω στους 1.000 συνολικά (έκθεση), περίπου 1.200 (κείμενα ΔΙΣ)· Ηπειρώτες 300 (Trapmann) ή περίπου 200 (ΔΙΣ)· ελληνικό πυροβολικό δύο πυροβολαρχίες υπό τον Χαβίνη (Χαβίκη σε ορισμένα κείμενα) και τον Μπούφη (έκθεση), έναντι «δύο πεδινών πυροβόλων» στον Trapmann. Ελληνικές απώλειες περίπου 10 νεκροί και 56 τραυματίες (κείμενα ΔΙΣ· στο κείμενο), 10 νεκροί και 59 τραυματίες (περίληψη έκθεσης), 11 νεκροί και 31 τραυματίες (Trapmann, κάρτα μάχης)· οθωμανικές περίπου 40 νεκροί (Trapmann), περίπου 30 νεκροί και 100 τραυματίες (έκθεση), πάνω από 150 νεκροί και τραυματίες (ΔΙΣ). Πυροβόλα της Νικόπολης: πέντε (έκθεση, Μελάς) ή τέσσερα (Trapmann). Αιχμάλωτοι: 810 με 58 αξιωματικούς, από τους οποίους 660 τακτικοί και 150 Τσάμηδες (έκθεση· ο Παλούμπης: 58 αξιωματικοί και 752 οπλίτες), 850 (Trapmann), περίπου 450 με 40 αξιωματικούς και 150 άτακτοι (in.gr)· προορισμός η Λευκάδα (έκθεση, Παλούμπης) ή η Κέρκυρα και ύστερα η Τουρκία (greekmilitaryvoice). Λάφυρα: περίπου 20 πυροβόλα, τα περισσότερα ορειβατικά, 2 πολυβόλα, 15.000 τουφέκια, 8.000 σακιά αλεύρι (ΔΙΣ)· τα τέσσερα πυροβόλα των 6 ιντσών είναι του Trapmann. Ο Σπηλιάδης είναι ταγματάρχης του Μηχανικού στις περισσότερες πηγές (Trapmann: «ταγματάρχης του επιτελείου»· el.wiki: «ταγματάρχης του ελληνικού επιτελείου»), συνταγματάρχης ή αξιωματικός ιππικού σε ορισμένα δημοσιεύματα. Το όνομα του Οθωμανού διοικητή (ταγματάρχης Μεχμέτ Ασάφ) προέρχεται μόνο από ελληνικές πηγές· δεν βρέθηκε τουρκική πηγή που να τον αναφέρει. Η οθωμανική φρουρά δείχνεται ως ένα τάγμα (Trapmann: το Σώμα Ιωαννίνων διέθεσε για την Πρέβεζα απόσπασμα ενός τάγματος). Το αγκυροβόλιο των οθωμανικών ατμακάτων κάτω από την πυροβολαρχία της Νικόπολης προέρχεται από το methormisakathektou.blog.",
  "roster": {
   "gr_gb_a": {
-   "full_el": "Κανονιοφόρος «Α΄» του Βασιλικού Ναυτικού",
-   "parent_el": "Μοίρα του Ιονίου (πλοίαρχος Ιωάννης Δαμιανός)",
-   "commander_el": "Υποπλοίαρχος Ν. Μακκάς, κυβερνήτης και αρχηγός των δύο κανονιοφόρων",
-   "origin_el": "Από τη Λευκάδα, όπου συγκεντρώθηκε η Μοίρα του Ιονίου από τις 22 Σεπτεμβρίου 1912. Μπήκε στον Αμβρακικό τη νύχτα 3/4 Οκτωβρίου, πριν από την κήρυξη του πολέμου.",
-   "role_el": "Με βάση τη Βόνιτσα προστάτευε τις μεταφορές του στρατού από την Αμφιλοχία προς την Άρτα, την Κόπραινα και το Μενίδι και κρατούσε κλεισμένα τα οθωμανικά σκάφη στην Πρέβεζα. Στις 20 Οκτωβρίου χτυπούσε από τον κόλπο την ακτή της Νικόπολης.",
-   "strength_el": "≈ 52 τόνοι, μήκος 22 μ.· ένα πυροβόλο των 149 χιλ. Μικρή κανονιοφόρος γαλλικής ναυπήγησης (1880–81)"
+   "full_en": "Gunboat \"A\" of the Royal Navy",
+   "parent_en": "Ionian Squadron (Captain Ioannis Damianos)",
+   "commander_en": "Lieutenant N. Makkas, captain and commander of the two gunboats",
+   "origin_en": "From Lefkada, where the Ionian Squadron had been assembling since 22 September 1912. It entered the Ambracian Gulf on the night of 3/4 October, before the declaration of war.",
+   "role_en": "Based at Vonitsa, she protected the army's transports from Amfilochia towards Arta, Kopraina and Menidi and kept the Ottoman vessels shut up in Preveza. On 20 October she shelled the Nicopolis shore from the gulf.",
+   "strength_en": "≈ 52 tons, length 22 m; one 149 mm gun. A small French-built gunboat (1880–81)"
   },
   "gr_gb_d": {
-   "full_el": "Κανονιοφόρος «Δ΄» του Βασιλικού Ναυτικού",
-   "parent_el": "Μοίρα του Ιονίου (πλοίαρχος Ιωάννης Δαμιανός)",
-   "commander_el": "Υποπλοίαρχος Κοσμάς Μπούμπουλης",
-   "origin_el": "Από τη Λευκάδα, βάση της Μοίρας του Ιονίου. Πέρασε στον Αμβρακικό μαζί με την «Α΄» τη νύχτα 3/4 Οκτωβρίου.",
-   "role_el": "Άραξε στη Βόνιτσα και φύλαγε με την «Α΄» τις μεταφορές μέσα στον κόλπο. Στις 20 Οκτωβρίου χτυπούσαν μαζί την ακτή της Νικόπολης και την παράκτια πυροβολαρχία της.",
-   "strength_el": "≈ 52 τόνοι, μήκος 22 μ.· ένα πυροβόλο των 149 χιλ. Ίδιου τύπου με την «Α΄», γαλλικής ναυπήγησης (1880–81)"
+   "full_en": "Gunboat \"D\" of the Royal Navy",
+   "parent_en": "Ionian Squadron (Captain Ioannis Damianos)",
+   "commander_en": "Lieutenant Kosmas Boumboulis",
+   "origin_en": "From Lefkada, base of the Ionian Squadron. She passed into the Ambracian Gulf with \"A\" on the night of 3/4 October.",
+   "role_en": "She anchored at Vonitsa and with \"A\" guarded the transports inside the gulf. On 20 October they shelled together the Nicopolis shore and its coastal battery.",
+   "strength_en": "≈ 52 tons, length 22 m; one 149 mm gun. Of the same type as \"A\", French-built (1880–81)"
   },
   "gr_aktion": {
-   "full_el": "Ατμοβάρις «Άκτιον», αρχηγίδα της Μοίρας του Ιονίου",
-   "parent_el": "Μοίρα του Ιονίου",
-   "commander_el": "Πλοίαρχος Ιωάννης Δαμιανός, αρχηγός της Μοίρας, με το σήμα του στο πλοίο",
-   "origin_el": "Από τη Λευκάδα, βάση της Μοίρας του Ιονίου από τις 22 Σεπτεμβρίου 1912.",
-   "role_el": "Τη νύχτα 3/4 Οκτωβρίου στεκόταν με την «Αμβρακία» 4.650 μέτρα από το κάστρο του Παντοκράτορα, με τα πυροβόλα στραμμένα πάνω του, για να καλύψει τις κανονιοφόρους. Ύστερα έμεινε στον αποκλεισμό έξω από την Πρέβεζα.",
-   "strength_el": "433 τόνοι, 12 κόμβοι· ένα πυροβόλο των 149 χιλ., τέσσερα των 47 χιλ. και δύο των 37 χιλ.· πλήρωμα 64 άνδρες. Ατμοβάρις τύπου Ρέντελ, ναυπηγημένη στο Λονδίνο το 1881"
+   "full_en": "Steam gunvessel \"Aktion\", flagship of the Ionian Squadron",
+   "parent_en": "Ionian Squadron",
+   "commander_en": "Captain Ioannis Damianos, commander of the Squadron, flying his pennant in the ship",
+   "origin_en": "From Lefkada, base of the Ionian Squadron from 22 September 1912.",
+   "role_en": "On the night of 3/4 October she stood with the \"Amvrakia\" 4,650 metres from the Pantokrator castle, with her guns trained on it, to cover the gunboats. Afterwards she remained on the blockade outside Preveza.",
+   "strength_en": "433 tons, 12 knots; one 149 mm gun, four 47 mm and two 37 mm; crew of 64. A Rendel-type gunvessel, built in London in 1881"
   },
   "gr_ambrakia": {
-   "full_el": "Ατμοβάρις «Αμβρακία»",
-   "parent_el": "Μοίρα του Ιονίου",
-   "origin_el": "Από τη Λευκάδα, βάση της Μοίρας του Ιονίου από τις 22 Σεπτεμβρίου 1912.",
-   "role_el": "Κάλυψε με το «Άκτιον» το πέρασμα των κανονιοφόρων τη νύχτα 3/4 Οκτωβρίου και φύλαγε τον αποκλεισμό. Στις 21 Οκτωβρίου μπήκε στο λιμάνι της Πρέβεζας με τον πλοίαρχο Δαμιανό και την κανονιοφόρο «Β΄».",
-   "strength_el": "433 τόνοι, 12 κόμβοι· ένα πυροβόλο των 149 χιλ. και δύο των 37 χιλ.· πλήρωμα 64 άνδρες. Αδελφή του «Ακτίου», ναυπηγημένη στο Λονδίνο το 1881"
+   "full_en": "Steam gunvessel \"Amvrakia\"",
+   "parent_en": "Ionian Squadron",
+   "origin_en": "From Lefkada, base of the Ionian Squadron from 22 September 1912.",
+   "role_en": "With the \"Aktion\" she covered the passage of the gunboats on the night of 3/4 October and kept the blockade. On 21 October she entered Preveza harbour with Captain Damianos and the gunboat \"B\".",
+   "strength_en": "433 tons, 12 knots; one 149 mm gun and two 37 mm; crew of 64. Sister of the \"Aktion\", built in London in 1881"
   },
   "gr_sweepers": {
-   "full_el": "Ατμομυοδρόμωνες «Αλφειός», «Πηνειός», «Αχελώος» και «Ευρώτας»",
-   "parent_el": "Μοίρα του Ιονίου",
-   "strength_el": "4 μικρά παλιά σκάφη",
-   "origin_el": "Από τη Λευκάδα, βάση της Μοίρας του Ιονίου.",
-   "role_el": "Τη νύχτα 3/4 Οκτωβρίου στάθηκαν απέναντι από το οθωμανικό οχυρό Χαμηδιέ, ενώ περνούσαν οι κανονιοφόροι. Ύστερα φύλαγαν τον αποκλεισμό έξω από την Πρέβεζα.",
-   "commander_el": "Αντιπλοίαρχος Κ. Γεωργαντάς, διοικητής των ατμομυοδρόμων (Παλούμπης· τον αναφέρει έτσι τον Νοέμβριο 1912)"
+   "full_en": "Steam sloops \"Alfeios\", \"Pineios\", \"Acheloos\" and \"Evrotas\"",
+   "parent_en": "Ionian Squadron",
+   "strength_en": "4 small old vessels",
+   "origin_en": "From Lefkada, base of the Ionian Squadron.",
+   "role_en": "On the night of 3/4 October they stood opposite the Ottoman Hamidiye fort while the gunboats passed. Afterwards they kept the blockade outside Preveza.",
+   "commander_en": "Commander K. Georgantas, commanding the steam sloops (Paloumbis; who refers to him thus in November 1912)"
   },
   "gr_aktio_fort": {
-   "full_el": "Ελληνική φρουρά του οχυρού του Ακτίου",
-   "origin_el": "Το Άκτιο, στη νότια πλευρά του στενού, απέναντι από την Πρέβεζα, ήταν ελληνικό από το 1881.",
-   "role_el": "Τη νύχτα 3/4 Οκτωβρίου έμεινε σε απόλυτη σιγή, για να μην προδώσει το πέρασμα των κανονιοφόρων μέσα από το στενό.",
-   "strength_el": "Για τη νύχτα 3/4 Οκτωβρίου δεν δίνεται αριθμός· μετά την απελευθέρωση της Πρέβεζας στάλθηκε στο Άκτιο φρουρά 30 ανδρών (έκθεση Σπηλιάδη)",
-   "parent_el": "Ελληνικός Στρατός· κατά την έκθεση του Σπηλιάδη στο Άκτιο υπήρχε Εθνοφρουρά, που μετά την απελευθέρωση της Πρέβεζας μεταφέρθηκε στη Σαλαώρα"
+   "full_en": "Greek garrison of the Aktion fort",
+   "origin_en": "Aktion, on the southern side of the strait opposite Preveza, had been Greek since 1881.",
+   "role_en": "On the night of 3/4 October it kept absolute silence, so as not to betray the passage of the gunboats through the strait.",
+   "strength_en": "No number is given for the night of 3/4 October; after the liberation of Preveza a garrison of 30 men was sent to Aktion (Spiliadis's report)",
+   "parent_en": "Hellenic Army; according to Spiliadis's report there was a National Guard unit at Aktion, which after the liberation of Preveza was moved to Salaora"
   },
   "tr_hq": {
-   "full_el": "Διοίκηση της φρουράς της Πρέβεζας",
-   "parent_el": "Σώμα Ιωαννίνων (Εσάτ πασάς)",
-   "commander_el": "Ταγματάρχης Μεχμέτ Ασάφ, φρούραρχος",
-   "strength_el": "Όλη η φρουρά: ≈ 600 τακτικοί και 300 άτακτοι (Τράπμαν), γύρω στους 1.000 (έκθεση Σπηλιάδη)",
-   "role_el": "Μετά την ήττα στη Νικόπολη διέταξε άμυνα «μέχρις ενός», αλλά πιεσμένος από τους προκρίτους και τους προξένους δέχτηκε να παραδοθεί. Το πρωτόκολλο υπογράφηκε στις 3 τα ξημερώματα της 21ης Οκτωβρίου και όλη η φρουρά αιχμαλωτίστηκε.",
-   "origin_el": "Η φρουρά της πόλης και των κάστρων της· ο πυρήνας της ήταν ένα τάγμα της 23ης Μεραρχίας, που το Σώμα Ιωαννίνων είχε αποσπάσει από τα Ιωάννινα (Τράπμαν), με ντόπιους Τσάμηδες άτακτους."
+   "full_en": "Command of the Preveza garrison",
+   "parent_en": "Ioannina Corps (Esat Pasha)",
+   "commander_en": "Major Mehmed Asaf, garrison commander",
+   "strength_en": "Whole garrison: ≈ 600 regulars and 300 irregulars (Trapmann), around 1,000 (Spiliadis's report)",
+   "role_en": "After the defeat at Nicopolis he ordered a defence \"to the last man\", but under pressure from the notables and the consuls he agreed to surrender. The protocol was signed at 3 a.m. on 21 October and the whole garrison was taken prisoner.",
+   "origin_en": "The garrison of the town and its castles; its core was one battalion of the 23rd Division, which the Ioannina Corps had detached from Ioannina (Trapmann), with local Cham irregulars."
   },
   "tr_bn": {
-   "full_el": "Τάγμα πεζικού της φρουράς της Πρέβεζας (κατά τον Τράπμαν το Ι Τάγμα του 69ου Συντάγματος)",
-   "parent_el": "23η Μεραρχία (Νιζάμ), Σώμα Ιωαννίνων",
-   "strength_el": "≈ 600 τακτικοί",
-   "origin_el": "Το Σώμα Ιωαννίνων είχε αποσπάσει ένα τάγμα της 23ης Μεραρχίας, της μόνιμης φρουράς των Ιωαννίνων, για να φρουρεί την Πρέβεζα.",
-   "role_el": "Κράτησε τα χαρακώματα μπροστά από τα τείχη της Νικόπολης ως τις 2 το μεσημέρι της 20ής Οκτωβρίου και έφυγε άτακτα στην Πρέβεζα. Στις 21 παραδόθηκε· οι 810 αιχμάλωτοι της φρουράς, με 58 αξιωματικούς, στάλθηκαν με πλοία στη Λευκάδα."
+   "full_en": "Infantry battalion of the Preveza garrison (according to Trapmann the I Battalion of the 69th Regiment)",
+   "parent_en": "23rd Division (Nizam), Ioannina Corps",
+   "strength_en": "≈ 600 regulars",
+   "origin_en": "The Ioannina Corps had detached one battalion of the 23rd Division, the standing garrison of Ioannina, to garrison Preveza.",
+   "role_en": "It held the trenches in front of the walls of Nicopolis until 2 in the afternoon of 20 October and fled in disorder to Preveza. On the 21st it surrendered; the 810 prisoners of the garrison, with 58 officers, were sent by ship to Lefkada."
   },
   "tr_attaleia": {
-   "full_el": "Τορπιλοβόλο «Αττάλεια» του Οθωμανικού Ναυτικού",
-   "strength_el": "≈ 145 τόνοι, ταχύτητα 20 μιλίων",
-   "origin_el": "Ναυλοχούσε στην Πρέβεζα όταν άρχισε ο πόλεμος.",
-   "role_el": "Έμεινε κλεισμένο στον κόλπο από τις κανονιοφόρους. Στις 20 Οκτωβρίου το βύθισε το πλήρωμά του για να μην πιαστεί· οι Έλληνες το ανέλκυσαν στις 7 Νοεμβρίου και το ονόμασαν «Νικόπολις».",
-   "parent_el": "Οθωμανικό Ναυτικό· ανήκε στο απόσπασμα της Πρέβεζας της οθωμανικής δύναμης κατά του λαθρεμπορίου και ήταν εκεί από τον Σεπτέμβριο 1911 (αγγλική Βικιπαίδεια)"
+   "full_en": "Torpedo boat \"Antalya\" of the Ottoman Navy",
+   "strength_en": "≈ 145 tons, speed 20 miles",
+   "origin_en": "She was stationed at Preveza when the war began.",
+   "role_en": "She remained shut up in the gulf by the gunboats. On 20 October her crew sank her to prevent capture; the Greeks raised her on 7 November and named her \"Nikopolis\".",
+   "parent_en": "Ottoman Navy; she belonged to the Preveza detachment of the Ottoman anti-smuggling force and had been there since September 1911 (English Wikipedia)"
   },
   "tr_launch1": {
-   "full_el": "Οπλισμένη ατμάκατος της φρουράς",
-   "strength_el": "Πολυβόλο Μαξίμ",
-   "role_el": "Ήταν αγκυροβολημένη κάτω από την πυροβολαρχία της Νικόπολης και στις 20 Οκτωβρίου χτυπούσε από τη λιμνοθάλασσα Μάζωμα το πλευρό των Ελλήνων. Γύρω στις 11 η πυροβολαρχία του Χαβίνη βρήκε τη δεξαμενή καυσίμου της και η ατμάκατος τινάχτηκε στον αέρα.",
-   "origin_el": "Μία από τις δύο οθωμανικές περιπολικές ατμακάτους της Πρέβεζας, οπλισμένες με πολυβόλα Μαξίμ (Τράπμαν).",
-   "parent_el": "Οθωμανικά περιπολικά σκάφη του λιμανιού της Πρέβεζας· στις 20 Οκτωβρίου πολέμησαν μαζί με τη φρουρά της πόλης"
+   "full_en": "Armed steam launch of the garrison",
+   "strength_en": "Maxim machine gun",
+   "role_en": "It was anchored below the Nicopolis battery and on 20 October fired from the Mazoma lagoon on the Greek flank. At about 11 Chavinis's battery hit its fuel tank and the launch blew up.",
+   "origin_en": "One of the two Ottoman patrol steam launches of Preveza, armed with Maxim machine guns (Trapmann).",
+   "parent_en": "Ottoman patrol craft of Preveza harbour; on 20 October they fought alongside the town garrison"
   },
   "tr_launch2": {
-   "full_el": "Οπλισμένη ατμάκατος της φρουράς",
-   "strength_el": "Πολυβόλο Μαξίμ",
-   "role_el": "Χτυπούσε με την πρώτη από τη λιμνοθάλασσα Μάζωμα. Όταν εκείνη ανατινάχτηκε αποσύρθηκε, και όταν έπεσαν τα ερείπια της Νικόπολης το πλήρωμα τη βούλιαξε.",
-   "origin_el": "Μία από τις δύο οθωμανικές περιπολικές ατμακάτους της Πρέβεζας, οπλισμένες με πολυβόλα Μαξίμ (Τράπμαν).",
-   "parent_el": "Οθωμανικά περιπολικά σκάφη του λιμανιού της Πρέβεζας· στις 20 Οκτωβρίου πολέμησαν μαζί με τη φρουρά της πόλης"
+   "full_en": "Armed steam launch of the garrison",
+   "strength_en": "Maxim machine gun",
+   "role_en": "It fired with the first from the Mazoma lagoon. When the other blew up it withdrew, and when the ruins of Nicopolis fell its crew scuttled it.",
+   "origin_en": "One of the two Ottoman patrol steam launches of Preveza, armed with Maxim machine guns (Trapmann).",
+   "parent_en": "Ottoman patrol craft of Preveza harbour; on 20 October they fought alongside the town garrison"
   },
   "tr_fort_andreas": {
-   "full_el": "Κάστρο του Αγίου Ανδρέα",
-   "parent_el": "Οχυρώσεις της Πρέβεζας",
-   "strength_el": "Τα κάστρα της Πρέβεζας είχαν όλα μαζί περίπου δώδεκα παλιά πυροβόλα Κρουπ, τέσσερα από αυτά των 6 ιντσών (Τράπμαν)",
-   "origin_el": "Οθωμανικό οχυρό που χτίστηκε λίγο μετά το 1701 και ενισχύθηκε από τον Αλή πασά το 1808.",
-   "role_el": "Το απόγευμα της 20ής Οκτωβρίου άνοιξε πυρ με τα άλλα κάστρα και σταμάτησε την καταδίωξη έξω από την πόλη. Στις 21 το παρέλαβε το ελληνικό ναυτικό άγημα."
+   "full_en": "Castle of St Andrew",
+   "parent_en": "Fortifications of Preveza",
+   "strength_en": "The castles of Preveza had between them about a dozen old Krupp guns, four of them 6-inch (Trapmann)",
+   "origin_en": "An Ottoman fort built shortly after 1701 and strengthened by Ali Pasha in 1808.",
+   "role_en": "On the afternoon of 20 October it opened fire with the other castles and halted the pursuit outside the town. On the 21st the Greek naval party took it over."
   },
   "tr_fort_georgios": {
-   "full_el": "Κάστρο του Αγίου Γεωργίου",
-   "parent_el": "Οχυρώσεις της Πρέβεζας",
-   "origin_el": "Χτίστηκε το 1807, στα χρόνια του Αλή πασά.",
-   "role_el": "Οι κανονιοφόροι πέρασαν σε 350 μέτρα από αυτό στις 2:40 της 4ης Οκτωβρίου. Το απόγευμα της 20ής έβαλε κατά των Ελλήνων που καταδίωκαν τους φυγάδες· στις 21 παραδόθηκε.",
-   "strength_el": "Τα κάστρα της Πρέβεζας είχαν όλα μαζί περίπου δώδεκα παλιά πυροβόλα Κρουπ, τέσσερα από αυτά των 6 ιντσών (Τράπμαν)"
+   "full_en": "Castle of St George",
+   "parent_en": "Fortifications of Preveza",
+   "origin_en": "Built in 1807, in the time of Ali Pasha.",
+   "role_en": "The gunboats passed 350 metres from it at 2:40 on 4 October. On the afternoon of the 20th it fired on the Greeks pursuing the fugitives; on the 21st it surrendered.",
+   "strength_en": "The castles of Preveza had between them about a dozen old Krupp guns, four of them 6-inch (Trapmann)"
   },
   "tr_fort_pantokrator": {
-   "full_el": "Κάστρο του Παντοκράτορα",
-   "parent_el": "Οχυρώσεις της Πρέβεζας",
-   "origin_el": "Χτίστηκε γύρω στο 1815, στα χρόνια του Αλή πασά.",
-   "role_el": "Φύλαγε την είσοδο του στενού. Τη νύχτα 3/4 Οκτωβρίου οι κανονιοφόροι πέρασαν μπροστά του με σβηστά φώτα, ενώ το «Άκτιον» και η «Αμβρακία» είχαν τα πυροβόλα στραμμένα πάνω του. Παραδόθηκε στις 21 Οκτωβρίου.",
-   "strength_el": "Τα κάστρα της Πρέβεζας είχαν όλα μαζί περίπου δώδεκα παλιά πυροβόλα Κρουπ, τέσσερα από αυτά των 6 ιντσών (Τράπμαν)"
+   "full_en": "Pantokrator castle",
+   "parent_en": "Fortifications of Preveza",
+   "origin_en": "Built around 1815, in the time of Ali Pasha.",
+   "role_en": "It guarded the entrance to the strait. On the night of 3/4 October the gunboats passed before it with lights extinguished, while the \"Aktion\" and \"Amvrakia\" had their guns trained on it. It surrendered on 21 October.",
+   "strength_en": "The castles of Preveza had between them about a dozen old Krupp guns, four of them 6-inch (Trapmann)"
   },
   "tr_skafidaki": {
-   "role_el": "Το τελευταίο οθωμανικό οχυρό μέσα στον κόλπο, κοντά στον Άγιο Θωμά· οι κανονιοφόροι το πέρασαν στις 3:40 της 4ης Οκτωβρίου, πριν φτάσουν στη Βόνιτσα.",
-   "parent_el": "Οχυρώσεις της Πρέβεζας"
+   "role_en": "The last Ottoman fort inside the gulf, near Agios Thomas; the gunboats passed it at 3:40 on 4 October, before reaching Vonitsa.",
+   "parent_en": "Fortifications of Preveza"
   },
   "gr_hq": {
-   "full_el": "Απόσπασμα Σπηλιάδη (διοίκηση)",
-   "parent_el": "Στρατός Ηπείρου (αντιστράτηγος Κωνσταντίνος Σαπουντζάκης)",
-   "commander_el": "Ταγματάρχης Παναγιώτης Σπηλιάδης· επιτελείς ο ίλαρχος Γαβριελάκης και ο ανθυπίλαρχος Γεώργιος Μελάς",
-   "strength_el": "Ένα τάγμα πεζικού, δύο πυροβολαρχίες, ≈ 300 Κρητικοί και 200–300 Ηπειρώτες εθελοντές",
-   "origin_el": "Συγκροτήθηκε στις 19 Οκτωβρίου, όταν οι Κρητικοί που έφτασαν στην Άρτα αντικατέστησαν στο μέτωπο του Ξηροβουνιού ένα τάγμα του 15ου Συντάγματος.",
-   "role_el": "Διοίκησε τη μάχη της Νικόπολης στις 20 Οκτωβρίου. Τη νύχτα δέχτηκε τους προξένους και υπέγραψε το πρωτόκολλο παράδοσης· στις 21 ο Σπηλιάδης μπήκε έφιππος πρώτος στην Πρέβεζα."
+   "full_en": "Spiliadis Detachment (command)",
+   "parent_en": "Army of Epirus (Lieutenant General Konstantinos Sapountzakis)",
+   "commander_en": "Major Panagiotis Spiliadis; staff officers Cavalry Captain Gavrielakis and Cavalry Second Lieutenant Georgios Melas",
+   "strength_en": "One infantry battalion, two batteries, ≈ 300 Cretan and 200–300 Epirote volunteers",
+   "origin_en": "Formed on 19 October, when the Cretans who had arrived at Arta relieved a battalion of the 15th Regiment on the Xirovouni front.",
+   "role_en": "He commanded the battle of Nicopolis on 20 October. During the night he received the consuls and signed the protocol of surrender; on the 21st Spiliadis was the first to enter Preveza, on horseback."
   },
   "gr_iii15": {
-   "full_el": "ΙΙΙ Τάγμα του 15ου Συντάγματος Πεζικού",
-   "parent_el": "15ο Σύνταγμα Πεζικού (αντισυνταγματάρχης Γεώργιος Πολυμενάκος), Στρατός Ηπείρου",
-   "commander_el": "Ταγματάρχης Δούλης",
-   "origin_el": "Το 15ο Σύνταγμα σχηματίστηκε στην επιστράτευση από τους πλεονάζοντες εφέδρους του 6ου Συντάγματος (Τράπμαν). Το τάγμα ήρθε από το μέτωπο του Ξηροβουνιού μέσω Φιλιππιάδας και Λούρου.",
-   "role_el": "Πήρε το κέντρο της επίθεσης πάνω στον δρόμο και γύρω στις 2 το μεσημέρι, με τρεις λόχους, έκανε την έφοδο στα ερείπια της Νικόπολης. Στις 21 Οκτωβρίου μπήκε πρώτο στην Πρέβεζα με τον 9ο, τον 10ο και τον 12ο Λόχο.",
-   "strength_el": "≈ 1.000 άνδρες (η κανονική σύνθεση ενός τάγματος)· κατά τον Τράπμαν είχε τέσσερις λόχους"
+   "full_en": "III Battalion of the 15th Infantry Regiment",
+   "parent_en": "15th Infantry Regiment (Lieutenant Colonel Georgios Polymenakos), Army of Epirus",
+   "commander_en": "Major Doulis",
+   "origin_en": "The 15th Regiment was formed at mobilisation from the surplus reservists of the 6th Regiment (Trapmann). The battalion came from the Xirovouni front by way of Filippiada and Louros.",
+   "role_en": "It took the centre of the attack on the road and at about 2 in the afternoon, with three companies, stormed the ruins of Nicopolis. On 21 October it was the first to enter Preveza, with the 9th, 10th and 12th Companies.",
+   "strength_en": "≈ 1,000 men (the normal establishment of a battalion); according to Trapmann it had four companies"
   },
   "gr_10coy": {
-   "full_el": "10ος Λόχος του ΙΙΙ/15 Τάγματος",
-   "parent_el": "ΙΙΙ/15 Τάγμα (ταγματάρχης Δούλης), 15ο Σύνταγμα Πεζικού",
-   "commander_el": "Λοχαγός Φιλιππόπουλος",
-   "role_el": "Ο Σπηλιάδης τον έριξε στην επίθεση μία ώρα μετά την έναρξη. Μετά την πτώση των ερειπίων ακολούθησε τους φυγάδες ως τις πύλες των οχυρώσεων της Πρέβεζας και την επομένη μπήκε στην πόλη με το τάγμα.",
-   "strength_el": "≈ 250 άνδρες (η κανονική σύνθεση ενός λόχου)",
-   "origin_el": "Λόχος του τάγματος του 15ου Συντάγματος που ελευθερώθηκε από το μέτωπο του Ξηροβουνιού στις 19 Οκτωβρίου και πέρασε στο απόσπασμα του Σπηλιάδη· το 15ο Σύνταγμα είχε στηθεί από τους πλεονάζοντες εφέδρους του 6ου Συντάγματος (Τράπμαν)."
+   "full_en": "10th Company of III/15 Battalion",
+   "parent_en": "III/15 Battalion (Major Doulis), 15th Infantry Regiment",
+   "commander_en": "Captain Filippopoulos",
+   "role_en": "Spiliadis committed it to the attack an hour after the start. After the fall of the ruins it followed the fugitives to the gates of the Preveza fortifications and the next day entered the town with the battalion.",
+   "strength_en": "≈ 250 men (the standard establishment of a company)",
+   "origin_en": "A company of the battalion of the 15th Regiment that was released from the Xirovouni front on 19 October and passed to Spiliadis's detachment; the 15th Regiment had been raised from the surplus reservists of the 6th Regiment (Trapmann)."
   },
   "gr_cretans": {
-   "full_el": "Σώμα Κρητικών εθελοντών του Κωνσταντίνου Μάνου",
-   "commander_el": "Κωνσταντίνος Μάνος· οπλαρχηγοί Δ. Μαλιντρέτος, Ε. Κλάδος και Π. Παρασκάκης",
-   "strength_el": "≈ 300 εθελοντές",
-   "origin_el": "Ο Μάνος, που είχε στήσει εθελοντικό σώμα και στον πόλεμο του 1897, αποβιβάστηκε με τους άνδρες του στην Κόπραινα στις 17 Οκτωβρίου 1912 και έφτασε στην Άρτα στις 19.",
-   "role_el": "Στα δεξιά της επίθεσης πέρασαν περίπου 800 μέτρα ακάλυπτο έδαφος και έδιωξαν τους Οθωμανούς από την άκρη των ερειπίων, με 14 τραυματίες· ο Μάνος χτυπήθηκε ελαφρά τρεις φορές. Γύρω στις 4 ύψωσαν τις σημαίες τους στις πυροβολαρχίες της Ανάληψης και της Βρύσης Πασά.",
-   "parent_el": "Απόσπασμα του ταγματάρχη Παναγιώτη Σπηλιάδη, Στρατός Ηπείρου"
+   "full_en": "Corps of Cretan volunteers of Konstantinos Manos",
+   "commander_en": "Konstantinos Manos; chieftains D. Malintretos, E. Klados and P. Paraskakis",
+   "strength_en": "≈ 300 volunteers",
+   "origin_en": "Manos, who had also raised a volunteer corps in the war of 1897, landed with his men at Kopraina on 17 October 1912 and reached Arta on the 19th.",
+   "role_en": "On the right of the attack they crossed about 800 metres of open ground and drove the Ottomans from the edge of the ruins, with 14 wounded; Manos was lightly hit three times. At about 4 they raised their flags on the batteries of Analipsi and Vrysi Pasha.",
+   "parent_en": "Detachment of Major Panagiotis Spiliadis, Army of Epirus"
   },
   "gr_scouts": {
-   "full_el": "Ηπειρώτες εθελοντές πρόσκοποι του Κώστα Τζώρτζη",
-   "commander_el": "Κώστας Τζώρτζης",
-   "strength_el": "200–300 εθελοντές",
-   "origin_el": "Ντόπιοι Ηπειρώτες εθελοντές.",
-   "role_el": "Κατέβηκαν χωριστά, από το Κανάλι προς την ακτή του Ιονίου, και χτυπούσαν ξανά και ξανά το οθωμανικό πλευρό. Στην έφοδο κατέλαβαν την πυροβολαρχία του όρμου του Μύτικα· μπήκαν στην Πρέβεζα μετά τις 4 της 21ης Οκτωβρίου.",
-   "parent_el": "Απόσπασμα του ταγματάρχη Παναγιώτη Σπηλιάδη, Στρατός Ηπείρου"
+   "full_en": "Epirote volunteer scouts of Kostas Tzortzis",
+   "commander_en": "Kostas Tzortzis",
+   "strength_en": "200–300 volunteers",
+   "origin_en": "Local Epirote volunteers.",
+   "role_en": "They descended separately, from Kanali towards the Ionian shore, and struck the Ottoman flank again and again. In the assault they seized the battery at Mytikas bay; they entered Preveza after 4 on 21 October.",
+   "parent_en": "Detachment of Major Panagiotis Spiliadis, Army of Epirus"
   },
   "gr_bat_chavinis": {
-   "full_el": "6η Πεδινή Πυροβολαρχία",
-   "parent_el": "Πυροβολικό του Στρατού Ηπείρου",
-   "commander_el": "Υπολοχαγός Χαβίνης",
-   "origin_el": "Οι πεδινές πυροβολαρχίες του Στρατού Ηπείρου είχαν στηθεί πρόχειρα από τα κέντρα εμπέδων (Τράπμαν).",
-   "role_el": "Στήθηκε πίσω από το πεζικό και γύρω στις 11, από περίπου 3.400 μέτρα, ανατίναξε με δέκα περίπου βολές μια οθωμανική ατμάκατο στη λιμνοθάλασσα. Στις 21 Οκτωβρίου ακολούθησε το ΙΙΙ/15 στην Πρέβεζα.",
-   "strength_el": "4 πυροβόλα (η κανονική σύνθεση μιας πυροβολαρχίας)· ο Τράπμαν δίνει σε όλη τη φάλαγγα του Σπηλιάδη μόνο 2 πεδινά πυροβόλα"
+   "full_en": "6th Field Battery",
+   "parent_en": "Artillery of the Army of Epirus",
+   "commander_en": "Lieutenant Chavinis",
+   "origin_en": "The field batteries of the Army of Epirus had been hastily formed from the depot centres (Trapmann).",
+   "role_en": "It took position behind the infantry and at about 11, from about 3,400 metres, blew up an Ottoman steam launch on the lagoon with some ten rounds. On 21 October it followed the III/15 to Preveza.",
+   "strength_en": "4 guns (the normal establishment of a battery); Trapmann gives the whole Spiliadis column only 2 field guns"
   },
   "gr_bat_boufis": {
-   "full_el": "Πυροβολαρχία του Μπούφη",
-   "parent_el": "Πυροβολικό του Στρατού Ηπείρου",
-   "commander_el": "Μπούφης",
-   "role_el": "Η δεύτερη πυροβολαρχία του αποσπάσματος στάθηκε με την πυροβολαρχία του Χαβίνη πίσω από το πεζικό και στήριξε την επίθεση της 20ής Οκτωβρίου.",
-   "strength_el": "4 πυροβόλα (η κανονική σύνθεση μιας πυροβολαρχίας)· ο Τράπμαν δίνει σε όλη τη φάλαγγα του Σπηλιάδη μόνο 2 πεδινά πυροβόλα",
-   "origin_el": "Μία από τις πεδινές πυροβολαρχίες του Στρατού Ηπείρου, που στήθηκαν πρόχειρα από μονάδες εμπέδων λίγες μέρες πριν από τον πόλεμο (Τράπμαν)· δόθηκε στο απόσπασμα του Σπηλιάδη για την Πρέβεζα."
+   "full_en": "Boufis's battery",
+   "parent_en": "Artillery of the Army of Epirus",
+   "commander_en": "Boufis",
+   "role_en": "The detachment's second battery took position with Chavinis's battery behind the infantry and supported the attack of 20 October.",
+   "strength_en": "4 guns (the normal establishment of a battery); Trapmann gives the whole Spiliadis column only 2 field guns",
+   "origin_en": "One of the field batteries of the Army of Epirus, hastily formed from depot units a few days before the war (Trapmann); it was given to Spiliadis's detachment for Preveza."
   },
   "gr_gb_b": {
-   "full_el": "Κανονιοφόρος «Β΄» του Βασιλικού Ναυτικού",
-   "parent_el": "Μοίρα του Ιονίου (πλοίαρχος Ιωάννης Δαμιανός)",
-   "commander_el": "Υποπλοίαρχος Ιωάννης Δεμέστιχας",
-   "origin_el": "Από τη Λευκάδα, βάση της Μοίρας του Ιονίου.",
-   "role_el": "Έμεινε στον αποκλεισμό έξω από το στενό της Πρέβεζας. Στις 21 Οκτωβρίου μπήκε με την «Αμβρακία» στο λιμάνι της πόλης.",
-   "strength_el": "≈ 52 τόνοι, μήκος 22 μ.· ένα πυροβόλο των 149 χιλ. Ίδιου τύπου με την «Α΄», γαλλικής ναυπήγησης (1880–81)"
+   "full_en": "Gunboat \"B\" of the Royal Navy",
+   "parent_en": "Ionian Squadron (Captain Ioannis Damianos)",
+   "commander_en": "Lieutenant Ioannis Demestichas",
+   "origin_en": "From Lefkada, base of the Ionian Squadron.",
+   "role_en": "She remained on the blockade outside the strait of Preveza. On 21 October she entered the town's harbour with the \"Amvrakia\".",
+   "strength_en": "≈ 52 tons, length 22 m; one 149 mm gun. Of the same type as \"A\", French-built (1880–81)"
   },
   "tr_outpost": {
-   "full_el": "Οθωμανικά φυλάκια στη Φλάμπουρα",
-   "parent_el": "Φρουρά της Πρέβεζας",
-   "role_el": "Τα ξημερώματα της 20ής Οκτωβρίου έφυγαν ύστερα από σύντομη συμπλοκή και υποχώρησαν περίπου ενάμισι χιλιόμετρο, πυροβολώντας χωρίς αποτέλεσμα, ως τη γραμμή της Νικόπολης. Διαλύθηκαν με την πτώση των ερειπίων."
+   "full_en": "Ottoman outposts at Flamboura",
+   "parent_en": "Preveza garrison",
+   "role_en": "At dawn on 20 October they left after a brief skirmish and retreated about one and a half kilometres, firing without effect, to the Nicopolis line. They broke up with the fall of the ruins."
   },
   "tr_chams": {
-   "full_el": "Τσάμηδες άτακτοι της φρουράς",
-   "parent_el": "Φρουρά της Πρέβεζας",
-   "strength_el": "≈ 300 (Τράπμαν)",
-   "origin_el": "Ντόπιοι μουσουλμάνοι Τσάμηδες, οπλισμένοι για να ενισχύσουν τη φρουρά.",
-   "role_el": "Πολέμησαν δίπλα στους τακτικούς στη γραμμή της Νικόπολης και έφυγαν στην Πρέβεζα. Στις 21 Οκτωβρίου 150 από αυτούς παραδόθηκαν μαζί με τη φρουρά."
+   "full_en": "Cham irregulars of the garrison",
+   "parent_en": "Preveza garrison",
+   "strength_en": "≈ 300 (Trapmann)",
+   "origin_en": "Local Muslim Chams, armed to reinforce the garrison.",
+   "role_en": "They fought beside the regulars on the Nicopolis line and fled to Preveza. On 21 October 150 of them surrendered with the garrison."
   },
   "tr_guns": {
-   "full_el": "Πεδινά πυροβόλα της γραμμής της Νικόπολης",
-   "parent_el": "Φρουρά της Πρέβεζας",
-   "strength_el": "5 πεδινά πυροβόλα (έκθεση Σπηλιάδη· 4 κατά τον Τράπμαν)",
-   "role_el": "Έβαλλαν μπροστά από τα χαρακώματα, από τις θέσεις της Ανάληψης και της Βρύσης Πασά. Έμειναν στους Έλληνες το απόγευμα της 20ής Οκτωβρίου, με πυρομαχικά και καμιά εικοσαριά σκηνές."
+   "full_en": "Field guns of the Nicopolis line",
+   "parent_en": "Preveza garrison",
+   "strength_en": "5 field guns (Spiliadis's report; 4 according to Trapmann)",
+   "role_en": "They fired from in front of the trenches, from the positions of Analipsi and Vrysi Pasha. They fell to the Greeks on the afternoon of 20 October, with ammunition and some twenty tents."
   },
   "tr_mytikas": {
-   "full_el": "Παράκτια πυροβολαρχία του όρμου του Μύτικα",
-   "parent_el": "Φρουρά της Πρέβεζας",
-   "role_el": "Κάλυπτε την ακτή του Ιονίου στα δυτικά της Νικόπολης. Την κατέλαβαν οι Ηπειρώτες πρόσκοποι του Τζώρτζη στην έφοδο του μεσημεριού της 20ής Οκτωβρίου."
+   "full_en": "Coastal battery at Mytikas bay",
+   "parent_en": "Preveza garrison",
+   "role_en": "It covered the Ionian shore west of Nicopolis. Tzortzis's Epirote scouts seized it in the midday assault of 20 October."
   },
   "gr_landing": {
-   "full_el": "Ναυτικό άγημα της Μοίρας του Ιονίου",
-   "parent_el": "Μοίρα του Ιονίου",
-   "commander_el": "Σημαιοφόρος Ρίτσος",
-   "origin_el": "Αποβιβάστηκε από τα πλοία που μπήκαν στο λιμάνι στις 21 Οκτωβρίου· ενισχύθηκε με στρατιώτες των εμπέδων και της Εθνοφυλακής (Παλούμπης).",
-   "role_el": "Ανέλαβε τη φρούρηση της πόλης και των κάστρων αμέσως μετά την παράδοση.",
-   "strength_el": "Άνδρες από την «Αμβρακία» και την κανονιοφόρο «Β΄», ενισχυμένοι με 100 άνδρες του Εμπέδου Ευζώνων (έκθεση Σπηλιάδη)"
+   "full_en": "Naval party of the Ionian Squadron",
+   "parent_en": "Ionian Squadron",
+   "commander_en": "Ensign Ritsos",
+   "origin_en": "It landed from the ships that entered harbour on 21 October; it was reinforced with soldiers of the depots and the National Guard (Paloumbis).",
+   "role_en": "It took over the guarding of the town and castles immediately after the surrender.",
+   "strength_en": "Men from the \"Amvrakia\" and the gunboat \"B\", reinforced with 100 men of the Evzone Depot (Spiliadis's report)"
   },
   "gr_sapountzakis": {
-   "full_el": "Αρχηγός του Στρατού Ηπείρου",
-   "commander_el": "Αντιστράτηγος Κωνσταντίνος Σαπουντζάκης",
-   "strength_el": "Ο Στρατός Ηπείρου: ≈ 10.500 άνδρες στην αρχή του πολέμου",
-   "origin_el": "Ήρθε στην Πρέβεζα το απόγευμα της 21ης Οκτωβρίου από την Άρτα, όπου είχε το στρατηγείο του.",
-   "role_el": "Παρέλαβε την παράδοση της πόλης. Η Πρέβεζα έγινε βάση ανεφοδιασμού του Στρατού Ηπείρου για τον αγώνα προς τα Ιωάννινα.",
-   "parent_el": "Ελληνικός Στρατός· ο Στρατός Ηπείρου ήταν χωριστός από τον Στρατό Θεσσαλίας του διαδόχου και έπαιρνε διαταγές απευθείας από το Υπουργείο Στρατιωτικών (ΓΕΣ)"
+   "full_en": "Commander of the Army of Epirus",
+   "commander_en": "Lieutenant General Konstantinos Sapountzakis",
+   "strength_en": "The Army of Epirus: ≈ 10,500 men at the start of the war",
+   "origin_en": "He came to Preveza on the afternoon of 21 October from Arta, where he had his headquarters.",
+   "role_en": "He received the surrender of the town. Preveza became a supply base of the Army of Epirus for the struggle towards Ioannina.",
+   "parent_en": "Hellenic Army; the Army of Epirus was separate from the Crown Prince's Army of Thessaly and took its orders directly from the Ministry of War (Army General Staff)"
   }
  }
 }

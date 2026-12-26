@@ -1,65 +1,65 @@
 /* bsunit.js (3.27): a unit of a battle story, clicked or tapped, opens its card beside it: what it is, who led it, how
    strong it was, where it came from (history/battle_stories/src: roster, researched), its state in this step, the move
-   it makes in this step (from, by, to, how far, and what it was: desc_el), and its course through the whole battle,
+   it makes in this step (from, by, to, how far, and what it was: desc_en), and its course through the whole battle,
    step by step (a dot per step; a click goes to that step). While the card is open the unit and its moves stand out,
    and a dashed trail shows where it has been since it came onto the field. The card follows the unit as the map moves
    and the steps change; it works the same over the 3D terrain (terrain3d.js gives it the unit's place on screen). */
 'use strict';
 
 const BU = {id: null, el: null, raf: 0, last: '', anchor: null};
-const BU_ECH = {army: 'Στρατιά', corps: 'Σώμα στρατού', division: 'Μεραρχία', brigade: 'Ταξιαρχία', regiment: 'Σύνταγμα',
-  battalion: 'Τάγμα', detachment: 'Απόσπασμα', group: 'Ομάδα', fort: 'Οχυρό', ship: 'Πλοίο'};
-const BU_TYPE = {infantry: 'πεζικό', cavalry: 'ιππικό', artillery: 'πυροβολικό', hq: 'στρατηγείο', fort: 'οχυρό', ship: 'πολεμικό πλοίο',
-  fleet: 'στόλος', irregulars: 'άτακτοι και εθελοντές', engineers: 'μηχανικό'};
-const BU_ST = {holding: 'Κρατά τη θέση του', advancing: 'Προχωρεί', attacking: 'Επιτίθεται', withdrawing: 'Υποχωρεί', reserve: 'Σε εφεδρεία',
-  firing: 'Βάλλει', besieged: 'Πολιορκείται', routed: 'Διαλύθηκε', surrendered: 'Παραδόθηκε'};
-const BU_MV = {advance: 'Προέλαση', attack: 'Επίθεση', withdrawal: 'Υποχώρηση', pursuit: 'Καταδίωξη', sortie: 'Έξοδος', landing: 'Απόβαση', feint: 'Αντιπερισπασμός'};
+const BU_ECH = {army: 'Army', corps: 'Corps', division: 'Division', brigade: 'Brigade', regiment: 'Regiment',
+  battalion: 'Battalion', detachment: 'Detachment', group: 'Group', fort: 'Fort', ship: 'Ship'};
+const BU_TYPE = {infantry: 'infantry', cavalry: 'cavalry', artillery: 'artillery', hq: 'headquarters', fort: 'fort', ship: 'warship',
+  fleet: 'fleet', irregulars: 'irregulars and volunteers', engineers: 'engineers'};
+const BU_ST = {holding: 'Holding its position', advancing: 'Advancing', attacking: 'Attacking', withdrawing: 'Withdrawing', reserve: 'In reserve',
+  firing: 'Firing', besieged: 'Besieged', routed: 'Routed', surrendered: 'Surrendered'};
+const BU_MV = {advance: 'Advance', attack: 'Attack', withdrawal: 'Withdrawal', pursuit: 'Pursuit', sortie: 'Sortie', landing: 'Landing', feint: 'Feint'};
 
-// what kind of unit, in words: «Σύνταγμα πεζικού», «Μεραρχία», «Οχυρό», «Πολεμικό πλοίο»
+// what kind of unit, in words: "Regiment", "Brigade · cavalry", "Fort", "Warship"
 function buKind(u){
   const e = BU_ECH[u.echelon], t = BU_TYPE[u.type];
   if (u.type === 'fort' || u.type === 'ship' || u.type === 'fleet') return t ? t[0].toUpperCase() + t.slice(1) : (e || '');
-  if (u.type === 'hq') return e ? `Στρατηγείο · ${e}` : 'Στρατηγείο';
+  if (u.type === 'hq') return e ? `Headquarters · ${e}` : 'Headquarters';
   if (e && t && u.type !== 'infantry') return `${e} · ${t}`;
   return e || (t ? t[0].toUpperCase() + t.slice(1) : '');
 }
-const buSideName = (t, k) => { const s = (t.sides || []).find(q => q.key === k); return (s && s.name_el) || ARMY_NAME[k] || k || ''; };
+const buSideName = (t, k) => { const s = (t.sides || []).find(q => q.key === k); return (s && s.name_en) || ARMY_NAME[k] || k || ''; };
 // the unit in each step of the story, and its moves there
 function buTrack(t, id){
   return t.steps.map(s => ({u: (s.units || []).find(q => q.id === id) || null, mv: (s.moves || []).filter(m => m.unit === id)}));
 }
 function buMoveHTML(m){
-  const kind = BU_MV[m.kind] || 'Κίνηση';
-  const km = m.km ? ` · ≈ ${m.km >= 10 ? Math.round(m.km) : String(m.km).replace('.', ',')} χλμ.` : '';
-  const route = m.from_el || m.to_el ? `<p class="uc-route">${m.from_el ? `<span>${esc(m.from_el)}</span>` : ''}${(m.via_el || []).map(v => `<i>μέσω</i><span>${esc(v)}</span>`).join('')}${m.to_el ? `<b aria-hidden="true">→</b><span>${esc(m.to_el)}</span>` : ''}</p>` : '';
-  return `<div class="uc-mv k-${esc(m.kind || 'advance')}"><div class="uc-mvh"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h12M11 5.5 15.5 10 11 14.5"/></svg>${esc(kind)}${km}</div>${route}${m.desc_el ? `<p class="uc-desc">${esc(m.desc_el)}</p>` : ''}</div>`;
+  const kind = BU_MV[m.kind] || 'Move';
+  const km = m.km ? ` · ≈ ${m.km >= 10 ? Math.round(m.km) : m.km} km` : '';
+  const route = m.from_en || m.to_en ? `<p class="uc-route">${m.from_en ? `<span>${esc(m.from_en)}</span>` : ''}${(m.via_en || []).map(v => `<i>by</i><span>${esc(v)}</span>`).join('')}${m.to_en ? `<b aria-hidden="true">→</b><span>${esc(m.to_en)}</span>` : ''}</p>` : '';
+  return `<div class="uc-mv k-${esc(m.kind || 'advance')}"><div class="uc-mvh"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h12M11 5.5 15.5 10 11 14.5"/></svg>${esc(kind)}${km}</div>${route}${m.desc_en ? `<p class="uc-desc">${esc(m.desc_en)}</p>` : ''}</div>`;
 }
 function buHTML(t, i, id){
   if (id.startsWith('w:')) return typeof w3HTML === 'function' ? w3HTML(t, i, id.slice(2)) : '';   // a fortification (works3d.js)
   const tr = buTrack(t, id), cur = tr[i].u; if (!cur) return '';
   const first = tr.findIndex(x => x.u), last = tr.length - 1 - [...tr].reverse().findIndex(x => x.u);
-  const r = (t.roster || {})[id] || {}, name = r.full_el || cur.name_el || '';
+  const r = (t.roster || {})[id] || {}, name = r.full_en || cur.name_en || '';
   const col = armyCol(cur.side) || '#666';
   const chips = [`<span class="uc-st st-${esc(cur.status || 'x')}">${esc(BU_ST[cur.status] || '')}</span>`];
-  if (first === i && i > 0) chips.push('<span class="uc-new">Φτάνει στο πεδίο σε αυτό το βήμα</span>');
-  else if (first === i && i === 0) chips.push('<span class="uc-old">Στο πεδίο από την αρχή</span>');
-  if (last === i && i < tr.length - 1) chips.push('<span class="uc-old">Τελευταία εμφάνιση</span>');
+  if (first === i && i > 0) chips.push('<span class="uc-new">Arrives on the field in this step</span>');
+  else if (first === i && i === 0) chips.push('<span class="uc-old">On the field from the start</span>');
+  if (last === i && i < tr.length - 1) chips.push('<span class="uc-old">Last seen here</span>');
   const row = (k, v) => v ? `<dt>${k}</dt><dd>${esc(v)}</dd>` : '';
-  const dl = row('Διοικητής', r.commander_el) + row('Δύναμη', r.strength_el) + row('Υπάγεται', r.parent_el) + row('Θέση', cur.at_el) + row('Προέλευση', r.origin_el);
+  const dl = row('Commander', r.commander_en) + row('Strength', r.strength_en) + row('Part of', r.parent_en) + row('Position', cur.at_en) + row('Raised in', r.origin_en);
   const mv = tr[i].mv.map(buMoveHTML).join('');
   // the whole battle: a dot per step (its state then; a ring when it moved), the current one marked
   const dots = tr.map((x, k) => x.u
-    ? `<button class="ut-d st-${esc(x.u.status || 'x')}${k === i ? ' on' : ''}${x.mv.length ? ' mv' : ''}" data-uc="go" data-i="${k}" title="${esc(`Βήμα ${k + 1}: ${BU_ST[x.u.status] || ''}${x.mv.length ? ' · ' + x.mv.map(m => (BU_MV[m.kind] || 'κίνηση').toLowerCase()).join(', ') : ''}`)}" aria-label="Βήμα ${k + 1}"></button>`
-    : `<span class="ut-d no" title="Βήμα ${k + 1}: δεν είναι στο πεδίο"></span>`).join('');
-  const span = first === last ? `Στο πεδίο μόνο στο βήμα ${first + 1}` : `Στο πεδίο στα βήματα ${first + 1}–${last + 1}`;
+    ? `<button class="ut-d st-${esc(x.u.status || 'x')}${k === i ? ' on' : ''}${x.mv.length ? ' mv' : ''}" data-uc="go" data-i="${k}" title="${esc(`Step ${k + 1}: ${BU_ST[x.u.status] || ''}${x.mv.length ? ' · ' + x.mv.map(m => (BU_MV[m.kind] || 'move').toLowerCase()).join(', ') : ''}`)}" aria-label="Step ${k + 1}"></button>`
+    : `<span class="ut-d no" title="Step ${k + 1}: not on the field"></span>`).join('');
+  const span = first === last ? `On the field in step ${first + 1} only` : `On the field in steps ${first + 1}–${last + 1}`;
   return `<header class="uc-h"><svg class="uc-sym" viewBox="-21 -19 42 34" aria-hidden="true"></svg>
       <div class="uc-tt"><b>${esc(name)}</b><span>${esc([buKind(cur), buSideName(t, cur.side)].filter(Boolean).join(' · '))}</span></div>
-      <button class="uc-x" data-uc="x" title="Κλείσιμο" aria-label="Κλείσιμο"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button></header>
+      <button class="uc-x" data-uc="x" title="Close" aria-label="Close"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button></header>
     <div class="uc-body" style="--c:${col}">
       <div class="uc-chips">${chips.join('')}</div>
       ${dl ? `<dl class="uc-dl">${dl}</dl>` : ''}
-      ${mv ? `<section class="uc-sec"><h4>Η κίνηση σε αυτό το βήμα</h4>${mv}</section>` : ''}
-      ${r.role_el ? `<section class="uc-sec"><h4>Στη μάχη</h4><p class="uc-role">${esc(r.role_el)}</p></section>` : ''}
+      ${mv ? `<section class="uc-sec"><h4>The move in this step</h4>${mv}</section>` : ''}
+      ${r.role_en ? `<section class="uc-sec"><h4>In the battle</h4><p class="uc-role">${esc(r.role_en)}</p></section>` : ''}
       ${buWorkLink(t, i, cur)}
       <section class="uc-sec uc-trk"><h4>${esc(span)}</h4><div class="ut-row">${dots}</div></section>
     </div>`;
@@ -68,7 +68,7 @@ function buHTML(t, i, id){
 function buWorkLink(t, i, u){
   if (typeof T3 === 'undefined' || !T3.on || !t.works || typeof w3State !== 'function') return '';
   const w = t.works.find(w => w.xy && w3State(w, i) && Math.hypot(w.xy[0] - u.xy[0], w.xy[1] - u.xy[1]) < Math.max(1.5, (w.size || 0) * .6));
-  return w ? `<button class="uc-wlink" data-uc="work" data-w="${esc(w.id)}"><svg viewBox="-21 -19 42 34" aria-hidden="true">${w3Glyph(w)}</svg><span>${esc(w.name_el)}</span><b aria-hidden="true">→</b></button>` : '';
+  return w ? `<button class="uc-wlink" data-uc="work" data-w="${esc(w.id)}"><svg viewBox="-21 -19 42 34" aria-hidden="true">${w3Glyph(w)}</svg><span>${esc(w.name_en)}</span><b aria-hidden="true">→</b></button>` : '';
 }
 function buEnsure(){
   if (BU.el) return BU.el;

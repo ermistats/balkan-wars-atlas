@@ -4,55 +4,55 @@
   {
    "id": "w_rozafa",
    "kind": "castle",
-   "name_el": "Κάστρο Ροζάφα",
+   "name_en": "Rozafa castle",
    "side": "turkish",
    "at": "rozafa",
    "shape": "irregular",
    "size_m": 320,
    "face_deg": 60,
    "material": "stone",
-   "built_el": "Παλιό κάστρο με τείχη της βενετικής και της οθωμανικής εποχής, πάνω στον βραχώδη λόφο νοτιοδυτικά της πόλης.",
-   "desc_el": "Το κάστρο της Σκόδρας, πάνω από τη συμβολή του Μπογιάνα και του Δρίνου. Η άμυνα της πολιορκίας στηριζόταν στα εξωτερικά υψώματα. Με τη συνθηκολόγηση ο Εσάτ πασάς παρέδωσε στην πύλη του τα κλειδιά στον διάδοχο Δανίλο, που ύψωσε τη μαυροβουνιανή σημαία.",
+   "built_en": "An old castle with walls of the Venetian and Ottoman periods, on the rocky hill south-west of the town.",
+   "desc_en": "Scutari castle, above the confluence of the Bojana and the Drin. The defence during the siege rested on the outer heights. At the capitulation Essad Pasha handed the keys at its gate to Crown Prince Danilo, who raised the Montenegrin flag.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε «χωρίς καταστροφή των αμυντικών έργων», όπως όριζε η συνθηκολόγηση· τα κλειδιά δόθηκαν στον Δανίλο στις 11 ή στις 12 Απριλίου."
+     "note_en": "Surrendered 'without destruction of the defensive works', as the capitulation stipulated; the keys were given to Danilo on 11 or 12 April."
     }
    ],
    "certain": true,
-   "src": "osm (Kalaja e Rozafës, way 319889243); JNA t.3 Предаја града; sr.wiki"
+   "src": "osm (Kalaja e Rozafës, way 319889243); JNA t.3 Predaja grada; sr.wiki"
   },
   {
    "id": "w_tar_592",
    "kind": "redoubt",
-   "name_el": "Έρεισμα 592 (Φεσάτ Τεπέ)",
+   "name_en": "Strongpoint 592 (Fesat Tepe)",
    "side": "turkish",
    "at": "tarabosh",
    "shape": "round",
    "size_m": 250,
    "face_deg": 270,
    "material": "mixed",
-   "guns_el": "Σε όλο τον τομέα: έξι όλμοι των 120 χιλ., έξι ταχυβόλα οβιδοβόλα των 120 χιλ., τέσσερα ταχυβόλα πεδινά των 75 χιλ., δύο ταχυβόλα ορειβατικά, έξι παλαιά πεδινά των 87 χιλ., ένας προβολέας και λόχοι πολυβόλων.",
-   "built_el": "Τα έργα του Ταραμπός άρχισαν τον Μάρτιο του 1911· το σχέδιο εγκρίθηκε τον Μάρτιο του 1912. Ήταν ημιτελή στην αρχή του πολέμου και συμπληρώθηκαν ως την ανακωχή.",
-   "garrison_el": "Περίπου 3.500 άνδρες σε όλο το Ταραμπός στις 9 Οκτωβρίου 1912· ένας λόχος φρουριακού μηχανικού.",
-   "desc_el": "Το κλειδί της άμυνας του Ταραμπός, στην κορυφή 592. Γύρω του κύκλος τεσσάρων χαρακωμάτων (5–8, το 8 το ισχυρότερο) και πιο μέσα ένα ακόμη στη δυτική πλαγιά. Χαρακώματα σκαμμένα στον βράχο, με τοιχία και σακιά άμμου. Άντεξε την έφοδο της 18ης Μαρτίου.",
+   "guns_en": "In the whole sector: six 120 mm mortars, six 120 mm quick-firing howitzers, four 75 mm quick-firing field guns, two quick-firing mountain guns, six old 87 mm field guns, a searchlight and machine-gun companies.",
+   "built_en": "The works of Tarabosh were begun in March 1911; the plan was approved in March 1912. They were unfinished at the start of the war and were completed by the time of the armistice.",
+   "garrison_en": "About 3,500 men on the whole of Tarabosh on 9 October 1912; one company of fortress engineers.",
+   "desc_en": "The key to the defence of Tarabosh, on summit 592. Around it a ring of four trenches (5–8, 8 the strongest) and further in one more on the western slope. Trenches dug in the rock, with low walls and sandbags. It withstood the assault of 18 March.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Κατά τους όρους της συνθηκολόγησης τα έργα του Ταραμπός εκκενώνονταν πρώτα, από τις 8 το πρωί της 10ης Απριλίου."
+     "note_en": "Under the terms of the capitulation the works of Tarabosh were evacuated first, from 8 in the morning of 10 April."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Систем одбране; Покушај ... да заузме Тарабош; Наступање Приморског одреда"
+   "src": "JNA t.3: Sistem odbrane; Pokušaj ... da zauzme Taraboš; Nastupanje Primorskog odreda"
   },
   {
    "id": "w_tar_mali",
    "kind": "redoubt",
-   "name_el": "Έρεισμα του Μικρού Ταραμπός",
+   "name_en": "Little Tarabosh strongpoint",
    "side": "turkish",
    "lon": 19.468,
    "lat": 42.04,
@@ -60,22 +60,22 @@
    "size_m": 120,
    "face_deg": 200,
    "material": "mixed",
-   "desc_el": "Έρεισμα πεζικού στην ανατολική, χαμηλότερη κορυφή του Ταραμπός, πάνω από τον Μπογιάνα. Ανήκε στη δεύτερη αμυντική γραμμή, μαζί με τον Τεπέ και το Μικρό Μπαρντάνιολτ. Στις βορειοανατολικές του πλαγιές υπήρχαν στρατώνες.",
+   "desc_en": "An infantry strongpoint on the eastern, lower summit of Tarabosh, above the Bojana. It belonged to the second defensive line, together with Tepe and Little Bardanjolt. On its north-eastern slopes there were barracks.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Систем одбране; sr.wiki (δεύτερη γραμμή)"
+   "src": "JNA t.3: Sistem odbrane; sr.wiki (second line)"
   },
   {
    "id": "w_tar_t1",
    "kind": "trench",
-   "name_el": "Ταραμπός: χαράκωμα αρ. 1",
+   "name_en": "Tarabosh: trench no. 1",
    "side": "turkish",
    "path": [
     [
@@ -91,22 +91,22 @@
      42.0492
     ]
    ],
-   "desc_el": "Το βορειοδυτικό χαράκωμα της πρώτης γραμμής του Μεγάλου Ταραμπός. Στις 18 Μαρτίου οι Μαυροβούνιοι το χτύπησαν πολλές φορές από το χαράκωμα 2 αλλά δεν το κράτησαν.",
+   "desc_en": "The north-western trench of the first line of Great Tarabosh. On 18 March the Montenegrins struck it several times from trench 2 but did not hold it.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Покушај ... да заузме Тарабош"
+   "src": "JNA t.3: Pokušaj ... da zauzme Taraboš"
   },
   {
    "id": "w_tar_t2",
    "kind": "trench",
-   "name_el": "Ταραμπός: χαράκωμα αρ. 2",
+   "name_en": "Tarabosh: trench no. 2",
    "side": "turkish",
    "path": [
     [
@@ -122,22 +122,22 @@
      42.0462
     ]
    ],
-   "desc_el": "Το δυτικό χαράκωμα της πρώτης γραμμής, με ένα συμπληρωματικό χαράκωμα βόρεια και ένα νότια. Εδώ χτύπησε το «Τάγμα του Θανάτου» του Πλάμενατς στις 18 Μαρτίου.",
+   "desc_en": "The western trench of the first line, with one supplementary trench to the north and one to the south. Here Plamenac's 'Battalion of Death' struck on 18 March.",
    "fate": [
     {
      "step": 8,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Πάρθηκε σε σύντομη μάχη σώμα με σώμα· οι Μαυροβούνιοι έχτισαν τοίχο ενός μέτρου απέναντι στο οθωμανικό όρυγμα επικοινωνίας και το κράτησαν ως την παράδοση, σε απόσταση 8–10 μ. από τους Οθωμανούς."
+     "note_en": "Taken in a short hand-to-hand fight; the Montenegrins built a wall one metre high facing the Ottoman communication trench and held it until the surrender, 8–10 m from the Ottomans."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Покушај ... да заузме Тарабош"
+   "src": "JNA t.3: Pokušaj ... da zauzme Taraboš"
   },
   {
    "id": "w_tar_t34",
    "kind": "trench",
-   "name_el": "Ταραμπός: χαρακώματα αρ. 3 και 4",
+   "name_en": "Tarabosh: trenches nos. 3 and 4",
    "side": "turkish",
    "path": [
     [
@@ -153,22 +153,22 @@
      42.0425
     ]
    ],
-   "desc_el": "Τα νοτιοδυτικά χαρακώματα της πρώτης γραμμής. Ένα ισχυρό όρυγμα επικοινωνίας τα ένωνε με το χαράκωμα 1. Στις 18 Μαρτίου οι Μαυροβούνιοι πήραν μόνο το συμπληρωματικό χαράκωμα ανάμεσα στο 2 και στο 3.",
+   "desc_en": "The south-western trenches of the first line. A strong communication trench linked them to trench 1. On 18 March the Montenegrins took only the supplementary trench between 2 and 3.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Покушај ... да заузме Тарабош"
+   "src": "JNA t.3: Pokušaj ... da zauzme Taraboš"
   },
   {
    "id": "w_tar_wire1",
    "kind": "wire",
-   "name_el": "Ταραμπός: πρώτη ζώνη συρματοπλέγματος",
+   "name_en": "Tarabosh: first wire belt",
    "side": "turkish",
    "path": [
     [
@@ -192,22 +192,22 @@
      42.0418
     ]
    ],
-   "desc_el": "Συρματόπλεγμα σε τέσσερις σειρές πασσάλων μπροστά στην πρώτη γραμμή. Τη νύχτα της 17ης προς 18η Μαρτίου ανιχνευτές προσπάθησαν να ανοίξουν διαδρόμους· την επομένη τους άνοιξαν εθελοντές με χειροβομβίδες.",
+   "desc_en": "Barbed wire on four rows of stakes in front of the first line. On the night of 17 to 18 March scouts tried to open lanes; the next day volunteers opened them with hand grenades.",
    "fate": [
     {
      "step": 8,
      "state": "damaged",
      "by": "montenegrin",
-     "note_el": "Ανοίχτηκαν διάδρομοι μπροστά στο χαράκωμα 2."
+     "note_en": "Lanes were opened in front of trench 2."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Покушај ... да заузме Тарабош"
+   "src": "JNA t.3: Pokušaj ... da zauzme Taraboš"
   },
   {
    "id": "w_tar_line2",
    "kind": "trench",
-   "name_el": "Ταραμπός: δεύτερη γραμμή (χαρακώματα 5–8)",
+   "name_en": "Tarabosh: second line (trenches 5–8)",
    "side": "turkish",
    "path": [
     [
@@ -255,22 +255,22 @@
      42.0475
     ]
    ],
-   "desc_el": "Τέσσερα χαρακώματα σε κύκλο γύρω από την κορυφή 592: το 5 έβλεπε νοτιοδυτικά, το 6 νοτιοανατολικά, το 7 ανατολικά και το 8, το μεγαλύτερο, δυτικά. Ενώνονταν με ορύγματα επικοινωνίας.",
+   "desc_en": "Four trenches in a ring around summit 592: 5 faced south-west, 6 south-east, 7 east and 8, the largest, west. They were linked by communication trenches.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Покушај ... да заузме Тарабош"
+   "src": "JNA t.3: Pokušaj ... da zauzme Taraboš"
   },
   {
    "id": "w_tar_wire2",
    "kind": "wire",
-   "name_el": "Ταραμπός: ζώνη συρματοπλέγματος 12 μέτρων",
+   "name_en": "Tarabosh: 12-metre wire belt",
    "side": "turkish",
    "path": [
     [
@@ -326,22 +326,22 @@
      42.04786
     ]
    ],
-   "desc_el": "Κυκλική ζώνη συρματοπλέγματος πλάτους 12 μ. μπροστά στη δεύτερη γραμμή. Το βράδυ της 18ης Μαρτίου ο Λούκα Γκόινιτς ανέφερε ότι δεν μπορούσε να ανοιχτεί με τα μέσα που υπήρχαν· εκεί σταμάτησε η έφοδος.",
+   "desc_en": "A circular belt of barbed wire 12 m wide in front of the second line. On the evening of 18 March Luka Gojnić reported that it could not be opened with the means available; there the assault halted.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Покушај ... да заузме Тарабош; sr.wiki"
+   "src": "JNA t.3: Pokušaj ... da zauzme Taraboš; sr.wiki"
   },
   {
    "id": "w_tar_north",
    "kind": "trench",
-   "name_el": "Ταραμπός: χαρακώματα της βόρειας πλαγιάς",
+   "name_en": "Tarabosh: north-slope trenches",
    "side": "turkish",
    "path": [
     [
@@ -365,29 +365,29 @@
      42.0525
     ]
    ],
-   "desc_el": "Διακεκομμένη γραμμή χαρακωμάτων στη βόρεια πλαγιά, προς τη λίμνη, που ένωνε τα ερείσματα και στηριζόταν ανατολικά στον Μπογιάνα. Συμπληρώθηκε μετά την κήρυξη του πολέμου και στην ανακωχή, με τηλεφωνική σύνδεση όλων των έργων.",
+   "desc_en": "A broken line of trenches on the northern slope, towards the lake, which linked the strongpoints and rested to the east on the Bojana. It was completed after the declaration of war and during the armistice, with a telephone link to all the works.",
    "from_step": 4,
    "fate": [
     {
      "step": 4,
      "state": "built",
      "by": "turkish",
-     "note_el": "Συμπληρώθηκε στην ανακωχή."
+     "note_en": "Completed during the armistice."
     },
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Радови на фортификациском уређивању"
+   "src": "JNA t.3 (velikirat.rs): Radovi na fortifikaciskom uređivanju"
   },
   {
    "id": "w_tar_south",
    "kind": "trench",
-   "name_el": "Ταραμπός: χαρακώματα της νότιας πλαγιάς",
+   "name_en": "Tarabosh: south-slope trenches",
    "side": "turkish",
    "path": [
     [
@@ -411,29 +411,29 @@
      42.0355
     ]
    ],
-   "desc_el": "Διακεκομμένη γραμμή στη νότια πλαγιά, την πιο επικίνδυνη πλευρά, απέναντι στην Όμπλικα, με μικρότερα κενά. Κατέληγε στον Μπογιάνα κοντά στις εκβολές του Δρίνου. Νότια της Σιρόκα προστέθηκαν χτιστά χαρακώματα.",
+   "desc_en": "A broken line on the southern slope, the most dangerous side, facing Oblika, with smaller gaps. It ended on the Bojana near the mouth of the Drin. South of Shirokë masonry trenches were added.",
    "from_step": 4,
    "fate": [
     {
      "step": 4,
      "state": "built",
      "by": "turkish",
-     "note_el": "Συμπληρώθηκε στην ανακωχή."
+     "note_en": "Completed during the armistice."
     },
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Радови на фортификациском уређивању"
+   "src": "JNA t.3 (velikirat.rs): Radovi na fortifikaciskom uređivanju"
   },
   {
    "id": "w_tar_batt",
    "kind": "battery",
-   "name_el": "Πυροβολεία του Μεγάλου Ταραμπός",
+   "name_en": "Great Tarabosh batteries",
    "side": "turkish",
    "lon": 19.4545,
    "lat": 42.0445,
@@ -441,23 +441,23 @@
    "size_m": 80,
    "face_deg": 250,
    "material": "mixed",
-   "guns_el": "Θέσεις για πυροβολαρχία όλμων των 120 χιλ., που άρχισαν τον Μάρτιο του 1911, και για τα άλλα πυροβόλα του τομέα.",
-   "desc_el": "Θέσεις πυροβολικού ανατολικά και νοτιοανατολικά της κορυφής 592, κοντά σε στρατώνα με καταφύγιο προβολέα. Τα πυροβόλα του Ταραμπός ήταν ο πρώτος στόχος του μαυροβουνιανού πυροβολικού της Μουριτσάνσκα Γκλάβιτσα.",
+   "guns_en": "Positions for a battery of 120 mm mortars, begun in March 1911, and for the other guns of the sector.",
+   "desc_en": "Artillery positions east and south-east of summit 592, near a barracks with a searchlight shelter. The guns of Tarabosh were the first target of the Montenegrin artillery on Muričanska Glavica.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκαν με τη συνθηκολόγηση· τα ταχυβόλα έφυγαν με τη φρουρά."
+     "note_en": "Surrendered with the capitulation; the quick-firers left with the garrison."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Систем одбране; Наступање Приморског одреда"
+   "src": "JNA t.3: Sistem odbrane; Nastupanje Primorskog odreda"
   },
   {
    "id": "w_me_tar_saps",
    "kind": "trench",
-   "name_el": "Μαυροβουνιανά προσεγγιστικά ορύγματα στο Ταραμπός",
+   "name_en": "Montenegrin saps on Tarabosh",
    "side": "montenegrin",
    "path": [
     [
@@ -473,48 +473,48 @@
      42.0474
     ]
    ],
-   "desc_el": "Ορύγματα προσέγγισης και καταφύγια που έσκαψαν οι ανιχνευτές του Παράλιου Αποσπάσματος δίπλα στα οθωμανικά έργα, μετά την αποτυχημένη απόπειρα της νύχτας 17/18 Μαρτίου. Από εδώ ξεκίνησε η έφοδος στο χαράκωμα 2.",
+   "desc_en": "Approach trenches and shelters dug by the scouts of the Littoral Detachment next to the Ottoman works, after the failed attempt of the night of 17/18 March. From here the assault on trench 2 set out.",
    "from_step": 8,
    "fate": [
     {
      "step": 8,
      "state": "built",
      "by": "montenegrin",
-     "note_el": "Σκάφτηκαν πριν από την έφοδο της 18ης Μαρτίου."
+     "note_en": "Dug before the assault of 18 March."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Покушај ... да заузме Тарабош"
+   "src": "JNA t.3: Pokušaj ... da zauzme Taraboš"
   },
   {
    "id": "w_brdica",
    "kind": "redoubt",
-   "name_el": "Οχυρό Μπρντίτσας",
+   "name_en": "Bërdica fort",
    "side": "turkish",
    "at": "brdica",
    "shape": "polygon",
    "size_m": 500,
    "face_deg": 190,
    "material": "mixed",
-   "guns_el": "Ένα ταχυβόλο πεδινό των 75 χιλ., δώδεκα παλαιά πεδινά των 87 χιλ., επτά ορειβατικά των 75 χιλ. και ένας προβολέας.",
-   "built_el": "Ο ισχυρότερος τομέας πριν από τον πόλεμο: πέντε ερείσματα στα χαμηλά υψώματα γύρω από την κορυφή, τα μόνα ημιμόνιμα έργα της Σκόδρας, με καταφύγια από πέτρινους τοίχους πάχους 1 μ., σιδερένιες δοκούς και 30 εκ. χώμα.",
-   "garrison_el": "Περίπου 3.000 άνδρες στις 9 Οκτωβρίου 1912· δύο λόχοι του 6ου Τάγματος Μηχανικού.",
-   "desc_el": "Νότια της πόλης, στη γωνία ανάμεσα στον Μπογιάνα και στον Δρίνο. Στη νυχτερινή σερβική επίθεση του τέλους Ιανουαρίου οι προβολείς και οι φωτοβολίδες φώτισαν τους επιτιθέμενους· πήραν για λίγο χαρακώματα και σπίτια κοντά στην εκκλησία της Μπελτόγια και τα έχασαν. Δεν έπεσε ποτέ με έφοδο.",
+   "guns_en": "One 75 mm quick-firing field gun, twelve old 87 mm field guns, seven 75 mm mountain guns and a searchlight.",
+   "built_en": "The strongest sector before the war: five strongpoints on the low heights around the summit, the only semi-permanent works of Scutari, with shelters of stone walls 1 m thick, iron beams and 30 cm of earth.",
+   "garrison_en": "About 3,000 men on 9 October 1912; two companies of the 6th Engineer Battalion.",
+   "desc_en": "South of the town, in the angle between the Bojana and the Drin. In the Serbian night attack at the end of January searchlights and flares lit up the attackers; they briefly took trenches and houses near the church of Beltoja and lost them. It never fell to assault.",
    "fate": [
     {
      "step": 10,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Οι οθωμανικές μονάδες έφυγαν το πρωί της 11ης Απριλίου περνώντας τον Δρίνο από γέφυρα με πλωτήρες· η γέφυρα Μπαχτσαλέκ, η μόνη σύνδεση της Μπρντίτσας με την πόλη, είχε καταστραφεί από μαυροβουνιανά πυρά."
+     "note_en": "The Ottoman units left on the morning of 11 April, crossing the Drin by a pontoon bridge; the Bahçallëk bridge, the only link between Bërdica and the town, had been destroyed by Montenegrin fire."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Систем одбране; Наступање Приморског одреда; Напад Приморских снага на Брдицу; osm (Kalaja e Beltojës)"
+   "src": "JNA t.3: Sistem odbrane; Nastupanje Primorskog odreda; Napad Primorskih snaga na Brdicu; osm (Kalaja e Beltojës)"
   },
   {
    "id": "w_brdica_wire",
    "kind": "wire",
-   "name_el": "Συρματοπλέγματα της Μπρντίτσας",
+   "name_en": "Bërdica wire",
    "side": "turkish",
    "path": [
     [
@@ -538,14 +538,14 @@
      42.0145
     ]
    ],
-   "desc_el": "Χωριστό συρματόπλεγμα τριών έως έξι σειρών πασσάλων κατά μήκος του μετώπου, με λάκκους-παγίδες που γέμιζαν νερό στις βροχές. Στην επίθεση του Ιανουαρίου οι Σέρβοι το έκοψαν σε οκτώ σημεία, αλλά τα περάσματα ήταν πολύ στενά.",
+   "desc_en": "A separate barbed-wire entanglement of three to six rows of stakes along the front, with trap pits that filled with water in the rains. In the January attack the Serbs cut it in eight places, but the gaps were too narrow.",
    "certain": false,
-   "src": "JNA t.3: Систем одбране; Радови на фортификациском уређивању; sr.wiki"
+   "src": "JNA t.3: Sistem odbrane; Radovi na fortifikaciskom uređivanju; sr.wiki"
   },
   {
    "id": "w_brdica_bojana",
    "kind": "trench",
-   "name_el": "Χαρακώματα της κοιλάδας του Μπογιάνα",
+   "name_en": "Bojana valley trenches",
    "side": "turkish",
    "path": [
     [
@@ -561,29 +561,29 @@
      42.0205
     ]
    ],
-   "desc_el": "Δύο γραμμές που σκάφτηκαν στη διάρκεια του πολέμου στην αριστερή όχθη του Μπογιάνα: η κύρια στο χριστιανικό νεκροταφείο, στην πλαγιά βορειοδυτικά της κορυφής της Μπρντίτσας, και μια γραμμή προφυλακών 700 μ. νοτιότερα, με πυκνό συρματόπλεγμα.",
+   "desc_en": "Two lines dug during the war on the left bank of the Bojana: the main one at the Christian cemetery, on the slope north-west of the Bërdica summit, and a line of outposts 700 m further south, with dense barbed wire.",
    "from_step": 4,
    "fate": [
     {
      "step": 4,
      "state": "built",
      "by": "turkish",
-     "note_el": "Σκάφτηκαν στη διάρκεια του πολέμου· ο ακριβής χρόνος δεν δίνεται."
+     "note_en": "Dug during the war; the exact time is not given."
     },
     {
      "step": 10,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Εγκαταλείφθηκαν με την αποχώρηση της φρουράς."
+     "note_en": "Abandoned with the departure of the garrison."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Радови на фортификациском уређивању"
+   "src": "JNA t.3 (velikirat.rs): Radovi na fortifikaciskom uređivanju"
   },
   {
    "id": "w_vukatane",
    "kind": "trench",
-   "name_el": "Θέσεις στους λόφους του Βουκατάνε",
+   "name_en": "Positions on the Bukatanë hills",
    "side": "turkish",
    "path": [
     [
@@ -599,22 +599,22 @@
      42.0245
     ]
    ],
-   "desc_el": "Κατά την αλβανική ιστοριογραφία η πρώτη αμυντική γραμμή περνούσε από τις πλαγιές του Ταραμπός και τους λόφους της Μπρντίτσας και του Βουκατάνε, βόρεια του Δρίνου. Τα έργα εδώ δεν περιγράφονται.",
+   "desc_en": "According to Albanian historiography the first defensive line ran along the slopes of Tarabosh and the hills of Bërdica and Bukatanë, north of the Drin. The works here are not described.",
    "fate": [
     {
      "step": 9,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Στις θέσεις της παράδοσης το Βουκατάνε το κρατούσαν οι Σέρβοι· πότε το πήραν δεν είναι γνωστό."
+     "note_en": "In the positions at the surrender Bukatanë was held by the Serbs; when they took it is not known."
     }
    ],
    "certain": false,
-   "src": "Ali Hasani, balkanweb.com; E. Varfi κατά G. Berri"
+   "src": "Ali Hasani, balkanweb.com; E. Varfi according to G. Berri"
   },
   {
    "id": "w_shtoj_line",
    "kind": "trench",
-   "name_el": "Γραμμή του Στόι",
+   "name_en": "Stoj line",
    "side": "turkish",
    "path": [
     [
@@ -642,24 +642,24 @@
      42.0962
     ]
    ],
-   "guns_el": "Δεκαέξι πυροβόλα: δώδεκα παλαιά πεδινά των 87 χιλ. και τέσσερα ταχυβόλα πεδινά των 75 χιλ., σε θέσεις 500–800 μ. πίσω από τη γραμμή.",
-   "garrison_el": "Δύο τάγματα νιζάμ (1/70, 1/51), τρία τάγματα ρεντίφ, ένα τάγμα μουσταφίζ, εθελοντές της Σκόδρας και των ορεινών, ένας λόχος πολυβόλων και ένας λόχος μηχανικού.",
-   "desc_el": "Ο κάμπος ανάμεσα στη λίμνη και στον Κίρι, περίπου 4 χλμ. βόρεια της πόλης. Έξι κλειστά κυκλικά ερείσματα ενώνονταν με τεθλασμένα χαρακώματα, πίσω από συρματόπλεγμα. Στις 16 Οκτωβρίου δέκα μαυροβουνιανά τάγματα αποκρούστηκαν μπροστά στο Γκόλεμ.",
+   "guns_en": "Sixteen guns: twelve old 87 mm field guns and four 75 mm quick-firing field guns, in positions 500–800 m behind the line.",
+   "garrison_en": "Two Nizam battalions (1/70, 1/51), three redif battalions, one mustahfız battalion, volunteers from Scutari and from the highlands, a machine-gun company and an engineer company.",
+   "desc_en": "The plain between the lake and the Kiri, about 4 km north of the town. Six closed circular strongpoints were linked by zigzag trenches, behind barbed wire. On 16 October ten Montenegrin battalions were repulsed before Golem.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Εκκενώθηκε τρίτη, μετά το Ταραμπός και το Μικρό Μπαρντάνιολτ, στις 10 Απριλίου."
+     "note_en": "Evacuated third, after Tarabosh and Little Bardanjolt, on 10 April."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Систем одбране; Напад Зетског одреда на Штој; Durham"
+   "src": "JNA t.3: Sistem odbrane; Napad Zetskog odreda na Štoj; Durham"
   },
   {
    "id": "w_shtoj_1",
    "kind": "redoubt",
-   "name_el": "Έρεισμα αρ. 1 του Στόι",
+   "name_en": "Stoj strongpoint no. 1",
    "side": "turkish",
    "lon": 19.4887,
    "lat": 42.10273,
@@ -667,22 +667,22 @@
    "size_m": 60,
    "face_deg": 0,
    "material": "earth",
-   "desc_el": "Κλειστό κυκλικό έρεισμα πεζικού της γραμμής του Στόι, με χαμηλό στηθαίο καμουφλαρισμένο με χλοοτάπητα και θάμνους. Το δυτικότερο έρεισμα, το μόνο χωρίς συρματόπλεγμα γύρω του.",
+   "desc_en": "A closed circular infantry strongpoint of the Stoj line, with a low parapet camouflaged with turf and bushes. The westernmost strongpoint, the only one without barbed wire around it.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Систем одбране"
+   "src": "JNA t.3 (velikirat.rs): Sistem odbrane"
   },
   {
    "id": "w_shtoj_2",
    "kind": "redoubt",
-   "name_el": "Έρεισμα αρ. 2 του Στόι",
+   "name_en": "Stoj strongpoint no. 2",
    "side": "turkish",
    "lon": 19.4982,
    "lat": 42.10566,
@@ -690,22 +690,22 @@
    "size_m": 60,
    "face_deg": 0,
    "material": "earth",
-   "desc_el": "Κλειστό κυκλικό έρεισμα πεζικού της γραμμής του Στόι, με χαμηλό στηθαίο καμουφλαρισμένο με χλοοτάπητα και θάμνους. Ένα από τα δύο ερείσματα με τελειωμένα καταφύγια, σκεπασμένα με λαμαρίνες, σιδερένιες πλάκες και σακιά άμμου.",
+   "desc_en": "A closed circular infantry strongpoint of the Stoj line, with a low parapet camouflaged with turf and bushes. One of the two strongpoints with finished shelters, roofed with corrugated sheets, iron plates and sandbags.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Систем одбране"
+   "src": "JNA t.3 (velikirat.rs): Sistem odbrane"
   },
   {
    "id": "w_shtoj_3",
    "kind": "redoubt",
-   "name_el": "Έρεισμα αρ. 3 του Στόι",
+   "name_en": "Stoj strongpoint no. 3",
    "side": "turkish",
    "lon": 19.50849,
    "lat": 42.10422,
@@ -713,22 +713,22 @@
    "size_m": 60,
    "face_deg": 0,
    "material": "earth",
-   "desc_el": "Κλειστό κυκλικό έρεισμα πεζικού της γραμμής του Στόι, με χαμηλό στηθαίο καμουφλαρισμένο με χλοοτάπητα και θάμνους. Περίπου 600 μ. νότια του υπήρχε θέση πυροβολικού. Συρματόπλεγμα έκλεινε και το κενό προς το δεύτερο έρεισμα.",
+   "desc_en": "A closed circular infantry strongpoint of the Stoj line, with a low parapet camouflaged with turf and bushes. About 600 m south of it there was an artillery position. Barbed wire also closed the gap to the second strongpoint.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Систем одбране"
+   "src": "JNA t.3 (velikirat.rs): Sistem odbrane"
   },
   {
    "id": "w_shtoj_4",
    "kind": "redoubt",
-   "name_el": "Έρεισμα αρ. 4 του Στόι",
+   "name_en": "Stoj strongpoint no. 4",
    "side": "turkish",
    "lon": 19.51841,
    "lat": 42.10171,
@@ -736,22 +736,22 @@
    "size_m": 60,
    "face_deg": 0,
    "material": "earth",
-   "desc_el": "Κλειστό κυκλικό έρεισμα πεζικού της γραμμής του Στόι, με χαμηλό στηθαίο καμουφλαρισμένο με χλοοτάπητα και θάμνους. Περίπου 800 μ. νοτιοδυτικά του υπήρχε θέση πυροβολικού.",
+   "desc_en": "A closed circular infantry strongpoint of the Stoj line, with a low parapet camouflaged with turf and bushes. About 800 m south-west of it there was an artillery position.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Систем одбране"
+   "src": "JNA t.3 (velikirat.rs): Sistem odbrane"
   },
   {
    "id": "w_shtoj_5",
    "kind": "redoubt",
-   "name_el": "Έρεισμα αρ. 5 του Στόι",
+   "name_en": "Stoj strongpoint no. 5",
    "side": "turkish",
    "lon": 19.52833,
    "lat": 42.09919,
@@ -759,22 +759,22 @@
    "size_m": 60,
    "face_deg": 0,
    "material": "earth",
-   "desc_el": "Κλειστό κυκλικό έρεισμα πεζικού της γραμμής του Στόι, με χαμηλό στηθαίο καμουφλαρισμένο με χλοοτάπητα και θάμνους. Ένα από τα δύο ερείσματα με τελειωμένα καταφύγια, σκεπασμένα με λαμαρίνες, σιδερένιες πλάκες και σακιά άμμου.",
+   "desc_en": "A closed circular infantry strongpoint of the Stoj line, with a low parapet camouflaged with turf and bushes. One of the two strongpoints with finished shelters, roofed with corrugated sheets, iron plates and sandbags.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Систем одбране"
+   "src": "JNA t.3 (velikirat.rs): Sistem odbrane"
   },
   {
    "id": "w_shtoj_6",
    "kind": "redoubt",
-   "name_el": "Έρεισμα αρ. 6 του Στόι",
+   "name_en": "Stoj strongpoint no. 6",
    "side": "turkish",
    "lon": 19.53837,
    "lat": 42.09699,
@@ -782,22 +782,22 @@
    "size_m": 60,
    "face_deg": 0,
    "material": "earth",
-   "desc_el": "Κλειστό κυκλικό έρεισμα πεζικού της γραμμής του Στόι, με χαμηλό στηθαίο καμουφλαρισμένο με χλοοτάπητα και θάμνους. Το ανατολικότερο έρεισμα· ένα χαράκωμα σε βραχώδες έδαφος το ένωνε με το ανάχωμα του Κίρι.",
+   "desc_en": "A closed circular infantry strongpoint of the Stoj line, with a low parapet camouflaged with turf and bushes. The easternmost strongpoint; a trench in rocky ground linked it to the Kiri embankment.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Систем одбране"
+   "src": "JNA t.3 (velikirat.rs): Sistem odbrane"
   },
   {
    "id": "w_shtoj_wire",
    "kind": "wire",
-   "name_el": "Συρματόπλεγμα του Στόι",
+   "name_en": "Stoj barbed wire",
    "side": "turkish",
    "path": [
     [
@@ -825,14 +825,14 @@
      42.09726
     ]
    ],
-   "desc_el": "Έξι έως δέκα σειρές πασσάλων γύρω από τα ερείσματα 2–6 και μπροστά στα χαρακώματα που τα ένωναν. Στην ανακωχή η ζώνη συμπληρώθηκε σε όλο το μέτωπο.",
+   "desc_en": "Six to ten rows of stakes around strongpoints 2–6 and in front of the trenches that linked them. During the armistice the belt was completed along the whole front.",
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Систем одбране"
+   "src": "JNA t.3 (velikirat.rs): Sistem odbrane"
   },
   {
    "id": "w_shtoj_line2",
    "kind": "trench",
-   "name_el": "Δεύτερη γραμμή του Στόι",
+   "name_en": "Stoj second line",
    "side": "turkish",
    "path": [
     [
@@ -856,29 +856,29 @@
      42.09594
     ]
    ],
-   "desc_el": "Συνεχές χαράκωμα 350–400 μ. νότια, από το δεύτερο ως το πέμπτο έρεισμα, με χαρακώματα εφεδρείας και ορύγματα επικοινωνίας σε ζιγκ ζαγκ. Σκάφτηκε στην ανακωχή.",
+   "desc_en": "A continuous trench 350–400 m to the south, from the second to the fifth strongpoint, with reserve trenches and zigzag communication trenches. Dug during the armistice.",
    "from_step": 4,
    "fate": [
     {
      "step": 4,
      "state": "built",
      "by": "turkish",
-     "note_el": "Σκάφτηκε στην ανακωχή."
+     "note_en": "Dug during the armistice."
     },
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Радови на фортификациском уређивању"
+   "src": "JNA t.3 (velikirat.rs): Radovi na fortifikaciskom uređivanju"
   },
   {
    "id": "w_shtoj_lake",
    "kind": "redoubt",
-   "name_el": "Έρεισμα στην όχθη της λίμνης",
+   "name_en": "Lake-shore strongpoint",
    "side": "turkish",
    "lon": 19.4828,
    "lat": 42.1003,
@@ -886,29 +886,29 @@
    "size_m": 60,
    "face_deg": 330,
    "material": "earth",
-   "desc_el": "Νέο έρεισμα που χτίστηκε στην ανακωχή στην όχθη της λίμνης, για να κλείσει το δυτικό άκρο της γραμμής του Στόι· από τη λίμνη την πλευρά αυτή κάλυπταν και τρεις οθωμανικές κανονιοφόροι.",
+   "desc_en": "A new strongpoint built during the armistice on the lake shore, to close the western end of the Stoj line; from the lake three Ottoman gunboats also covered this side.",
    "from_step": 4,
    "fate": [
     {
      "step": 4,
      "state": "built",
      "by": "turkish",
-     "note_el": "Χτίστηκε στην ανακωχή."
+     "note_en": "Built during the armistice."
     },
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Радови на фортификациском уређивању"
+   "src": "JNA t.3 (velikirat.rs): Radovi na fortifikaciskom uređivanju"
   },
   {
    "id": "w_shtoj_batt",
    "kind": "battery",
-   "name_el": "Πυροβολεία βορειοανατολικά του Γκόλεμ",
+   "name_en": "Batteries north-east of Golem",
    "side": "turkish",
    "lon": 19.529,
    "lat": 42.0952,
@@ -916,22 +916,22 @@
    "size_m": 60,
    "face_deg": 10,
    "material": "earth",
-   "desc_el": "Μία από τις τρεις θέσεις πυροβολικού που χτίστηκαν 500–800 μ. πίσω από τη γραμμή του Στόι, περίπου 500 μ. βορειοανατολικά του χωριού Γκόλεμ. Οι άλλες δύο ήταν νότια και νοτιοδυτικά του τρίτου και του τέταρτου ερείσματος.",
+   "desc_en": "One of the three artillery positions built 500–800 m behind the Stoj line, about 500 m north-east of the village of Golem. The other two were south and south-west of the third and fourth strongpoints.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Систем одбране; Напад Зетског одреда на Штој"
+   "src": "JNA t.3: Sistem odbrane; Napad Zetskog odreda na Štoj"
   },
   {
    "id": "w_kiri_wall",
    "kind": "wall",
-   "name_el": "Ανάχωμα και χαράκωμα της δεξιάς όχθης του Κίρι",
+   "name_en": "Kiri right-bank embankment and trench",
    "side": "turkish",
    "material": "stone",
    "path": [
@@ -980,24 +980,24 @@
      42.0587
     ]
    ],
-   "guns_el": "Δύο όλμοι των 120 χιλ. και δύο πυροβόλα Μπρόντγουελ των 80 χιλ.· στην ανακωχή ετοιμάστηκαν θέσεις για δύο οβιδοβόλα.",
-   "garrison_el": "Ένα τάγμα ρεντίφ και εθελοντές της Σκόδρας.",
-   "desc_el": "Ο πέτρινος τοίχος που προστάτευε τον κάμπο από τις πλημμύρες του Κίρι διασκευάστηκε για τουφέκι με σακιά άμμου· πίσω του σκάφτηκε συνεχές χαράκωμα στον βράχο και η κοίτη φράχτηκε με πυκνό συρματόπλεγμα.",
+   "guns_en": "Two 120 mm mortars and two 80 mm Broadwell guns; during the armistice positions were prepared for two howitzers.",
+   "garrison_en": "A redif battalion and Scutari volunteers.",
+   "desc_en": "The stone wall that protected the plain from the floods of the Kiri was adapted for rifle fire with sandbags; behind it a continuous trench was dug in the rock and the river bed was blocked with dense barbed wire.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Систем одбране; JNA t.3 (velikirat.rs): Радови на фортификациском уређивању; osm (Kir)"
+   "src": "JNA t.3 (velikirat.rs): Sistem odbrane; JNA t.3 (velikirat.rs): Radovi na fortifikaciskom uređivanju; osm (Kir)"
   },
   {
    "id": "w_mbard_line",
    "kind": "trench",
-   "name_el": "Κύρια γραμμή του Μικρού Μπαρντάνιολτ",
+   "name_en": "Little Bardanjolt main line",
    "side": "turkish",
    "path": [
     [
@@ -1029,24 +1029,24 @@
      42.0575
     ]
    ],
-   "guns_el": "Ο τομέας του Κίρι: τέσσερις όλμοι των 120 χιλ., τρία ταχυβόλα και δύο βραδύβολα ορειβατικά των 75 χιλ., τέσσερα Μπρόντγουελ των 80 χιλ.",
-   "garrison_el": "Τρία τάγματα νιζάμ (3/54, 3/53, 2/71), δύο τάγματα ρεντίφ και ένα απόσπασμα μηχανικού.",
-   "desc_el": "Από την αριστερή όχθη του Κίρι πάνω από τις βορειοδυτικές πλαγιές του Μικρού Μπαρντάνιολτ, από τα υψώματα 184, 163 και 46, και πίσω στον Κίρι. Πριν από τον πόλεμο υπήρχαν λίγα χαρακώματα· στην ανακωχή έγινε η κύρια γραμμή μάχης, σκαμμένη στον βράχο, με σακιά άμμου.",
+   "guns_en": "The Kiri sector: four 120 mm mortars, three quick-firing and two slow-firing 75 mm mountain guns, four 80 mm Broadwells.",
+   "garrison_en": "Three Nizam battalions (3/54, 3/53, 2/71), two redif battalions and an engineer detachment.",
+   "desc_en": "From the left bank of the Kiri over the north-western slopes of Little Bardanjolt, by heights 184, 163 and 46, and back to the Kiri. Before the war there were a few trenches; during the armistice it became the main battle line, dug in the rock, with sandbags.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Εκκενώθηκε δεύτερη, μετά το Ταραμπός, στις 10 Απριλίου."
+     "note_en": "Evacuated second, after Tarabosh, on 10 April."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Систем одбране; JNA t.3 (velikirat.rs): Радови на фортификациском уређивању"
+   "src": "JNA t.3 (velikirat.rs): Sistem odbrane; JNA t.3 (velikirat.rs): Radovi na fortifikaciskom uređivanju"
   },
   {
    "id": "w_mbard_wire",
    "kind": "wire",
-   "name_el": "Συρματόπλεγμα του Μικρού Μπαρντάνιολτ",
+   "name_en": "Little Bardanjolt wire",
    "side": "turkish",
    "path": [
     [
@@ -1078,14 +1078,14 @@
      42.05671
     ]
    ],
-   "desc_el": "Τρεις σειρές πασσάλων στα λιγότερο εκτεθειμένα σημεία και έξι στα πιο εκτεθειμένα, από τον Κίρι μέσα από τους ελαιώνες και πάνω από το Μικρό Μπαρντάνιολτ πίσω στον Κίρι. Οι ελαιώνες μπροστά κόπηκαν ώστε να βάλλουν ως τα 400 μ.",
+   "desc_en": "Three rows of stakes at the less exposed points and six at the more exposed, from the Kiri through the olive groves and over Little Bardanjolt back to the Kiri. The olive groves in front were cut down to give a field of fire of up to 400 m.",
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Радови на фортификациском уређивању"
+   "src": "JNA t.3 (velikirat.rs): Radovi na fortifikaciskom uređivanju"
   },
   {
    "id": "w_mbard_163",
    "kind": "redoubt",
-   "name_el": "Έρεισμα του υψώματος 163",
+   "name_en": "Height 163 strongpoint",
    "side": "turkish",
    "lon": 19.5554,
    "lat": 42.0671,
@@ -1093,22 +1093,22 @@
    "size_m": 80,
    "face_deg": 45,
    "material": "mixed",
-   "desc_el": "Χωριστό έρεισμα με συνεχές κυκλικό χαράκωμα και βαρύ συρματόπλεγμα. Τα καταφύγια είχαν λαμαρίνες σκεπασμένες με χώμα· οι σκηνές ήταν χωμένες στο έδαφος και οι αξιωματικοί είχαν παράγκες σε μια κοιλότητα βορειοδυτικά.",
+   "desc_en": "A separate strongpoint with a continuous circular trench and heavy barbed wire. The shelters had corrugated sheets covered with earth; the tents were sunk into the ground and the officers had huts in a hollow to the north-west.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Радови на фортификациском уређивању; osm (κορυφή 173 μ.)"
+   "src": "JNA t.3 (velikirat.rs): Radovi na fortifikaciskom uređivanju; osm (173 m peak)"
   },
   {
    "id": "w_mbard_184",
    "kind": "battery",
-   "name_el": "Πυροβολείο του υψώματος 184",
+   "name_en": "Height 184 battery",
    "side": "turkish",
    "lon": 19.5616,
    "lat": 42.0718,
@@ -1116,22 +1116,22 @@
    "size_m": 50,
    "face_deg": 40,
    "material": "earth",
-   "desc_el": "Θέσεις για μία ορειβατική πυροβολαρχία, από τα λίγα έργα του τομέα του Κίρι πριν από τον πόλεμο. Κάλυπτε το Μεγάλο Μπαρντάνιολτ και τη γέφυρα του Μες.",
+   "desc_en": "Positions for one mountain battery, among the few works of the Kiri sector before the war. It covered Great Bardanjolt and the Mes bridge.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Систем одбране; osm (Kodra Frashërit, 189 μ.)"
+   "src": "JNA t.3 (velikirat.rs): Sistem odbrane; osm (Kodra Frashërit, 189 m)"
   },
   {
    "id": "w_vbard_line",
    "kind": "trench",
-   "name_el": "Γραμμή του Μεγάλου Μπαρντάνιολτ",
+   "name_en": "Great Bardanjolt line",
    "side": "turkish",
    "path": [
     [
@@ -1155,29 +1155,29 @@
      42.0697
     ]
    ],
-   "desc_el": "Πριν από τον πόλεμο εδώ δεν είχε χτιστεί τίποτα· στις 15 Οκτωβρίου το ύψωμα το κρατούσαν μόνο δύο τάγματα ρεντίφ. Μετά την ανακατάληψη οχυρώθηκε ως προκεχωρημένη θέση με πέντε ερείσματα, ενωμένα με χαρακώματα και ισχυρά καταφύγια. Οι εργασίες γίνονταν και νύχτα και μέρα.",
+   "desc_en": "Before the war nothing had been built here; on 15 October the height was held by only two redif battalions. After its recapture it was fortified as an advanced position with five strongpoints, linked by trenches and strong shelters. The work went on night and day.",
    "from_step": 4,
    "fate": [
     {
      "step": 4,
      "state": "built",
      "by": "turkish",
-     "note_el": "Οχυρώθηκε από τις 18 Οκτωβρίου, όταν οι Οθωμανοί ξαναπήραν το ύψωμα."
+     "note_en": "Fortified from 18 October, when the Ottomans retook the height."
     },
     {
      "step": 6,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Πάρθηκε στις 25–27 Ιανουαρίου· το πυροβολικό είχε γκρεμίσει μέρος των έργων στο Κανλί, στο Σουνγκού και στο Μπαϊράκ Τεπέ, που εκκενώθηκαν τελευταία."
+     "note_en": "Taken on 25–27 January; the artillery had demolished part of the works on Kanlı, Süngü and Bayrak Tepe, which were evacuated last."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Напад Зетског одреда на Штој и В. Бардањолт; Радови ...; Напад Зетског одреда на В. Бардањолт"
+   "src": "JNA t.3: Napad Zetskog odreda na Štoj i V. Bardanjolt; Radovi ...; Napad Zetskog odreda na V. Bardanjolt"
   },
   {
    "id": "w_vbard_wire",
    "kind": "wire",
-   "name_el": "Συρματόπλεγμα του Μεγάλου Μπαρντάνιολτ",
+   "name_en": "Great Bardanjolt wire",
    "side": "turkish",
    "path": [
     [
@@ -1201,29 +1201,29 @@
      42.07062
     ]
    ],
-   "desc_el": "Ζώνη τεσσάρων σειρών πασσάλων σε όλο το μέτωπο, και κυκλικό συρματόπλεγμα γύρω από τέσσερα από τα πέντε ερείσματα. Οι Μαυροβούνιοι το άνοιξαν με τσεκούρια, δρεπάνια, ψαλίδια, πυρά τουφεκιού, ξιφολόγχες και πέτρες.",
+   "desc_en": "A belt of four rows of stakes along the whole front, and circular wire around four of the five strongpoints. The Montenegrins opened it with axes, sickles, wire cutters, rifle fire, bayonets and stones.",
    "from_step": 4,
    "fate": [
     {
      "step": 4,
      "state": "built",
      "by": "turkish",
-     "note_el": "Στήθηκε μετά τις 18 Οκτωβρίου."
+     "note_en": "Erected after 18 October."
     },
     {
      "step": 6,
      "state": "damaged",
      "by": "montenegrin",
-     "note_el": "Το πυροβολικό είχε σκίσει μεγάλο μέρος του πριν από την τελική έφοδο."
+     "note_en": "The artillery had torn apart a large part of it before the final assault."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Радови ...; Напад Зетског одреда на В. Бардањолт"
+   "src": "JNA t.3: Radovi ...; Napad Zetskog odreda na V. Bardanjolt"
   },
   {
    "id": "w_vbard_sivri",
    "kind": "redoubt",
-   "name_el": "Σιβρί Τεπέ (ύψωμα 274)",
+   "name_en": "Sivri Tepe (height 274)",
    "side": "turkish",
    "lon": 19.5796,
    "lat": 42.0783,
@@ -1231,29 +1231,29 @@
    "size_m": 90,
    "face_deg": 30,
    "material": "mixed",
-   "desc_el": "Η κορυφή του Μεγάλου Μπαρντάνιολτ, με κυκλικό έρεισμα και συρματόπλεγμα. Τον Οκτώβριο το πήρε η Ταξιαρχία Βούτσεντολ και το έχασε. Στις 27 Ιανουαρίου, από τις 2 το μεσημέρι, η Ταξιαρχία Βασόγεβιτς άνοιξε το συρματόπλεγμα και το κατέλαβε.",
+   "desc_en": "The summit of Great Bardanjolt, with a circular strongpoint and barbed wire. In October the Vučedol Brigade took it and lost it. On 27 January, from 2 in the afternoon, the Vasojevići Brigade opened the wire and captured it.",
    "from_step": 4,
    "fate": [
     {
      "step": 4,
      "state": "built",
      "by": "turkish",
-     "note_el": "Οχυρώθηκε από τις 18 Οκτωβρίου, όταν οι Οθωμανοί ξαναπήραν το ύψωμα."
+     "note_en": "Fortified from 18 October, when the Ottomans retook the height."
     },
     {
      "step": 6,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Κατελήφθη από την Ταξιαρχία Βασόγεβιτς στις 27 Ιανουαρίου."
+     "note_en": "Captured by the Vasojevići Brigade on 27 January."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Напад Зетског одреда на В. Бардањолт; osm (Kodra Lodërtunës, 275 μ.)"
+   "src": "JNA t.3: Napad Zetskog odreda na V. Bardanjolt; osm (Kodra Lodërtunës, 275 m)"
   },
   {
    "id": "w_vbard_donjivis",
    "kind": "redoubt",
-   "name_el": "Ντόνι Βις (Νισαντζί Τεπέ)",
+   "name_en": "Donji Vis (Nişancı Tepe)",
    "side": "turkish",
    "lon": 19.5731,
    "lat": 42.0871,
@@ -1261,82 +1261,82 @@
    "size_m": 70,
    "face_deg": 0,
    "material": "mixed",
-   "desc_el": "Το έρεισμα βορειοδυτικά του υψώματος 274, το μόνο της Σκόδρας χωρίς συρματόπλεγμα. Το τάγμα Μπρατονόζιτσι το πήρε στις 25 Ιανουαρίου ύστερα από τρίωρη μάχη· άλλαξε χέρια αρκετές φορές και πέρασε οριστικά στους Μαυροβούνιους στις 27.",
+   "desc_en": "The strongpoint north-west of height 274, the only one at Scutari without barbed wire. The Bratonožići Battalion took it on 25 January after a three-hour fight; it changed hands several times and passed finally to the Montenegrins on the 27th.",
    "from_step": 4,
    "fate": [
     {
      "step": 4,
      "state": "built",
      "by": "turkish",
-     "note_el": "Οχυρώθηκε από τις 18 Οκτωβρίου, όταν οι Οθωμανοί ξαναπήραν το ύψωμα."
+     "note_en": "Fortified from 18 October, when the Ottomans retook the height."
     },
     {
      "step": 6,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Πέρασε οριστικά στους Μαυροβούνιους στις 27 Ιανουαρίου."
+     "note_en": "Passed finally to the Montenegrins on 27 January."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Радови ...; Напад Зетског одреда на В. Бардањолт"
+   "src": "JNA t.3: Radovi ...; Napad Zetskog odreda na V. Bardanjolt"
   },
   {
    "id": "w_vbard_muselim",
    "kind": "redoubt",
-   "name_el": "Λόφος του Μουσελίμ (Μουσελίμοβα Γκλάβιτσα)",
+   "name_en": "Muselim hill (Muselimova Glavica)",
    "side": "turkish",
    "at": "muselim",
    "shape": "round",
    "size_m": 60,
    "face_deg": 20,
    "material": "mixed",
-   "desc_el": "Το βορειότερο από τα πέντε ερείσματα του Μεγάλου Μπαρντάνιολτ, πάνω από τη γέφυρα του Μες. Το τάγμα των Πίπερι το πλησίασε αθέατο και το κατέλαβε τα ξημερώματα της 25ης Ιανουαρίου· έπειτα το οχύρωσε για τη δική του άμυνα.",
+   "desc_en": "The northernmost of the five strongpoints of Great Bardanjolt, above the Mes bridge. The Piperi battalion approached it unseen and captured it in the early hours of 25 January; it then fortified it for its own defence.",
    "from_step": 4,
    "fate": [
     {
      "step": 4,
      "state": "built",
      "by": "turkish",
-     "note_el": "Οχυρώθηκε από τις 18 Οκτωβρίου, όταν οι Οθωμανοί ξαναπήραν το ύψωμα."
+     "note_en": "Fortified from 18 October, when the Ottomans retook the height."
     },
     {
      "step": 6,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Κατελήφθη το πρωί της 25ης Ιανουαρίου από το τάγμα των Πίπερι."
+     "note_en": "Captured on the morning of 25 January by the Piperi battalion."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Напад Зетског одреда на В. Бардањолт; sr.wiki"
+   "src": "JNA t.3: Napad Zetskog odreda na V. Bardanjolt; sr.wiki"
   },
   {
    "id": "w_tepe_batt",
    "kind": "battery",
-   "name_el": "Πυροβολεία του Ντερβίς Τεπέ",
+   "name_en": "Dervish Tepe batteries",
    "side": "turkish",
    "at": "tepe",
    "shape": "crescent",
    "size_m": 60,
    "face_deg": 120,
    "material": "earth",
-   "guns_el": "Τρία πυροβόλα Μπρόντγουελ.",
-   "garrison_el": "Ένας λόχος φρουριακού τάγματος και εθελοντές της Σκόδρας.",
-   "desc_el": "Θέσεις κοντά στις συνοικίες Αγιασμά και Τεπέ, στη νότια άκρη της πόλης, που έκλειναν τον βαλτότοπο στις εκβολές του Κίρι στον Δρίνο. Μαζί με το Μικρό Μπαρντάνιολτ ήταν η δεύτερη γραμμή της άμυνας.",
+   "guns_en": "Three Broadwell guns.",
+   "garrison_en": "A company of a fortress battalion and Scutari volunteers.",
+   "desc_en": "Positions near the quarters of Ajazma and Tepe, at the southern edge of the town, which closed off the marshland at the confluence of the Kiri with the Drin. Together with Little Bardanjolt it formed the second line of defence.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Οι οθωμανικές μονάδες πέρασαν εδώ τη νύχτα της 10ης προς 11η Απριλίου και έφυγαν το πρωί."
+     "note_en": "The Ottoman units passed through here on the night of 10 to 11 April and left in the morning."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Систем одбране; sq.wiki"
+   "src": "JNA t.3 (velikirat.rs): Sistem odbrane; sq.wiki"
   },
   {
    "id": "w_tepe_redoubt",
    "kind": "redoubt",
-   "name_el": "Έρεισμα της όχθης του Κίρι στον Τεπέ",
+   "name_en": "Kiri-bank strongpoint at Tepe",
    "side": "turkish",
    "lon": 19.528,
    "lat": 42.0555,
@@ -1344,29 +1344,29 @@
    "size_m": 60,
    "face_deg": 110,
    "material": "earth",
-   "desc_el": "Έρεισμα όμοιο με του Στόι και της Μπρντίτσας, στη δεξιά όχθη του Κίρι βορειοδυτικά του υψώματος 12. Έκλεινε το χαμηλό, πλημμυρισμένο έδαφος ανάμεσα στη Μπρντίτσα και στο Μπαρντάνιολτ.",
+   "desc_en": "A strongpoint like those of Stoj and Bërdica, on the right bank of the Kiri north-west of height 12. It closed the low, flooded ground between Bërdica and Bardanjolt.",
    "from_step": 4,
    "fate": [
     {
      "step": 4,
      "state": "built",
      "by": "turkish",
-     "note_el": "Χτίστηκε στην ανακωχή."
+     "note_en": "Built during the armistice."
     },
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Радови на фортификациском уређивању"
+   "src": "JNA t.3 (velikirat.rs): Radovi na fortifikaciskom uređivanju"
   },
   {
    "id": "w_tepe_trench",
    "kind": "trench",
-   "name_el": "Χαρακώματα Τεπέ–Αγιασμά",
+   "name_en": "Tepe–Ajazma trenches",
    "side": "turkish",
    "path": [
     [
@@ -1386,44 +1386,44 @@
      42.0479
     ]
    ],
-   "desc_el": "Αλυσίδα από χαρακώματα τουφεκιοφόρων στις νοτιοανατολικές πλαγιές της ράχης του Τεπέ, προς την Αγιασμά. Στην κορυφογραμμή υπήρχαν θέσεις πυροβόλων και πολυβόλων, και όλα τα έργα τα τύλιγε βαρύ συρματόπλεγμα.",
+   "desc_en": "A chain of rifle trenches on the south-eastern slopes of the Tepe ridge, towards Ajazma. On the crest there were gun and machine-gun positions, and all the works were wrapped in heavy barbed wire.",
    "from_step": 4,
    "fate": [
     {
      "step": 4,
      "state": "built",
      "by": "turkish",
-     "note_el": "Σκάφτηκαν στην ανακωχή."
+     "note_en": "Dug during the armistice."
     },
     {
      "step": 10,
      "state": "captured",
      "by": "montenegrin",
-     "note_el": "Παραδόθηκε με τη συνθηκολόγηση."
+     "note_en": "Surrendered with the capitulation."
     }
    ],
    "certain": false,
-   "src": "JNA t.3 (velikirat.rs): Радови на фортификациском уређивању"
+   "src": "JNA t.3 (velikirat.rs): Radovi na fortifikaciskom uređivanju"
   },
   {
    "id": "w_me_vrake",
    "kind": "battery",
-   "name_el": "Μαυροβουνιανή πυροβολαρχία της Βράκας",
+   "name_en": "Montenegrin battery at Vraka",
    "side": "montenegrin",
    "at": "vrake",
    "shape": "crescent",
    "size_m": 60,
    "face_deg": 170,
    "material": "earth",
-   "desc_el": "Πυροβολαρχία του Αποσπάσματος Ζέτας στη Βράκα, βόρεια της γραμμής του Στόι, για τις εφόδους του Οκτωβρίου στο Στόι και στο Γκόλεμ. Η πηγή δεν δίνει τον αριθμό των πυροβόλων.",
+   "desc_en": "A battery of the Zeta Detachment at Vraka, north of the Stoj line, for the October assaults on Stoj and Golem. The source does not give the number of guns.",
    "from_step": 2,
    "certain": false,
-   "src": "sq.wiki; ιστορία scutari, βήμα 2"
+   "src": "sq.wiki; story scutari, step 2"
   },
   {
    "id": "w_me_muriqan",
    "kind": "battery",
-   "name_el": "Πυροβολεία της Μουριτσάνσκα Γκλάβιτσα",
+   "name_en": "Muričanska Glavica batteries",
    "side": "montenegrin",
    "lon": 19.408,
    "lat": 42.027,
@@ -1431,40 +1431,40 @@
    "size_m": 150,
    "face_deg": 58,
    "material": "earth",
-   "guns_el": "Όλο το πυροβολικό του Παράλιου Αποσπάσματος, 34 πυροβόλα· τον Μάρτιο ήρθαν από τον Λόβτσεν δύο οβιδοβόλα και δύο όλμοι πολιορκίας των 150 χιλ. και από τη Ζέτα δύο πεδινά Κρουπ.",
-   "desc_el": "Η ράχη βορειοανατολικά του Μουρίκαν, απέναντι στο Ταραμπός. Ως τις 8 Οκτωβρίου 1912 άνοιξε δρόμος από το Σας ως τις θέσεις βολής, και την επομένη στήθηκαν εκεί όλα τα πυροβόλα του Μαρτίνοβιτς. Από εδώ βομβαρδιζόταν το Ταραμπός σε όλη την πολιορκία.",
+   "guns_en": "All the artillery of the Littoral Detachment, 34 guns; in March two howitzers and two 150 mm siege mortars came from Lovćen and two Krupp field guns from the Zeta.",
+   "desc_en": "The ridge north-east of Muriqan, facing Tarabosh. By 8 October 1912 a road had been opened from Šas to the firing positions, and the next day all Martinović's guns were emplaced there. From here Tarabosh was bombarded throughout the siege.",
    "from_step": 2,
    "certain": false,
-   "src": "JNA t.3: Наступање Приморског одреда; Покушај ...; sq.wiki"
+   "src": "JNA t.3: Nastupanje Primorskog odreda; Pokušaj ...; sq.wiki"
   },
   {
    "id": "w_me_boks",
    "kind": "battery",
-   "name_el": "Πυροβολεία στο Μποκς και στο Ντράγκοτς",
+   "name_en": "Batteries at Boks and Dragoç",
    "side": "montenegrin",
    "at": "boks",
    "shape": "crescent",
    "size_m": 80,
    "face_deg": 175,
    "material": "earth",
-   "guns_el": "Μία από τις ομάδες των περίπου 60 πυροβόλων της επίθεσης του Ιανουαρίου, ανάμεσά τους τα 12 ταχυβόλα πεδινά Κρουπ που έστειλε η Σερβία.",
-   "desc_el": "Ομάδα πυροβόλων στη δεξιά όχθη του Κίρι, απέναντι στο Μεγάλο Μπαρντάνιολτ. Άλλες ομάδες βρίσκονταν στις πηγές του ρέματος του Μουσελίμ, στο ύψωμα 64 ανατολικά του Μπαρντάνιολτ και στις πλαγιές του Γιουμπάνι. Οι στόχοι έφταναν από την κανονιοφόρο της λίμνης ως το Γκαϊτάν.",
+   "guns_en": "One of the groups of the roughly 60 guns of the January attack, among them the 12 Krupp quick-firing field guns sent by Serbia.",
+   "desc_en": "A group of guns on the right bank of the Kiri, facing Great Bardanjolt. Other groups were at the sources of the Muselim stream, on height 64 east of Bardanjolt and on the slopes of Juban. The targets ranged from the gunboat on the lake to Gajtan.",
    "from_step": 6,
    "fate": [
     {
      "step": 6,
      "state": "built",
      "by": "montenegrin",
-     "note_el": "Στήθηκαν για τη μεγάλη έφοδο της 25ης Ιανουαρίου."
+     "note_en": "Emplaced for the great assault of 25 January."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Напад Зетског одреда на В. Бардањолт"
+   "src": "JNA t.3: Napad Zetskog odreda na V. Bardanjolt"
   },
   {
    "id": "w_rs_melgushe_pos",
    "kind": "trench",
-   "name_el": "Σερβικές θέσεις στο Μελγκούσκι Βις",
+   "name_en": "Serbian positions on Melguški Vis",
    "side": "serbian",
    "path": [
     [
@@ -1480,47 +1480,47 @@
      41.9905
     ]
    ],
-   "desc_el": "Μετά την αποτυχία στη Μπρντίτσα τα σερβικά τμήματα κατέλαβαν το ύψωμα της Μελγκούσε, απέναντι από τη Μπρντίτσα, και το οργάνωσαν αμυντικά.",
+   "desc_en": "After the failure at Bërdica the Serbian units occupied the Melgushë height, opposite Bërdica, and organised it for defence.",
    "from_step": 6,
    "fate": [
     {
      "step": 6,
      "state": "built",
      "by": "serbian",
-     "note_el": "Οργανώθηκε μετά την επίθεση στη Μπρντίτσα."
+     "note_en": "Organised after the attack on Bërdica."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Напад Приморских снага на Брдицу; osm (Kulmi i Melgushës)"
+   "src": "JNA t.3: Napad Primorskih snaga na Brditsu; osm (Kulmi i Melgushës)"
   },
   {
    "id": "w_rs_bushat",
    "kind": "battery",
-   "name_el": "Σερβικό πεδινό πυροβολικό στο Μπούσατ",
+   "name_en": "Serbian field artillery at Bushat",
    "side": "serbian",
    "at": "bushat",
    "shape": "crescent",
    "size_m": 80,
    "face_deg": 333,
    "material": "earth",
-   "guns_el": "Η 1η Μοίρα του Συντάγματος Πεδινού Πυροβολικού Δούναβη.",
-   "desc_el": "Το πεδινό πυροβολικό του Παράλιου Σώματος έφτασε στο Μπούσατ στις 26 Φεβρουαρίου και στήθηκε εκεί, απέναντι στη Μπρντίτσα.",
+   "guns_en": "The 1st Battalion of the Danube Field Artillery Regiment.",
+   "desc_en": "The field artillery of the Littoral Corps reached Bushat on 26 February and was emplaced there, facing Bërdica.",
    "from_step": 7,
    "fate": [
     {
      "step": 7,
      "state": "built",
      "by": "serbian",
-     "note_el": "Στήθηκε στις 26 Φεβρουαρίου."
+     "note_en": "Emplaced on 26 February."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Припремање новог напада на Скадар"
+   "src": "JNA t.3: Pripremanje novog napada na Skadar"
   },
   {
    "id": "w_rs_melgushe",
    "kind": "battery",
-   "name_el": "Σερβική πυροβολαρχία πολιορκίας στο Μελγκούσκι Βις",
+   "name_en": "Serbian siege battery on Melguški Vis",
    "side": "serbian",
    "lon": 19.5288,
    "lat": 41.9873,
@@ -1528,47 +1528,47 @@
    "size_m": 70,
    "face_deg": 320,
    "material": "earth",
-   "guns_el": "Μία από τις δύο πυροβολαρχίες πολιορκίας (5η και 7η) του Παράλιου Σώματος· το σώμα είχε και πυροβολαρχία πολιορκίας των 120 χιλ.",
-   "desc_el": "Πυροβολαρχία πολιορκίας στο ύψωμα της Μελγκούσε, με στόχους τη Μπρντίτσα και τον Τεπέ. Έφτασε με το τρίτο κλιμάκιο του Σώματος τον Μάρτιο του 1913.",
+   "guns_en": "One of the two siege batteries (5th and 7th) of the Littoral Corps; the corps also had a 120 mm siege battery.",
+   "desc_en": "A siege battery on the Melgushë height, with Bërdica and Tepe as targets. It arrived with the third echelon of the Corps in March 1913.",
    "from_step": 8,
    "fate": [
     {
      "step": 8,
      "state": "built",
      "by": "serbian",
-     "note_el": "Η ακριβής ημερομηνία εγκατάστασης δεν δίνεται."
+     "note_en": "The exact date of installation is not given."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Припремање новог напада на Скадар; osm (Kulmi i Melgushës, 161 μ.)"
+   "src": "JNA t.3: Pripremanje novog napada na Skadar; osm (Kulmi i Melgushës, 161 m)"
   },
   {
    "id": "w_rs_ashte",
    "kind": "battery",
-   "name_el": "Σερβική πυροβολαρχία πολιορκίας στο Άστε",
+   "name_en": "Serbian siege battery at Ashta",
    "side": "serbian",
    "at": "ashte",
    "shape": "crescent",
    "size_m": 70,
    "face_deg": 16,
    "material": "earth",
-   "desc_el": "Η δεύτερη σερβική πυροβολαρχία πολιορκίας, στο Άστε νότια του Δρίνου. Είχε στόχο το Μικρό Μπαρντάνιολτ, τον κύριο στόχο της επίθεσης που ετοίμαζε ο Μπόγιοβιτς, και αν χρειαζόταν τη Μπρντίτσα και τον Τεπέ.",
+   "desc_en": "The second Serbian siege battery, at Ashta south of the Drin. Its target was Little Bardanjolt, the main objective of the attack that Bojović was preparing, and if necessary Bërdica and Tepe.",
    "from_step": 8,
    "fate": [
     {
      "step": 8,
      "state": "built",
      "by": "serbian",
-     "note_el": "Η ακριβής ημερομηνία εγκατάστασης δεν δίνεται."
+     "note_en": "The exact date of installation is not given."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Припремање новог напада на Скадар"
+   "src": "JNA t.3: Pripremanje novog napada na Skadar"
   },
   {
    "id": "w_rs_howitzers",
    "kind": "battery",
-   "name_el": "Σερβικά οβιδοβόλα στο Μεγάλο Μπαρντάνιολτ",
+   "name_en": "Serbian howitzers on Great Bardanjolt",
    "side": "serbian",
    "lon": 19.585,
    "lat": 42.0745,
@@ -1576,69 +1576,68 @@
    "size_m": 80,
    "face_deg": 250,
    "material": "earth",
-   "guns_el": "Μοίρα οβιδοβόλων των 120 χιλ. και μία ταχυβόλος ορειβατική πυροβολαρχία.",
-   "desc_el": "Συγκεντρώθηκαν στο Μεγάλο Μπαρντάνιολτ στις 28–29 Μαρτίου για την επίθεση στο Μικρό Μπαρντάνιολτ, μαζί με το πυροβολικό της Ζέτας. Η επίθεση δεν έγινε: η Σερβία ανακάλεσε τα στρατεύματά της, αφήνοντας τα βαριά πυροβόλα.",
+   "guns_en": "A battalion of 120 mm howitzers and one quick-firing mountain battery.",
+   "desc_en": "They were concentrated on Great Bardanjolt on 28–29 March for the attack on Little Bardanjolt, together with the artillery of the Zeta. The attack did not take place: Serbia recalled its troops, leaving the heavy guns.",
    "from_step": 9,
    "fate": [
     {
      "step": 9,
      "state": "built",
      "by": "serbian",
-     "note_el": "Στήθηκαν στις 28–29 Μαρτίου."
+     "note_en": "Emplaced on 28–29 March."
     }
    ],
    "certain": false,
-   "src": "JNA t.3: Припремање новог напада на Скадар; en.wiki Serbia in the Balkan Wars"
+   "src": "JNA t.3: Pripremanje novog napada na Skadar; en.wiki Serbia in the Balkan Wars"
   }
  ],
- "notes_el": "Τα έργα της οθωμανικής άμυνας περιγράφονται κυρίως από τη σερβική επίσημη ιστορία (Ιστορικό Ινστιτούτο του Γιουγκοσλαβικού Στρατού, Ο Πρώτος Βαλκανικός Πόλεμος, τόμος 3), με τομείς, ερείσματα, χαρακώματα, σειρές συρματοπλέγματος και πυροβόλα, αλλά χωρίς χάρτη· γι αυτό σχεδόν όλες οι θέσεις και οι διαδρομές είναι κατά προσέγγιση. Βέβαιο είναι μόνο το περίγραμμα του κάστρου Ροζάφα, από τον χάρτη Όπεν Στριτ Μαπ. Ταυτίσεις υψωμάτων: το 592 του Ταραμπός είναι η σημερινή κορυφή των 593 μ.· το 274 του Μεγάλου Μπαρντάνιολτ (Σιβρί Τεπέ) τοποθετήθηκε στην κορυφή των 275 μ. νοτιοανατολικά του χωριού Μπάρνταϊ, και τα 184 και 163 του Μικρού Μπαρντάνιολτ στις κορυφές των 189 και 173 μ. κοντά στην αριστερή όχθη του Κίρι. Η κορυφή της Μπρντίτσας είναι 106 μ. στην επίσημη ιστορία αλλά 166 μ. στον σημερινό χάρτη· κρατήθηκε η θέση της ιστορίας. Το Μικρό Ταραμπός τοποθετήθηκε στη χαμηλότερη ανατολική κορυφή (388 μ.). Τα έξι ερείσματα του Στόι μπήκαν σε ίσες αποστάσεις πάνω στη γραμμή από τη λίμνη ως τον Κίρι, περίπου 4 χλμ. βόρεια της πόλης, όπως λέει η πηγή· οι πραγματικές τους θέσεις δεν δίνονται. Η γραμμή εδώ περνά λίγο βορειότερα από τη σχηματική γραμμή της ιστορίας, ώστε οι θέσεις πυροβολικού 500 μ. βορειοανατολικά του Γκόλεμ να πέφτουν πίσω της. Τα χαρακώματα 1–8 και οι δύο ζώνες συρματοπλέγματος του Ταραμπός είναι σχηματικά γύρω από την κορυφή 592, με τον προσανατολισμό που δίνει η πηγή. Τα πέντε ερείσματα της Μπρντίτσας δίνονται ως ένα έργο. Από τα πέντε ερείσματα του Μεγάλου Μπαρντάνιολτ σχεδιάστηκαν τα τρία που ονομάζονται με θέση· τα Σουνγκού, Κανλί, Μπαϊράκ και Τασλί Τεπέ δεν εντοπίστηκαν. Οι μαυροβουνιανές και σερβικές πυροβολαρχίες μπήκαν στα χωριά ή στα υψώματα που ονομάζουν οι πηγές· η πυροβολαρχία της Βράκας από την ιστορία, τα οβιδοβόλα στο Μεγάλο Μπαρντάνιολτ σε θέση εκτίμησης. Τα μεγέθη και οι προσανατολισμοί των έργων είναι ενδεικτικοί. Διαφωνίες: η επίσημη ιστορία λέει ότι το χαράκωμα 2 του Ταραμπός έμεινε μαυροβουνιανό ως την παράδοση, ενώ η σερβική Βικιπαίδεια και το κείμενο του βήματος 8 ότι τα χαρακώματα ξαναχάθηκαν· εδώ ακολουθείται η επίσημη ιστορία. Η Βικιπαίδεια μετρά τρεις ζώνες συρματοπλέγματος (σταμάτησαν στην τρίτη, των 12 μ.), η επίσημη ιστορία δύο. Η νυχτερινή επίθεση στη Μπρντίτσα δίνεται τη νύχτα 25/26 Ιανουαρίου στη Βικιπαίδεια και στις 3:30 της 27ης Ιανουαρίου στην επίσημη ιστορία. Τα κλειδιά του κάστρου δόθηκαν στον Δανίλο το βράδυ της 11ης Απριλίου κατά τη Βικιπαίδεια, στις 12 Απριλίου κατά την επίσημη ιστορία. Τα πυροβόλα που βομβάρδισαν το Μπαρντάνιολτ τον Ιανουάριο η ιστορία τα δίνει ως σερβικά, ενώ η επίσημη ιστορία τα δίνει ως μαυροβουνιανές ομάδες στις οποίες ανήκαν και 12 σερβικά πεδινά. Δεν βρέθηκαν σε καμία πηγή: έργα με το όνομα Μάλι Χάικουτ, οχυρώσεις στο Ζόγκαϊ (εκεί έγιναν μόνο μάχες, και εκεί κοντά υπογράφηκε η συνθηκολόγηση, πάνω στο πλοίο «Νεπτούν»), πυροβόλα στο κάστρο Ροζάφα. Οι όροι της παράδοσης άφηναν στη φρουρά τα πολυβόλα και τα ταχυβόλα πυροβόλα· ο αριθμός των βαριών πυροβόλων που έμειναν δεν δίνεται. Ημερομηνίες με το παλαιό ημερολόγιο.",
  "sources": [
   {
-   "title": "Историјски институт ЈНА, Први балкански рат, књ. 3 (velikirat.rs): Систем одбране и распоред турских снага у Скадру",
+   "title": "Istorijski institut JNA, Prvi balkanski rat, knj. 3 (velikirat.rs): Sistem odbrane i raspored turskih snaga u Skadru",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/sistem-odbrane-i-raspored-turskih-snaga-u-skadru/"
   },
   {
-   "title": "Ibid.: Радови на фортификациском уређивању одбране Скадра после објаве рата и у току примирја",
+   "title": "Ibid.: Radovi na fortifikaciskom uređivanju odbrane Skadra posle objave rata i u toku primirja",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/radovi-na-fortifikaciskom-uredjivanjivanju-odbrane-skadra-posle-objave-rata-i-u-toku-primirja/"
   },
   {
-   "title": "Ibid.: Наступање Приморског одреда ка Тарабошу (οπλισμός Ταραμπός και Μπρντίτσας, πυροβολικό στη Μουριτσάνσκα Γκλάβιτσα)",
+   "title": "Ibid.: Nastupanje Primorskog odreda ka Tarabošu (armament of Tarabosh and Bërdica, artillery at Muričanska Glavica)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/nastupanje-primorskog-odreda-ka-tarabosu/"
   },
   {
-   "title": "Ibid.: Напад Зетског одреда на Штој и В. Бардањолт",
+   "title": "Ibid.: Napad Zetskog odreda na Štoj i V. Bardanjolt",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/napad-zetskog-odreda-na-stoj-i-v-bardanjolt/"
   },
   {
-   "title": "Ibid.: Напад Зетског одреда на В. Бардањолт (Φεβρουάριος 1913)",
+   "title": "Ibid.: Napad Zetskog odreda na V. Bardanjolt (February 1913)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/napad-zetskog-odreda-na-v-bardanjolt/"
   },
   {
-   "title": "Ibid.: Напад Приморских снага на Брдицу",
+   "title": "Ibid.: Napad Primorskih snaga na Brditsu",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/napad-primorskih-snaga-na-brdicu/"
   },
   {
-   "title": "Ibid.: Покушај црногорског Приморског одреда да заузме Тарабош",
+   "title": "Ibid.: Pokušaj crnogorskog Primorskog odreda da zauzme Taraboš",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/pokusaj-crnogorskog-primorskog-odreda-da-zauzme-tarabos/"
   },
   {
-   "title": "Ibid.: Припремање новог напада на Скадар (σερβικές πυροβολαρχίες πολιορκίας)",
+   "title": "Ibid.: Pripremanje novog napada na Skadar (Serbian siege batteries)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/pripremanje-novog-napada-na-skadar/"
   },
   {
-   "title": "Ibid.: Предаја града (όροι και παράδοση)",
+   "title": "Ibid.: Predaja grada (terms and surrender)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/opsada-skadra/predaja-grada/"
   },
   {
-   "title": "Опсада Скадра (1912—1913), sr.wikipedia",
-   "url": "https://sr.wikipedia.org/wiki/Опсада_Скадра_(1912—1913)"
+   "title": "Opsada Skadra (1912—1913), sr.wikipedia",
+   "url": "https://sr.wikipedia.org/wiki/%D0%9E%D0%BF%D1%81%D0%B0%D0%B4%D0%B0_%D0%A1%D0%BA%D0%B0%D0%B4%D1%80%D0%B0_(1912%E2%80%941913)"
   },
   {
    "title": "Rrethimi i Shkodrës (1912-13), sq.wikipedia",
-   "url": "https://sq.wikipedia.org/wiki/Rrethimi_i_Shkodrës_(1912-13)"
+   "url": "https://sq.wikipedia.org/wiki/Rrethimi_i_Shkodr%C3%ABs_(1912-13)"
   },
   {
-   "title": "Ali Hasani, άρθρο για την άμυνα της Σκόδρας, balkanweb.com",
+   "title": "Ali Hasani, article on the defence of Scutari, balkanweb.com",
    "url": "https://www.balkanweb.com/?p=2989214"
   },
   {
@@ -1646,7 +1645,7 @@
    "url": "https://archive.org/stream/struggleforscuta00durhuoft/struggleforscuta00durhuoft_djvu.txt"
   },
   {
-   "title": "OpenStreetMap (Overpass): Kalaja e Rozafës, κορυφές, κοίτες Kir/Drin/Buna",
+   "title": "OpenStreetMap (Overpass): Kalaja e Rozafës, peaks, riverbeds Kir/Drin/Buna",
    "url": "https://www.openstreetmap.org/way/319889243"
   }
  ]

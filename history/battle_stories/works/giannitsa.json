@@ -4,7 +4,7 @@
   {
    "id": "w_trench_west",
    "kind": "trench",
-   "name_el": "Χαρακώματα δυτικά των Γιαννιτσών",
+   "name_en": "Trenches west of Giannitsa",
    "side": "turkish",
    "path": [
     [
@@ -25,22 +25,22 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Η κύρια οθωμανική γραμμή, σε λόφο ύψους περίπου 130 μ. πάνω από τον κάμπο δυτικά της πόλης, βόρεια του δρόμου της Σκύδρας· την κρατούσαν δύο συντάγματα της 14ης Μεραρχίας Σερρών. Ο Πράις τα λέει βιαστικά και ανεπαρκή. Το ελληνικό κέντρο έφτασε στα 100 μ. από αυτά.",
+   "desc_en": "The main Ottoman line, on a hill about 130 m high above the plain west of the town, north of the Skydra road; it was held by two regiments of the 14th (Serres) Division. Price calls them hasty and inadequate. The Greek centre got to within 100 m of them.",
    "fate": [
     {
      "step": 5,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Εγκαταλείφθηκαν γύρω στις 10:00 της 20ής Οκτωβρίου, με τη γενική υποχώρηση."
+     "note_en": "Abandoned around 10:00 on 20 October, in the general retreat."
     }
    ],
    "certain": false,
-   "src": "en.wiki; stratistoria (ΓΕΣ); cognoscoteam; Price; Cassavetti"
+   "src": "en.wiki; stratistoria (GES); cognoscoteam; Price; Cassavetti"
   },
   {
    "id": "w_trench_katerini_det",
    "kind": "trench",
-   "name_el": "Θέσεις του Αποσπάσματος Κατερίνης",
+   "name_en": "Positions of the Katerini Detachment",
    "side": "turkish",
    "path": [
     [
@@ -57,99 +57,99 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Στο βόρειο άκρο της οθωμανικής διάταξης, αμέσως βόρεια του δρόμου Αξού–Γιαννιτσών, κρατούσε θέσεις το Απόσπασμα Κατερίνης (τέσσερα τάγματα), που είχε έρθει από την Πιερία. Το πρωί της 20ής η αριστερή πτέρυγα της 6ης Μεραρχίας το ανέτρεψε και απείλησε τα νώτα της γραμμής.",
+   "desc_en": "At the northern end of the Ottoman array, immediately north of the Axos–Giannitsa road, positions were held by the Katerini Detachment (four battalions), which had come from Pieria. On the morning of the 20th the left wing of the 6th Division overthrew it and threatened the rear of the line.",
    "fate": [
     {
      "step": 4,
      "state": "captured",
      "by": "greek",
-     "note_el": "Ανατράπηκαν από την 6η Μεραρχία το πρωί της 20ής Οκτωβρίου."
+     "note_en": "Overthrown by the 6th Division on the morning of 20 October."
     }
    ],
    "certain": false,
-   "src": "cognoscoteam; stratistoria (ΓΕΣ)"
+   "src": "cognoscoteam; stratistoria (GES)"
   },
   {
    "id": "w_bty_cemetery",
    "kind": "battery",
-   "name_el": "Πυροβολαρχία του νεκροταφείου",
+   "name_en": "Cemetery battery",
    "side": "turkish",
    "at": "cemetery",
    "shape": "crescent",
    "face_deg": 270,
-   "desc_el": "Οθωμανική πυροβολαρχία στο νεκροταφείο της πόλης, στη βορειοδυτική άκρη των Γιαννιτσών, που έβαλλε τις ελληνικές φάλαγγες στις 19 Οκτωβρίου. Γύρω στις 8 το πρωί της 20ής το 9ο Τάγμα Ευζώνων όρμησε με τη λόγχη και την κυρίευσε.",
+   "desc_en": "An Ottoman battery at the town cemetery, on the north-western edge of Giannitsa, which fired on the Greek columns on 19 October. Around 8 on the morning of the 20th the 9th Evzone Battalion charged with the bayonet and captured it.",
    "fate": [
     {
      "step": 4,
      "state": "captured",
      "by": "greek",
-     "note_el": "Κυριεύτηκε από το 9ο Τάγμα Ευζώνων το πρωί της 20ής Οκτωβρίου."
+     "note_en": "Captured by the 9th Evzone Battalion on the morning of 20 October."
     }
    ],
    "certain": false,
-   "src": "stratistoria (ΓΕΣ); cognoscoteam; en.wiki"
+   "src": "stratistoria (GES); cognoscoteam; en.wiki"
   },
   {
    "id": "w_bty_west",
    "kind": "battery",
-   "name_el": "Πυροβολαρχίες δυτικά των Γιαννιτσών",
+   "name_en": "Batteries west of Giannitsa",
    "side": "turkish",
    "lon": 22.398,
    "lat": 40.794,
    "shape": "crescent",
    "face_deg": 260,
-   "guns_el": "τρεις πεδινές και δύο ορειβατικές πυροβολαρχίες (μαζί με του νεκροταφείου)",
-   "desc_el": "Τρεις πεδινές και δύο ορειβατικές οθωμανικές πυροβολαρχίες είχαν ταχθεί δυτικά της πόλης. Στις 19 Οκτωβρίου χτυπούσαν από τους λόφους κάθε πέρασμα στη γέφυρα της Μπάλτζας. Στην πόλη πιάστηκαν 3 πυροβόλα και άλλα 4 δύο χιλιόμετρα ανατολικά.",
+   "guns_en": "three field and two mountain batteries (including that of the cemetery)",
+   "desc_en": "Three field and two mountain Ottoman batteries had been emplaced west of the town. On 19 October they swept from the hills every crossing at the Baltza bridge. In the town 3 guns were taken and another 4 two kilometres to the east.",
    "fate": [
     {
      "step": 5,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Εγκαταλείφθηκαν στην υποχώρηση της 20ής Οκτωβρίου."
+     "note_en": "Abandoned in the retreat of 20 October."
     }
    ],
    "certain": false,
-   "src": "stratistoria (ΓΕΣ); cognoscoteam"
+   "src": "stratistoria (GES); cognoscoteam"
   },
   {
    "id": "w_bty_penta",
    "kind": "battery",
-   "name_el": "Πυροβολαρχίες νοτιοανατολικά του Πενταπλατάνου",
+   "name_en": "Batteries south-east of Pentaplatanos",
    "side": "turkish",
    "lon": 22.416,
    "lat": 40.814,
    "shape": "crescent",
    "face_deg": 290,
-   "guns_el": "δύο πεδινές πυροβολαρχίες",
-   "desc_el": "Δύο οθωμανικές πεδινές πυροβολαρχίες στα νοτιοανατολικά των υψωμάτων του Πενταπλατάνου, πίσω από το τρίτο σύνταγμα της 14ης Μεραρχίας. Στις 19 Οκτωβρίου άνδρες της 6ης Μεραρχίας έφτασαν ως τις θέσεις τους· στις 20 αποσύρθηκαν αφήνοντας άφθονα πυρομαχικά.",
+   "guns_en": "two field batteries",
+   "desc_en": "Two Ottoman field batteries south-east of the Pentaplatanos heights, behind the third regiment of the 14th Division. On 19 October men of the 6th Division reached as far as their positions; on the 20th they withdrew, leaving abundant ammunition behind.",
    "fate": [
     {
      "step": 5,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Εγκαταλείφθηκαν με άφθονα πυρομαχικά και υλικό."
+     "note_en": "Abandoned with abundant ammunition and equipment."
     }
    ],
    "certain": false,
-   "src": "stratistoria (ΓΕΣ); cognoscoteam"
+   "src": "stratistoria (GES); cognoscoteam"
   },
   {
    "id": "w_bty_kirtzilar",
    "kind": "battery",
-   "name_el": "Θέσεις του Κιρτζιλάρ",
+   "name_en": "Kirtzilar positions",
    "side": "turkish",
    "lon": 22.582,
    "lat": 40.664,
    "shape": "crescent",
    "face_deg": 250,
-   "guns_el": "δύο πυροβολαρχίες",
-   "desc_el": "Το Κιρτζιλάρ (Άδενδρο) ήταν κατά τον Πράις το οθωμανικό σημείο αντίστασης στη σιδηροδρομική γραμμή από τη Βέροια, πίσω από τις γέφυρες του Λουδία· το κρατούσαν τρία τάγματα με δύο πυροβολαρχίες. Την αυγή της 20ής η 7η Μεραρχία αντεπιτέθηκε και οι αμυνόμενοι έφυγαν με τρένο.",
+   "guns_en": "two batteries",
+   "desc_en": "Kirtzilar (Adendro) was according to Price the Ottoman point of resistance on the railway line from Veria, behind the Loudias bridges; it was held by three battalions with two batteries. At dawn on the 20th the 7th Division counter-attacked and the defenders escaped by train.",
    "fate": [
     {
      "step": 6,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Εγκαταλείφθηκαν την αυγή της 20ής Οκτωβρίου· η ναρκοθετημένη γέφυρα δεν ανατινάχτηκε."
+     "note_en": "Abandoned at dawn on 20 October; the mined bridge was not blown."
     }
    ],
    "certain": false,
@@ -158,7 +158,7 @@
   {
    "id": "w_trench_axios",
    "kind": "trench",
-   "name_el": "Χαρακώματα στην ανατολική όχθη του Αξιού",
+   "name_en": "Trenches on the eastern bank of the Vardar",
    "side": "turkish",
    "path": [
     [
@@ -175,20 +175,20 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Μετά τη μάχη, ο στρατός του Χασάν Ταχσίν, περίπου 15.000 άνδρες, οχυρώθηκε σε ακάλυπτο έδαφος στην ανατολική όχθη του Αξιού, απέναντι από το Τόψιν, όπου είχε καταστραφεί η μεγάλη οδική γέφυρα. Ο Πράις, που τους είδε, γράφει ότι ήταν πεινασμένοι και λιποτακτούσαν κατά ομάδες.",
+   "desc_en": "After the battle, Hasan Tahsin's army, about 15,000 men, entrenched itself on open ground on the eastern bank of the Vardar, opposite Topsin, where the large road bridge had been destroyed. Price, who saw them, writes that they were hungry and were deserting in groups.",
    "from_step": 7,
    "fate": [
     {
      "step": 7,
      "state": "built",
      "by": "turkish",
-     "note_el": "Σκάφτηκαν τις μέρες 21–24 Οκτωβρίου."
+     "note_en": "Dug during 21–24 October."
     },
     {
      "step": 8,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Οι Οθωμανοί αποσύρθηκαν πίσω από τον Γαλλικό πριν από το πέρασμα της 25ης Οκτωβρίου."
+     "note_en": "The Ottomans withdrew behind the Gallikos before the crossing of 25 October."
     }
    ],
    "certain": false,
@@ -197,7 +197,7 @@
   {
    "id": "w_trench_salonica",
    "kind": "trench",
-   "name_el": "Θέσεις μπροστά στη Θεσσαλονίκη (Λέμπετ – Νταουτμπαλί)",
+   "name_en": "Positions before Thessaloniki (Lembet – Daoutbali)",
    "side": "turkish",
    "path": [
     [
@@ -214,77 +214,76 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Η τελευταία οθωμανική γραμμή στους λόφους βόρεια και δυτικά της πόλης, από το Νταουτμπαλί (Ωραιόκαστρο) ως το Λέμπετ. Ο Πράις είδε στρατιώτες να σκάβουν χαρακώματα στις πλαγιές προς τα υψώματα του Λαγκαδά. Στις 26 Οκτωβρίου οι θέσεις φαίνονταν καθαρά, αλλά δεν άνοιξαν πυρ.",
+   "desc_en": "The last Ottoman line on the hills north and west of the city, from Daoutbali (Oraiokastro) to Lembet. Price saw soldiers digging trenches on the slopes towards the heights of Lagkadas. On 26 October the positions were clearly visible, but they did not open fire.",
    "from_step": 8,
    "fate": [
     {
      "step": 9,
      "state": "captured",
      "by": "greek",
-     "note_el": "Παραδόθηκαν με το πρωτόκολλο της 26ης Οκτωβρίου."
+     "note_en": "Surrendered under the protocol of 26 October."
     }
    ],
    "certain": false,
-   "src": "Cassavetti (ημερολόγιο Στρατηγού); Price"
+   "src": "Cassavetti (Stratigos's diary); Price"
   },
   {
    "id": "w_karaburnu",
    "kind": "fort",
-   "name_el": "Φρούριο Καραμπουρνού",
+   "name_en": "Karaburnu fort",
    "side": "turkish",
    "lon": 22.8179,
    "lat": 40.5015,
    "shape": "polygon",
    "size_m": 70,
    "face_deg": 290,
-   "guns_el": "βαριά πυροβόλα του θωρηκτού «Φετχί Μπουλέντ», μεταφερμένα το 1911· προβολέας που σάρωνε τον κόλπο",
-   "built_el": "οθωμανικό παράκτιο οχυρό, έργο Γερμανών μηχανικών· βαριά πυροβόλα μεταφέρθηκαν εκεί το 1911 και ενισχύθηκε το 1912 (η χρονολογία κατασκευής διαφέρει στις πηγές)",
-   "desc_el": "Παράκτιο οχυρό στο ακρωτήριο Μεγάλο Έμβολο, στην είσοδο του κόλπου της Θεσσαλονίκης. Στις 25 Οκτωβρίου ο Χασάν Ταχσίν ζήτησε να αποσυρθεί ο στρατός του ένοπλος στο Καραμπουρνού και να οχυρωθεί εκεί ως το τέλος του πολέμου· ο Κωνσταντίνος αρνήθηκε.",
+   "guns_en": "heavy guns of the ironclad 'Feth-i Bülend', transferred in 1911; a searchlight that swept the gulf",
+   "built_en": "an Ottoman coastal fort, the work of German engineers; heavy guns were moved there in 1911 and it was strengthened in 1912 (the date of construction differs between the sources)",
+   "desc_en": "A coastal fort on Cape Megalo Emvolo, at the entrance to the gulf of Thessaloniki. On 25 October Hasan Tahsin asked for his army to withdraw under arms to Karaburnu and to entrench itself there until the end of the war; Constantine refused.",
    "from_step": 8,
    "fate": [
     {
      "step": 9,
      "state": "captured",
      "by": "greek",
-     "note_el": "Πέρασε σε ελληνικά χέρια με την παράδοση της Θεσσαλονίκης."
+     "note_en": "Passed into Greek hands with the surrender of Thessaloniki."
     }
    ],
    "certain": false,
    "src": "osm; en.wiki; Cassavetti; navalhistory.gr; bonflaneur"
   }
  ],
- "notes_el": "Οι πηγές δίνουν τη διάταξη, όχι τη χάραξη των έργων. Χαρακώματα δυτικά της πόλης: «σε λόφο 130 μ. πάνω από τον κάμπο» (αγγλική Βικιπαίδεια) και «στα αντερείσματα δυτικά των Γιαννιτσών, βόρεια του δρόμου της Σκύδρας» (ΓΕΣ)· σχεδιάστηκαν πάνω στην οχυρή γραμμή της ιστορίας, από τη βόρεια άκρη της πόλης ως λίγο νότια του δρόμου. Θέσεις του Αποσπάσματος Κατερίνης: «στο δεξί, βόρεια του δρόμου Αξού–Γιαννιτσών»· σχηματικές. Πυροβολαρχίες: το ΓΕΣ δίνει τρεις πεδινές και δύο ορειβατικές δυτικά της πόλης και δύο πεδινές νοτιοανατολικά των υψωμάτων του Πενταπλατάνου· οι ακριβείς θέσεις δεν δίνονται, εκτός από του νεκροταφείου, που κι αυτό είναι κατ' εκτίμηση. Για το τρίτο σύνταγμα νοτιοανατολικά του Πενταπλατάνου δεν αναφέρονται χαρακώματα και δεν σχεδιάστηκε έργο. Κιρτζιλάρ: τρία τάγματα και δύο πυροβολαρχίες κατά τον Πράις, «περίπου 3.000» κατά την αγγλική Βικιπαίδεια· θέση κατ' εκτίμηση ανάμεσα στις γέφυρες του Λουδία και στο χωριό. Οι γέφυρες δεν είναι οχυρωματικά έργα και δεν σχεδιάστηκαν. Χαρακώματα του Αξιού: τα περιγράφει μόνο ο Πράις, χωρίς χάραξη· ακολουθούν τη γραμμή της ιστορίας απέναντι από το Τόψιν. Γραμμή Λέμπετ–Νταουτμπαλί–Γκραντόμπορ: ονόματα από το ημερολόγιο Στρατηγού στον Κασσαβέτη· χάραξη σχηματική από το Ωραιόκαστρο ως τη Σταυρούπολη. Φρούριο Καραμπουρνού: θέση από τον σημερινό χάρτη (ερείπια περίπου 70 μ.)· μορφή του 1912, μέτωπο και χρόνος κατασκευής αβέβαια. Διαφωνίες: ο Πράις λέει ότι ο Χασάν Ταχσίν δεν πρόλαβε να οχυρώσει σωστά τα Γιαννιτσά, ενώ το ΓΕΣ κρίνει τη θέση καλά διαλεγμένη αλλά όχι πλήρως οργανωμένη· οθωμανικά πυροβόλα στη μάχη 24–30 (ΓΕΣ) ή 36 (αγγλική Βικιπαίδεια)· χαμένα 11–14 (αγγλική Βικιπαίδεια) ή 14 (Πράις). Τα τείχη και το Επταπύργιο της Θεσσαλονίκης δεν έπαιξαν ρόλο και δεν σχεδιάστηκαν.",
  "sources": [
   {
-   "title": "Στρατιωτική Ιστορία (stratistoria): Μάχη των Γιαννιτσών (19–20 Οκτ 1912), κατά την ιστορία ΓΕΣ/ΔΙΣ (πυροβολαρχίες δυτικά της πόλης και ΝΑ του Πενταπλατάνου, νεκροταφείο)",
+   "title": "Military History (stratistoria): Battle of Giannitsa (19–20 Oct 1912), according to the Hellenic Army History Directorate (GES/DIS) history (batteries west of the town and SE of Pentaplatanos, cemetery)",
    "url": "https://stratistoria.wordpress.com/1901-1950/1912-1913-valkanikoi-polemoi/1912-a-valkanikos/19121019-giannitsa/"
   },
   {
-   "title": "Cognosco Team: Μάχη των Γιαννιτσών (19-20 Οκτωβρίου 1912) (διάταξη 14ης Μεραρχίας και Αποσπάσματος Κατερίνης)",
+   "title": "Cognosco Team: Battle of Giannitsa (19-20 October 1912) (dispositions of the 14th Division and the Katerini Detachment)",
    "url": "https://cognoscoteam.gr/archives/48781"
   },
   {
-   "title": "Wikipedia (en): Battle of Yenidje (χαρακώματα σε λόφο 130 μ. δυτικά της πόλης)",
+   "title": "Wikipedia (en): Battle of Yenidje (trenches on a hill 130 m west of the town)",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Yenidje"
   },
   {
-   "title": "W. H. Crawfurd Price, The Balkan Cockpit (1915), κεφ. IV–IX",
+   "title": "W. H. Crawfurd Price, The Balkan Cockpit (1915), ch. IV–IX",
    "url": "https://archive.org/stream/balkancockpitpol00pricuoft/balkancockpitpol00pricuoft_djvu.txt"
   },
   {
-   "title": "D. J. Cassavetti, Hellas and the Balkan Wars (1914), κεφ. VII–X (ημερομηνίες ν.η.)",
+   "title": "D. J. Cassavetti, Hellas and the Balkan Wars (1914), ch. VII–X (dates NS)",
    "url": "https://archive.org/stream/cu31924028258824/cu31924028258824_djvu.txt"
   },
   {
-   "title": "OpenStreetMap, Φρούριο Καραμπουρνού (way 19962651, historic=ruins)",
+   "title": "OpenStreetMap, Karaburnu fort (way 19962651, historic=ruins)",
    "url": "https://www.openstreetmap.org/way/19962651"
   },
   {
-   "title": "Β. Νικόλτσιος, Ο Νικόλαος Βότσης και η βύθιση του «Φετχί Μπουλέντ» (navalhistory.gr: οχυρό Καραμπουρνού, προβολείς, ναρκοπέδιο στις εκβολές του Αξιού)",
+   "title": "V. Nikoltsios, Nikolaos Votsis and the sinking of the 'Feth-i Bülend' (navalhistory.gr: Karaburnu fort, searchlights, minefield at the mouth of the Vardar)",
    "url": "https://www.navalhistory.gr/?p=22437"
   },
   {
-   "title": "Bonflaneur, Naval Fortresses of Angelochori (γερμανοί μηχανικοί, πυροβόλα του «Φετχί Μπουλέντ», ενίσχυση 1912)",
+   "title": "Bonflaneur, Naval Fortresses of Angelochori (German engineers, guns of the 'Feth-i Bülend', reinforcement in 1912)",
    "url": "https://bonflaneur.com/en/thessaloniki_points/naval-fortresses-of-angelochori"
   }
  ]

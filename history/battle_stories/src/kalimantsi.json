@@ -1,8 +1,8 @@
 {
  "id": "kalimantsi",
- "title_el": "Καλιμάντσι: η βουλγαρική άμυνα στη Βρεγαλνίτσα",
- "subtitle_el": "Άνω Βρεγαλνίτσα · 4–11 Ιουλίου 1913",
- "cover_el": "Μετά την ήττα της στη Μπρεγκάλνιτσα, η βουλγαρική 4η Στρατιά οχυρώθηκε στα υψώματα γύρω από το Καλιμάντσι και έκλεισε τον δρόμο προς το Τσάρεβο Σέλο. Οκτώ ημέρες οι Σέρβοι και οι Μαυροβούνιοι επιτίθονταν χωρίς να τη διασπάσουν. Η αντίσταση αυτή εμπόδισε την ένωση Σέρβων και Ελλήνων στον Στρυμόνα και άφησε τη Βουλγαρία να στραφεί με ό,τι της απέμενε κατά του ελληνικού στρατού στην Κρέσνα.",
+ "title_en": "Kalimanci: the Bulgarian defence on the Bregalnica",
+ "subtitle_en": "Upper Bregalnica · 4–11 July 1913",
+ "cover_en": "After its defeat on the Bregalnica, the Bulgarian 4th Army dug in on the heights around Kalimanci and closed the road to Carevo Selo. For eight days the Serbs and Montenegrins attacked without breaking through it. This resistance prevented the junction of Serbs and Greeks on the Struma and left Bulgaria free to turn with what remained to it against the Greek army at Kresna.",
  "war": 2,
  "event_ids": [
   "w2_kalimantsi"
@@ -11,24 +11,24 @@
  "sides": [
   {
    "key": "bulgarian",
-   "name_el": "Βουλγαρική 4η Στρατιά",
-   "commander_el": "Βίτσο Ντίκοφ (υπό τον Μιχαήλ Σάβοφ)"
+   "name_en": "Bulgarian 4th Army",
+   "commander_en": "Vicho Dikov (under Mihail Savov)"
   },
   {
    "key": "serbian",
-   "name_el": "Σερβική 3η Στρατιά",
-   "commander_el": "Μπόζινταρ Γιάνκοβιτς"
+   "name_en": "Serbian 3rd Army",
+   "commander_en": "Božidar Janković"
   },
   {
    "key": "montenegrin",
-   "name_el": "Μαυροβουνιανή Μεραρχία",
-   "commander_el": "Γιάνκο Βούκοτιτς"
+   "name_en": "Montenegrin Division",
+   "commander_en": "Janko Vukotić"
   }
  ],
  "places": [
   {
    "id": "kocani",
-   "name_el": "Κότσανι",
+   "name_en": "Kočani",
    "kind": "town",
    "lon": 22.4114,
    "lat": 41.9211,
@@ -36,7 +36,7 @@
   },
   {
    "id": "vinica",
-   "name_el": "Βίνιτσα",
+   "name_en": "Vinica",
    "kind": "town",
    "lon": 22.5044,
    "lat": 41.8847,
@@ -44,7 +44,7 @@
   },
   {
    "id": "delcevo",
-   "name_el": "Τσάρεβο Σέλο (Ντέλτσεβο)",
+   "name_en": "Carevo Selo (Delčevo)",
    "kind": "town",
    "lon": 22.7768,
    "lat": 41.9668,
@@ -52,7 +52,7 @@
   },
   {
    "id": "kalimanci",
-   "name_el": "Καλιμάντσι",
+   "name_en": "Kalimanci",
    "kind": "village",
    "lon": 22.6298,
    "lat": 41.9653,
@@ -60,7 +60,7 @@
   },
   {
    "id": "grljani",
-   "name_el": "Γκαρλιάνι",
+   "name_en": "Grljani",
    "kind": "village",
    "lon": 22.6107,
    "lat": 41.9406,
@@ -68,7 +68,7 @@
   },
   {
    "id": "dragobraste",
-   "name_el": "Ντραγκόμπραστε",
+   "name_en": "Dragobrašte",
    "kind": "village",
    "lon": 22.6033,
    "lat": 41.8954,
@@ -76,7 +76,7 @@
   },
   {
    "id": "dulica",
-   "name_el": "Ντούλιτσα",
+   "name_en": "Dulica",
    "kind": "village",
    "lon": 22.5741,
    "lat": 41.9823,
@@ -84,7 +84,7 @@
   },
   {
    "id": "todorovci",
-   "name_el": "Τοντόροβτσι",
+   "name_en": "Todorovci",
    "kind": "village",
    "lon": 22.6202,
    "lat": 42.0002,
@@ -92,7 +92,7 @@
   },
   {
    "id": "kamenica",
-   "name_el": "π. Καμένιτσα",
+   "name_en": "R. Kamenica",
    "kind": "river",
    "lon": 22.5887,
    "lat": 42.0212,
@@ -100,7 +100,7 @@
   },
   {
    "id": "govedarnik",
-   "name_el": "Γκοβεντάρνικ",
+   "name_en": "Govedarnik",
    "kind": "hill",
    "lon": 22.57,
    "lat": 42.01,
@@ -109,7 +109,7 @@
   },
   {
    "id": "banja_cuka",
-   "name_el": "Μπάνια Τσούκα",
+   "name_en": "Banja Čuka",
    "kind": "hill",
    "lon": 22.615,
    "lat": 41.983,
@@ -118,7 +118,7 @@
   },
   {
    "id": "zhdrapanica",
-   "name_el": "Ζντραπάνιτσα",
+   "name_en": "Zdrapanica",
    "kind": "mountain",
    "lon": 22.5566,
    "lat": 42.1285,
@@ -126,7 +126,7 @@
   },
   {
    "id": "siva_kobila",
-   "name_el": "Σίβα Κόμπιλα",
+   "name_en": "Siva Kobila",
    "kind": "hill",
    "lon": 22.6414,
    "lat": 42.0857,
@@ -135,7 +135,7 @@
   },
   {
    "id": "bregalnica",
-   "name_el": "π. Βρεγαλνίτσα",
+   "name_en": "R. Bregalnica",
    "kind": "river",
    "lon": 22.5657,
    "lat": 41.9621,
@@ -143,7 +143,7 @@
   },
   {
    "id": "golak",
-   "name_el": "Γκόλακ",
+   "name_en": "Golak",
    "kind": "mountain",
    "lon": 22.7461,
    "lat": 41.9208,
@@ -151,7 +151,7 @@
   },
   {
    "id": "dramce",
-   "name_el": "Ντράμτσε",
+   "name_en": "Dramče",
    "kind": "village",
    "lon": 22.7156,
    "lat": 42.0083,
@@ -159,7 +159,7 @@
   },
   {
    "id": "trabotiviste",
-   "name_el": "Τραμποτίβιστε",
+   "name_en": "Trabotivište",
    "kind": "village",
    "lon": 22.8154,
    "lat": 41.8908,
@@ -167,7 +167,7 @@
   },
   {
    "id": "budinarci",
-   "name_el": "Μπουντίναρτσι",
+   "name_en": "Budinarci",
    "kind": "village",
    "lon": 22.775,
    "lat": 41.7637,
@@ -175,7 +175,7 @@
   },
   {
    "id": "pehcevo",
-   "name_el": "Πέχτσεβο",
+   "name_en": "Pehčevo",
    "kind": "town",
    "lon": 22.8873,
    "lat": 41.7636,
@@ -183,7 +183,7 @@
   },
   {
    "id": "bejaz_tepe",
-   "name_el": "Μπεγιάζ Τεπέ",
+   "name_en": "Beyaz Tepe",
    "kind": "mountain",
    "lon": 22.8116,
    "lat": 41.8189,
@@ -193,14 +193,14 @@
  "steps": [
   {
    "date_os": "1913-07-03",
-   "time_el": "παραμονή της μάχης",
-   "title_el": "Η 4η Στρατιά στο Καλιμάντσι",
-   "text_el": "Μετά την ήττα στη Μπρεγκάλνιτσα, η βουλγαρική 4η Στρατιά, από τις 28 Ιουνίου υπό τον Βίτσο Ντίκοφ στη θέση του Στιλιάν Κοβάτσεφ, οχυρώθηκε σε γραμμή από τις κορυφές του Οσόγκοβο, τη Ζντραπάνιτσα και τη Σίβα Κόμπιλα, μέσα από το Καλιμάντσι και το Γκαρλιάνι ως το Γκόλακ. Δεξιά στεκόταν η 8η Μεραρχία, στο κέντρο η 7η Μεραρχία Ρίλας με μια ταξιαρχία της 4ης Μεραρχίας και τους Μακεδονοαδριανουπολίτες εθελοντές, νότια ταξιαρχίες της 2ης και της 3ης Μεραρχίας. Η 2η Θρακική Μεραρχία έμενε σε εφεδρεία στο Ντράμτσε. Απέναντι, από το Κότσανι ως τη Βίνιτσα, στέκονταν η σερβική 3η Στρατιά του Γιάνκοβιτς και η Μαυροβουνιανή Μεραρχία. Στις 1 Ιουλίου ο υπαρχηγός Ράντκο Δημητρίεφ ανέφερε ότι η στρατιά ήταν «σοβαρά κλονισμένη» και τα βλήματα λιγοστά.",
+   "time_en": "eve of the battle",
+   "title_en": "The 4th Army at Kalimanci",
+   "text_en": "After the defeat on the Bregalnica, the Bulgarian 4th Army, from 28 June under Vicho Dikov in place of Stiliyan Kovachev, dug in on a line from the Osogovo peaks, Zdrapanica and Siva Kobila, through Kalimanci and Grljani to Golak. On the right stood the 8th Division, in the centre the 7th Rila Division with a brigade of the 4th Division and the Macedonian-Adrianopolitan Volunteers, to the south brigades of the 2nd and 3rd Divisions. The 2nd Thracian Division remained in reserve at Dramče. Opposite, from Kočani to Vinica, stood Janković's Serbian 3rd Army and the Montenegrin Division. On 1 July the deputy commander-in-chief Radko Dimitriev reported that the army was “seriously shaken” and shells were scarce.",
    "units": [
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "at": "siva_kobila",
@@ -209,7 +209,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "at": "todorovci",
@@ -218,7 +218,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "banja_cuka",
@@ -227,7 +227,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kalimanci",
@@ -236,7 +236,7 @@
     {
      "id": "bg_3_2",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 2ης Μεραρχίας",
+     "name_en": "3rd Bde, 2nd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "golak",
@@ -245,7 +245,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "budinarci",
@@ -254,7 +254,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "dramce",
@@ -263,7 +263,7 @@
     {
      "id": "sr_mne",
      "side": "montenegrin",
-     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "name_en": "Montenegrin Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.53,
@@ -273,7 +273,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.53,
@@ -283,7 +283,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.55,
@@ -293,7 +293,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kocani",
@@ -352,13 +352,13 @@
   },
   {
    "date_os": "1913-07-04",
-   "title_el": "Η σερβική προέλαση",
-   "text_el": "Στις 4 Ιουλίου Σέρβοι και Μαυροβούνιοι επιτέθηκαν σε πλατύ μέτωπο. Βόρεια, η Μαυροβουνιανή Μεραρχία πέρασε τον ποταμό Καμένιτσα και έφτασε κάτω από το Οσόγκοβο. Στο κέντρο η Μεραρχία Μοράβα ΙΙ προχώρησε κατά μήκος της Βρεγαλνίτσας προς τις θέσεις του Καλιμάντσι, ενώ νότια η Μοράβα Ι πέρασε τον ποταμό Ντραγκόμπραστα και πλησίασε το Γκαρλιάνι. Στόχος ήταν το Τσάρεβο Σέλο και πιο πέρα η Άνω Τζουμαγιά, όπου οι Σέρβοι θα ενώνονταν με τον ελληνικό στρατό στον Στρυμόνα. Τα βουλγαρικά προφυλακτικά τμήματα αποσύρθηκαν με μικρές απώλειες στις κύριες θέσεις. Στα δύο άκρα του μετώπου δεν έγινε μάχη.",
+   "title_en": "The Serbian advance",
+   "text_en": "On 4 July Serbs and Montenegrins attacked on a broad front. In the north, the Montenegrin Division crossed the river Kamenica and arrived below the Osogovo. In the centre the Morava II Division advanced along the Bregalnica towards the Kalimanci positions, while to the south the Morava I crossed the river Dragobrašte and approached Grljani. The objective was Carevo Selo and beyond it Dzhumaya, where the Serbs would join up with the Greek army on the Struma. The Bulgarian covering detachments withdrew with light casualties to the main positions. At the two ends of the front there was no fighting.",
    "units": [
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "at": "siva_kobila",
@@ -367,7 +367,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "at": "todorovci",
@@ -376,7 +376,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "banja_cuka",
@@ -385,7 +385,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kalimanci",
@@ -394,7 +394,7 @@
     {
      "id": "bg_3_2",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 2ης Μεραρχίας",
+     "name_en": "3rd Bde, 2nd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "golak",
@@ -403,7 +403,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "budinarci",
@@ -412,7 +412,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "dramce",
@@ -421,7 +421,7 @@
     {
      "id": "sr_mne",
      "side": "montenegrin",
-     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "name_en": "Montenegrin Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.605,
@@ -431,7 +431,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.588,
@@ -441,7 +441,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "dragobraste",
@@ -450,7 +450,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kocani",
@@ -472,7 +472,7 @@
        42.032
       ]
      ],
-     "desc_el": "Στις 4 Ιουλίου η Μαυροβουνιανή Μεραρχία προχωρεί στο βόρειο άκρο, περνά τον ποταμό Καμένιτσα και φτάνει κάτω από τις πλαγιές του Οσόγκοβο."
+     "desc_en": "On 4 July the Montenegrin Division advances at the northern end, crosses the river Kamenica and arrives below the slopes of the Osogovo."
     },
     {
      "unit": "sr_morava2",
@@ -488,7 +488,7 @@
        41.972
       ]
      ],
-     "desc_el": "Η Μοράβα ΙΙ προχωρεί στο κέντρο κατά μήκος της Βρεγαλνίτσας προς τις θέσεις του Καλιμάντσι· τα βουλγαρικά προφυλακτικά τμήματα αποσύρονται με μικρές απώλειες."
+     "desc_en": "The Morava II advances in the centre along the Bregalnica towards the Kalimanci positions; the Bulgarian covering detachments withdraw with light casualties."
     },
     {
      "unit": "sr_morava1",
@@ -504,7 +504,7 @@
        41.8954
       ]
      ],
-     "desc_el": "Νότια, η Μοράβα Ι ξεκινά από την περιοχή της Βίνιτσας, περνά τον ποταμό Ντραγκόμπραστα και πλησιάζει το Γκαρλιάνι."
+     "desc_en": "To the south, the Morava I sets out from the Vinica area, crosses the river Dragobrašte and approaches Grljani."
     }
    ],
    "lines": [
@@ -539,13 +539,13 @@
   },
   {
    "date_os": "1913-07-05",
-   "title_el": "Λόγχες στη Μπάνια Τσούκα",
-   "text_el": "Στις 5 Ιουλίου οι Σέρβοι χτύπησαν το κέντρο. Στη Μπάνια Τσούκα η Μεραρχία Μοράβα ΙΙ, μαζί με μια μαυροβουνιανή ταξιαρχία, επιτέθηκε στη 2η Ταξιαρχία της 4ης Μεραρχίας. Οι Μαυροβούνιοι όρμησαν ξανά και ξανά, ώσπου μια βουλγαρική αντεπίθεση με τη λόγχη τους έτρεψε σε άτακτη φυγή πέρα από τη Βρεγαλνίτσα· όσοι έμειναν στην απέναντι όχθη αφανίστηκαν από τους εθελοντές. Οι Σέρβοι σταμάτησαν τις εφόδους και οχυρώθηκαν. Νότια, η Μοράβα Ι επιτέθηκε από την Ντραγκόμπραστα στο αριστερό πλευρό της Μεραρχίας Ρίλας στο Γκαρλιάνι και αποκρούστηκε. Στο δεξί άκρο η 8η Μεραρχία και οι εθελοντές άρχισαν να κατεβαίνουν από το Οσόγκοβο προς την Καμένιτσα.",
+   "title_en": "Bayonets at Banja Čuka",
+   "text_en": "On 5 July the Serbs struck the centre. At Banja Čuka the Morava II Division, together with a Montenegrin brigade, attacked the 2nd Brigade of the 4th Division. The Montenegrins charged again and again, until a Bulgarian bayonet counter-attack put them to disorderly flight across the Bregalnica; those who remained on the far bank were wiped out by the volunteers. The Serbs halted their assaults and dug in. To the south, the Morava I attacked from Dragobrašte the left flank of the Rila Division at Grljani and was repulsed. On the right end the 8th Division and the volunteers began to come down from the Osogovo towards the Kamenica.",
    "units": [
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.62,
@@ -555,7 +555,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "at": "todorovci",
@@ -564,7 +564,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "banja_cuka",
@@ -573,7 +573,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kalimanci",
@@ -582,7 +582,7 @@
     {
      "id": "bg_3_2",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 2ης Μεραρχίας",
+     "name_en": "3rd Bde, 2nd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "golak",
@@ -591,7 +591,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "budinarci",
@@ -600,7 +600,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "dramce",
@@ -609,7 +609,7 @@
     {
      "id": "sr_mne",
      "side": "montenegrin",
-     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "name_en": "Montenegrin Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.585,
@@ -619,7 +619,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.598,
@@ -629,7 +629,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "dragobraste",
@@ -638,7 +638,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kocani",
@@ -660,7 +660,7 @@
        41.982
       ]
      ],
-     "desc_el": "Στις 5 Ιουλίου η Μοράβα ΙΙ, με μια μαυροβουνιανή ταξιαρχία, χτυπά τη Μπάνια Τσούκα, που κρατά η 2η Ταξιαρχία της 4ης Μεραρχίας· οι έφοδοι αποκρούονται και οι Σέρβοι οχυρώνονται."
+     "desc_en": "On 5 July the Morava II, with a Montenegrin brigade, strikes Banja Čuka, held by the 2nd Brigade of the 4th Division; the assaults are repulsed and the Serbs dig in."
     },
     {
      "unit": "bg_2_4",
@@ -676,7 +676,7 @@
        41.978
       ]
      ],
-     "desc_el": "Η 2η Ταξιαρχία της 4ης Μεραρχίας βγαίνει από τη Μπάνια Τσούκα με αντεπίθεση λόγχης και τρέπει τους Μαυροβούνιους σε άτακτη φυγή πέρα από τη Βρεγαλνίτσα."
+     "desc_en": "The 2nd Brigade of the 4th Division sallies from Banja Čuka in a bayonet counter-attack and puts the Montenegrins to disorderly flight across the Bregalnica."
     },
     {
      "unit": "sr_mne",
@@ -692,7 +692,7 @@
        42.012
       ]
      ],
-     "desc_el": "Οι Μαυροβούνιοι, ύστερα από αλλεπάλληλες εφόδους, υποχωρούν άτακτα πέρα από τη Βρεγαλνίτσα· όσοι μένουν στην απέναντι όχθη αφανίζονται από τους εθελοντές."
+     "desc_en": "The Montenegrins, after repeated assaults, retreat in disorder across the Bregalnica; those who remain on the far bank are wiped out by the volunteers."
     },
     {
      "unit": "bg_moo",
@@ -708,7 +708,7 @@
        41.993
       ]
      ],
-     "desc_el": "Οι εθελοντές κατεβαίνουν από το Τοντόροβτσι στην όχθη της Βρεγαλνίτσας και χτυπούν τους Μαυροβούνιους που δεν πρόλαβαν να περάσουν τον ποταμό."
+     "desc_en": "The volunteers come down from Todorovci to the bank of the Bregalnica and strike the Montenegrins who had not managed to cross the river."
     },
     {
      "unit": "sr_morava1",
@@ -718,7 +718,7 @@
       "dragobraste",
       "grljani"
      ],
-     "desc_el": "Η Μοράβα Ι επιτίθεται από την Ντραγκόμπραστα στο αριστερό πλευρό της Μεραρχίας Ρίλας στο Γκαρλιάνι και αποκρούεται."
+     "desc_en": "The Morava I attacks from Dragobrašte the left flank of the Rila Division at Grljani and is repulsed."
     },
     {
      "unit": "bg_8div",
@@ -734,7 +734,7 @@
        42.06
       ]
      ],
-     "desc_el": "Στο δεξί άκρο η 8η Μεραρχία αρχίζει να κατεβαίνει από τις κορυφές του Οσόγκοβο, στη Σίβα Κόμπιλα, προς την κοιλάδα της Καμένιτσας."
+     "desc_en": "On the right end the 8th Division begins to come down from the Osogovo peaks, at Siva Kobila, towards the Kamenica valley."
     }
    ],
    "lines": [
@@ -767,13 +767,13 @@
   },
   {
    "date_os": "1913-07-06",
-   "title_el": "Το Γκοβεντάρνικ αλλάζει χέρια",
-   "text_el": "Στις 6 Ιουλίου οι εθελοντές και η 8η Μεραρχία πέρασαν την Καμένιτσα, νίκησαν τους Μαυροβούνιους και κατέλαβαν το Μεγάλο Γκοβεντάρνικ και τα υψώματα πάνω από την Ντούλιτσα. Οι βαριές απώλειες, ιδίως σε αξιωματικούς, έκοψαν όμως την ορμή των εθελοντών. Στο Γκαρλιάνι οι δύο μεραρχίες Μοράβα δεν μπόρεσαν να σπάσουν τη Μεραρχία Ρίλας. Νοτιότερα, ελληνικές μεραρχίες προχωρούσαν από την περιοχή του Πέχτσεβο προς τα νώτα της 4ης Στρατιάς, και η 1η Ταξιαρχία της 3ης Μεραρχίας αποσύρθηκε στο Τραμποτίβιστε. Στις 7 Ιουλίου η βουλγαρική διοίκηση σταμάτησε την προέλαση της δεξιάς πτέρυγας και έστειλε εφεδρείες νότια· η ταξιαρχία ξαναγύρισε και έδιωξε τους Σέρβους από το ύψωμα 1300 του Γκόλακ.",
+   "title_en": "Govedarnik changes hands",
+   "text_en": "On 6 July the volunteers and the 8th Division crossed the Kamenica, defeated the Montenegrins and seized Great Govedarnik and the heights above Dulica. The heavy casualties, especially among officers, however, broke the momentum of the volunteers. At Grljani the two Morava divisions could not break the Rila Division. Further south, Greek divisions were advancing from the Pehčevo area towards the rear of the 4th Army, and the 1st Brigade of the 3rd Division withdrew to Trabotivište. On 7 July the Bulgarian command halted the advance of the right wing and sent reserves south; the brigade returned again and drove the Serbs off Height 1300 of Golak.",
    "units": [
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.578,
@@ -783,7 +783,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "at": "govedarnik",
@@ -792,7 +792,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "banja_cuka",
@@ -801,7 +801,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kalimanci",
@@ -810,7 +810,7 @@
     {
      "id": "bg_3_2",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 2ης Μεραρχίας",
+     "name_en": "3rd Bde, 2nd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "golak",
@@ -819,7 +819,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "trabotiviste",
@@ -828,7 +828,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.77,
@@ -838,7 +838,7 @@
     {
      "id": "sr_mne",
      "side": "montenegrin",
-     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "name_en": "Montenegrin Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.525,
@@ -848,7 +848,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.598,
@@ -858,7 +858,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "dragobraste",
@@ -867,7 +867,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kocani",
@@ -889,7 +889,7 @@
        42.01
       ]
      ],
-     "desc_el": "Στις 6 Ιουλίου οι εθελοντές περνούν την Καμένιτσα, νικούν τους Μαυροβούνιους και καταλαμβάνουν το Μεγάλο Γκοβεντάρνικ, με βαριές απώλειες σε αξιωματικούς."
+     "desc_en": "On 6 July the volunteers cross the Kamenica, defeat the Montenegrins and seize Great Govedarnik, with heavy casualties among officers."
     },
     {
      "unit": "bg_8div",
@@ -905,7 +905,7 @@
        42.04
       ]
      ],
-     "desc_el": "Η 8η Μεραρχία κατεβαίνει από το Οσόγκοβο, περνά μαζί με τους εθελοντές την Καμένιτσα και χτυπά τους Μαυροβούνιους στη δυτική όχθη."
+     "desc_en": "The 8th Division comes down from the Osogovo, crosses the Kamenica together with the volunteers and strikes the Montenegrins on the western bank."
     },
     {
      "unit": "sr_mne",
@@ -921,7 +921,7 @@
        42.012
       ]
      ],
-     "desc_el": "Οι Μαυροβούνιοι, νικημένοι στην Καμένιτσα, χάνουν το Μεγάλο Γκοβεντάρνικ και υποχωρούν δυτικά."
+     "desc_en": "The Montenegrins, beaten on the Kamenica, lose Great Govedarnik and retreat westwards."
     },
     {
      "unit": "sr_morava2",
@@ -937,7 +937,7 @@
        41.945
       ]
      ],
-     "desc_el": "Η Μοράβα ΙΙ στρέφεται νότια και χτυπά μαζί με τη Μοράβα Ι τις θέσεις του Γκαρλιάνι· η Μεραρχία Ρίλας δεν σπάει."
+     "desc_en": "The Morava II turns south and, together with the Morava I, strikes the Grljani positions; the Rila Division does not break."
     },
     {
      "unit": "sr_morava1",
@@ -947,7 +947,7 @@
       "dragobraste",
       "grljani"
      ],
-     "desc_el": "Η Μοράβα Ι χτυπά ξανά από την Ντραγκόμπραστα τις θέσεις του Γκαρλιάνι, χωρίς αποτέλεσμα."
+     "desc_en": "The Morava I strikes the Grljani positions again from Dragobrašte, without result."
     },
     {
      "unit": "bg_1_3",
@@ -957,7 +957,7 @@
       "budinarci",
       "trabotiviste"
      ],
-     "desc_el": "Με τις ελληνικές μεραρχίες να προχωρούν από το Πέχτσεβο στα νώτα της, η 1η Ταξιαρχία της 3ης Μεραρχίας αφήνει το Μπουντίναρτσι και συμπτύσσεται βόρεια στο Τραμποτίβιστε."
+     "desc_en": "With the Greek divisions advancing from Pehčevo into its rear, the 1st Brigade of the 3rd Division leaves Budinarci and falls back north to Trabotivište."
     },
     {
      "unit": "bg_2div",
@@ -973,7 +973,7 @@
        41.935
       ]
      ],
-     "desc_el": "Στις 7 Ιουλίου η 2η Θρακική Μεραρχία φεύγει από την εφεδρεία στο Ντράμτσε και κατεβαίνει νότια, πίσω από το Γκόλακ, για να σταματήσει τους Έλληνες."
+     "desc_en": "On 7 July the 2nd Thracian Division leaves its reserve position at Dramče and moves south, behind Golak, to stop the Greeks."
     }
    ],
    "lines": [
@@ -1007,13 +1007,13 @@
   },
   {
    "date_os": "1913-07-09",
-   "title_el": "Η μάχη του Γκοβεντάρνικ",
-   "text_el": "Οι Σέρβοι έριξαν τότε τις εφεδρείες τους στο Γκοβεντάρνικ. Στις 8 Ιουλίου η Μεραρχία Τίμοκ ΙΙ, με δύο συντάγματα και μια μοίρα πυροβολικού της Μεραρχίας Δρίνου Ι, επιτέθηκε χωρίς αρκετή προπαρασκευή πυροβολικού και αποκρούστηκε. Στις 9 Ιουλίου, ύστερα από πολύωρο βομβαρδισμό από επτά πυροβολαρχίες, το σερβικό πεζικό έφτασε ως τις βουλγαρικές θέσεις. Τότε το 10ο και το 12ο Σύνταγμα και η 1η Ταξιαρχία των εθελοντών αντεπιτέθηκαν κατά μέτωπο και από το πλευρό. Οι Σέρβοι τράπηκαν σε φυγή και καταδιώχθηκαν, χάνοντας περίπου 3.000 νεκρούς και τραυματίες, τους 2.200 από τη Μεραρχία Δρίνου. Νότια, στις 8 Ιουλίου, η 2η Θρακική Μεραρχία σταμάτησε τους Έλληνες στους πρόποδες του Μπεγιάζ Τεπέ.",
+   "title_en": "The battle of Govedarnik",
+   "text_en": "The Serbs then threw their reserves in at Govedarnik. On 8 July the Timok II Division, with two regiments and an artillery battalion of the Drina I Division, attacked without sufficient artillery preparation and was repulsed. On 9 July, after several hours of bombardment by seven batteries, the Serbian infantry reached as far as the Bulgarian positions. Then the 10th and 12th Regiments and the 1st Brigade of the volunteers counter-attacked frontally and from the flank. The Serbs were put to flight and pursued, losing about 3,000 dead and wounded, 2,200 of them from the Drina Division. To the south, on 8 July, the 2nd Thracian Division stopped the Greeks at the foot of Beyaz Tepe.",
    "units": [
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.578,
@@ -1023,7 +1023,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "at": "govedarnik",
@@ -1032,7 +1032,7 @@
     {
      "id": "bg_10_12",
      "side": "bulgarian",
-     "name_el": "10ο και 12ο Σύνταγμα",
+     "name_en": "10th and 12th Regts",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.585,
@@ -1042,7 +1042,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "banja_cuka",
@@ -1051,7 +1051,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kalimanci",
@@ -1060,7 +1060,7 @@
     {
      "id": "bg_3_2",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 2ης Μεραρχίας",
+     "name_en": "3rd Bde, 2nd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "golak",
@@ -1069,7 +1069,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "budinarci",
@@ -1078,7 +1078,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "bejaz_tepe",
@@ -1087,7 +1087,7 @@
     {
      "id": "sr_mne",
      "side": "montenegrin",
-     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "name_en": "Montenegrin Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.515,
@@ -1097,7 +1097,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.54,
@@ -1107,7 +1107,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Τμήματα Μεραρχίας Δρίνου Ι",
+     "name_en": "Parts of Drina I Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.545,
@@ -1117,7 +1117,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.588,
@@ -1127,7 +1127,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "dragobraste",
@@ -1149,7 +1149,7 @@
        42.007
       ]
      ],
-     "desc_el": "Στις 8 Ιουλίου η Μεραρχία Τίμοκ ΙΙ, με τμήματα της Δρίνου Ι, χτυπά το Γκοβεντάρνικ από τα δυτικά χωρίς αρκετή προπαρασκευή και αποκρούεται· στις 9 ξαναχτυπά μετά από πολύωρο βομβαρδισμό."
+     "desc_en": "On 8 July the Timok II Division, with elements of the Drina I, strikes Govedarnik from the west without sufficient preparation and is repulsed; on the 9th it strikes again after several hours of bombardment."
     },
     {
      "unit": "bg_10_12",
@@ -1165,7 +1165,7 @@
        42.012
       ]
      ],
-     "desc_el": "Στις 9 Ιουλίου, όταν το σερβικό πεζικό φτάνει στις θέσεις, το 10ο και το 12ο Σύνταγμα αντεπιτίθενται μαζί με τους εθελοντές κατά μέτωπο και από το πλευρό."
+     "desc_en": "On 9 July, when the Serbian infantry reaches the positions, the 10th and 12th Regiments counter-attack together with the volunteers frontally and from the flank."
     },
     {
      "unit": "bg_moo",
@@ -1181,7 +1181,7 @@
        41.998
       ]
      ],
-     "desc_el": "Η 1η Ταξιαρχία των εθελοντών ορμά από το Γκοβεντάρνικ και καταδιώκει τους Σέρβους, που τρέπονται σε φυγή."
+     "desc_en": "The 1st Brigade of the volunteers charges from Govedarnik and pursues the Serbs, who are put to flight."
     },
     {
      "unit": "sr_drina1",
@@ -1197,7 +1197,7 @@
        41.975
       ]
      ],
-     "desc_el": "Τα τμήματα της Δρίνου Ι τρέπονται σε φυγή προς τη Βρεγαλνίτσα· η μεραρχία χάνει στο Γκοβεντάρνικ περίπου 2.200 νεκρούς και τραυματίες."
+     "desc_en": "The elements of the Drina I are put to flight towards the Bregalnica; the division loses about 2,200 dead and wounded at Govedarnik."
     },
     {
      "unit": "bg_2div",
@@ -1207,7 +1207,7 @@
       "trabotiviste",
       "bejaz_tepe"
      ],
-     "desc_el": "Η 2η Θρακική Μεραρχία κατεβαίνει από το Τραμποτίβιστε και στις 8 Ιουλίου σταματά τους Έλληνες στους πρόποδες του Μπεγιάζ Τεπέ."
+     "desc_en": "The 2nd Thracian Division comes down from Trabotivište and on 8 July stops the Greeks at the foot of Beyaz Tepe."
     }
    ],
    "lines": [
@@ -1238,13 +1238,13 @@
   },
   {
    "date_os": "1913-07-11",
-   "title_el": "Το μέτωπο κρατά",
-   "text_el": "Στις 10 και 11 Ιουλίου οι Σέρβοι δοκίμασαν για τελευταία φορά στο Γκαρλιάνι και αποκρούστηκαν ξανά. Η σερβική επίθεση προς το Τσάρεβο Σέλο είχε σβήσει. Οι Σέρβοι έχασαν στο Καλιμάντσι περίπου 2.500 νεκρούς και 4.850 τραυματίες, οι Μαυροβούνιοι 107 νεκρούς και 570 τραυματίες· οι βουλγαρικές απώλειες δεν είναι γνωστές με ακρίβεια. Η 4η Στρατιά κράτησε τη γραμμή της ως την ανακωχή της 18ης Ιουλίου. Επειδή οι Σέρβοι δεν έφτασαν ποτέ στον Στρυμόνα, ο ελληνικός στρατός έμεινε μόνος απέναντι στη μεγάλη βουλγαρική αντεπίθεση που άρχισε στις 14 Ιουλίου γύρω από την Κρέσνα.",
+   "title_en": "The front holds",
+   "text_en": "On 10 and 11 July the Serbs tried for the last time at Grljani and were repulsed again. The Serbian attack towards Carevo Selo had died out. At Kalimanci the Serbs lost about 2,500 dead and 4,850 wounded, the Montenegrins 107 dead and 570 wounded; the Bulgarian casualties are not known exactly. The 4th Army held its line until the armistice of 18 July. Because the Serbs never reached the Struma, the Greek army was left alone to face the great Bulgarian counter-offensive that began on 14 July around Kresna.",
    "units": [
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.578,
@@ -1254,7 +1254,7 @@
     {
      "id": "bg_moo",
      "side": "bulgarian",
-     "name_el": "Μακεδονοαδρ. Εθελοντές",
+     "name_en": "Maced.-Adr. Volunteers",
      "type": "infantry",
      "echelon": "division",
      "at": "govedarnik",
@@ -1263,7 +1263,7 @@
     {
      "id": "bg_2_4",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 4ης Μεραρχίας",
+     "name_en": "2nd Bde, 4th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "banja_cuka",
@@ -1272,7 +1272,7 @@
     {
      "id": "bg_7div",
      "side": "bulgarian",
-     "name_el": "7η Μεραρχία Ρίλας",
+     "name_en": "7th Rila Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kalimanci",
@@ -1281,7 +1281,7 @@
     {
      "id": "bg_3_2",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 2ης Μεραρχίας",
+     "name_en": "3rd Bde, 2nd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "golak",
@@ -1290,7 +1290,7 @@
     {
      "id": "bg_1_3",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 3ης Μεραρχίας",
+     "name_en": "1st Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "budinarci",
@@ -1299,7 +1299,7 @@
     {
      "id": "bg_2div",
      "side": "bulgarian",
-     "name_el": "2η Θρακική Μεραρχία",
+     "name_en": "2nd Thracian Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "bejaz_tepe",
@@ -1308,7 +1308,7 @@
     {
      "id": "sr_mne",
      "side": "montenegrin",
-     "name_el": "Μαυροβουνιανή Μεραρχία",
+     "name_en": "Montenegrin Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.515,
@@ -1318,7 +1318,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.52,
@@ -1328,7 +1328,7 @@
     {
      "id": "sr_morava2",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα ΙΙ",
+     "name_en": "Morava II Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.588,
@@ -1338,7 +1338,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "dragobraste",
@@ -1354,7 +1354,7 @@
       "dragobraste",
       "grljani"
      ],
-     "desc_el": "Στις 10 και 11 Ιουλίου η Μοράβα Ι δοκιμάζει για τελευταία φορά να πάρει από την Ντραγκόμπραστα τις θέσεις του Γκαρλιάνι και αποκρούεται ξανά."
+     "desc_en": "On 10 and 11 July the Morava I tries for the last time to take the Grljani positions from Dragobrašte and is repulsed again."
     }
    ],
    "lines": [
@@ -1421,140 +1421,138 @@
  ],
  "roster": {
   "bg_8div": {
-   "full_el": "8η Μεραρχία Πεζικού Τούντζας",
-   "parent_el": "4η Στρατιά (Βίτσο Ντίκοφ)",
-   "commander_el": "Υποστράτηγος Ντιμιτάρ Κίρκοφ",
-   "strength_el": "3 ταξιαρχίες: 10ο, 12ο, 23ο, 30ό, 51ο και 52ο Σύνταγμα",
-   "origin_el": "Μεραρχία με έδρα τη Στάρα Ζαγόρα· στον Α΄ Βαλκανικό Πόλεμο πολιόρκησε την Αδριανούπολη. Έφτασε στο Καλιμάντσι υποχωρώντας από το Ίστιπ μετά τη Μπρεγκάλνιτσα.",
-   "role_el": "Κρατούσε το δεξί άκρο, στις κορυφές του Οσόγκοβο. Στις 5–6 Ιουλίου κατέβηκε με τους εθελοντές στην Καμένιτσα και πέρασε τον ποταμό· στις 9 Ιουλίου το 10ο και το 12ο Σύνταγμά της έκριναν τη μάχη του Γκοβεντάρνικ."
+   "full_en": "8th Tundzha Infantry Division",
+   "parent_en": "4th Army (Vicho Dikov)",
+   "commander_en": "Major General Dimitar Kirkov",
+   "strength_en": "3 brigades: 10th, 12th, 23rd, 30th, 51st and 52nd Regiments",
+   "origin_en": "A division based at Stara Zagora; in the First Balkan War it besieged Adrianople. It arrived at Kalimanci retreating from Štip after the Bregalnica.",
+   "role_en": "It held the right end, on the Osogovo peaks. On 5–6 July it came down with the volunteers to the Kamenica and crossed the river; on 9 July its 10th and 12th Regiments decided the battle of Govedarnik."
   },
   "bg_moo": {
-   "full_el": "Μακεδονοαδριανουπολίτικο Εθελοντικό Σώμα",
-   "parent_el": "4η Στρατιά",
-   "commander_el": "Αντιστράτηγος Νικόλα Γκένεφ",
-   "strength_el": "3 ταξιαρχίες των 5 ταγμάτων· τον Ιούλιο τα τάγματα είχαν μείνει περίπου στο ένα τέταρτο της κανονικής τους δύναμης",
-   "origin_el": "Εθελοντές από τη Μακεδονία και τη Θράκη, οργανωμένοι σε σώμα το φθινόπωρο του 1912. Μετά τις απώλειες της Μπρεγκάλνιτσας συμπτύχθηκαν από την Κίτκα στο Τοντόροβτσι.",
-   "role_el": "Στις 5 Ιουλίου αφάνισαν τους Μαυροβούνιους που έμειναν στην απέναντι όχθη της Βρεγαλνίτσας· στις 6 πέρασαν την Καμένιτσα και πήραν το Μεγάλο Γκοβεντάρνικ, με βαριές απώλειες σε αξιωματικούς. Στις 9 Ιουλίου η 1η Ταξιαρχία τους αντεπιτέθηκε εκεί και έτρεψε τους Σέρβους σε φυγή."
+   "full_en": "Macedonian-Adrianopolitan Volunteer Corps",
+   "parent_en": "4th Army",
+   "commander_en": "Lieutenant General Nikola Genev",
+   "strength_en": "3 brigades of 5 battalions; in July the battalions were down to about a quarter of their normal strength",
+   "origin_en": "Volunteers from Macedonia and Thrace, organised as a corps in the autumn of 1912. After the losses of the Bregalnica they fell back from Kitka to Todorovci.",
+   "role_en": "On 5 July they wiped out the Montenegrins who remained on the far bank of the Bregalnica; on the 6th they crossed the Kamenica and took Great Govedarnik, with heavy casualties among officers. On 9 July their 1st Brigade counter-attacked there and put the Serbs to flight."
   },
   "bg_2_4": {
-   "full_el": "2η Ταξιαρχία της 4ης Μεραρχίας Πεζικού Πρεσλάβας (8ο και 31ο Σύνταγμα)",
-   "parent_el": "4η Στρατιά",
-   "strength_el": "Μετά τη Μπρεγκάλνιτσα 5 τάγματα, περίπου 2.000 άνδρες",
-   "origin_el": "Η 4η Μεραρχία Πρεσλάβας είχε έδρα τη Σούμλα· η ταξιαρχία, με το 8ο Σύνταγμα της Βάρνας και το 31ο, δόθηκε στην 4η Στρατιά. Μετά τη ράχη Ράιτσανι υποχώρησε στη Μπάνια Τσούκα.",
-   "role_el": "Κρατούσε το κέντρο, στη Μπάνια Τσούκα, πάνω από τη Βρεγαλνίτσα. Στις 5 Ιουλίου απέκρουσε τη Μοράβα ΙΙ και μια μαυροβουνιανή ταξιαρχία με αντεπίθεση λόγχης και κράτησε τη θέση ως την ανακωχή."
+   "full_en": "2nd Brigade of the 4th Preslav Infantry Division (8th and 31st Regiments)",
+   "parent_en": "4th Army",
+   "strength_en": "After the Bregalnica 5 battalions, about 2,000 men",
+   "origin_en": "The 4th Preslav Division was based at Shumen; the brigade, with the 8th Varna Regiment and the 31st, was given to the 4th Army. After the Rajčani ridge it retreated to Banja Čuka.",
+   "role_en": "It held the centre, at Banja Čuka, above the Bregalnica. On 5 July it repulsed the Morava II and a Montenegrin brigade with a bayonet counter-attack and held the position until the armistice."
   },
   "bg_7div": {
-   "full_el": "7η Μεραρχία Πεζικού Ρίλας",
-   "parent_el": "4η Στρατιά",
-   "commander_el": "Υποστράτηγος Γκεόργκι Τοντόροφ",
-   "strength_el": "Μετά τις απώλειες της Μπρεγκάλνιτσας (πάνω από 4.000 άνδρες) τα τάγματά της είχαν το πολύ 500 άνδρες το καθένα",
-   "origin_el": "Μεραρχία με έδρα το Ντούπνιτσα· στον Α΄ Βαλκανικό Πόλεμο προχώρησε από την κοιλάδα του Στρυμόνα ως τη Θεσσαλονίκη και πολέμησε έπειτα στο Μπουλαΐρ. Έφτασε στο Καλιμάντσι υποχωρώντας από τη ράχη Ράιτσανι και το Κότσανι.",
-   "role_el": "Κράτησε το κέντρο, στο Καλιμάντσι και στο Γκαρλιάνι, με τις ταξιαρχίες και τους εθελοντές που της δόθηκαν, και απέκρουσε όλες τις επιθέσεις των δύο μεραρχιών Μοράβα ως τις 11 Ιουλίου."
+   "full_en": "7th Rila Infantry Division",
+   "parent_en": "4th Army",
+   "commander_en": "Major General Georgi Todorov",
+   "strength_en": "After the losses of the Bregalnica (more than 4,000 men) its battalions had at most 500 men each",
+   "origin_en": "A division based at Dupnitsa; in the First Balkan War it advanced from the Struma valley to Thessaloniki and then fought at Bulair. It arrived at Kalimanci retreating from the Rajčani ridge and Kočani.",
+   "role_en": "It held the centre, at Kalimanci and Grljani, with the brigades and volunteers given to it, and repulsed all the attacks of the two Morava divisions up to 11 July."
   },
   "bg_3_2": {
-   "full_el": "3η Ταξιαρχία της 2ης Μεραρχίας Πεζικού Θράκης",
-   "parent_el": "2η Θρακική Μεραρχία, 4η Στρατιά",
-   "role_el": "Κρατούσε μαζί με την 1η Ταξιαρχία της 3ης Μεραρχίας τη νότια πτέρυγα του μετώπου, στα υψώματα του Γκόλακ, ως την ανακωχή.",
-   "strength_el": "Δύο συντάγματα πεζικού, το 39ο και το 40ό",
-   "origin_el": "Το 39ο Σύνταγμα συγκροτήθηκε τον Σεπτέμβριο του 1912 στη Φιλιππούπολη και το 40ό στο Τατάρ Παζαρτζίκ. Στη Μπρεγκάλνιτσα το 39ο πολέμησε με τη 2η Μεραρχία στη Σέρτα και στο Κριβολάκ· μετά την υποχώρηση η ταξιαρχία πιάστηκε στο αριστερό της 4ης Στρατιάς, από το Γκρλιάνι πάνω από το Γκόλακ ως την κορυφή Μπρσνίτσα."
+   "full_en": "3rd Brigade of the 2nd Thracian Infantry Division",
+   "parent_en": "2nd Thracian Division, 4th Army",
+   "role_en": "Together with the 1st Brigade of the 3rd Division it held the southern wing of the front, on the Golak heights, until the armistice.",
+   "strength_en": "Two infantry regiments, the 39th and the 40th",
+   "origin_en": "The 39th Regiment was formed in September 1912 at Plovdiv and the 40th at Tatar Pazardzhik. At the Bregalnica the 39th fought with the 2nd Division at Serta and Krivolak; after the retreat the brigade took position on the left of the 4th Army, from Grljani over Golak to the Brsnica summit."
   },
   "bg_1_3": {
-   "full_el": "1η Ταξιαρχία της 3ης Μεραρχίας Πεζικού Βαλκανίων (11ο και 24ο Σύνταγμα)",
-   "parent_el": "4η Στρατιά",
-   "origin_el": "Η 3η Μεραρχία Βαλκανίων είχε έδρα το Σλίβεν. Η ταξιαρχία είχε πολεμήσει στη Μπρεγκάλνιτσα νότια του Ίστιπ, στο Σοφιλάρι και στο Ντραγκόεβο.",
-   "role_el": "Κρατούσε το νότιο άκρο, στο Μπουντίναρτσι. Στις 6 Ιουλίου, με τους Έλληνες να προχωρούν από το Πέχτσεβο, συμπτύχθηκε στο Τραμποτίβιστε· στις 7 γύρισε με διαταγή του Ντίκοφ και έδιωξε τους Σέρβους από το ύψωμα 1300 του Γκόλακ.",
-   "commander_el": "Συνταγματάρχης Ιβάν Πασκάλεφ"
+   "full_en": "1st Brigade of the 3rd Balkan Infantry Division (11th and 24th Regiments)",
+   "parent_en": "4th Army",
+   "origin_en": "The 3rd Balkan Division was based at Sliven. The brigade had fought at the Bregalnica south of Štip, at Sofilari and Dragoevo.",
+   "role_en": "It held the southern end, at Budinarci. On 6 July, with the Greeks advancing from Pehčevo, it fell back to Trabotivište; on the 7th it returned on Dikov's order and drove the Serbs off Height 1300 of Golak.",
+   "commander_en": "Colonel Ivan Paskalev"
   },
   "bg_2div": {
-   "full_el": "2η Μεραρχία Πεζικού Θράκης",
-   "parent_el": "4η Στρατιά (εφεδρεία)",
-   "commander_el": "Υποστράτηγος Ντιμιτάρ Γκέσοφ",
-   "strength_el": "3 ταξιαρχίες: 9ο, 21ο, 27ο, 28ο, 39ο και 40ό Σύνταγμα",
-   "origin_el": "Μεραρχία με έδρα τη Φιλιππούπολη. Στη Μπρεγκάλνιτσα νίκησε τους Σέρβους στο Κριβολάκ και έπειτα υποχώρησε από το Ίστιπ και το Ράντοβις.",
-   "role_el": "Έμεινε σε εφεδρεία στο Ντράμτσε ώσπου οι ελληνικές μεραρχίες απείλησαν τα νώτα της στρατιάς. Στάλθηκε νότια και στις 8 Ιουλίου σταμάτησε τους Έλληνες στους πρόποδες του Μπεγιάζ Τεπέ."
+   "full_en": "2nd Thracian Infantry Division",
+   "parent_en": "4th Army (reserve)",
+   "commander_en": "Major General Dimitar Geshov",
+   "strength_en": "3 brigades: 9th, 21st, 27th, 28th, 39th and 40th Regiments",
+   "origin_en": "A division based at Plovdiv. At the Bregalnica it defeated the Serbs at Krivolak and then retreated from Štip and Radoviš.",
+   "role_en": "It remained in reserve at Dramče until the Greek divisions threatened the army's rear. It was sent south and on 8 July stopped the Greeks at the foot of Beyaz Tepe."
   },
   "sr_mne": {
-   "full_el": "Μαυροβουνιανή Μεραρχία",
-   "parent_el": "Σερβική 3η Στρατιά (Στρατηγός Μπόζινταρ Γιάνκοβιτς)",
-   "commander_el": "Ταξίαρχος σερδάρης Γιάνκο Βούκοτιτς",
-   "strength_el": "≈ 10.000 άνδρες (κατά τη σερβική επίσημη ιστορία ≈ 13.000)",
-   "origin_el": "Στάλθηκε από το Μαυροβούνιο ως σύμμαχος της Σερβίας και στάθηκε αρχικά εφεδρεία στα Σκόπια. Πολέμησε στη Μπρεγκάλνιτσα με τη σερβική 1η Στρατιά και έφτασε ως την Καμένιτσα.",
-   "role_el": "Στο βόρειο άκρο πέρασε την Καμένιτσα στις 4 Ιουλίου. Μια ταξιαρχία της αποκρούστηκε με τη Μοράβα ΙΙ στη Μπάνια Τσούκα στις 5 Ιουλίου, και στις 6 τα τμήματά της απωθήθηκαν από το Γκοβεντάρνικ. Είχε 107 νεκρούς και 570 τραυματίες."
+   "full_en": "Montenegrin Division",
+   "parent_en": "Serbian 3rd Army (General Božidar Janković)",
+   "commander_en": "Brigadier Serdar Janko Vukotić",
+   "strength_en": "≈ 10,000 men (≈ 13,000 according to the official Serbian history)",
+   "origin_en": "It was sent from Montenegro as Serbia's ally and at first stood in reserve at Skopje. It fought at the Bregalnica with the Serbian 1st Army and reached as far as the Kamenica.",
+   "role_en": "At the northern end it crossed the Kamenica on 4 July. One of its brigades was repulsed with the Morava II at Banja Čuka on 5 July, and on the 6th its units were pushed back from Govedarnik. It had 107 dead and 570 wounded."
   },
   "sr_morava2": {
-   "full_el": "Μεραρχία Μοράβα ΙΙ κλήσης",
-   "parent_el": "Σερβική 3η Στρατιά",
-   "commander_el": "Συνταγματάρχης Μίλοβαν Νέντιτς",
-   "strength_el": "1ο, 2ο και 3ο Σύνταγμα ΙΙ κλήσης· τον Ιούλιο δέχτηκε ≈ 3.000 νεοσύλλεκτους για να καλύψει τα κενά",
-   "origin_el": "Μεραρχία εφέδρων δεύτερης κλήσης από την περιοχή της Νις. Στη Μπρεγκάλνιτσα ξαναπήρε την Κάλα και καταδίωξε τους Βουλγάρους ως το Κότσανι και τα Ζρνόβτσι.",
-   "role_el": "Χτύπησε το κέντρο κατά μήκος της Βρεγαλνίτσας: στις 5 Ιουλίου αποκρούστηκε με τη λόγχη στη Μπάνια Τσούκα και έπειτα επιτέθηκε μάταια, μαζί με τη Μοράβα Ι, στο Γκαρλιάνι. Η χολέρα τη χτύπησε βαριά· 1.400 άνδρες της πέθαναν από την αρρώστια."
+   "full_en": "Morava Division, II levy",
+   "parent_en": "Serbian 3rd Army",
+   "commander_en": "Colonel Milovan Nedić",
+   "strength_en": "1st, 2nd and 3rd Regiments of the II levy; in July it received ≈ 3,000 recruits to fill the gaps",
+   "origin_en": "A division of second-levy reservists from the Niš area. At the Bregalnica it retook Kala and pursued the Bulgarians as far as Kočani and Zrnovci.",
+   "role_en": "It struck the centre along the Bregalnica: on 5 July it was repulsed with the bayonet at Banja Čuka and then attacked in vain, together with the Morava I, at Grljani. Cholera hit it hard; 1,400 of its men died of the disease."
   },
   "sr_morava1": {
-   "full_el": "Μεραρχία Μοράβα Ι κλήσης",
-   "parent_el": "Σερβική 3η Στρατιά",
-   "commander_el": "Στρατηγός Ίλια Γκόικοβιτς",
-   "strength_el": "1ο, 2ο, 3ο και 16ο Σύνταγμα και το Σύνταγμα Πυροβολικού Μοράβας",
-   "origin_el": "Μεραρχία πρώτης κλήσης από την περιοχή της Νις· στον Α΄ Βαλκανικό Πόλεμο πολέμησε στο Κουμάνοβο. Στη Μπρεγκάλνιτσα στήριξε τη γραμμή της Δρίνου στο Όβτσε Πόλε και προχώρησε ως την Κρίβα Λακάβιτσα.",
-   "role_el": "Ήταν η νότια πτέρυγα της σερβικής επίθεσης: πέρασε την Ντραγκόμπραστα στις 4 Ιουλίου και χτύπησε ξανά και ξανά το Γκαρλιάνι, στις 5, 6, 10 και 11 Ιουλίου, χωρίς να σπάσει τη Μεραρχία Ρίλας."
+   "full_en": "Morava Division, I levy",
+   "parent_en": "Serbian 3rd Army",
+   "commander_en": "General Ilija Gojković",
+   "strength_en": "1st, 2nd, 3rd and 16th Regiments and the Morava Artillery Regiment",
+   "origin_en": "A first-levy division from the Niš area; in the First Balkan War it fought at Kumanovo. At the Bregalnica it supported the Drina's line on the Ovče Pole and advanced as far as the Kriva Lakavica.",
+   "role_en": "It was the southern wing of the Serbian attack: it crossed the Dragobrašte on 4 July and struck Grljani again and again, on 5, 6, 10 and 11 July, without breaking the Rila Division."
   },
   "sr_timok2": {
-   "full_el": "Μεραρχία Τίμοκ ΙΙ κλήσης",
-   "parent_el": "Σερβική 3η Στρατιά (εφεδρεία στο Κότσανι)",
-   "commander_el": "Συνταγματάρχης Ντράγκουτιν Μιλουτίνοβιτς (διοικητής της στη Μπρεγκάλνιτσα)",
-   "strength_el": "13ο, 14ο και 15ο Σύνταγμα ΙΙ κλήσης· στο Κριβολάκ είχε 9 τάγματα",
-   "origin_el": "Μεραρχία εφέδρων δεύτερης κλήσης από την περιοχή του Ζάγετσαρ. Στο Κριβολάκ, στις 19–21 Ιουνίου, είχε 3.470 απώλειες και έχασε 15 πυροβόλα· έπειτα έμεινε εφεδρεία της 3ης Στρατιάς στο Κότσανι.",
-   "role_el": "Κατά τη βουλγαρική αφήγηση στάλθηκε στο Γκοβεντάρνικ με δύο συντάγματα και μια μοίρα πυροβολικού της Δρίνου Ι· στις 8 Ιουλίου αποκρούστηκε και στις 9 τράπηκε σε φυγή. Η σερβική επίσημη ιστορία αποδίδει την έφοδο στη Μεραρχία Δρίνου Ι."
+   "full_en": "Timok Division, II levy",
+   "parent_en": "Serbian 3rd Army (reserve at Kočani)",
+   "commander_en": "Colonel Dragutin Milutinović (its commander at the Bregalnica)",
+   "strength_en": "13th, 14th and 15th Regiments of the II levy; at Krivolak it had 9 battalions",
+   "origin_en": "A division of second-levy reservists from the Zaječar area. At Krivolak, on 19–21 June, it had 3,470 casualties and lost 15 guns; it then remained the reserve of the 3rd Army at Kočani.",
+   "role_en": "According to the Bulgarian account it was sent to Govedarnik with two regiments and an artillery battalion of the Drina I; on 8 July it was repulsed and on the 9th put to flight. The official Serbian history attributes the assault to the Drina I Division."
   },
   "bg_10_12": {
-   "full_el": "10ο Σύνταγμα Ροδόπης και 12ο Σύνταγμα Βαλκανίων",
-   "parent_el": "8η Μεραρχία Τούντζας, 4η Στρατιά",
-   "role_el": "Στις 9 Ιουλίου, όταν το σερβικό πεζικό έφτασε ως τις θέσεις του Γκοβεντάρνικ, αντεπιτέθηκαν κατά μέτωπο και από το πλευρό μαζί με την 1η Ταξιαρχία των εθελοντών και έτρεψαν τους Σέρβους σε φυγή.",
-   "commander_el": "Αντισυνταγματάρχης Γκεόργκι Γιάνκοφ (10ο) και Αντισυνταγματάρχης Στέφαν Τάσεφ (12ο)",
-   "origin_el": "Το 10ο Σύνταγμα Ροδόπης είχε έδρα το Χάσκοβο και το 12ο Βαλκανίων τη Στάρα Ζαγόρα. Στον Α΄ Βαλκανικό Πόλεμο πολέμησαν στην πολιορκία της Αδριανούπολης, και το 1913 ήρθαν με την 8η Μεραρχία στη Μακεδονία, όπου πολέμησαν στη Μπρεγκάλνιτσα κοντά στο Ίστιπ."
+   "full_en": "10th Rhodope Regiment and 12th Balkan Regiment",
+   "parent_en": "8th Tundzha Division, 4th Army",
+   "role_en": "On 9 July, when the Serbian infantry reached as far as the Govedarnik positions, they counter-attacked frontally and from the flank together with the 1st Brigade of the volunteers and put the Serbs to flight.",
+   "commander_en": "Lieutenant Colonel Georgi Yankov (10th) and Lieutenant Colonel Stefan Tasev (12th)",
+   "origin_en": "The 10th Rhodope Regiment was based at Haskovo and the 12th Balkan at Stara Zagora. In the First Balkan War they fought at the siege of Adrianople, and in 1913 they came with the 8th Division to Macedonia, where they fought at the Bregalnica near Štip."
   },
   "sr_drina1": {
-   "full_el": "Τμήματα της Μεραρχίας Δρίνου Ι κλήσης",
-   "parent_el": "Μεραρχία Δρίνου Ι, σερβική 3η Στρατιά",
-   "commander_el": "Συνταγματάρχης Στέβαν Χάτζιτς (διοικητής της μεραρχίας)",
-   "strength_el": "Κατά τη βουλγαρική αφήγηση δύο συντάγματα και μία μοίρα πυροβολικού. Κατά τη σερβική επίσημη ιστορία στην έφοδο πήραν μέρος το 5ο, το 17ο και το 18ο Σύνταγμα, το 4ο Υπεράριθμο και ένα τάγμα του 14ου ΙΙ κλήσης, με τη 3η Μαυροβουνιανή Ταξιαρχία",
-   "origin_el": "Η Μεραρχία Δρίνου, από την περιοχή του Βάλιεβο, είχε σηκώσει στη Μπρεγκάλνιτσα το βάρος της νυχτερινής βουλγαρικής επίθεσης στο Ίστιπ.",
-   "role_el": "Στις 9 Ιουλίου έφτασε ως τις βουλγαρικές θέσεις στο Γκοβεντάρνικ, αλλά η αντεπίθεση του 10ου και του 12ου Συντάγματος και των εθελοντών την έτρεψε σε φυγή. Η μεραρχία έχασε εκεί περίπου 2.200 άνδρες."
+   "full_en": "Elements of the Drina Division, I levy",
+   "parent_en": "Drina I Division, Serbian 3rd Army",
+   "commander_en": "Colonel Stevan Hadžić (division commander)",
+   "strength_en": "According to the Bulgarian account two regiments and one artillery battalion. According to the official Serbian history the 5th, 17th and 18th Regiments, the 4th Supernumerary and a battalion of the 14th of the II levy took part in the assault, with the 3rd Montenegrin Brigade",
+   "origin_en": "The Drina Division, from the Valjevo area, had at the Bregalnica borne the brunt of the Bulgarian night attack at Štip.",
+   "role_en": "On 9 July it reached as far as the Bulgarian positions at Govedarnik, but the counter-attack of the 10th and 12th Regiments and the volunteers put it to flight. The division lost about 2,200 men there."
   }
  },
  "sources": [
   {
-   "title": "Битка при Калиманци (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Калиманци"
+   "title": "Bitka pri Kalimantsi (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9A%D0%B0%D0%BB%D0%B8%D0%BC%D0%B0%D0%BD%D1%86%D0%B8"
   },
   {
    "title": "Battle of Kalimanci (en.wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Kalimanci"
   },
   {
-   "title": "Междусъюзническа война (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Междусъюзническа_война"
+   "title": "Mezhdusayuznicheska voyna (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D1%81%D1%8A%D1%8E%D0%B7%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0_%D0%B2%D0%BE%D0%B9%D0%BD%D0%B0"
   },
   {
-   "title": "Вичо Диков (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Вичо_Диков"
+   "title": "Vicho Dikov (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%92%D0%B8%D1%87%D0%BE_%D0%94%D0%B8%D0%BA%D0%BE%D0%B2"
   },
   {
-   "title": "Македоно-одринско опълчение (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Македоно-одринско_опълчение"
+   "title": "Makedono-odrinsko opalchenie (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%BE-%D0%BE%D0%B4%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%BE_%D0%BE%D0%BF%D1%8A%D0%BB%D1%87%D0%B5%D0%BD%D0%B8%D0%B5"
   },
   {
-   "title": "Брегалничка битка (sr.wikipedia)",
-   "url": "https://sr.wikipedia.org/wiki/Брегалничка_битка"
+   "title": "Bregalnička bitka (sr.wikipedia)",
+   "url": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B5%D0%B3%D0%B0%D0%BB%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B1%D0%B8%D1%82%D0%BA%D0%B0"
   },
   {
-   "title": "Говедарник (Македонска Каменица) (mk.wikipedia)",
-   "url": "https://mk.wikipedia.org/wiki/Говедарник_(Македонска_Каменица)"
+   "title": "Govedarnik (Makedonska Kamenitsa) (mk.wikipedia)",
+   "url": "https://mk.wikipedia.org/wiki/%D0%93%D0%BE%D0%B2%D0%B5%D0%B4%D0%B0%D1%80%D0%BD%D0%B8%D0%BA_(%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B0_%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%B8%D1%86%D0%B0)"
   },
   {
    "title": "OpenStreetMap (village nodes, peaks Ždrapanica and Bejaz Tepe, Golak relation, Siva Kobila post)",
    "url": "https://www.openstreetmap.org"
   }
- ],
- "date_notes": "No conflict with events.json: bg.wiki (Old Style throughout) and en.wiki (17–24 Jul NS) both give 4–11 Jul OS. Day-by-day dates follow bg.wiki: 4 Jul general advance; 5 Jul Banja Chuka and Garlyani; Govedarnik fighting 5–9 Jul (taken by the Bulgarians 6 Jul, Serbian counter-attacks 8 and 9 Jul); 7 Jul halt of the Bulgarian right wing and return of the 1/3 brigade to Golak; 10–11 Jul last attacks at Garlyani. en.wiki's NS narrative is looser (it puts Savov's command of the 4th and 5th Armies on 12 Jul NS = 29 Jun OS and has fighting at Banja Chuka continuing 19–20 Jul NS) and was not followed for the day order. Commander: the task brief named Kovachev, but bg.wiki (battle and Dikov articles) and people.json have Vicho Dikov replacing Stiliyan Kovachev at the head of the 4th Army on 28 Jun OS, before this battle; Savov had overall command of the 4th and 5th Armies. The story names Dikov and mentions Kovachev only as his predecessor.",
- "notes": "Schematic placements: Banja Chuka has no gazetteer entry; it is put between Kalimanci and the old course of the Bregalnica (now under the Kalimanci reservoir) from the bg.wiki description (2/4 brigade in the centre, attacked by Morava II and a Montenegrin brigade). Govedarnik is placed just south-west of Makedonska Kamenica, where mk.wiki puts the locality, west of the Kamenica river and above Dulica as bg.wiki describes ('Golyam Govedarnik and the hills above Dulica'). Siva Kobila is placed at the OSM border post of that name; Ždrapanica is the OSM peak (1814 m). Golak is the OSM mountain relation centroid; the 3/2 brigade sector on Golak and the 'height 1300' are not located more exactly. Serbian and Montenegrin starting positions (step 1) and all Serbian positions given as lon/lat are schematic: the sources say only that the Montenegrins crossed the Kamenica in the north, Morava II advanced in the centre and Morava I crossed the Dragobrašta in the south. The direction of the Montenegrin flight on 5 Jul is uncertain (bg.wiki: 'retreated in disorder across the Bregalnica; those left on the right bank were destroyed by the volunteers near Soborishte'); Soborishte could not be located and is not drawn. The Serbian reserves at Govedarnik (Timok II, two regiments and an artillery battalion of Drina I) are drawn attacking from the west; their approach route is not given. The 10th and 12th Regiments' parent division is not stated in the source and is left out. The Greek advance from Pehčevo toward Bejaz Tepe (3rd and 10th Greek Divisions) is described in the text but no Greek unit is drawn, since the story's sides are Bulgarian, Serbian and Montenegrin; the Bulgarian reserve (2nd Thracian Division) is shown moving south to Trabotivište and Bejaz Tepe (bg.wiki: 'the reserve 2nd Infantry Division stopped the breakthrough at the foot of Beyaz Tepe' on 8 Jul). Bulgarian losses are not reliably known (en.wiki's infobox gives 2,400 killed and 4,620 wounded without a clear side; bg.wiki's ~8,000 is also unlabelled); Serbian (2,500 killed, 4,850 wounded) and Montenegrin (107/570) losses are Hall's via en.wiki. Dimitriev's 1 Jul report that the army was 'strongly disrupted' (силно разстроена) and the shell shortage come from bg.wiki. The Serbian line in step 6 is drawn schematically in front of the named Serbian positions; its curve under Golak reflects only that the Serbs had reached 'height 1300' there before 7 Jul."
+ ]
 }

@@ -4,25 +4,25 @@
   {
    "id": "w_aydogmus_post",
    "kind": "blockhouse",
-   "name_el": "Συνοριακό φυλάκιο του Αϊντογμούς",
+   "name_en": "Aydoğmuş frontier post",
    "side": "turkish",
    "at": "zornitsa",
    "shape": "rect",
    "size_m": 20,
-   "garrison_el": "Ένας λόχος.",
-   "desc_el": "Οθωμανικό συνοριακό φυλάκιο στον δρόμο από το Χάσκοβο προς το Κιρτζαλί. Ο λόχος του αμύνθηκε σε ένα καινούργιο κτίσμα και άντεξε ως το βράδυ της 5ης Οκτωβρίου απέναντι στη φάλαγγα του Τσέκοφ, ώσπου το κτίριο του φυλακίου κάηκε και ο διοικητής του έφυγε.",
+   "garrison_en": "One company.",
+   "desc_en": "An Ottoman frontier post on the road from Haskovo to Kardzhali. Its company defended itself in a new structure and held out until the evening of 5 October against Tsekov's column, until the post building burnt down and its commander fled.",
    "fate": [
     {
      "step": 2,
      "state": "destroyed",
      "by": "bulgarian",
-     "note_el": "Το κτίριο του φυλακίου κάηκε στη μάχη."
+     "note_en": "The post building burnt down in the fight."
     },
     {
      "step": 2,
      "state": "captured",
      "by": "bulgarian",
-     "note_el": "Η θέση πάρθηκε με νυχτερινή έφοδο, από τις 19:30."
+     "note_en": "The position was taken by night assault, from 19:30."
     }
    ],
    "certain": false,
@@ -31,18 +31,18 @@
   {
    "id": "w_akche_post",
    "kind": "blockhouse",
-   "name_el": "Συνοριακό φυλάκιο του Ακτσέ Καϊράκ",
+   "name_en": "Akçakayrak frontier post",
    "side": "turkish",
    "at": "beli_plast",
    "shape": "rect",
    "size_m": 20,
-   "desc_el": "Οθωμανικό συνοριακό φυλάκιο δυτικά του Αϊντογμούς. Το τάγμα που το κάλυπτε είχε ήδη αποσυρθεί· η νυχτερινή μάχη κράτησε από τις 21:00 ως τις 22:10 της 5ης Οκτωβρίου, όταν το κατέλαβε το 3ο Τάγμα του 28ου Συντάγματος του λοχαγού Ατζάροφ.",
+   "desc_en": "An Ottoman frontier post west of Aydoğmuş. The battalion covering it had already withdrawn; the night fight lasted from 21:00 to 22:10 on 5 October, when Captain Adzharov's 3rd Battalion of the 28th Regiment captured it.",
    "fate": [
     {
      "step": 2,
      "state": "captured",
      "by": "bulgarian",
-     "note_el": "Πάρθηκε στις 22:10 της 5ης Οκτωβρίου."
+     "note_en": "Taken at 22:10 on 5 October."
     }
    ],
    "certain": false,
@@ -51,7 +51,7 @@
   {
    "id": "w_toresi_line",
    "kind": "trench",
-   "name_el": "Θέσεις στο διάσελο του Μπαλκάν Τορεσί",
+   "name_en": "Positions at the Balkan Toresi pass",
    "side": "turkish",
    "path": [
     [
@@ -67,53 +67,52 @@
      41.2668
     ]
    ],
-   "guns_el": "Πέντε ταχυβόλα πυροβόλα.",
-   "garrison_el": "Οπισθοφυλακή τριών ταγμάτων.",
-   "desc_el": "Η αμυντική γραμμή που έστησε η οπισθοφυλακή του Γιαβέρ πασά στη ράχη της Ροδόπης, στο διάσελο της Μακάζας (682 μ.), για να καλύψει την κάθοδο του σώματος στην πεδιάδα της Γκιουμουλτζίνας. Οι πηγές μιλούν για θέσεις στα υψώματα· η μορφή των έργων δεν περιγράφεται.",
+   "guns_en": "Five quick-firing guns.",
+   "garrison_en": "A rearguard of three battalions.",
+   "desc_en": "The defensive line set up by Yaver Pasha's rearguard on the crest of the Rhodopes, at the Makaza pass (682 m), to cover the descent of the corps into the plain of Gümülcine. The sources speak of positions on the heights; the form of the works is not described.",
    "from_step": 6,
    "fate": [
     {
      "step": 6,
      "state": "built",
      "by": "turkish",
-     "note_el": "Οι Οθωμανοί τράβηξαν στο διάσελο μετά τη μάχη του Μαστανλί."
+     "note_en": "The Ottomans drew back to the pass after the battle of Mastanli."
     },
     {
      "step": 8,
      "state": "captured",
      "by": "bulgarian",
-     "note_el": "Πάρθηκαν γύρω στις 21:00 της 7ης Νοεμβρίου, όταν έφτασε η δεξιά φάλαγγα που κύκλωνε από τα βορειοδυτικά."
+     "note_en": "Taken at around 21:00 on 7 November, when the right column, enveloping from the north-west, arrived."
     }
    ],
    "certain": false,
-   "src": "bg.wiki Битка при Балкан Тореси; tr.wiki Merhamlı Muharebesi"
+   "src": "bg.wiki Bitka pri Balkan Toresi; tr.wiki Merhamlı Muharebesi"
   }
  ],
- "notes_el": "Οι πηγές για την πορεία του Αποσπάσματος του Χάσκοβο και του Αποσπάσματος Κιρτζαλί περιγράφουν ελάχιστα οχυρωματικά έργα. Τα δύο συνοριακά φυλάκια, του Αϊντογμούς και του Ακτσέ Καϊράκ, αναφέρονται από τον Νένκοφ ως θέσεις λόχων· για το Αϊντογμούς λέει ότι ο λόχος αμύνθηκε σε ένα καινούργιο κτίσμα και ότι το κτίριο του φυλακίου κάηκε. Το σχήμα και το μέγεθός τους δεν δίνονται· μπήκαν ως μικρά φυλάκια στις θέσεις των σημερινών χωριών Ζορνίτσα και Μπέλι Πλαστ, κατά προσέγγιση. Ένα τρίτο φυλάκιο, το «Γκιουέρενσκο Κουλέ» (κουλέ, πύργος), κοντά στο Κοβανλάκ, δεν εντοπίστηκε σε χάρτη και δεν σχεδιάζεται. Στο διάσελο του Μπαλκάν Τορεσί η τουρκική Βικιπαίδεια λέει ότι οι Οθωμανοί είχαν σχηματίσει γραμμή άμυνας, και η βουλγαρική δίνει τη σύνθεση της οπισθοφυλακής (τρία τάγματα, πέντε ταχυβόλα), χωρίς να περιγράφει χαρακώματα· η γραμμή είναι σχηματική πάνω στη ράχη, γύρω από το σημερινό πέρασμα της Μακάζας. Για το Κιρτζαλί, τη γραμμή του Άρδα και το Μερχαμλί δεν βρέθηκαν περιγραφές οχυρώσεων ούτε στη βουλγαρική ούτε στην τουρκική Βικιπαίδεια ούτε στον εγκυκλοπαιδικό οδηγό του 1997· στο Μερχαμλί οι Οθωμανοί κρατούσαν απλώς θέσεις στα υψώματα βόρεια του χωριού. Γι αυτό εκεί δεν σχεδιάζονται έργα. Ημερομηνίες με το παλαιό ημερολόγιο.",
  "sources": [
   {
-   "title": "Ненков, статия за Хасковския отряд (otbrana.com)",
+   "title": "Nenkov, statiya za Haskovskiya otryad (otbrana.com)",
    "url": "https://otbrana.com/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8_3467"
   },
   {
-   "title": "Битка при Балкан Тореси, bg.wikipedia",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Балкан_Тореси"
+   "title": "Bitka pri Balkan Toresi, bg.wikipedia",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%91%D0%B0%D0%BB%D0%BA%D0%B0%D0%BD_%D0%A2%D0%BE%D1%80%D0%B5%D1%81%D0%B8"
   },
   {
-   "title": "Битка при Мерхамли, bg.wikipedia",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Мерхамли"
+   "title": "Bitka pri Merhamli, bg.wikipedia",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9C%D0%B5%D1%80%D1%85%D0%B0%D0%BC%D0%BB%D0%B8"
   },
   {
    "title": "Merhamlı Muharebesi, tr.wikipedia",
-   "url": "https://tr.wikipedia.org/wiki/Merhamlı_Muharebesi"
+   "url": "https://tr.wikipedia.org/wiki/Merhaml%C4%B1_Muharebesi"
   },
   {
-   "title": "Битка при Кърджали, bg.wikipedia",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Кърджали"
+   "title": "Bitka pri Kardzhali, bg.wikipedia",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9A%D1%8A%D1%80%D0%B4%D0%B6%D0%B0%D0%BB%D0%B8"
   },
   {
    "title": "Kırcaali Muharebesi, tr.wikipedia",
-   "url": "https://tr.wikipedia.org/wiki/Kırcaali_Muharebesi"
+   "url": "https://tr.wikipedia.org/wiki/K%C4%B1rcaali_Muharebesi"
   }
  ]
 }

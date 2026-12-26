@@ -16,10 +16,8 @@ async function bsLoad(){
   BS.list = arr.filter(t => t && t.id && Array.isArray(t.steps) && t.steps.length);
   for (const t of BS.list){
     t.kind = 'battle';
-    t.title_el = t.title_el || ''; t.cover_el = t.cover_el || '';
     // the tours' own fields: the camera frames the step's battlefield (tourFly), close in
     t.steps.forEach(s => {
-      s.title_el = s.title_el || ''; s.text_el = s.text_el || '';
       s.war = t.war;
       s.more_event = t.card_id || (t.event_ids || [])[0];
       if (s.frame) s.focus = {box: s.frame, min_w: 60, min_h: 45, max_s: 4, routes: false};
@@ -41,21 +39,21 @@ function bsBtn(eventId){
   // on the battle's own page "the battle"; on a page the story only takes in (a town taken on the way, the armistice)
   // the story's name, so it is clear which battle it opens
   const t = BS.list.find(q => q.id === id), main = t && (t.card_id === eventId || !t.card_id && (t.event_ids || [])[0] === eventId);
-  const name = t ? String(t.title_el || '').split(':')[0].trim() : '';
-  const lab = main || !name ? 'Η μάχη βήμα βήμα' : `${name} βήμα βήμα`;
-  return `<button class="btn bs-go" data-bsgo="${esc(id)}" title="${esc(lab)}: οι μονάδες, οι κινήσεις και οι ώρες στο πεδίο της μάχης">${BS_SWORDS}${esc(lab)}</button>`;
+  const name = t ? String(t.title_en || '').split(':')[0].trim() : '';
+  const lab = main || !name ? 'The battle step by step' : `${name}, step by step`;
+  return `<button class="btn bs-go" data-bsgo="${esc(id)}" title="${esc(lab)}: the units, their moves and the hours on the battlefield">${BS_SWORDS}${esc(lab)}</button>`;
 }
 // the Stories tab: its own section, after the two wars
 function bsListHTML(list, liveTxt, meta){
   const play = '<svg viewBox="0 0 20 20"><path d="M7 4.5 13.5 10 7 15.5z"/></svg>';
-  let h = `<div class="tr-sech bs-sech">${BS_SWORDS}Οι μάχες βήμα βήμα<em>${list.length}</em></div>
-    <p class="bs-intro">Οι κυριότερες μάχες και πολιορκίες από κοντά: οι μονάδες κάθε πλευράς, οι κινήσεις τους και η εξέλιξη ώρα με την ώρα. Η σκίαση δείχνει, κατά προσέγγιση, το έδαφος που κρατά κάθε πλευρά.</p><ol class="tr-subs bs-list">`;
+  let h = `<div class="tr-sech bs-sech">${BS_SWORDS}Battles step by step<em>${list.length}</em></div>
+    <p class="bs-intro">The main battles and sieges from close up: the units of each side, their moves and how it went, hour by hour. The shading shows, approximately, the ground each side holds.</p><ol class="tr-subs bs-list">`;
   for (const t of list){
     const live = TOUR.on && TOUR.cur === t;
-    h += `<li class="tr-row bs-row w${esc(String(t.war || ''))}${live ? ' live' : ''}" data-tour="${esc(t.id)}" title="${esc(t.cover_el || '')}">
+    h += `<li class="tr-row bs-row w${esc(String(t.war || ''))}${live ? ' live' : ''}" data-tour="${esc(t.id)}" title="${esc(t.cover_en || '')}">
       <span class="bs-ico">${BS_SWORDS}</span>
-      <span class="tr-rt"><b>${esc(t.title_el)}</b>${t.subtitle_el ? `<em>${esc(t.subtitle_el)}</em>` : ''}<i>${live ? liveTxt(t) : meta(t)}</i></span>
-      <button class="tr-rgo" data-tgo="${esc(t.id)}" aria-label="${esc('Έναρξη: ' + t.title_el)}">${play}</button></li>`;
+      <span class="tr-rt"><b>${esc(t.title_en)}</b>${t.subtitle_en ? `<em>${esc(t.subtitle_en)}</em>` : ''}<i>${live ? liveTxt(t) : meta(t)}</i></span>
+      <button class="tr-rgo" data-tgo="${esc(t.id)}" aria-label="${esc('Start: ' + t.title_en)}">${play}</button></li>`;
   }
   return h + '</ol>';
 }
@@ -64,7 +62,7 @@ function bsSidesHTML(t, i){
   const sd = (t.sides || []).filter(s => s && s.key);
   // three or more sides: names only (the commanders stay in the tooltip), so the step's own text keeps its room
   const many = sd.length >= 3;
-  const sides = sd.length ? `<div class="bs-sides${many ? ' bs-many' : ''}">${sd.map(s => `<span class="bs-side" style="--c:${armyCol(s.key)}"${s.commander_el ? ` title="${esc(s.commander_el)}"` : ''}><i></i><b>${esc(s.name_el || ARMY_NAME[s.key] || s.key)}</b>${s.commander_el ? `<em>${esc(s.commander_el)}</em>` : ''}</span>`).join('')}</div>` : '';
+  const sides = sd.length ? `<div class="bs-sides${many ? ' bs-many' : ''}">${sd.map(s => `<span class="bs-side" style="--c:${armyCol(s.key)}"${s.commander_en ? ` title="${esc(s.commander_en)}"` : ''}><i></i><b>${esc(s.name_en || ARMY_NAME[s.key] || s.key)}</b>${s.commander_en ? `<em>${esc(s.commander_en)}</em>` : ''}</span>`).join('')}</div>` : '';
   const loc = i != null && t.steps[i] ? bsLocHTML(t, t.steps[i]) : '';
   return loc ? `<div class="bs-top">${loc}${sides}</div>` : sides;   // the locator floats right; the sides flow beside and under it
 }
@@ -143,7 +141,7 @@ function bsUnitSym(g, u){
   const ech = BS_ECH[u.echelon];
   if (ech) svgEl('text', {class: 'bs-ech', y: t === 'fort' ? -15 : -13}, s).textContent = ech;
   const lab = svgEl('text', {class: 'bs-ul', y: t === 'fort' || t === 'ship' || t === 'fleet' ? 22 : 23}, s);
-  lab.textContent = u.name_el || '';
+  lab.textContent = u.name_en || '';
   if (u.status === 'routed' || u.status === 'surrendered') svgEl('path', {class: 'bs-x', d: 'M-19,-14 L19,14'}, s);
   if (u.status === 'besieged') svgEl('circle', {class: 'bs-ring', r: 24, style: `--c:${c}`}, s);
 }
@@ -156,13 +154,13 @@ function bsTownsFor(t, s){
   const own = (t.places || []).filter(p => p.town || p.kind === 'town' || p.kind === 'city');
   const out = [];
   for (const fb of FEATS){
-    if (fb.l.type !== 'towns' || fb.l.grp !== 'main' || !fb.f.geometry) continue;
+    if (fb.l.type !== 'towns' || !fb.f.geometry) continue;
     const xy = fb.f.geometry.coordinates; if (!inV(xy)) continue;
     const p = own.find(q => Math.hypot(q.xy[0] - xy[0], q.xy[1] - xy[1]) < 1.5);
     const rank = fb.rank || (typeof townRank === 'function' ? townRank(fb.f.properties) : 2);
-    out.push({id: 'T' + fb.id, xy, rank, name: p ? p.name_el : String(fb.f.properties.name || '').replace(/\s+/g, ' ').trim(), pid: p ? p.id : null});
+    out.push({id: 'T' + fb.id, xy, rank, name: p ? p.name_en : String(fb.f.properties.name || '').replace(/\s+/g, ' ').trim(), pid: p ? p.id : null});
   }
-  for (const p of own) if (!p.town && !out.some(o => o.pid === p.id) && inV(p.xy)) out.push({id: 'P' + p.id, xy: p.xy, rank: 2, name: p.name_el, pid: p.id});
+  for (const p of own) if (!p.town && !out.some(o => o.pid === p.id) && inV(p.xy)) out.push({id: 'P' + p.id, xy: p.xy, rank: 2, name: p.name_en, pid: p.id});
   // the story's own towns first, then the larger ones
   return out.filter(o => o.name).sort((a, b) => (!!b.pid - !!a.pid) || b.rank - a.rank).slice(0, 18);
 }
@@ -190,7 +188,7 @@ function bsPlace(p, on, lab){
   if (lab && lab.hide) return;
   const wet = k === 'river' || k === 'sea' || k === 'lake';
   const t = svgEl('text', {class: 'bs-pl', x: lab ? lab.x : wet ? 0 : 7, y: lab ? lab.y : 3.5, 'text-anchor': lab ? lab.a : wet ? 'middle' : 'start'}, s);
-  t.textContent = p.name_el;
+  t.textContent = p.name_en;
 }
 
 // The layout of one step, in screen px at the scale the step is shown at: every unit symbol (with its size mark above
@@ -213,8 +211,8 @@ function bsLayout(t, s, used, ts, towns = []){
   // the towns' dots stay uncovered: a unit standing in a town stands beside its dot, with its line to it
   for (const o of towns){ const x = o.xy[0] * ts, y = o.xy[1] * ts, r = o.rank >= 4 ? 7 : 6; boxes.push({x0: x - r, y0: y - r, x1: x + r, y1: y + r}); }
   for (const u of s.units || []){
-    const key = u.id || (u.side + ':' + u.name_el), fort = u.type === 'fort';
-    const hw = Math.max(18, BS_TW(u.name_el, BS_FU) / 2 + 3), x = u.xy[0] * ts, y = u.xy[1] * ts;
+    const key = u.id || (u.side + ':' + u.name_en), fort = u.type === 'fort';
+    const hw = Math.max(18, BS_TW(u.name_en, BS_FU) / 2 + 3), x = u.xy[0] * ts, y = u.xy[1] * ts;
     const box = (dx, dy) => ({x0: x + dx - hw, x1: x + dx + hw, y0: y + dy - (fort ? 24 : 22), y1: y + dy + 27});
     let best = null;
     for (const [dx, dy] of CAND){ const b = box(dx, dy), a = hit(b); if (!a){ best = [dx, dy, b]; break; } if (!best || a < best[3]) best = [dx, dy, b, a]; }
@@ -235,14 +233,14 @@ function bsLayout(t, s, used, ts, towns = []){
   }
   const asTown = new Set(towns.map(o => o.pid).filter(Boolean));
   // the names of the places the step uses: beside the marker, or above / below the unit standing on it. A place whose
-  // name a unit standing on it already carries (the fort «Οχυρό Αϊβάζ Μπαμπά») is not named twice
-  const nf = v => String(v || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\(.*?\)/g, '').toLowerCase().replace(/ς/g, 'σ').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  // name a unit standing on it already carries (the fort Aivaz Baba) is not named twice
+  const nf = v => String(v || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\(.*?\)/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   for (const p of t.places || []){
     if (!used.has(p.id) || asTown.has(p.id)) continue;                        // a town: drawn with the towns
     if (p.town){ out.labels.set(p.id, {hide: true, occ: true}); continue; }   // the printed town: the map names it
-    const pn = nf(p.name_el);
-    if (pn.length > 3 && (s.units || []).some(u => Math.hypot(u.xy[0] - p.xy[0], u.xy[1] - p.xy[1]) < .5 && (nf(u.name_el).includes(pn) || pn.includes(nf(u.name_el))))){ out.labels.set(p.id, {hide: true, occ: true}); continue; }
-    const x = p.xy[0] * ts, y = p.xy[1] * ts, w = BS_TW(p.name_el, BS_FP) + 4;
+    const pn = nf(p.name_en);
+    if (pn.length > 3 && (s.units || []).some(u => Math.hypot(u.xy[0] - p.xy[0], u.xy[1] - p.xy[1]) < .5 && (nf(u.name_en).includes(pn) || pn.includes(nf(u.name_en))))){ out.labels.set(p.id, {hide: true, occ: true}); continue; }
+    const x = p.xy[0] * ts, y = p.xy[1] * ts, w = BS_TW(p.name_en, BS_FP) + 4;
     const wet = p.kind === 'river' || p.kind === 'sea' || p.kind === 'lake';
     const on = [...out.units.values()].find(v => v.ox === 0 && v.oy === 0 && v.box.x0 <= x && v.box.x1 >= x && v.box.y0 <= y && v.box.y1 >= y);
     const C = on ? [[0, on.box.y0 - y - 4, 'middle'], [0, on.box.y1 - y + 12, 'middle'], [on.box.x1 - x + 4, 3.5, 'start'], [on.box.x0 - x - 4, 3.5, 'end']]
@@ -330,10 +328,10 @@ function bsStep(t, i){
   // units: one element per unit id, moved (with a glide) rather than redrawn, at the place the layout gave it
   const keep = new Set();
   for (const u of s.units || []){
-    const key = u.id || (u.side + ':' + u.name_el);
+    const key = u.id || (u.side + ':' + u.name_en);
     keep.add(key);
     let g = BS.units.get(key);
-    const sig = [u.type, u.echelon, u.status, u.name_el, u.side].join('|'), isNew = !g;
+    const sig = [u.type, u.echelon, u.status, u.name_en, u.side].join('|'), isNew = !g;
     if (g && g.dataset.sig !== sig){ g.textContent = ''; bsUnitSym(g, u); g.dataset.sig = sig; }
     if (!g){ g = svgEl('g', {}, BS.gu); g.dataset.sig = sig; g.dataset.id = key; bsUnitSym(g, u); BS.units.set(key, g); }
     // screen-constant offsets (--ox/--oy in screen px under the --k scale), with the line back to the true position
@@ -366,7 +364,7 @@ function bsRGB(side){
 let BS_WET = null;
 function bsWet(){
   if (!BS_WET && typeof FEATS !== 'undefined' && typeof geomD === 'function'){
-    BS_WET = FEATS.filter(fb => fb.l.grp === 'main' && /^(sea|lakes)$/.test(fb.l.type) && fb.f.geometry && /Polygon/.test(fb.f.geometry.type))
+    BS_WET = FEATS.filter(fb => /^(sea|lakes)$/.test(fb.l.type) && fb.f.geometry && /Polygon/.test(fb.f.geometry.type))
       .map(fb => ({b: fb.b, d: geomD(fb.f.geometry), p: null}));
   }
   return BS_WET || [];
@@ -395,7 +393,9 @@ function bsZones(s){
   if (!X.length) return null;
   // the shaded area follows the screen's shape (wide), so a tall narrow step never ends in hard side edges
   const f0 = Math.max(f[2] - f[0], 60), h0 = Math.max(f[3] - f[1], 45), fw = Math.max(f0, h0 * 1.8), fh = Math.max(h0, f0 / 1.8);
-  const cx = (f[0] + f[2]) / 2, cy = (f[1] + f[3]) / 2, RW = fw * 2.2, RH = fh * 2.2, x0 = cx - RW / 2, y0 = cy - RH / 2;
+  // and covers all the view shows around it, also where a small step is not zoomed in as far as it could be
+  const sc = bsScaleFor(s) || 1, cx = (f[0] + f[2]) / 2, cy = (f[1] + f[3]) / 2;
+  const RW = Math.max(fw * 2.2, view.clientWidth / sc * 1.7), RH = Math.max(fh * 2.2, view.clientHeight / sc * 1.4), x0 = cx - RW / 2, y0 = cy - RH / 2;
   const c = Math.max(RW / 260, RH / 260, .75), nx = Math.ceil(RW / c), ny = Math.ceil(RH / c);
   const R = Math.min(220, Math.max(26, .3 * Math.max(f0, h0))), R2 = R * R, A = 80;   // reach: from the step's own frame
   const a = document.createElement('canvas'); a.width = nx; a.height = ny;
@@ -438,20 +438,20 @@ function bsZoneShow(s){
 }
 
 /* ---------------- 3.24: where we are ----------------
-   A small window on the printed map in the story card: the region around the battlefield, with the part the map shows
-   framed in red, and the region's name, so a close view of one valley still says where in the Balkans it is. */
+   A small window on the map in the story card: the region around the battlefield, with the part the map shows framed in
+   red, and the region's name, so a close view of one valley still says where in the Balkans it is. The window shows the
+   map's own squares without names, at their coarsest level (map.js BKP). */
 function bsLocHTML(t, s){
-  const f = s.frame;
-  if (!f || typeof META === 'undefined' || !META || !META.levels) return '';
-  const top = META.levels.length - 1, info = META.levels[top], T = META.tile || 512, sc = 2 ** top;
+  const f = s.frame, m = typeof BKP !== 'undefined' && BKP; if (!f || !m) return '';
+  const top = Math.max(...m.levels), T = m.tile * 2 ** top, [mx0, my0, mx1, my1] = MAIN_RECT;     // T: map px a square covers
   const W = 116, H = 80, fw = f[2] - f[0], fh = f[3] - f[1], cx = (f[0] + f[2]) / 2, cy = (f[1] + f[3]) / 2;
-  const cw = Math.min(META.W, Math.max(2400, Math.max(fw, fh * W / H) * 8)), ch = cw * H / W;
-  const X0 = Math.max(0, Math.min(META.W - cw, cx - cw / 2)), Y0 = Math.max(0, Math.min(META.H - ch, cy - ch / 2)), k = W / cw;
+  const cw = Math.min(mx1 - mx0, Math.max(2400, Math.max(fw, fh * W / H) * 8)), ch = cw * H / W, k = W / cw;
+  const X0 = clamp(cx - cw / 2, mx0, mx1 - cw), Y0 = clamp(cy - ch / 2, my0, Math.max(my0, my1 - ch));
   let tiles = '';
-  for (let j = 0; j < info.ny; j++) for (let i = 0; i < info.nx; i++)
-    tiles += `<img alt="" src="tiles/${top}/${i}_${j}.jpg" style="left:${i * T}px;top:${j * T}px;width:${Math.min(T, info.w - i * T)}px;height:${Math.min(T, info.h - j * T)}px">`;
+  for (let j = Math.floor(Y0 / T); j * T < Y0 + ch; j++) for (let i = Math.floor(X0 / T); i * T < X0 + cw; i++)
+    tiles += `<img alt="" src="tiles_dig_plain/${top}/${i}_${j}.${m.ext}" style="left:${((i * T - X0) * k).toFixed(2)}px;top:${((j * T - Y0) * k).toFixed(2)}px;width:${(T * k + .3).toFixed(2)}px;height:${(T * k + .3).toFixed(2)}px">`;
   const bw = Math.max(7, fw * k), bh = Math.max(6, fh * k);
   const bl = (f[0] - X0) * k + (fw * k - bw) / 2, bt = (f[1] - Y0) * k + (fh * k - bh) / 2;
-  const reg = String(t.subtitle_el || '').split('·')[0].trim();
-  return `<figure class="bs-loc" title="Πού βρίσκεται το πεδίο της μάχης"><div class="bl-map"><div class="bl-tiles" style="width:${info.w}px;height:${info.h}px;transform:scale(${(k * sc).toFixed(5)}) translate(${(-X0 / sc).toFixed(1)}px,${(-Y0 / sc).toFixed(1)}px)">${tiles}</div><i class="bl-box" style="left:${bl.toFixed(1)}px;top:${bt.toFixed(1)}px;width:${bw.toFixed(1)}px;height:${bh.toFixed(1)}px"></i></div>${reg ? `<figcaption>${esc(reg)}</figcaption>` : ''}</figure>`;
+  const reg = String(t.subtitle_en || '').split('·')[0].trim();
+  return `<figure class="bs-loc" title="Where the battlefield is"><div class="bl-map">${tiles}<i class="bl-box" style="left:${bl.toFixed(1)}px;top:${bt.toFixed(1)}px;width:${bw.toFixed(1)}px;height:${bh.toFixed(1)}px"></i></div>${reg ? `<figcaption>${esc(reg)}</figcaption>` : ''}</figure>`;
 }

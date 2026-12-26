@@ -1,8 +1,8 @@
 {
  "id": "sidirokastro",
- "title_el": "Σιδηρόκαστρο: η μάχη της Βέτρινας",
- "subtitle_el": "Κοιλάδα του Στρυμόνα · 25 Ιουνίου – 4 Ιουλίου 1913",
- "cover_el": "Μετά τον Λαχανά, η 1η και η 6η Μεραρχία ανέβηκαν τον Στρυμόνα και στις 26–27 Ιουνίου 1913 χτύπησαν τη βουλγαρική οπισθοφυλακή στα υψώματα της Βέτρινας (Νέο Πετρίτσι), που κάλυπταν τη σιδηροδρομική γέφυρα και τα στενά του Ρούπελ. Οι εύζωνοι πήραν τα οχυρά με τα βαριά πυροβόλα, οι Βούλγαροι ανατίναξαν τη γέφυρα και υποχώρησαν, και το βράδυ της 27ης το ελληνικό ιππικό μπήκε στο Σιδηρόκαστρο, όπου βρέθηκαν σκοτωμένοι ο μητροπολίτης και πάνω από εκατό κάτοικοι. Η νίκη άνοιξε τον δρόμο του Στρυμόνα προς τη Βουλγαρία και την Κρέσνα.",
+ "title_en": "Sidirokastro: the battle of Vetrina",
+ "subtitle_en": "Struma valley · 25 June – 4 July 1913",
+ "cover_en": "After Lachanas the 1st and 6th Divisions moved up the Struma and on 26–27 June 1913 struck the Bulgarian rearguard on the heights of Vetrina (Neo Petritsi), which covered the railway bridge and the Rupel gorge. The Evzones took the forts with the heavy guns, the Bulgarians blew up the bridge and withdrew, and on the evening of the 27th the Greek cavalry entered Sidirokastro, where the metropolitan and more than a hundred inhabitants were found killed. The victory opened the Struma road to Bulgaria and Kresna.",
  "war": 2,
  "event_ids": [
   "w2_sidirokastro"
@@ -12,19 +12,19 @@
  "sides": [
   {
    "key": "greek",
-   "name_el": "Τμήμα Στρατιάς Μανουσογιαννάκη (1η, 6η και 7η Μεραρχία)",
-   "commander_el": "Υποστράτηγος Εμμανουήλ Μανουσογιαννάκης (6η Μεραρχία: Νικόλαος Δελαγραμμάτικας)"
+   "name_en": "Manousogiannakis's Army Section (1st, 6th and 7th Divisions)",
+   "commander_en": "Major General Emmanouil Manousogiannakis (6th Division: Nikolaos Delagrammatikas)"
   },
   {
    "key": "bulgarian",
-   "name_el": "Οπισθοφυλακή της 2ης βουλγαρικής Στρατιάς",
-   "commander_el": "Στρατηγός Ιβάν Σαράφοφ (2η Στρατιά: Νικόλα Ιβάνοφ)"
+   "name_en": "Rearguard of the Bulgarian 2nd Army",
+   "commander_en": "General Ivan Sarafov (2nd Army: Nikola Ivanov)"
   }
  ],
  "places": [
   {
    "id": "akritochori",
-   "name_el": "Δερβέντι (Ακριτοχώρι)",
+   "name_en": "Derventi (Akritochori)",
    "kind": "village",
    "lon": 23.1786,
    "lat": 41.2708,
@@ -32,15 +32,15 @@
   },
   {
    "id": "vyroneia",
-   "name_el": "Χατζή Μπεηλίκ (Βυρώνεια)",
+   "name_en": "Hatzi Beylik (Vyroneia)",
    "kind": "village",
    "lon": 23.2525,
    "lat": 41.2653,
-   "src": "el.wiki (Βυρώνεια Σερρών)"
+   "src": "el.wiki (Vyroneia, Serres)"
   },
   {
    "id": "aetovouni",
-   "name_el": "Κεσισλίκ (Αετοβούνι)",
+   "name_en": "Kesislik (Aetovouni)",
    "kind": "village",
    "lon": 23.2581,
    "lat": 41.2831,
@@ -48,66 +48,67 @@
   },
   {
    "id": "gonimo",
-   "name_el": "Μπρούσνα (Γόνιμο)",
+   "name_en": "Brousna (Gonimo)",
    "kind": "village",
    "lon": 23.2482,
    "lat": 41.2375,
-   "src": "el.wiki (Γόνιμο Σερρών)"
+   "src": "el.wiki (Gonimo, Serres)"
   },
   {
    "id": "vetrina",
-   "name_el": "Βέτρινα (Νέο Πετρίτσι)",
+   "name_en": "Vetrina (Neo Petritsi)",
    "kind": "village",
    "lon": 23.2939,
    "lat": 41.2747,
-   "src": "el.wiki (Νέο Πετρίτσι)"
+   "src": "el.wiki (Neo Petritsi)"
   },
   {
    "id": "vetrina_forts",
-   "name_el": "Οχυρά βόρεια της Βέτρινας",
+   "name_en": "Forts north of Vetrina",
    "kind": "fort",
    "lon": 23.31,
    "lat": 41.295,
-   "src": "εκτίμηση: υψώματα βόρεια της Βέτρινας, στις ράχες προς το Ρούπελ (ΓΕΣ κατά eoniaellhnikhpisti· Price)",
+   "src": "estimate: heights north of Vetrina, on the ridges towards Rupel (GES according to eoniaellhnikhpisti; Price)",
    "approx": true
   },
   {
    "id": "struma",
-   "name_el": "Στρυμόνας",
+   "name_en": "Struma",
    "kind": "river",
    "lon": 23.322,
    "lat": 41.275,
-   "src": "osm (αντίστροφη αναζήτηση στην κοίτη)",
+   "src": "osm (reverse lookup on the riverbed)",
    "approx": true
   },
   {
    "id": "rail_bridge",
-   "name_el": "Σιδηροδρομική γέφυρα Στρυμόνα",
+   "name_en": "Struma railway bridge",
    "kind": "bridge",
    "lon": 23.327,
    "lat": 41.2635,
-   "src": "εκτίμηση: η παλιά γραμμή Βυρώνεια–σταθμός Στρυμόνα πάνω από την κοίτη (osm)",
+   "src": "estimate: the old Vyroneia–Struma station line above the riverbed (osm)",
    "approx": true
   },
   {
    "id": "strymon_station",
-   "name_el": "Σταθμός Στρυμόνα (Δεμίρ Ισάρ)",
+   "name_en": "Struma station (Demir Hisar)",
    "kind": "rail",
    "lon": 23.3456,
    "lat": 41.2622,
-   "src": "osm (σταθμός Στρυμώνας)"
+   "src": "osm (Struma station)"
   },
   {
    "id": "sidirokastro",
-   "name_el": "Σιδηρόκαστρο (Δεμίρ Ισάρ)",
+   "name_en": "Sidirokastro (Demir Hisar)",
    "kind": "town",
    "lon": 23.3883,
    "lat": 41.2336,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 550
   },
   {
    "id": "ano_poroia",
-   "name_el": "Άνω Πορόια",
+   "name_en": "Ano Poroia",
    "kind": "village",
    "lon": 23.0369,
    "lat": 41.2856,
@@ -115,16 +116,16 @@
   },
   {
    "id": "beles",
-   "name_el": "Μπέλες (Ντεμίρ Καπού)",
+   "name_en": "Belasica (Demir Kapu)",
    "kind": "hill",
    "lon": 23.045,
    "lat": 41.315,
-   "src": "εκτίμηση: κορυφογραμμή του Μπέλες πάνω από τα Άνω Πορόια",
+   "src": "estimate: ridge of Belasica above Ano Poroia",
    "approx": true
   },
   {
    "id": "orliako",
-   "name_el": "Γέφυρα Ορλιάκου (Στρυμονικό)",
+   "name_en": "Orliakos bridge (Strymoniko)",
    "kind": "bridge",
    "lon": 23.3167,
    "lat": 41.05,
@@ -133,7 +134,7 @@
   },
   {
    "id": "rupel",
-   "name_el": "Στενά του Ρούπελ",
+   "name_en": "Rupel Gorge",
    "kind": "pass",
    "lon": 23.35,
    "lat": 41.3333,
@@ -141,7 +142,7 @@
   },
   {
    "id": "kulata",
-   "name_el": "Κούλα",
+   "name_en": "Kula",
    "kind": "village",
    "lon": 23.3639,
    "lat": 41.3875,
@@ -149,15 +150,16 @@
   },
   {
    "id": "petrich",
-   "name_el": "Πετρίτσι",
+   "name_en": "Petrich",
    "kind": "town",
    "lon": 23.2069,
    "lat": 41.3981,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 538
   },
   {
    "id": "marikostinovo",
-   "name_el": "Μαρικοστίνοβο",
+   "name_en": "Marikostinovo",
    "kind": "village",
    "lon": 23.3428,
    "lat": 41.4308,
@@ -165,15 +167,15 @@
   },
   {
    "id": "levunovo",
-   "name_el": "Λιβούνοβο",
+   "name_en": "Livunovo",
    "kind": "village",
    "lon": 23.3069,
    "lat": 41.4856,
-   "src": "bg.wiki (Ливуново)"
+   "src": "bg.wiki (Livunovo)"
   },
   {
    "id": "melnik",
-   "name_el": "Μελένικο",
+   "name_en": "Melnik",
    "kind": "town",
    "lon": 23.391,
    "lat": 41.5228,
@@ -181,25 +183,26 @@
   },
   {
    "id": "kresna",
-   "name_el": "Κρέσνα",
+   "name_en": "Kresna",
    "kind": "town",
    "lon": 23.1608,
    "lat": 41.7202,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 508
   }
  ],
  "steps": [
   {
    "date_os": "1913-06-25",
    "time": "23:00",
-   "time_el": "βράδυ 25 Ιουνίου",
-   "title_el": "Το Τμήμα Στρατιάς μπροστά στη Βέτρινα",
-   "text_el": "Μετά τον Λαχανά, στις 23 Ιουνίου, η 1η, η 6η και η 7η Μεραρχία ενώθηκαν σε Τμήμα Στρατιάς υπό τον υποστράτηγο Εμμανουήλ Μανουσογιαννάκη, για να διώξουν τους Βουλγάρους από την περιοχή Στρυμόνα–Μπέλες. Το βράδυ της 25ης Ιουνίου έφτασαν πληροφορίες: στα υψώματα της Βέτρινας (Νέο Πετρίτσι) ο στρατηγός Ιβάν Σαράφοφ είχε 12 τάγματα, δύο πεδινές πυροβολαρχίες και, σε δύο οχυρά, τέσσερα βαριά πυροβόλα· στην ανατολική όχθη, μπροστά στο Δεμίρ Ισάρ, άλλα 10 τάγματα με τρεις πυροβολαρχίες· στο Μπέλες δύο τάγματα· στα υψώματα του Πετριτσίου το 29ο και το 67ο Σύνταγμα. Στις 23:00 δόθηκε η διαταγή: η 1η Μεραρχία θα ξεκινούσε στις 04:00 σε δύο φάλαγγες, η αριστερή μέσω Δερβέντι και Χατζή Μπεηλίκ, η δεξιά από την αμαξιτή οδό· η 6η θα ακολουθούσε στις 04:45.",
+   "time_en": "evening, 25 June",
+   "title_en": "The Army Section before Vetrina",
+   "text_en": "After Lachanas, on 23 June, the 1st, 6th and 7th Divisions were joined in an Army Section under Major General Emmanouil Manousogiannakis, to drive the Bulgarians from the Struma–Belasica area. On the evening of 25 June intelligence arrived: on the heights of Vetrina (Neo Petritsi) General Ivan Sarafov had 12 battalions, two field batteries and, in two forts, four heavy guns; on the eastern bank, before Demir Hisar, another 10 battalions with three batteries; on Belasica two battalions; on the Petrich heights the 29th and 67th Regiments. At 23:00 the order was given: the 1st Division would set out at 04:00 in two columns, the left by way of Derventi and Hatzi Beylik, the right from the carriage road; the 6th would follow at 04:45.",
    "units": [
     {
      "id": "gr_4reg",
      "side": "greek",
-     "name_el": "4ο Σύνταγμα",
+     "name_en": "4th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.15,
@@ -209,7 +212,7 @@
     {
      "id": "gr_2reg",
      "side": "greek",
-     "name_el": "2ο Σύνταγμα",
+     "name_en": "2nd Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.128,
@@ -219,7 +222,7 @@
     {
      "id": "gr_5reg",
      "side": "greek",
-     "name_el": "5ο Σύνταγμα",
+     "name_en": "5th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.14,
@@ -229,7 +232,7 @@
     {
      "id": "gr_1evz",
      "side": "greek",
-     "name_el": "1ο Σύντ. Ευζώνων",
+     "name_en": "1st Evzone Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.155,
@@ -239,7 +242,7 @@
     {
      "id": "gr_1art",
      "side": "greek",
-     "name_el": "Ορειβ. Πυροβολικό 1ης Μερ.",
+     "name_en": "1st Div. mountain guns",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.135,
@@ -249,7 +252,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.1,
@@ -259,7 +262,7 @@
     {
      "id": "gr_velis",
      "side": "greek",
-     "name_el": "Απόσπ. Βελισσαρίου",
+     "name_en": "Velissariou Det.",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 23.085,
@@ -269,7 +272,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "orliako",
@@ -278,7 +281,7 @@
     {
      "id": "bg_vetrina",
      "side": "bulgarian",
-     "name_el": "Ομάδα Βέτρινας",
+     "name_en": "Vetrina Group",
      "type": "infantry",
      "echelon": "group",
      "at": "vetrina",
@@ -287,7 +290,7 @@
     {
      "id": "bg_ribarov",
      "side": "bulgarian",
-     "name_el": "Πυροβολαρχίες Ριμπάροφ",
+     "name_en": "Rimparov batteries",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.284,
@@ -297,7 +300,7 @@
     {
      "id": "bg_heavy",
      "side": "bulgarian",
-     "name_el": "Βαριά πυροβόλα (4)",
+     "name_en": "Heavy guns (4)",
      "type": "artillery",
      "echelon": "group",
      "at": "vetrina_forts",
@@ -306,7 +309,7 @@
     {
      "id": "bg_25reg",
      "side": "bulgarian",
-     "name_el": "25ο Σύνταγμα",
+     "name_en": "25th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.36,
@@ -316,7 +319,7 @@
     {
      "id": "bg_7rep",
      "side": "bulgarian",
-     "name_el": "7ο Συμπληρ. Σύνταγμα",
+     "name_en": "7th Suppl. Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.352,
@@ -326,7 +329,7 @@
     {
      "id": "bg_eastart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό ανατ. όχθης",
+     "name_en": "East bank artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.366,
@@ -336,7 +339,7 @@
     {
      "id": "bg_beles",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Μπέλες",
+     "name_en": "Belasica Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "beles",
@@ -345,7 +348,7 @@
     {
      "id": "bg_29reg",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα",
+     "name_en": "29th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "petrich",
@@ -354,7 +357,7 @@
     {
      "id": "bg_67reg",
      "side": "bulgarian",
-     "name_el": "67ο Σύνταγμα",
+     "name_en": "67th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.235,
@@ -438,14 +441,14 @@
   {
    "date_os": "1913-06-26",
    "time": "04:00",
-   "time_el": "03:30–11:00",
-   "title_el": "Κάτω από τα βουλγαρικά πυροβόλα",
-   "text_el": "Στις 03:30 της 26ης Ιουνίου ξεκίνησε η αριστερή φάλαγγα και, μέσω Δερβέντι (Ακριτοχώρι) και Χατζή Μπεηλίκ (Βυρώνεια), έφτασε στις 10:00 μπροστά στο Κεσισλίκ (Αετοβούνι). Άτακτοι, πιασμένοι στα υψώματα μέσα και βόρεια από το χωριό, άνοιξαν πυρ, αλλά υποχώρησαν μόλις τους χτύπησε ένα τάγμα. Στη σιδηροδρομική γραμμή η εμπροσθοφυλακή, το 4ο Σύνταγμα του συνταγματάρχη Οικονομίδη, δέχτηκε πυρά πυροβολικού από μεγάλη απόσταση: το Ι/4 Τάγμα καθηλώθηκε και τα άλλα δύο καλύφθηκαν στη γραμμή κοντά στον σταθμό της Βυρώνειας. Χτυπήθηκε και το 2ο Σύνταγμα, που ακολουθούσε. Στις 11:00 ήρθε διαταγή να οχυρωθούν και να περιμένουν. Ως αργά το βράδυ 24 βουλγαρικά πυροβόλα έβαλλαν αδιάκοπα, και μέσα στον καύσωνα πήραν φωτιά τα ξερά σπαρτά.",
+   "time_en": "03:30–11:00",
+   "title_en": "Under the Bulgarian guns",
+   "text_en": "At 03:30 on 26 June the left column set out and, by way of Derventi (Akritochori) and Hatzi Beylik (Vyroneia), arrived at 10:00 before Kesislik (Aetovouni). Irregulars, posted on the heights in and north of the village, opened fire, but withdrew as soon as a battalion struck them. On the railway line the advance guard, Colonel Oikonomidis's 4th Regiment, came under artillery fire from long range: the I/4 Battalion was pinned down and the other two took cover at the line near Vyroneia station. The 2nd Regiment, following, was also hit. At 11:00 an order came to entrench and wait. Until late evening 24 Bulgarian guns fired without pause, and in the heatwave the dry crops caught fire.",
    "units": [
     {
      "id": "gr_4reg",
      "side": "greek",
-     "name_el": "4ο Σύνταγμα",
+     "name_en": "4th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.243,
@@ -455,7 +458,7 @@
     {
      "id": "gr_2reg",
      "side": "greek",
-     "name_el": "2ο Σύνταγμα",
+     "name_en": "2nd Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.222,
@@ -465,7 +468,7 @@
     {
      "id": "gr_5reg",
      "side": "greek",
-     "name_el": "5ο Σύνταγμα",
+     "name_en": "5th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.238,
@@ -475,7 +478,7 @@
     {
      "id": "gr_1evz",
      "side": "greek",
-     "name_el": "1ο Σύντ. Ευζώνων",
+     "name_en": "1st Evzone Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "aetovouni",
@@ -484,7 +487,7 @@
     {
      "id": "gr_1art",
      "side": "greek",
-     "name_el": "Ορειβ. Πυροβολικό 1ης Μερ.",
+     "name_en": "1st Div. mountain guns",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.228,
@@ -494,7 +497,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.2,
@@ -504,7 +507,7 @@
     {
      "id": "gr_velis",
      "side": "greek",
-     "name_el": "Απόσπ. Βελισσαρίου",
+     "name_en": "Velissariou Det.",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 23.055,
@@ -514,7 +517,7 @@
     {
      "id": "bg_irreg",
      "side": "bulgarian",
-     "name_el": "Άτακτοι",
+     "name_en": "Irregulars",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 23.27,
@@ -524,7 +527,7 @@
     {
      "id": "bg_vetrina",
      "side": "bulgarian",
-     "name_el": "Ομάδα Βέτρινας",
+     "name_en": "Vetrina Group",
      "type": "infantry",
      "echelon": "group",
      "at": "vetrina",
@@ -533,7 +536,7 @@
     {
      "id": "bg_ribarov",
      "side": "bulgarian",
-     "name_el": "Πυροβολαρχίες Ριμπάροφ",
+     "name_en": "Rimparov batteries",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.284,
@@ -543,7 +546,7 @@
     {
      "id": "bg_heavy",
      "side": "bulgarian",
-     "name_el": "Βαριά πυροβόλα (4)",
+     "name_en": "Heavy guns (4)",
      "type": "artillery",
      "echelon": "group",
      "at": "vetrina_forts",
@@ -552,7 +555,7 @@
     {
      "id": "bg_25reg",
      "side": "bulgarian",
-     "name_el": "25ο Σύνταγμα",
+     "name_en": "25th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.36,
@@ -562,7 +565,7 @@
     {
      "id": "bg_7rep",
      "side": "bulgarian",
-     "name_el": "7ο Συμπληρ. Σύνταγμα",
+     "name_en": "7th Suppl. Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.352,
@@ -572,7 +575,7 @@
     {
      "id": "bg_eastart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό ανατ. όχθης",
+     "name_en": "East bank artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.366,
@@ -582,7 +585,7 @@
     {
      "id": "bg_beles",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Μπέλες",
+     "name_en": "Belasica Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "beles",
@@ -591,7 +594,7 @@
     {
      "id": "bg_29reg",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα",
+     "name_en": "29th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "petrich",
@@ -600,7 +603,7 @@
     {
      "id": "bg_67reg",
      "side": "bulgarian",
-     "name_el": "67ο Σύνταγμα",
+     "name_en": "67th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.235,
@@ -618,7 +621,7 @@
       "vyroneia",
       "aetovouni"
      ],
-     "desc_el": "Η αριστερή φάλαγγα ξεκινά στις 03:30 της 26ης Ιουνίου μέσω Δερβέντι (Ακριτοχώρι) και Χατζή Μπεηλίκ (Βυρώνεια) και στις 10:00 φτάνει μπροστά στο Κεσισλίκ (Αετοβούνι)."
+     "desc_en": "The left column sets out at 03:30 on 26 June by way of Derventi (Akritochori) and Hatzi Beylik (Vyroneia) and at 10:00 arrives before Kesislik (Aetovouni)."
     },
     {
      "unit": "gr_4reg",
@@ -638,7 +641,7 @@
        41.261
       ]
      ],
-     "desc_el": "Ως εμπροσθοφυλακή στη σιδηροδρομική γραμμή, το 4ο Σύνταγμα δέχεται πυρά πυροβολικού από μεγάλη απόσταση· το 1ο Τάγμα καθηλώνεται και τα άλλα δύο καλύπτονται κοντά στον σταθμό της Βυρώνειας."
+     "desc_en": "As advance guard on the railway line, the 4th Regiment comes under artillery fire from long range; the 1st Battalion is pinned down and the other two take cover near Vyroneia station."
     },
     {
      "unit": "gr_2reg",
@@ -654,7 +657,7 @@
        41.259
       ]
      ],
-     "desc_el": "Το 2ο Σύνταγμα ακολουθεί το 4ο προς τη Βυρώνεια και χτυπιέται κι αυτό από το βουλγαρικό πυροβολικό· στις 11:00 έρχεται διαταγή να οχυρωθεί και να περιμένει."
+     "desc_en": "The 2nd Regiment follows the 4th towards Vyroneia and is also hit by the Bulgarian artillery; at 11:00 an order comes to entrench and wait."
     },
     {
      "unit": "gr_5reg",
@@ -674,7 +677,7 @@
        41.274
       ]
      ],
-     "desc_el": "Το 5ο Σύνταγμα κινείται από την περιοχή του Δερβέντι προς τη Βυρώνεια, κάτω από τα πυρά των βουλγαρικών πυροβόλων."
+     "desc_en": "The 5th Regiment moves from the Derventi area towards Vyroneia, under the fire of the Bulgarian guns."
     },
     {
      "unit": "gr_6div",
@@ -690,7 +693,7 @@
        41.262
       ]
      ],
-     "desc_el": "Η 6η Μεραρχία ξεκινά στις 04:45, πίσω από την 1η, και φτάνει στην περιοχή του Δερβέντι."
+     "desc_en": "The 6th Division sets out at 04:45, behind the 1st, and reaches the Derventi area."
     },
     {
      "unit": "gr_velis",
@@ -706,7 +709,7 @@
        41.295
       ]
      ],
-     "desc_el": "Από το πρωί της 26ης Ιουνίου το απόσπασμα του Βελισσαρίου κινείται προς τα Άνω Πορόια, με προορισμό το Ντεμίρ Καπού του Μπέλες."
+     "desc_en": "From the morning of 26 June Velissariou's detachment moves towards Ano Poroia, bound for Demir Kapu on Belasica."
     },
     {
      "unit": "bg_irreg",
@@ -722,7 +725,7 @@
        41.293
       ]
      ],
-     "desc_el": "Οι άτακτοι στα υψώματα μέσα και βόρεια από το Κεσισλίκ ανοίγουν πυρ, αλλά υποχωρούν βόρεια μόλις τους χτυπά ένα τάγμα."
+     "desc_en": "The irregulars on the heights in and north of Kesislik open fire, but withdraw northwards as soon as a battalion strikes them."
     }
    ],
    "lines": [
@@ -821,14 +824,14 @@
   {
    "date_os": "1913-06-26",
    "time": "13:00",
-   "time_el": "13:00–22:30",
-   "title_el": "Το Μπέλες και τα αντερείσματα της Βέτρινας",
-   "text_el": "Στις 13:00 ο αντισυνταγματάρχης Διονύσιος Παπαδόπουλος ανέφερε από το Κεσισλίκ ότι το 1ο Σύνταγμα Ευζώνων δεχόταν πυρά πυροβολικού. Στις 13:30 το απόσπασμα του ταγματάρχη Βελισσαρίου, σταλμένο προς το Ντεμίρ Καπού, πήρε την κορυφογραμμή του Μπέλες πάνω από τα Άνω Πορόια και οχυρώθηκε. Γύρω στις 16:00 το βουλγαρικό πυροβολικό εξασθένησε και το 5ο Σύνταγμα κατέλαβε τα αντερείσματα πάνω από τη Βέτρινα· τη νύχτα δύο τάγματα ευζώνων αναπτύχθηκαν στα αριστερά του. Η 6η Μεραρχία έμεινε στο Χατζή Μπεηλίκ, με το ΙΙ/17 Τάγμα σε προφυλακές. Τα ελληνικά πεδινά πυροβόλα δεν έφταναν τις βουλγαρικές θέσεις, γι' αυτό μέσα στη νύχτα σύρθηκαν πιο κοντά. Στις 22:30 το Γενικό Στρατηγείο ανήγγειλε ότι είχαν παρθεί τα στενά της Στρώμνιτσας και έστειλε βαρύ πυροβολικό, που δεν πρόλαβε τη μάχη.",
+   "time_en": "13:00–22:30",
+   "title_en": "Belasica and the spurs of Vetrina",
+   "text_en": "At 13:00 Lieutenant Colonel Dionysios Papadopoulos reported from Kesislik that the 1st Evzone Regiment was under artillery fire. At 13:30 Major Velissariou's detachment, sent towards Demir Kapu, took the ridge of Belasica above Ano Poroia and dug in. At about 16:00 the Bulgarian artillery weakened and the 5th Regiment seized the spurs above Vetrina; during the night two Evzone battalions deployed on its left. The 6th Division remained at Hatzi Beylik, with the II/17 Battalion on outpost duty. The Greek field guns could not reach the Bulgarian positions, so during the night they were dragged closer. At 22:30 General Headquarters announced that the Strumica pass had been taken and sent heavy artillery, which did not arrive in time for the battle.",
    "units": [
     {
      "id": "gr_4reg",
      "side": "greek",
-     "name_el": "4ο Σύνταγμα",
+     "name_en": "4th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.243,
@@ -838,7 +841,7 @@
     {
      "id": "gr_2reg",
      "side": "greek",
-     "name_el": "2ο Σύνταγμα",
+     "name_en": "2nd Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.232,
@@ -848,7 +851,7 @@
     {
      "id": "gr_5reg",
      "side": "greek",
-     "name_el": "5ο Σύνταγμα",
+     "name_en": "5th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.28,
@@ -858,7 +861,7 @@
     {
      "id": "gr_1evz",
      "side": "greek",
-     "name_el": "1ο Σύντ. Ευζώνων",
+     "name_en": "1st Evzone Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.276,
@@ -868,7 +871,7 @@
     {
      "id": "gr_1art",
      "side": "greek",
-     "name_el": "Ορειβ. Πυροβολικό 1ης Μερ.",
+     "name_en": "1st Div. mountain guns",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.255,
@@ -878,7 +881,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "vyroneia",
@@ -887,7 +890,7 @@
     {
      "id": "gr_velis",
      "side": "greek",
-     "name_el": "Απόσπ. Βελισσαρίου",
+     "name_en": "Velissariou Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "beles",
@@ -896,7 +899,7 @@
     {
      "id": "bg_vetrina",
      "side": "bulgarian",
-     "name_el": "Ομάδα Βέτρινας",
+     "name_en": "Vetrina Group",
      "type": "infantry",
      "echelon": "group",
      "at": "vetrina",
@@ -905,7 +908,7 @@
     {
      "id": "bg_ribarov",
      "side": "bulgarian",
-     "name_el": "Πυροβολαρχίες Ριμπάροφ",
+     "name_en": "Rimparov batteries",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.292,
@@ -915,7 +918,7 @@
     {
      "id": "bg_heavy",
      "side": "bulgarian",
-     "name_el": "Βαριά πυροβόλα (4)",
+     "name_en": "Heavy guns (4)",
      "type": "artillery",
      "echelon": "group",
      "at": "vetrina_forts",
@@ -924,7 +927,7 @@
     {
      "id": "bg_25reg",
      "side": "bulgarian",
-     "name_el": "25ο Σύνταγμα",
+     "name_en": "25th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.36,
@@ -934,7 +937,7 @@
     {
      "id": "bg_7rep",
      "side": "bulgarian",
-     "name_el": "7ο Συμπληρ. Σύνταγμα",
+     "name_en": "7th Suppl. Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.352,
@@ -944,7 +947,7 @@
     {
      "id": "bg_eastart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό ανατ. όχθης",
+     "name_en": "East bank artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.366,
@@ -954,7 +957,7 @@
     {
      "id": "bg_beles",
      "side": "bulgarian",
-     "name_el": "Απόσπ. Μπέλες",
+     "name_en": "Belasica Det.",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 23.07,
@@ -964,7 +967,7 @@
     {
      "id": "bg_29reg",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα",
+     "name_en": "29th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "petrich",
@@ -973,7 +976,7 @@
     {
      "id": "bg_67reg",
      "side": "bulgarian",
-     "name_el": "67ο Σύνταγμα",
+     "name_en": "67th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.235,
@@ -996,7 +999,7 @@
        41.315
       ]
      ],
-     "desc_el": "Στις 13:30 το απόσπασμα ανεβαίνει από τα Άνω Πορόια, πιάνει την κορυφογραμμή του Μπέλες στο Ντεμίρ Καπού και οχυρώνεται."
+     "desc_en": "At 13:30 the detachment climbs from Ano Poroia, occupies the ridge of Belasica at Demir Kapu and digs in."
     },
     {
      "unit": "bg_beles",
@@ -1012,7 +1015,7 @@
        41.335
       ]
      ],
-     "desc_el": "Τα δύο τάγματα με την ορειβατική πυροβολαρχία αφήνουν το Ντεμίρ Καπού και αποσύρονται κατά μήκος της κορυφογραμμής του Μπέλες."
+     "desc_en": "The two battalions with the mountain battery leave Demir Kapu and withdraw along the ridge of Belasica."
     },
     {
      "unit": "gr_5reg",
@@ -1032,7 +1035,7 @@
        41.279
       ]
      ],
-     "desc_el": "Γύρω στις 16:00, όταν εξασθενεί το βουλγαρικό πυροβολικό, το 5ο Σύνταγμα προχωρά πέρα από το Κεσισλίκ και καταλαμβάνει τα αντερείσματα πάνω από τη Βέτρινα."
+     "desc_en": "At about 16:00, when the Bulgarian artillery weakens, the 5th Regiment advances beyond Kesislik and seizes the spurs above Vetrina."
     },
     {
      "unit": "gr_1evz",
@@ -1048,7 +1051,7 @@
        41.292
       ]
      ],
-     "desc_el": "Τη νύχτα δύο τάγματα ευζώνων του Παπαδόπουλου αναπτύσσονται από το Κεσισλίκ στο ακάλυπτο αριστερό του 5ου Συντάγματος."
+     "desc_en": "During the night two of Papadopoulos's Evzone battalions deploy from Kesislik on the uncovered left of the 5th Regiment."
     },
     {
      "unit": "gr_6div",
@@ -1064,7 +1067,7 @@
        41.2653
       ]
      ],
-     "desc_el": "Η 6η Μεραρχία προχωρά ως το Χατζή Μπεηλίκ (Βυρώνεια) και μένει εκεί, με το 2ο Τάγμα του 17ου Συντάγματος σε προφυλακές."
+     "desc_en": "The 6th Division advances as far as Hatzi Beylik (Vyroneia) and stays there, with the 2nd Battalion of the 17th Regiment on outpost duty."
     }
    ],
    "lines": [
@@ -1169,14 +1172,14 @@
   {
    "date_os": "1913-06-27",
    "time": "07:00",
-   "time_el": "03:00–09:30",
-   "title_el": "Η έφοδος στη Βέτρινα",
-   "text_el": "Στις 03:00 της 27ης Ιουνίου έφτασε από την 7η Μεραρχία η Μοίρα Πεδινού Πυροβολικού του Πετμεζά, με τρεις πυροβολαρχίες, και τάχθηκε στα υψώματα ανατολικά του Κεσισλίκ. Με το χάραμα άρχισε μονομαχία πυροβολικού. Στις 05:40 ένας λόχος βρήκε δύο βουλγαρικά τάγματα σε πρόχειρα χαρακώματα βόρεια της Βέτρινας. Στις 07:00 η επίθεση γενικεύτηκε. Γύρω στις 08:00 το 1ο Σύνταγμα Ευζώνων μπήκε στη Βέτρινα και ως τις 08:15 είχε διώξει τους Βουλγάρους από επτά διαδοχικά υψώματα. Στις 09:00, στην έφοδο στα βόρεια υψώματα, σκοτώθηκε ο λοχαγός Γεώργιος Παπαδόπουλος· οι εύζωνοι πήραν τα δύο οχυρά με τα τέσσερα βαριά πυροβόλα και καταδίωξαν τους Βουλγάρους ως τον Στρυμόνα. Στο πλευρό τους το 5ο Σύνταγμα προχωρούσε από ύψωμα σε ύψωμα, στις ράχες που κατεβαίνουν προς το Ρούπελ.",
+   "time_en": "03:00–09:30",
+   "title_en": "The assault on Vetrina",
+   "text_en": "At 03:00 on 27 June Petmezas's Field Artillery Battalion arrived from the 7th Division, with three batteries, and took position on the heights east of Kesislik. At daybreak an artillery duel began. At 05:40 a company found two Bulgarian battalions in hasty trenches north of Vetrina. At 07:00 the attack became general. At about 08:00 the 1st Evzone Regiment entered Vetrina and by 08:15 had driven the Bulgarians from seven successive heights. At 09:00, in the assault on the northern heights, Captain Georgios Papadopoulos was killed; the Evzones took the two forts with the four heavy guns and pursued the Bulgarians as far as the Struma. On their flank the 5th Regiment advanced from height to height, on the ridges that descend towards Rupel.",
    "units": [
     {
      "id": "gr_petmezas",
      "side": "greek",
-     "name_el": "Μοίρα Πετμεζά (7η Μερ.)",
+     "name_en": "Petmezas Bn (7th Div.)",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.272,
@@ -1186,7 +1189,7 @@
     {
      "id": "gr_1art",
      "side": "greek",
-     "name_el": "Ορειβ. Πυροβολικό 1ης Μερ.",
+     "name_en": "1st Div. mountain guns",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.268,
@@ -1196,7 +1199,7 @@
     {
      "id": "gr_1evz",
      "side": "greek",
-     "name_el": "1ο Σύντ. Ευζώνων",
+     "name_en": "1st Evzone Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "vetrina_forts",
@@ -1205,7 +1208,7 @@
     {
      "id": "gr_5reg",
      "side": "greek",
-     "name_el": "5ο Σύνταγμα",
+     "name_en": "5th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.305,
@@ -1215,7 +1218,7 @@
     {
      "id": "gr_4reg",
      "side": "greek",
-     "name_el": "4ο Σύνταγμα",
+     "name_en": "4th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.262,
@@ -1225,7 +1228,7 @@
     {
      "id": "gr_2reg",
      "side": "greek",
-     "name_el": "2ο Σύνταγμα",
+     "name_en": "2nd Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.252,
@@ -1235,7 +1238,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "vyroneia",
@@ -1244,7 +1247,7 @@
     {
      "id": "gr_velis",
      "side": "greek",
-     "name_el": "Απόσπ. Βελισσαρίου",
+     "name_en": "Velissariou Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "beles",
@@ -1253,7 +1256,7 @@
     {
      "id": "bg_vetrina",
      "side": "bulgarian",
-     "name_el": "Ομάδα Βέτρινας",
+     "name_en": "Vetrina Group",
      "type": "infantry",
      "echelon": "group",
      "lon": 23.335,
@@ -1263,7 +1266,7 @@
     {
      "id": "bg_ribarov",
      "side": "bulgarian",
-     "name_el": "Πυροβολαρχίες Ριμπάροφ",
+     "name_en": "Rimparov batteries",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.33,
@@ -1273,7 +1276,7 @@
     {
      "id": "bg_heavy",
      "side": "bulgarian",
-     "name_el": "Βαριά πυροβόλα (4)",
+     "name_en": "Heavy guns (4)",
      "type": "artillery",
      "echelon": "group",
      "at": "vetrina_forts",
@@ -1282,7 +1285,7 @@
     {
      "id": "bg_25reg",
      "side": "bulgarian",
-     "name_el": "25ο Σύνταγμα",
+     "name_en": "25th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.36,
@@ -1292,7 +1295,7 @@
     {
      "id": "bg_7rep",
      "side": "bulgarian",
-     "name_el": "7ο Συμπληρ. Σύνταγμα",
+     "name_en": "7th Suppl. Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.352,
@@ -1302,7 +1305,7 @@
     {
      "id": "bg_eastart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό ανατ. όχθης",
+     "name_en": "East bank artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.366,
@@ -1312,7 +1315,7 @@
     {
      "id": "bg_29reg",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα",
+     "name_en": "29th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "petrich",
@@ -1321,7 +1324,7 @@
     {
      "id": "bg_67reg",
      "side": "bulgarian",
-     "name_el": "67ο Σύνταγμα",
+     "name_en": "67th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.235,
@@ -1348,7 +1351,7 @@
        41.295
       ]
      ],
-     "desc_el": "Στις 07:00 οι εύζωνοι ορμούν στη Βέτρινα και την παίρνουν γύρω στις 08:00· στις 09:00 εφορμούν με τη λόγχη στα βόρεια υψώματα και κυριεύουν τα δύο οχυρά με τα τέσσερα βαριά πυροβόλα."
+     "desc_en": "At 07:00 the Evzones rush Vetrina and take it at about 08:00; at 09:00 they charge the northern heights with the bayonet and capture the two forts with the four heavy guns."
     },
     {
      "unit": "gr_5reg",
@@ -1368,7 +1371,7 @@
        41.307
       ]
      ],
-     "desc_el": "Μαζί με τους ευζώνους το 5ο Σύνταγμα προχωρά από ύψωμα σε ύψωμα, στις ράχες που κατεβαίνουν βόρεια προς το Ρούπελ."
+     "desc_en": "Together with the Evzones the 5th Regiment advances from height to height, on the ridges that descend northwards towards Rupel."
     },
     {
      "unit": "gr_petmezas",
@@ -1384,7 +1387,7 @@
        41.284
       ]
      ],
-     "desc_el": "Στις 03:00 της 27ης Ιουνίου η μοίρα φτάνει από την 7η Μεραρχία και τάσσεται στα υψώματα ανατολικά του Κεσισλίκ· με το χάραμα αρχίζει τη μονομαχία πυροβολικού."
+     "desc_en": "At 03:00 on 27 June the artillery battalion arrives from the 7th Division and takes position on the heights east of Kesislik; at daybreak it begins the artillery duel."
     },
     {
      "unit": "bg_vetrina",
@@ -1404,7 +1407,7 @@
        41.312
       ]
      ],
-     "desc_el": "Διωγμένα από επτά διαδοχικά υψώματα και από τα οχυρά, τα βουλγαρικά τμήματα της Βέτρινας υποχωρούν βόρεια προς τη στενωπό του Ρούπελ."
+     "desc_en": "Driven from seven successive heights and from the forts, the Bulgarian units at Vetrina withdraw north towards the Rupel defile."
     }
    ],
    "lines": [
@@ -1486,14 +1489,14 @@
   {
    "date_os": "1913-06-27",
    "time": "09:30",
-   "time_el": "09:30–19:00",
-   "title_el": "Η γέφυρα ανατινάζεται, η 6η περνά τον Στρυμόνα",
-   "text_el": "Στις 09:30 το 5ο Σύνταγμα ανέφερε ότι οι Βούλγαροι ανατίναξαν σε όλο του το πλάτος το μεσαίο τόξο της σιδηροδρομικής γέφυρας του Στρυμόνα· απέναντι πέρασαν μόνο περίπολοι. Όσοι Βούλγαροι ήταν στη δεξιά όχθη, από τη Βέτρινα ως τη γέφυρα, έφυγαν άτακτα προς τη στενωπό του Ρούπελ· όσοι ήταν στην ανατολική όχθη συμπτύχθηκαν, πρώτα με τάξη και ύστερα σε φυγή. Το βουλγαρικό πυροβολικό αποσυρόταν ανά ζεύγη πυροβόλων και εμπόδιζε την καταδίωξη· απέναντί του έβαλλαν μόνο δύο ελληνικές ορειβατικές πυροβολαρχίες. Στις 11:15 η 6η Μεραρχία διατάχθηκε να περάσει τον ποταμό από τον αβαθή πόρο κοντά στη Μπρούσνα (Γόνιμο). Ξεκίνησε στις 14:00 με τέσσερα τάγματα και δύο ορειβατικές πυροβολαρχίες και γύρω στις 19:00 έφτασε στον σιδηροδρομικό σταθμό του Στρυμόνα.",
+   "time_en": "09:30–19:00",
+   "title_en": "The bridge is blown, the 6th crosses the Struma",
+   "text_en": "At 09:30 the 5th Regiment reported that the Bulgarians had blown up, across its whole width, the middle arch of the Struma railway bridge; only patrols crossed to the other side. The Bulgarians who were on the right bank, from Vetrina to the bridge, fled in disorder towards the Rupel defile; those on the eastern bank fell back, first in good order and then in flight. The Bulgarian artillery withdrew by pairs of guns and hampered the pursuit; only two Greek mountain batteries fired against it. At 11:15 the 6th Division was ordered to cross the river by the shallow ford near Brousna (Gonimo). It set out at 14:00 with four battalions and two mountain batteries and at about 19:00 reached Struma railway station.",
    "units": [
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "strymon_station",
@@ -1502,7 +1505,7 @@
     {
      "id": "gr_1evz",
      "side": "greek",
-     "name_el": "1ο Σύντ. Ευζώνων",
+     "name_en": "1st Evzone Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.318,
@@ -1512,7 +1515,7 @@
     {
      "id": "gr_5reg",
      "side": "greek",
-     "name_el": "5ο Σύνταγμα",
+     "name_en": "5th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.318,
@@ -1522,7 +1525,7 @@
     {
      "id": "gr_1art",
      "side": "greek",
-     "name_el": "Ορειβ. Πυροβολικό 1ης Μερ.",
+     "name_en": "1st Div. mountain guns",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.305,
@@ -1532,7 +1535,7 @@
     {
      "id": "gr_4reg",
      "side": "greek",
-     "name_el": "4ο Σύνταγμα",
+     "name_en": "4th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.275,
@@ -1542,7 +1545,7 @@
     {
      "id": "gr_2reg",
      "side": "greek",
-     "name_el": "2ο Σύνταγμα",
+     "name_en": "2nd Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.262,
@@ -1552,7 +1555,7 @@
     {
      "id": "gr_petmezas",
      "side": "greek",
-     "name_el": "Μοίρα Πετμεζά (7η Μερ.)",
+     "name_en": "Petmezas Bn (7th Div.)",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.272,
@@ -1562,7 +1565,7 @@
     {
      "id": "gr_velis",
      "side": "greek",
-     "name_el": "Απόσπ. Βελισσαρίου",
+     "name_en": "Velissariou Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "beles",
@@ -1571,7 +1574,7 @@
     {
      "id": "bg_vetrina",
      "side": "bulgarian",
-     "name_el": "Ομάδα Βέτρινας",
+     "name_en": "Vetrina Group",
      "type": "infantry",
      "echelon": "group",
      "lon": 23.345,
@@ -1581,7 +1584,7 @@
     {
      "id": "bg_ribarov",
      "side": "bulgarian",
-     "name_el": "Πυροβολαρχίες Ριμπάροφ",
+     "name_en": "Rimparov batteries",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.355,
@@ -1591,7 +1594,7 @@
     {
      "id": "bg_25reg",
      "side": "bulgarian",
-     "name_el": "25ο Σύνταγμα",
+     "name_en": "25th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.362,
@@ -1601,7 +1604,7 @@
     {
      "id": "bg_7rep",
      "side": "bulgarian",
-     "name_el": "7ο Συμπληρ. Σύνταγμα",
+     "name_en": "7th Suppl. Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.368,
@@ -1611,7 +1614,7 @@
     {
      "id": "bg_eastart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό ανατ. όχθης",
+     "name_en": "East bank artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.36,
@@ -1621,7 +1624,7 @@
     {
      "id": "bg_29reg",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα",
+     "name_en": "29th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "petrich",
@@ -1630,7 +1633,7 @@
     {
      "id": "bg_67reg",
      "side": "bulgarian",
-     "name_el": "67ο Σύνταγμα",
+     "name_en": "67th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.235,
@@ -1648,7 +1651,7 @@
       "gonimo",
       "strymon_station"
      ],
-     "desc_el": "Στις 14:00 η 6η Μεραρχία ξεκινά με τέσσερα τάγματα και δύο ορειβατικές πυροβολαρχίες, περνά τον Στρυμόνα στον πόρο της Μπρούσνας (Γόνιμο) και γύρω στις 19:00 φτάνει στον σταθμό."
+     "desc_en": "At 14:00 the 6th Division sets out with four battalions and two mountain batteries, crosses the Struma at the Brousna (Gonimo) ford and at about 19:00 reaches the station."
     },
     {
      "unit": "bg_25reg",
@@ -1664,7 +1667,7 @@
        41.29
       ]
      ],
-     "desc_el": "Στην ανατολική όχθη το 25ο Σύνταγμα αφήνει τις θέσεις του μπροστά στο Δεμίρ Ισάρ, πρώτα με τάξη και ύστερα σε φυγή."
+     "desc_en": "On the eastern bank the 25th Regiment leaves its positions before Demir Hisar, first in good order and then in flight."
     },
     {
      "unit": "bg_7rep",
@@ -1684,7 +1687,7 @@
        41.3
       ]
      ],
-     "desc_el": "Το 7ο Συμπληρωματικό Σύνταγμα συμπτύσσεται από την ανατολική όχθη βόρεια, προς τη στενωπό του Ρούπελ."
+     "desc_en": "The 7th Supplementary Regiment falls back from the eastern bank northwards, towards the Rupel defile."
     },
     {
      "unit": "bg_vetrina",
@@ -1700,7 +1703,7 @@
        41.325
       ]
      ],
-     "desc_el": "Όσοι Βούλγαροι ήταν στη δεξιά όχθη, από τη Βέτρινα ως τη γέφυρα, φεύγουν άτακτα βόρεια μέσα στη στενωπό του Ρούπελ."
+     "desc_en": "The Bulgarians who were on the right bank, from Vetrina to the bridge, flee in disorder north into the Rupel defile."
     }
    ],
    "lines": [
@@ -1763,14 +1766,14 @@
   {
    "date_os": "1913-06-27",
    "time": "19:00",
-   "time_el": "19:00 της 27ης – 28 Ιουνίου",
-   "title_el": "Τι βρήκαν στο Σιδηρόκαστρο",
-   "text_el": "Στις 19:00 η ημιλαρχία ιππικού του ανθυπίλαρχου Ιωαννίδη, από την 6η Μεραρχία, μπήκε στο Σιδηρόκαστρο και ύψωσε τη σημαία στο κάστρο. Η πόλη ήταν λεηλατημένη. Στις 25 Ιουνίου Βούλγαροι στρατιώτες είχαν συλλάβει τον μητροπολίτη Μελενίκου Κωνσταντίνο, ιερείς και πάνω από εκατό κατοίκους και τους είχαν σκοτώσει τη νύχτα της 25ης προς 26η. Στις 28 Ιουνίου ο λοχαγός Θεόδωρος Πάγκαλος βρήκε στον περίβολο του βουλγαρικού σχολείου λάκκο με πάνω από 60 πτώματα, ανάμεσά τους του μητροπολίτη. Ο Πράις ανεβάζει τους νεκρούς σε 140· η βουλγαρική εκδοχή μιλά για 71, θανατωμένους ως αντίποινα. Στον σταθμό πιάστηκαν αποθήκες και 150 βαγόνια, στη Βέτρινα τα τέσσερα βαριά πυροβόλα. Η μάχη κόστισε στους Έλληνες 39 νεκρούς, περίπου 210 τραυματίες και 36 αγνοούμενους.",
+   "time_en": "19:00 on the 27th – 28 June",
+   "title_en": "What they found at Sidirokastro",
+   "text_en": "At 19:00 the cavalry half-squadron of Second Lieutenant Ioannidis, from the 6th Division, entered Sidirokastro and raised the flag on the castle. The town had been looted. On 25 June Bulgarian soldiers had arrested Metropolitan Konstantinos of Melnik, priests and more than a hundred inhabitants, and had killed them on the night of 25/26. On 28 June Captain Theodoros Pangalos found in the yard of the Bulgarian school a pit with more than 60 bodies, among them that of the metropolitan. Price puts the dead at 140; the Bulgarian version speaks of 71, put to death as reprisals. At the station depots and 150 wagons were captured, at Vetrina the four heavy guns. The battle cost the Greeks 39 dead, about 210 wounded and 36 missing.",
    "units": [
     {
      "id": "gr_cav6",
      "side": "greek",
-     "name_el": "Ημιλαρχία Ιωαννίδη",
+     "name_en": "Ioannidis half-sqn",
      "type": "cavalry",
      "echelon": "detachment",
      "at": "sidirokastro",
@@ -1779,7 +1782,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "strymon_station",
@@ -1788,7 +1791,7 @@
     {
      "id": "gr_1evz",
      "side": "greek",
-     "name_el": "1ο Σύντ. Ευζώνων",
+     "name_en": "1st Evzone Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.318,
@@ -1798,7 +1801,7 @@
     {
      "id": "gr_5reg",
      "side": "greek",
-     "name_el": "5ο Σύνταγμα",
+     "name_en": "5th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.318,
@@ -1808,7 +1811,7 @@
     {
      "id": "gr_1art",
      "side": "greek",
-     "name_el": "Ορειβ. Πυροβολικό 1ης Μερ.",
+     "name_en": "1st Div. mountain guns",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.305,
@@ -1818,7 +1821,7 @@
     {
      "id": "gr_4reg",
      "side": "greek",
-     "name_el": "4ο Σύνταγμα",
+     "name_en": "4th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "vetrina",
@@ -1827,7 +1830,7 @@
     {
      "id": "gr_2reg",
      "side": "greek",
-     "name_el": "2ο Σύνταγμα",
+     "name_en": "2nd Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.262,
@@ -1837,7 +1840,7 @@
     {
      "id": "bg_vetrina",
      "side": "bulgarian",
-     "name_el": "Ομάδα Βέτρινας",
+     "name_en": "Vetrina Group",
      "type": "infantry",
      "echelon": "group",
      "at": "rupel",
@@ -1846,7 +1849,7 @@
     {
      "id": "bg_ribarov",
      "side": "bulgarian",
-     "name_el": "Πυροβολαρχίες Ριμπάροφ",
+     "name_en": "Rimparov batteries",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.36,
@@ -1856,7 +1859,7 @@
     {
      "id": "bg_25reg",
      "side": "bulgarian",
-     "name_el": "25ο Σύνταγμα",
+     "name_en": "25th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "kulata",
@@ -1865,7 +1868,7 @@
     {
      "id": "bg_7rep",
      "side": "bulgarian",
-     "name_el": "7ο Συμπληρ. Σύνταγμα",
+     "name_en": "7th Suppl. Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.372,
@@ -1875,7 +1878,7 @@
     {
      "id": "bg_eastart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό ανατ. όχθης",
+     "name_en": "East bank artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 23.352,
@@ -1885,7 +1888,7 @@
     {
      "id": "bg_29reg",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα",
+     "name_en": "29th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "petrich",
@@ -1894,7 +1897,7 @@
     {
      "id": "bg_67reg",
      "side": "bulgarian",
-     "name_el": "67ο Σύνταγμα",
+     "name_en": "67th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.235,
@@ -1911,7 +1914,7 @@
       "strymon_station",
       "sidirokastro"
      ],
-     "desc_el": "Στις 19:00 της 27ης Ιουνίου η ημιλαρχία του ανθυπίλαρχου Ιωαννίδη ανεβαίνει από τον σταθμό στο Σιδηρόκαστρο και υψώνει τη σημαία στο κάστρο."
+     "desc_en": "At 19:00 on 27 June Second Lieutenant Ioannidis's half-squadron rides up from the station to Sidirokastro and raises the flag on the castle."
     },
     {
      "unit": "bg_25reg",
@@ -1931,7 +1934,7 @@
        41.3875
       ]
      ],
-     "desc_el": "Το 25ο Σύνταγμα συνεχίζει την υποχώρηση βόρεια, μέσα από τη στενωπό του Ρούπελ, ως την Κούλα."
+     "desc_en": "The 25th Regiment continues its retreat north, through the Rupel defile, as far as Kula."
     }
    ],
    "lines": [],
@@ -1968,14 +1971,14 @@
   },
   {
    "date_os": "1913-07-04",
-   "time_el": "28 Ιουνίου – 4 Ιουλίου",
-   "title_el": "Από το Ρούπελ στο Λιβούνοβο",
-   "text_el": "Στις 28 Ιουνίου η 1η Μεραρχία προχώρησε στη δυτική όχθη του Στρυμόνα και πέρασε βόρεια από το Πετρίτσι, μέσα στο βουλγαρικό έδαφος· η 6η πέρασε τη στενωπό του Ρούπελ και την Κούλα και έφτασε στο Μαρικοστίνοβο. Οι Βούλγαροι, ανάμεσά τους το 29ο Σύνταγμα που πολέμησε στο Ρούπελ και στο Πετρίτσι, τράβηξαν βόρεια, προς την Κρέσνα. Ο βασιλιάς Κωνσταντίνος εγκατέστησε το στρατηγείο του στον σταθμό του Χατζή Μπεηλίκ, όπου στις 30 Ιουνίου τον επισκέφθηκε ο Βενιζέλος. Τμήματα της 7ης Μεραρχίας και το Μηχανικό επισκεύασαν τις γέφυρες του Στρυμόνα· η σιδηροδρομική ήταν έτοιμη στις 4 Ιουλίου. Εκείνη τη μέρα η 1η Μεραρχία βρισκόταν στο Λιβούνοβο και η 6η στο Μελένικο, μπροστά στον δρόμο για τα στενά της Κρέσνας.",
+   "time_en": "28 June – 4 July",
+   "title_en": "From Rupel to Livunovo",
+   "text_en": "On 28 June the 1st Division advanced on the western bank of the Struma and passed north of Petrich, into Bulgarian territory; the 6th passed through the Rupel defile and Kula and reached Marikostinovo. The Bulgarians, among them the 29th Regiment that fought at Rupel and Petrich, headed north, towards Kresna. King Constantine set up his headquarters at Hatzi Beylik station, where Venizelos visited him on 30 June. Units of the 7th Division and the Engineers repaired the Struma bridges; the railway bridge was ready on 4 July. That day the 1st Division was at Livunovo and the 6th at Melnik, facing the road to the Kresna gorge.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο Κωνσταντίνου",
+     "name_en": "Constantine's HQ",
      "type": "hq",
      "echelon": "army",
      "at": "vyroneia",
@@ -1984,7 +1987,7 @@
     {
      "id": "gr_4reg",
      "side": "greek",
-     "name_el": "4ο Σύνταγμα",
+     "name_en": "4th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "levunovo",
@@ -1993,7 +1996,7 @@
     {
      "id": "gr_5reg",
      "side": "greek",
-     "name_el": "5ο Σύνταγμα",
+     "name_en": "5th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "levunovo",
@@ -2002,7 +2005,7 @@
     {
      "id": "gr_2reg",
      "side": "greek",
-     "name_el": "2ο Σύνταγμα",
+     "name_en": "2nd Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "levunovo",
@@ -2011,7 +2014,7 @@
     {
      "id": "gr_1art",
      "side": "greek",
-     "name_el": "Ορειβ. Πυροβολικό 1ης Μερ.",
+     "name_en": "1st Div. mountain guns",
      "type": "artillery",
      "echelon": "group",
      "at": "levunovo",
@@ -2020,7 +2023,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "melnik",
@@ -2029,7 +2032,7 @@
     {
      "id": "bg_vetrina",
      "side": "bulgarian",
-     "name_el": "Ομάδα Βέτρινας",
+     "name_en": "Vetrina Group",
      "type": "infantry",
      "echelon": "group",
      "lon": 23.245,
@@ -2039,7 +2042,7 @@
     {
      "id": "bg_25reg",
      "side": "bulgarian",
-     "name_el": "25ο Σύνταγμα",
+     "name_en": "25th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.262,
@@ -2049,7 +2052,7 @@
     {
      "id": "bg_7rep",
      "side": "bulgarian",
-     "name_el": "7ο Συμπληρ. Σύνταγμα",
+     "name_en": "7th Suppl. Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.275,
@@ -2059,7 +2062,7 @@
     {
      "id": "bg_29reg",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα",
+     "name_en": "29th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.22,
@@ -2069,7 +2072,7 @@
     {
      "id": "bg_67reg",
      "side": "bulgarian",
-     "name_el": "67ο Σύνταγμα",
+     "name_en": "67th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.232,
@@ -2087,7 +2090,7 @@
       "petrich",
       "levunovo"
      ],
-     "desc_el": "Από τις 28 Ιουνίου το 4ο Σύνταγμα, με την 1η Μεραρχία, ανεβαίνει τη δυτική όχθη του Στρυμόνα, περνά το Πετρίτσι και στις 4 Ιουλίου βρίσκεται στο Λιβούνοβο."
+     "desc_en": "From 28 June the 4th Regiment, with the 1st Division, moves up the western bank of the Struma, passes Petrich and on 4 July is at Livunovo."
     },
     {
      "unit": "gr_6div",
@@ -2100,7 +2103,7 @@
       "marikostinovo",
       "melnik"
      ],
-     "desc_el": "Η 6η Μεραρχία περνά τη στενωπό του Ρούπελ και την Κούλα, φτάνει στις 28 Ιουνίου στο Μαρικοστίνοβο και στις 4 Ιουλίου βρίσκεται στο Μελένικο."
+     "desc_en": "The 6th Division passes through the Rupel defile and Kula, reaches Marikostinovo on 28 June and on 4 July is at Melnik."
     },
     {
      "unit": "bg_29reg",
@@ -2120,7 +2123,7 @@
        41.6
       ]
      ],
-     "desc_el": "Το 29ο Σύνταγμα, που πολέμησε στο Ρούπελ και στο Πετρίτσι, τραβά βόρεια μέσω Λιβούνοβου προς την Κρέσνα."
+     "desc_en": "The 29th Regiment, which fought at Rupel and Petrich, heads north by way of Livunovo towards Kresna."
     },
     {
      "unit": "bg_25reg",
@@ -2140,7 +2143,7 @@
        41.565
       ]
      ],
-     "desc_el": "Από την Κούλα το 25ο Σύνταγμα υποχωρεί βόρεια κατά μήκος του Στρυμόνα, μέσω Λιβούνοβου."
+     "desc_en": "From Kula the 25th Regiment retreats north along the Struma, by way of Livunovo."
     },
     {
      "unit": "bg_67reg",
@@ -2160,7 +2163,7 @@
        41.622
       ]
      ],
-     "desc_el": "Το 67ο Σύνταγμα αφήνει τα υψώματα του Πετριτσίου και τραβά βόρεια μέσω Λιβούνοβου προς την Κρέσνα."
+     "desc_en": "The 67th Regiment leaves the Petrich heights and heads north by way of Livunovo towards Kresna."
     }
    ],
    "lines": [],
@@ -2202,240 +2205,238 @@
  ],
  "sources": [
   {
-   "title": "ΑΙΩΝΙΑ ΕΛΛΗΝΙΚΗ ΠΙΣΤΗ: Η μάχη του Δεμίρ Ισσάρ ή μάχη της Βέτρινας ή Βυρώνειας, 26–27 Ιουνίου 1913 (αναλυτική αφήγηση με τις διαταγές και τις ώρες, κατά την ιστορία του ΓΕΣ/ΔΙΣ)",
+   "title": "Aionia Elliniki Pisti: The battle of Demir Hisar, or battle of Vetrina or Vyroneia, 26–27 June 1913 (detailed narrative with the orders and times, after the history of the Hellenic Army General Staff/Army History Directorate)",
    "url": "https://eoniaellhnikhpisti.blogspot.com/2019/07/26-27-1913.html"
   },
   {
-   "title": "Σαν Σήμερα: Η Μάχη της Βέτρινας (απώλειες, απομνημονεύματα Πάγκαλου, Εμπρός και Σκριπ 29.6.1913)",
+   "title": "San Simera: The Battle of Vetrina (casualties, Pangalos's memoirs, Empros and Skrip 29.6.1913)",
    "url": "https://www.sansimera.gr/articles/637"
   },
   {
-   "title": "Geopolitico: 27 Ιουνίου 1913, μέτωπο Βετρίνας",
+   "title": "Geopolitico: 27 June 1913, Vetrina front",
    "url": "https://geopolitico.gr/2026/06/27-iouniou-1913-metopo-vetrinas-i-niki-kata-tis-voulgarias-pou-xekleidose-to-sidirokastro-kai-tin-anatoliki-makedonia/"
   },
   {
-   "title": "Γ. Μπαρτζούδης, Η καταστροφή του Δεμίρ Ισάρ το 1913 (εκθέσεις 6ης Μεραρχίας και Πάγκαλου)",
+   "title": "G. Bartzoudis, The destruction of Demir Hisar in 1913 (reports of the 6th Division and Pangalos)",
    "url": "https://sintikinews.blogspot.com/2021/06/1913.html"
   },
   {
-   "title": "Gennadius Scrapbooks (ASCSA): σφαγιασθέντες κάτοικοι του Σιδηροκάστρου, 27.6.1913",
+   "title": "Gennadius Scrapbooks (ASCSA): massacred inhabitants of Sidirokastro, 27.6.1913",
    "url": "https://collections.ascsa.edu.gr/item/gennadius/bf2d0d77-8768-4c70-9f39-b55e6d848dc9"
   },
   {
-   "title": "Gennadius Scrapbooks (ASCSA): συγγενείς των σφαγιασθέντων θρηνούν",
+   "title": "Gennadius Scrapbooks (ASCSA): relatives of the massacred mourning",
    "url": "https://collections.ascsa.edu.gr/item/gennadius/4381ca53-9fe1-48ff-b3f3-937cb3efb58c"
   },
   {
-   "title": "Gennadius Scrapbooks (ASCSA): η κατεστραμμένη σιδηροδρομική γέφυρα του Σιδηροκάστρου",
+   "title": "Gennadius Scrapbooks (ASCSA): the destroyed railway bridge of Sidirokastro",
    "url": "https://collections.ascsa.edu.gr/item/gennadius/9ee8e258-d8ae-49f2-a347-782e98b697ec"
   },
   {
-   "title": "Gennadius Scrapbooks (ASCSA): επισκευή της σιδηροδρομικής γέφυρας από τμήματα της 7ης Μεραρχίας",
+   "title": "Gennadius Scrapbooks (ASCSA): repair of the railway bridge by units of the 7th Division",
    "url": "https://collections.ascsa.edu.gr/item/gennadius/708c9bf9-0793-4996-9af7-8e88acffeff8"
   },
   {
-   "title": "Crawfurd Price, The Balkan Cockpit (1914), κεφ. XXVII «Strumnitza and Demir Hissar»",
+   "title": "Crawfurd Price, The Balkan Cockpit (1914), ch. XXVII “Strumnitza and Demir Hissar”",
    "url": "https://archive.org/stream/balkancockpitpol00pricuoft/balkancockpitpol00pricuoft_djvu.txt"
   },
   {
-   "title": "A. H. Trapmann, The Greeks Triumphant (1915), κεφ. «The Advance up the Struma Valley»",
+   "title": "A. H. Trapmann, The Greeks Triumphant (1915), ch. “The Advance up the Struma Valley”",
    "url": "https://archive.org/stream/greekstriumphan00trap/greekstriumphan00trap_djvu.txt"
   },
   {
-   "title": "ΓΕΣ/ΔΙΣ, Βαλκανικοί Πόλεμοι 1912–1913, συνοπτική στρατιωτική ιστορία (archive.org)",
+   "title": "Hellenic Army General Staff / Army History Directorate, The Balkan Wars 1912–1913, concise military history (archive.org)",
    "url": "https://archive.org/details/u-1912-1913"
   },
   {
-   "title": "Βικιπαίδεια: Σιδηρόκαστρο Σερρών",
-   "url": "https://el.wikipedia.org/wiki/Σιδηρόκαστρο_Σερρών"
+   "title": "Greek Wikipedia: Sidirokastro, Serres",
+   "url": "https://el.wikipedia.org/wiki/%CE%A3%CE%B9%CE%B4%CE%B7%CF%81%CF%8C%CE%BA%CE%B1%CF%83%CF%84%CF%81%CE%BF_%CE%A3%CE%B5%CF%81%CF%81%CF%8E%CE%BD"
   },
   {
-   "title": "Уикипедия: Валовища (βουλγαρική εκδοχή των γεγονότων του Ιουνίου 1913)",
-   "url": "https://bg.wikipedia.org/wiki/Валовища"
+   "title": "Bulgarian Wikipedia: Valovishta (the Bulgarian version of the events of June 1913)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D0%BE%D0%B2%D0%B8%D1%89%D0%B0"
   },
   {
-   "title": "Уикипедия: Синтика (дем) (παλιά και νέα ονόματα χωριών)",
-   "url": "https://bg.wikipedia.org/wiki/Синтика_(дем)"
+   "title": "Bulgarian Wikipedia: Sintika (municipality) (old and new village names)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D1%82%D0%B8%D0%BA%D0%B0_(%D0%B4%D0%B5%D0%BC)"
   },
   {
    "title": "Wikipedia: Second Balkan War order of battle: Bulgarian Army",
    "url": "https://en.wikipedia.org/wiki/Second_Balkan_War_order_of_battle:_Bulgarian_Army"
   },
   {
-   "title": "Уикипедия: 25-и пехотен драгомански, 29-и пехотен ямболски και 32-ри пехотен загорски полк",
-   "url": "https://bg.wikipedia.org/wiki/Тридесет_и_втори_пехотен_загорски_полк"
+   "title": "Bulgarian Wikipedia: 25th Dragoman, 29th Yambol and 32nd Zagora Infantry Regiments",
+   "url": "https://bg.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%B4%D0%B5%D1%81%D0%B5%D1%82_%D0%B8_%D0%B2%D1%82%D0%BE%D1%80%D0%B8_%D0%BF%D0%B5%D1%85%D0%BE%D1%82%D0%B5%D0%BD_%D0%B7%D0%B0%D0%B3%D0%BE%D1%80%D1%81%D0%BA%D0%B8_%D0%BF%D0%BE%D0%BB%D0%BA"
   },
   {
-   "title": "Уикипедия: Трета пехотна балканска дивизия (διοικητής Ιβάν Σαράφοφ)",
-   "url": "https://bg.wikipedia.org/wiki/Трета_пехотна_балканска_дивизия"
+   "title": "Bulgarian Wikipedia: Third Balkan Infantry Division (commander Ivan Sarafov)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D0%B0_%D0%BF%D0%B5%D1%85%D0%BE%D1%82%D0%BD%D0%B0_%D0%B1%D0%B0%D0%BB%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D0%B4%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D1%8F"
   },
   {
    "title": "Wikipedia: Ioannis Velissariou",
    "url": "https://en.wikipedia.org/wiki/Ioannis_Velissariou"
   },
   {
-   "title": "Уикипедия: Междусъюзническа война",
-   "url": "https://bg.wikipedia.org/wiki/Междусъюзническа_война"
+   "title": "Uikipediya: Mezhdusayuznicheska voyna",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D1%81%D1%8A%D1%8E%D0%B7%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0_%D0%B2%D0%BE%D0%B9%D0%BD%D0%B0"
   },
   {
-   "title": "Συντεταγμένες: Βικιπαίδεια (el/en), Wikidata, GeoNames, OpenStreetMap Nominatim",
+   "title": "Coordinates: Wikipedia (el/en), Wikidata, GeoNames, OpenStreetMap Nominatim",
    "url": "https://www.geonames.org/"
   }
  ],
- "date_notes": "Το w2_sidirokastro του events.json (27 Ιουνίου) συμφωνεί με τις πηγές: η ιστορία του ΓΕΣ (κατά την αναλυτική αφήγηση), η συνοπτική ιστορία του ΓΕΣ, η ελληνική Βικιπαίδεια, οι λεζάντες της συλλογής Gennadius και η τοπική επέτειος δίνουν την απελευθέρωση στις 27 Ιουνίου, με την είσοδο του ιππικού στις 19:00. Ο Price (ν.η.) έχει την 1η Μεραρχία στο Χατζή Μπεηλίκ και το Κεσισλίκ στις 9 Ιουλίου (26 Ιουνίου π.η.) και την επίθεση στη Βέτρινα την αυγή της επομένης (27 Ιουνίου π.η.). Ο Μπαρτζούδης γράφει ότι η 6η Μεραρχία έστειλε τον Πάγκαλο με τη μεραρχιακή ημιλαρχία στις 28 Ιουνίου· το βήμα 6 κρατά την είσοδο της 27ης και την έρευνα του Πάγκαλου την 28η. Οι συλλήψεις στην πόλη: πρωί ή βράδυ της 25ης Ιουνίου, σφαγή τη νύχτα 25/26 (έκθεση 6ης Μεραρχίας) και άλλα πτώματα στις 26 Ιουνίου. Η γέφυρα: ο Price δίνει την επισκευή στις 17 Ιουλίου ν.η. (4 Ιουλίου π.η.)· η λεζάντα Gennadius λέει «τον ίδιο μήνα». Η επίσκεψη του Βενιζέλου: 13 Ιουλίου ν.η. (30 Ιουνίου π.η.) κατά τον Price. Οι θέσεις της 4ης Ιουλίου (1η στο Λιβούνοβο, 6η στο Μελένικο) είναι του Price (17 Ιουλίου ν.η.) και συμφωνούν με το τελευταίο βήμα της ιστορίας της Δοϊράνης και την αρχή της ιστορίας της Κρέσνας (5 Ιουλίου). Η σελίδα του sansimera και η ελληνική Βικιπαίδεια δίνουν τη μάχη 26–27 Ιουνίου· η κάρτα αναφέρει ότι η el.wiki τη χρονολογεί στις 26 Ιουνίου.",
- "notes": "Κορμός της αφήγησης είναι η αναλυτική περιγραφή της μάχης (με τις διαταγές, τις ώρες και τα ονόματα των διοικητών) στο ιστολόγιο «Αιώνια Ελληνική Πίστη», που ακολουθεί την ιστορία του ΓΕΣ/ΔΙΣ· ελέγχθηκε με τον Price, τον Trapmann, το sansimera, το geopolitico, τον Μπαρτζούδη και τη συλλογή Gennadius. Ταυτίσεις ονομάτων (κατάλογος οικισμών της βουλγαρικής Βικιπαίδειας για τον δήμο Σιντικής και υποσημειώσεις της αφήγησης): Χατζή Μπεηλίκ = Βυρώνεια, Κεσισλίκ = Αετοβούνι, Δερβέντι = Ακριτοχώρι, Βέτρινα = Νέο Πετρίτσι, Μπρούσνα = Γόνιμο, Ράμνα = Ομαλό (δεν σχεδιάστηκε), Ομπάγια του Price (Obaja) = Αγριολεύκη, χωριό που εγκαταλείφθηκε το 1960 και δεν σχεδιάστηκε. Κατά προσέγγιση: τα δύο οχυρά βόρεια της Βέτρινας (καμία πηγή δεν δίνει υψόμετρο ή όνομα), η σιδηροδρομική γέφυρα (στο σημείο όπου η παλιά γραμμή Βυρώνεια–σταθμός Στρυμόνα συναντά την κοίτη), η κορυφογραμμή του Μπέλες πάνω από τα Άνω Πορόια (Ντεμίρ Καπού), η ετικέτα του Στρυμόνα και η γέφυρα του Ορλιάκου. Σχηματικά: οι αφετηρίες των συνταγμάτων το βράδυ της 25ης Ιουνίου (οι πηγές δίνουν μόνο τα δρομολόγια και ότι τα εφόδια συγκεντρώνονταν στο Τζαφερλή, που δεν ταυτίστηκε), οι θέσεις των συνταγμάτων στη μάχη, οι θέσεις των βουλγαρικών τμημάτων της ανατολικής όχθης, όλες οι γραμμές μετώπου και οι δρόμοι υποχώρησης, και οι θέσεις στο βήμα 7 (οι πηγές δίνουν μόνο τα χωριά όπου έφτασε κάθε μεραρχία). Το βέλος της αριστερής φάλαγγας αποδίδεται στο 1ο Σύνταγμα Ευζώνων, επειδή ο Παπαδόπουλος ανέφερε από το Κεσισλίκ· η πηγή δεν λέει ποια τμήματα είχε η κάθε φάλαγγα, ούτε σε ποια μεραρχία ανήκε το σύνταγμα (ο Βελισσαρίου και το 9ο Τάγμα Ευζώνων ανήκαν σε αυτό)· γι' αυτό οι εύζωνοι δεν εμφανίζονται στο βήμα 7. Ο πόρος της 6ης Μεραρχίας σχεδιάζεται μέσω του χωριού Γόνιμο, όπως η πηγή ταυτίζει τη Μπρούσνα· η κοίτη του Στρυμόνα πριν από το φράγμα της Κερκίνης (1932) δεν ελέγχθηκε. Αποκλίσεις: (1) ο Price γράφει ότι η 6η πέρασε τον ποταμό στην Ομπάγια πριν από την κύρια επίθεση, η ελληνική αφήγηση ότι πέρασε στις 14:00 της 27ης· ο Trapmann ότι η δεξιά πτέρυγα πέρασε από την πλωτή γέφυρα του Ορλιάκου και κινήθηκε από νότια. Ακολουθείται η ελληνική αφήγηση. (2) Τα τέσσερα βαριά πυροβόλα: οι ελληνικές πληροφορίες της 25ης τα έβαζαν στην ανατολική όχθη, αλλά οι εύζωνοι τα κυρίευσαν στα οχυρά βόρεια της Βέτρινας, όπου τα τοποθετεί και ο Price («οροπέδιο πάνω από τον Στρυμόνα»). (3) Βουλγαρικά τμήματα: η ελληνική αφήγηση βάζει στη Βέτρινα το 32ο και το 46ο Σύνταγμα και από δύο τάγματα του 47ου και του 69ου, και στην ανατολική όχθη το 25ο, το 7ο Συμπληρωματικό και ένα τάγμα του 42ου. Η βουλγαρική διάταξη μάχης έχει το 25ο (1η Ταξ. 10ης Μερ.), το 7ο Συμπληρωματικό, το 32ο, το 42ο (3η Μερ.), το 67ο (Ταξ. Σερρών) και το 69ο (Ταξ. Δράμας) στη 2η Στρατιά, αλλά το 46ο και το 47ο σε άλλες στρατιές· γι' αυτό η δύναμη της Βέτρινας σχεδιάζεται ως «Ομάδα Βέτρινας» χωρίς αριθμούς συνταγμάτων. Η βουλγαρική Βικιπαίδεια επιβεβαιώνει ότι το 25ο και το 32ο πολέμησαν στο Δεμίρ Ισάρ και το 29ο στο Ρούπελ και στο Πετρίτσι. Ο Σαράφοφ ως διοικητής στη Βέτρινα και ο Ριμπάροφ με τις δύο πυροβολαρχίες είναι μόνο στην ελληνική αφήγηση. (4) Απώλειες: 39 νεκροί και 209 τραυματίες (sansimera)· κατά μεραρχία, 1η: 4 (ή 3 αξιωματικοί και 4 οπλίτες) νεκροί, 75 τραυματίες, 36 αγνοούμενοι· 6η: 1 αξιωματικός και 34–35 οπλίτες νεκροί, 1 αξιωματικός και 131–132 οπλίτες τραυματίες. Βουλγαρικές απώλειες δεν βρέθηκαν. (5) Λάφυρα: 4 τοπομαχικά πυροβόλα, 8 βλητοφόρα και η αποθήκη του σταθμού (ελληνική αφήγηση)· 4 πολιορκητικά και 4 ταχυβόλα, 150 βαγόνια, 1.000 τόνοι σίκαλη και 1.200 ζευγάρια αρβύλες (Price). (6) Τα θύματα στο Σιδηρόκαστρο: «πάνω από εκατό» (ελληνική αφήγηση, Μπαρτζούδης, Gennadius· η ελληνική Βικιπαίδεια «περίπου εκατό»)· η έκθεση της 6ης Μεραρχίας δίνει 104 θύματα, από τα οποία 64 ή 69 νεκροί, 5 τραυματίες και 30 αγνοούμενοι· ο Πάγκαλος βρήκε λάκκο με πάνω από 60 πτώματα, άλλον τάφο με περίπου 30 (με δύο ιερείς) και περίπου 20 μεμονωμένους· ο Price γράφει 140. Η βουλγαρική Βικιπαίδεια (Валовища) γράφει ότι στις 25 Ιουνίου Έλληνες της πόλης με επικεφαλής τον μητροπολίτη χτύπησαν βουλγαρικές φάλαγγες και πρόσφυγες και ότι ο στρατός σκότωσε 71 Έλληνες, ανάμεσά τους τον μητροπολίτη και τον πρόκριτο Θωμά Παπαχαριζάνο. Το geopolitico αναφέρει και ομήρους με τον επίσκοπο Πολυανής Φώτιο· αυτό αφορά τη Δοϊράνη και δεν χρησιμοποιήθηκε. Το geopolitico ονομάζει τον Πάγκαλο ταγματάρχη του 9ου Τάγματος Ευζώνων, ο Μπαρτζούδης λοχαγό σταλμένο από την 6η Μεραρχία· ακολουθείται ο Μπαρτζούδης. Δεν σχεδιάστηκαν: η Επιλαρχία του ίλαρχου Βαρδή (με την 1η Μεραρχία, χωρίς θέση), το βαρύ πυροβολικό του λοχαγού Διγενή (έφτασε αργά), η κύρια δύναμη της 7ης Μεραρχίας μετά το βήμα 1 και οι Σέρρες. Σχετική κάρτα: w2_sidirokastro.",
  "roster": {
   "gr_4reg": {
-   "full_el": "4ο Σύνταγμα Πεζικού",
-   "parent_el": "1η Μεραρχία",
-   "commander_el": "Συνταγματάρχης Οικονομίδης",
-   "strength_el": "3 τάγματα",
-   "origin_el": "Στον Λαχανά, στις 21 Ιουνίου, είχε χάσει τον διοικητή του, συνταγματάρχη Ιωάννη Παπακυριαζή.",
-   "role_el": "Ως εμπροσθοφυλακή στη σιδηροδρομική γραμμή δέχτηκε στις 26 Ιουνίου πυρά πυροβολικού από μεγάλη απόσταση· το 1ο Τάγμα του καθηλώθηκε. Στις 27 περίμενε σε θέση αναμονής κοντά στο Κεσισλίκ και στις 28 προχώρησε με τη μεραρχία προς το Πετρίτσι."
+   "full_en": "4th Infantry Regiment",
+   "parent_en": "1st Division",
+   "commander_en": "Colonel Oikonomidis",
+   "strength_en": "3 battalions",
+   "origin_en": "At Lachanas, on 21 June, it had lost its commander, Colonel Ioannis Papakyriazis.",
+   "role_en": "As advance guard on the railway line it came under artillery fire from long range on 26 June; its 1st Battalion was pinned down. On the 27th it waited in a holding position near Kesislik and on the 28th advanced with the division towards Petrich."
   },
   "gr_2reg": {
-   "full_el": "2ο Σύνταγμα Πεζικού",
-   "parent_el": "1η Μεραρχία",
-   "strength_el": "≈ 3 τάγματα (η κανονική σύνθεση ενός ελληνικού συντάγματος πεζικού)",
-   "origin_el": "Στον Λαχανά πολέμησε με την 1η Μεραρχία και ανέβηκε από τον Βερτίσκο.",
-   "role_el": "Ακολουθούσε το 4ο στη σιδηροδρομική γραμμή και χτυπήθηκε κι αυτό από το βουλγαρικό πυροβολικό. Στις 10:45 της 27ης Ιουνίου αναπτύχθηκε πίσω από το τάγμα των προφυλακών του, νότια της γραμμής."
+   "full_en": "2nd Infantry Regiment",
+   "parent_en": "1st Division",
+   "strength_en": "≈ 3 battalions (the normal establishment of a Greek infantry regiment)",
+   "origin_en": "At Lachanas it fought with the 1st Division and came up from the Vertiskos.",
+   "role_en": "It followed the 4th on the railway line and was also hit by the Bulgarian artillery. At 10:45 on 27 June it deployed behind its outpost battalion, south of the line."
   },
   "gr_5reg": {
-   "full_el": "5ο Σύνταγμα Πεζικού",
-   "parent_el": "1η Μεραρχία",
-   "strength_el": "3 τάγματα",
-   "origin_el": "Στον Λαχανά ήταν εφεδρεία της μεραρχίας και συγκράτησε τη βουλγαρική αντεπίθεση της 21ης Ιουνίου.",
-   "role_el": "Γύρω στις 16:00 της 26ης Ιουνίου πήρε τα αντερείσματα πάνω από τη Βέτρινα. Στις 27 προχώρησε από ύψωμα σε ύψωμα προς το Ρούπελ και στις 09:30 ανέφερε ότι οι Βούλγαροι ανατίναξαν το μεσαίο τόξο της σιδηροδρομικής γέφυρας."
+   "full_en": "5th Infantry Regiment",
+   "parent_en": "1st Division",
+   "strength_en": "3 battalions",
+   "origin_en": "At Lachanas it was the divisional reserve and held back the Bulgarian counter-attack of 21 June.",
+   "role_en": "At about 16:00 on 26 June it took the spurs above Vetrina. On the 27th it advanced from height to height towards Rupel and at 09:30 reported that the Bulgarians had blown up the middle arch of the railway bridge."
   },
   "gr_1evz": {
-   "full_el": "1ο Σύνταγμα Ευζώνων",
-   "parent_el": "6η Μεραρχία· στη μάχη ενεργούσε απευθείας υπό το Τμήμα Στρατιάς του Μανουσογιαννάκη",
-   "commander_el": "Αντισυνταγματάρχης Διονύσιος Παπαδόπουλος",
-   "strength_el": "Τάγματα ευζώνων, ανάμεσά τους το 8ο και το 9ο, με δύο πολυβόλα",
-   "origin_el": "Στον Λαχανά πολέμησε με την 6η Μεραρχία. Στις 26 Ιουνίου ο διοικητής του κλήθηκε στο στρατηγείο και διατάχθηκε προφορικά να βαδίσει προς τη Βέτρινα, για να απειλήσει το δεξί πλευρό του εχθρού.",
-   "role_el": "Στις 27 Ιουνίου μπήκε γύρω στις 08:00 στη Βέτρινα και κυρίευσε τα δύο οχυρά με τα τέσσερα βαριά πυροβόλα· στην έφοδο σκοτώθηκε ο λοχαγός Γεώργιος Παπαδόπουλος. Μετά τη μάχη διατάχθηκε να περάσει τον Στρυμόνα και να ενωθεί με την 6η Μεραρχία."
+   "full_en": "1st Evzone Regiment",
+   "parent_en": "6th Division; in the battle it acted directly under Manousogiannakis's Army Section",
+   "commander_en": "Lieutenant Colonel Dionysios Papadopoulos",
+   "strength_en": "Evzone battalions, among them the 8th and 9th, with two machine guns",
+   "origin_en": "At Lachanas it fought with the 6th Division. On 26 June its commander was summoned to headquarters and ordered verbally to march towards Vetrina, to threaten the enemy's right flank.",
+   "role_en": "On 27 June it entered Vetrina at about 08:00 and captured the two forts with the four heavy guns; Captain Georgios Papadopoulos was killed in the assault. After the battle it was ordered to cross the Struma and join the 6th Division."
   },
   "gr_1art": {
-   "full_el": "Ορειβατικό πυροβολικό της 1ης Μεραρχίας",
-   "parent_el": "1η Μεραρχία",
-   "strength_el": "2 ορειβατικές πυροβολαρχίες",
-   "origin_el": "Πυροβολικό της 1ης Μεραρχίας, που ακολούθησε τη μεραρχία από τον Λαχανά στην προέλαση προς τον Στρυμόνα.",
-   "role_el": "Τάχθηκε κοντά στη σιδηροδρομική γραμμή· τα πυροβόλα του δεν έφταναν τις βουλγαρικές θέσεις και τη νύχτα σύρθηκαν πιο κοντά. Στις 27 Ιουνίου ήταν τα μόνα ελληνικά πυροβόλα που χτυπούσαν το βουλγαρικό πυροβολικό καθώς αποσυρόταν."
+   "full_en": "Mountain artillery of the 1st Division",
+   "parent_en": "1st Division",
+   "strength_en": "2 mountain batteries",
+   "origin_en": "Artillery of the 1st Division, which followed the division from Lachanas in the advance towards the Struma.",
+   "role_en": "It took position near the railway line; its guns could not reach the Bulgarian positions and during the night they were dragged closer. On 27 June they were the only Greek guns firing on the Bulgarian artillery as it withdrew."
   },
   "gr_6div": {
-   "full_el": "6η Μεραρχία Πεζικού",
-   "parent_el": "Τμήμα Στρατιάς Μανουσογιαννάκη (1η, 6η και 7η Μεραρχία)",
-   "commander_el": "Συνταγματάρχης Νικόλαος Δελαγραμμάτικας",
-   "strength_el": "Πέρασε τον Στρυμόνα με 4 τάγματα και 2 ορειβατικές πυροβολαρχίες· της είχε διατεθεί και η ορειβατική μοίρα του αντισυνταγματάρχη Βάλβη",
-   "origin_el": "Μετά τον Λαχανά ανήκε από τις 23 Ιουνίου στο Τμήμα Στρατιάς του Μανουσογιαννάκη.",
-   "role_el": "Ακολούθησε την 1η Μεραρχία και στις 27 Ιουνίου πέρασε τον Στρυμόνα στον πόρο της Μπρούσνας, φτάνοντας γύρω στις 19:00 στον σταθμό. Είχε 35 νεκρούς και 132 τραυματίες· στις 28 πέρασε το Ρούπελ και έφτασε στο Μαρικοστίνοβο."
+   "full_en": "6th Infantry Division",
+   "parent_en": "Manousogiannakis's Army Section (1st, 6th and 7th Divisions)",
+   "commander_en": "Colonel Nikolaos Delagrammatikas",
+   "strength_en": "It crossed the Struma with 4 battalions and 2 mountain batteries; Lieutenant Colonel Valvis's mountain artillery battalion had also been allotted to it",
+   "origin_en": "After Lachanas it belonged from 23 June to Manousogiannakis's Army Section.",
+   "role_en": "It followed the 1st Division and on 27 June crossed the Struma at the Brousna ford, reaching the station at about 19:00. It had 35 dead and 132 wounded; on the 28th it passed Rupel and reached Marikostinovo."
   },
   "gr_velis": {
-   "full_el": "Απόσπασμα του ταγματάρχη Βελισσαρίου",
-   "parent_el": "1ο Σύνταγμα Ευζώνων, 6η Μεραρχία",
-   "commander_el": "Ταγματάρχης Ιωάννης Βελισσαρίου",
-   "strength_el": "1 τάγμα ευζώνων (το 9ο) με 1 πυροβόλο και 2 πολυβόλα",
-   "origin_el": "Στάλθηκε το πρωί της 26ης Ιουνίου από την 6η Μεραρχία μέσω Άνω Πορόιων προς το Ντεμίρ Καπού του Μπέλες.",
-   "role_el": "Στις 13:30 της 26ης Ιουνίου πήρε την κορυφογραμμή του Μπέλες και οχυρώθηκε πάνω από το δεξί των Βουλγάρων. Μετά τη μάχη το τάγμα διατάχθηκε να επιστρέψει στην 6η Μεραρχία."
+   "full_en": "Detachment of Major Velissariou",
+   "parent_en": "1st Evzone Regiment, 6th Division",
+   "commander_en": "Major Ioannis Velissariou",
+   "strength_en": "1 Evzone battalion (the 9th) with 1 gun and 2 machine guns",
+   "origin_en": "It was sent on the morning of 26 June by the 6th Division by way of Ano Poroia towards Demir Kapu on Belasica.",
+   "role_en": "At 13:30 on 26 June it took the ridge of Belasica and dug in above the Bulgarian right. After the battle the battalion was ordered to return to the 6th Division."
   },
   "gr_7div": {
-   "full_el": "7η Μεραρχία Πεζικού",
-   "parent_el": "Τμήμα Στρατιάς Μανουσογιαννάκη (1η, 6η και 7η Μεραρχία)",
-   "commander_el": "Συνταγματάρχης Ναπολέων Σωτήλης",
-   "strength_el": "3 συντάγματα πεζικού (κατά τη σύνθεση του 1912 το 19ο, το 20ό και το 21ο) και η Μοίρα Πεδινού Πυροβολικού του Πετμεζά, με 3 πυροβολαρχίες",
-   "origin_el": "Μετά τη Νιγρίτα έφτασε στον Στρυμόνα, στη γέφυρα του Ορλιάκου.",
-   "role_el": "Δεν πήρε μέρος στην έφοδο, αλλά διέθεσε τη Μοίρα Πεδινού Πυροβολικού του Πετμεζά. Τμήματά της επισκεύασαν με το Μηχανικό τις γέφυρες του Στρυμόνα· στις 28 Ιουνίου αποσπάστηκε ξανά από το Τμήμα Στρατιάς."
+   "full_en": "7th Infantry Division",
+   "parent_en": "Manousogiannakis's Army Section (1st, 6th and 7th Divisions)",
+   "commander_en": "Colonel Napoleon Sotilis",
+   "strength_en": "3 infantry regiments (in the 1912 order of battle the 19th, 20th and 21st) and Petmezas's Field Artillery Battalion, with 3 batteries",
+   "origin_en": "After Nigrita it reached the Struma, at the Orliakos bridge.",
+   "role_en": "It did not take part in the assault, but provided Petmezas's Field Artillery Battalion. Units of it repaired the Struma bridges with the Engineers; on 28 June it was again detached from the Army Section."
   },
   "bg_vetrina": {
-   "full_el": "Βουλγαρικές δυνάμεις στα υψώματα της Βέτρινας",
-   "parent_el": "2η Στρατιά",
-   "commander_el": "Υποστράτηγος Ιβάν Σαράφοφ",
-   "strength_el": "12 τάγματα: κατά την ελληνική αφήγηση το 32ο και το 46ο Σύνταγμα και από δύο τάγματα του 47ου και του 69ου",
-   "origin_el": "Τμήματα που υποχώρησαν από το Κιλκίς και τον Λαχανά, ενισχυμένα με δύο τάγματα του 47ου από την Κρέσνα.",
-   "role_el": "Κράτησαν τα υψώματα με την υποστήριξη 24 πυροβόλων. Στις 27 Ιουνίου διώχτηκαν από επτά διαδοχικά υψώματα και από τα οχυρά και έφυγαν άτακτα προς τη στενωπό του Ρούπελ."
+   "full_en": "Bulgarian forces on the Vetrina heights",
+   "parent_en": "2nd Army",
+   "commander_en": "Major General Ivan Sarafov",
+   "strength_en": "12 battalions: according to the Greek narrative the 32nd and 46th Regiments and two battalions each of the 47th and 69th",
+   "origin_en": "Units that had retreated from Kilkis and Lachanas, reinforced with two battalions of the 47th from Kresna.",
+   "role_en": "They held the heights with the support of 24 guns. On 27 June they were driven from seven successive heights and from the forts and fled in disorder towards the Rupel defile."
   },
   "bg_ribarov": {
-   "full_el": "Πεδινές πυροβολαρχίες του συνταγματάρχη Ριμπάροφ",
-   "parent_el": "Βουλγαρικές δυνάμεις της Βέτρινας (Σαράφοφ)",
-   "commander_el": "Συνταγματάρχης Νικολά Ριμπάροφ",
-   "strength_el": "2 πεδινές πυροβολαρχίες",
-   "origin_el": "Ο Ριμπάροφ διοικούσε στο Κιλκίς την 2η Ταξιαρχία της 3ης Μεραρχίας, που μετά την ήττα υποχώρησε προς τον Στρυμόνα.",
-   "role_el": "Στις 26 Ιουνίου έβαλλαν από μεγάλη απόσταση στις ελληνικές φάλαγγες. Στις 27 αποσύρθηκαν ανά ζεύγη πυροβόλων, εμποδίζοντας την καταδίωξη."
+   "full_en": "Field batteries of Colonel Rimparov",
+   "parent_en": "Bulgarian forces at Vetrina (Sarafov)",
+   "commander_en": "Colonel Nikola Ribarov",
+   "strength_en": "2 field batteries",
+   "origin_en": "At Kilkis Rimparov commanded the 2nd Brigade of the 3rd Division, which after the defeat retreated towards the Struma.",
+   "role_en": "On 26 June they fired from long range on the Greek columns. On the 27th they withdrew by pairs of guns, hampering the pursuit."
   },
   "bg_heavy": {
-   "full_el": "Τέσσερα βαριά (τοπομαχικά) πυροβόλα",
-   "parent_el": "Βουλγαρικές δυνάμεις της Βέτρινας (Σαράφοφ)",
-   "strength_el": "4 πυροβόλα· κατά τις ελληνικές πληροφορίες 2 των 10 εκ. και 2 των 12 εκ.",
-   "role_el": "Ήταν σε δύο οχυρά στα υψώματα βόρεια της Βέτρινας, ενώ οι ελληνικές πληροφορίες τα έβαζαν στην ανατολική όχθη. Στις 27 Ιουνίου τα κυρίευσαν οι εύζωνοι με έφοδο λόγχης."
+   "full_en": "Four heavy (position) guns",
+   "parent_en": "Bulgarian forces at Vetrina (Sarafov)",
+   "strength_en": "4 guns; according to Greek intelligence 2 of 10 cm and 2 of 12 cm",
+   "role_en": "They were in two forts on the heights north of Vetrina, although Greek intelligence had placed them on the eastern bank. On 27 June the Evzones captured them in a bayonet assault."
   },
   "bg_25reg": {
-   "full_el": "25ο Σύνταγμα Πεζικού (Ντραγκομάν)",
-   "parent_el": "1η Ταξιαρχία της 10ης Μεραρχίας",
-   "commander_el": "Συνταγματάρχης Γιορντάν Ντινολόφ",
-   "strength_el": "Στην αρχή του πολέμου 65 αξιωματικοί και 3.964 άνδρες",
-   "origin_el": "Πολέμησε στον Λαχανά και υποχώρησε από τη γέφυρα του Ορλιάκου στην ανατολική όχθη του Στρυμόνα, μπροστά στο Δεμίρ Ισάρ.",
-   "role_el": "Στις 27 Ιουνίου συμπτύχθηκε από την ανατολική όχθη, πρώτα με τάξη και ύστερα σε φυγή, μέσω Ρούπελ και Κούλας. Πολέμησε αργότερα στη μάχη της Κρέσνας."
+   "full_en": "25th Infantry Regiment (Dragoman)",
+   "parent_en": "1st Brigade of the 10th Division",
+   "commander_en": "Colonel Yordan Dinolov",
+   "strength_en": "At the start of the war 65 officers and 3,964 men",
+   "origin_en": "It fought at Lachanas and retreated from the Orliakos bridge to the eastern bank of the Struma, before Demir Hisar.",
+   "role_en": "On 27 June it fell back from the eastern bank, first in good order and then in flight, by way of Rupel and Kula. It fought later in the battle of Kresna."
   },
   "bg_7rep": {
-   "full_el": "7ο Συμπληρωματικό Σύνταγμα",
-   "parent_el": "Στρατεύματα της 2ης Στρατιάς",
-   "strength_el": "≈ 4 τάγματα (η κανονική σύνθεση ενός βουλγαρικού συντάγματος πεζικού)",
-   "origin_el": "Τον Μάιο του 1913 είχε πολεμήσει στον Αγγίτη, στη βόρεια πλευρά του Παγγαίου.",
-   "role_el": "Κρατούσε θέσεις στην ανατολική όχθη, μπροστά στο Δεμίρ Ισάρ, και στις 27 Ιουνίου συμπτύχθηκε προς τη στενωπό του Ρούπελ."
+   "full_en": "7th Supplementary Regiment",
+   "parent_en": "Troops of the 2nd Army",
+   "strength_en": "≈ 4 battalions (the normal establishment of a Bulgarian infantry regiment)",
+   "origin_en": "In May 1913 it had fought on the Angitis, on the northern side of Pangaion.",
+   "role_en": "It held positions on the eastern bank, before Demir Hisar, and on 27 June fell back towards the Rupel defile."
   },
   "bg_eastart": {
-   "full_el": "Βουλγαρικό πυροβολικό της ανατολικής όχθης",
-   "parent_el": "Βουλγαρικές δυνάμεις της ανατολικής όχθης, μπροστά στο Δεμίρ Ισάρ (2η Στρατιά)",
-   "strength_el": "3 πεδινές πυροβολαρχίες (κατά τις ελληνικές πληροφορίες της 25ης Ιουνίου)",
-   "role_el": "Μαζί με τις πυροβολαρχίες της Βέτρινας έβαλλε όλη τη μέρα της 26ης Ιουνίου. Στις 27 αποσύρθηκε ανά ζεύγη πυροβόλων προς βορρά."
+   "full_en": "Bulgarian artillery of the eastern bank",
+   "parent_en": "Bulgarian forces of the eastern bank, before Demir Hisar (2nd Army)",
+   "strength_en": "3 field batteries (according to the Greek intelligence of 25 June)",
+   "role_en": "Together with the batteries of Vetrina it fired all day on 26 June. On the 27th it withdrew northwards by pairs of guns."
   },
   "bg_beles": {
-   "full_el": "Βουλγαρικό απόσπασμα του Μπέλες",
-   "parent_el": "2η Στρατιά",
-   "strength_el": "2 τάγματα και 1 ορειβατική πυροβολαρχία",
-   "role_el": "Κρατούσε το Ντεμίρ Καπού και το Καλέ Μπαΐρ. Όταν το απόσπασμα του Βελισσαρίου πήρε την κορυφογραμμή, αποσύρθηκε."
+   "full_en": "Bulgarian Belasica detachment",
+   "parent_en": "2nd Army",
+   "strength_en": "2 battalions and 1 mountain battery",
+   "role_en": "It held Demir Kapu and Kale Bair. When Velissariou's detachment took the ridge, it withdrew."
   },
   "bg_29reg": {
-   "full_el": "29ο Σύνταγμα Πεζικού (Γιάμπολ)",
-   "parent_el": "2η Ταξιαρχία της 3ης Βαλκανικής Μεραρχίας",
-   "commander_el": "Συνταγματάρχης Κράστιου Ζλατάρεφ",
-   "strength_el": "4 τάγματα (η 2η Ταξιαρχία της 3ης Μεραρχίας είχε 8 τάγματα μαζί με το 32ο)",
-   "origin_el": "Πολέμησε στο Κιλκίς και υποχώρησε προς τα υψώματα του Πετριτσίου.",
-   "role_el": "Κρατούσε τα υψώματα του Πετριτσίου και πολέμησε στο Ρούπελ και στο Πετρίτσι· ύστερα τράβηξε βόρεια προς την Κρέσνα."
+   "full_en": "29th Infantry Regiment (Yambol)",
+   "parent_en": "2nd Brigade of the 3rd Balkan Division",
+   "commander_en": "Colonel Krastyu Zlatarev",
+   "strength_en": "4 battalions (the 2nd Brigade of the 3rd Division had 8 battalions together with the 32nd)",
+   "origin_en": "It fought at Kilkis and retreated towards the Petrich heights.",
+   "role_en": "It held the Petrich heights and fought at Rupel and Petrich; it then headed north towards Kresna."
   },
   "bg_67reg": {
-   "full_el": "67ο Σύνταγμα Πεζικού",
-   "parent_el": "Ταξιαρχία Σερρών",
-   "strength_el": "≈ 4 τάγματα (η κανονική σύνθεση ενός βουλγαρικού συντάγματος πεζικού)",
-   "origin_el": "Σχηματίστηκε στις Σέρρες τον Μάρτιο του 1913 από τάγμα του 14ου Συντάγματος, με τοπική στρατολογία· πολέμησε με την ταξιαρχία του στο Κιλκίς.",
-   "role_el": "Κρατούσε με το 29ο τα υψώματα του Πετριτσίου και τράβηξε βόρεια, προς την Κρέσνα."
+   "full_en": "67th Infantry Regiment",
+   "parent_en": "Serres Brigade",
+   "strength_en": "≈ 4 battalions (the normal establishment of a Bulgarian infantry regiment)",
+   "origin_en": "It was formed at Serres in March 1913 from a battalion of the 14th Regiment, with local recruitment; it fought with its brigade at Kilkis.",
+   "role_en": "With the 29th it held the Petrich heights and headed north, towards Kresna."
   },
   "bg_irreg": {
-   "full_el": "Βούλγαροι άτακτοι",
-   "role_el": "Πιασμένοι στα υψώματα μέσα και βόρεια από το Κεσισλίκ, άνοιξαν πυρ στην αριστερή φάλαγγα στις 26 Ιουνίου και υποχώρησαν μόλις τους χτύπησε ένα τάγμα."
+   "full_en": "Bulgarian irregulars",
+   "role_en": "Posted on the heights in and north of Kesislik, they opened fire on the left column on 26 June and withdrew as soon as a battalion struck them."
   },
   "gr_petmezas": {
-   "full_el": "Μοίρα Πεδινού Πυροβολικού της 7ης Μεραρχίας",
-   "parent_el": "7η Μεραρχία· διατέθηκε στην 6η Μεραρχία",
-   "commander_el": "Πετμεζάς (ο βαθμός του δεν δίνεται)",
-   "strength_el": "3 πυροβολαρχίες",
-   "origin_el": "Η διαταγή να διατεθεί στην 6η Μεραρχία έφτασε στη μοίρα τα μεσάνυχτα της 26ης Ιουνίου· στις 03:00 της 27ης έφτασε στο πεδίο της μάχης.",
-   "role_el": "Τάχθηκε στα υψώματα ανατολικά του Κεσισλίκ και από το χάραμα μονομάχησε με το βουλγαρικό πυροβολικό, στηρίζοντας την έφοδο του πεζικού."
+   "full_en": "Field Artillery Battalion of the 7th Division",
+   "parent_en": "7th Division; allotted to the 6th Division",
+   "commander_en": "Petmezas (his rank is not given)",
+   "strength_en": "3 batteries",
+   "origin_en": "The order allotting it to the 6th Division reached the battalion at midnight on 26 June; at 03:00 on the 27th it arrived on the battlefield.",
+   "role_en": "It took position on the heights east of Kesislik and from daybreak duelled with the Bulgarian artillery, supporting the infantry assault."
   },
   "gr_cav6": {
-   "full_el": "Ημιλαρχία ιππικού του ανθυπίλαρχου Ιωαννίδη",
-   "parent_el": "6η Μεραρχία",
-   "commander_el": "Ανθυπίλαρχος Ιωαννίδης",
-   "strength_el": "1 ημιλαρχία (μισή ίλη)",
-   "role_el": "Στις 19:00 της 27ης Ιουνίου μπήκε πρώτη στο Σιδηρόκαστρο και ύψωσε τη σημαία στο κάστρο. Βρήκε την πόλη λεηλατημένη."
+   "full_en": "Cavalry half-squadron of Second Lieutenant Ioannidis",
+   "parent_en": "6th Division",
+   "commander_en": "Second Lieutenant Ioannidis",
+   "strength_en": "1 half-squadron",
+   "role_en": "At 19:00 on 27 June it was the first into Sidirokastro and raised the flag on the castle. It found the town looted."
   },
   "gr_hq": {
-   "full_el": "Γενικό Στρατηγείο του ελληνικού στρατού",
-   "parent_el": "Ελληνική κυβέρνηση του πρωθυπουργού Ελευθερίου Βενιζέλου",
-   "commander_el": "Αρχιστράτηγος ο βασιλιάς Κωνσταντίνος· επιτελάρχης ο Συνταγματάρχης Βίκτωρ Δούσμανης",
-   "strength_el": "8 μεραρχίες και 1 ταξιαρχία ιππικού· στην αρχή του πολέμου 117.861 άνδρες και 176 πυροβόλα, πριν από τις απώλειες του Κιλκίς–Λαχανά (περίπου 9.000 κατά την ελληνική επίσημη ιστορία)",
-   "origin_el": "Ακολουθούσε την προέλαση προς τη Δοϊράνη και τη Στρώμνιτσα· τη μάχη της Βέτρινας τη διεύθυνε το Τμήμα Στρατιάς του Μανουσογιαννάκη.",
-   "role_el": "Στις 22:30 της 26ης Ιουνίου ανήγγειλε την κατάληψη των στενών της Στρώμνιτσας και έστειλε βαρύ πυροβολικό του λοχαγού Διγενή (5 πυροβόλα των 10,5 εκ. και 6 των 12 εκ.), που δεν πρόλαβε τη μάχη. Ύστερα ο βασιλιάς εγκατέστησε το στρατηγείο στον σταθμό του Χατζή Μπεηλίκ, όπου στις 30 Ιουνίου τον επισκέφθηκε ο Βενιζέλος."
+   "full_en": "General Headquarters of the Greek army",
+   "parent_en": "Greek government of Prime Minister Eleftherios Venizelos",
+   "commander_en": "Commander-in-Chief King Constantine; Chief of Staff Colonel Viktor Dousmanis",
+   "strength_en": "8 divisions and 1 cavalry brigade; at the start of the war 117,861 men and 176 guns, before the losses of Kilkis–Lachanas (about 9,000 according to the Greek official history)",
+   "origin_en": "It was following the advance towards Doiran and Strumica; the battle of Vetrina was directed by Manousogiannakis's Army Section.",
+   "role_en": "At 22:30 on 26 June it announced the capture of the Strumica pass and sent Captain Digenis's heavy artillery (5 guns of 10.5 cm and 6 of 12 cm), which did not arrive in time for the battle. The king then set up headquarters at Hatzi Beylik station, where Venizelos visited him on 30 June."
   }
  }
 }

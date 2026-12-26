@@ -1,8 +1,8 @@
 {
  "id": "kaliakra",
- "title_el": "Καλιάκρα: τα τορπιλοβόλα κατά του «Χαμιδιέ»",
- "subtitle_el": "Εύξεινος Πόντος · 7–8 Νοεμβρίου 1912",
- "cover_el": "Τη νύχτα της 7ης προς 8η Νοεμβρίου 1912 τέσσερα μικρά βουλγαρικά τορπιλοβόλα από τη Βάρνα επιτέθηκαν στο οθωμανικό καταδρομικό «Χαμιδιέ» ανοιχτά του ακρωτηρίου Καλιάκρα. Η τορπίλη του «Ντράζκι» άνοιξε ρήγμα στην πλώρη του και το έβγαλε από τη μάχη για σχεδόν δύο μήνες. Είναι η πιο ένδοξη στιγμή του βουλγαρικού ναυτικού, και μετά από αυτήν ο οθωμανικός αποκλεισμός της βουλγαρικής ακτής χαλάρωσε.",
+ "title_en": "Kaliakra: the torpedo boats against the Hamidiye",
+ "subtitle_en": "Black Sea · 7–8 November 1912",
+ "cover_en": "On the night of 7–8 November 1912 four small Bulgarian torpedo boats from Varna attacked the Ottoman cruiser Hamidiye off Cape Kaliakra. The torpedo of the Drazki tore a hole in her bow and put her out of action for almost two months. It is the most glorious moment of the Bulgarian navy, and after it the Ottoman blockade of the Bulgarian coast slackened.",
  "war": 1,
  "event_ids": [
   "r_w1_kaliakra"
@@ -11,27 +11,28 @@
  "sides": [
   {
    "key": "bulgarian",
-   "name_el": "Βουλγαρικό Ναυτικό (τορπιλοβόλα Βάρνας)",
-   "commander_el": "Ντιμιτάρ Ντόμπρεφ"
+   "name_en": "Bulgarian Navy (Varna torpedo boats)",
+   "commander_en": "Dimitar Dobrev"
   },
   {
    "key": "turkish",
-   "name_el": "Οθωμανικό Ναυτικό",
-   "commander_el": "Ραούφ μπέης"
+   "name_en": "Ottoman Navy",
+   "commander_en": "Rauf Bey"
   }
  ],
  "places": [
   {
    "id": "varna",
-   "name_el": "Βάρνα",
+   "name_en": "Varna",
    "kind": "town",
    "lon": 27.9111,
    "lat": 43.2114,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 487
   },
   {
    "id": "balchik",
-   "name_el": "Μπάλτσικ",
+   "name_en": "Balchik",
    "kind": "town",
    "lon": 28.1662,
    "lat": 43.4102,
@@ -39,7 +40,7 @@
   },
   {
    "id": "kavarna",
-   "name_el": "Καβάρνα",
+   "name_en": "Kavarna",
    "kind": "town",
    "lon": 28.3392,
    "lat": 43.436,
@@ -47,7 +48,7 @@
   },
   {
    "id": "kaliakra",
-   "name_el": "Ακρωτήριο Καλιάκρα",
+   "name_en": "Cape Kaliakra",
    "kind": "hill",
    "lon": 28.4655,
    "lat": 43.3613,
@@ -55,7 +56,7 @@
   },
   {
    "id": "attack_point",
-   "name_el": "Σημείο της επίθεσης",
+   "name_en": "Point of the attack",
    "kind": "sea",
    "lon": 28.62,
    "lat": 43.3,
@@ -64,7 +65,7 @@
   },
   {
    "id": "open_sea",
-   "name_el": "Ανοιχτά του Εύξεινου Πόντου",
+   "name_en": "Open Black Sea",
    "kind": "sea",
    "lon": 28.3,
    "lat": 43.25,
@@ -73,7 +74,7 @@
   },
   {
    "id": "to_bosporus",
-   "name_el": "Πορεία προς τον Βόσπορο",
+   "name_en": "Course for the Bosphorus",
    "kind": "sea",
    "lon": 28.74,
    "lat": 42.85,
@@ -84,14 +85,14 @@
  "steps": [
   {
    "date_os": "1912-11-07",
-   "time_el": "βράδυ",
-   "title_el": "Ο οθωμανικός στόλος μπροστά στη Βάρνα",
-   "text_el": "Τον Νοέμβριο του 1912 ο οθωμανικός στόλος κυριαρχούσε στον Εύξεινο Πόντο. Οθωμανικά πλοία είχαν βομβαρδίσει τη Βάρνα, την Καβάρνα και άλλα σημεία της ακτής, και στις 29 Οκτωβρίου ο κυβερνήτης του καταδρομικού «Χαμιδιέ», Ραούφ μπέης, είχε ζητήσει να παραδοθούν η Βάρνα και το Μπάλτσικ. Το μικρό βουλγαρικό ναυτικό είχε στη Βάρνα την κανονιοφόρο «Ναντέζντα» και έξι τορπιλοβόλα. Στις 7 Νοεμβρίου έφτασε είδηση ότι δύο φορτηγά με πολεμικό υλικό ξεκινούσαν από την Κωστάντζα για την Κωνσταντινούπολη, και οι παρατηρητές της ακτής ανέφεραν οθωμανικά πολεμικά κοντά στο ακρωτήριο Καλιάκρα. Δόθηκε διαταγή να βυθιστούν ή να αιχμαλωτιστούν.",
+   "time_en": "evening",
+   "title_en": "The Ottoman fleet off Varna",
+   "text_en": "In November 1912 the Ottoman fleet dominated the Black Sea. Ottoman ships had bombarded Varna, Kavarna and other points on the coast, and on 29 October the captain of the cruiser Hamidiye, Rauf Bey, had demanded the surrender of Varna and Balchik. The small Bulgarian navy had at Varna the gunboat Nadezhda and six torpedo boats. On 7 November news came that two cargo ships with war material were setting out from Constanța for Constantinople, and the coastal lookouts reported Ottoman warships near Cape Kaliakra. The order was given to sink or capture them.",
    "units": [
     {
      "id": "bg_letyashti",
      "side": "bulgarian",
-     "name_el": "«Λετιάστι» (Ντόμπρεφ)",
+     "name_en": "Letyashti (Dobrev)",
      "type": "ship",
      "echelon": "ship",
      "at": "varna",
@@ -100,7 +101,7 @@
     {
      "id": "bg_smeli",
      "side": "bulgarian",
-     "name_el": "«Σμέλι»",
+     "name_en": "Smeli",
      "type": "ship",
      "echelon": "ship",
      "at": "varna",
@@ -109,7 +110,7 @@
     {
      "id": "bg_strogi",
      "side": "bulgarian",
-     "name_el": "«Στρόγκι»",
+     "name_en": "Strogi",
      "type": "ship",
      "echelon": "ship",
      "at": "varna",
@@ -118,7 +119,7 @@
     {
      "id": "bg_drazki",
      "side": "bulgarian",
-     "name_el": "«Ντράζκι» (Κούποφ)",
+     "name_en": "Drazki (Kupov)",
      "type": "ship",
      "echelon": "ship",
      "at": "varna",
@@ -127,7 +128,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "«Χαμιδιέ» (Ραούφ)",
+     "name_en": "Hamidiye (Rauf)",
      "type": "ship",
      "echelon": "ship",
      "at": "attack_point",
@@ -136,7 +137,7 @@
     {
      "id": "tr_destroyers",
      "side": "turkish",
-     "name_el": "Αντιτορπιλικά συνοδείας",
+     "name_en": "Escort destroyers",
      "type": "fleet",
      "echelon": "group",
      "lon": 28.65,
@@ -160,13 +161,13 @@
   {
    "date_os": "1912-11-07",
    "time": "22:30",
-   "title_el": "Έξοδος μέσα στη νύχτα",
-   "text_el": "Στις 22:30 τέσσερα τορπιλοβόλα, τα «Λετιάστι», «Σμέλι», «Στρόγκι» και «Ντράζκι», βγήκαν από τη Βάρνα με αρχηγό τον αντιπλοίαρχο Ντιμιτάρ Ντόμπρεφ, που επέβαινε στο «Λετιάστι». Ήταν μικρά σκάφη 97 τόνων, κατασκευασμένα στη Βάρνα με γαλλικά υλικά και τεχνική βοήθεια, με τρεις τορπιλοσωλήνες το καθένα και ταχύτητα ως 26 κόμβους. Στις 00:30 της 8ης Νοεμβρίου, περίπου 32 μίλια από τη Βάρνα, οι Βούλγαροι διέκριναν μέσα στο σκοτάδι ένα μεγάλο πλοίο: ήταν το «Χαμιδιέ», με αντιτορπιλικά για συνοδεία. Ο Ντόμπρεφ διέταξε τα σκάφη να πλησιάσουν σε γραμμή και να επιτεθούν.",
+   "title_en": "Sortie in the night",
+   "text_en": "At 22:30 four torpedo boats, the Letyashti, Smeli, Strogi and Drazki, left Varna under the command of Commander Dimitar Dobrev, who was aboard the Letyashti. They were small craft of 97 tonnes, built at Varna with French materials and technical assistance, with three torpedo tubes each and a speed of up to 26 knots. At 00:30 on 8 November, about 32 miles from Varna, the Bulgarians made out a large ship in the darkness: it was the Hamidiye, escorted by destroyers. Dobrev ordered the boats to close in line and attack.",
    "units": [
     {
      "id": "bg_letyashti",
      "side": "bulgarian",
-     "name_el": "«Λετιάστι» (Ντόμπρεφ)",
+     "name_en": "Letyashti (Dobrev)",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.585,
@@ -176,7 +177,7 @@
     {
      "id": "bg_smeli",
      "side": "bulgarian",
-     "name_el": "«Σμέλι»",
+     "name_en": "Smeli",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.578,
@@ -186,7 +187,7 @@
     {
      "id": "bg_strogi",
      "side": "bulgarian",
-     "name_el": "«Στρόγκι»",
+     "name_en": "Strogi",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.571,
@@ -196,7 +197,7 @@
     {
      "id": "bg_drazki",
      "side": "bulgarian",
-     "name_el": "«Ντράζκι» (Κούποφ)",
+     "name_en": "Drazki (Kupov)",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.564,
@@ -206,7 +207,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "«Χαμιδιέ» (Ραούφ)",
+     "name_en": "Hamidiye (Rauf)",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.625,
@@ -216,7 +217,7 @@
     {
      "id": "tr_destroyers",
      "side": "turkish",
-     "name_el": "Αντιτορπιλικά συνοδείας",
+     "name_en": "Escort destroyers",
      "type": "fleet",
      "echelon": "group",
      "lon": 28.65,
@@ -234,7 +235,7 @@
       "open_sea",
       "attack_point"
      ],
-     "desc_el": "Στις 22:30 τα τέσσερα τορπιλοβόλα, με τον Ντόμπρεφ στο «Λετιάστι», βγαίνουν από τη Βάρνα· στις 00:30, περίπου 32 μίλια μακριά, διακρίνουν μέσα στο σκοτάδι το «Χαμιδιέ» ανοιχτά της Καλιάκρας."
+     "desc_en": "At 22:30 the four torpedo boats, with Dobrev in the Letyashti, leave Varna; at 00:30, about 32 miles away, they make out the Hamidiye in the darkness off Kaliakra."
     }
    ],
    "lines": [],
@@ -251,13 +252,13 @@
   {
    "date_os": "1912-11-08",
    "time": "00:40",
-   "title_el": "Τρεις αστοχίες",
-   "text_el": "Στις 00:40 το «Λετιάστι» έδωσε το σήμα της επίθεσης και λίγα λεπτά αργότερα έβαλε πρώτο, από 500–600 μέτρα· το καταδρομικό έστριψε και η τορπίλη πέρασε. Ακολούθησαν το «Σμέλι» από περίπου 300 μέτρα και το «Στρόγκι» από περίπου 100, πάλι χωρίς επιτυχία. Τα πυροβόλα του «Χαμιδιέ» άνοιξαν σφοδρό πυρ· ένα βλήμα 150 χιλιοστών χτύπησε το «Σμέλι» και τραυμάτισε έναν άνδρα, ενώ τα αντιτορπιλικά της συνοδείας έσπευσαν να καλύψουν το καταδρομικό. Το πλήρωμα του «Σμέλι» επισκεύασε πρόχειρα τη ζημιά και το σκάφος συνέχισε.",
+   "title_en": "Three misses",
+   "text_en": "At 00:40 the Letyashti gave the signal to attack and a few minutes later fired first, from 500–600 metres; the cruiser turned and the torpedo passed by. The Smeli followed from about 300 metres and the Strogi from about 100, again without success. The guns of the Hamidiye opened heavy fire; a 150-millimetre shell hit the Smeli and wounded one man, while the escort destroyers hurried to cover the cruiser. The crew of the Smeli made a makeshift repair of the damage and the boat carried on.",
    "units": [
     {
      "id": "bg_letyashti",
      "side": "bulgarian",
-     "name_el": "«Λετιάστι» (Ντόμπρεφ)",
+     "name_en": "Letyashti (Dobrev)",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.585,
@@ -267,7 +268,7 @@
     {
      "id": "bg_smeli",
      "side": "bulgarian",
-     "name_el": "«Σμέλι»",
+     "name_en": "Smeli",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.596,
@@ -277,7 +278,7 @@
     {
      "id": "bg_strogi",
      "side": "bulgarian",
-     "name_el": "«Στρόγκι»",
+     "name_en": "Strogi",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.607,
@@ -287,7 +288,7 @@
     {
      "id": "bg_drazki",
      "side": "bulgarian",
-     "name_el": "«Ντράζκι» (Κούποφ)",
+     "name_en": "Drazki (Kupov)",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.572,
@@ -297,7 +298,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "«Χαμιδιέ» (Ραούφ)",
+     "name_en": "Hamidiye (Rauf)",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.625,
@@ -307,7 +308,7 @@
     {
      "id": "tr_destroyers",
      "side": "turkish",
-     "name_el": "Αντιτορπιλικά συνοδείας",
+     "name_en": "Escort destroyers",
      "type": "fleet",
      "echelon": "group",
      "lon": 28.643,
@@ -330,7 +331,7 @@
        43.301
       ]
      ],
-     "desc_el": "Στις 00:40 το «Λετιάστι» δίνει το σήμα και λίγα λεπτά αργότερα βάλλει πρώτο, από 500–600 μέτρα· το καταδρομικό στρίβει και η τορπίλη περνά."
+     "desc_en": "At 00:40 the Letyashti gives the signal and a few minutes later fires first, from 500–600 metres; the cruiser turns and the torpedo passes by."
     },
     {
      "unit": "bg_smeli",
@@ -346,7 +347,7 @@
        43.299
       ]
      ],
-     "desc_el": "Το «Σμέλι» πλησιάζει στα 300 περίπου μέτρα και βάλλει χωρίς επιτυχία· ένα βλήμα 150 χλστ. το χτυπά και τραυματίζει έναν άνδρα."
+     "desc_en": "The Smeli closes to about 300 metres and fires without success; a 150 mm shell hits her and wounds one man."
     },
     {
      "unit": "bg_strogi",
@@ -362,7 +363,7 @@
        43.3
       ]
      ],
-     "desc_el": "Το «Στρόγκι» φτάνει στα 100 περίπου μέτρα από το «Χαμιδιέ» και βάλλει, πάλι χωρίς επιτυχία, μέσα σε σφοδρά πυρά."
+     "desc_en": "The Strogi comes within about 100 metres of the Hamidiye and fires, again without success, under heavy fire."
     },
     {
      "unit": "tr_destroyers",
@@ -378,7 +379,7 @@
        43.316
       ]
      ],
-     "desc_el": "Τα αντιτορπιλικά της συνοδείας σπεύδουν να καλύψουν το καταδρομικό, ενώ τα πυροβόλα του «Χαμιδιέ» βάλλουν κατά των τορπιλοβόλων."
+     "desc_en": "The escort destroyers hurry to cover the cruiser, while the guns of the Hamidiye fire on the torpedo boats."
     }
    ],
    "lines": [],
@@ -392,14 +393,14 @@
   },
   {
    "date_os": "1912-11-08",
-   "time_el": "λίγο μετά τις 00:45",
-   "title_el": "Το χτύπημα του «Ντράζκι»",
-   "text_el": "Τελευταίο στη γραμμή, το «Ντράζκι» του Γκεόργκι Κούποφ πλησίασε περισσότερο από όλα, στα 60–100 μέτρα, και έβαλε. Η τορπίλη χτύπησε τη δεξιά πλευρά της πλώρης του «Χαμιδιέ» και άνοιξε ρήγμα περίπου 10 τετραγωνικών μέτρων. Ένα οθωμανικό βλήμα τρύπησε την καπνοδόχο του «Ντράζκι», αλλά το σκάφος ξέφυγε. Με τις τορπίλες εξαντλημένες και τα πυρά των οθωμανικών πλοίων να αποκλείουν δεύτερη επίθεση, τα τέσσερα τορπιλοβόλα απομακρύνθηκαν προς το σημείο συνάντησης και το πρωί έφτασαν στη Βάρνα, όπου τα υποδέχτηκαν με ενθουσιασμό.",
+   "time_en": "shortly after 00:45",
+   "title_en": "The Drazki strikes",
+   "text_en": "Last in line, Georgi Kupov's Drazki came closest of all, to 60–100 metres, and fired. The torpedo struck the starboard side of the bow of the Hamidiye and opened a hole of about 10 square metres. An Ottoman shell pierced the funnel of the Drazki, but the boat escaped. With the torpedoes expended and the fire of the Ottoman ships ruling out a second attack, the four torpedo boats drew off towards the rendezvous and in the morning reached Varna, where they were received with enthusiasm.",
    "units": [
     {
      "id": "bg_letyashti",
      "side": "bulgarian",
-     "name_el": "«Λετιάστι» (Ντόμπρεφ)",
+     "name_en": "Letyashti (Dobrev)",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.55,
@@ -409,7 +410,7 @@
     {
      "id": "bg_smeli",
      "side": "bulgarian",
-     "name_el": "«Σμέλι»",
+     "name_en": "Smeli",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.56,
@@ -419,7 +420,7 @@
     {
      "id": "bg_strogi",
      "side": "bulgarian",
-     "name_el": "«Στρόγκι»",
+     "name_en": "Strogi",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.57,
@@ -429,7 +430,7 @@
     {
      "id": "bg_drazki",
      "side": "bulgarian",
-     "name_el": "«Ντράζκι» (Κούποφ)",
+     "name_en": "Drazki (Kupov)",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.612,
@@ -439,7 +440,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "«Χαμιδιέ» (Ραούφ)",
+     "name_en": "Hamidiye (Rauf)",
      "type": "ship",
      "echelon": "ship",
      "lon": 28.625,
@@ -449,7 +450,7 @@
     {
      "id": "tr_destroyers",
      "side": "turkish",
-     "name_el": "Αντιτορπιλικά συνοδείας",
+     "name_en": "Escort destroyers",
      "type": "fleet",
      "echelon": "group",
      "lon": 28.638,
@@ -472,7 +473,7 @@
        43.3012
       ]
      ],
-     "desc_el": "Τελευταίο στη γραμμή, το «Ντράζκι» του Κούποφ πλησιάζει στα 60–100 μέτρα και βάλλει· η τορπίλη ανοίγει ρήγμα στη δεξιά πλευρά της πλώρης του «Χαμιδιέ»."
+     "desc_en": "Last in line, Kupov's Drazki closes to 60–100 metres and fires; the torpedo opens a hole in the starboard side of the bow of the Hamidiye."
     },
     {
      "unit": "bg_letyashti",
@@ -488,7 +489,7 @@
        43.283
       ]
      ],
-     "desc_el": "Με τις τορπίλες εξαντλημένες και κάτω από τα οθωμανικά πυρά, τα τορπιλοβόλα απομακρύνονται δυτικά προς το σημείο συνάντησης και το πρωί φτάνουν στη Βάρνα."
+     "desc_en": "With the torpedoes expended and under Ottoman fire, the torpedo boats draw off westwards towards the rendezvous and in the morning reach Varna."
     }
    ],
    "lines": [],
@@ -503,13 +504,13 @@
   {
    "date_os": "1912-11-08",
    "time": "02:30",
-   "title_el": "Η διάσωση του «Χαμιδιέ»",
-   "text_el": "Το νερό πλημμύρισε το πρωραίο αμπάρι, την πυριτιδαποθήκη, το πρωραίο λεβητοστάσιο και μια αποθήκη άνθρακα· οκτώ άνδρες σκοτώθηκαν και περίπου τριάντα τραυματίστηκαν. Το πλήρωμα γέμισε σκόπιμα με νερό διαμερίσματα της αριστερής πλευράς και ως τις 02:30 το πλοίο ξαναβρήκε την ισορροπία του. Με πέντε περίπου μίλια την ώρα και με ήρεμη θάλασσα, το «Χαμιδιέ» σύρθηκε νότια· στις 18:20 το συνάντησαν ρυμουλκά, που το οδήγησαν στον Βόσπορο, και το επόμενο πρωί μπήκε στη δεξαμενή του Κεράτιου. Ο Ραούφ ισχυρίστηκε ότι βύθισε δύο τορπιλοβόλα, όμως και τα τέσσερα σώθηκαν. Το καταδρομικό επισκευάστηκε και τον Ιανουάριο του 1913 ξεκίνησε την καταδρομή του στο Αιγαίο.",
+   "title_en": "The saving of the Hamidiye",
+   "text_en": "Water flooded the forward hold, the powder magazine, the forward boiler room and a coal bunker; eight men were killed and about thirty wounded. The crew deliberately filled compartments on the port side with water and by 02:30 the ship had recovered her trim. At about five miles an hour and with a calm sea, the Hamidiye crawled south; at 18:20 she was met by tugs, which took her to the Bosphorus, and the next morning she entered the dock in the Golden Horn. Rauf claimed to have sunk two torpedo boats, but all four got away safely. The cruiser was repaired and in January 1913 began her raiding cruise in the Aegean.",
    "units": [
     {
      "id": "bg_letyashti",
      "side": "bulgarian",
-     "name_el": "«Λετιάστι» (Ντόμπρεφ)",
+     "name_en": "Letyashti (Dobrev)",
      "type": "ship",
      "echelon": "ship",
      "at": "varna",
@@ -518,7 +519,7 @@
     {
      "id": "bg_smeli",
      "side": "bulgarian",
-     "name_el": "«Σμέλι»",
+     "name_en": "Smeli",
      "type": "ship",
      "echelon": "ship",
      "at": "varna",
@@ -527,7 +528,7 @@
     {
      "id": "bg_strogi",
      "side": "bulgarian",
-     "name_el": "«Στρόγκι»",
+     "name_en": "Strogi",
      "type": "ship",
      "echelon": "ship",
      "at": "varna",
@@ -536,7 +537,7 @@
     {
      "id": "bg_drazki",
      "side": "bulgarian",
-     "name_el": "«Ντράζκι» (Κούποφ)",
+     "name_en": "Drazki (Kupov)",
      "type": "ship",
      "echelon": "ship",
      "at": "varna",
@@ -545,7 +546,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "«Χαμιδιέ» (Ραούφ)",
+     "name_en": "Hamidiye (Rauf)",
      "type": "ship",
      "echelon": "ship",
      "at": "to_bosporus",
@@ -554,7 +555,7 @@
     {
      "id": "tr_destroyers",
      "side": "turkish",
-     "name_el": "Αντιτορπιλικά συνοδείας",
+     "name_en": "Escort destroyers",
      "type": "fleet",
      "echelon": "group",
      "lon": 28.77,
@@ -571,7 +572,7 @@
       "attack_point",
       "to_bosporus"
      ],
-     "desc_el": "Ως τις 02:30 το πλήρωμα ξαναβρίσκει την ισορροπία του πλοίου· με πέντε περίπου μίλια την ώρα το «Χαμιδιέ» σύρεται νότια· στις 18:20 το συναντούν ρυμουλκά, που το οδηγούν στον Βόσπορο."
+     "desc_en": "By 02:30 the crew restores the trim of the ship; at about five miles an hour the Hamidiye crawls south; at 18:20 she is met by tugs, which take her to the Bosphorus."
     }
    ],
    "lines": [],
@@ -592,16 +593,16 @@
    "url": "https://en.wikipedia.org/wiki/Battle_of_Kaliakra_(1912)"
   },
   {
-   "title": "Битка при Варна (1912) (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Варна_(1912)"
+   "title": "Bitka pri Varna (1912) (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%92%D0%B0%D1%80%D0%BD%D0%B0_(1912)"
   },
   {
-   "title": "Дръзки (миноносец) (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Дръзки_(миноносец)"
+   "title": "Drazki (minonosets) (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%94%D1%80%D1%8A%D0%B7%D0%BA%D0%B8_(%D0%BC%D0%B8%D0%BD%D0%BE%D0%BD%D0%BE%D1%81%D0%B5%D1%86)"
   },
   {
-   "title": "Смели (миноносец) (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Смели_(миноносец)"
+   "title": "Smeli (minonosets) (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%A1%D0%BC%D0%B5%D0%BB%D0%B8_(%D0%BC%D0%B8%D0%BD%D0%BE%D0%BD%D0%BE%D1%81%D0%B5%D1%86)"
   },
   {
    "title": "Bulgarian torpedo boat Drazki (en.wikipedia)",
@@ -613,58 +614,56 @@
   },
   {
    "title": "Hamidiye (kruvazör) (tr.wikipedia)",
-   "url": "https://tr.wikipedia.org/wiki/Hamidiye_(kruvazör)"
+   "url": "https://tr.wikipedia.org/wiki/Hamidiye_(kruvaz%C3%B6r)"
   }
  ],
- "date_notes": "No conflict with events.json r_w1_kaliakra (8 Nov OS = 21 Nov NS). bg.wiki 'Битка при Варна (1912)' gives 8 Nov OS / 21 Nov NS; en.wiki gives NS only (boats left Varna on 20 Nov NS = 7 Nov OS, contact shortly after midnight on 21 Nov NS). Departure time: bg.wiki gives 22:30 but places the report and departure under '8 November'; since the sighting was at 00:30 on 8 Nov and bg.wiki's Smeli article says the boats got their mission 'late on 7 November', departure is dated 22:30 on 7 Nov OS. Attack time: en.wiki 00:43 (torpedoes fired); bg.wiki 00:40 signal and Letyashti's shot about five minutes later; step 3 uses 00:40 and the text says 'a few minutes later'. tr.wiki puts the attack on 20–21 December 1912, which is wrong (Hamidiye was already through the Dardanelles on 1/14 Jan 1913 after repairs) and was not followed.",
- "notes": "Position: no source gives a bearing. en.wiki and bg.wiki say about 32 miles from Varna off Cape Kaliakra; their infobox point (43.317 N, 28.483 E) lies just south of the cape and only about 26 nautical miles from Varna, while events.json puts the event at 43.30 N, 28.66 E. The attack point is placed between them, about 31 nautical miles from Varna and 14 km south-east of the cape (approx). bg.wiki's Smeli article places the attack 'near Cape Emine' (south of Varna), contradicting all other accounts; not followed. Ship positions within the engagement (steps 2–4) are schematic: the sources give the order of attack and the ranges (100–600 m), not the geometry; the boats are drawn 1–5 km apart so that they can be told apart, closing from the south-west, from the direction of Varna. The return course to Varna and Hamidiye's course to the Bosphorus are drawn as straight schematic arrows; 'Πορεία προς τον Βόσπορο' is a point on that course, not a place. Escort: two destroyers (en.wiki) or four 'counter-destroyers' arriving during the fight (bg.wiki); not named in either. en.wiki names Yarhisar, Berkefşan and Berk-i Satvet only for movements after the attack; they are not drawn by name. The convoy itself (two cargo ships from Constanța in bg.wiki; 'Ottoman convoy' in en.wiki) is not drawn because its position at the time of the attack is not given. Ranges: Letyashti 500–600 m, Smeli about 300 m, Strogi about 100 m, Drazki about 60 m (bg.wiki); en.wiki gives about 100 m for Drazki; the text says 60–100 m. Damage: about 10 m² hole (en.wiki battle article, bg.wiki) or 10 ft (en.wiki Hamidiye article); the text uses 10 m². The hit is placed on the starboard bow after en.wiki (Kaliakra article: starboard side; Hamidiye article: starboard bow). Smeli: hit by a 150 mm shell (en.wiki), one man wounded (bg.wiki says an officer). Drazki's funnel pierced (bg.wiki). Hamidiye's return: met tugs and the gunboat Zuhaf at 18:20, docked in the Golden Horn next morning (en.wiki). Out of action: about two months (attack 8 Nov OS; she sailed through the Dardanelles on 1 Jan 1913 OS). Greek spellings follow the project's events and el_terms: «Χαμιδιέ», «Ντράζκι».",
  "roster": {
   "bg_letyashti": {
-   "full_el": "Τορπιλοβόλο «Λετιάστι», επικεφαλής της ομάδας",
-   "parent_el": "Βουλγαρικό Ναυτικό, ομάδα τορπιλοβόλων της Βάρνας",
-   "commander_el": "Αντιπλοίαρχος (καπετάν Β΄ τάξης) Ντιμιτάρ Ντόμπρεφ, αρχηγός της ομάδας των τεσσάρων τορπιλοβόλων, που επέβαινε στο σκάφος",
-   "strength_el": "≈ 97 τόνοι· 3 τορπιλοσωλήνες 450 χλστ. και δύο ή τρία ελαφρά πυροβόλα 47 χλστ.· πλήρωμα 23–30· ως 26 κόμβοι",
-   "origin_el": "Ένα από τα έξι όμοια τορπιλοβόλα που κατασκεύασε για τη Βουλγαρία η γαλλική Σνεϊντέρ· τα τμήματά τους στάλθηκαν το 1905–1906 και συναρμολογήθηκαν στη Βάρνα, όπου μπήκαν σε υπηρεσία το 1907. Βγήκε από τη Βάρνα στις 22:30 της 7ης Νοεμβρίου.",
-   "role_el": "Στις 00:40 έδωσε το σήμα της επίθεσης και έβαλε πρώτο, από 500–600 μέτρα· το «Χαμιδιέ» έστριψε και η τορπίλη πέρασε. Το πρωί οδήγησε την ομάδα πίσω στη Βάρνα."
+   "full_en": "Torpedo boat Letyashti, leader of the group",
+   "parent_en": "Bulgarian Navy, Varna torpedo boat group",
+   "commander_en": "Commander (captain 2nd rank) Dimitar Dobrev, leader of the group of four torpedo boats, who was aboard this boat",
+   "strength_en": "≈ 97 tonnes; 3 torpedo tubes of 450 mm and two or three light 47 mm guns; crew 23–30; up to 26 knots",
+   "origin_en": "One of the six identical torpedo boats built for Bulgaria by the French firm Schneider; their parts were sent in 1905–1906 and assembled at Varna, where they entered service in 1907. She left Varna at 22:30 on 7 November.",
+   "role_en": "At 00:40 she gave the signal to attack and fired first, from 500–600 metres; the Hamidiye turned and the torpedo passed by. In the morning she led the group back to Varna."
   },
   "bg_smeli": {
-   "full_el": "Τορπιλοβόλο «Σμέλι»",
-   "parent_el": "Βουλγαρικό Ναυτικό, ομάδα τορπιλοβόλων της Βάρνας",
-   "commander_el": "Υποπλοίαρχος (λεϊτενάντ) Νέντελτσο Νέντεφ",
-   "strength_el": "≈ 97 τόνοι· 3 τορπιλοσωλήνες 450 χλστ. και δύο ή τρία ελαφρά πυροβόλα 47 χλστ.· πλήρωμα 23–30· ως 26 κόμβοι",
-   "origin_el": "Ένα από τα έξι όμοια τορπιλοβόλα που κατασκεύασε για τη Βουλγαρία η γαλλική Σνεϊντέρ· τα τμήματά τους στάλθηκαν το 1905–1906 και συναρμολογήθηκαν στη Βάρνα, όπου μπήκαν σε υπηρεσία το 1907. Βγήκε από τη Βάρνα στις 22:30 της 7ης Νοεμβρίου.",
-   "role_el": "Έβαλε δεύτερο, από περίπου 300 μέτρα, χωρίς επιτυχία. Ένα βλήμα 150 χλστ. το χτύπησε και τραυμάτισε έναν άνδρα· το πλήρωμα επισκεύασε πρόχειρα τη ζημιά και το σκάφος γύρισε στη Βάρνα."
+   "full_en": "Torpedo boat Smeli",
+   "parent_en": "Bulgarian Navy, Varna torpedo boat group",
+   "commander_en": "Lieutenant Nedelcho Nedev",
+   "strength_en": "≈ 97 tonnes; 3 torpedo tubes of 450 mm and two or three light 47 mm guns; crew 23–30; up to 26 knots",
+   "origin_en": "One of the six identical torpedo boats built for Bulgaria by the French firm Schneider; their parts were sent in 1905–1906 and assembled at Varna, where they entered service in 1907. She left Varna at 22:30 on 7 November.",
+   "role_en": "She fired second, from about 300 metres, without success. A 150 mm shell hit her and wounded one man; the crew made a makeshift repair of the damage and the boat returned to Varna."
   },
   "bg_strogi": {
-   "full_el": "Τορπιλοβόλο «Στρόγκι»",
-   "parent_el": "Βουλγαρικό Ναυτικό, ομάδα τορπιλοβόλων της Βάρνας",
-   "commander_el": "Υποπλοίαρχος (λεϊτενάντ) Πέταρ Στογιάνοφ",
-   "strength_el": "≈ 97 τόνοι· 3 τορπιλοσωλήνες 450 χλστ. και δύο ή τρία ελαφρά πυροβόλα 47 χλστ.· πλήρωμα 23–30· ως 26 κόμβοι",
-   "origin_el": "Ένα από τα έξι όμοια τορπιλοβόλα που κατασκεύασε για τη Βουλγαρία η γαλλική Σνεϊντέρ· τα τμήματά τους στάλθηκαν το 1905–1906 και συναρμολογήθηκαν στη Βάρνα, όπου μπήκαν σε υπηρεσία το 1907. Βγήκε από τη Βάρνα στις 22:30 της 7ης Νοεμβρίου.",
-   "role_el": "Έβαλε τρίτο, από περίπου 100 μέτρα, χωρίς επιτυχία, και το πρωί γύρισε με τα άλλα στη Βάρνα."
+   "full_en": "Torpedo boat Strogi",
+   "parent_en": "Bulgarian Navy, Varna torpedo boat group",
+   "commander_en": "Lieutenant Petar Stoyanov",
+   "strength_en": "≈ 97 tonnes; 3 torpedo tubes of 450 mm and two or three light 47 mm guns; crew 23–30; up to 26 knots",
+   "origin_en": "One of the six identical torpedo boats built for Bulgaria by the French firm Schneider; their parts were sent in 1905–1906 and assembled at Varna, where they entered service in 1907. She left Varna at 22:30 on 7 November.",
+   "role_en": "She fired third, from about 100 metres, without success, and in the morning returned to Varna with the others."
   },
   "bg_drazki": {
-   "full_el": "Τορπιλοβόλο «Ντράζκι»",
-   "parent_el": "Βουλγαρικό Ναυτικό, ομάδα τορπιλοβόλων της Βάρνας",
-   "commander_el": "Ανθυποπλοίαρχος (μίτσμαν Α΄ τάξης) Γκεόργκι Κούποφ",
-   "strength_el": "≈ 97 τόνοι· 3 τορπιλοσωλήνες 450 χλστ. και δύο ή τρία ελαφρά πυροβόλα 47 χλστ.· πλήρωμα 23–30· ως 26 κόμβοι",
-   "origin_el": "Ένα από τα έξι όμοια τορπιλοβόλα που κατασκεύασε για τη Βουλγαρία η γαλλική Σνεϊντέρ· τα τμήματά τους στάλθηκαν το 1905–1906 και συναρμολογήθηκαν στη Βάρνα, όπου μπήκαν σε υπηρεσία το 1907. Βγήκε από τη Βάρνα στις 22:30 της 7ης Νοεμβρίου.",
-   "role_el": "Τελευταίο στη γραμμή, πλησίασε στα 60–100 μέτρα και η τορπίλη του άνοιξε ρήγμα περίπου 10 τ.μ. στη δεξιά πλευρά της πλώρης του «Χαμιδιέ». Ένα βλήμα τρύπησε την καπνοδόχο του, αλλά ξέφυγε· σώζεται σήμερα ως πλοίο-μουσείο στη Βάρνα."
+   "full_en": "Torpedo boat Drazki",
+   "parent_en": "Bulgarian Navy, Varna torpedo boat group",
+   "commander_en": "Sub-lieutenant (michman 1st class) Georgi Kupov",
+   "strength_en": "≈ 97 tonnes; 3 torpedo tubes of 450 mm and two or three light 47 mm guns; crew 23–30; up to 26 knots",
+   "origin_en": "One of the six identical torpedo boats built for Bulgaria by the French firm Schneider; their parts were sent in 1905–1906 and assembled at Varna, where they entered service in 1907. She left Varna at 22:30 on 7 November.",
+   "role_en": "Last in line, she closed to 60–100 metres and her torpedo opened a hole of about 10 sq m in the starboard side of the bow of the Hamidiye. A shell pierced her funnel, but she escaped; she is preserved today as a museum ship at Varna."
   },
   "tr_hamidiye": {
-   "full_el": "Καταδρομικό «Χαμιδιέ»",
-   "parent_el": "Οθωμανικό Ναυτικό",
-   "commander_el": "Χουσεΐν Ραούφ μπέης (ο μετέπειτα Ραούφ Ορμπάι), κιντεμλί γιουζμπασί (πρεσβύτερος υποπλοίαρχος), κυβερνήτης",
-   "strength_el": "≈ 3.800–3.900 τόνοι· 2 πυροβόλα 150 χλστ., 8 των 120 χλστ., ελαφρά πυροβόλα και 2 τορπιλοσωλήνες· πλήρωμα ≈ 300· ως 22 κόμβοι",
-   "origin_el": "Ναυπηγήθηκε στο Νιούκασλ της Αγγλίας (Άρμστρονγκ) και μπήκε σε υπηρεσία το 1904. Από την αρχή του πολέμου έδρασε στον Εύξεινο Πόντο, με βάση την Κωνσταντινούπολη, βομβαρδίζοντας τη βουλγαρική ακτή.",
-   "role_el": "Τον χτύπησε η τορπίλη του «Ντράζκι» στην πλώρη: πλημμύρισαν διαμερίσματα, σκοτώθηκαν 8 άνδρες και τραυματίστηκαν περίπου 30. Με πέντε περίπου μίλια την ώρα και με τη βοήθεια ρυμουλκών έφτασε στον Βόσπορο, επισκευάστηκε στον Κεράτιο και τον Ιανουάριο του 1913 πέρασε στο Αιγαίο για την καταδρομή του."
+   "full_en": "Cruiser Hamidiye",
+   "parent_en": "Ottoman Navy",
+   "commander_en": "Hüseyin Rauf Bey (the later Rauf Orbay), kıdemli yüzbaşı (senior lieutenant), captain",
+   "strength_en": "≈ 3,800–3,900 tonnes; 2 guns of 150 mm, 8 of 120 mm, light guns and 2 torpedo tubes; crew ≈ 300; up to 22 knots",
+   "origin_en": "She was built at Newcastle in England (Armstrong) and entered service in 1904. From the start of the war she operated in the Black Sea, based on Constantinople, bombarding the Bulgarian coast.",
+   "role_en": "The torpedo of the Drazki struck her in the bow: compartments flooded, 8 men were killed and about 30 wounded. At about five miles an hour and with the help of tugs she reached the Bosphorus, was repaired in the Golden Horn and in January 1913 passed into the Aegean for her raiding cruise."
   },
   "tr_destroyers": {
-   "full_el": "Αντιτορπιλικά συνοδείας του «Χαμιδιέ»",
-   "parent_el": "Οθωμανικό Ναυτικό",
-   "strength_el": "Δύο αντιτορπιλικά κατά τις οθωμανικές πηγές· η βουλγαρική αφήγηση μιλά για τέσσερα που έσπευσαν κατά τη μάχη. Τα ονόματά τους δεν δίνονται.",
-   "origin_el": "Συνόδευαν το καταδρομικό στον Εύξεινο Πόντο.",
-   "role_el": "Έσπευσαν να καλύψουν το «Χαμιδιέ» και με τα πυρά τους απέκλεισαν δεύτερη επίθεση των τορπιλοβόλων· αποσύρθηκαν με το χτυπημένο καταδρομικό προς τα νότια."
+   "full_en": "Escort destroyers of the Hamidiye",
+   "parent_en": "Ottoman Navy",
+   "strength_en": "Two destroyers according to the Ottoman sources; the Bulgarian account speaks of four that hurried up during the battle. Their names are not given.",
+   "origin_en": "They were escorting the cruiser in the Black Sea.",
+   "role_en": "They hurried to cover the Hamidiye and with their fire ruled out a second attack by the torpedo boats; they withdrew southwards with the damaged cruiser."
   }
  }
 }

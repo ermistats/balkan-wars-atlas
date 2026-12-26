@@ -202,7 +202,7 @@ def ll(lon, lat):
     return ('ll', lon, lat)
 
 
-# read off the print by hand, where neither the dot nor the fit was good
+# read off the print, where neither the dot nor the fit was good
 PLACES.update(
     {
         'shkoder': (4303, 4667),

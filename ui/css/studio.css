@@ -1,9 +1,7 @@
-/* studio.css (3.16): the default look. White cards on a soft grey tray, big numbers with small units, segmented
-   tabs, pills with a dot, an activity-log timeline, entity chips in the text, meters. Inter for text and numbers,
-   dates and counts in Inter with tabular figures (JetBrains Mono has no Greek). Colours: near-black ink for primary actions, one cobalt accent for
-   selection and links, coral for the event links; the war colours stay those of the map.
-   The 3.15 atlas look is kept in atlas.css (git tag ui-atlas-3.15) and comes back with ?theme=atlas (index.html).
-   Loads last. The map drawing is not touched. */
+/* studio.css (3.16): the look of the interface. White cards on a soft grey tray, big numbers with small units, segmented
+   tabs, pills with a dot, an activity-log timeline, entity chips in the text, meters. Inter for text and numbers, dates
+   and counts with tabular figures. Colours: near-black ink for primary actions, one cobalt accent for selection and
+   links, coral for the event links; the war colours stay those of the map. Loads last. The map drawing is not touched. */
 
 :root{
   --font:"Inter","Segoe UI Variable Text","Segoe UI",-apple-system,BlinkMacSystemFont,system-ui,"Noto Sans",sans-serif;
@@ -243,7 +241,7 @@ a.xl:hover{background:color-mix(in srgb,currentColor 17%,transparent)}
 .tlx-btn[data-tlopen]:hover{background:var(--ink-hover)}
 .tlx-more p.tlx-why{border-radius:14px;background:var(--surface-2);box-shadow:none;border:0}
 
-/* ---------------- the war colours of the interface (tours.css had oxblood and slate from the atlas days) ----------------
+/* ---------------- the war colours of the interface ----------------
    blue for the First Balkan War, coral for the Second: the dock's phase lines and event bars, the eras, the war button.
    The war button itself is a neutral pill with a dot of the war's colour, like the other dock buttons. */
 :root{--tw1:#3567ec; --tw2:#e8623a}

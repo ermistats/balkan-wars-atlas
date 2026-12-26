@@ -1,4 +1,4 @@
-/* touch.js (3.27): the touch mode, switched on in Map tools («Λειτουργία αφής») or with ?touch=1 in the address (a
+/* touch.js (3.27): the touch mode, switched on in Map tools (Touch mode) or with ?touch=1 in the address (a
    kiosk), and remembered. For a touch screen: larger buttons, step dots and text (touch.css), a tap that lands just
    beside a small target (a town, a battle, a name, a unit) takes that target rather than the land under it, a swipe on
    the story card goes to the next or the previous step, and a double tap zooms in. */

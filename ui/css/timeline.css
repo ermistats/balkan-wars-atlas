@@ -1,6 +1,6 @@
 /* timeline.css: the Events side of the timeline dock (stages.js): the drawer list (renderTimeline), the dock's popover
    (#tlPop), the war switch (#warbar, war.js) and the Events button in the dock row, the stage chip (#stagechip), and the
-   phone strip. The dock's body (row + track) is play.css. Dec 2026 structure round:
+   phone strip. The dock's body (row + track) is play.css.
    New rules are scoped under #timeline or #stagechip. The list's own .tlx-* rules below are the Events list as it was;
    the dropdown/search toggle (.tlx-bar, .tlx-dd, .tlx-ddb, .tlx-ddm, .tlx-sbtn) stays generic (Places copies its own). */
 
@@ -24,7 +24,7 @@
 #timeline .tlx-dx:hover{background:var(--hover);color:var(--text)}
 /* the phase headers stick under the drawer's head */
 #timeline #pane-events .tlx-phh{top:48px;background:var(--surface)}
-/* the war card, folded behind one line ("Για τον πόλεμο") */
+/* the war card, folded behind one line ("About the war") */
 #timeline .tlx-about{margin:0 0 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
 #timeline .tlx-about > summary{display:flex;align-items:center;gap:8px;min-height:36px;padding:0 12px;list-style:none;cursor:pointer;border-radius:var(--r);
   font:600 13px/1.2 var(--font);color:var(--text)}
@@ -68,7 +68,7 @@
 #timeline .tlp-k{font:600 11px/16px var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--text-3);font-variant-numeric:tabular-nums}
 #timeline .tlp-phc.w1 .tlp-k{color:var(--tw1)} #timeline .tlp-phc.w2 .tlp-k{color:var(--tw2)}
 #timeline .tlp-ph h4{margin:4px 0 0;font:600 16px/1.3 var(--font);color:var(--text);letter-spacing:-.005em;text-wrap:balance}
-/* six lines at most, cut at a line (the whole summary is in the drawer: "Στη λίστα") */
+/* six lines at most, cut at a line (the whole summary is in the drawer: "In the list") */
 #timeline .tlp-ph p{margin:8px 0 0;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;font:400 13px/1.55 var(--font);color:var(--text-2);text-wrap:pretty}
 #timeline .tlp-n{margin-top:10px;font:400 12px/1.3 var(--font);color:var(--text-3)}
 #timeline .tlp-n b{font-weight:600;color:var(--text-2)}
@@ -320,7 +320,7 @@ body:is([data-war="1"],[data-war="2"]) #timeline #warbar .wb-cur:hover{filter:br
   .tlx-phh h3{font-size:14px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
   .tlx-phs summary{height:32px;top:0}        /* 32 tall, centre 16 = kicker centre */
   .tlx-phs p{max-height:22vh}
-  .tlx-head{grid-template-columns:72px 24px minmax(0,1fr);min-height:48px}   /* 72: single dates with a year ("20 Ιουν 1881") stay on one line */
+  .tlx-head{grid-template-columns:72px 24px minmax(0,1fr);min-height:48px}   /* 72: single dates with a year ("20 Jun 1881") stay on one line */
   .tlx-items::before{left:103px}
   .tlx-more{position:relative;z-index:1;background:var(--surface);padding:0 16px}
   .tlx-stage{margin-left:92px}
@@ -374,11 +374,10 @@ body:is([data-war="1"],[data-war="2"]) #timeline #warbar .wb-cur:hover{filter:br
   #timeline .tl-rail{top:2px}
   #timeline .pb-knob{top:-3px}
   #timeline .tl-scrub input{top:-2px;bottom:-7px;height:auto}
-  /* the war switch: the numeral only (A΄, B΄, A΄+B΄) */
+  /* the war switch: the first word only (First, Second, Both) */
   #timeline #warbar .wb-cur{height:36px;padding:0 6px 0 10px;gap:2px}
   #timeline #warbar .wb-cur svg{width:14px;height:14px}
   #timeline #wbCur b + span{display:none}
-  #timeline #wbCur .wb-both{display:inline}
   #timeline #warbar.open .wb-opts{min-width:250px}
   #timeline #warbar.open .wb-opts button{min-height:40px}
   /* the Events button: its icon, the count as a badge on its corner (a filter's dot moves to the lower corner) */

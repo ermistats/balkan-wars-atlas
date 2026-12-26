@@ -3,162 +3,104 @@
   "file": "coastline.geojson",
   "layer": "coastline",
   "title_en": "Coastline",
-  "title_el": "Ακτογραμμή",
   "geom": "LineString",
   "color": "#1f5f8b",
-  "count": 137,
-  "area": "main"
+  "count": 137
  },
  {
   "file": "sea.geojson",
   "layer": "sea",
   "title_en": "Seas",
-  "title_el": "Θάλασσες",
   "geom": "Polygon",
   "color": "#8fc3d9",
-  "count": 5,
-  "area": "main"
+  "count": 5
  },
  {
   "file": "lakes.geojson",
   "layer": "lakes",
   "title_en": "Lakes",
-  "title_el": "Λίμναι",
   "geom": "Polygon",
   "color": "#8fc3d9",
-  "count": 47,
-  "area": "main"
+  "count": 47
  },
  {
   "file": "rivers.geojson",
   "layer": "rivers",
   "title_en": "Rivers",
-  "title_el": "Ποταμοί",
   "geom": "LineString",
   "color": "#4a7fb5",
-  "count": 91,
-  "area": "main"
+  "count": 91
  },
  {
   "file": "minor_rivers.geojson",
   "layer": "minor_rivers",
   "title_en": "Minor rivers & streams",
-  "title_el": "Μικρότεροι ποταμοί",
   "geom": "LineString",
   "color": "#4a7fb5",
-  "count": 883,
-  "area": "main",
-  "note": "auto-traced from the scan, 2026-12-07 (second pass in a later pass: graticule/frame false traces removed, residual-ink traces added); approximate"
+  "count": 883
  },
  {
   "file": "borders.geojson",
   "layer": "borders",
   "title_en": "Borders",
-  "title_el": "Σύνορα",
   "geom": "LineString",
   "color": "#333333",
-  "count": 14,
-  "area": "main"
+  "count": 14
  },
  {
   "file": "regions.geojson",
   "layer": "regions",
   "title_en": "Countries / regions",
-  "title_el": "Κράτη / περιοχές",
   "geom": "Polygon",
   "color": "#f0a04b",
-  "count": 95,
-  "area": "main",
-  "note": "includes the southern extension beyond the sheet (ext: south_ext): Crete (country crete, Cretan State), Dodecanese (italy), Cyclades/Peloponnese (greece), Anatolian coast (ottoman)"
+  "count": 95
  },
  {
   "file": "advances.geojson",
   "layer": "advances",
   "title_en": "Army advances",
-  "title_el": "Προελάσεις στρατευμάτων",
   "geom": "LineString",
   "color": "#2b3a67",
-  "count": 62,
-  "area": "main"
+  "count": 96
  },
  {
   "file": "landings.geojson",
   "layer": "landings",
   "title_en": "Amphibious landings",
-  "title_el": "Αποβατικαί επιχειρήσεις",
   "geom": "Point",
   "color": "#1f4e79",
-  "count": 2,
-  "area": "main"
+  "count": 2
  },
  {
   "file": "naval_battles.geojson",
   "layer": "naval_battles",
   "title_en": "Naval battles",
-  "title_el": "Ναυμαχίαι",
   "geom": "Point",
   "color": "#1f4e79",
-  "count": 2,
-  "area": "main"
+  "count": 2
  },
  {
   "file": "battles.geojson",
   "layer": "battles",
   "title_en": "Main battles",
-  "title_el": "Κυριώτεραι μάχαι",
   "geom": "Point",
   "color": "#b00020",
-  "count": 5,
-  "area": "main"
+  "count": 10
  },
  {
   "file": "towns.geojson",
   "layer": "towns",
   "title_en": "Towns",
-  "title_el": "Πόλεις",
   "geom": "Point",
   "color": "#222222",
-  "count": 460,
-  "area": "all"
+  "count": 316
  },
  {
   "file": "graticule.geojson",
   "layer": "graticule",
   "title_en": "Graticule",
-  "title_el": "Δίκτυο συντεταγμένων",
   "geom": "LineString",
   "color": "#7a7a7a",
-  "count": 9,
-  "area": "main"
- },
- {
-  "file": "label_layout.json",
-  "layer": "label_layout",
-  "title_en": "Label layout",
-  "title_el": "Διάταξη επιγραφών",
-  "geom": "none",
-  "color": "#202020",
-  "count": 803,
-  "area": "all"
- },
- {
-  "file": "paper_texture.jpg",
-  "layer": "paper_texture",
-  "title_en": "Paper texture",
-  "title_el": "Υφή χαρτιού",
-  "geom": "none",
-  "color": "#e0d6bd",
-  "count": 1,
-  "area": "all"
- },
- {
-  "file": "extra_labels.json",
-  "layer": "extra_labels",
-  "title_en": "Added lettering (extension below the printed frame)",
-  "title_el": "Πρόσθετα ονόματα (επέκτασις κάτω από το πλαίσιο)",
-  "geom": "label",
-  "count": 116,
-  "area": "main",
-  "note": "ids 9001+; lettering for the parts drawn beyond the printed frame (bottom strip, legend corner, southern extension to Crete / Dodecanese); same fields as labels.json plus angle/town/source"
+  "count": 13
  }
 ]

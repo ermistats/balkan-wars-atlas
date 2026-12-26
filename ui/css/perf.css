@@ -1,4 +1,4 @@
-/* perf.css: rendering-cost overrides for the digital map (loaded after app.css) */
+/* perf.css: rendering-cost overrides for the map (loaded after app.css) */
 
 /* layers: #world is no longer one big promoted layer (its stuck raster scale made zooming out raster the whole sheet
    at the old, larger scale); the lettering SVG #ovt (map.js) is promoted instead, so zooming scales its raster */
@@ -10,85 +10,58 @@
 #ext{will-change:auto}
 #world{will-change:auto}            /* 3.20: promoted only while moving (map.js moveStart/moveEnd) */
 #ovt > g{pointer-events:visiblePainted}
-/* app.css rules written for #ov that concern the groups now in #ovt */
-#ovt.fill .lbox{fill-opacity:.13}
-#ovt.dig #g-boxes .lbox:not(.sel){display:none}
-#ovt.dig #g-text{display:inline}
-#ovt.blend .lt{stroke-opacity:.95}
-#ovt .veil{fill:var(--veil);fill-opacity:.62;pointer-events:none}
 #ovt text::selection, #ovt tspan::selection, #ovt textPath::selection{background:transparent}
 
-/* the frames' soft shadow: a drop-shadow filter on a path the size of the whole map forced an offscreen surface of the
-   whole map on every repaint; three faint wide strokes under the frame (carto.js .frame-halo) draw the same halo */
-#ov.dig .t-frame .poly{filter:none}
-#ov .frame-halo{display:none}
-#ov.dig .frame-halo{display:inline;fill:none;stroke:rgb(40,28,16);pointer-events:none;--fw:max(5px,calc(1.6px * var(--k)))}
-#ov.dig .grp-main .frame-halo{--fw:max(9px,calc(2.2px * var(--k)))}
-#ov.dig .frame-halo.h11{stroke-opacity:.03;stroke-width:calc(var(--fw) + 11px * var(--k))}
-#ov.dig .frame-halo.h6{stroke-opacity:.06;stroke-width:calc(var(--fw) + 6px * var(--k))}
-#ov.dig .frame-halo.h3{stroke-opacity:.1;stroke-width:calc(var(--fw) + 3px * var(--k))}
 /* where a browser has not painted a piece of the map yet (or dropped it for memory), the view's own background shows:
-   in the Main map view that is the sea of the map around it rather than the dark backdrop */
-body[data-focus="main"] #view{background:#c4d6d7}
+   the sea of the map around it, not the dark backdrop */
+#view{background:#c4d6d7}
 
 /* 3.18: the filled layers (sea, land colours, ripples, colour bands), cut into a grid (chunks.js), in their own SVG #ovf
-   under #ov, shown only in the digital and blend views; the paper view keeps them whole in #ov (outlines over the scan) */
+   under #ov */
 #ovf{position:absolute;left:0;top:0;overflow:visible;z-index:99;pointer-events:none}
-#ovf:not(.dig){display:none}
-/* a layer drawn cut into the grid keeps its whole form (.raw) for the paper view only; the cut lines (.ck) are digital */
-#ov.dig #g-base > .raw{display:none}
-#ov:not(.dig) .ck{display:none}
-#ov.dig .ck.t-rivers{opacity:.9}
-#ov.dig .ck.t-minor_rivers{opacity:.85}
-#ov.dig .ck :is(.line){stroke-opacity:1}
+/* a layer drawn cut into the grid keeps its whole form (.raw), hidden: the 3D view reads the full lines from it */
+#ov #g-base > .raw{display:none}
+#ov .ck.t-rivers{opacity:.9}
+#ov .ck.t-minor_rivers{opacity:.85}
+#ov .ck :is(.line){stroke-opacity:1}
 #ov{pointer-events:none}
 #ov > g{pointer-events:visiblePainted}
 #ovf .poly{stroke:none;fill-opacity:1}
 #ovf .t-sea .fg{opacity:.82}
 #ovf .t-sea .poly{fill:#b5ced2}
-#ovf.blend .t-sea .fg{opacity:.42}
 #ovf .t-regions .fg{opacity:.74}
 #ovf .t-regions .poly{fill:var(--tint);pointer-events:fill;cursor:pointer}
-#ovf.blend .t-regions .fg{opacity:.38}
-#ovf.stage-main .grp-main.t-regions .fg,#ovf.stage-1878 .grp-1878.t-regions .fg,#ovf.stage-1913 .grp-1913.t-regions .fg{opacity:.6}
-#ovf.stage-main .grp-main.t-regions .poly,#ovf.stage-1878 .grp-1878.t-regions .poly,#ovf.stage-1913 .grp-1913.t-regions .poly{fill:#ece4cf}
-#ovf .ripples,#ovf .ribbons{display:inline}
-#ovf.stage-main .grp-main .ribbons,#ovf.stage-1878 .grp-1878 .ribbons,#ovf.stage-1913 .grp-1913 .ribbons{display:none}
+/* while a map snapshot is shown, its control tints replace the 1912 tints */
+#ovf.stage .t-regions .fg{opacity:.6}
+#ovf.stage .t-regions .poly{fill:#ece4cf}
+#ovf.stage .ribbons{display:none}
 #ovf .rip{opacity:var(--o);fill:none;stroke:#3f6f86;stroke-linecap:round;stroke-linejoin:round}
-#ovf.blend .rip{opacity:.05}
 #ovf .ribbons{opacity:.34}
 #ovf .ribbon{fill:none;stroke-linecap:round;stroke-linejoin:round}
-body[data-focus="main"] #ovf :is(.grp-1878,.grp-1913),#ovf .off-focus{display:none}
 
 /* 3.20: each map SVG covers only the drawn window around the view (map.js winApply) and clips to it */
 #ov,#ovf,#ovt,#ext{overflow:hidden}
-/* 3.20: the paper and its vignette are drawn by #wbg within the window (map.js winApply), not by #world over the whole
-   world (a promoted layer's background is rastered wherever it is visible, at the raster scale); #world keeps the flat
-   paper colour (drawn as a solid quad, no tiles) and the sheet's shadow */
-body main.dig #world, body[data-focus] main.dig #world{background-image:none}
-#wbg{position:absolute;left:0;top:0;width:0;height:0;pointer-events:none;z-index:-1}
-main.dig #wbg{background-image:radial-gradient(ellipse at 50% 50%,rgba(255,250,235,0) 58%,rgba(120,88,45,.20) 100%),var(--paper-img,none);
-  background-size:var(--ww) var(--wh),var(--paper-size,1024px) var(--paper-size,1024px);background-repeat:no-repeat,repeat}
-body[data-focus="main"] main.dig #wbg{background-image:var(--paper-img,none);background-size:var(--paper-size,1024px) var(--paper-size,1024px);background-repeat:repeat}
+/* 3.20: the paper is drawn by #wbg within the window (map.js winApply), not by #world over the whole world (a promoted
+   layer's background is rastered wherever it is visible, at the raster scale); #world keeps the flat paper colour
+   (drawn as a solid quad, no tiles) */
+#wbg{position:absolute;left:0;top:0;width:0;height:0;pointer-events:none;z-index:-1;
+  background-image:var(--paper-img,none);background-size:var(--paper-size,1024px) var(--paper-size,1024px);background-repeat:repeat}
 
 /* 3.21 the baked map (map.js BK): the squares stand in for the static map; its live drawing stays in the page, unseen
-   (no paint), so the names' boxes, the routes and the symbols on top keep hover and click */
+   (no paint), so the names, the routes and the symbols on top keep hover and click */
 /* 3.23: the squares are painted on one canvas the size of the view, under #world (map.js bkDraw) */
 #bkcv{position:absolute;left:0;top:0;width:100%;height:100%;display:block;pointer-events:none}
-#view.baked #wbg, #view.baked #ext, #view.baked .veil{visibility:hidden}   /* the veil: under the wider map, in the squares */
+#view.baked #wbg, #view.baked #ext{visibility:hidden}
 /* the colours and lines are in the squares, but stay in place unseen (opacity 0 is not painted) so a click on a
    country, a river or a border still opens it */
 #view.baked #ovf, #view.baked #g-base{opacity:0}
 #view.baked #world{background:none !important}   /* 3.23: the squares are under #world now (its inline paper colour would hide them) */
 #ovt .lt.bk-ghost{visibility:hidden}
-/* the names are in the squares: their boxes take hover and click (unseen; a faint tint on hover, as on the scan) */
-#view.baked #ovt.dig #g-boxes .lbox:not(.sel){display:inline;fill-opacity:0;stroke-opacity:0}
-#view.baked #ovt.dig #g-boxes .lbox:not(.sel):hover{fill-opacity:.14}
 #view:not(.baked) #bkcv{visibility:hidden}
 /* 3.25: the names in the squares take the click through unseen shapes of their size (carto.js nameHits), with a faint
    tint on hover; not over the plain squares, whose names are drawn live */
 #g-nhit{display:none}
-#view.baked:not(.bkplain) #ov.dig #g-nhit{display:inline}
+#view.baked:not(.bkplain) #ov #g-nhit{display:inline}
 .nhit{fill:#a9531f;fill-opacity:0;stroke:none;cursor:pointer;pointer-events:all}
 .nhit.p{fill:none;stroke:#a9531f;stroke-opacity:0;stroke-linecap:round;pointer-events:stroke}
 .nhit:hover{fill-opacity:.12}

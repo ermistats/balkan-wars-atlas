@@ -1,8 +1,8 @@
 {
  "id": "giannitsa",
- "title_el": "Γιαννιτσά: ο δρόμος για τη Θεσσαλονίκη",
- "subtitle_el": "Κεντρική Μακεδονία · 19–20 Οκτωβρίου 1912 και η πορεία ως τις 27 Οκτωβρίου",
- "cover_el": "Στα Γιαννιτσά ο Χασάν Ταχσίν πασάς έδωσε την τελευταία μάχη για να κρατήσει τη Θεσσαλονίκη. Ύστερα από δύο μέρες αγώνα ανάμεσα στο Πάικο και στη λίμνη, ο Στρατός Θεσσαλίας του διαδόχου Κωνσταντίνου έσπασε τη γραμμή του, και μία εβδομάδα αργότερα η πόλη και περίπου 26.000 Οθωμανοί στρατιώτες παραδόθηκαν στους Έλληνες.",
+ "title_en": "Giannitsa: the road to Thessaloniki",
+ "subtitle_en": "Central Macedonia · 19–20 October 1912 and the march up to 27 October",
+ "cover_en": "At Giannitsa Hasan Tahsin Pasha fought the last battle to hold Thessaloniki. After two days of fighting between Mount Paiko and the lake, Crown Prince Constantine's Army of Thessaly broke his line, and a week later the city and about 26,000 Ottoman soldiers surrendered to the Greeks.",
  "war": 1,
  "event_ids": [
   "w1_edessa",
@@ -13,51 +13,55 @@
  "sides": [
   {
    "key": "greek",
-   "name_el": "Στρατός Θεσσαλίας",
-   "commander_el": "Διάδοχος Κωνσταντίνος"
+   "name_en": "Army of Thessaly",
+   "commander_en": "Crown Prince Constantine"
   },
   {
    "key": "turkish",
-   "name_el": "Οθωμανικές δυνάμεις Θεσσαλονίκης (Η΄ Σώμα)",
-   "commander_el": "Χασάν Ταχσίν πασάς"
+   "name_en": "Ottoman forces of Thessaloniki (VIII Corps)",
+   "commander_en": "Hasan Tahsin Pasha"
   }
  ],
  "places": [
   {
    "id": "giannitsa",
-   "name_el": "Γιαννιτσά (Γενιτσά)",
+   "name_en": "Giannitsa (Genitsa)",
    "kind": "town",
    "lon": 22.4115,
    "lat": 40.793,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 533
   },
   {
    "id": "edessa",
-   "name_el": "Έδεσσα (Βοδενά)",
+   "name_en": "Edessa (Vodena)",
    "kind": "town",
    "lon": 22.0504,
    "lat": 40.8009,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 257
   },
   {
    "id": "naousa",
-   "name_el": "Νάουσα",
+   "name_en": "Naousa",
    "kind": "town",
    "lon": 22.0696,
    "lat": 40.6306,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 531
   },
   {
    "id": "veroia",
-   "name_el": "Βέροια",
+   "name_en": "Veria",
    "kind": "town",
    "lon": 22.2037,
    "lat": 40.5215,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 259
   },
   {
    "id": "skydra",
-   "name_el": "Σκύδρα (Βερτεκόπ)",
+   "name_en": "Skydra (Vertekop)",
    "kind": "town",
    "lon": 22.1552,
    "lat": 40.7677,
@@ -65,15 +69,16 @@
   },
   {
    "id": "alexandreia",
-   "name_el": "Γιδάς (Αλεξάνδρεια)",
+   "name_en": "Gidas",
    "kind": "town",
    "lon": 22.4448,
    "lat": 40.628,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 535
   },
   {
    "id": "plati",
-   "name_el": "Πλατύ",
+   "name_en": "Platy",
    "kind": "village",
    "lon": 22.5342,
    "lat": 40.6412,
@@ -81,7 +86,7 @@
   },
   {
    "id": "kleidi",
-   "name_el": "Κλειδί",
+   "name_en": "Kleidi",
    "kind": "village",
    "lon": 22.5895,
    "lat": 40.5673,
@@ -89,7 +94,7 @@
   },
   {
    "id": "nisi",
-   "name_el": "Νησί",
+   "name_en": "Nisi",
    "kind": "village",
    "lon": 22.3881,
    "lat": 40.6383,
@@ -97,7 +102,7 @@
   },
   {
    "id": "niselio",
-   "name_el": "Νησέλι",
+   "name_en": "Niseli",
    "kind": "village",
    "lon": 22.4613,
    "lat": 40.5941,
@@ -105,7 +110,7 @@
   },
   {
    "id": "zervochori",
-   "name_el": "Ζερβοχώρι",
+   "name_en": "Zervochori",
    "kind": "village",
    "lon": 22.2333,
    "lat": 40.6506,
@@ -113,7 +118,7 @@
   },
   {
    "id": "agios_georgios",
-   "name_el": "Άγιος Γεώργιος",
+   "name_en": "Agios Georgios",
    "kind": "village",
    "lon": 22.2521,
    "lat": 40.7648,
@@ -121,7 +126,7 @@
   },
   {
    "id": "esovalta",
-   "name_el": "Εσώβαλτα",
+   "name_en": "Esovalta",
    "kind": "village",
    "lon": 22.2622,
    "lat": 40.7075,
@@ -129,7 +134,7 @@
   },
   {
    "id": "agios_loukas",
-   "name_el": "Άγιος Λουκάς",
+   "name_en": "Agios Loukas",
    "kind": "village",
    "lon": 22.2952,
    "lat": 40.7204,
@@ -137,7 +142,7 @@
   },
   {
    "id": "loutros",
-   "name_el": "Λουτρός",
+   "name_en": "Loutros",
    "kind": "village",
    "lon": 22.4006,
    "lat": 40.5897,
@@ -145,7 +150,7 @@
   },
   {
    "id": "drosero",
-   "name_el": "Δροσερό",
+   "name_en": "Drosero",
    "kind": "village",
    "lon": 22.2477,
    "lat": 40.8234,
@@ -153,7 +158,7 @@
   },
   {
    "id": "achladochori",
-   "name_el": "Αχλαδοχώρι",
+   "name_en": "Achladochori",
    "kind": "village",
    "lon": 22.3419,
    "lat": 40.8376,
@@ -161,7 +166,7 @@
   },
   {
    "id": "ampeleies",
-   "name_el": "Αμπελιές",
+   "name_en": "Ampelies",
    "kind": "village",
    "lon": 22.3871,
    "lat": 40.8343,
@@ -169,7 +174,7 @@
   },
   {
    "id": "mylotopos",
-   "name_el": "Μυλότοπος",
+   "name_en": "Mylotopos",
    "kind": "village",
    "lon": 22.3266,
    "lat": 40.8028,
@@ -177,7 +182,7 @@
   },
   {
    "id": "axos",
-   "name_el": "Αξός",
+   "name_en": "Axos",
    "kind": "village",
    "lon": 22.3623,
    "lat": 40.8021,
@@ -185,7 +190,7 @@
   },
   {
    "id": "pentaplatano",
-   "name_el": "Πενταπλάτανος",
+   "name_en": "Pentaplatanos",
    "kind": "village",
    "lon": 22.4186,
    "lat": 40.8195,
@@ -193,7 +198,7 @@
   },
   {
    "id": "karyotissa_old",
-   "name_el": "Καρυώτισσα (θέση του 1912)",
+   "name_en": "Karyotissa (1912 site)",
    "kind": "village",
    "lon": 22.333,
    "lat": 40.75,
@@ -202,7 +207,7 @@
   },
   {
    "id": "melissi",
-   "name_el": "Μπάλτζα (Μελίσσι)",
+   "name_en": "Baltza (Melissi)",
    "kind": "village",
    "lon": 22.3525,
    "lat": 40.7747,
@@ -210,43 +215,43 @@
   },
   {
    "id": "melissi_bridge",
-   "name_el": "Γέφυρα Μπάλτζας (Άσπρος)",
+   "name_en": "Baltza bridge (Aspros)",
    "kind": "bridge",
    "lon": 22.364,
    "lat": 40.777,
-   "src": "estimate from ΓΕΣ account (bridge near Melissi)",
+   "src": "estimate from GES account (bridge near Melissi)",
    "approx": true
   },
   {
    "id": "hill_west",
-   "name_el": "Ύψωμα δυτικά των Γιαννιτσών",
+   "name_en": "Height west of Giannitsa",
    "kind": "hill",
    "lon": 22.392,
    "lat": 40.792,
-   "src": "estimate from en.wiki / ΓΕΣ description (hill ~130 m west of the town)",
+   "src": "estimate from en.wiki / GES description (hill ~130 m west of the town)",
    "approx": true
   },
   {
    "id": "pentaplatano_heights",
-   "name_el": "Υψώματα Πενταπλατάνου",
+   "name_en": "Pentaplatanos heights",
    "kind": "hill",
    "lon": 22.403,
    "lat": 40.826,
-   "src": "estimate from ΓΕΣ account (heights between Ampeleies and Pentaplatanos)",
+   "src": "estimate from GES account (heights between Ampeleies and Pentaplatanos)",
    "approx": true
   },
   {
    "id": "cemetery",
-   "name_el": "Νεκροταφείο Γιαννιτσών",
+   "name_en": "Giannitsa cemetery",
    "kind": "hill",
    "lon": 22.402,
    "lat": 40.8,
-   "src": "estimate from ΓΕΣ account (Ottoman battery at the town cemetery)",
+   "src": "estimate from GES account (Ottoman battery at the town cemetery)",
    "approx": true
   },
   {
    "id": "mesiano",
-   "name_el": "Τσαουσλή (Μεσιανό)",
+   "name_en": "Tsaousli (Mesiano)",
    "kind": "village",
    "lon": 22.4783,
    "lat": 40.7794,
@@ -254,7 +259,7 @@
   },
   {
    "id": "paralimni",
-   "name_el": "Τσεκρέ (Παραλίμνη)",
+   "name_en": "Tsekre (Paralimni)",
    "kind": "village",
    "lon": 22.4531,
    "lat": 40.7518,
@@ -262,7 +267,7 @@
   },
   {
    "id": "lake_giannitsa",
-   "name_el": "Λίμνη Γιαννιτσών",
+   "name_en": "Lake Giannitsa",
    "kind": "lake",
    "lon": 22.43,
    "lat": 40.705,
@@ -271,7 +276,7 @@
   },
   {
    "id": "loudias_bridges",
-   "name_el": "Γέφυρες Λουδία (Καρά Ασμάκ)",
+   "name_en": "Loudias bridges (Kara Asmak)",
    "kind": "bridge",
    "lon": 22.565,
    "lat": 40.657,
@@ -280,16 +285,16 @@
   },
   {
    "id": "loudias_ford",
-   "name_el": "Πέρασμα Λουδία (Τρίκαλα–Κύμινα)",
+   "name_en": "Loudias crossing (Trikala–Kymina)",
    "kind": "river",
    "lon": 22.62,
    "lat": 40.607,
-   "src": "estimate from ΓΕΣ account (ford between Trikala and Kymina)",
+   "src": "estimate from GES account (ford between Trikala and Kymina)",
    "approx": true
   },
   {
    "id": "platanos",
-   "name_el": "Πλάτανος",
+   "name_en": "Platanos",
    "kind": "village",
    "lon": 22.5493,
    "lat": 40.5667,
@@ -297,7 +302,7 @@
   },
   {
    "id": "trikala",
-   "name_el": "Τρίκαλα",
+   "name_en": "Trikala",
    "kind": "village",
    "lon": 22.5559,
    "lat": 40.5985,
@@ -305,7 +310,7 @@
   },
   {
    "id": "adendro",
-   "name_el": "Κιρτζιλάρ (Άδενδρο)",
+   "name_en": "Kirtzilar (Adendro)",
    "kind": "village",
    "lon": 22.6014,
    "lat": 40.672,
@@ -313,7 +318,7 @@
   },
   {
    "id": "kymina",
-   "name_el": "Κύμινα",
+   "name_en": "Kymina",
    "kind": "village",
    "lon": 22.6899,
    "lat": 40.6139,
@@ -321,7 +326,7 @@
   },
   {
    "id": "axios_bridges",
-   "name_el": "Γέφυρες Αξιού",
+   "name_en": "Vardar bridges",
    "kind": "bridge",
    "lon": 22.685,
    "lat": 40.729,
@@ -330,7 +335,7 @@
   },
   {
    "id": "gefyra",
-   "name_el": "Τόψιν (Γέφυρα)",
+   "name_en": "Topsin (Gefyra)",
    "kind": "village",
    "lon": 22.6939,
    "lat": 40.7322,
@@ -338,7 +343,7 @@
   },
   {
    "id": "chalastra",
-   "name_el": "Κουλακιά (Χαλάστρα)",
+   "name_en": "Koulakia (Chalastra)",
    "kind": "village",
    "lon": 22.7332,
    "lat": 40.6278,
@@ -346,7 +351,7 @@
   },
   {
    "id": "vathylakkos",
-   "name_el": "Βαθύλακκος",
+   "name_en": "Vathylakkos",
    "kind": "village",
    "lon": 22.7082,
    "lat": 40.7689,
@@ -354,7 +359,7 @@
   },
   {
    "id": "sindos",
-   "name_el": "Τεκελί (Σίνδος)",
+   "name_en": "Tekeli (Sindos)",
    "kind": "village",
    "lon": 22.8032,
    "lat": 40.6705,
@@ -362,7 +367,7 @@
   },
   {
    "id": "gallikos",
-   "name_el": "Γαλλικός ποταμός",
+   "name_en": "Gallikos river",
    "kind": "river",
    "lon": 22.862,
    "lat": 40.668,
@@ -371,7 +376,7 @@
   },
   {
    "id": "drymos",
-   "name_el": "Δρυμίγκλαβα (Δρυμός)",
+   "name_en": "Drymiglava (Drymos)",
    "kind": "village",
    "lon": 22.9586,
    "lat": 40.7811,
@@ -379,7 +384,7 @@
   },
   {
    "id": "evosmos",
-   "name_el": "Χαρμάνκιοϊ (Εύοσμος)",
+   "name_en": "Harmankioi (Evosmos)",
    "kind": "village",
    "lon": 22.9162,
    "lat": 40.6713,
@@ -387,7 +392,7 @@
   },
   {
    "id": "oraiokastro",
-   "name_el": "Νταουτμπαλί (Ωραιόκαστρο)",
+   "name_en": "Daoutbali (Oraiokastro)",
    "kind": "village",
    "lon": 22.919,
    "lat": 40.7259,
@@ -395,24 +400,25 @@
   },
   {
    "id": "thessaloniki",
-   "name_el": "Θεσσαλονίκη",
+   "name_en": "Thessaloniki",
    "kind": "town",
    "lon": 22.9353,
    "lat": 40.6403,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 548
   }
  ],
  "steps": [
   {
    "date_os": "1912-10-18",
    "time": "18:00",
-   "title_el": "Η παράταξη πριν από τη μάχη",
-   "text_el": "Το βράδυ της 18ης Οκτωβρίου ο Στρατός Θεσσαλίας, περίπου 80.000 άνδρες, είχε απλωθεί ανάμεσα στη Νάουσα, τη Βέροια και τη Σκύδρα: η 6η Μεραρχία στη Σκύδρα, η 4η στον Άγιο Γεώργιο, η 2η στα Εσώβαλτα, η 3η στον Άγιο Λουκά και η 1η στο Ζερβοχώρι. Την ίδια μέρα ένας λόχος μπήκε με τρένο στην Έδεσσα. Νότια, η 7η Μεραρχία είχε φτάσει από την Κατερίνη στη γέφυρα του Νησελίου στον Αλιάκμονα, το ιππικό στη Βέροια και οι εύζωνοι του Κωνσταντινόπουλου στον Λουτρό. Το στρατηγείο, στον σταθμό της Νάουσας, πίστευε ότι οι Οθωμανοί είχαν περάσει τον Λουδία. Όμως ο Χασάν Ταχσίν πασάς, με 25.000 άνδρες και 30–36 πυροβόλα, είχε οχυρωθεί στα υψώματα δυτικά των Γιαννιτσών, ανάμεσα στο Πάικο και στη λίμνη.",
+   "title_en": "Dispositions before the battle",
+   "text_en": "On the evening of 18 October the Army of Thessaly, about 80,000 men, was spread between Naousa, Veria and Skydra: the 6th Division at Skydra, the 4th at Agios Georgios, the 2nd at Esovalta, the 3rd at Agios Loukas and the 1st at Zervochori. The same day a company entered Edessa by train. To the south, the 7th Division had arrived from Katerini at the Niseli bridge on the Aliakmon, the cavalry at Veria and Konstantinopoulos's Evzones at Loutros. Headquarters, at Naousa station, believed that the Ottomans had crossed the Loudias. Hasan Tahsin Pasha, however, with 25,000 men and 30–36 guns, had entrenched himself on the heights west of Giannitsa, between Mount Paiko and the lake.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Διάδοχος)",
+     "name_en": "HQ (Crown Prince)",
      "type": "hq",
      "echelon": "army",
      "at": "naousa",
@@ -421,7 +427,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "skydra",
@@ -430,7 +436,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "agios_georgios",
@@ -439,7 +445,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "esovalta",
@@ -448,7 +454,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "agios_loukas",
@@ -457,7 +463,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "zervochori",
@@ -466,7 +472,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "niselio",
@@ -475,7 +481,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "at": "veroia",
@@ -484,7 +490,7 @@
     {
      "id": "gr_konst",
      "side": "greek",
-     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "name_en": "Konstantinopoulos Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "loutros",
@@ -493,7 +499,7 @@
     {
      "id": "gr_edessa",
      "side": "greek",
-     "name_el": "Λόχος Γεννηματά",
+     "name_en": "Gennimatas Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "edessa",
@@ -502,7 +508,7 @@
     {
      "id": "tr_14div",
      "side": "turkish",
-     "name_el": "14η Μεραρχία (Σερρών)",
+     "name_en": "14th (Serres) Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "hill_west",
@@ -511,7 +517,7 @@
     {
      "id": "tr_katerini",
      "side": "turkish",
-     "name_el": "Απόσπ. Κατερίνης",
+     "name_en": "Katerini Det.",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.386,
@@ -521,7 +527,7 @@
     {
      "id": "tr_penta",
      "side": "turkish",
-     "name_el": "Σύνταγμα Πενταπλατάνου",
+     "name_en": "Pentaplatanos Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.426,
@@ -531,7 +537,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Οθωμανικό πυροβολικό",
+     "name_en": "Ottoman artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "cemetery",
@@ -540,7 +546,7 @@
     {
      "id": "tr_kirtzilar",
      "side": "turkish",
-     "name_el": "Φρουρά Κιρτζιλάρ",
+     "name_en": "Kirtzilar garrison",
      "type": "infantry",
      "echelon": "detachment",
      "at": "adendro",
@@ -549,7 +555,7 @@
     {
      "id": "tr_reserve",
      "side": "turkish",
-     "name_el": "Εφεδρεία Θεσσαλονίκης",
+     "name_en": "Thessaloniki reserve",
      "type": "infantry",
      "echelon": "group",
      "at": "gefyra",
@@ -571,7 +577,7 @@
        40.5941
       ]
      ],
-     "desc_el": "Από την Κατερίνη η μεραρχία προχώρησε βόρεια στον παραλιακό κάμπο και ως τις 18 Οκτωβρίου έφτασε στη γέφυρα του Νησελίου στον Αλιάκμονα."
+     "desc_en": "From Katerini the division advanced northwards across the coastal plain and by 18 October reached the Niseli bridge on the Aliakmon."
     }
    ],
    "lines": [
@@ -623,13 +629,13 @@
   {
    "date_os": "1912-10-19",
    "time": "09:00",
-   "title_el": "Αιφνιδιασμός στη γέφυρα της Μπάλτζας",
-   "text_el": "Στις 7 το πρωί η στρατιά ξεκίνησε ανατολικά, με εντολή να περάσει τα Γιαννιτσά και να φτάσει στο Τσαουσλή και στο Τσεκρέ. Στις 9 οθωμανικό πεζικό πυροβόλησε από την Καρυώτισσα τις εμπροσθοφυλακές της 2ης και της 3ης Μεραρχίας και την ίδια τη φάλαγγα του στρατηγείου. Οι Έλληνες το απώθησαν ως τον Άσπρο ποταμό στη Μπάλτζα (Μελίσσι)· το τάγμα Ι/12 πήρε άθικτη τη γέφυρα και πέρασε, αλλά το πυροβολικό από τους λόφους χτυπούσε κάθε πέρασμα. Το μεσημέρι απάντησε το πυροβολικό της 2ης Μεραρχίας. Βορειότερα η 4η Μεραρχία συγκεντρώθηκε στον Μυλότοπο και πήρε την Αξό, ενώ η 6η, μέσα από το Δροσερό και το Αχλαδοχώρι, έπιασε επαφή στις Αμπελιές στις 13:30.",
+   "title_en": "Surprise at the Baltza bridge",
+   "text_en": "At 7 in the morning the army set out eastwards, with orders to pass Giannitsa and reach Tsaousli and Tsekre. At 9 Ottoman infantry fired from Karyotissa on the advance guards of the 2nd and 3rd Divisions and on the headquarters column itself. The Greeks drove it back as far as the Aspros river at Baltza (Melissi); Battalion I/12 took the bridge intact and crossed, but the artillery on the hills swept every crossing. At midday the artillery of the 2nd Division replied. Further north the 4th Division concentrated at Mylotopos and took Axos, while the 6th, by way of Drosero and Achladochori, made contact at Ampelies at 13:30.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Διάδοχος)",
+     "name_en": "HQ (Crown Prince)",
      "type": "hq",
      "echelon": "army",
      "lon": 22.318,
@@ -639,7 +645,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "karyotissa_old",
@@ -648,7 +654,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "melissi",
@@ -657,7 +663,7 @@
     {
      "id": "gr_I12",
      "side": "greek",
-     "name_el": "Τάγμα Ι/12",
+     "name_en": "Bn I/12",
      "type": "infantry",
      "echelon": "battalion",
      "at": "melissi_bridge",
@@ -666,7 +672,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "axos",
@@ -675,7 +681,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "ampeleies",
@@ -684,7 +690,7 @@
     {
      "id": "gr_9evz",
      "side": "greek",
-     "name_el": "9ο Τάγμα Ευζώνων",
+     "name_en": "9th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.392,
@@ -694,7 +700,7 @@
     {
      "id": "gr_art",
      "side": "greek",
-     "name_el": "Ελληνικό πυροβολικό",
+     "name_en": "Greek artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.344,
@@ -704,7 +710,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "zervochori",
@@ -713,7 +719,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "niselio",
@@ -722,7 +728,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "at": "veroia",
@@ -731,7 +737,7 @@
     {
      "id": "gr_konst",
      "side": "greek",
-     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "name_en": "Konstantinopoulos Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "loutros",
@@ -740,7 +746,7 @@
     {
      "id": "tr_14div",
      "side": "turkish",
-     "name_el": "14η Μεραρχία (Σερρών)",
+     "name_en": "14th (Serres) Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "hill_west",
@@ -749,7 +755,7 @@
     {
      "id": "tr_katerini",
      "side": "turkish",
-     "name_el": "Απόσπ. Κατερίνης",
+     "name_en": "Katerini Det.",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.386,
@@ -759,7 +765,7 @@
     {
      "id": "tr_penta",
      "side": "turkish",
-     "name_el": "Σύνταγμα Πενταπλατάνου",
+     "name_en": "Pentaplatanos Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.426,
@@ -769,7 +775,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Οθωμανικό πυροβολικό",
+     "name_en": "Ottoman artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "cemetery",
@@ -778,7 +784,7 @@
     {
      "id": "tr_outposts",
      "side": "turkish",
-     "name_el": "Οθωμανικές προφυλακές",
+     "name_en": "Ottoman outposts",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.345,
@@ -797,7 +803,7 @@
       "achladochori",
       "ampeleies"
      ],
-     "desc_el": "Στις 7:00 της 19ης ξεκίνησε από τη Σκύδρα ανατολικά, μέσα από το Δροσερό και το Αχλαδοχώρι, και στις 13:30 έπιασε επαφή στις Αμπελιές."
+     "desc_en": "At 7:00 on the 19th it set out eastwards from Skydra, by way of Drosero and Achladochori, and at 13:30 made contact at Ampelies."
     },
     {
      "unit": "gr_4div",
@@ -808,7 +814,7 @@
       "mylotopos",
       "axos"
      ],
-     "desc_el": "Ξεκίνησε από τον Άγιο Γεώργιο, συγκεντρώθηκε στον Μυλότοπο και πήρε την Αξό, βορειοδυτικά των Γιαννιτσών."
+     "desc_en": "It set out from Agios Georgios, concentrated at Mylotopos and took Axos, north-west of Giannitsa."
     },
     {
      "unit": "gr_2div",
@@ -819,7 +825,7 @@
       "karyotissa_old",
       "melissi_bridge"
      ],
-     "desc_el": "Από τα Εσώβαλτα η εμπροσθοφυλακή δέχτηκε πυρά στις 9:00 από την Καρυώτισσα και απώθησε το οθωμανικό πεζικό ως τη γέφυρα της Μπάλτζας στον Άσπρο."
+     "desc_en": "From Esovalta the advance guard came under fire at 9:00 from Karyotissa and drove the Ottoman infantry back to the Baltza bridge on the Aspros."
     },
     {
      "unit": "gr_3div",
@@ -829,7 +835,7 @@
       "agios_loukas",
       "melissi"
      ],
-     "desc_el": "Από τον Άγιο Λουκά προχώρησε στη Μπάλτζα (Μελίσσι)· το τάγμα Ι/12 πήρε άθικτη τη γέφυρα, αλλά το οθωμανικό πυροβολικό χτυπούσε κάθε πέρασμα."
+     "desc_en": "From Agios Loukas it advanced to Baltza (Melissi); Battalion I/12 took the bridge intact, but the Ottoman artillery swept every crossing."
     },
     {
      "unit": "tr_outposts",
@@ -849,7 +855,7 @@
        40.79
       ]
      ],
-     "desc_el": "Αφού πυροβόλησαν στις 9:00 από την Καρυώτισσα, οι προφυλακές απωθήθηκαν πέρα από τη γέφυρα της Μπάλτζας, στα υψώματα δυτικά των Γιαννιτσών."
+     "desc_en": "After firing at 9:00 from Karyotissa, the outposts were driven back beyond the Baltza bridge, to the heights west of Giannitsa."
     }
    ],
    "lines": [
@@ -899,13 +905,13 @@
   {
    "date_os": "1912-10-19",
    "time": "14:30",
-   "title_el": "Η επίθεση στον Πενταπλάτανο",
-   "text_el": "Από τις 14:30 η 4η Μεραρχία χτύπησε με το 8ο και το 9ο Σύνταγμα τη βορειοδυτική άκρη των Γιαννιτσών και με το 11ο πήρε τα υψώματα του Πενταπλατάνου. Η 6η επιτέθηκε από τις Αμπελιές· όταν έπεσαν ο διοικητής του 18ου Συντάγματος και ένας διοικητής τάγματος, ο αντισυνταγματάρχης Διονύσιος Παπαδόπουλος μάζεψε τους άνδρες και τους οδήγησε ως τις θέσεις του οθωμανικού πυροβολικού. Από τις 15:00 η 2η και η 3η πέρασαν τη γέφυρα της Μπάλτζας. Στις 18:00 οθωμανική αντεπίθεση χτύπησε το ακάλυπτο δεξί του 8ου Συντάγματος, αλλά το τάγμα ΙΙΙ/8 την απέκρουσε. Τη νύχτα έπεσε χαλάζι. Η 1η Μεραρχία έφτασε στην Καρυώτισσα· νότια της λίμνης η 7η και το ιππικό έμειναν στον Γιδά και οι εύζωνοι στον Πλάτανο.",
+   "title_en": "The attack at Pentaplatanos",
+   "text_en": "From 14:30 the 4th Division struck the north-western edge of Giannitsa with the 8th and 9th Regiments and with the 11th took the Pentaplatanos heights. The 6th attacked from Ampelies; when the commander of the 18th Regiment and one battalion commander fell, Lieutenant Colonel Dionysios Papadopoulos rallied the men and led them as far as the positions of the Ottoman artillery. From 15:00 the 2nd and 3rd crossed the Baltza bridge. At 18:00 an Ottoman counter-attack struck the exposed right of the 8th Regiment, but Battalion III/8 repulsed it. During the night hail fell. The 1st Division reached Karyotissa; south of the lake the 7th and the cavalry remained at Gidas and the Evzones at Platanos.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Διάδοχος)",
+     "name_en": "HQ (Crown Prince)",
      "type": "hq",
      "echelon": "army",
      "lon": 22.318,
@@ -915,7 +921,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.378,
@@ -925,7 +931,7 @@
     {
      "id": "gr_11rgt",
      "side": "greek",
-     "name_el": "11ο Σύνταγμα",
+     "name_en": "11th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "pentaplatano_heights",
@@ -934,7 +940,7 @@
     {
      "id": "gr_III8",
      "side": "greek",
-     "name_el": "Τάγμα ΙΙΙ/8",
+     "name_en": "Bn III/8",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.381,
@@ -944,7 +950,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.39,
@@ -954,7 +960,7 @@
     {
      "id": "gr_9evz",
      "side": "greek",
-     "name_el": "9ο Τάγμα Ευζώνων",
+     "name_en": "9th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.398,
@@ -964,7 +970,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.374,
@@ -974,7 +980,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "melissi_bridge",
@@ -983,7 +989,7 @@
     {
      "id": "gr_art",
      "side": "greek",
-     "name_el": "Ελληνικό πυροβολικό",
+     "name_en": "Greek artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.344,
@@ -993,7 +999,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "karyotissa_old",
@@ -1002,7 +1008,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "alexandreia",
@@ -1011,7 +1017,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "at": "alexandreia",
@@ -1020,7 +1026,7 @@
     {
      "id": "gr_konst",
      "side": "greek",
-     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "name_en": "Konstantinopoulos Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "platanos",
@@ -1029,7 +1035,7 @@
     {
      "id": "tr_14div",
      "side": "turkish",
-     "name_el": "14η Μεραρχία (Σερρών)",
+     "name_en": "14th (Serres) Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "hill_west",
@@ -1038,7 +1044,7 @@
     {
      "id": "tr_katerini",
      "side": "turkish",
-     "name_el": "Απόσπ. Κατερίνης",
+     "name_en": "Katerini Det.",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.388,
@@ -1048,7 +1054,7 @@
     {
      "id": "tr_penta",
      "side": "turkish",
-     "name_el": "Σύνταγμα Πενταπλατάνου",
+     "name_en": "Pentaplatanos Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.426,
@@ -1058,7 +1064,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Οθωμανικό πυροβολικό",
+     "name_en": "Ottoman artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "cemetery",
@@ -1080,7 +1086,7 @@
        40.803
       ]
      ],
-     "desc_el": "Από τις 14:30 χτύπησε από την Αξό με το 8ο και το 9ο Σύνταγμα τη βορειοδυτική άκρη των Γιαννιτσών, προς το νεκροταφείο."
+     "desc_en": "From 14:30 it struck from Axos with the 8th and 9th Regiments at the north-western edge of Giannitsa, towards the cemetery."
     },
     {
      "unit": "gr_11rgt",
@@ -1096,7 +1102,7 @@
        40.826
       ]
      ],
-     "desc_el": "Από τις 14:30 το 11ο Σύνταγμα της 4ης Μεραρχίας επιτέθηκε στα υψώματα του Πενταπλατάνου και τα κατέλαβε."
+     "desc_en": "From 14:30 the 11th Regiment of the 4th Division attacked the Pentaplatanos heights and captured them."
     },
     {
      "unit": "gr_6div",
@@ -1106,7 +1112,7 @@
       "ampeleies",
       "pentaplatano_heights"
      ],
-     "desc_el": "Επιτέθηκε από τις Αμπελιές προς τον Πενταπλάτανο· όταν έπεσε ο διοικητής του 18ου, ο αντισυνταγματάρχης Παπαδόπουλος οδήγησε τους άνδρες ως το οθωμανικό πυροβολικό."
+     "desc_en": "It attacked from Ampelies towards Pentaplatanos; when the commander of the 18th fell, Lieutenant Colonel Papadopoulos led the men as far as the Ottoman artillery."
     },
     {
      "unit": "gr_2div",
@@ -1126,7 +1132,7 @@
        40.784
       ]
      ],
-     "desc_el": "Από τις 15:00 η μεραρχία πέρασε τη γέφυρα της Μπάλτζας στην ανατολική όχθη του Άσπρου."
+     "desc_en": "From 15:00 the division crossed the Baltza bridge to the eastern bank of the Aspros."
     },
     {
      "unit": "gr_1div",
@@ -1136,7 +1142,7 @@
       "zervochori",
       "karyotissa_old"
      ],
-     "desc_el": "Η 1η Μεραρχία, εφεδρεία της Στρατιάς, προχώρησε από το Ζερβοχώρι και έφτασε στην Καρυώτισσα."
+     "desc_en": "The 1st Division, the Army reserve, advanced from Zervochori and reached Karyotissa."
     },
     {
      "unit": "tr_14div",
@@ -1152,7 +1158,7 @@
        40.797
       ]
      ],
-     "desc_el": "Στις 18:00 οθωμανική αντεπίθεση χτύπησε από τα υψώματα δυτικά της πόλης το ακάλυπτο δεξί του 8ου Συντάγματος, αλλά το τάγμα ΙΙΙ/8 την απέκρουσε."
+     "desc_en": "At 18:00 an Ottoman counter-attack from the heights west of the town struck the exposed right of the 8th Regiment, but Battalion III/8 repulsed it."
     },
     {
      "unit": "gr_7div",
@@ -1162,7 +1168,7 @@
       "niselio",
       "alexandreia"
      ],
-     "desc_el": "Από τη γέφυρα του Νησελίου η μεραρχία προχώρησε στον Γιδά, νότια της λίμνης, και έμεινε εκεί."
+     "desc_en": "From the Niseli bridge the division advanced to Gidas, south of the lake, and remained there."
     },
     {
      "unit": "gr_cav",
@@ -1172,7 +1178,7 @@
       "veroia",
       "alexandreia"
      ],
-     "desc_el": "Η Ταξιαρχία Ιππικού κατέβηκε από τη Βέροια στον Γιδά και έμεινε εκεί μαζί με την 7η Μεραρχία."
+     "desc_en": "The Cavalry Brigade came down from Veria to Gidas and remained there together with the 7th Division."
     },
     {
      "unit": "gr_konst",
@@ -1182,7 +1188,7 @@
       "loutros",
       "platanos"
      ],
-     "desc_el": "Οι εύζωνοι προχώρησαν από τον Λουτρό στον Πλάτανο, όπου μάζευαν υλικά για να γεφυρώσουν τον Λουδία."
+     "desc_en": "The Evzones advanced from Loutros to Platanos, where they collected materials to bridge the Loudias."
     }
    ],
    "lines": [
@@ -1256,13 +1262,13 @@
   {
    "date_os": "1912-10-20",
    "time": "06:30",
-   "title_el": "Η έφοδος της αυγής",
-   "text_el": "Μετά τη νύχτα της καταιγίδας το πυροβολικό άνοιξε πυρ με το φως, και στις 6:30 η 4η Μεραρχία επιτέθηκε με τα τρία συντάγματά της στη βορειοδυτική άκρη της πόλης. Γύρω στις 8 το 9ο Τάγμα Ευζώνων της 6ης Μεραρχίας όρμησε με τη λόγχη στο νεκροταφείο και κυρίευσε μια οθωμανική πυροβολαρχία· η αριστερή πτέρυγα της 6ης ανέτρεψε το άκρο δεξιό της οθωμανικής γραμμής και απείλησε τα νώτα της. Η 2η Μεραρχία χτυπούσε τη δυτική άκρη με το 3ο και το 7ο Σύνταγμα, ενώ η 3η, με το 10ο και το 6ο, προχωρούσε αργά μέσα στα έλη νότια της πόλης, κάτω από δυνατή βροχή. Από τις 9 η οθωμανική γραμμή άρχισε να λυγίζει.",
+   "title_en": "The dawn assault",
+   "text_en": "After the night of the storm the artillery opened fire with the daylight, and at 6:30 the 4th Division attacked with its three regiments the north-western edge of the town. Around 8 the 9th Evzone Battalion of the 6th Division charged the cemetery with the bayonet and captured an Ottoman battery; the left wing of the 6th overthrew the extreme right of the Ottoman line and threatened its rear. The 2nd Division struck the western edge with the 3rd and 7th Regiments, while the 3rd, with the 10th and 6th, advanced slowly through the marshes south of the town, in heavy rain. From 9 the Ottoman line began to give way.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Διάδοχος)",
+     "name_en": "HQ (Crown Prince)",
      "type": "hq",
      "echelon": "army",
      "lon": 22.318,
@@ -1272,7 +1278,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.384,
@@ -1282,7 +1288,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "pentaplatano_heights",
@@ -1291,7 +1297,7 @@
     {
      "id": "gr_9evz",
      "side": "greek",
-     "name_el": "9ο Τάγμα Ευζώνων",
+     "name_en": "9th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.398,
@@ -1301,7 +1307,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.379,
@@ -1311,7 +1317,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.381,
@@ -1321,7 +1327,7 @@
     {
      "id": "gr_art",
      "side": "greek",
-     "name_el": "Ελληνικό πυροβολικό",
+     "name_en": "Greek artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.352,
@@ -1331,7 +1337,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "karyotissa_old",
@@ -1340,7 +1346,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "alexandreia",
@@ -1349,7 +1355,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "at": "alexandreia",
@@ -1358,7 +1364,7 @@
     {
      "id": "gr_konst",
      "side": "greek",
-     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "name_en": "Konstantinopoulos Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "platanos",
@@ -1367,7 +1373,7 @@
     {
      "id": "tr_14div",
      "side": "turkish",
-     "name_el": "14η Μεραρχία (Σερρών)",
+     "name_en": "14th (Serres) Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "hill_west",
@@ -1376,7 +1382,7 @@
     {
      "id": "tr_katerini",
      "side": "turkish",
-     "name_el": "Απόσπ. Κατερίνης",
+     "name_en": "Katerini Det.",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.394,
@@ -1386,7 +1392,7 @@
     {
      "id": "tr_penta",
      "side": "turkish",
-     "name_el": "Σύνταγμα Πενταπλατάνου",
+     "name_en": "Pentaplatanos Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.426,
@@ -1396,7 +1402,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Οθωμανικό πυροβολικό",
+     "name_en": "Ottoman artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "cemetery",
@@ -1418,7 +1424,7 @@
        40.799
       ]
      ],
-     "desc_el": "Στις 6:30, μετά τη νύχτα της καταιγίδας, η μεραρχία επιτέθηκε με τα τρία συντάγματά της στη βορειοδυτική άκρη της πόλης, προς το νεκροταφείο."
+     "desc_en": "At 6:30, after the night of the storm, the division attacked with its three regiments the north-western edge of the town, towards the cemetery."
     },
     {
      "unit": "gr_9evz",
@@ -1434,7 +1440,7 @@
        40.801
       ]
      ],
-     "desc_el": "Γύρω στις 8:00 το τάγμα όρμησε με τη λόγχη από τα υψώματα του Πενταπλατάνου στο νεκροταφείο των Γιαννιτσών και κυρίευσε μια οθωμανική πυροβολαρχία."
+     "desc_en": "Around 8:00 the battalion charged with the bayonet from the Pentaplatanos heights to the Giannitsa cemetery and captured an Ottoman battery."
     },
     {
      "unit": "gr_6div",
@@ -1444,7 +1450,7 @@
       "pentaplatano_heights",
       "pentaplatano"
      ],
-     "desc_el": "Η αριστερή πτέρυγα της 6ης ανέτρεψε το άκρο δεξιό της οθωμανικής γραμμής προς τον Πενταπλάτανο και απείλησε τα νώτα της."
+     "desc_en": "The left wing of the 6th overthrew the extreme right of the Ottoman line towards Pentaplatanos and threatened its rear."
     },
     {
      "unit": "gr_2div",
@@ -1460,7 +1466,7 @@
        40.792
       ]
      ],
-     "desc_el": "Η 2η χτυπούσε τη δυτική άκρη της πόλης με το 3ο και το 7ο Σύνταγμα· από τις 9:00 η οθωμανική γραμμή άρχισε να λυγίζει."
+     "desc_en": "The 2nd struck the western edge of the town with the 3rd and 7th Regiments; from 9:00 the Ottoman line began to give way."
     },
     {
      "unit": "gr_3div",
@@ -1476,7 +1482,7 @@
        40.779
       ]
      ],
-     "desc_el": "Η 3η, με το 10ο και το 6ο Σύνταγμα, προχωρούσε αργά από τη Μπάλτζα μέσα στα έλη νότια της πόλης, κάτω από δυνατή βροχή."
+     "desc_en": "The 3rd, with the 10th and 6th Regiments, advanced slowly from Baltza through the marshes south of the town, in heavy rain."
     }
    ],
    "lines": [
@@ -1547,13 +1553,13 @@
   {
    "date_os": "1912-10-20",
    "time": "11:00",
-   "title_el": "Η είσοδος στα Γιαννιτσά",
-   "text_el": "Γύρω στις 10 οι Οθωμανοί, φοβούμενοι την κύκλωση από τον βορρά, υποχώρησαν άτακτα μέσα από το Τσαουσλή προς τις γέφυρες του Αξιού και τη Θεσσαλονίκη· μια μικρότερη ομάδα τράπηκε προς τη Δοϊράνη. Στις 11 ελληνικά συντάγματα μπήκαν στα Γιαννιτσά και αιχμαλώτισαν έναν λόχο με τους αξιωματικούς του, 3 πυροβόλα, 2 πολυβόλα και 2 σημαίες· πίσω τους μπήκε και ο διάδοχος. Το 9ο Τάγμα Ευζώνων προχώρησε 2 χλμ. ανατολικά και πήρε άλλα 4 πυροβόλα, η 6η Μεραρχία κατέλαβε τον Πενταπλάτανο και η 3η συνέχισε προς το Τσεκρέ. Στη 1 το μεσημέρι η 1η Μεραρχία διατάχθηκε να καταδιώξει, αλλά τα τμήματα που είχαν στριμωχτεί μπροστά στην πόλη της έκλειναν τον δρόμο.",
+   "title_en": "The entry into Giannitsa",
+   "text_en": "Around 10 the Ottomans, fearing encirclement from the north, retreated in disorder by way of Tsaousli towards the Vardar bridges and Thessaloniki; a smaller group fled towards Doiran. At 11 Greek regiments entered Giannitsa and captured a company with its officers, 3 guns, 2 machine guns and 2 colours; the Crown Prince entered behind them. The 9th Evzone Battalion advanced 2 km east and took another 4 guns, the 6th Division captured Pentaplatanos and the 3rd carried on towards Tsekre. At 1 in the afternoon the 1st Division was ordered to pursue, but the units crowded in front of the town blocked its way.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Διάδοχος)",
+     "name_en": "HQ (Crown Prince)",
      "type": "hq",
      "echelon": "army",
      "at": "giannitsa",
@@ -1562,7 +1568,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.405,
@@ -1572,7 +1578,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.404,
@@ -1582,7 +1588,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "pentaplatano",
@@ -1591,7 +1597,7 @@
     {
      "id": "gr_9evz",
      "side": "greek",
-     "name_el": "9ο Τάγμα Ευζώνων",
+     "name_en": "9th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.436,
@@ -1601,7 +1607,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.428,
@@ -1611,7 +1617,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.385,
@@ -1621,7 +1627,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "alexandreia",
@@ -1630,7 +1636,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "at": "alexandreia",
@@ -1639,7 +1645,7 @@
     {
      "id": "gr_konst",
      "side": "greek",
-     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "name_en": "Konstantinopoulos Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "platanos",
@@ -1648,7 +1654,7 @@
     {
      "id": "tr_14div",
      "side": "turkish",
-     "name_el": "14η Μεραρχία (Σερρών)",
+     "name_en": "14th (Serres) Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.462,
@@ -1658,7 +1664,7 @@
     {
      "id": "tr_katerini",
      "side": "turkish",
-     "name_el": "Απόσπ. Κατερίνης",
+     "name_en": "Katerini Det.",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.47,
@@ -1668,7 +1674,7 @@
     {
      "id": "tr_penta",
      "side": "turkish",
-     "name_el": "Σύνταγμα Πενταπλατάνου",
+     "name_en": "Pentaplatanos Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.455,
@@ -1686,7 +1692,7 @@
       "mesiano",
       "axios_bridges"
      ],
-     "desc_el": "Γύρω στις 10:00, φοβούμενη την κύκλωση από τον βορρά, η μεραρχία υποχώρησε άτακτα από τα Γιαννιτσά μέσα από το Τσαουσλή προς τις γέφυρες του Αξιού."
+     "desc_en": "Around 10:00, fearing encirclement from the north, the division retreated in disorder from Giannitsa by way of Tsaousli towards the Vardar bridges."
     },
     {
      "unit": "tr_penta",
@@ -1702,7 +1708,7 @@
        40.79
       ]
      ],
-     "desc_el": "Το σύνταγμα εγκατέλειψε τις θέσεις του γύρω από τον Πενταπλάτανο και υποχώρησε νοτιοανατολικά, προς το Τσαουσλή."
+     "desc_en": "The regiment abandoned its positions around Pentaplatanos and retreated south-east, towards Tsaousli."
     },
     {
      "unit": "tr_katerini",
@@ -1718,7 +1724,7 @@
        40.87
       ]
      ],
-     "desc_el": "Από το βόρειο άκρο της γραμμής το απόσπασμα τράπηκε βορειοανατολικά, πέρα από το Τσαουσλή."
+     "desc_en": "From the northern end of the line the detachment fled north-east, beyond Tsaousli."
     },
     {
      "unit": "gr_9evz",
@@ -1734,7 +1740,7 @@
        40.796
       ]
      ],
-     "desc_el": "Μετά την είσοδο στην πόλη το τάγμα προχώρησε 2 χλμ. ανατολικά από το νεκροταφείο και πήρε άλλα 4 πυροβόλα."
+     "desc_en": "After the entry into the town the battalion advanced 2 km east of the cemetery and took another 4 guns."
     },
     {
      "unit": "gr_3div",
@@ -1750,7 +1756,7 @@
        40.7518
       ]
      ],
-     "desc_el": "Η 3η Μεραρχία συνέχισε ανατολικά, νότια της πόλης, προς το Τσεκρέ (Παραλίμνη)."
+     "desc_en": "The 3rd Division carried on eastwards, south of the town, towards Tsekre (Paralimni)."
     },
     {
      "unit": "gr_2div",
@@ -1766,7 +1772,7 @@
        40.789
       ]
      ],
-     "desc_el": "Στις 11:00 μπήκε στα Γιαννιτσά, όπου πιάστηκαν ένας λόχος, 3 πυροβόλα, 2 πολυβόλα και 2 σημαίες, και καταδίωξε ανατολικά της πόλης."
+     "desc_en": "At 11:00 it entered Giannitsa, where one company, 3 guns, 2 machine guns and 2 colours were taken, and pursued east of the town."
     }
    ],
    "lines": [],
@@ -1786,14 +1792,14 @@
   {
    "date_os": "1912-10-20",
    "time": "13:00",
-   "time_el": "αυγή – απόγευμα",
-   "title_el": "Η νότια λαβίδα αργεί",
-   "text_el": "Στις 19 Οκτωβρίου η 7η Μεραρχία και το ιππικό είχαν μείνει στον Γιδά, ενώ οι εύζωνοι του Κωνσταντινόπουλου μάζευαν στον Πλάτανο υλικά για να γεφυρώσουν τον Λουδία στο πέρασμα Τρικάλων–Κυμίνων. Την αυγή της 20ής περίπου 3.000 Οθωμανοί από το Κιρτζιλάρ συγκρούστηκαν με την 7η στις γέφυρες του Λουδία (Καρά Ασμάκ). Η μεραρχία αντεπιτέθηκε· οι αμυνόμενοι έφυγαν με τρένο χωρίς να ανατινάξουν τη ναρκοθετημένη γέφυρα, και η 7η σχημάτισε προγεφύρωμα στο Κιρτζιλάρ. Οι εύζωνοι πέρασαν τον Λουδία το μεσημέρι και έφτασαν ως τα Κύμινα, αλλά όχι εγκαίρως στον Αξιό. Έτσι οι Οθωμανοί από τα Γιαννιτσά πέρασαν το ποτάμι στο Τόψιν και έκαψαν πίσω τους την ξύλινη οδική γέφυρα.",
+   "time_en": "dawn – afternoon",
+   "title_en": "The southern pincer is late",
+   "text_en": "On 19 October the 7th Division and the cavalry had remained at Gidas, while Konstantinopoulos's Evzones were collecting materials at Platanos to bridge the Loudias at the Trikala–Kymina crossing. At dawn on the 20th about 3,000 Ottomans from Kirtzilar clashed with the 7th at the bridges of the Loudias (Kara Asmak). The division counter-attacked; the defenders escaped by train without blowing the mined bridge, and the 7th formed a bridgehead at Kirtzilar. The Evzones crossed the Loudias at midday and reached as far as Kymina, but not in time to the Vardar. So the Ottomans from Giannitsa crossed the river at Topsin and burned the wooden road bridge behind them.",
    "units": [
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "adendro",
@@ -1802,7 +1808,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "at": "alexandreia",
@@ -1811,7 +1817,7 @@
     {
      "id": "gr_konst",
      "side": "greek",
-     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "name_en": "Konstantinopoulos Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kymina",
@@ -1820,7 +1826,7 @@
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Διάδοχος)",
+     "name_en": "HQ (Crown Prince)",
      "type": "hq",
      "echelon": "army",
      "at": "giannitsa",
@@ -1829,7 +1835,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "giannitsa",
@@ -1838,7 +1844,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.404,
@@ -1848,7 +1854,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "paralimni",
@@ -1857,7 +1863,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.385,
@@ -1867,7 +1873,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "pentaplatano",
@@ -1876,7 +1882,7 @@
     {
      "id": "tr_kirtzilar",
      "side": "turkish",
-     "name_el": "Φρουρά Κιρτζιλάρ",
+     "name_en": "Kirtzilar garrison",
      "type": "infantry",
      "echelon": "detachment",
      "at": "gefyra",
@@ -1885,7 +1891,7 @@
     {
      "id": "tr_14div",
      "side": "turkish",
-     "name_el": "14η Μεραρχία (Σερρών)",
+     "name_en": "14th (Serres) Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "axios_bridges",
@@ -1894,7 +1900,7 @@
     {
      "id": "tr_reserve",
      "side": "turkish",
-     "name_el": "Εφεδρεία Θεσσαλονίκης",
+     "name_en": "Thessaloniki reserve",
      "type": "infantry",
      "echelon": "group",
      "at": "gefyra",
@@ -1912,7 +1918,7 @@
       "loudias_bridges",
       "adendro"
      ],
-     "desc_el": "Την αυγή της 20ής ξεκίνησε από τον Γιδά, συγκρούστηκε με τους Οθωμανούς στις γέφυρες του Λουδία, αντεπιτέθηκε και σχημάτισε προγεφύρωμα στο Κιρτζιλάρ."
+     "desc_en": "At dawn on the 20th it set out from Gidas, clashed with the Ottomans at the Loudias bridges, counter-attacked and formed a bridgehead at Kirtzilar."
     },
     {
      "unit": "tr_kirtzilar",
@@ -1922,7 +1928,7 @@
       "adendro",
       "gefyra"
      ],
-     "desc_el": "Μετά την ελληνική αντεπίθεση οι αμυνόμενοι έφυγαν με τρένο από το Κιρτζιλάρ προς το Τόψιν, χωρίς να ανατινάξουν τη ναρκοθετημένη γέφυρα."
+     "desc_en": "After the Greek counter-attack the defenders escaped by train from Kirtzilar towards Topsin, without blowing the mined bridge."
     },
     {
      "unit": "gr_konst",
@@ -1934,7 +1940,7 @@
       "loudias_ford",
       "kymina"
      ],
-     "desc_el": "Από τον Πλάτανο οι εύζωνοι πέρασαν τον Λουδία το μεσημέρι στο πέρασμα Τρικάλων–Κυμίνων και έφτασαν στα Κύμινα, αλλά όχι εγκαίρως στον Αξιό."
+     "desc_en": "From Platanos the Evzones crossed the Loudias at midday at the Trikala–Kymina crossing and reached Kymina, but not in time to the Vardar."
     },
     {
      "unit": "tr_14div",
@@ -1945,7 +1951,7 @@
       "axios_bridges",
       "gefyra"
      ],
-     "desc_el": "Οι Οθωμανοί από τα Γιαννιτσά πέρασαν από το Τσαουσλή τον Αξιό στο Τόψιν και έκαψαν πίσω τους την ξύλινη οδική γέφυρα."
+     "desc_en": "The Ottomans from Giannitsa passed by way of Tsaousli, crossed the Vardar at Topsin and burned the wooden road bridge behind them."
     }
    ],
    "lines": [],
@@ -1966,14 +1972,14 @@
   },
   {
    "date_os": "1912-10-24",
-   "time_el": "21–24 Οκτωβρίου",
-   "title_el": "Τρεις μέρες στις γέφυρες",
-   "text_el": "Ύστερα από δεκαπέντε μέρες πορείας και μαχών, ο Κωνσταντίνος άφησε τον στρατό να ξεκουραστεί τρεις μέρες γύρω από τα Γιαννιτσά· το στρατηγείο πήγε στον Γιδά. Ο Βενιζέλος πίεζε, γιατί οι Βούλγαροι κατέβαιναν από τις Σέρρες. Οι μηχανικοί επισκεύαζαν τις γέφυρες του Λουδία και τη σιδηροδρομική γέφυρα του Αξιού στο Τόψιν, που είχε πάθει ζημιές αλλά δεν είχε ανατιναχτεί. Απέναντι, στην ανατολική όχθη, περίπου 15.000 πεινασμένοι Οθωμανοί έσκαβαν χαρακώματα, ενώ οι λιποταξίες πλήθαιναν. Στις 24 Οκτωβρίου ετοιμάστηκε η γέφυρα στην Κουλακιά (Χαλάστρα): πέρασαν πρώτοι τα δύο τάγματα ευζώνων του Κωνσταντινόπουλου, η Ταξιαρχία Ιππικού και μέρος της 7ης Μεραρχίας.",
+   "time_en": "21–24 October",
+   "title_en": "Three days at the bridges",
+   "text_en": "After fifteen days of marching and fighting, Constantine let the army rest for three days around Giannitsa; headquarters went to Gidas. Venizelos was pressing, because the Bulgarians were coming down from Serres. The engineers repaired the Loudias bridges and the Vardar railway bridge at Topsin, which had been damaged but not blown up. Opposite, on the eastern bank, about 15,000 hungry Ottomans were digging trenches, while desertions multiplied. On 24 October the bridge at Koulakia (Chalastra) was ready: the two Evzone battalions of Konstantinopoulos, the Cavalry Brigade and part of the 7th Division crossed first.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Διάδοχος)",
+     "name_en": "HQ (Crown Prince)",
      "type": "hq",
      "echelon": "army",
      "at": "alexandreia",
@@ -1982,7 +1988,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "giannitsa",
@@ -1991,7 +1997,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "giannitsa",
@@ -2000,7 +2006,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "paralimni",
@@ -2009,7 +2015,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "giannitsa",
@@ -2018,7 +2024,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "chalastra",
@@ -2027,7 +2033,7 @@
     {
      "id": "gr_konst",
      "side": "greek",
-     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "name_en": "Konstantinopoulos Det.",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.775,
@@ -2037,7 +2043,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "lon": 22.77,
@@ -2047,7 +2053,7 @@
     {
      "id": "tr_army",
      "side": "turkish",
-     "name_el": "Στρατός Χασάν Ταχσίν",
+     "name_en": "Hasan Tahsin's army",
      "type": "infantry",
      "echelon": "corps",
      "lon": 22.712,
@@ -2074,7 +2080,7 @@
        40.648
       ]
      ],
-     "desc_el": "Στις 24 Οκτωβρίου τα δύο τάγματα ευζώνων πέρασαν πρώτα τον Αξιό στη γέφυρα της Κουλακιάς (Χαλάστρα) και προχώρησαν προς το Τεκελί."
+     "desc_en": "On 24 October the two Evzone battalions were the first to cross the Vardar at the Koulakia (Chalastra) bridge and advanced towards Tekeli."
     },
     {
      "unit": "gr_cav",
@@ -2094,7 +2100,7 @@
        40.662
       ]
      ],
-     "desc_el": "Από τον Γιδά η Ταξιαρχία Ιππικού πέρασε στις 24 Οκτωβρίου τον Αξιό στην Κουλακιά, μαζί με τους ευζώνους, προς το Τεκελί."
+     "desc_en": "From Gidas the Cavalry Brigade crossed the Vardar at Koulakia on 24 October, together with the Evzones, towards Tekeli."
     },
     {
      "unit": "gr_7div",
@@ -2104,7 +2110,7 @@
       "adendro",
       "chalastra"
      ],
-     "desc_el": "Από το Κιρτζιλάρ μέρος της 7ης Μεραρχίας κινήθηκε στην Κουλακιά και πέρασε τη νέα γέφυρα στις 24 Οκτωβρίου."
+     "desc_en": "From Kirtzilar part of the 7th Division moved to Koulakia and crossed the new bridge on 24 October."
     }
    ],
    "lines": [
@@ -2143,13 +2149,13 @@
   {
    "date_os": "1912-10-25",
    "time": "16:30",
-   "title_el": "Το πέρασμα του Αξιού στο Τόψιν",
-   "text_el": "Στις 25 Οκτωβρίου ο κύριος όγκος πέρασε τον Αξιό: η 2η, η 3η και η 4η Μεραρχία από τη σιδηροδρομική γέφυρα στο Τόψιν, η 1η λίγο νοτιότερα και το υπόλοιπο της 7ης στην Κουλακιά. Οι Οθωμανοί είχαν ήδη αποσυρθεί πίσω από τον Γαλλικό, στους λόφους μπροστά στη Θεσσαλονίκη. Ο στρατός πιάστηκε στη γραμμή Τεκελί (Σίνδος)–Βαθύλακκος και το στρατηγείο εγκαταστάθηκε στο Τόψιν. Στις 16:30 ειδικό τρένο έφερε στο Τεκελί, όπου στάθμευαν οι εύζωνοι, γράμμα του Χασάν Ταχσίν· στις 18:00 οι πρόξενοι των Μεγάλων Δυνάμεων και ο Σεφίκ πασάς ζήτησαν να αποσυρθεί ο οθωμανικός στρατός ένοπλος στο Καραμπουρνού. Ο Κωνσταντίνος απαίτησε την παράδοση του στρατού και της πόλης.",
+   "title_en": "The crossing of the Vardar at Topsin",
+   "text_en": "On 25 October the main body crossed the Vardar: the 2nd, 3rd and 4th Divisions by the railway bridge at Topsin, the 1st a little further south and the rest of the 7th at Koulakia. The Ottomans had already withdrawn behind the Gallikos, to the hills in front of Thessaloniki. The army halted on the Tekeli (Sindos)–Vathylakkos line and headquarters was established at Topsin. At 16:30 a special train brought to Tekeli, where the Evzones were halted, a letter from Hasan Tahsin; at 18:00 the consuls of the Great Powers and Şefik Pasha asked for the Ottoman army to withdraw under arms to Karaburnu. Constantine demanded the surrender of the army and the city.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Διάδοχος)",
+     "name_en": "HQ (Crown Prince)",
      "type": "hq",
      "echelon": "army",
      "at": "gefyra",
@@ -2158,7 +2164,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "vathylakkos",
@@ -2167,7 +2173,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.735,
@@ -2177,7 +2183,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.752,
@@ -2187,7 +2193,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.77,
@@ -2197,7 +2203,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.785,
@@ -2207,7 +2213,7 @@
     {
      "id": "gr_konst",
      "side": "greek",
-     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "name_en": "Konstantinopoulos Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "sindos",
@@ -2216,7 +2222,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "lon": 22.722,
@@ -2226,7 +2232,7 @@
     {
      "id": "tr_army",
      "side": "turkish",
-     "name_el": "Στρατός Χασάν Ταχσίν",
+     "name_en": "Hasan Tahsin's army",
      "type": "infantry",
      "echelon": "corps",
      "lon": 22.936,
@@ -2244,7 +2250,7 @@
       "gefyra",
       "vathylakkos"
      ],
-     "desc_el": "Στις 25 Οκτωβρίου η 2η πέρασε τον Αξιό από τη σιδηροδρομική γέφυρα στο Τόψιν και πιάστηκε στον Βαθύλακκο."
+     "desc_en": "On 25 October the 2nd crossed the Vardar by the railway bridge at Topsin and halted at Vathylakkos."
     },
     {
      "unit": "gr_4div",
@@ -2264,7 +2270,7 @@
        40.742
       ]
      ],
-     "desc_el": "Η 4η πέρασε τον Αξιό στο Τόψιν στις 25 Οκτωβρίου και πήρε θέση στη γραμμή Τεκελί–Βαθύλακκος."
+     "desc_en": "The 4th crossed the Vardar at Topsin on 25 October and took up position on the Tekeli–Vathylakkos line."
     },
     {
      "unit": "gr_3div",
@@ -2284,7 +2290,7 @@
        40.718
       ]
      ],
-     "desc_el": "Η 3η πέρασε τη σιδηροδρομική γέφυρα του Τόψιν στις 25 Οκτωβρίου και προχώρησε ανατολικά της."
+     "desc_en": "The 3rd crossed the Topsin railway bridge on 25 October and advanced east of it."
     },
     {
      "unit": "gr_7div",
@@ -2300,7 +2306,7 @@
        40.655
       ]
      ],
-     "desc_el": "Το υπόλοιπο της 7ης πέρασε τον Αξιό στην Κουλακιά και προχώρησε προς το Τεκελί."
+     "desc_en": "The rest of the 7th crossed the Vardar at Koulakia and advanced towards Tekeli."
     },
     {
      "unit": "tr_army",
@@ -2320,7 +2326,7 @@
        40.697
       ]
      ],
-     "desc_el": "Ο οθωμανικός στρατός είχε ήδη αποσυρθεί από την όχθη του Αξιού πίσω από τον Γαλλικό, στους λόφους μπροστά στη Θεσσαλονίκη."
+     "desc_en": "The Ottoman army had already withdrawn from the bank of the Vardar behind the Gallikos, to the hills in front of Thessaloniki."
     }
    ],
    "lines": [
@@ -2367,13 +2373,13 @@
   {
    "date_os": "1912-10-26",
    "time": "23:00",
-   "title_el": "Η παράδοση της Θεσσαλονίκης",
-   "text_el": "Στις 5 το πρωί της 26ης οι Οθωμανοί απεσταλμένοι ζήτησαν να κρατήσουν 5.000–6.000 ένοπλους· ο Δούσμανης και ο Μεταξάς αρνήθηκαν και ο στρατός προχώρησε. Η 2η Μεραρχία ξεκίνησε στις 6:30 από τον Βαθύλακκο για να κυκλώσει την πόλη από τον βορρά προς τη Δρυμίγκλαβα, οι εύζωνοι βάδισαν προς το Χαρμάνκιοϊ και η 7η πέρασε τον Γαλλικό στις 11. Το απόγευμα ο Χασάν Ταχσίν δέχτηκε τους όρους και στις 23:00 υπογράφηκε το πρωτόκολλο: παραδόθηκαν περίπου 26.000 άνδρες, 70 πυροβόλα και 30 πολυβόλα. Στις 27 Οκτωβρίου οι εύζωνοι μπήκαν στην πόλη. Η βουλγαρική 7η Μεραρχία, που είχε φτάσει στην Άσσηρο, βρήκε την πόλη παραδομένη· επιτράπηκε να μπουν μόνο δύο τάγματά της.",
+   "title_en": "The surrender of Thessaloniki",
+   "text_en": "At 5 on the morning of the 26th the Ottoman envoys asked to keep 5,000–6,000 men under arms; Dousmanis and Metaxas refused and the army advanced. The 2nd Division set out at 6:30 from Vathylakkos to encircle the city from the north towards Drymiglava, the Evzones marched towards Harmankioi and the 7th crossed the Gallikos at 11. In the afternoon Hasan Tahsin accepted the terms and at 23:00 the protocol was signed: about 26,000 men, 70 guns and 30 machine guns were surrendered. On 27 October the Evzones entered the city. The Bulgarian 7th Division, which had reached Assiros, found the city already surrendered; only two of its battalions were allowed to enter.",
    "units": [
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "drymos",
@@ -2382,7 +2388,7 @@
     {
      "id": "gr_konst",
      "side": "greek",
-     "name_el": "Απόσπ. Κωνσταντινόπουλου",
+     "name_en": "Konstantinopoulos Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "evosmos",
@@ -2391,7 +2397,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.905,
@@ -2401,7 +2407,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.865,
@@ -2411,7 +2417,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.87,
@@ -2421,7 +2427,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.86,
@@ -2431,7 +2437,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "lon": 22.86,
@@ -2441,7 +2447,7 @@
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Διάδοχος)",
+     "name_en": "HQ (Crown Prince)",
      "type": "hq",
      "echelon": "army",
      "at": "gefyra",
@@ -2450,7 +2456,7 @@
     {
      "id": "tr_army",
      "side": "turkish",
-     "name_el": "Στρατός Χασάν Ταχσίν",
+     "name_en": "Hasan Tahsin's army",
      "type": "infantry",
      "echelon": "corps",
      "at": "thessaloniki",
@@ -2466,7 +2472,7 @@
       "vathylakkos",
       "drymos"
      ],
-     "desc_el": "Στις 6:30 της 26ης η 2η ξεκίνησε από τον Βαθύλακκο για να κυκλώσει την πόλη από τον βορρά, προς τη Δρυμίγκλαβα."
+     "desc_en": "At 6:30 on the 26th the 2nd set out from Vathylakkos to encircle the city from the north, towards Drymiglava."
     },
     {
      "unit": "gr_konst",
@@ -2476,7 +2482,7 @@
       "sindos",
       "evosmos"
      ],
-     "desc_el": "Οι εύζωνοι βάδισαν από το Τεκελί προς το Χαρμάνκιοϊ (Εύοσμο) και στις 27 Οκτωβρίου μπήκαν πρώτοι στη Θεσσαλονίκη."
+     "desc_en": "The Evzones marched from Tekeli towards Harmankioi (Evosmos) and on 27 October were the first to enter Thessaloniki."
     },
     {
      "unit": "gr_7div",
@@ -2496,7 +2502,7 @@
        40.652
       ]
      ],
-     "desc_el": "Η 7η πέρασε τον Γαλλικό στις 11:00 της 26ης και προχώρησε προς το Χαρμάνκιοϊ, στις δυτικές παρυφές της πόλης."
+     "desc_en": "The 7th crossed the Gallikos at 11:00 on the 26th and advanced towards Harmankioi, on the western outskirts of the city."
     },
     {
      "unit": "gr_4div",
@@ -2512,7 +2518,7 @@
        40.715
       ]
      ],
-     "desc_el": "Η 4η προχώρησε ανατολικά από τη γραμμή του Βαθυλάκκου ως τον Γαλλικό."
+     "desc_en": "The 4th advanced eastwards from the Vathylakkos line to the Gallikos."
     },
     {
      "unit": "gr_3div",
@@ -2528,7 +2534,7 @@
        40.695
       ]
      ],
-     "desc_el": "Η 3η προχώρησε από το Τόψιν ανατολικά, προς τον Γαλλικό."
+     "desc_en": "The 3rd advanced from Topsin eastwards, towards the Gallikos."
     }
    ],
    "lines": [
@@ -2566,23 +2572,23 @@
  ],
  "sources": [
   {
-   "title": "ΓΕΣ/ΔΙΣ, Βαλκανικοί Πόλεμοι 1912–1913 (συνοπτική στρατιωτική ιστορία), κεφ. «Μάχες Σαρανταπόρου, Γιαννιτσών, Κατάληψη Θεσσαλονίκης»",
+   "title": "GES/DIS, The Balkan Wars 1912–1913 (concise military history), ch. 'Battles of Sarantaporo and Giannitsa, Capture of Thessaloniki'",
    "url": "https://archive.org/details/u-1912-1913"
   },
   {
-   "title": "Στρατιωτική Ιστορία (stratistoria): Μάχη των Γιαννιτσών (19–20 Οκτ 1912), με βάση την ιστορία ΓΕΣ/ΔΙΣ",
+   "title": "Military History (stratistoria): Battle of Giannitsa (19–20 Oct 1912), based on the GES/DIS history",
    "url": "https://stratistoria.wordpress.com/1901-1950/1912-1913-valkanikoi-polemoi/1912-a-valkanikos/19121019-giannitsa/"
   },
   {
-   "title": "Cognosco Team: Μάχη των Γιαννιτσών (19-20 Οκτωβρίου 1912)",
+   "title": "Cognosco Team: Battle of Giannitsa (19-20 October 1912)",
    "url": "https://cognoscoteam.gr/archives/48781"
   },
   {
-   "title": "Cassavetti, D. J., Hellas and the Balkan Wars (1914), κεφ. VIII–IX, με το ημερολόγιο του ταγματάρχη Στρατηγού",
+   "title": "Cassavetti, D. J., Hellas and the Balkan Wars (1914), ch. VIII–IX, with the diary of Major Stratigos",
    "url": "https://archive.org/stream/cu31924028258824/cu31924028258824_djvu.txt"
   },
   {
-   "title": "Price, Crawfurd, The Balkan Cockpit (1915), κεφ. IX–XIII",
+   "title": "Price, Crawfurd, The Balkan Cockpit (1915), ch. IX–XIII",
    "url": "https://archive.org/stream/balkancockpitpol00pricuoft/balkancockpitpol00pricuoft_djvu.txt"
   },
   {
@@ -2590,8 +2596,8 @@
    "url": "https://en.wikipedia.org/wiki/Battle_of_Yenidje"
   },
   {
-   "title": "Βικιπαίδεια (el): Μάχη των Γιαννιτσών",
-   "url": "https://el.wikipedia.org/wiki/Μάχη_των_Γιαννιτσών"
+   "title": "Wikipedia (el): Battle of Giannitsa",
+   "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%AC%CF%87%CE%B7_%CF%84%CF%89%CE%BD_%CE%93%CE%B9%CE%B1%CE%BD%CE%BD%CE%B9%CF%84%CF%83%CF%8E%CE%BD"
   },
   {
    "title": "Vikipedi (tr): Yenice Muharebesi",
@@ -2602,11 +2608,11 @@
    "url": "https://en.wikipedia.org/wiki/Order_of_battle_of_the_Hellenic_Army_in_the_First_Balkan_War"
   },
   {
-   "title": "Δρακοπουλιάδα: Η μάχη των Γιαννιτσών (1912)",
+   "title": "Drakopouliada: The battle of Giannitsa (1912)",
    "url": "https://www.drakopouliada.gr/%CE%B7-%CE%BC%CE%AC%CF%87%CE%B7-%CF%84%CF%89%CE%BD-%CE%B3%CE%B9%CE%B1%CE%BD%CE%BD%CE%B9%CF%84%CF%83%CF%8E%CE%BD-1912/"
   },
   {
-   "title": "Διακόνημα: Η μεγάλη διήμερη μάχη και η απελευθέρωση των Γιαννιτσών (19-20 Οκτωβρίου 1912)",
+   "title": "Diakonima: The great two-day battle and the liberation of Giannitsa (19-20 October 1912)",
    "url": "https://www.diakonima.gr/2010/10/20/%CE%B7-%CE%BC%CE%B5%CE%B3%CE%AC%CE%BB%CE%B7-%CE%B4%CE%B9%CE%AE%CE%BC%CE%B5%CF%81%CE%B7-%CE%BC%CE%AC%CF%87%CE%B7-%CE%BA%CE%B1%CE%B9-%CE%B7-%CE%B1%CF%80%CE%B5%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CF%89/"
   },
   {
@@ -2618,184 +2624,182 @@
    "url": "https://en.wikipedia.org/wiki/List_of_former_toponyms_in_Imathia_Prefecture"
   },
   {
-   "title": "Βικιπαίδεια (el): Μεσιανό Πέλλας (παλαιά Τσαουλή)",
-   "url": "https://el.wikipedia.org/wiki/Μεσιανό_Πέλλας"
+   "title": "Wikipedia (el): Mesiano, Pella (formerly Tsaouli)",
+   "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%B5%CF%83%CE%B9%CE%B1%CE%BD%CF%8C_%CE%A0%CE%AD%CE%BB%CE%BB%CE%B1%CF%82"
   },
   {
-   "title": "GTP: Καρυώτισσα Πέλλας (η παλαιά θέση στην όχθη της λίμνης)",
+   "title": "GTP: Karyotissa, Pella (the old site on the lake shore)",
    "url": "https://www.gtp.gr/el/destinations/kariotissa-pella"
   },
   {
-   "title": "OpenStreetMap (Overpass API): συντεταγμένες οικισμών",
+   "title": "OpenStreetMap (Overpass API): settlement coordinates",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "date_notes": "Οι ημερομηνίες της μάχης, 19–20 Οκτωβρίου π.η. (w1_giannitsa στο events.json), συμφωνούν με όλες τις πηγές: αγγλική και ελληνική Βικιπαίδεια και σύνοψη ΓΕΣ (π.η.), Cassavetti και Price (1–2 Νοεμβρίου ν.η.). Η τουρκική Βικιπαίδεια δίνει 2–3 Νοεμβρίου ν.η., μία μέρα αργότερα. Η έφοδος των ευζώνων στις 20 Οκτωβρίου: περίπου 08:00 κατά την αγγλική και την τουρκική Βικιπαίδεια, 08:30 κατά τη σύνοψη ΓΕΣ, «με το πρώτο φως» κατά το diakonima.gr· ο Cassavetti δίνει μονομαχία πυροβολικού από τις 06:00 και εξασθένηση των οθωμανικών πυρών μετά τις 09:00. Το βήμα 4 λέει «γύρω στις 8». Διάβαση του Αξιού: το ημερολόγιο του ταγματάρχη Στρατηγού (Cassavetti, ν.η.) δίνει το πρώτο πέρασμα στην Κουλακιά στις 6 Νοεμβρίου ν.η. = 24 Οκτωβρίου π.η. (Κωνσταντινόπουλος, Ταξιαρχία Ιππικού, μέρος της 7ης) και του κύριου όγκου στις 7 Νοεμβρίου ν.η. = 25 Οκτωβρίου π.η.· ο Price και η αγγλική Βικιπαίδεια συμφωνούν για τις 25 Οκτωβρίου. Η σύνοψη ΓΕΣ γράφει ότι στις 25 Οκτωβρίου η στρατιά «είχε διαβεί τον Γαλλικό», ενώ η αγγλική Βικιπαίδεια (Καργάκος) και το ημερολόγιο Στρατηγού βάζουν το πέρασμα του Γαλλικού στις 26 Οκτωβρίου (7η Μεραρχία στις 11:00)· ακολουθείται η 26η. Το πρώτο γράμμα του Χασάν Ταχσίν στις 25 Οκτωβρίου: 16:00 (Cassavetti) ή 16:30 (Price)· χρησιμοποιείται το 16:30. Αποδοχή των όρων στις 26 Οκτωβρίου: περίπου 14:00 (αγγλική Βικιπαίδεια) ή 15:00 (Cassavetti). Πρωτόκολλο παράδοσης: 23:00 της 26ης (σύνοψη ΓΕΣ, αγγλική Βικιπαίδεια), 23:30 στο events.json (w1_thessaloniki), «μεσάνυχτα» κατά τον Cassavetti. Είσοδος: κατά τη σύνοψη ΓΕΣ οι εύζωνοι του Κωνσταντινόπουλου με τμήμα ιππικού μπήκαν το μεσημέρι της 27ης, η 7η Μεραρχία έφτασε στις δυτικές παρυφές και ο διάδοχος μπήκε με την 1η Μεραρχία στις 28 Οκτωβρίου· το events.json γράφει ότι δύο τάγματα ευζώνων μπήκαν μέσα στη νύχτα. Θέσεις της 18ης Οκτωβρίου: οι αφηγήσεις που βασίζονται στο ΓΕΣ βάζουν την 1η Μεραρχία στο Ζερβοχώρι, ενώ ο Cassavetti τη φέρνει στην Πλάσνα (Κρύα Βρύση) τη νύχτα της 31ης Οκτωβρίου ν.η. = 18ης π.η.· ακολουθείται το ΓΕΣ. Η Έδεσσα στις 18 Οκτωβρίου π.η., όπως στο events.json (w1_edessa).",
- "notes": "Η κύρια αφήγηση βασίζεται στις αφηγήσεις stratistoria και cognoscoteam, που αντλούν από την ιστορία του ΓΕΣ/ΔΙΣ, και ελέγχθηκε με τη συνοπτική ιστορία του ΓΕΣ, τον Cassavetti, τον Price και την αγγλική, ελληνική και τουρκική Βικιπαίδεια. 9ο Τάγμα Ευζώνων: οι αφηγήσεις ΓΕΣ και το diakonima.gr το εντάσσουν στην 6η Μεραρχία (1ο Σύνταγμα Ευζώνων, αντισυνταγματάρχης Διονύσιος Παπαδόπουλος), και η σύνοψη ΓΕΣ αποδίδει τη ρήξη των 08:30 στην αριστερή πτέρυγα της 6ης· η αγγλική και η τουρκική Βικιπαίδεια, όπως και η κάρτα της μάχης, γράφουν «της 4ης Μεραρχίας». Ακολουθείται το ΓΕΣ. Οθωμανική διάταξη (κατά ΓΕΣ): 14η Μεραρχία Σερρών με τα 40ό–42ο Συντάγματα, Απόσπασμα Κατερίνης 4 ταγμάτων, 24–36 πυροβόλα· δύο συντάγματα δυτικά της πόλης βόρεια του δρόμου Σκύδρας, το Απόσπασμα Κατερίνης στο δεξιό (βόρεια του αμαξιτού προς Αξό), το τρίτο σύνταγμα νοτιοανατολικά του Πενταπλατάνου. Τα σύμβολα και η οχυρή γραμμή μπαίνουν σχηματικά ανάμεσα σε αυτά τα σημεία· η οθωμανική αντεπίθεση των 18:00 της 19ης δείχνεται με σύντομο βέλος. Φρουρά Κιρτζιλάρ: 3 τάγματα και 2 πυροβολαρχίες κατά τον Price, «περίπου 3.000» κατά την αγγλική Βικιπαίδεια. Εφεδρεία στο Τόψιν: το μισό της φρουράς της Θεσσαλονίκης κατά τον Cassavetti. Το στρατηγείο του Χασάν Ταχσίν («Κουλχαλάρ κοντά στον Καρά Ασμάκ» κατά τον Price) δεν εντοπίστηκε και δεν δείχνεται. Ονόματα: οι στόχοι πορείας «Τσαουσλή και Τσεκρέ» της αγγλικής Βικιπαίδειας είναι το Μεσιανό (Τσαουλή, 8 χλμ. ανατολικά της πόλης, ελληνική Βικιπαίδεια) και η Παραλίμνη (Τσεκρέ, κατάλογος παλαιών τοπωνυμίων). Το ρέμα της 19ης λέγεται Άσπρος (ΓΕΣ), «Μογλενίτσα στον Μπουργά» (Cassavetti) ή «Μπαλίτζα/Γράμμος» (αγγλική Βικιπαίδεια)· η γέφυρα βρισκόταν στη Μπάλτζα, το σημερινό Μελίσσι, και η θέση της είναι κατά προσέγγιση. Το «Καφασάν» δεν εμφανίζεται σε καμία πηγή για τη μάχη που βρέθηκε και δεν χρησιμοποιείται. Η Καρυώτισσα του 1912 βρισκόταν στην όχθη της λίμνης (Παλαιά Καρυώτισσα)· η θέση της προέρχεται από τον κατάλογο τοπωνυμίων της αγγλικής Βικιπαίδειας, με ακρίβεια λεπτού. Η λίμνη των Γιαννιτσών (αποξηράνθηκε 1928–1936) δίνεται ως ένα σημείο κατά προσέγγιση· το 1912 τα ανοιχτά νερά της ήταν λίγα και την περιέβαλλαν μεγάλα έλη (Cassavetti). Ο Άγιος Γεώργιος της 4ης Μεραρχίας (18 Οκτωβρίου) θεωρείται το χωριό της Πέλλας δίπλα στο Σανδάλι, όπου η μεραρχία είχε ένα τάγμα, όχι το ομώνυμο χωριό της Ημαθίας. 7η Μεραρχία στις 19 Οκτωβρίου: κατά το ΓΕΣ δεν κινήθηκε, γιατί δεν είχε πάρει τη διαταγή· κατά την αγγλική Βικιπαίδεια σταμάτησε στον Γιδά παρά τις διαταγές· ο Price συνάντησε «δύο ελληνικά τάγματα στο Πλατύ» το ίδιο βράδυ. Δείχνεται στον Γιδά. Οι γέφυρες του Λουδία (Καρά Ασμάκ), το πέρασμα Τρικάλων–Κυμίνων και οι γέφυρες του Αξιού είναι κατά προσέγγιση. Ο Cassavetti ονομάζει την κατεστραμμένη οδική γέφυρα «Μεντετσλί» και τη σιδηροδρομική «κοντά στο Καβακλί», και τις δύο κοντά στο Τόψιν· κανένα από τα δύο ονόματα δεν εντοπίστηκε. Το βέλος προς τη Δοϊράνη (οθωμανική ομάδα που τη σταμάτησε σερβικό ιππικό, αγγλική Βικιπαίδεια) είναι σχηματικό, όπως και η διαδρομή της 7ης Μεραρχίας από την Κατερίνη ως το Νησέλι στο βήμα 1. Οι θέσεις των μεραρχιών ανατολικά του Αξιού στις 25–26 Οκτωβρίου είναι σχηματικές κατά μήκος της γραμμής Τεκελί–Βαθύλακκος (ημερολόγιο Στρατηγού· η αγγλική Βικιπαίδεια προσθέτει το Γκούρντινο)· το πέρασμα της 1ης Μεραρχίας στα «Βαλμάδες» και η βάση του ιππικού στο «Κιόρτζινε» δεν εντοπίστηκαν. Η οθωμανική γραμμή μπροστά στην πόλη (Λέμπετ–Νταουτμπαλί–Γκραντόμπορ) σχεδιάζεται από το Ωραιόκαστρο ως τη Σταυρούπολη. 6η Μεραρχία μετά τη μάχη: κατά τον Price πήρε τη Γουμένισσα στο αριστερό· το ημερολόγιο Στρατηγού αναφέρει μόνο την 1η, 2η, 3η, 4η και 7η στο πέρασμα του Αξιού. Δεν δείχνεται μετά τις 20 Οκτωβρίου. Ελληνικές απώλειες (2η, 3η, 4η και 6η Μεραρχία): 10 αξιωματικοί και 178 οπλίτες νεκροί, 29 αξιωματικοί και 756 οπλίτες τραυματίες. Οθωμανικές: πάνω από 250 νεκροί και πάνω από 1.000 τραυματίες (Erickson μέσω αγγλικής Βικιπαίδειας), 11–14 πυροβόλα και 2 σημαίες· ο Price γράφει 3.000 αιχμαλώτους και 14 πυροβόλα.",
  "roster": {
   "gr_hq": {
-   "full_el": "Γενικό Στρατηγείο της Στρατιάς Θεσσαλίας",
-   "parent_el": "Ελληνικός Στρατός (η Στρατιά Θεσσαλίας ήταν η μία από τις δύο στρατιές του· η άλλη ήταν η Στρατιά Ηπείρου)",
-   "commander_el": "Διάδοχος Κωνσταντίνος· αρχηγός επιτελείου ο υποστράτηγος Παναγιώτης Δαγκλής",
-   "strength_el": "≈80.000 άνδρες σε έξι μεραρχίες (1η–4η, 6η, 7η), μία ταξιαρχία ιππικού και ένα απόσπασμα ευζώνων",
-   "origin_el": "Μετά τη νίκη του Σαρανταπόρου και την είσοδο στην Κοζάνη η Στρατιά στράφηκε ανατολικά προς τη Θεσσαλονίκη· στις 18 Οκτωβρίου το στρατηγείο βρισκόταν στον σταθμό της Νάουσας.",
-   "role_el": "Στις 19 Οκτωβρίου η φάλαγγά του δέχτηκε πυρά από την Καρυώτισσα· στις 20 ο διάδοχος μπήκε στα Γιαννιτσά. Οι ελληνικές απώλειες ήταν 188 νεκροί και 785 τραυματίες. Από το Τόψιν διαπραγματεύτηκε την παράδοση της Θεσσαλονίκης, που υπογράφηκε στις 23:00 της 26ης Οκτωβρίου."
+   "full_en": "General Headquarters of the Army of Thessaly",
+   "parent_en": "Greek Army (the Army of Thessaly was one of its two armies; the other was the Army of Epirus)",
+   "commander_en": "Crown Prince Constantine; chief of staff Major General Panagiotis Danglis",
+   "strength_en": "≈80,000 men in six divisions (1st–4th, 6th, 7th), one cavalry brigade and one Evzone detachment",
+   "origin_en": "After the victory of Sarantaporo and the entry into Kozani the Army turned east towards Thessaloniki; on 18 October headquarters was at Naousa station.",
+   "role_en": "On 19 October its column came under fire from Karyotissa; on the 20th the Crown Prince entered Giannitsa. Greek losses were 188 killed and 785 wounded. From Topsin it negotiated the surrender of Thessaloniki, which was signed at 23:00 on 26 October."
   },
   "gr_6div": {
-   "parent_el": "Στρατιά Θεσσαλίας (διάδοχος Κωνσταντίνος)",
-   "commander_el": "Συνταγματάρχης Κωνσταντίνος Μηλιώτης-Κομνηνός",
-   "strength_el": "1ο Σύνταγμα Ευζώνων, 17ο και 18ο Σύνταγμα πεζικού και 1 μοίρα πεδινού πυροβολικού",
-   "origin_el": "Μετά το Σαραντάπορο προχώρησε στο αριστερό άκρο της Στρατιάς και το βράδυ της 18ης Οκτωβρίου έφτασε στη Σκύδρα.",
-   "role_el": "Με εμπροσθοφυλακή το 9ο Τάγμα Ευζώνων έπιασε επαφή στις Αμπελιές στις 19 Οκτωβρίου, με το 17ο Σύνταγμα αριστερά και το 18ο δεξιά· έπεσαν ο διοικητής του 18ου και ένας διοικητής τάγματος. Στις 20 Οκτωβρίου η αριστερή της πτέρυγα ανέτρεψε το δεξί άκρο της οθωμανικής γραμμής."
+   "parent_en": "Army of Thessaly (Crown Prince Constantine)",
+   "commander_en": "Colonel Konstantinos Miliotis-Komninos",
+   "strength_en": "1st Evzone Regiment, 17th and 18th Infantry Regiments and 1 field artillery battalion",
+   "origin_en": "After Sarantaporo it advanced on the extreme left of the Army and on the evening of 18 October reached Skydra.",
+   "role_en": "With the 9th Evzone Battalion as advance guard it made contact at Ampelies on 19 October, with the 17th Regiment on the left and the 18th on the right; the commander of the 18th and one battalion commander fell. On 20 October its left wing overthrew the right end of the Ottoman line."
   },
   "gr_4div": {
-   "parent_el": "Στρατιά Θεσσαλίας (διάδοχος Κωνσταντίνος)",
-   "commander_el": "Υποστράτηγος Κωνσταντίνος Μοσχόπουλος",
-   "strength_el": "3 συντάγματα πεζικού (8ο, 9ο, 11ο), 2 μοίρες πεδινού και 1 μοίρα ορειβατικού πυροβολικού",
-   "origin_el": "Μετά το Σαραντάπορο και τα Σέρβια κατέβηκε στον κάμπο της Βέροιας· το βράδυ της 18ης Οκτωβρίου ήταν στον Άγιο Γεώργιο.",
-   "role_el": "Με εμπροσθοφυλακή το 9ο Σύνταγμα πήρε στις 19 Οκτωβρίου την Αξό και από τις 14:30 χτύπησε τη βορειοδυτική άκρη των Γιαννιτσών, ενώ το 11ο πήρε τα υψώματα του Πενταπλατάνου. Την αυγή της 20ής επιτέθηκε με τα τρία συντάγματα· στις 25 Οκτωβρίου πέρασε τον Αξιό στο Τόψιν."
+   "parent_en": "Army of Thessaly (Crown Prince Constantine)",
+   "commander_en": "Major General Konstantinos Moschopoulos",
+   "strength_en": "3 infantry regiments (8th, 9th, 11th), 2 field and 1 mountain artillery battalions",
+   "origin_en": "After Sarantaporo and Servia it came down into the plain of Veria; on the evening of 18 October it was at Agios Georgios.",
+   "role_en": "With the 9th Regiment as advance guard it took Axos on 19 October and from 14:30 struck the north-western edge of Giannitsa, while the 11th took the Pentaplatanos heights. At dawn on the 20th it attacked with all three regiments; on 25 October it crossed the Vardar at Topsin."
   },
   "gr_2div": {
-   "parent_el": "Στρατιά Θεσσαλίας (διάδοχος Κωνσταντίνος)",
-   "commander_el": "Υποστράτηγος Κωνσταντίνος Καλλάρης",
-   "strength_el": "3 συντάγματα πεζικού (1ο, 3ο, 7ο) και 2 μοίρες πεδινού πυροβολικού",
-   "origin_el": "Μετά το Σαραντάπορο κατέβηκε στον κάμπο της Βέροιας· το βράδυ της 18ης Οκτωβρίου ήταν στα Εσώβαλτα.",
-   "role_el": "Με εμπροσθοφυλακή το 3ο Σύνταγμα απώθησε στις 19 Οκτωβρίου τις οθωμανικές προφυλακές ως τη Μπάλτζα και από τις 15:00 πέρασε τη γέφυρα· στις 20 χτύπησε τη δυτική άκρη της πόλης με το 3ο και το 7ο Σύνταγμα. Στις 26 Οκτωβρίου κύκλωσε τη Θεσσαλονίκη από τον βορρά."
+   "parent_en": "Army of Thessaly (Crown Prince Constantine)",
+   "commander_en": "Major General Konstantinos Kallaris",
+   "strength_en": "3 infantry regiments (1st, 3rd, 7th) and 2 field artillery battalions",
+   "origin_en": "After Sarantaporo it came down into the plain of Veria; on the evening of 18 October it was at Esovalta.",
+   "role_en": "With the 3rd Regiment as advance guard it drove the Ottoman outposts back to Baltza on 19 October and from 15:00 crossed the bridge; on the 20th it struck the western edge of the town with the 3rd and 7th Regiments. On 26 October it encircled Thessaloniki from the north."
   },
   "gr_3div": {
-   "parent_el": "Στρατιά Θεσσαλίας (διάδοχος Κωνσταντίνος)",
-   "commander_el": "Υποστράτηγος Κωνσταντίνος Δαμιανός",
-   "strength_el": "3 συντάγματα πεζικού (6ο, 10ο, 12ο), 2 μοίρες πεδινού και 1 μοίρα ορειβατικού πυροβολικού",
-   "origin_el": "Μετά το Σαραντάπορο κατέβηκε στον κάμπο της Βέροιας· το βράδυ της 18ης Οκτωβρίου ήταν στον Άγιο Λουκά.",
-   "role_el": "Με εμπροσθοφυλακή το 12ο Σύνταγμα έφτασε στις 19 Οκτωβρίου στη Μπάλτζα, όπου το τάγμα Ι/12 πήρε άθικτη τη γέφυρα. Στις 20 προχώρησε με το 10ο και το 6ο μέσα στα έλη νότια της πόλης και συνέχισε προς το Τσεκρέ· στις 25 πέρασε τον Αξιό στο Τόψιν."
+   "parent_en": "Army of Thessaly (Crown Prince Constantine)",
+   "commander_en": "Major General Konstantinos Damianos",
+   "strength_en": "3 infantry regiments (6th, 10th, 12th), 2 field and 1 mountain artillery battalions",
+   "origin_en": "After Sarantaporo it came down into the plain of Veria; on the evening of 18 October it was at Agios Loukas.",
+   "role_en": "With the 12th Regiment as advance guard it reached Baltza on 19 October, where Battalion I/12 took the bridge intact. On the 20th it advanced with the 10th and 6th through the marshes south of the town and carried on towards Tsekre; on the 25th it crossed the Vardar at Topsin."
   },
   "gr_1div": {
-   "parent_el": "Στρατιά Θεσσαλίας (διάδοχος Κωνσταντίνος)",
-   "commander_el": "Υποστράτηγος Εμμανουήλ Μανουσογιαννάκης",
-   "strength_el": "3 συντάγματα πεζικού (2ο, 4ο, 5ο) και 2 μοίρες πεδινού πυροβολικού",
-   "origin_el": "Μετά το Σαραντάπορο κατέβηκε στον κάμπο της Βέροιας· το βράδυ της 18ης Οκτωβρίου ήταν στο Ζερβοχώρι, εφεδρεία της Στρατιάς.",
-   "role_el": "Στις 19 Οκτωβρίου έφτασε στην Καρυώτισσα. Στις 13:00 της 20ής διατάχθηκε να καταδιώξει, αλλά τα τμήματα μπροστά στην πόλη της έκλειναν τον δρόμο· στις 25 πέρασε τον Αξιό λίγο νοτιότερα από το Τόψιν."
+   "parent_en": "Army of Thessaly (Crown Prince Constantine)",
+   "commander_en": "Major General Emmanouil Manousogiannakis",
+   "strength_en": "3 infantry regiments (2nd, 4th, 5th) and 2 field artillery battalions",
+   "origin_en": "After Sarantaporo it came down into the plain of Veria; on the evening of 18 October it was at Zervochori, as the Army reserve.",
+   "role_en": "On 19 October it reached Karyotissa. At 13:00 on the 20th it was ordered to pursue, but the units in front of the town blocked its way; on the 25th it crossed the Vardar a little south of Topsin."
   },
   "gr_7div": {
-   "parent_el": "Στρατιά Θεσσαλίας (διάδοχος Κωνσταντίνος)",
-   "commander_el": "Συνταγματάρχης του Πυροβολικού Κλεομένης Κλεομένους",
-   "strength_el": "3 συντάγματα πεζικού (19ο, 20ό, 21ο), 1 μοίρα πεδινού πυροβολικού και 1 μοίρα πολυβόλων",
-   "origin_el": "Από την Κατερίνη, που την πήρε στις 16 Οκτωβρίου, προχώρησε βόρεια στον παραλιακό κάμπο και ως τις 18 Οκτωβρίου έφτασε στη γέφυρα του Νησελίου στον Αλιάκμονα.",
-   "role_el": "Στις 19 Οκτωβρίου έμεινε στον Γιδά. Την αυγή της 20ής απέκρουσε τους Οθωμανούς του Κιρτζιλάρ στις γέφυρες του Λουδία και σχημάτισε προγεφύρωμα· πέρασε τον Αξιό στην Κουλακιά στις 24 και 25 Οκτωβρίου και στις 26 τον Γαλλικό."
+   "parent_en": "Army of Thessaly (Crown Prince Constantine)",
+   "commander_en": "Colonel of Artillery Kleomenis Kleomenous",
+   "strength_en": "3 infantry regiments (19th, 20th, 21st), 1 field artillery battalion and 1 machine-gun battalion",
+   "origin_en": "From Katerini, which it took on 16 October, it advanced northwards across the coastal plain and by 18 October reached the Niseli bridge on the Aliakmon.",
+   "role_en": "On 19 October it remained at Gidas. At dawn on the 20th it repulsed the Ottomans of Kirtzilar at the Loudias bridges and formed a bridgehead; it crossed the Vardar at Koulakia on 24 and 25 October and the Gallikos on the 26th."
   },
   "gr_cav": {
-   "full_el": "Ταξιαρχία Ιππικού",
-   "parent_el": "Στρατιά Θεσσαλίας (διάδοχος Κωνσταντίνος)",
-   "commander_el": "Αντισυνταγματάρχης του Ιππικού Γεώργιος Καραμανλίκης (στη μάχη του Σαρανταπόρου τη διοικούσε ο υποστράτηγος Αλέξανδρος Σούτσος)",
-   "strength_el": "1ο και 3ο Σύνταγμα Ιππικού, με 8 ίλες στην αρχή του πολέμου",
-   "origin_el": "Μετά το Σαραντάπορο ακολούθησε τη Στρατιά από την Κοζάνη και έφτασε στη Βέροια στις 18 Οκτωβρίου.",
-   "role_el": "Στις 19 Οκτωβρίου κατέβηκε στον Γιδά, νότια της λίμνης, και έμεινε εκεί με την 7η Μεραρχία ενώ γινόταν η μάχη. Στις 24 Οκτωβρίου πέρασε τον Αξιό στην Κουλακιά μαζί με τους ευζώνους."
+   "full_en": "Cavalry Brigade",
+   "parent_en": "Army of Thessaly (Crown Prince Constantine)",
+   "commander_en": "Lieutenant Colonel of Cavalry Georgios Karamanlikis (at the battle of Sarantaporo it was commanded by Major General Alexandros Soutsos)",
+   "strength_en": "1st and 3rd Cavalry Regiments, with 8 squadrons at the start of the war",
+   "origin_en": "After Sarantaporo it followed the Army from Kozani and reached Veria on 18 October.",
+   "role_en": "On 19 October it came down to Gidas, south of the lake, and remained there with the 7th Division while the battle was fought. On 24 October it crossed the Vardar at Koulakia together with the Evzones."
   },
   "gr_konst": {
-   "full_el": "Απόσπασμα Ευζώνων Κωνσταντινοπούλου",
-   "parent_el": "Στρατιά Θεσσαλίας (διάδοχος Κωνσταντίνος)",
-   "commander_el": "Αντισυνταγματάρχης Κωνσταντίνος Κωνσταντινόπουλος",
-   "strength_el": "2 τάγματα ευζώνων (2ο και 6ο)",
-   "origin_el": "Μετά το Σαραντάπορο κινήθηκε στο δεξί άκρο της Στρατιάς· το βράδυ της 18ης Οκτωβρίου ήταν στον Λουτρό.",
-   "role_el": "Μάζεψε στον Πλάτανο υλικά για να γεφυρώσει τον Λουδία, τον πέρασε το μεσημέρι της 20ής και έφτασε στα Κύμινα, αλλά όχι εγκαίρως στον Αξιό. Πέρασε πρώτο τον Αξιό στην Κουλακιά στις 24 Οκτωβρίου και στις 27 μπήκε πρώτο στη Θεσσαλονίκη."
+   "full_en": "Konstantinopoulos Evzone Detachment",
+   "parent_en": "Army of Thessaly (Crown Prince Constantine)",
+   "commander_en": "Lieutenant Colonel Konstantinos Konstantinopoulos",
+   "strength_en": "2 Evzone battalions (2nd and 6th)",
+   "origin_en": "After Sarantaporo it moved on the extreme right of the Army; on the evening of 18 October it was at Loutros.",
+   "role_en": "It collected materials at Platanos to bridge the Loudias, crossed it at midday on the 20th and reached Kymina, but not in time to the Vardar. It was the first to cross the Vardar at Koulakia on 24 October and on the 27th was the first to enter Thessaloniki."
   },
   "gr_edessa": {
-   "full_el": "Λόχος του Βασιλείου Γεννηματά",
-   "commander_el": "Βασίλειος Γεννηματάς",
-   "strength_el": "≈ 250 άνδρες (η κανονική σύνθεση ενός λόχου)",
-   "origin_el": "Μπήκε με τρένο στην Έδεσσα στις 18 Οκτωβρίου.",
-   "role_el": "Κράτησε την Έδεσσα, στο αριστερό άκρο της ελληνικής παράταξης, την παραμονή της μάχης."
+   "full_en": "Company of Vasileios Gennimatas",
+   "commander_en": "Vasileios Gennimatas",
+   "strength_en": "≈ 250 men (the standard establishment of a company)",
+   "origin_en": "It entered Edessa by train on 18 October.",
+   "role_en": "It held Edessa, on the extreme left of the Greek line, on the eve of the battle."
   },
   "tr_14div": {
-   "full_el": "14η Μεραρχία Πεζικού (Σερρών)",
-   "parent_el": "Δυνάμεις του Χασάν Ταχσίν πασά",
-   "strength_el": "40ό, 41ο και 42ο Σύνταγμα πεζικού (3 τάγματα το καθένα), 14ο Σύνταγμα πεδινού πυροβολικού (5 πυροβολαρχίες), 1 ορειβατική πυροβολαρχία, 25ο Σύνταγμα ιππικού, λόχοι μηχανικού και υγειονομικού· όλη η οθωμανική δύναμη στα Γιαννιτσά ≈25.000 άνδρες",
-   "origin_el": "Είχε έδρα τις Σέρρες· αποσύρθηκε από την κοιλάδα του Στρυμόνα και μεταφέρθηκε με τον σιδηρόδρομο δυτικά της Θεσσαλονίκης, όπου οχυρώθηκε στα υψώματα δυτικά των Γιαννιτσών.",
-   "role_el": "Κράτησε τα υψώματα δυτικά της πόλης και στις 18:00 της 19ης αντεπιτέθηκε στο δεξί του 8ου Συντάγματος. Στις 20 Οκτωβρίου, φοβούμενη την κύκλωση, υποχώρησε άτακτα στο Τόψιν, όπου πέρασε τον Αξιό· οι οθωμανικές απώλειες ήταν πάνω από 250 νεκροί, 1.000 τραυματίες και ≈200 αιχμάλωτοι."
+   "full_en": "14th (Serres) Infantry Division",
+   "parent_en": "Forces of Hasan Tahsin Pasha",
+   "strength_en": "40th, 41st and 42nd Infantry Regiments (3 battalions each), 14th Field Artillery Regiment (5 batteries), 1 mountain battery, 25th Cavalry Regiment, engineer and medical companies; the whole Ottoman force at Giannitsa ≈25,000 men",
+   "origin_en": "It was based at Serres; it was withdrawn from the Struma valley and carried by rail west of Thessaloniki, where it entrenched itself on the heights west of Giannitsa.",
+   "role_en": "It held the heights west of the town and at 18:00 on the 19th counter-attacked the right of the 8th Regiment. On 20 October, fearing encirclement, it retreated in disorder to Topsin, where it crossed the Vardar; Ottoman losses were over 250 killed, 1,000 wounded and ≈200 prisoners."
   },
   "tr_katerini": {
-   "full_el": "Απόσπασμα Κατερίνης",
-   "parent_el": "Δυνάμεις του Χασάν Ταχσίν πασά, στη γραμμή της 14ης Μεραρχίας",
-   "commander_el": "Συνταγματάρχης Σουκρού μπέης",
-   "strength_el": "4 τάγματα, 1 ορειβατική πυροβολαρχία, 1 ίλη ιππικού",
-   "origin_el": "Υποχώρησε από την Κατερίνη τη νύχτα 15/16 Οκτωβρίου, πέρασε τον Αλιάκμονα και ενώθηκε με τις δυνάμεις του Χασάν Ταχσίν.",
-   "role_el": "Κρατούσε το δεξί (βόρειο) άκρο της γραμμής, βόρεια του δρόμου προς την Αξό. Στις 20 Οκτωβρίου τράπηκε βορειοανατολικά, πέρα από το Τσαουσλή."
+   "full_en": "Katerini Detachment",
+   "parent_en": "Forces of Hasan Tahsin Pasha, in the line of the 14th Division",
+   "commander_en": "Colonel Şükrü Bey",
+   "strength_en": "4 battalions, 1 mountain battery, 1 cavalry squadron",
+   "origin_en": "It retreated from Katerini on the night of 15/16 October, crossed the Aliakmon and joined the forces of Hasan Tahsin.",
+   "role_en": "It held the right (northern) end of the line, north of the road to Axos. On 20 October it fled north-east, beyond Tsaousli."
   },
   "tr_penta": {
-   "full_el": "Σύνταγμα πεζικού της 14ης Μεραρχίας στον Πενταπλάτανο",
-   "parent_el": "14η Μεραρχία (Σερρών)",
-   "strength_el": "3 τάγματα",
-   "origin_el": "Το τρίτο σύνταγμα της 14ης Μεραρχίας, ταγμένο νοτιοανατολικά του Πενταπλατάνου.",
-   "role_el": "Έχασε τα υψώματα του Πενταπλατάνου το απόγευμα της 19ης Οκτωβρίου και στις 20 υποχώρησε προς το Τσαουσλή."
+   "full_en": "Infantry regiment of the 14th Division at Pentaplatanos",
+   "parent_en": "14th (Serres) Div.",
+   "strength_en": "3 battalions",
+   "origin_en": "The third regiment of the 14th Division, posted south-east of Pentaplatanos.",
+   "role_en": "It lost the Pentaplatanos heights on the afternoon of 19 October and on the 20th retreated towards Tsaousli."
   },
   "tr_art": {
-   "full_el": "Οθωμανικό πυροβολικό της θέσης των Γιαννιτσών",
-   "parent_el": "Δυνάμεις του Χασάν Ταχσίν πασά",
-   "strength_el": "30–36 πυροβόλα (24 κατά άλλες πηγές)",
-   "origin_el": "Ήρθε με την 14η Μεραρχία από τις Σέρρες (14ο Σύνταγμα πεδινού πυροβολικού με 5 πυροβολαρχίες και μία ορειβατική πυροβολαρχία του 13ου Συντάγματος) και με το Απόσπασμα Κατερίνης (μία ορειβατική πυροβολαρχία)· ταγμένο σε 3 πεδινές και 2 ορειβατικές πυροβολαρχίες δυτικά της πόλης και 2 πεδινές νοτιοανατολικά του Πενταπλατάνου.",
-   "role_el": "Από τους λόφους δυτικά της πόλης χτυπούσε κάθε πέρασμα της γέφυρας της Μπάλτζας στις 19 Οκτωβρίου. Στις 20 Οκτωβρίου το 9ο Τάγμα Ευζώνων κυρίευσε μια πυροβολαρχία στο νεκροταφείο· χάθηκαν συνολικά 11–14 πυροβόλα."
+   "full_en": "Ottoman artillery of the Giannitsa position",
+   "parent_en": "Forces of Hasan Tahsin Pasha",
+   "strength_en": "30–36 guns (24 according to other sources)",
+   "origin_en": "It came with the 14th Division from Serres (14th Field Artillery Regiment with 5 batteries and one mountain battery of the 13th Regiment) and with the Katerini Detachment (one mountain battery); emplaced as 3 field and 2 mountain batteries west of the town and 2 field batteries south-east of Pentaplatanos.",
+   "role_en": "From the hills west of the town it swept every crossing of the Baltza bridge on 19 October. On 20 October the 9th Evzone Battalion captured a battery at the cemetery; 11–14 guns were lost in all."
   },
   "tr_kirtzilar": {
-   "full_el": "Φρουρά του Κιρτζιλάρ (Αδένδρου)",
-   "parent_el": "Δυνάμεις του Χασάν Ταχσίν πασά",
-   "strength_el": "≈3.000 άνδρες· 3 τάγματα και 2 πυροβολαρχίες κατά τον Πράις",
-   "origin_el": "Φύλαγε τις γέφυρες του Λουδία (Καρά Ασμάκ) και τη σιδηροδρομική γραμμή προς τη Θεσσαλονίκη.",
-   "role_el": "Την αυγή της 20ής Οκτωβρίου συγκρούστηκε με την 7η Μεραρχία στις γέφυρες· μετά την ελληνική αντεπίθεση έφυγε με τρένο χωρίς να ανατινάξει τη ναρκοθετημένη γέφυρα."
+   "full_en": "Garrison of Kirtzilar (Adendro)",
+   "parent_en": "Forces of Hasan Tahsin Pasha",
+   "strength_en": "≈3,000 men; 3 battalions and 2 batteries according to Price",
+   "origin_en": "It guarded the Loudias (Kara Asmak) bridges and the railway line to Thessaloniki.",
+   "role_en": "At dawn on 20 October it clashed with the 7th Division at the bridges; after the Greek counter-attack it escaped by train without blowing the mined bridge."
   },
   "tr_reserve": {
-   "full_el": "Εφεδρεία από τη φρουρά της Θεσσαλονίκης",
-   "parent_el": "Δυνάμεις του Χασάν Ταχσίν πασά",
-   "strength_el": "Το μισό περίπου της φρουράς της Θεσσαλονίκης (κατά τον Κασσαβέτη)",
-   "origin_el": "Ήρθε από τη Θεσσαλονίκη και στάθμευε στο Τόψιν, στις γέφυρες του Αξιού.",
-   "role_el": "Κάλυπτε τις γέφυρες του Αξιού στο Τόψιν, απ' όπου πέρασαν στις 20 Οκτωβρίου οι Οθωμανοί που υποχωρούσαν από τα Γιαννιτσά και το Κιρτζιλάρ."
+   "full_en": "Reserve from the Thessaloniki garrison",
+   "parent_en": "Forces of Hasan Tahsin Pasha",
+   "strength_en": "About half of the Thessaloniki garrison (according to Cassavetti)",
+   "origin_en": "It came from Thessaloniki and was halted at Topsin, at the Vardar bridges.",
+   "role_en": "It covered the Vardar bridges at Topsin, over which the Ottomans retreating from Giannitsa and Kirtzilar passed on 20 October."
   },
   "gr_I12": {
-   "full_el": "Ι Τάγμα του 12ου Συντάγματος Πεζικού",
-   "parent_el": "12ο Σύνταγμα Πεζικού, 3η Μεραρχία",
-   "strength_el": "≈ 1.000 άνδρες (η κανονική σύνθεση ενός τάγματος)",
-   "origin_el": "Ήταν στην εμπροσθοφυλακή της 3ης Μεραρχίας, που ξεκίνησε στις 7:00 της 19ης Οκτωβρίου από τον Άγιο Λουκά.",
-   "role_el": "Στις 19 Οκτωβρίου πήρε άθικτη τη γέφυρα της Μπάλτζας στον Άσπρο και πέρασε στην ανατολική όχθη, κάτω από τα πυρά του οθωμανικού πυροβολικού."
+   "full_en": "I Battalion of the 12th Infantry Regiment",
+   "parent_en": "12th Infantry Regiment, 3rd Division",
+   "strength_en": "≈ 1,000 men (the standard establishment of a battalion)",
+   "origin_en": "It was in the advance guard of the 3rd Division, which set out from Agios Loukas at 7:00 on 19 October.",
+   "role_en": "On 19 October it took the Baltza bridge on the Aspros intact and crossed to the eastern bank, under the fire of the Ottoman artillery."
   },
   "gr_9evz": {
-   "parent_el": "1ο Σύνταγμα Ευζώνων, 6η Μεραρχία",
-   "strength_el": "≈ 1.000 άνδρες (η κανονική σύνθεση ενός τάγματος)",
-   "origin_el": "Εμπροσθοφυλακή της 6ης Μεραρχίας στην πορεία από τη Σκύδρα στις Αμπελιές στις 19 Οκτωβρίου.",
-   "role_el": "Γύρω στις 8:00 της 20ής όρμησε με τη λόγχη στο νεκροταφείο των Γιαννιτσών και κυρίευσε μια οθωμανική πυροβολαρχία· έπειτα προχώρησε 2 χλμ. ανατολικά και πήρε άλλα 4 πυροβόλα."
+   "parent_en": "1st Evzone Regiment, 6th Division",
+   "strength_en": "≈ 1,000 men (the standard establishment of a battalion)",
+   "origin_en": "Advance guard of the 6th Division on the march from Skydra to Ampelies on 19 October.",
+   "role_en": "Around 8:00 on the 20th it charged the Giannitsa cemetery with the bayonet and captured an Ottoman battery; then it advanced 2 km east and took another 4 guns."
   },
   "gr_art": {
-   "full_el": "Πυροβολικό των ελληνικών μεραρχιών",
-   "parent_el": "Στρατιά Θεσσαλίας (διάδοχος Κωνσταντίνος)",
-   "strength_el": "Τα πυροβολικά των μεραρχιών· σε όλη τη Στρατιά Θεσσαλίας υπήρχαν 96 πεδινά και 24 ορειβατικά πυροβόλα",
-   "origin_el": "Τα πυροβολικά των μεραρχιών, που ακολούθησαν τη Στρατιά από το Σαραντάπορο ως τη Βέροια, τη Νάουσα και τη Σκύδρα· στις 19 Οκτωβρίου πρώτο πήρε θέση, στις 12:00, το πυροβολικό της 2ης Μεραρχίας.",
-   "role_el": "Το μεσημέρι της 19ης απάντησε το πυροβολικό της 2ης Μεραρχίας στα οθωμανικά πυροβόλα· την αυγή της 20ής άνοιξε πυρ με το φως, πριν από την έφοδο."
+   "full_en": "Artillery of the Greek divisions",
+   "parent_en": "Army of Thessaly (Crown Prince Constantine)",
+   "strength_en": "The divisional artillery; in the whole Army of Thessaly there were 96 field and 24 mountain guns",
+   "origin_en": "The divisional artillery, which followed the Army from Sarantaporo to Veria, Naousa and Skydra; on 19 October the artillery of the 2nd Division was the first to take up position, at 12:00.",
+   "role_en": "At midday on the 19th the artillery of the 2nd Division replied to the Ottoman guns; at dawn on the 20th it opened fire with the daylight, before the assault."
   },
   "tr_outposts": {
-   "full_el": "Οθωμανικές προφυλακές της Καρυώτισσας",
-   "parent_el": "14η Μεραρχία (Σερρών)",
-   "origin_el": "Προφυλακές της 14ης Μεραρχίας, μπροστά από την οχυρή θέση της στα υψώματα δυτικά των Γιαννιτσών.",
-   "role_el": "Στις 9:00 της 19ης Οκτωβρίου πυροβόλησαν από την Καρυώτισσα τις εμπροσθοφυλακές της 2ης και της 3ης Μεραρχίας και απωθήθηκαν ως τη γέφυρα της Μπάλτζας."
+   "full_en": "Ottoman outposts of Karyotissa",
+   "parent_en": "14th (Serres) Div.",
+   "origin_en": "Outposts of the 14th Division, in front of its fortified position on the heights west of Giannitsa.",
+   "role_en": "At 9:00 on 19 October they fired from Karyotissa on the advance guards of the 2nd and 3rd Divisions and were driven back to the Baltza bridge."
   },
   "gr_11rgt": {
-   "full_el": "11ο Σύνταγμα Πεζικού",
-   "parent_el": "4η Μεραρχία",
-   "strength_el": "3 τάγματα, ≈ 3.000 άνδρες (η κανονική σύνθεση ενός συντάγματος)",
-   "origin_el": "Σύνταγμα της 4ης Μεραρχίας (με το 8ο και το 9ο), που ήρθε μαζί της από το Σαραντάπορο· στις 18 Οκτωβρίου η μεραρχία ήταν στον Άγιο Γεώργιο και στις 19 συγκεντρώθηκε στον Μυλότοπο.",
-   "role_el": "Από τις 14:30 της 19ης Οκτωβρίου κατέλαβε τα υψώματα του Πενταπλατάνου, στο βόρειο άκρο της οθωμανικής γραμμής."
+   "full_en": "11th Infantry Regiment",
+   "parent_en": "4th Division",
+   "strength_en": "3 battalions, ≈ 3,000 men (the standard establishment of a regiment)",
+   "origin_en": "A regiment of the 4th Division (with the 8th and 9th), which came with it from Sarantaporo; on 18 October the division was at Agios Georgios and on the 19th concentrated at Mylotopos.",
+   "role_en": "From 14:30 on 19 October it captured the Pentaplatanos heights, at the northern end of the Ottoman line."
   },
   "gr_III8": {
-   "full_el": "ΙΙΙ Τάγμα του 8ου Συντάγματος Πεζικού",
-   "parent_el": "8ο Σύνταγμα Πεζικού, 4η Μεραρχία",
-   "strength_el": "≈ 1.000 άνδρες (η κανονική σύνθεση ενός τάγματος)",
-   "origin_el": "Τάγμα του 8ου Συντάγματος της 4ης Μεραρχίας, που ήρθε μαζί της από το Σαραντάπορο· στις 19 Οκτωβρίου η μεραρχία συγκεντρώθηκε στον Μυλότοπο και από τις 14:30 χτύπησε τη βορειοδυτική άκρη των Γιαννιτσών.",
-   "role_el": "Στις 18:00 της 19ης Οκτωβρίου απέκρουσε την οθωμανική αντεπίθεση στο ακάλυπτο δεξί του 8ου Συντάγματος."
+   "full_en": "III Battalion of the 8th Infantry Regiment",
+   "parent_en": "8th Infantry Regiment, 4th Division",
+   "strength_en": "≈ 1,000 men (the standard establishment of a battalion)",
+   "origin_en": "A battalion of the 8th Regiment of the 4th Division, which came with it from Sarantaporo; on 19 October the division concentrated at Mylotopos and from 14:30 struck the north-western edge of Giannitsa.",
+   "role_en": "At 18:00 on 19 October it repulsed the Ottoman counter-attack on the exposed right of the 8th Regiment."
   },
   "tr_army": {
-   "full_el": "Οθωμανικός στρατός της Θεσσαλονίκης",
-   "parent_el": "Δυτική Στρατιά (Αλή Ριζά πασάς)",
-   "commander_el": "Χασάν Ταχσίν πασάς",
-   "strength_el": "≈15.000 άνδρες στην ανατολική όχθη του Αξιού (21–24 Οκτωβρίου)· στην παράδοση ≈26.000 άνδρες (1.000 αξιωματικοί και 25.000 οπλίτες), 70 πυροβόλα, 30 πολυβόλα και 1.200 άλογα",
-   "origin_el": "Τα υπολείμματα του Η΄ Σώματος και της 14ης Μεραρχίας, με τη φρουρά της Θεσσαλονίκης, που υποχώρησαν πίσω από τον Αξιό μετά τα Γιαννιτσά.",
-   "role_el": "Αποσύρθηκε πίσω από τον Γαλλικό και στις 25 Οκτωβρίου ζήτησε να φύγει ένοπλος στο Καραμπουρνού. Στις 23:00 της 26ης Οκτωβρίου υπογράφηκε η παράδοση και ο στρατός πιάστηκε αιχμάλωτος."
+   "full_en": "Ottoman army of Thessaloniki",
+   "parent_en": "Western Army (Ali Rıza Pasha)",
+   "commander_en": "Hasan Tahsin Pasha",
+   "strength_en": "≈15,000 men on the eastern bank of the Vardar (21–24 October); at the surrender ≈26,000 men (1,000 officers and 25,000 other ranks), 70 guns, 30 machine guns and 1,200 horses",
+   "origin_en": "The remnants of VIII Corps and the 14th Division, with the Thessaloniki garrison, which fell back behind the Vardar after Giannitsa.",
+   "role_en": "It withdrew behind the Gallikos and on 25 October asked to leave under arms for Karaburnu. At 23:00 on 26 October the surrender was signed and the army was taken prisoner."
   }
  }
 }

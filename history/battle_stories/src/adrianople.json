@@ -1,8 +1,8 @@
 {
  "id": "adrianople",
- "title_el": "Αδριανούπολη: η πολιορκία και η έφοδος",
- "subtitle_el": "Θράκη · Οκτώβριος 1912 – 13 Μαρτίου 1913",
- "cover_el": "Πέντε μήνες αποκλεισμού και μια έφοδος τριάντα ωρών έκριναν τον πόλεμο στη Θράκη. Η Αδριανούπολη ήταν η πόλη που οι Οθωμανοί αρνούνταν να παραχωρήσουν στις διαπραγματεύσεις του Λονδίνου· με την πτώση της, στις 13 Μαρτίου 1913, δεν τους έμεινε τίποτα να διαπραγματευτούν και η ειρήνη ακολούθησε γρήγορα.",
+ "title_en": "Adrianople: siege and assault",
+ "subtitle_en": "Thrace · October 1912 – 13 March 1913",
+ "cover_en": "Five months of blockade and a thirty-hour assault decided the war in Thrace. Adrianople was the city the Ottomans refused to cede at the London negotiations; with its fall, on 13 March 1913, they had nothing left to negotiate and peace soon followed.",
  "war": 1,
  "event_ids": [
   "w1_adrianople_siege_start",
@@ -14,32 +14,33 @@
  "sides": [
   {
    "key": "bulgarian",
-   "name_el": "2η βουλγαρική Στρατιά",
-   "commander_el": "Νικόλα Ιβανόφ (ανατολικός τομέας: Γκεόργκι Βαζόφ)"
+   "name_en": "2nd Bulgarian Army",
+   "commander_en": "Nikola Ivanov (eastern sector: Georgi Vazov)"
   },
   {
    "key": "serbian",
-   "name_el": "2η σερβική Στρατιά",
-   "commander_el": "Στέπα Στεπάνοβιτς"
+   "name_en": "2nd Serbian Army",
+   "commander_en": "Stepa Stepanović"
   },
   {
    "key": "turkish",
-   "name_el": "Οθωμανική φρουρά της Αδριανούπολης",
-   "commander_el": "Μεχμέτ Σουκρού πασάς"
+   "name_en": "Ottoman garrison of Adrianople",
+   "commander_en": "Mehmed Şükrü Pasha"
   }
  ],
  "places": [
   {
    "id": "adrianople",
-   "name_el": "Αδριανούπολη (Τέμενος Σελιμιέ)",
+   "name_en": "Adrianople (Selimiye Mosque)",
    "kind": "town",
    "lon": 26.5594,
    "lat": 41.6781,
-   "src": "wikidata Q184534 (Selimiye)"
+   "src": "wikidata Q184534 (Selimiye)",
+   "label_id": 510
   },
   {
    "id": "karaagac",
-   "name_el": "Σταθμός Καραγάτς",
+   "name_en": "Karaağaç station",
    "kind": "rail",
    "lon": 26.5218,
    "lat": 41.6517,
@@ -47,31 +48,31 @@
   },
   {
    "id": "river_maritsa",
-   "name_el": "π. Έβρος (Μαρίτσα)",
+   "name_en": "R. Maritsa",
    "kind": "river",
    "lon": 26.5522,
    "lat": 41.6635,
-   "src": "wikidata Q6015752 (γέφυρα Μεριτς)"
+   "src": "wikidata Q6015752 (Meriç bridge)"
   },
   {
    "id": "river_tundzha",
-   "name_el": "π. Τούντζα",
+   "name_en": "Tundzha",
    "kind": "river",
    "lon": 26.5417,
    "lat": 41.6767,
-   "src": "wikidata Q16838524 (γέφυρα Γαζί Μιχάλ)"
+   "src": "wikidata Q16838524 (Gazi Mihal bridge)"
   },
   {
    "id": "river_arda",
-   "name_el": "π. Άρδας",
+   "name_en": "R. Arda",
    "kind": "river",
    "lon": 26.495,
    "lat": 41.6608,
-   "src": "en.wiki / wikidata Q500954 (εκβολή)"
+   "src": "en.wiki / wikidata Q500954 (mouth)"
   },
   {
    "id": "svilengrad",
-   "name_el": "Μουσταφά Πασά (Σβίλενγκραντ)",
+   "name_en": "Mustafa Pasha (Svilengrad)",
    "kind": "town",
    "lon": 26.2,
    "lat": 41.767,
@@ -79,7 +80,7 @@
   },
   {
    "id": "ayvazbaba",
-   "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+   "name_en": "Fort Ayvaz Baba",
    "kind": "fort",
    "lon": 26.6055,
    "lat": 41.7256,
@@ -87,25 +88,25 @@
   },
   {
    "id": "aycioglu",
-   "name_el": "Οχυρό Αϊτζίογλου",
+   "name_en": "Fort Aydzhiolu",
    "kind": "fort",
    "lon": 26.6028,
    "lat": 41.7147,
-   "src": "wikidata Q139430530 (Bağlarönü Tabyası· ταύτιση εκτίμηση)",
+   "src": "wikidata Q139430530 (Bağlarönü Tabyası; identification estimated)",
    "approx": true
   },
   {
    "id": "tas_tabya",
-   "name_el": "Οχυρό Τας Ταμπιά",
+   "name_en": "Fort Tas Tabya",
    "kind": "fort",
    "lon": 26.5879,
    "lat": 41.7343,
-   "src": "wikidata Q139430527 (Büyük Taşocağı Tabyası· ταύτιση εκτίμηση)",
+   "src": "wikidata Q139430527 (Büyük Taşocağı Tabyası; identification estimated)",
    "approx": true
   },
   {
    "id": "kestenlik",
-   "name_el": "Οχυρό Κεστενλίκ",
+   "name_en": "Fort Kestenlik",
    "kind": "fort",
    "lon": 26.596,
    "lat": 41.6941,
@@ -113,7 +114,7 @@
   },
   {
    "id": "yildiz",
-   "name_el": "Οχυρό Γιλντίζ",
+   "name_en": "Fort Yıldız",
    "kind": "fort",
    "lon": 26.5939,
    "lat": 41.6871,
@@ -121,7 +122,7 @@
   },
   {
    "id": "topyolu",
-   "name_el": "Οχυρό Τοπγιολού",
+   "name_en": "Fort Topyolu",
    "kind": "fort",
    "lon": 26.5919,
    "lat": 41.6782,
@@ -129,7 +130,7 @@
   },
   {
    "id": "kavkaz",
-   "name_el": "Οχυρό Καυκάζ (Καφκάς)",
+   "name_en": "Fort Kavkaz (Kafkas)",
    "kind": "fort",
    "lon": 26.592,
    "lat": 41.6658,
@@ -137,7 +138,7 @@
   },
   {
    "id": "kiyik",
-   "name_el": "Οχυρό Κιγίκ",
+   "name_en": "Fort Kıyık",
    "kind": "fort",
    "lon": 26.5765,
    "lat": 41.6756,
@@ -145,7 +146,7 @@
   },
   {
    "id": "hidirlik",
-   "name_el": "Οχυρό Χιντιρλίκ",
+   "name_en": "Fort Hıdırlık",
    "kind": "fort",
    "lon": 26.519,
    "lat": 41.6867,
@@ -153,7 +154,7 @@
   },
   {
    "id": "karagoz",
-   "name_el": "Οχυρό Καραγκιόζ",
+   "name_en": "Fort Karagöz",
    "kind": "fort",
    "lon": 26.4924,
    "lat": 41.7235,
@@ -161,7 +162,7 @@
   },
   {
    "id": "bosna",
-   "name_el": "Οχυρό Μπόσνα",
+   "name_en": "Fort Bosna",
    "kind": "fort",
    "lon": 26.5565,
    "lat": 41.6291,
@@ -169,16 +170,16 @@
   },
   {
    "id": "papas_tepe",
-   "name_el": "Παπάς Τεπέ",
+   "name_en": "Papaz Tepe",
    "kind": "hill",
    "lon": 26.452,
    "lat": 41.668,
-   "src": "εκτίμηση: δυτικά του Μαράς (bulgarianartillery.it, sr.wiki)",
+   "src": "estimate: west of Maraş (bulgarianartillery.it, sr.wiki)",
    "approx": true
   },
   {
    "id": "maras",
-   "name_el": "Μαράς (Μαράσια)",
+   "name_en": "Maraş",
    "kind": "village",
    "lon": 26.4667,
    "lat": 41.6667,
@@ -186,16 +187,16 @@
   },
   {
    "id": "kartal_tepe",
-   "name_el": "Κάρταλ Τεπέ",
+   "name_en": "Kartal Tepe",
    "kind": "hill",
    "lon": 26.505,
    "lat": 41.622,
-   "src": "εκτίμηση: προκεχωρημένη θέση νοτιοδυτικά του Καραγάτς (bulgarianartillery.it, Ford 1915)",
+   "src": "estimate: advanced position south-west of Karaağaç (bulgarianartillery.it, Ford 1915)",
    "approx": true
   },
   {
    "id": "kastanies",
-   "name_el": "Καστανιές",
+   "name_en": "Kastanies",
    "kind": "village",
    "lon": 26.4754,
    "lat": 41.6456,
@@ -203,7 +204,7 @@
   },
   {
    "id": "musabeyli",
-   "name_el": "Μουσάμπεϊλι",
+   "name_en": "Musabeyli",
    "kind": "village",
    "lon": 26.6614,
    "lat": 41.6972,
@@ -211,7 +212,7 @@
   },
   {
    "id": "ekmekci",
-   "name_el": "Εκμεκτσί",
+   "name_en": "Ekmekçi",
    "kind": "village",
    "lon": 26.4628,
    "lat": 41.7406,
@@ -219,7 +220,7 @@
   },
   {
    "id": "karabulut",
-   "name_el": "Καραμπουλούτ",
+   "name_en": "Karabulut",
    "kind": "village",
    "lon": 26.435,
    "lat": 41.7686,
@@ -227,25 +228,25 @@
   },
   {
    "id": "maslak",
-   "name_el": "Μασλάκ",
+   "name_en": "Maslak",
    "kind": "hill",
    "lon": 26.613,
    "lat": 41.764,
-   "src": "εκτίμηση: βόρειο άκρο της προκεχωρημένης γραμμής (bulgarianartillery.it, fakti.bg)",
+   "src": "estimate: northern end of the advanced line (bulgarianartillery.it, fakti.bg)",
    "approx": true
   },
   {
    "id": "demir_kapu",
-   "name_el": "Ντεμίρ Καπού",
+   "name_en": "Demir Kapı",
    "kind": "hill",
    "lon": 26.622,
    "lat": 41.67,
-   "src": "εκτίμηση: νότιο άκρο της προκεχωρημένης γραμμής, μπροστά στο Καυκάζ (bulgarianartillery.it)",
+   "src": "estimate: southern end of the advanced line, in front of Kavkaz (bulgarianartillery.it)",
    "approx": true
   },
   {
    "id": "sarayici",
-   "name_el": "Σαράι Εσκί (Σαραγιτσί)",
+   "name_en": "Sarayiçi",
    "kind": "camp",
    "lon": 26.556,
    "lat": 41.6906,
@@ -255,14 +256,14 @@
  "steps": [
   {
    "date_os": "1912-10-16",
-   "time_el": "Οκτώβριος 1912",
-   "title_el": "Το φρούριο και η προσέγγιση",
-   "text_el": "Η Αδριανούπολη, εκεί όπου η Τούντζα και ο Άρδας συναντούν τον Έβρο, ήταν το μεγάλο οθωμανικό φρούριο της Θράκης. Ο Μεχμέτ Σουκρού πασάς είχε περίπου 61.000 άνδρες και πάνω από 500 πυροβόλα σε τέσσερις τομείς: τον ανατολικό, με τα οχυρά Αϊβάζ Μπαμπά, Αϊτζίογλου, Γιλντίζ και Καυκάζ· τον βορειοδυτικό, με το στρατηγείο στο Χιντιρλίκ· τον δυτικό, με το Παπάς Τεπέ· και τον νότιο, γύρω από το Καραγάτς. Από το Μουσταφά Πασά κατέβαινε η 2η βουλγαρική Στρατιά του Νικόλα Ιβανόφ. Στις 16 Οκτωβρίου οι υπολοχαγοί Μίλκοφ και Ταρακτσίεφ έριξαν από αεροπλάνο βόμβες στον σταθμό του Καραγάτς, σε έναν από τους πρώτους αεροπορικούς βομβαρδισμούς της ιστορίας.",
+   "time_en": "October 1912",
+   "title_en": "The fortress and the approach",
+   "text_en": "Adrianople, where the Tundzha and the Arda join the Maritsa, was the great Ottoman fortress of Thrace. Mehmed Şükrü Pasha had about 61,000 men and more than 500 guns in four sectors: the eastern, with the forts of Ayvaz Baba, Aydzhiolu, Yıldız and Kavkaz; the north-western, with headquarters at Hıdırlık; the western, with Papaz Tepe; and the southern, around Karaağaç. Down from Mustafa Pasha came Nikola Ivanov's 2nd Bulgarian Army. On 16 October Lieutenants Milkov and Tarakchiev dropped bombs from an aeroplane on Karaağaç station, in one of the first aerial bombardments in history.",
    "units": [
     {
      "id": "bg_2army",
      "side": "bulgarian",
-     "name_el": "2η Στρατιά (Ιβανόφ)",
+     "name_en": "2nd Army (Ivanov)",
      "type": "hq",
      "echelon": "army",
      "at": "svilengrad",
@@ -271,7 +272,7 @@
     {
      "id": "bg_11div",
      "side": "bulgarian",
-     "name_el": "11η Μεραρχία",
+     "name_en": "11th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.33,
@@ -281,7 +282,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.33,
@@ -291,7 +292,7 @@
     {
      "id": "bg_9div",
      "side": "bulgarian",
-     "name_el": "9η Μεραρχία Πλέβνας",
+     "name_en": "9th Pleven Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.45,
@@ -301,7 +302,7 @@
     {
      "id": "tr_kartal",
      "side": "turkish",
-     "name_el": "Φυλάκιο Κάρταλ Τεπέ",
+     "name_en": "Kartal Tepe outpost",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kartal_tepe",
@@ -310,7 +311,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Σουκρού πασά",
+     "name_en": "Şükrü Pasha's HQ",
      "type": "hq",
      "echelon": "corps",
      "at": "hidirlik",
@@ -319,7 +320,7 @@
     {
      "id": "tr_ayvazbaba",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "name_en": "Fort Ayvaz Baba",
      "type": "fort",
      "echelon": "fort",
      "at": "ayvazbaba",
@@ -328,7 +329,7 @@
     {
      "id": "tr_aycioglu",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊτζίογλου",
+     "name_en": "Fort Aydzhiolu",
      "type": "fort",
      "echelon": "fort",
      "at": "aycioglu",
@@ -337,7 +338,7 @@
     {
      "id": "tr_tas",
      "side": "turkish",
-     "name_el": "Οχυρό Τας Ταμπιά",
+     "name_en": "Fort Tas Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "tas_tabya",
@@ -346,7 +347,7 @@
     {
      "id": "tr_kestenlik",
      "side": "turkish",
-     "name_el": "Οχυρό Κεστενλίκ",
+     "name_en": "Fort Kestenlik",
      "type": "fort",
      "echelon": "fort",
      "at": "kestenlik",
@@ -355,7 +356,7 @@
     {
      "id": "tr_yildiz",
      "side": "turkish",
-     "name_el": "Οχυρό Γιλντίζ",
+     "name_en": "Fort Yıldız",
      "type": "fort",
      "echelon": "fort",
      "at": "yildiz",
@@ -364,7 +365,7 @@
     {
      "id": "tr_kavkaz",
      "side": "turkish",
-     "name_el": "Οχυρό Καυκάζ",
+     "name_en": "Fort Kavkaz",
      "type": "fort",
      "echelon": "fort",
      "at": "kavkaz",
@@ -373,7 +374,7 @@
     {
      "id": "tr_topyolu",
      "side": "turkish",
-     "name_el": "Οχυρό Τοπγιολού",
+     "name_en": "Fort Topyolu",
      "type": "fort",
      "echelon": "fort",
      "at": "topyolu",
@@ -382,7 +383,7 @@
     {
      "id": "tr_nw",
      "side": "turkish",
-     "name_el": "Βορειοδυτικός τομέας",
+     "name_en": "North-western sector",
      "type": "fort",
      "echelon": "group",
      "at": "karagoz",
@@ -391,7 +392,7 @@
     {
      "id": "tr_papas",
      "side": "turkish",
-     "name_el": "Θέση Παπάς Τεπέ",
+     "name_en": "Papaz Tepe position",
      "type": "fort",
      "echelon": "fort",
      "at": "papas_tepe",
@@ -400,7 +401,7 @@
     {
      "id": "tr_south",
      "side": "turkish",
-     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "name_en": "Southern sector (Karaağaç)",
      "type": "fort",
      "echelon": "group",
      "at": "karaagac",
@@ -422,7 +423,7 @@
        41.772
       ]
      ],
-     "desc_el": "Η νέα 11η Μεραρχία, που συγκροτήθηκε στο Μουσταφά Πασά στις 10 Οκτωβρίου, κατέβηκε στα βορειοδυτικά της πόλης, προς το Καραμπουλούτ, ανάμεσα στον Έβρο και την Τούντζα."
+     "desc_en": "The new 11th Division, formed at Mustafa Pasha on 10 October, came down north-west of the city, towards Karabulut, between the Maritsa and the Tundzha."
     },
     {
      "unit": "bg_8div",
@@ -438,7 +439,7 @@
        41.672
       ]
      ],
-     "desc_el": "Η 8η Μεραρχία Τούντζας κατέβηκε στα δυτικά της πόλης, ανάμεσα στον Έβρο και τον Άρδα, με στόχους το Παπάς Τεπέ και το Μαράς."
+     "desc_en": "The 8th Tundzha Division came down west of the city, between the Maritsa and the Arda, with Papaz Tepe and Maraş as its objectives."
     },
     {
      "unit": "bg_9div",
@@ -458,7 +459,7 @@
        41.715
       ]
      ],
-     "desc_el": "Η 9η Μεραρχία Πλέβνας πέρασε βόρεια από την πόλη, από την περιοχή του Μασλάκ, και έκλεισε τον κλοιό από τα ανατολικά, κοντά στο Μουσάμπεϊλι."
+     "desc_en": "The 9th Pleven Division passed north of the city, from the Maslak area, and closed the ring from the east, near Musabeyli."
     }
    ],
    "lines": [
@@ -604,14 +605,14 @@
   },
   {
    "date_os": "1912-10-21",
-   "time_el": "τέλη Οκτωβρίου",
-   "title_el": "Ο κλοιός κλείνει",
-   "text_el": "Μετά τις νίκες στις Σαράντα Εκκλησιές και στον Λουλέ Μπουργκάς η Αδριανούπολη έμεινε αποκομμένη πίσω από το βουλγαρικό μέτωπο. Ως τις 21 Οκτωβρίου η 2η Στρατιά την είχε περικυκλώσει: η 9η Μεραρχία Πλέβνας στα ανατολικά, με τα οβιδοβόλα της κοντά στο Μουσάμπεϊλι· η 11η Μεραρχία στα βορειοδυτικά, ανάμεσα στον Έβρο και την Τούντζα· η 8η Μεραρχία Τούντζας στα δυτικά, ανάμεσα στον Έβρο και τον Άρδα, με στόχους το Παπάς Τεπέ και το Μαράς. Οι Οθωμανοί, ύστερα από σκληρές μάχες, κλείστηκαν στις οχυρωμένες γραμμές τους. Οι Βούλγαροι δεν είχαν βαρύ πολιορκητικό πυροβολικό, γι' αυτό διάλεξαν τον αποκλεισμό και όχι την έφοδο.",
+   "time_en": "late October",
+   "title_en": "The ring closes",
+   "text_en": "After the victories at Kirk Kilisse and Lule Burgas, Adrianople was left cut off behind the Bulgarian front. By 21 October the 2nd Army had encircled it: the 9th Pleven Division to the east, with its howitzers near Musabeyli; the 11th Division to the north-west, between the Maritsa and the Tundzha; the 8th Tundzha Division to the west, between the Maritsa and the Arda, with Papaz Tepe and Maraş as its objectives. The Ottomans, after hard fighting, shut themselves inside their fortified lines. The Bulgarians had no heavy siege artillery, so they chose blockade rather than assault.",
    "units": [
     {
      "id": "bg_9div",
      "side": "bulgarian",
-     "name_el": "9η Μεραρχία Πλέβνας",
+     "name_en": "9th Pleven Division",
      "type": "infantry",
      "echelon": "division",
      "at": "musabeyli",
@@ -620,7 +621,7 @@
     {
      "id": "bg_11div",
      "side": "bulgarian",
-     "name_el": "11η Μεραρχία",
+     "name_en": "11th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "karabulut",
@@ -629,7 +630,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.425,
@@ -639,7 +640,7 @@
     {
      "id": "tr_kartal",
      "side": "turkish",
-     "name_el": "Φυλάκιο Κάρταλ Τεπέ",
+     "name_en": "Kartal Tepe outpost",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kartal_tepe",
@@ -648,7 +649,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Σουκρού πασά",
+     "name_en": "Şükrü Pasha's HQ",
      "type": "hq",
      "echelon": "corps",
      "at": "hidirlik",
@@ -657,7 +658,7 @@
     {
      "id": "tr_ayvazbaba",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "name_en": "Fort Ayvaz Baba",
      "type": "fort",
      "echelon": "fort",
      "at": "ayvazbaba",
@@ -666,7 +667,7 @@
     {
      "id": "tr_aycioglu",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊτζίογλου",
+     "name_en": "Fort Aydzhiolu",
      "type": "fort",
      "echelon": "fort",
      "at": "aycioglu",
@@ -675,7 +676,7 @@
     {
      "id": "tr_tas",
      "side": "turkish",
-     "name_el": "Οχυρό Τας Ταμπιά",
+     "name_en": "Fort Tas Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "tas_tabya",
@@ -684,7 +685,7 @@
     {
      "id": "tr_kestenlik",
      "side": "turkish",
-     "name_el": "Οχυρό Κεστενλίκ",
+     "name_en": "Fort Kestenlik",
      "type": "fort",
      "echelon": "fort",
      "at": "kestenlik",
@@ -693,7 +694,7 @@
     {
      "id": "tr_yildiz",
      "side": "turkish",
-     "name_el": "Οχυρό Γιλντίζ",
+     "name_en": "Fort Yıldız",
      "type": "fort",
      "echelon": "fort",
      "at": "yildiz",
@@ -702,7 +703,7 @@
     {
      "id": "tr_kavkaz",
      "side": "turkish",
-     "name_el": "Οχυρό Καυκάζ",
+     "name_en": "Fort Kavkaz",
      "type": "fort",
      "echelon": "fort",
      "at": "kavkaz",
@@ -711,7 +712,7 @@
     {
      "id": "tr_topyolu",
      "side": "turkish",
-     "name_el": "Οχυρό Τοπγιολού",
+     "name_en": "Fort Topyolu",
      "type": "fort",
      "echelon": "fort",
      "at": "topyolu",
@@ -720,7 +721,7 @@
     {
      "id": "tr_nw",
      "side": "turkish",
-     "name_el": "Βορειοδυτικός τομέας",
+     "name_en": "North-western sector",
      "type": "fort",
      "echelon": "group",
      "at": "karagoz",
@@ -729,7 +730,7 @@
     {
      "id": "tr_papas",
      "side": "turkish",
-     "name_el": "Θέση Παπάς Τεπέ",
+     "name_en": "Papaz Tepe position",
      "type": "fort",
      "echelon": "fort",
      "at": "papas_tepe",
@@ -738,7 +739,7 @@
     {
      "id": "tr_south",
      "side": "turkish",
-     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "name_en": "Southern sector (Karaağaç)",
      "type": "fort",
      "echelon": "group",
      "at": "karaagac",
@@ -1001,14 +1002,14 @@
   },
   {
    "date_os": "1912-10-24",
-   "time_el": "24 Οκτωβρίου – μέσα Νοεμβρίου",
-   "title_el": "Έρχονται οι Σέρβοι",
-   "text_el": "Στις 24 Οκτωβρίου τα πρώτα τμήματα της 2ης σερβικής Στρατιάς του Στέπα Στεπάνοβιτς αποβιβάστηκαν στον σταθμό του Μουσταφά Πασά: 47.275 άνδρες και 72 πυροβόλα, μαζί με τα βαριά πυροβόλα Σνάιντερ που έλειπαν από τους Βουλγάρους. Ως τα μέσα Νοεμβρίου η Μεραρχία Τίμοκ, ενισχυμένη με ένα βουλγαρικό σύνταγμα, ανέλαβε μέτωπο 15 χλμ. στα βορειοδυτικά, ανάμεσα στον Έβρο και την Τούντζα, και η Μεραρχία Δούναβη μέτωπο 5 χλμ. στα δυτικά, ανάμεσα στον Έβρο και τον Άρδα. Οι Βούλγαροι κράτησαν τον ανατολικό και τον νότιο τομέα. Η 9η Μεραρχία έφυγε για τη μάχη της Τσατάλτζας και άφησε πίσω την 3η Ταξιαρχία της.",
+   "time_en": "24 October – mid-November",
+   "title_en": "The Serbs arrive",
+   "text_en": "On 24 October the first elements of Stepa Stepanović's 2nd Serbian Army detrained at Mustafa Pasha station: 47,275 men and 72 guns, together with the heavy Schneider guns that the Bulgarians lacked. By mid-November the Timok Division, reinforced with a Bulgarian regiment, took over a 15 km front to the north-west, between the Maritsa and the Tundzha, and the Danube Division a 5 km front to the west, between the Maritsa and the Arda. The Bulgarians kept the eastern and southern sectors. The 9th Division left for the battle of Çatalca and left behind its 3rd Brigade.",
    "units": [
     {
      "id": "sr_timok",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ",
+     "name_en": "Timok Division",
      "type": "infantry",
      "echelon": "division",
      "at": "ekmekci",
@@ -1017,7 +1018,7 @@
     {
      "id": "sr_danube",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη",
+     "name_en": "Danube Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.425,
@@ -1027,7 +1028,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Σερβικό βαρύ πυροβολικό",
+     "name_en": "Serbian heavy artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.43,
@@ -1037,7 +1038,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.52,
@@ -1047,7 +1048,7 @@
     {
      "id": "bg_11div",
      "side": "bulgarian",
-     "name_el": "11η Μεραρχία",
+     "name_en": "11th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.648,
@@ -1057,7 +1058,7 @@
     {
      "id": "bg_9brig",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 9ης Μεραρχίας",
+     "name_en": "3rd Bde, 9th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 26.655,
@@ -1067,7 +1068,7 @@
     {
      "id": "bg_9div",
      "side": "bulgarian",
-     "name_el": "9η Μεραρχία Πλέβνας",
+     "name_en": "9th Pleven Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.7,
@@ -1077,7 +1078,7 @@
     {
      "id": "tr_kartal",
      "side": "turkish",
-     "name_el": "Φυλάκιο Κάρταλ Τεπέ",
+     "name_en": "Kartal Tepe outpost",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kartal_tepe",
@@ -1086,7 +1087,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Σουκρού πασά",
+     "name_en": "Şükrü Pasha's HQ",
      "type": "hq",
      "echelon": "corps",
      "at": "hidirlik",
@@ -1095,7 +1096,7 @@
     {
      "id": "tr_ayvazbaba",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "name_en": "Fort Ayvaz Baba",
      "type": "fort",
      "echelon": "fort",
      "at": "ayvazbaba",
@@ -1104,7 +1105,7 @@
     {
      "id": "tr_aycioglu",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊτζίογλου",
+     "name_en": "Fort Aydzhiolu",
      "type": "fort",
      "echelon": "fort",
      "at": "aycioglu",
@@ -1113,7 +1114,7 @@
     {
      "id": "tr_tas",
      "side": "turkish",
-     "name_el": "Οχυρό Τας Ταμπιά",
+     "name_en": "Fort Tas Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "tas_tabya",
@@ -1122,7 +1123,7 @@
     {
      "id": "tr_kestenlik",
      "side": "turkish",
-     "name_el": "Οχυρό Κεστενλίκ",
+     "name_en": "Fort Kestenlik",
      "type": "fort",
      "echelon": "fort",
      "at": "kestenlik",
@@ -1131,7 +1132,7 @@
     {
      "id": "tr_yildiz",
      "side": "turkish",
-     "name_el": "Οχυρό Γιλντίζ",
+     "name_en": "Fort Yıldız",
      "type": "fort",
      "echelon": "fort",
      "at": "yildiz",
@@ -1140,7 +1141,7 @@
     {
      "id": "tr_kavkaz",
      "side": "turkish",
-     "name_el": "Οχυρό Καυκάζ",
+     "name_en": "Fort Kavkaz",
      "type": "fort",
      "echelon": "fort",
      "at": "kavkaz",
@@ -1149,7 +1150,7 @@
     {
      "id": "tr_topyolu",
      "side": "turkish",
-     "name_el": "Οχυρό Τοπγιολού",
+     "name_en": "Fort Topyolu",
      "type": "fort",
      "echelon": "fort",
      "at": "topyolu",
@@ -1158,7 +1159,7 @@
     {
      "id": "tr_nw",
      "side": "turkish",
-     "name_el": "Βορειοδυτικός τομέας",
+     "name_en": "North-western sector",
      "type": "fort",
      "echelon": "group",
      "at": "karagoz",
@@ -1167,7 +1168,7 @@
     {
      "id": "tr_papas",
      "side": "turkish",
-     "name_el": "Θέση Παπάς Τεπέ",
+     "name_en": "Papaz Tepe position",
      "type": "fort",
      "echelon": "fort",
      "at": "papas_tepe",
@@ -1176,7 +1177,7 @@
     {
      "id": "tr_south",
      "side": "turkish",
-     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "name_en": "Southern sector (Karaağaç)",
      "type": "fort",
      "echelon": "group",
      "at": "karaagac",
@@ -1192,7 +1193,7 @@
       "svilengrad",
       "ekmekci"
      ],
-     "desc_el": "Από τις 24 Οκτωβρίου η Μεραρχία Τίμοκ αποβιβάστηκε στον σταθμό του Μουσταφά Πασά και ως τα μέσα Νοεμβρίου ανέλαβε τον βορειοδυτικό τομέα, στο Εκμεκτσί."
+     "desc_en": "From 24 October the Timok Division detrained at Mustafa Pasha station and by mid-November took over the north-western sector, at Ekmekçi."
     },
     {
      "unit": "sr_danube",
@@ -1212,7 +1213,7 @@
        41.668
       ]
      ],
-     "desc_el": "Η Μεραρχία Δούναβη προχώρησε από το Μουσταφά Πασά στον δυτικό τομέα, ανάμεσα στον Έβρο και τον Άρδα, απέναντι από το Παπάς Τεπέ."
+     "desc_en": "The Danube Division advanced from Mustafa Pasha to the western sector, between the Maritsa and the Arda, facing Papaz Tepe."
     },
     {
      "unit": "bg_8div",
@@ -1232,7 +1233,7 @@
        41.6
       ]
      ],
-     "desc_el": "Όταν οι Σέρβοι ανέλαβαν τα δυτικά, η 8η Μεραρχία πέρασε στον νότιο τομέα, κοντά στις Καστανιές, απέναντι από το Κάρταλ Τεπέ και το Καραγάτς."
+     "desc_en": "When the Serbs took over the west, the 8th Division moved to the southern sector, near Kastanies, facing Kartal Tepe and Karaağaç."
     },
     {
      "unit": "bg_11div",
@@ -1252,7 +1253,7 @@
        41.748
       ]
      ],
-     "desc_el": "Η 11η Μεραρχία έδωσε τον βορειοδυτικό τομέα στους Σέρβους και πέρασε στον ανατολικό, απέναντι από το Μασλάκ και το Αϊβάζ Μπαμπά."
+     "desc_en": "The 11th Division handed the north-western sector to the Serbs and moved to the eastern, facing Maslak and Ayvaz Baba."
     },
     {
      "unit": "bg_9div",
@@ -1268,7 +1269,7 @@
        41.67
       ]
      ],
-     "desc_el": "Η 9η Μεραρχία έφυγε από το Μουσάμπεϊλι για τη μάχη της Τσατάλτζας, αφήνοντας πίσω την 3η Ταξιαρχία της."
+     "desc_en": "The 9th Division left Musabeyli for the battle of Çatalca, leaving behind its 3rd Brigade."
     }
    ],
    "lines": [
@@ -1522,14 +1523,14 @@
   },
   {
    "date_os": "1912-11-12",
-   "time_el": "μέσα Νοεμβρίου",
-   "title_el": "Κάρταλ Τεπέ και οι πρώτοι βομβαρδισμοί",
-   "text_el": "Στα μέσα Νοεμβρίου οι πολιορκητές πέρασαν από τον απλό αποκλεισμό σε τοπικές επιθέσεις. Στον νότιο τομέα οι Βούλγαροι πήραν, ύστερα από σκληρή μάχη, το Κάρταλ Τεπέ, προκεχωρημένη οθωμανική θέση νοτιοδυτικά του Καραγάτς: το ήθελαν για παρατηρητήριο, γιατί από εκεί φαινόταν η πόλη και πολλά οχυρά. Την ίδια εποχή άρχισε ο βομβαρδισμός της πόλης από τα ανατολικά, για να γίνει η ζωή στην Αδριανούπολη αφόρητη, ενώ στα δυτικά οι πυροβολαρχίες σημάδευαν το Παπάς Τεπέ και το Μαράς. Γενική έφοδος δεν επιχειρήθηκε. Στις 20 Νοεμβρίου υπογράφηκε η ανακωχή της Τσατάλτζας, όμως ο αποκλεισμός έμεινε.",
+   "time_en": "mid-November",
+   "title_en": "Kartal Tepe and the first bombardments",
+   "text_en": "In mid-November the besiegers moved from simple blockade to local attacks. In the southern sector the Bulgarians took, after a hard fight, Kartal Tepe, an advanced Ottoman position south-west of Karaağaç: they wanted it as an observation post, because from there the city and many forts could be seen. About the same time the bombardment of the city from the east began, to make life in Adrianople unbearable, while in the west the batteries targeted Papaz Tepe and Maraş. No general assault was attempted. On 20 November the armistice of Çatalca was signed, but the blockade remained.",
    "units": [
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.515,
@@ -1539,7 +1540,7 @@
     {
      "id": "bg_11div",
      "side": "bulgarian",
-     "name_el": "11η Μεραρχία",
+     "name_en": "11th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.648,
@@ -1549,7 +1550,7 @@
     {
      "id": "bg_9brig",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 9ης Μεραρχίας",
+     "name_en": "3rd Bde, 9th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 26.655,
@@ -1559,7 +1560,7 @@
     {
      "id": "bg_art_east",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό Ανατ. τομέα",
+     "name_en": "Artillery, eastern sector",
      "type": "artillery",
      "echelon": "group",
      "at": "musabeyli",
@@ -1568,7 +1569,7 @@
     {
      "id": "sr_timok",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ",
+     "name_en": "Timok Division",
      "type": "infantry",
      "echelon": "division",
      "at": "ekmekci",
@@ -1577,7 +1578,7 @@
     {
      "id": "sr_danube",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη",
+     "name_en": "Danube Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.425,
@@ -1587,7 +1588,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Σερβικό βαρύ πυροβολικό",
+     "name_en": "Serbian heavy artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.43,
@@ -1597,7 +1598,7 @@
     {
      "id": "tr_kartal",
      "side": "turkish",
-     "name_el": "Φυλάκιο Κάρταλ Τεπέ",
+     "name_en": "Kartal Tepe outpost",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kartal_tepe",
@@ -1606,7 +1607,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Σουκρού πασά",
+     "name_en": "Şükrü Pasha's HQ",
      "type": "hq",
      "echelon": "corps",
      "at": "hidirlik",
@@ -1615,7 +1616,7 @@
     {
      "id": "tr_ayvazbaba",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "name_en": "Fort Ayvaz Baba",
      "type": "fort",
      "echelon": "fort",
      "at": "ayvazbaba",
@@ -1624,7 +1625,7 @@
     {
      "id": "tr_aycioglu",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊτζίογλου",
+     "name_en": "Fort Aydzhiolu",
      "type": "fort",
      "echelon": "fort",
      "at": "aycioglu",
@@ -1633,7 +1634,7 @@
     {
      "id": "tr_tas",
      "side": "turkish",
-     "name_el": "Οχυρό Τας Ταμπιά",
+     "name_en": "Fort Tas Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "tas_tabya",
@@ -1642,7 +1643,7 @@
     {
      "id": "tr_kestenlik",
      "side": "turkish",
-     "name_el": "Οχυρό Κεστενλίκ",
+     "name_en": "Fort Kestenlik",
      "type": "fort",
      "echelon": "fort",
      "at": "kestenlik",
@@ -1651,7 +1652,7 @@
     {
      "id": "tr_yildiz",
      "side": "turkish",
-     "name_el": "Οχυρό Γιλντίζ",
+     "name_en": "Fort Yıldız",
      "type": "fort",
      "echelon": "fort",
      "at": "yildiz",
@@ -1660,7 +1661,7 @@
     {
      "id": "tr_kavkaz",
      "side": "turkish",
-     "name_el": "Οχυρό Καυκάζ",
+     "name_en": "Fort Kavkaz",
      "type": "fort",
      "echelon": "fort",
      "at": "kavkaz",
@@ -1669,7 +1670,7 @@
     {
      "id": "tr_topyolu",
      "side": "turkish",
-     "name_el": "Οχυρό Τοπγιολού",
+     "name_en": "Fort Topyolu",
      "type": "fort",
      "echelon": "fort",
      "at": "topyolu",
@@ -1678,7 +1679,7 @@
     {
      "id": "tr_nw",
      "side": "turkish",
-     "name_el": "Βορειοδυτικός τομέας",
+     "name_en": "North-western sector",
      "type": "fort",
      "echelon": "group",
      "at": "karagoz",
@@ -1687,7 +1688,7 @@
     {
      "id": "tr_papas",
      "side": "turkish",
-     "name_el": "Θέση Παπάς Τεπέ",
+     "name_en": "Papaz Tepe position",
      "type": "fort",
      "echelon": "fort",
      "at": "papas_tepe",
@@ -1696,7 +1697,7 @@
     {
      "id": "tr_south",
      "side": "turkish",
-     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "name_en": "Southern sector (Karaağaç)",
      "type": "fort",
      "echelon": "group",
      "at": "karaagac",
@@ -1718,7 +1719,7 @@
        41.622
       ]
      ],
-     "desc_el": "Στα μέσα Νοεμβρίου η 8η Μεραρχία πήρε ύστερα από σκληρή μάχη το Κάρταλ Τεπέ, για να το κάνει παρατηρητήριο πάνω από την πόλη και τα οχυρά."
+     "desc_en": "In mid-November the 8th Division took Kartal Tepe after a hard fight, to make it an observation post over the city and the forts."
     },
     {
      "unit": "tr_kartal",
@@ -1734,7 +1735,7 @@
        41.645
       ]
      ],
-     "desc_el": "Η οθωμανική φρουρά του Κάρταλ Τεπέ υποχώρησε προς τον σταθμό του Καραγάτς και τον Άρδα."
+     "desc_en": "The Ottoman garrison of Kartal Tepe fell back towards Karaağaç station and the Arda."
     }
    ],
    "lines": [
@@ -1991,14 +1992,14 @@
   },
   {
    "date_os": "1913-01-21",
-   "time_el": "Δεκέμβριος 1912 – Φεβρουάριος 1913",
-   "title_el": "Ανακωχή και χειμώνας πείνας",
-   "text_el": "Στην ανακωχή η πόλη έμεινε αποκλεισμένη: τρένα με εφόδια των συμμάχων περνούσαν από την πόλη, αλλά τρόφιμα και πυρομαχικά για τη φρουρά δεν έμπαιναν, και στα τέλη Νοεμβρίου εμφανίστηκε η χολέρα. Μετά το πραξικόπημα του Ενβέρ στην Κωνσταντινούπολη οι μάχες ξανάρχισαν στις 21 Ιανουαρίου. Το κρύο έφτασε τους −18 °C και το χιόνι το 1,8 μ.· βόδια χρειάζονταν έξι μέρες για να σύρουν τα πυροβόλα ως το μέτωπο, και 17.000 άνδρες της 2ης Στρατιάς βγήκαν εκτός μάχης. Τη νύχτα της 21ης προς 22α Ιανουαρίου 138 οβίδες έπεσαν στην πόλη. Τον ανατολικό τομέα είχε αναλάβει δύο μέρες νωρίτερα ο μηχανικός στρατηγός Γκεόργκι Βαζόφ.",
+   "time_en": "December 1912 – February 1913",
+   "title_en": "Armistice and a winter of hunger",
+   "text_en": "During the armistice the city remained blockaded: trains carrying supplies for the allies passed through the city, but no food or ammunition for the garrison got in, and in late November cholera appeared. After Enver's coup in Constantinople the fighting resumed on 21 January. The cold reached −18 °C and the snow 1.8 m; oxen needed six days to drag the guns to the front, and 17,000 men of the 2nd Army were put out of action. On the night of 21 to 22 January 138 shells fell on the city. The eastern sector had been taken over two days earlier by the engineer general Georgi Vazov.",
    "units": [
     {
      "id": "bg_east",
      "side": "bulgarian",
-     "name_el": "Ανατολικός τομέας (Βαζόφ)",
+     "name_en": "Eastern sector (Vazov)",
      "type": "hq",
      "echelon": "group",
      "lon": 26.685,
@@ -2008,7 +2009,7 @@
     {
      "id": "bg_11div",
      "side": "bulgarian",
-     "name_el": "11η Μεραρχία",
+     "name_en": "11th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.648,
@@ -2018,7 +2019,7 @@
     {
      "id": "bg_9brig",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 9ης Μεραρχίας",
+     "name_en": "3rd Bde, 9th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 26.655,
@@ -2028,7 +2029,7 @@
     {
      "id": "bg_art_east",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό Ανατ. τομέα",
+     "name_en": "Artillery, eastern sector",
      "type": "artillery",
      "echelon": "group",
      "at": "musabeyli",
@@ -2037,7 +2038,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.515,
@@ -2047,7 +2048,7 @@
     {
      "id": "sr_timok",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ",
+     "name_en": "Timok Division",
      "type": "infantry",
      "echelon": "division",
      "at": "ekmekci",
@@ -2056,7 +2057,7 @@
     {
      "id": "sr_danube",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη",
+     "name_en": "Danube Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.425,
@@ -2066,7 +2067,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Σερβικό βαρύ πυροβολικό",
+     "name_en": "Serbian heavy artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.43,
@@ -2076,7 +2077,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Σουκρού πασά",
+     "name_en": "Şükrü Pasha's HQ",
      "type": "hq",
      "echelon": "corps",
      "at": "hidirlik",
@@ -2085,7 +2086,7 @@
     {
      "id": "tr_ayvazbaba",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "name_en": "Fort Ayvaz Baba",
      "type": "fort",
      "echelon": "fort",
      "at": "ayvazbaba",
@@ -2094,7 +2095,7 @@
     {
      "id": "tr_aycioglu",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊτζίογλου",
+     "name_en": "Fort Aydzhiolu",
      "type": "fort",
      "echelon": "fort",
      "at": "aycioglu",
@@ -2103,7 +2104,7 @@
     {
      "id": "tr_tas",
      "side": "turkish",
-     "name_el": "Οχυρό Τας Ταμπιά",
+     "name_en": "Fort Tas Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "tas_tabya",
@@ -2112,7 +2113,7 @@
     {
      "id": "tr_kestenlik",
      "side": "turkish",
-     "name_el": "Οχυρό Κεστενλίκ",
+     "name_en": "Fort Kestenlik",
      "type": "fort",
      "echelon": "fort",
      "at": "kestenlik",
@@ -2121,7 +2122,7 @@
     {
      "id": "tr_yildiz",
      "side": "turkish",
-     "name_el": "Οχυρό Γιλντίζ",
+     "name_en": "Fort Yıldız",
      "type": "fort",
      "echelon": "fort",
      "at": "yildiz",
@@ -2130,7 +2131,7 @@
     {
      "id": "tr_kavkaz",
      "side": "turkish",
-     "name_el": "Οχυρό Καυκάζ",
+     "name_en": "Fort Kavkaz",
      "type": "fort",
      "echelon": "fort",
      "at": "kavkaz",
@@ -2139,7 +2140,7 @@
     {
      "id": "tr_topyolu",
      "side": "turkish",
-     "name_el": "Οχυρό Τοπγιολού",
+     "name_en": "Fort Topyolu",
      "type": "fort",
      "echelon": "fort",
      "at": "topyolu",
@@ -2148,7 +2149,7 @@
     {
      "id": "tr_nw",
      "side": "turkish",
-     "name_el": "Βορειοδυτικός τομέας",
+     "name_en": "North-western sector",
      "type": "fort",
      "echelon": "group",
      "at": "karagoz",
@@ -2157,7 +2158,7 @@
     {
      "id": "tr_papas",
      "side": "turkish",
-     "name_el": "Θέση Παπάς Τεπέ",
+     "name_en": "Papaz Tepe position",
      "type": "fort",
      "echelon": "fort",
      "at": "papas_tepe",
@@ -2166,7 +2167,7 @@
     {
      "id": "tr_south",
      "side": "turkish",
-     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "name_en": "Southern sector (Karaağaç)",
      "type": "fort",
      "echelon": "group",
      "at": "karaagac",
@@ -2453,13 +2454,13 @@
   {
    "date_os": "1913-03-11",
    "time": "13:00",
-   "title_el": "Το σχέδιο και ο βομβαρδισμός",
-   "text_el": "Τον Μάρτιο οι σύμμαχοι είχαν 106.000–126.000 Βουλγάρους με 424 πυροβόλα και 47.000 Σέρβους με 96. Το σχέδιο του Μιχαήλ Σάβοφ έριχνε το βάρος στα βορειοανατολικά οχυρά Αϊβάζ Μπαμπά και Αϊτζίογλου. Ο ανατολικός τομέας του Βαζόφ πήρε περίπου το 58% των δυνάμεων και 226 πυροβόλα, μαζί με τα βαριά σερβικά που μεταφέρθηκαν από τα δυτικά. Στον νότο η 8η Μεραρχία θα έκανε αντιπερισπασμό, εκεί όπου ο Σουκρού περίμενε την κύρια επίθεση· στα δυτικά και βορειοδυτικά κρατούσαν οι μεραρχίες Δούναβη και Τίμοκ. Στις 13:00 της 11ης Μαρτίου άνοιξαν πυρ όλοι οι τομείς, ως τις 23:00. Ο ανατολικός άρχισε αργότερα και σταμάτησε στις 18:30, για να ξεγελάσει την άμυνα.",
+   "title_en": "The plan and the bombardment",
+   "text_en": "In March the allies had 106,000–126,000 Bulgarians with 424 guns and 47,000 Serbs with 96. Mihail Savov's plan threw the weight on the north-eastern forts of Ayvaz Baba and Aydzhiolu. Vazov's eastern sector received about 58% of the forces and 226 guns, including the heavy Serbian ones moved from the west. In the south the 8th Division was to make a diversion, where Şükrü expected the main attack; in the west and north-west the Danube and Timok Divisions held. At 13:00 on 11 March all sectors opened fire, until 23:00. The eastern started later and stopped at 18:30, to deceive the defence.",
    "units": [
     {
      "id": "bg_east",
      "side": "bulgarian",
-     "name_el": "Ανατολικός τομέας (Βαζόφ)",
+     "name_en": "Eastern sector (Vazov)",
      "type": "hq",
      "echelon": "group",
      "lon": 26.685,
@@ -2469,7 +2470,7 @@
     {
      "id": "bg_56",
      "side": "bulgarian",
-     "name_el": "56ο Σύνταγμα",
+     "name_en": "56th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.628,
@@ -2479,7 +2480,7 @@
     {
      "id": "bg_23",
      "side": "bulgarian",
-     "name_el": "23ο Σύνταγμα Σίπκας",
+     "name_en": "23rd Shipka Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.648,
@@ -2489,7 +2490,7 @@
     {
      "id": "bg_10",
      "side": "bulgarian",
-     "name_el": "10ο Σύνταγμα Ροδόπης",
+     "name_en": "10th Rhodope Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.652,
@@ -2499,7 +2500,7 @@
     {
      "id": "bg_32",
      "side": "bulgarian",
-     "name_el": "32ο Σύνταγμα Ζαγοράς",
+     "name_en": "32nd Zagora Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.658,
@@ -2509,7 +2510,7 @@
     {
      "id": "bg_29",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα Γιάμπολης",
+     "name_en": "29th Yambol Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.655,
@@ -2519,7 +2520,7 @@
     {
      "id": "bg_art_east",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό Ανατ. τομέα",
+     "name_en": "Artillery, eastern sector",
      "type": "artillery",
      "echelon": "group",
      "at": "musabeyli",
@@ -2528,7 +2529,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Σερβικό βαρύ πυροβολικό",
+     "name_en": "Serbian heavy artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.668,
@@ -2538,7 +2539,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.515,
@@ -2548,7 +2549,7 @@
     {
      "id": "sr_danube",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη",
+     "name_en": "Danube Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.425,
@@ -2558,7 +2559,7 @@
     {
      "id": "sr_timok",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ",
+     "name_en": "Timok Division",
      "type": "infantry",
      "echelon": "division",
      "at": "ekmekci",
@@ -2567,7 +2568,7 @@
     {
      "id": "tr_fwd",
      "side": "turkish",
-     "name_el": "Προκεχωρημένη γραμμή",
+     "name_en": "Advanced line",
      "type": "infantry",
      "echelon": "group",
      "lon": 26.632,
@@ -2577,7 +2578,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Σουκρού πασά",
+     "name_en": "Şükrü Pasha's HQ",
      "type": "hq",
      "echelon": "corps",
      "at": "hidirlik",
@@ -2586,7 +2587,7 @@
     {
      "id": "tr_ayvazbaba",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "name_en": "Fort Ayvaz Baba",
      "type": "fort",
      "echelon": "fort",
      "at": "ayvazbaba",
@@ -2595,7 +2596,7 @@
     {
      "id": "tr_aycioglu",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊτζίογλου",
+     "name_en": "Fort Aydzhiolu",
      "type": "fort",
      "echelon": "fort",
      "at": "aycioglu",
@@ -2604,7 +2605,7 @@
     {
      "id": "tr_tas",
      "side": "turkish",
-     "name_el": "Οχυρό Τας Ταμπιά",
+     "name_en": "Fort Tas Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "tas_tabya",
@@ -2613,7 +2614,7 @@
     {
      "id": "tr_kestenlik",
      "side": "turkish",
-     "name_el": "Οχυρό Κεστενλίκ",
+     "name_en": "Fort Kestenlik",
      "type": "fort",
      "echelon": "fort",
      "at": "kestenlik",
@@ -2622,7 +2623,7 @@
     {
      "id": "tr_yildiz",
      "side": "turkish",
-     "name_el": "Οχυρό Γιλντίζ",
+     "name_en": "Fort Yıldız",
      "type": "fort",
      "echelon": "fort",
      "at": "yildiz",
@@ -2631,7 +2632,7 @@
     {
      "id": "tr_kavkaz",
      "side": "turkish",
-     "name_el": "Οχυρό Καυκάζ",
+     "name_en": "Fort Kavkaz",
      "type": "fort",
      "echelon": "fort",
      "at": "kavkaz",
@@ -2640,7 +2641,7 @@
     {
      "id": "tr_topyolu",
      "side": "turkish",
-     "name_el": "Οχυρό Τοπγιολού",
+     "name_en": "Fort Topyolu",
      "type": "fort",
      "echelon": "fort",
      "at": "topyolu",
@@ -2649,7 +2650,7 @@
     {
      "id": "tr_nw",
      "side": "turkish",
-     "name_el": "Βορειοδυτικός τομέας",
+     "name_en": "North-western sector",
      "type": "fort",
      "echelon": "group",
      "at": "karagoz",
@@ -2658,7 +2659,7 @@
     {
      "id": "tr_papas",
      "side": "turkish",
-     "name_el": "Θέση Παπάς Τεπέ",
+     "name_en": "Papaz Tepe position",
      "type": "fort",
      "echelon": "fort",
      "at": "papas_tepe",
@@ -2667,7 +2668,7 @@
     {
      "id": "tr_south",
      "side": "turkish",
-     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "name_en": "Southern sector (Karaağaç)",
      "type": "fort",
      "echelon": "group",
      "at": "karaagac",
@@ -2693,7 +2694,7 @@
        41.742
       ]
      ],
-     "desc_el": "Για την έφοδο τα σερβικά βαριά πυροβόλα μεταφέρθηκαν από τα δυτικά, μέσω της περιοχής του Μασλάκ, στον ανατολικό τομέα του Βαζόφ."
+     "desc_en": "For the assault the Serbian heavy guns were moved from the west, through the Maslak area, to Vazov's eastern sector."
     }
    ],
    "lines": [
@@ -2976,13 +2977,13 @@
   {
    "date_os": "1913-03-12",
    "time": "04:00",
-   "title_el": "Η σιωπηλή έφοδος στην προκεχωρημένη γραμμή",
-   "text_el": "Γύρω στις 4 τα ξημερώματα της 12ης Μαρτίου το πεζικό του ανατολικού τομέα προχώρησε σιωπηλά, με τα μεταλλικά εξαρτήματα τυλιγμένα σε πανιά. Πρώτο το 56ο Σύνταγμα απώθησε τα φυλάκια στο ρέμα. Το 23ο Σίπκας έκοψε τα συρματοπλέγματα και πήρε τα χαρακώματα και τρεις οθωμανικές πυροβολαρχίες, με το 10ο Ροδόπης στα αριστερά του. Ως τις 8 το πρωί όλη η προκεχωρημένη γραμμή, 12 χλμ. από το Μασλάκ ως το Ντεμίρ Καπού, είχε πέσει: περίπου 1.000 Οθωμανοί νεκροί ή αιχμάλωτοι και 20 πυροβόλα. Μέσα στη μέρα η επίθεση σταμάτησε μπροστά στα οχυρά. Ο νότιος τομέας έκανε αντιπερισπασμό. Για τους Σέρβους οι πηγές διαφωνούν: αποκρούστηκαν, κατά τους Βουλγάρους· η Μεραρχία Τίμοκ πήρε σε 45 λεπτά τις βόρειες θέσεις, κατά τους Σέρβους.",
+   "title_en": "The silent assault on the advanced line",
+   "text_en": "At about 4 in the morning of 12 March the infantry of the eastern sector advanced silently, with their metal equipment wrapped in cloth. First the 56th Regiment drove back the pickets at the stream. The 23rd Shipka cut the barbed wire and took the trenches and three Ottoman batteries, with the 10th Rhodope on its left. By 8 in the morning the whole advanced line, 12 km from Maslak to Demir Kapı, had fallen: about 1,000 Ottomans killed or captured and 20 guns. During the day the attack halted in front of the forts. The southern sector made a diversion. On the Serbs the sources disagree: they were repulsed, according to the Bulgarians; the Timok Division took the northern positions in 45 minutes, according to the Serbs.",
    "units": [
     {
      "id": "bg_east",
      "side": "bulgarian",
-     "name_el": "Ανατολικός τομέας (Βαζόφ)",
+     "name_en": "Eastern sector (Vazov)",
      "type": "hq",
      "echelon": "group",
      "lon": 26.685,
@@ -2992,7 +2993,7 @@
     {
      "id": "bg_56",
      "side": "bulgarian",
-     "name_el": "56ο Σύνταγμα",
+     "name_en": "56th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "maslak",
@@ -3001,7 +3002,7 @@
     {
      "id": "bg_23",
      "side": "bulgarian",
-     "name_el": "23ο Σύνταγμα Σίπκας",
+     "name_en": "23rd Shipka Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.63,
@@ -3011,7 +3012,7 @@
     {
      "id": "bg_10",
      "side": "bulgarian",
-     "name_el": "10ο Σύνταγμα Ροδόπης",
+     "name_en": "10th Rhodope Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.634,
@@ -3021,7 +3022,7 @@
     {
      "id": "bg_32",
      "side": "bulgarian",
-     "name_el": "32ο Σύνταγμα Ζαγοράς",
+     "name_en": "32nd Zagora Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.633,
@@ -3031,7 +3032,7 @@
     {
      "id": "bg_29",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα Γιάμπολης",
+     "name_en": "29th Yambol Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "demir_kapu",
@@ -3040,7 +3041,7 @@
     {
      "id": "bg_art_east",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό Ανατ. τομέα",
+     "name_en": "Artillery, eastern sector",
      "type": "artillery",
      "echelon": "group",
      "at": "musabeyli",
@@ -3049,7 +3050,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Σερβικό βαρύ πυροβολικό",
+     "name_en": "Serbian heavy artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.668,
@@ -3059,7 +3060,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.515,
@@ -3069,7 +3070,7 @@
     {
      "id": "sr_danube",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη",
+     "name_en": "Danube Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.425,
@@ -3079,7 +3080,7 @@
     {
      "id": "sr_timok",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ",
+     "name_en": "Timok Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.475,
@@ -3089,7 +3090,7 @@
     {
      "id": "tr_fwd",
      "side": "turkish",
-     "name_el": "Προκεχωρημένη γραμμή",
+     "name_en": "Advanced line",
      "type": "infantry",
      "echelon": "group",
      "lon": 26.618,
@@ -3099,7 +3100,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Σουκρού πασά",
+     "name_en": "Şükrü Pasha's HQ",
      "type": "hq",
      "echelon": "corps",
      "at": "hidirlik",
@@ -3108,7 +3109,7 @@
     {
      "id": "tr_ayvazbaba",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "name_en": "Fort Ayvaz Baba",
      "type": "fort",
      "echelon": "fort",
      "at": "ayvazbaba",
@@ -3117,7 +3118,7 @@
     {
      "id": "tr_aycioglu",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊτζίογλου",
+     "name_en": "Fort Aydzhiolu",
      "type": "fort",
      "echelon": "fort",
      "at": "aycioglu",
@@ -3126,7 +3127,7 @@
     {
      "id": "tr_tas",
      "side": "turkish",
-     "name_el": "Οχυρό Τας Ταμπιά",
+     "name_en": "Fort Tas Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "tas_tabya",
@@ -3135,7 +3136,7 @@
     {
      "id": "tr_kestenlik",
      "side": "turkish",
-     "name_el": "Οχυρό Κεστενλίκ",
+     "name_en": "Fort Kestenlik",
      "type": "fort",
      "echelon": "fort",
      "at": "kestenlik",
@@ -3144,7 +3145,7 @@
     {
      "id": "tr_yildiz",
      "side": "turkish",
-     "name_el": "Οχυρό Γιλντίζ",
+     "name_en": "Fort Yıldız",
      "type": "fort",
      "echelon": "fort",
      "at": "yildiz",
@@ -3153,7 +3154,7 @@
     {
      "id": "tr_kavkaz",
      "side": "turkish",
-     "name_el": "Οχυρό Καυκάζ",
+     "name_en": "Fort Kavkaz",
      "type": "fort",
      "echelon": "fort",
      "at": "kavkaz",
@@ -3162,7 +3163,7 @@
     {
      "id": "tr_topyolu",
      "side": "turkish",
-     "name_el": "Οχυρό Τοπγιολού",
+     "name_en": "Fort Topyolu",
      "type": "fort",
      "echelon": "fort",
      "at": "topyolu",
@@ -3171,7 +3172,7 @@
     {
      "id": "tr_nw",
      "side": "turkish",
-     "name_el": "Βορειοδυτικός τομέας",
+     "name_en": "North-western sector",
      "type": "fort",
      "echelon": "group",
      "at": "karagoz",
@@ -3180,7 +3181,7 @@
     {
      "id": "tr_papas",
      "side": "turkish",
-     "name_el": "Θέση Παπάς Τεπέ",
+     "name_en": "Papaz Tepe position",
      "type": "fort",
      "echelon": "fort",
      "at": "papas_tepe",
@@ -3189,7 +3190,7 @@
     {
      "id": "tr_south",
      "side": "turkish",
-     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "name_en": "Southern sector (Karaağaç)",
      "type": "fort",
      "echelon": "group",
      "at": "karaagac",
@@ -3211,7 +3212,7 @@
        41.764
       ]
      ],
-     "desc_el": "Γύρω στις 04:00 της 12ης Μαρτίου το 56ο Σύνταγμα προχώρησε σιωπηλά και απώθησε πρώτο τα οθωμανικά φυλάκια στο ρέμα, στο Μασλάκ."
+     "desc_en": "At about 04:00 on 12 March the 56th Regiment advanced silently and first drove back the Ottoman pickets at the stream, at Maslak."
     },
     {
      "unit": "bg_23",
@@ -3227,7 +3228,7 @@
        41.74
       ]
      ],
-     "desc_el": "Το 23ο Σύνταγμα Σίπκας έκοψε τα συρματοπλέγματα και πήρε τα χαρακώματα και τρεις οθωμανικές πυροβολαρχίες μπροστά από το Αϊβάζ Μπαμπά."
+     "desc_en": "The 23rd Shipka Regiment cut the barbed wire and took the trenches and three Ottoman batteries in front of Ayvaz Baba."
     },
     {
      "unit": "bg_10",
@@ -3243,7 +3244,7 @@
        41.716
       ]
      ],
-     "desc_el": "Το 10ο Σύνταγμα Ροδόπης προχώρησε στα αριστερά του 23ου και έφτασε μπροστά από το Αϊτζίογλου."
+     "desc_en": "The 10th Rhodope Regiment advanced on the left of the 23rd and arrived in front of Aydzhiolu."
     },
     {
      "unit": "bg_29",
@@ -3259,7 +3260,7 @@
        41.67
       ]
      ],
-     "desc_el": "Το 29ο Σύνταγμα Γιάμπολης προχώρησε από το Μουσάμπεϊλι ως το Ντεμίρ Καπού, στο νότιο άκρο της προκεχωρημένης γραμμής, απέναντι από το Καυκάζ."
+     "desc_en": "The 29th Yambol Regiment advanced from Musabeyli to Demir Kapı, at the southern end of the advanced line, facing Kavkaz."
     },
     {
      "unit": "tr_fwd",
@@ -3275,7 +3276,7 @@
        41.722
       ]
      ],
-     "desc_el": "Ως τις 08:00 η προκεχωρημένη γραμμή είχε πέσει· όσοι Οθωμανοί γλίτωσαν συμπτύχθηκαν στα οχυρά, αφήνοντας περίπου 1.000 νεκρούς ή αιχμαλώτους και 20 πυροβόλα."
+     "desc_en": "By 08:00 the advanced line had fallen; the Ottomans who escaped drew back into the forts, leaving about 1,000 killed or captured and 20 guns."
     },
     {
      "unit": "bg_8div",
@@ -3291,7 +3292,7 @@
        41.632
       ]
      ],
-     "desc_el": "Στον νότιο τομέα η 8η Μεραρχία έκανε αντιπερισπασμό από το Κάρταλ Τεπέ προς τον σταθμό του Καραγάτς, όπου ο Σουκρού περίμενε την κύρια επίθεση."
+     "desc_en": "In the southern sector the 8th Division made a diversion from Kartal Tepe towards Karaağaç station, where Şükrü expected the main attack."
     },
     {
      "unit": "sr_timok",
@@ -3307,7 +3308,7 @@
        41.728
       ]
      ],
-     "desc_el": "Η Μεραρχία Τίμοκ χτύπησε από το Εκμεκτσί προς το οχυρό Καραγκιόζ· κατά τους Βουλγάρους αποκρούστηκε, κατά τους Σέρβους πήρε σε 45 λεπτά τις βόρειες θέσεις."
+     "desc_en": "The Timok Division struck from Ekmekçi towards Fort Karagöz; according to the Bulgarians it was repulsed, according to the Serbs it took the northern positions in 45 minutes."
     }
    ],
    "lines": [
@@ -3548,14 +3549,14 @@
   {
    "date_os": "1913-03-13",
    "time": "01:45",
-   "time_el": "νύχτα 12 προς 13 Μαρτίου",
-   "title_el": "Η νύχτα των οχυρών",
-   "text_el": "Στις 20:30 της 12ης Μαρτίου ο Βαζόφ διέταξε νέα νυχτερινή έφοδο, με την προσταγή «Πισωγύρισμα δεν υπάρχει!». Στις 23:00 τα πυροβόλα ξανάνοιξαν πυρ και μισή ώρα αργότερα το πεζικό προχώρησε πίσω από ένα τείχος πυρός που μετακινούνταν μπροστά του, ενώ σκαπανείς άνοιγαν διόδους στα συρματοπλέγματα. Γύρω στη 1:45 το 10ο Σύνταγμα Ροδόπης μπήκε στο Αϊτζίογλου και ύψωσε φανάρι για να σταματήσει το δικό του πυροβολικό. Λίγο μετά τις 6:00 έπεσε στο 23ο Σίπκας και το Αϊβάζ Μπαμπά. Ο διοικητής του τηλεγράφησε ότι τα πυροβόλα του είχαν καταστραφεί και οι πυροβολητές του σκοτωθεί, κατέστρεψε τον τηλέγραφο και αυτοκτόνησε.",
+   "time_en": "night of 12 to 13 March",
+   "title_en": "The night of the forts",
+   "text_en": "At 20:30 on 12 March Vazov ordered a new night assault, with the command \"There is no turning back!\". At 23:00 the guns opened fire again and half an hour later the infantry advanced behind a wall of fire that moved ahead of it, while sappers opened gaps in the barbed wire. At about 1:45 the 10th Rhodope Regiment entered Aydzhiolu and raised a lantern to stop its own artillery. Shortly after 6:00 Ayvaz Baba too fell to the 23rd Shipka. Its commander telegraphed that his guns had been destroyed and his gunners killed, wrecked the telegraph and took his own life.",
    "units": [
     {
      "id": "bg_east",
      "side": "bulgarian",
-     "name_el": "Ανατολικός τομέας (Βαζόφ)",
+     "name_en": "Eastern sector (Vazov)",
      "type": "hq",
      "echelon": "group",
      "lon": 26.685,
@@ -3565,7 +3566,7 @@
     {
      "id": "bg_56",
      "side": "bulgarian",
-     "name_el": "56ο Σύνταγμα",
+     "name_en": "56th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.602,
@@ -3575,7 +3576,7 @@
     {
      "id": "bg_23",
      "side": "bulgarian",
-     "name_el": "23ο Σύνταγμα Σίπκας",
+     "name_en": "23rd Shipka Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "ayvazbaba",
@@ -3584,7 +3585,7 @@
     {
      "id": "bg_10",
      "side": "bulgarian",
-     "name_el": "10ο Σύνταγμα Ροδόπης",
+     "name_en": "10th Rhodope Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "aycioglu",
@@ -3593,7 +3594,7 @@
     {
      "id": "bg_32",
      "side": "bulgarian",
-     "name_el": "32ο Σύνταγμα Ζαγοράς",
+     "name_en": "32nd Zagora Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.633,
@@ -3603,7 +3604,7 @@
     {
      "id": "bg_29",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα Γιάμπολης",
+     "name_en": "29th Yambol Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "demir_kapu",
@@ -3612,7 +3613,7 @@
     {
      "id": "bg_art_east",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό Ανατ. τομέα",
+     "name_en": "Artillery, eastern sector",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.64,
@@ -3622,7 +3623,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Σερβικό βαρύ πυροβολικό",
+     "name_en": "Serbian heavy artillery",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.668,
@@ -3632,7 +3633,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.515,
@@ -3642,7 +3643,7 @@
     {
      "id": "sr_danube",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη",
+     "name_en": "Danube Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.425,
@@ -3652,7 +3653,7 @@
     {
      "id": "sr_timok",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ",
+     "name_en": "Timok Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.475,
@@ -3662,7 +3663,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Σουκρού πασά",
+     "name_en": "Şükrü Pasha's HQ",
      "type": "hq",
      "echelon": "corps",
      "at": "hidirlik",
@@ -3671,7 +3672,7 @@
     {
      "id": "tr_ayvazbaba",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "name_en": "Fort Ayvaz Baba",
      "type": "fort",
      "echelon": "fort",
      "at": "ayvazbaba",
@@ -3680,7 +3681,7 @@
     {
      "id": "tr_aycioglu",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊτζίογλου",
+     "name_en": "Fort Aydzhiolu",
      "type": "fort",
      "echelon": "fort",
      "at": "aycioglu",
@@ -3689,7 +3690,7 @@
     {
      "id": "tr_tas",
      "side": "turkish",
-     "name_el": "Οχυρό Τας Ταμπιά",
+     "name_en": "Fort Tas Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "tas_tabya",
@@ -3698,7 +3699,7 @@
     {
      "id": "tr_kestenlik",
      "side": "turkish",
-     "name_el": "Οχυρό Κεστενλίκ",
+     "name_en": "Fort Kestenlik",
      "type": "fort",
      "echelon": "fort",
      "at": "kestenlik",
@@ -3707,7 +3708,7 @@
     {
      "id": "tr_yildiz",
      "side": "turkish",
-     "name_el": "Οχυρό Γιλντίζ",
+     "name_en": "Fort Yıldız",
      "type": "fort",
      "echelon": "fort",
      "at": "yildiz",
@@ -3716,7 +3717,7 @@
     {
      "id": "tr_kavkaz",
      "side": "turkish",
-     "name_el": "Οχυρό Καυκάζ",
+     "name_en": "Fort Kavkaz",
      "type": "fort",
      "echelon": "fort",
      "at": "kavkaz",
@@ -3725,7 +3726,7 @@
     {
      "id": "tr_topyolu",
      "side": "turkish",
-     "name_el": "Οχυρό Τοπγιολού",
+     "name_en": "Fort Topyolu",
      "type": "fort",
      "echelon": "fort",
      "at": "topyolu",
@@ -3734,7 +3735,7 @@
     {
      "id": "tr_nw",
      "side": "turkish",
-     "name_el": "Βορειοδυτικός τομέας",
+     "name_en": "North-western sector",
      "type": "fort",
      "echelon": "group",
      "at": "karagoz",
@@ -3743,7 +3744,7 @@
     {
      "id": "tr_papas",
      "side": "turkish",
-     "name_el": "Θέση Παπάς Τεπέ",
+     "name_en": "Papaz Tepe position",
      "type": "fort",
      "echelon": "fort",
      "at": "papas_tepe",
@@ -3752,7 +3753,7 @@
     {
      "id": "tr_south",
      "side": "turkish",
-     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "name_en": "Southern sector (Karaağaç)",
      "type": "fort",
      "echelon": "group",
      "at": "karaagac",
@@ -3774,7 +3775,7 @@
        41.7147
       ]
      ],
-     "desc_el": "Μετά τις 23:30 της 12ης το 10ο Σύνταγμα προχώρησε πίσω από το τείχος πυρός και γύρω στη 01:45 μπήκε στο Αϊτζίογλου, υψώνοντας φανάρι για να σταματήσει το δικό του πυροβολικό."
+     "desc_en": "After 23:30 on the 12th the 10th Regiment advanced behind the wall of fire and at about 01:45 entered Aydzhiolu, raising a lantern to stop its own artillery."
     },
     {
      "unit": "bg_23",
@@ -3790,7 +3791,7 @@
        41.7256
       ]
      ],
-     "desc_el": "Το 23ο Σύνταγμα Σίπκας προχώρησε τη νύχτα πίσω από τους σκαπανείς που άνοιγαν διόδους και λίγο μετά τις 06:00 κατέλαβε το Αϊβάζ Μπαμπά."
+     "desc_en": "The 23rd Shipka Regiment advanced by night behind the sappers who were opening gaps and shortly after 06:00 captured Ayvaz Baba."
     },
     {
      "unit": "bg_56",
@@ -3806,7 +3807,7 @@
        41.748
       ]
      ],
-     "desc_el": "Το 56ο Σύνταγμα προχώρησε τη νύχτα από το Μασλάκ προς το Τας Ταμπιά."
+     "desc_en": "The 56th Regiment advanced by night from Maslak towards Tas Tabya."
     }
    ],
    "lines": [
@@ -3977,14 +3978,14 @@
   {
    "date_os": "1913-03-13",
    "time": "07:30",
-   "time_el": "πρωί 13 Μαρτίου",
-   "title_el": "Πέφτουν τα ανατολικά οχυρά",
-   "text_el": "Με το ρήγμα ανοιχτό, τα οχυρά έπεφταν διαδοχικά. Το 56ο Σύνταγμα, με τμήματα του 54ου, πήρε το Τας Ταμπιά. Το 32ο Ζαγοράς κατέλαβε το Κουρού Τσεσμέ και βγήκε στα νώτα του Γιλντίζ, που το χτυπούσε το 29ο Γιάμπολης· το Τοπγιολού παραδόθηκε και ως τις 7:30 το 43ο Σύνταγμα με τμήματα του 10ου πήρε το Κεστενλίκ. Τα δύο συντάγματα χτύπησαν έπειτα το Καυκάζ και το Κιγίκ· σε περίπου οκτώ ώρες είχαν πέσει όλα τα ανατολικά οχυρά. Στις 9:00 το ιππικό της Φρουράς του Μαρχόλεφ πέρασε από το ρήγμα προς την πόλη. Στα δυτικά η Μεραρχία Δούναβη πήρε το Παπάς Τεπέ και το Μπεκτσί Τεπέ κοντά στο Μαράς, και στα βορειοδυτικά η Μεραρχία Τίμοκ τη γραμμή των οχυρών.",
+   "time_en": "morning of 13 March",
+   "title_en": "The eastern forts fall",
+   "text_en": "With the breach open, the forts fell one after another. The 56th Regiment, with elements of the 54th, took Tas Tabya. The 32nd Zagora captured Kuru Çeşme and came out in the rear of Yıldız, which was being attacked by the 29th Yambol; Topyolu surrendered and by 7:30 the 43rd Regiment with elements of the 10th took Kestenlik. The two regiments then struck Kavkaz and Kıyık; in about eight hours all the eastern forts had fallen. At 9:00 Marholev's Guards cavalry passed through the breach towards the city. In the west the Danube Division took Papaz Tepe and Bekçi Tepe near Maraş, and in the north-west the Timok Division took the line of the forts.",
    "units": [
     {
      "id": "bg_56",
      "side": "bulgarian",
-     "name_el": "56ο Σύνταγμα",
+     "name_en": "56th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "tas_tabya",
@@ -3993,7 +3994,7 @@
     {
      "id": "bg_23",
      "side": "bulgarian",
-     "name_el": "23ο Σύνταγμα Σίπκας",
+     "name_en": "23rd Shipka Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "ayvazbaba",
@@ -4002,7 +4003,7 @@
     {
      "id": "bg_10",
      "side": "bulgarian",
-     "name_el": "10ο Σύνταγμα Ροδόπης",
+     "name_en": "10th Rhodope Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "kestenlik",
@@ -4011,7 +4012,7 @@
     {
      "id": "bg_32",
      "side": "bulgarian",
-     "name_el": "32ο Σύνταγμα Ζαγοράς",
+     "name_en": "32nd Zagora Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.61,
@@ -4021,7 +4022,7 @@
     {
      "id": "bg_29",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα Γιάμπολης",
+     "name_en": "29th Yambol Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "yildiz",
@@ -4030,7 +4031,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Ιππικό Φρουράς (Μαρχόλεφ)",
+     "name_en": "Guards Cav. (Marholev)",
      "type": "cavalry",
      "echelon": "detachment",
      "lon": 26.585,
@@ -4040,7 +4041,7 @@
     {
      "id": "bg_art_east",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό Ανατ. τομέα",
+     "name_en": "Artillery, eastern sector",
      "type": "artillery",
      "echelon": "group",
      "lon": 26.64,
@@ -4050,7 +4051,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.515,
@@ -4060,7 +4061,7 @@
     {
      "id": "sr_danube",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη",
+     "name_en": "Danube Division",
      "type": "infantry",
      "echelon": "division",
      "at": "papas_tepe",
@@ -4069,7 +4070,7 @@
     {
      "id": "sr_timok",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ",
+     "name_en": "Timok Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.488,
@@ -4079,7 +4080,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Σουκρού πασά",
+     "name_en": "Şükrü Pasha's HQ",
      "type": "hq",
      "echelon": "corps",
      "at": "hidirlik",
@@ -4088,7 +4089,7 @@
     {
      "id": "tr_ayvazbaba",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊβάζ Μπαμπά",
+     "name_en": "Fort Ayvaz Baba",
      "type": "fort",
      "echelon": "fort",
      "at": "ayvazbaba",
@@ -4097,7 +4098,7 @@
     {
      "id": "tr_aycioglu",
      "side": "turkish",
-     "name_el": "Οχυρό Αϊτζίογλου",
+     "name_en": "Fort Aydzhiolu",
      "type": "fort",
      "echelon": "fort",
      "at": "aycioglu",
@@ -4106,7 +4107,7 @@
     {
      "id": "tr_tas",
      "side": "turkish",
-     "name_el": "Οχυρό Τας Ταμπιά",
+     "name_en": "Fort Tas Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "tas_tabya",
@@ -4115,7 +4116,7 @@
     {
      "id": "tr_kestenlik",
      "side": "turkish",
-     "name_el": "Οχυρό Κεστενλίκ",
+     "name_en": "Fort Kestenlik",
      "type": "fort",
      "echelon": "fort",
      "at": "kestenlik",
@@ -4124,7 +4125,7 @@
     {
      "id": "tr_yildiz",
      "side": "turkish",
-     "name_el": "Οχυρό Γιλντίζ",
+     "name_en": "Fort Yıldız",
      "type": "fort",
      "echelon": "fort",
      "at": "yildiz",
@@ -4133,7 +4134,7 @@
     {
      "id": "tr_kavkaz",
      "side": "turkish",
-     "name_el": "Οχυρό Καυκάζ",
+     "name_en": "Fort Kavkaz",
      "type": "fort",
      "echelon": "fort",
      "at": "kavkaz",
@@ -4142,7 +4143,7 @@
     {
      "id": "tr_topyolu",
      "side": "turkish",
-     "name_el": "Οχυρό Τοπγιολού",
+     "name_en": "Fort Topyolu",
      "type": "fort",
      "echelon": "fort",
      "at": "topyolu",
@@ -4151,7 +4152,7 @@
     {
      "id": "tr_nw",
      "side": "turkish",
-     "name_el": "Βορειοδυτικός τομέας",
+     "name_en": "North-western sector",
      "type": "fort",
      "echelon": "group",
      "at": "karagoz",
@@ -4160,7 +4161,7 @@
     {
      "id": "tr_papas",
      "side": "turkish",
-     "name_el": "Θέση Παπάς Τεπέ",
+     "name_en": "Papaz Tepe position",
      "type": "fort",
      "echelon": "fort",
      "at": "papas_tepe",
@@ -4169,7 +4170,7 @@
     {
      "id": "tr_south",
      "side": "turkish",
-     "name_el": "Νότιος τομέας (Καραγάτς)",
+     "name_en": "Southern sector (Karaağaç)",
      "type": "fort",
      "echelon": "group",
      "at": "karaagac",
@@ -4178,7 +4179,7 @@
     {
      "id": "tr_kiyik",
      "side": "turkish",
-     "name_el": "Οχυρό Κιγίκ",
+     "name_en": "Fort Kıyık",
      "type": "fort",
      "echelon": "fort",
      "at": "kiyik",
@@ -4200,7 +4201,7 @@
        41.7343
       ]
      ],
-     "desc_el": "Με το ρήγμα ανοιχτό, το 56ο Σύνταγμα, με τμήματα του 54ου, κατέλαβε το Τας Ταμπιά."
+     "desc_en": "With the breach open, the 56th Regiment, with elements of the 54th, captured Tas Tabya."
     },
     {
      "unit": "bg_10",
@@ -4210,7 +4211,7 @@
       "aycioglu",
       "kestenlik"
      ],
-     "desc_el": "Από το Αϊτζίογλου τμήματα του 10ου Συντάγματος χτύπησαν μαζί με το 43ο το Κεστενλίκ και το πήραν ως τις 07:30."
+     "desc_en": "From Aydzhiolu elements of the 10th Regiment struck Kestenlik together with the 43rd and took it by 07:30."
     },
     {
      "unit": "bg_32",
@@ -4230,7 +4231,7 @@
        41.69
       ]
      ],
-     "desc_el": "Το 32ο Σύνταγμα Ζαγοράς κατέλαβε το Κουρού Τσεσμέ και βγήκε στα νώτα του οχυρού Γιλντίζ."
+     "desc_en": "The 32nd Zagora Regiment captured Kuru Çeşme and came out in the rear of Fort Yıldız."
     },
     {
      "unit": "bg_29",
@@ -4246,7 +4247,7 @@
        41.6871
       ]
      ],
-     "desc_el": "Το 29ο Σύνταγμα χτύπησε από το Ντεμίρ Καπού το οχυρό Γιλντίζ, ενώ το 32ο έβγαινε στα νώτα του."
+     "desc_en": "The 29th Regiment struck Fort Yıldız from Demir Kapı, while the 32nd was coming out in its rear."
     },
     {
      "unit": "bg_29",
@@ -4257,7 +4258,7 @@
       "topyolu",
       "kavkaz"
      ],
-     "desc_el": "Μετά το Γιλντίζ το 29ο Σύνταγμα πέρασε από το Τοπγιολού, που παραδόθηκε, και χτύπησε το Καυκάζ."
+     "desc_en": "After Yıldız the 29th Regiment passed through Topyolu, which surrendered, and struck Kavkaz."
     },
     {
      "unit": "bg_32",
@@ -4267,7 +4268,7 @@
       "yildiz",
       "kiyik"
      ],
-     "desc_el": "Από το Γιλντίζ το 32ο Σύνταγμα χτύπησε το Κιγίκ· σε περίπου οκτώ ώρες είχαν πέσει όλα τα ανατολικά οχυρά."
+     "desc_en": "From Yıldız the 32nd Regiment struck Kıyık; in about eight hours all the eastern forts had fallen."
     },
     {
      "unit": "bg_cav",
@@ -4277,7 +4278,7 @@
       "aycioglu",
       "adrianople"
      ],
-     "desc_el": "Στις 09:00 το ιππικό της Φρουράς του Μαρχόλεφ πέρασε από το ρήγμα στο Αϊτζίογλου και προχώρησε προς την πόλη."
+     "desc_en": "At 09:00 Marholev's Guards cavalry passed through the breach at Aydzhiolu and advanced towards the city."
     },
     {
      "unit": "sr_danube",
@@ -4297,7 +4298,7 @@
        41.6667
       ]
      ],
-     "desc_el": "Στα δυτικά η Μεραρχία Δούναβη πήρε το Παπάς Τεπέ και ύστερα το Μπεκτσί Τεπέ κοντά στο Μαράς."
+     "desc_en": "In the west the Danube Division took Papaz Tepe and then Bekçi Tepe near Maraş."
     },
     {
      "unit": "sr_timok",
@@ -4307,7 +4308,7 @@
       "ekmekci",
       "karagoz"
      ],
-     "desc_el": "Στα βορειοδυτικά η Μεραρχία Τίμοκ χτύπησε από το Εκμεκτσί και πήρε τη γραμμή των οχυρών, με το Καραγκιόζ."
+     "desc_en": "In the north-west the Timok Division struck from Ekmekçi and took the line of the forts, including Karagöz."
     }
    ],
    "lines": [
@@ -4391,13 +4392,13 @@
   {
    "date_os": "1913-03-13",
    "time": "12:15",
-   "title_el": "Η παράδοση του Σουκρού πασά",
-   "text_el": "Ο Σουκρού πασάς διέταξε να καταστραφούν οι αποθήκες τροφίμων και πυρομαχικών και ο ασύρματος και έστειλε αξιωματικούς να ζητήσουν όρους· στις 8:30 δύο έφτασαν στο σερβικό 20ό Σύνταγμα και ο Στεπάνοβιτς τους παρέπεμψε στον Ιβανόφ. Στις 11:30 Βούλγαροι αξιωματικοί έφτασαν στο στρατηγείο του και στις 12:15 ο Σουκρού παρέδωσε το ξίφος του στον Νικόλα Ιβανόφ. Οι Σέρβοι υποστήριξαν ότι ο ταγματάρχης Γκαβρίλοβιτς τον συνέλαβε μία ώρα αργότερα στο Χιντιρλίκ. Ο υπαξιωματικός Μίχο Γκεόργκιεφ του 29ου Συντάγματος ύψωσε τη βουλγαρική σημαία στο Σελιμιέ. Αιχμαλωτίστηκαν, κατά την πηγή, από 33.500 ως 65.000 άνδρες και 413 πυροβόλα· πολλοί πέθαναν από πείνα και χολέρα στο νησάκι Σαράι Εσκί της Τούντζας.",
+   "title_en": "The surrender of Şükrü Pasha",
+   "text_en": "Şükrü Pasha ordered the food and ammunition stores and the wireless to be destroyed and sent officers to ask for terms; at 8:30 two reached the Serbian 20th Regiment and Stepanović referred them to Ivanov. At 11:30 Bulgarian officers arrived at his headquarters and at 12:15 Şükrü handed his sword to Nikola Ivanov. The Serbs maintained that Major Gavrilović had taken him prisoner an hour later at Hıdırlık. Non-commissioned officer Miho Georgiev of the 29th Regiment raised the Bulgarian flag on the Selimiye. According to the source, from 33,500 to 65,000 men and 413 guns were captured; many died of hunger and cholera on the islet of Sarayiçi in the Tundzha.",
    "units": [
     {
      "id": "bg_29",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα Γιάμπολης",
+     "name_en": "29th Yambol Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "at": "adrianople",
@@ -4406,7 +4407,7 @@
     {
      "id": "bg_23",
      "side": "bulgarian",
-     "name_el": "23ο Σύνταγμα Σίπκας",
+     "name_en": "23rd Shipka Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.58,
@@ -4416,7 +4417,7 @@
     {
      "id": "bg_10",
      "side": "bulgarian",
-     "name_el": "10ο Σύνταγμα Ροδόπης",
+     "name_en": "10th Rhodope Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 26.578,
@@ -4426,7 +4427,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Ιππικό Φρουράς (Μαρχόλεφ)",
+     "name_en": "Guards Cav. (Marholev)",
      "type": "cavalry",
      "echelon": "detachment",
      "lon": 26.528,
@@ -4436,7 +4437,7 @@
     {
      "id": "bg_8div",
      "side": "bulgarian",
-     "name_el": "8η Μεραρχία Τούντζας",
+     "name_en": "8th Tundzha Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.515,
@@ -4446,7 +4447,7 @@
     {
      "id": "sr_timok",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ",
+     "name_en": "Timok Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 26.505,
@@ -4456,7 +4457,7 @@
     {
      "id": "sr_danube",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη",
+     "name_en": "Danube Division",
      "type": "infantry",
      "echelon": "division",
      "at": "maras",
@@ -4465,7 +4466,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Σουκρού πασά",
+     "name_en": "Şükrü Pasha's HQ",
      "type": "hq",
      "echelon": "corps",
      "at": "hidirlik",
@@ -4474,7 +4475,7 @@
     {
      "id": "tr_garrison",
      "side": "turkish",
-     "name_el": "Φρουρά (αιχμάλωτοι)",
+     "name_en": "Garrison (prisoners)",
      "type": "infantry",
      "echelon": "corps",
      "at": "sarayici",
@@ -4490,7 +4491,7 @@
       "yildiz",
       "adrianople"
      ],
-     "desc_el": "Το 29ο Σύνταγμα μπήκε στην πόλη από το Γιλντίζ· ο υπαξιωματικός του Μίχο Γκεόργκιεφ ύψωσε τη βουλγαρική σημαία στο τέμενος Σελιμιέ."
+     "desc_en": "The 29th Regiment entered the city from Yıldız; its non-commissioned officer Miho Georgiev raised the Bulgarian flag on the Selimiye Mosque."
     },
     {
      "unit": "bg_cav",
@@ -4500,7 +4501,7 @@
       "adrianople",
       "hidirlik"
      ],
-     "desc_el": "Ιππείς της Φρουράς διέσχισαν την πόλη ως το Χιντιρλίκ, όπου ήταν το στρατηγείο του Σουκρού πασά, και πήραν μέρος στη σύλληψή του."
+     "desc_en": "Guards cavalrymen crossed the city to Hıdırlık, where Şükrü Pasha's headquarters was, and took part in his capture."
     },
     {
      "unit": "sr_timok",
@@ -4510,7 +4511,7 @@
       "karagoz",
       "hidirlik"
      ],
-     "desc_el": "Η Μεραρχία Τίμοκ προχώρησε από το Καραγκιόζ στο Χιντιρλίκ· οι Σέρβοι υποστήριξαν ότι ο ταγματάρχης Γκαβρίλοβιτς συνέλαβε εκεί τον Σουκρού μία ώρα μετά την παράδοση."
+     "desc_en": "The Timok Division advanced from Karagöz to Hıdırlık; the Serbs maintained that Major Gavrilović took Şükrü prisoner there an hour after the surrender."
     }
    ],
    "lines": [],
@@ -4533,35 +4534,35 @@
  ],
  "sources": [
   {
-   "title": "Обсада на Одрин (1912 – 1913), bg.wikipedia (κατά Βάτσκοφ και τον επίσημο τόμο VI)",
-   "url": "https://bg.wikipedia.org/wiki/Обсада_на_Одрин_(1912_–_1913)"
+   "title": "Obsada na Odrin (1912 – 1913), bg.wikipedia (after Vachkov and official volume VI)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D0%B0%D0%B4%D0%B0_%D0%BD%D0%B0_%D0%9E%D0%B4%D1%80%D0%B8%D0%BD_(1912_%E2%80%93_1913)"
   },
   {
-   "title": "Talk:Siege of Adrianople (1912–1913), en.wikipedia (βουλγαρικό κείμενο από την επίσημη ιστορία· αποσπάσματα από τα απομνημονεύματα του Στεπάνοβιτς)",
-   "url": "https://en.wikipedia.org/wiki/Talk:Siege_of_Adrianople_(1912–1913)"
+   "title": "Talk:Siege of Adrianople (1912–1913), en.wikipedia (Bulgarian text from the official history; extracts from the memoirs of Stepanović)",
+   "url": "https://en.wikipedia.org/wiki/Talk:Siege_of_Adrianople_(1912%E2%80%931913)"
   },
   {
    "title": "Siege of Adrianople (1912–1913), en.wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Siege_of_Adrianople_(1912–1913)"
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Adrianople_(1912%E2%80%931913)"
   },
   {
-   "title": "Опсада Једрена (1913), sr.wikipedia",
-   "url": "https://sr.wikipedia.org/wiki/Опсада_Једрена_(1913)"
+   "title": "Opsada Jedrena (1913), sr.wikipedia",
+   "url": "https://sr.wikipedia.org/wiki/%D0%9E%D0%BF%D1%81%D0%B0%D0%B4%D0%B0_%D0%88%D0%B5%D0%B4%D1%80%D0%B5%D0%BD%D0%B0_(1913)"
   },
   {
-   "title": "Осада Адрианополя, ru.wikipedia",
-   "url": "https://ru.wikipedia.org/wiki/Осада_Адрианополя"
+   "title": "Osada Adrianopolya, ru.wikipedia",
+   "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%B0%D0%B4%D0%B0_%D0%90%D0%B4%D1%80%D0%B8%D0%B0%D0%BD%D0%BE%D0%BF%D0%BE%D0%BB%D1%8F"
   },
   {
    "title": "Edirne Kuşatması (1913), tr.wikipedia",
-   "url": "https://tr.wikipedia.org/wiki/Edirne_Kuşatması_(1913)"
+   "url": "https://tr.wikipedia.org/wiki/Edirne_Ku%C5%9Fatmas%C4%B1_(1913)"
   },
   {
-   "title": "Πολιορκία της Αδριανούπολης, el.wikipedia",
-   "url": "https://el.wikipedia.org/wiki/Πολιορκία_της_Αδριανούπολης"
+   "title": "Siege of Edirne, el.wikipedia",
+   "url": "https://el.wikipedia.org/wiki/%CE%A0%CE%BF%CE%BB%CE%B9%CE%BF%CF%81%CE%BA%CE%AF%CE%B1_%CF%84%CE%B7%CF%82_%CE%91%CE%B4%CF%81%CE%B9%CE%B1%CE%BD%CE%BF%CF%8D%CF%80%CE%BF%CE%BB%CE%B7%CF%82"
   },
   {
-   "title": "The defences of the Odrin fortress (τομείς και οχυρά του 1912)",
+   "title": "The defences of the Odrin fortress (sectors and forts of 1912)",
    "url": "https://bulgarianartillery.it/Bulgarian%20Artillery%201/Testi/T_Odrin2.htm"
   },
   {
@@ -4569,36 +4570,36 @@
    "url": "https://bulgarianartillery.it/Bulgarian%20Artillery%201/Testi/T_Odrin1.htm"
   },
   {
-   "title": "The siege of Odrin (ανάπτυξη πυροβολικού Οκτ.–Νοέ. 1912)",
+   "title": "The siege of Odrin (artillery deployment Oct.–Nov. 1912)",
    "url": "https://bulgarianartillery.it/Bulgarian%20Artillery%201/Testi/T_Siege%20of%20Odrin.htm"
   },
   {
-   "title": "March 11, 1913: beginning of the Bulgarian army's attack on the Edirne fortress (fakti.bg, με αποσπάσματα από τα απομνημονεύματα του Βαζόφ)",
+   "title": "March 11, 1913: beginning of the Bulgarian army's attack on the Edirne fortress (fakti.bg, with extracts from the memoirs of Vazov)",
    "url": "https://www.fakti.bg/en/bulgaria/559584-march-11-1913-beginning-of-the-bulgarian-army-s-attack-on-the-edirne-fortress"
   },
   {
-   "title": "Обсадата на Одрин, bulgarianhistory.org",
+   "title": "Obsadata na Odrin, bulgarianhistory.org",
    "url": "https://bulgarianhistory.org/obsadata-na-odrin/"
   },
   {
-   "title": "Одрин падна!, Национален военноисторически музей",
+   "title": "Odrin padna!, Natsionalen voennoistoricheski muzey",
    "url": "https://militarymuseum.bg/novini/2013/03/13/odrin-padna/"
   },
   {
-   "title": "Георги Вазов, bg.wikipedia",
-   "url": "https://bg.wikipedia.org/wiki/Георги_Вазов"
+   "title": "Georgi Vazov, bg.wikipedia",
+   "url": "https://bg.wikipedia.org/wiki/%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8_%D0%92%D0%B0%D0%B7%D0%BE%D0%B2"
   },
   {
-   "title": "Осма пехотна тунджанска дивизия, bg.wikipedia",
-   "url": "https://bg.wikipedia.org/wiki/Осма_пехотна_тунджанска_дивизия"
+   "title": "Osma pehotna tundzhanska diviziya, bg.wikipedia",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9E%D1%81%D0%BC%D0%B0_%D0%BF%D0%B5%D1%85%D0%BE%D1%82%D0%BD%D0%B0_%D1%82%D1%83%D0%BD%D0%B4%D0%B6%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D0%B4%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D1%8F"
   },
   {
-   "title": "Девета пехотна плевенска дивизия, bg.wikipedia",
-   "url": "https://bg.wikipedia.org/wiki/Девета_пехотна_плевенска_дивизия"
+   "title": "Deveta pehotna plevenska diviziya, bg.wikipedia",
+   "url": "https://bg.wikipedia.org/wiki/%D0%94%D0%B5%D0%B2%D0%B5%D1%82%D0%B0_%D0%BF%D0%B5%D1%85%D0%BE%D1%82%D0%BD%D0%B0_%D0%BF%D0%BB%D0%B5%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0_%D0%B4%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D1%8F"
   },
   {
-   "title": "Единадесета пехотна сборна дивизия, bg.wikipedia",
-   "url": "https://bg.wikipedia.org/wiki/Единадесета_пехотна_сборна_дивизия"
+   "title": "Edinadeseta pehotna sborna diviziya, bg.wikipedia",
+   "url": "https://bg.wikipedia.org/wiki/%D0%95%D0%B4%D0%B8%D0%BD%D0%B0%D0%B4%D0%B5%D1%81%D0%B5%D1%82%D0%B0_%D0%BF%D0%B5%D1%85%D0%BE%D1%82%D0%BD%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B0_%D0%B4%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D1%8F"
   },
   {
    "title": "Order of battle of the Bulgarian Army in the First Balkan War (1913), en.wikipedia",
@@ -4613,11 +4614,11 @@
    "url": "https://archive.org/stream/balkanwarsbeings00fordrich/balkanwarsbeings00fordrich_djvu.txt"
   },
   {
-   "title": "Ayvaz Baba Tabyası, Kültür Portalı (Υπουργείο Πολιτισμού Τουρκίας)",
+   "title": "Ayvaz Baba Tabyası, Kültür Portalı (Turkish Ministry of Culture)",
    "url": "https://www.kulturportali.gov.tr/turkiye/edirne/kulturenvanteri/ayvaz-baba-tabyasi"
   },
   {
-   "title": "Wikidata: οχυρά (tabya) της Αδριανούπολης, π.χ. Ayvazbaba Tabyası",
+   "title": "Wikidata: forts (tabya) of Edirne, e.g. Ayvazbaba Tabyası",
    "url": "https://www.wikidata.org/wiki/Q139430528"
   },
   {
@@ -4625,231 +4626,229 @@
    "url": "https://en.wikivoyage.org/wiki/Edirne"
   }
  ],
- "date_notes": "events.json δίνει την αρχή της πολιορκίας (w1_adrianople_siege_start) στις 16 Οκτ. π.η.· αυτή είναι η μέρα του πρώτου αεροπορικού βομβαρδισμού του Καραγάτς. Το πλήρες κλείσιμο του κλοιού δίνεται συνήθως 3 Νοε. ν.η. = 21 Οκτ. π.η. (ru.wiki ρητά «21 октября (3 ноября)»· infobox en/bg.wiki 3 Νοε. 1912)· η tr.wiki έχει 2 Νοε. ν.η.· κατά το bulgarianartillery.it οι βουλγαρικές πυροβολαρχίες είχαν αναπτυχθεί ως τις 19 Οκτ. (πιθανώς π.η.). Η el.wiki δίνει κατάληψη του Τσερμέν στις 9 Οκτ. και του Μαράς στις 10 Οκτ., με μπερδεμένα ζεύγη ημερομηνιών· δεν χρησιμοποιήθηκε. Οι Σέρβοι: πρώτα τμήματα στο Μουσταφά Πασά 24 Οκτ. π.η./6 Νοε. ν.η. (en/sr.wiki· events.json r_w1_serbs_at_adrianople)· ο Ford γράφει ότι οι δύο μεραρχίες έφτασαν 12 Νοε. (ν.η. = 30 Οκτ. π.η.) και το bulgarianartillery.it ότι η Μεραρχία Δούναβη έφτασε 14 Νοε. (ημερολόγιο αδιευκρίνιστο). Κάρταλ Τεπέ και πρώτος βομβαρδισμός: Ford 25 Νοε. (ν.η. = 12 Νοε. π.η.)· η tr.wiki, κατά τον Cirilli, δίνει βομβαρδισμό 21 Νοε.–4 Δεκ. (ν.η. = 8–21 Νοε. π.η.)· το βήμα 4 χρονολογείται κατά προσέγγιση. Ανακωχή 20 Νοε. π.η. (3 Δεκ. ν.η.)· επανάληψη εχθροπραξιών 21 Ιαν. π.η. (3 Φεβ. ν.η.)· ο Βαζόφ ανέλαβε τον ανατολικό τομέα 1 Φεβ. ν.η. = 19 Ιαν. π.η.· οι 138 οβίδες της νύχτας 3/4 Φεβ. ν.η. (el.wiki, από εφημερίδα της εποχής) = 21/22 Ιαν. π.η. Έφοδος: events.json δίνει w1_adrianople_assault 11–12 Μαρ. π.η. και w1_adrianople (πτώση) 13 Μαρ. π.η. Οι πηγές συμφωνούν: βομβαρδισμός 11 Μαρ. 13:00–23:00, προκεχωρημένη γραμμή το πρωί της 12ης, οχυρά τη νύχτα 12/13, παράδοση 13 Μαρ.· άρα η έφοδος στα οχυρά κράτησε ως τις 13 Μαρ., μία μέρα μετά το date_os_end του events.json. Αποκλίσεις: ο Ford βάζει την προπαρασκευή πυροβολικού στις 23 Μαρ. ν.η. (= 10 Μαρ. π.η.) και την τελική έφοδο «στις 2 μ.μ.», μάλλον λάθη· η ru.wiki αρχίζει τον βομβαρδισμό 23 Μαρ.· η sr.wiki βάζει την επίθεση της Μεραρχίας Τίμοκ στις 03:00 της 25 Μαρ. ν.η. (= 12 π.η.)· η bg.wiki έχει επικεφαλίδα «12–13 Μαρτίου» με ημερομηνίες ν.η. στο σώμα· η el.wiki γράφει «13/24 Μαρτίου» (λάθος ζεύγος). Ώρα παράδοσης: 12:15 (sr.wiki) ή 12:45 (απομνημονεύματα Στεπάνοβιτς, σελ. 260, κατά τη σελίδα συζήτησης της en.wiki)· η bg.wiki λέει ότι η αντίσταση έληξε γύρω στο μεσημέρι. Σειρά πτώσης: κατά τις βουλγαρικές πηγές πρώτο έπεσε το Αϊτζίογλου (1:45–1:50) και μετά το Αϊβάζ Μπαμπά (λίγο μετά τις 6:00)· το τουρκικό Kültür Portalı γράφει ότι πρώτο έπεσε το Αϊβάζ Μπαμπά. Το Κεστενλίκ έπεσε ως τις 7:30 (σελίδα συζήτησης en.wiki).",
- "notes": "Συντεταγμένες οχυρών από τα αντικείμενα Wikidata του τουρκικού καταλόγου μνημείων: Αϊβάζ Μπαμπά, Κεστενλίκ (Kestanelik), Γιλντίζ, Τοπγιολού, Καυκάζ (Kavgaz Tabyası: Кавказ στα βουλγαρικά, Kafkas στα τουρκικά, ένα και το ίδιο οχυρό), Κιγίκ, Χιντιρλίκ, Καραγκιόζ, Μπόσνα· τα τόξα του οθωμανικού δακτυλίου σχεδιάστηκαν από τα ίδια αντικείμενα (Çaytepe, Aynalı, Karagöz, Başkemer, Başhöyük, Toprak, Hacıdoğan, Ayvalık, Küçük/Büyük Taşocağı, Bağlarönü, Cevizlik, Arda, Karaağaç, İstasyon, Demirtaş, Bosna). Το Αϊτζίογλου (Айджиолу· «Aişe Yolu» στον οθωμανικό κατάλογο) δεν έχει λήμμα σε γαζετέερ· τοποθετήθηκε στο Bağlarönü Tabyası, το πρώτο οχυρό νότια του Αϊβάζ Μπαμπά, επειδή οι πηγές μιλούν για μέτωπο 2 χλμ. ανάμεσα στα δύο και επειδή το πήρε το 10ο Σύνταγμα, που προχωρούσε στα αριστερά (νότια) του 23ου· η ταύτιση είναι υπόθεση. Το «Tašhan» της ανάθεσης ερμηνεύτηκε ως Τας Ταμπιά (Таштабия· παλιό και νέο Taş Tabia στην ομάδα Kurt Köy)· τοποθετήθηκε στο Büyük Taşocağı Tabyası, κατά προσέγγιση. Το Κουρού Τσεσμέ (Kuru Çeşme) αναφέρεται στο κείμενο αλλά δεν σχεδιάστηκε, γιατί δεν βρέθηκε θέση· ο οθωμανικός κατάλογος το βάζει ανάμεσα στο Κεστενλίκ και στο Γιλντίζ. Το 43ο Σύνταγμα αναφέρεται μόνο στο κείμενο. Παπάς Τεπέ και Μπεκτσί Τεπέ: στον οθωμανικό δυτικό τομέα, ανάμεσα στον Έβρο και τον Άρδα, κοντά στο Μαράς (Μαράσια)· το Παπάς Τεπέ τοποθετήθηκε περίπου 1,3 χλμ. δυτικά του Μαράς (approx)· το Μπεκτσί Τεπέ δεν σχεδιάστηκε. Κάρταλ Τεπέ: προκεχωρημένη θέση του οθωμανικού νότιου τομέα (bulgarianartillery.it· «Güney Cephesi» στο τουρκικό επιτελικό έργο· «southwest sector» στον Ford)· τοποθετήθηκε νοτιοδυτικά του Καραγάτς κατά προσέγγιση. Ο τύμβος Kartaltepe κοντά στο Demirhanlı, ανατολικά, είναι άλλο σημείο. Μασλάκ και Ντεμίρ Καπού (άκρα της προκεχωρημένης γραμμής των 12 χλμ.): κατά προσέγγιση, 2,5–3 χλμ. ανατολικά των οχυρών, όπως τα περιγράφει το bulgarianartillery.it. Όλες οι γραμμές πολιορκίας είναι σχηματικές: χαράχτηκαν από τους ορισμούς των τομέων (ανάμεσα σε ποια ποτάμια), τα μήκη (Τίμοκ 15 χλμ., Δούναβη 5 χλμ.) και τις θέσεις των βουλγαρικών πυροβολαρχιών κοντά στο Μουσάμπεϊλι, όχι από χάρτη. Οι τομείς των βουλγαρικών μεραρχιών τον Οκτώβριο 1912 (8η δυτικά, 11η βορειοδυτικά, 9η ανατολικά) ακολουθούν την ανάπτυξη του πυροβολικού στο bulgarianartillery.it· η μετακίνηση της 8ης στον νότο και της 11ης στα ανατολικά τον Νοέμβριο συνάγεται από την παράταξη του Μαρτίου (ταξιαρχίες της 8ης στον νότο, 56ο–58ο ανατολικά, 55ο με τη Μεραρχία Τίμοκ). Τα βέλη προσέγγισης στα βήματα 1 και 3 και η μεταφορά του σερβικού πυροβολικού στο βήμα 6 είναι σχηματικά. Οι θέσεις των συνταγμάτων στον ανατολικό τομέα είναι σχηματικές, με σειρά από βορρά προς νότο κατά τους στόχους τους (56ο Τας Ταμπιά, 23ο Αϊβάζ Μπαμπά, 10ο Αϊτζίογλου, 32ο και 29ο Κουρού Τσεσμέ–Γιλντίζ). Οι οθωμανικές μονάδες αντιστοιχούν σε τομείς και οχυρά, όχι σε μεραρχίες· οι πηγές που διαβάστηκαν δεν λένε ποια μεραρχία (10η, 11η ή οι εφεδρικές της Αδριανούπολης, του Μπαμπαεσκί και της Γκιουμουλτζίνας) κρατούσε ποιον τομέα. Η θέση του στρατηγείου του Ιβανόφ τον Μάρτιο (στον νότιο τομέα) δεν βρέθηκε και δεν σχεδιάστηκε. Αμφισβητούμενα: τα αποτελέσματα των Σέρβων στις 12 Μαρτίου (κατάληψη των βόρειων θέσεων σε 45 λεπτά κατά τη sr.wiki, απόκρουση κατά τις βουλγαρικές πηγές)· η σύλληψη του Σουκρού (κατά τη bg.wiki έφτασε πρώτος στο στρατηγείο ο Ιβάν Μπαλαχούροφ του 29ου Συντάγματος και ίλη της Φρουράς του Μαρχόλεφ τον οδήγησε στον Βαζόφ και μετά στον Ιβανόφ· κατά τη sr.wiki τον συνέλαβε στο Χιντιρλίκ ο ταγματάρχης Μιλόβαν Γκαβρίλοβιτς)· οι αιχμάλωτοι (33.500 κατά το κείμενο της bg.wiki, περίπου 60.000 κατά τον Hall, ως 65.000 κατά βουλγαρικές εκτιμήσεις). Μια οθωμανική έξοδος στις 9 Φεβρουαρίου (el.wiki, από εφημερίδα) δεν επιβεβαιώθηκε αλλού και παραλείφθηκε. Το τουρκικό επιτελικό έργο (Edirne Kale Muharebeleri, PDF του msb.gov.tr) δεν ανοίχτηκε, σύμφωνα με τον κανόνα να μην κατεβαίνουν αρχεία. Η ιστορία καλύπτει και τις δύο κάρτες, w1_adrianople_siege_start (card_id) και w1_adrianople_assault.",
  "roster": {
   "bg_2army": {
-   "full_el": "Στρατηγείο της 2ης Στρατιάς",
-   "parent_el": "Γενικό Στρατηγείο του βουλγαρικού στρατού (αρχιστράτηγος ο τσάρος Φερδινάνδος, βοηθός αρχιστράτηγου ο στρατηγός Μιχαήλ Σάβοφ)",
-   "commander_el": "Αντιστράτηγος Νικόλα Ιβανόφ",
-   "strength_el": "122.748 άνδρες στην επιστράτευση. Τον Μάρτιο του 1913, για την έφοδο, περίπου 106.000–126.000 Βούλγαροι με 424 πυροβόλα, μαζί με 47.000 Σέρβους.",
-   "origin_el": "Πέρασε τα σύνορα στην κοιλάδα του Έβρου τον Οκτώβριο του 1912 και, μέσω Μουσταφά Πασά, κατέβηκε στην Αδριανούπολη.",
-   "role_el": "Πολιόρκησε την πόλη πέντε μήνες και την κατέλαβε στις 11–13 Μαρτίου 1913, με 1.316 νεκρούς και 6.329 τραυματίες στην έφοδο· στις 13 Μαρτίου ο Ιβανόφ δέχτηκε την παράδοση του Σουκρού."
+   "full_en": "Headquarters of the 2nd Army",
+   "parent_en": "General Headquarters of the Bulgarian army (commander-in-chief Tsar Ferdinand, deputy commander-in-chief General Mihail Savov)",
+   "commander_en": "Lieutenant General Nikola Ivanov",
+   "strength_en": "122,748 men at mobilisation. In March 1913, for the assault, about 106,000–126,000 Bulgarians with 424 guns, together with 47,000 Serbs.",
+   "origin_en": "Crossed the frontier in the Maritsa valley in October 1912 and, by way of Mustafa Pasha, came down to Adrianople.",
+   "role_en": "Besieged the city for five months and captured it on 11–13 March 1913, with 1,316 killed and 6,329 wounded in the assault; on 13 March Ivanov accepted Şükrü's surrender."
   },
   "bg_11div": {
-   "full_el": "11η Μικτή Πεζική Μεραρχία",
-   "parent_el": "2η Στρατιά",
-   "commander_el": "Υποστράτηγος Βάλκο Βέλτσεφ",
-   "strength_el": "14½ τάγματα, 30 πυροβόλα, 12.466 τουφέκια.",
-   "origin_el": "Συγκροτήθηκε στο Μουσταφά Πασά στις 10 Οκτωβρίου 1912 από τάγματα εθελοντών και εφέδρων.",
-   "role_el": "Έκλεισε τον κλοιό στα βορειοδυτικά, ανάμεσα στον Έβρο και την Τούντζα· όταν ήρθαν οι Σέρβοι πέρασε στον ανατολικό τομέα, όπου το 56ο Σύνταγμά της άνοιξε την έφοδο του Μαρτίου."
+   "full_en": "11th Composite Infantry Division",
+   "parent_en": "2nd Army",
+   "commander_en": "Major General Valko Velchev",
+   "strength_en": "14½ battalions, 30 guns, 12,466 rifles.",
+   "origin_en": "Formed at Mustafa Pasha on 10 October 1912 from battalions of volunteers and reservists.",
+   "role_en": "Closed the ring to the north-west, between the Maritsa and the Tundzha; when the Serbs arrived it moved to the eastern sector, where its 56th Regiment opened the March assault."
   },
   "bg_8div": {
-   "full_el": "8η Πεζική Μεραρχία Τούντζας",
-   "parent_el": "2η Στρατιά",
-   "commander_el": "Υποστράτηγος Ντιμιτάρ Κίρκοφ",
-   "strength_el": "Τρεις ταξιαρχίες στην επιστράτευση.",
-   "origin_el": "Έδρα ειρήνης η Στάρα Ζαγόρα. Κατέβηκε με τη 2η Στρατιά από το Μουσταφά Πασά και πήρε θέση στα δυτικά της πόλης.",
-   "role_el": "Μετά την άφιξη των Σέρβων πέρασε στον νότιο τομέα, πήρε το Κάρταλ Τεπέ και τον Μάρτιο έκανε τον αντιπερισπασμό απέναντι από το Καραγάτς. Το 23ο Σύνταγμά της πήρε το Αϊβάζ Μπαμπά."
+   "full_en": "8th Tundzha Infantry Division",
+   "parent_en": "2nd Army",
+   "commander_en": "Major General Dimitar Kirkov",
+   "strength_en": "Three brigades at mobilisation.",
+   "origin_en": "Peacetime headquarters Stara Zagora. Came down with the 2nd Army from Mustafa Pasha and took up position west of the city.",
+   "role_en": "After the arrival of the Serbs it moved to the southern sector, took Kartal Tepe and in March made the diversion facing Karaağaç. Its 23rd Regiment took Ayvaz Baba."
   },
   "bg_9div": {
-   "full_el": "9η Πεζική Μεραρχία Πλέβνας",
-   "parent_el": "2η Στρατιά",
-   "commander_el": "Υποστράτηγος Ραντόι Σιράκοφ",
-   "strength_el": "Τρεις ταξιαρχίες στην επιστράτευση.",
-   "origin_el": "Έδρα ειρήνης η Πλέβνα. Κατέβηκε με τη 2η Στρατιά και πήρε θέση στα ανατολικά της πόλης, κοντά στο Μουσάμπεϊλι.",
-   "role_el": "Έκλεισε τον κλοιό από τα ανατολικά, με τα οβιδοβόλα της κοντά στο Μουσάμπεϊλι· στις αρχές Νοεμβρίου έφυγε για την Τσατάλτζα και άφησε πίσω την 3η Ταξιαρχία της."
+   "full_en": "9th Pleven Infantry Division",
+   "parent_en": "2nd Army",
+   "commander_en": "Major General Radoy Sirakov",
+   "strength_en": "Three brigades at mobilisation.",
+   "origin_en": "Peacetime headquarters Pleven. Came down with the 2nd Army and took up position east of the city, near Musabeyli.",
+   "role_en": "Closed the ring from the east, with its howitzers near Musabeyli; in early November it left for Çatalca and left behind its 3rd Brigade."
   },
   "tr_kartal": {
-   "full_el": "Προκεχωρημένη θέση στο Κάρταλ Τεπέ",
-   "parent_el": "νότιος τομέας",
-   "origin_el": "Πεδινό έργο 7–8 χλμ. από το Καραγάτς, μπροστά από τον νότιο τομέα.",
-   "role_el": "Στα μέσα Νοεμβρίου 1912 το πήραν οι Βούλγαροι ύστερα από σκληρή μάχη και το έκαναν παρατηρητήριο πάνω από την πόλη."
+   "full_en": "Advanced position on Kartal Tepe",
+   "parent_en": "southern sector",
+   "origin_en": "Field work 7–8 km from Karaağaç, in front of the southern sector.",
+   "role_en": "In mid-November 1912 the Bulgarians took it after a hard fight and made it an observation post over the city."
   },
   "tr_hq": {
-   "full_el": "Στρατηγείο του φρουρίου της Αδριανούπολης",
-   "parent_el": "Ανατολική Στρατιά (Αμπντουλάχ πασάς), στην οποία υπαγόταν η Διοίκηση της Οχυρωμένης Περιοχής Αδριανούπολης· από τα τέλη Οκτωβρίου 1912 το φρούριο ήταν αποκομμένο.",
-   "commander_el": "Αντιστράτηγος Μεχμέτ Σουκρού πασάς",
-   "strength_el": "Περίπου 61.000 άνδρες και πάνω από 500 πυροβόλα· κατά άλλες πηγές πάνω από 70.000 άνδρες και 479–524 πυροβόλα.",
-   "origin_el": "Το στρατηγείο βρισκόταν στο παλιό οχυρό Χιντιρλίκ, όπου ήταν και ο ασύρματος σταθμός.",
-   "role_el": "Ο Σουκρού κράτησε την πόλη πέντε μήνες. Στις 13 Μαρτίου 1913 κατέστρεψε τις αποθήκες και τον ασύρματο και στις 12:15 παρέδωσε το ξίφος του στον Νικόλα Ιβανόφ."
+   "full_en": "Headquarters of the Adrianople fortress",
+   "parent_en": "Eastern Army (Abdullah Pasha), to which the Command of the Adrianople Fortified Area was subordinate; from late October 1912 the fortress was cut off.",
+   "commander_en": "Lieutenant General Mehmed Şükrü Pasha",
+   "strength_en": "About 61,000 men and more than 500 guns; according to other sources more than 70,000 men and 479–524 guns.",
+   "origin_en": "The headquarters was in the old fort of Hıdırlık, where the wireless station also was.",
+   "role_en": "Şükrü held the city for five months. On 13 March 1913 he destroyed the stores and the wireless and at 12:15 handed his sword to Nikola Ivanov."
   },
   "tr_ayvazbaba": {
-   "parent_el": "ανατολικός τομέας",
-   "strength_el": "≈ 300 άνδρες (τόσους χωρούσε καθένα από τα οχυρά της κύριας γραμμής)",
-   "origin_el": "Οχυρό του ανατολικού τομέα, που είχε μήκος 16 χλμ. και θεωρούνταν ο πιο αδύναμος του φρουρίου.",
-   "role_el": "Ένας από τους δύο κύριους στόχους της εφόδου. Το πήρε λίγο μετά τις 06:00 της 13ης Μαρτίου το 23ο Σύνταγμα· ο διοικητής του κατέστρεψε τον τηλέγραφο και αυτοκτόνησε."
+   "parent_en": "eastern sector",
+   "strength_en": "≈ 300 men (the number each of the forts of the main line could hold)",
+   "origin_en": "Fort of the eastern sector, which was 16 km long and was considered the weakest of the fortress.",
+   "role_en": "One of the two main objectives of the assault. The 23rd Regiment took it shortly after 06:00 on 13 March; its commander wrecked the telegraph and took his own life."
   },
   "tr_aycioglu": {
-   "parent_el": "ανατολικός τομέας",
-   "strength_el": "≈ 300 άνδρες (τόσους χωρούσε καθένα από τα οχυρά της κύριας γραμμής)",
-   "origin_el": "Οχυρό του ανατολικού τομέα, ο πιο αδύναμος του φρουρίου. Η σειρά οχυρών από το Αϊτζίογλου ως το Κιγίκ ξαναχτίστηκε το 1885 με πλινθόκτιστα καταφύγια, και τα βαριά πυροβόλα της ήταν κυρίως σε βάσεις ακτοπυροβόλων.",
-   "role_el": "Το πρώτο οχυρό που έπεσε: το 10ο Σύνταγμα Ροδόπης μπήκε σε αυτό γύρω στη 01:45 της 13ης Μαρτίου."
+   "parent_en": "eastern sector",
+   "strength_en": "≈ 300 men (the number each of the forts of the main line could hold)",
+   "origin_en": "Fort of the eastern sector, the weakest of the fortress. The row of forts from Aydzhiolu to Kıyık was rebuilt in 1885 with brick shelters, and its heavy guns were mostly on coast-artillery mountings.",
+   "role_en": "The first fort to fall: the 10th Rhodope Regiment entered it at about 01:45 on 13 March."
   },
   "tr_tas": {
-   "parent_el": "ανατολικός τομέας",
-   "strength_el": "≈ 300 άνδρες (τόσους χωρούσε καθένα από τα οχυρά της κύριας γραμμής)",
-   "origin_el": "Οχυρό του ανατολικού τομέα, που είχε μήκος 16 χλμ. και θεωρούνταν ο πιο αδύναμος του φρουρίου.",
-   "role_el": "Το πήρε στις 13 Μαρτίου το 56ο Σύνταγμα με τμήματα του 54ου."
+   "parent_en": "eastern sector",
+   "strength_en": "≈ 300 men (the number each of the forts of the main line could hold)",
+   "origin_en": "Fort of the eastern sector, which was 16 km long and was considered the weakest of the fortress.",
+   "role_en": "Taken on 13 March by the 56th Regiment with elements of the 54th."
   },
   "tr_kestenlik": {
-   "parent_el": "ανατολικός τομέας",
-   "strength_el": "≈ 300 άνδρες (τόσους χωρούσε καθένα από τα οχυρά της κύριας γραμμής)",
-   "origin_el": "Οχυρό του ανατολικού τομέα, ο πιο αδύναμος του φρουρίου. Η σειρά οχυρών από το Αϊτζίογλου ως το Κιγίκ ξαναχτίστηκε το 1885 με πλινθόκτιστα καταφύγια, και τα βαριά πυροβόλα της ήταν κυρίως σε βάσεις ακτοπυροβόλων.",
-   "role_el": "Το πήραν ως τις 07:30 της 13ης Μαρτίου το 43ο Σύνταγμα και τμήματα του 10ου."
+   "parent_en": "eastern sector",
+   "strength_en": "≈ 300 men (the number each of the forts of the main line could hold)",
+   "origin_en": "Fort of the eastern sector, the weakest of the fortress. The row of forts from Aydzhiolu to Kıyık was rebuilt in 1885 with brick shelters, and its heavy guns were mostly on coast-artillery mountings.",
+   "role_en": "Taken by 07:30 on 13 March by the 43rd Regiment and elements of the 10th."
   },
   "tr_yildiz": {
-   "parent_el": "ανατολικός τομέας",
-   "strength_el": "≈ 300 άνδρες (τόσους χωρούσε καθένα από τα οχυρά της κύριας γραμμής)",
-   "origin_el": "Οχυρό του ανατολικού τομέα, ο πιο αδύναμος του φρουρίου. Η σειρά οχυρών από το Αϊτζίογλου ως το Κιγίκ ξαναχτίστηκε το 1885 με πλινθόκτιστα καταφύγια, και τα βαριά πυροβόλα της ήταν κυρίως σε βάσεις ακτοπυροβόλων.",
-   "role_el": "Στις 13 Μαρτίου το χτύπησε το 29ο Σύνταγμα, ενώ το 32ο έβγαινε στα νώτα του από το Κουρού Τσεσμέ."
+   "parent_en": "eastern sector",
+   "strength_en": "≈ 300 men (the number each of the forts of the main line could hold)",
+   "origin_en": "Fort of the eastern sector, the weakest of the fortress. The row of forts from Aydzhiolu to Kıyık was rebuilt in 1885 with brick shelters, and its heavy guns were mostly on coast-artillery mountings.",
+   "role_en": "On 13 March the 29th Regiment struck it, while the 32nd was coming out in its rear from Kuru Çeşme."
   },
   "tr_kavkaz": {
-   "parent_el": "ανατολικός τομέας",
-   "strength_el": "≈ 300 άνδρες (τόσους χωρούσε καθένα από τα οχυρά της κύριας γραμμής)",
-   "origin_el": "Οχυρό του ανατολικού τομέα, ο πιο αδύναμος του φρουρίου. Η σειρά οχυρών από το Αϊτζίογλου ως το Κιγίκ ξαναχτίστηκε το 1885 με πλινθόκτιστα καταφύγια, και τα βαριά πυροβόλα της ήταν κυρίως σε βάσεις ακτοπυροβόλων.",
-   "role_el": "Έπεσε στις 13 Μαρτίου, μετά το Γιλντίζ και το Τοπγιολού, στην επίθεση του 29ου Συντάγματος."
+   "parent_en": "eastern sector",
+   "strength_en": "≈ 300 men (the number each of the forts of the main line could hold)",
+   "origin_en": "Fort of the eastern sector, the weakest of the fortress. The row of forts from Aydzhiolu to Kıyık was rebuilt in 1885 with brick shelters, and its heavy guns were mostly on coast-artillery mountings.",
+   "role_en": "Fell on 13 March, after Yıldız and Topyolu, in the attack of the 29th Regiment."
   },
   "tr_topyolu": {
-   "parent_el": "ανατολικός τομέας",
-   "strength_el": "≈ 300 άνδρες (τόσους χωρούσε καθένα από τα οχυρά της κύριας γραμμής)",
-   "origin_el": "Οχυρό του ανατολικού τομέα, ο πιο αδύναμος του φρουρίου. Η σειρά οχυρών από το Αϊτζίογλου ως το Κιγίκ ξαναχτίστηκε το 1885 με πλινθόκτιστα καταφύγια, και τα βαριά πυροβόλα της ήταν κυρίως σε βάσεις ακτοπυροβόλων.",
-   "role_el": "Παραδόθηκε στις 13 Μαρτίου, όταν έπεσαν τα γειτονικά οχυρά."
+   "parent_en": "eastern sector",
+   "strength_en": "≈ 300 men (the number each of the forts of the main line could hold)",
+   "origin_en": "Fort of the eastern sector, the weakest of the fortress. The row of forts from Aydzhiolu to Kıyık was rebuilt in 1885 with brick shelters, and its heavy guns were mostly on coast-artillery mountings.",
+   "role_en": "Surrendered on 13 March, when the neighbouring forts fell."
   },
   "tr_nw": {
-   "full_el": "Βορειοδυτικός τομέας του φρουρίου",
-   "parent_el": "Στρατηγείο του φρουρίου της Αδριανούπολης (Μεχμέτ Σουκρού πασάς)",
-   "strength_el": "Ο ισχυρότερος τομέας, με μήκος 15 χλμ.",
-   "origin_el": "Τα οχυρά ανάμεσα στον Έβρο και την Τούντζα, γύρω από το Καραγκιόζ και το Χιντιρλίκ, όπου ήταν το στρατηγείο.",
-   "role_el": "Απέναντι στη σερβική Μεραρχία Τίμοκ· στις 13 Μαρτίου η γραμμή των οχυρών του πέρασε στους Σέρβους."
+   "full_en": "North-western sector of the fortress",
+   "parent_en": "Headquarters of the Adrianople fortress (Mehmed Şükrü Pasha)",
+   "strength_en": "The strongest sector, 15 km long.",
+   "origin_en": "The forts between the Maritsa and the Tundzha, around Karagöz and Hıdırlık, where the headquarters was.",
+   "role_en": "Facing the Serbian Timok Division; on 13 March its line of forts passed to the Serbs."
   },
   "tr_papas": {
-   "parent_el": "δυτικός τομέας",
-   "strength_el": "Πεδινό έργο για ένα τάγμα, με συρματοπλέγματα.",
-   "origin_el": "Στον δυτικό τομέα, 5 χλμ. ανάμεσα στον Έβρο και τον Άρδα, κοντά στο Μαράς.",
-   "role_el": "Στόχος των πυροβολαρχιών της 8ης Μεραρχίας και μετά των Σέρβων· το πήρε στις 13 Μαρτίου η Μεραρχία Δούναβη."
+   "parent_en": "western sector",
+   "strength_en": "Field work for one battalion, with barbed wire.",
+   "origin_en": "In the western sector, 5 km between the Maritsa and the Arda, near Maraş.",
+   "role_en": "Target of the batteries of the 8th Division and then of the Serbs; the Danube Division took it on 13 March."
   },
   "tr_south": {
-   "full_el": "Νότιος τομέας του φρουρίου (Καραγάτς)",
-   "parent_el": "Στρατηγείο του φρουρίου της Αδριανούπολης (Μεχμέτ Σουκρού πασάς)",
-   "strength_el": "13 πυροβολαρχίες σε μέτωπο 10 χλμ.",
-   "origin_el": "Ο τομέας νότια της πόλης, γύρω από το Καραγάτς και τον σιδηροδρομικό σταθμό.",
-   "role_el": "Ο Σουκρού περίμενε εδώ την κύρια επίθεση· τον Μάρτιο η 8η Μεραρχία έκανε μόνο αντιπερισπασμό."
+   "full_en": "Southern sector of the fortress (Karaağaç)",
+   "parent_en": "Headquarters of the Adrianople fortress (Mehmed Şükrü Pasha)",
+   "strength_en": "13 batteries on a 10 km front.",
+   "origin_en": "The sector south of the city, around Karaağaç and the railway station.",
+   "role_en": "Şükrü expected the main attack here; in March the 8th Division made only a diversion."
   },
   "sr_timok": {
-   "full_el": "Μεραρχία Τίμοκ (πρώτης γραμμής)",
-   "parent_el": "2η σερβική Στρατιά (Στέπα Στεπάνοβιτς)",
-   "commander_el": "Συνταγματάρχης Βλαντίμιρ Κόντιτς",
-   "strength_el": "Τρία συντάγματα (13ο, 15ο και 20ό), χωρίς το 14ο· ενισχυμένη με ένα βουλγαρικό σύνταγμα.",
-   "origin_el": "Από την ανατολική Σερβία· έφτασε με τρένο στον σταθμό του Μουσταφά Πασά από τις 24 Οκτωβρίου 1912.",
-   "role_el": "Κράτησε τον βορειοδυτικό τομέα, 15 χλμ. ανάμεσα στον Έβρο και την Τούντζα. Στις 13 Μαρτίου πήρε τη γραμμή των οχυρών και στο 20ό Σύνταγμά της ήρθαν οι απεσταλμένοι του Σουκρού."
+   "full_en": "Timok Division (first line)",
+   "parent_en": "2nd Serbian Army (Stepa Stepanović)",
+   "commander_en": "Colonel Vladimir Kondić",
+   "strength_en": "Three regiments (13th, 15th and 20th), without the 14th; reinforced with one Bulgarian regiment.",
+   "origin_en": "From eastern Serbia; arrived by train at Mustafa Pasha station from 24 October 1912.",
+   "role_en": "Held the north-western sector, 15 km between the Maritsa and the Tundzha. On 13 March it took the line of the forts, and it was to its 20th Regiment that Şükrü's envoys came."
   },
   "sr_danube": {
-   "full_el": "Μεραρχία Δούναβη (δεύτερης γραμμής)",
-   "parent_el": "2η σερβική Στρατιά (Στέπα Στεπάνοβιτς)",
-   "commander_el": "Στρατηγός Μιχαΐλο Ράσιτς",
-   "strength_el": "Ενισχυμένη με το 4ο υπεράριθμο σύνταγμα.",
-   "origin_el": "Έφτασε με τη 2η σερβική Στρατιά στο Μουσταφά Πασά από τις 24 Οκτωβρίου 1912.",
-   "role_el": "Κράτησε τον δυτικό τομέα, 5 χλμ. ανάμεσα στον Έβρο και τον Άρδα· στις 13 Μαρτίου πήρε το Παπάς Τεπέ και το Μπεκτσί Τεπέ."
+   "full_en": "Danube Division (second line)",
+   "parent_en": "2nd Serbian Army (Stepa Stepanović)",
+   "commander_en": "General Mihailo Rašić",
+   "strength_en": "Reinforced with the 4th supernumerary regiment.",
+   "origin_en": "Arrived with the 2nd Serbian Army at Mustafa Pasha from 24 October 1912.",
+   "role_en": "Held the western sector, 5 km between the Maritsa and the Arda; on 13 March it took Papaz Tepe and Bekçi Tepe."
   },
   "sr_art": {
-   "full_el": "Σερβικό βαρύ πυροβολικό",
-   "parent_el": "2η σερβική Στρατιά",
-   "strength_el": "Οβιδοβόλα Σνάιντερ των 120 και των 150 χιλιοστών· τον Μάρτιο του 1913 36 βαριά από τα 96 σερβικά πυροβόλα.",
-   "origin_el": "Ήρθε με τη 2η σερβική Στρατιά· ήταν το βαρύ πολιορκητικό πυροβολικό που έλειπε από τους Βουλγάρους.",
-   "role_el": "Για την έφοδο μεταφέρθηκε από τα δυτικά στον ανατολικό τομέα, εκτός από έξι πεδινές πυροβολαρχίες, και στήριξε την κύρια επίθεση."
+   "full_en": "Serbian heavy artillery",
+   "parent_en": "2nd Serbian Army",
+   "strength_en": "Schneider howitzers of 120 and 150 mm; in March 1913 36 heavy pieces among the 96 Serbian guns.",
+   "origin_en": "Came with the 2nd Serbian Army; it was the heavy siege artillery that the Bulgarians lacked.",
+   "role_en": "For the assault it was moved from the west to the eastern sector, except for six field batteries, and supported the main attack."
   },
   "bg_9brig": {
-   "full_el": "3η Ταξιαρχία της 9ης Μεραρχίας",
-   "parent_el": "9η Μεραρχία (έμεινε στην πολιορκία)",
-   "commander_el": "Συνταγματάρχης Γκράντσαροφ",
-   "strength_el": "Δύο συντάγματα, το 53ο και το 54ο.",
-   "origin_el": "Έμεινε στην Αδριανούπολη όταν η 9η Μεραρχία έφυγε για την Τσατάλτζα.",
-   "role_el": "Κράτησε μέρος του ανατολικού τομέα· στην έφοδο του Μαρτίου τμήματα του 54ου πήραν μαζί με το 56ο το Τας Ταμπιά."
+   "full_en": "3rd Brigade of the 9th Division",
+   "parent_en": "9th Division (remained at the siege)",
+   "commander_en": "Colonel Grancharov",
+   "strength_en": "Two regiments, the 53rd and the 54th.",
+   "origin_en": "Remained at Adrianople when the 9th Division left for Çatalca.",
+   "role_en": "Held part of the eastern sector; in the March assault elements of the 54th took Tas Tabya together with the 56th."
   },
   "bg_art_east": {
-   "full_el": "Πυροβολικό του ανατολικού τομέα",
-   "parent_el": "Ανατολικός τομέας",
-   "strength_el": "Τον Μάρτιο του 1913 226 πυροβόλα, μαζί με τα βαριά σερβικά.",
-   "origin_el": "Οι πυροβολαρχίες στήθηκαν γύρω από το Μουσάμπεϊλι από τον Νοέμβριο του 1912.",
-   "role_el": "Βομβάρδιζε την πόλη από τα μέσα Νοεμβρίου. Στην έφοδο έβαλε στις 11 Μαρτίου ως τις 18:30 και τη νύχτα της 12ης προς 13η κάλυψε το πεζικό με τείχος πυρός."
+   "full_en": "Artillery of the eastern sector",
+   "parent_en": "Eastern sector",
+   "strength_en": "In March 1913 226 guns, including the heavy Serbian ones.",
+   "origin_en": "The batteries were set up around Musabeyli from November 1912.",
+   "role_en": "Bombarded the city from mid-November. In the assault it fired on 11 March until 18:30 and on the night of 12 to 13 it covered the infantry with a wall of fire."
   },
   "bg_east": {
-   "full_el": "Διοίκηση του ανατολικού τομέα",
-   "parent_el": "2η Στρατιά",
-   "commander_el": "Υποστράτηγος Γκεόργκι Βαζόφ, αξιωματικός του μηχανικού, από τις 19 Ιανουαρίου 1913",
-   "strength_el": "Τον Μάρτιο του 1913 περίπου το 58% των δυνάμεων της πολιορκίας, περίπου 71.000 άνδρες με 226 πυροβόλα.",
-   "origin_el": "Το επιτελείο του τομέα συγκροτήθηκε στις 25 Οκτωβρίου 1912 και διαλύθηκε στις 17 Μαρτίου 1913.",
-   "role_el": "Έκανε την κύρια έφοδο: πήρε την προκεχωρημένη γραμμή στις 12 Μαρτίου και όλα τα ανατολικά οχυρά στις 13. Ο Βαζόφ έδωσε τη διαταγή «Πισωγύρισμα δεν υπάρχει!»."
+   "full_en": "Command of the eastern sector",
+   "parent_en": "2nd Army",
+   "commander_en": "Major General Georgi Vazov, an engineer officer, from 19 January 1913",
+   "strength_en": "In March 1913 about 58% of the siege forces, about 71,000 men with 226 guns.",
+   "origin_en": "The sector staff was formed on 25 October 1912 and disbanded on 17 March 1913.",
+   "role_en": "Made the main assault: it took the advanced line on 12 March and all the eastern forts on the 13th. Vazov gave the order \"There is no turning back!\"."
   },
   "bg_56": {
-   "full_el": "56ο Πεζικό Σύνταγμα",
-   "parent_el": "1η Ταξιαρχία, 11η Μεραρχία",
-   "commander_el": "Αντισυνταγματάρχης Νικόλα Μπουγιούκλιεφ (στη συγκρότηση, 1912)",
-   "strength_el": "Τέσσερα τάγματα· 18 αξιωματικοί και 2.438 άνδρες κατά μία πηγή, 27 αξιωματικοί και 2.159 άνδρες κατά άλλη.",
-   "origin_el": "Συγκροτήθηκε στις 18 Σεπτεμβρίου 1912 στο Μιχάλιτς και εντάχθηκε στη νέα 11η Μεραρχία.",
-   "role_el": "Άνοιξε την έφοδο στις 04:00 της 12ης Μαρτίου, απωθώντας τα φυλάκια στο ρέμα του Μασλάκ· στις 13, με τμήματα του 54ου, πήρε το Τας Ταμπιά."
+   "full_en": "56th Infantry Regiment",
+   "parent_en": "1st Brigade, 11th Division",
+   "commander_en": "Lieutenant Colonel Nikola Buyukliev (at formation, 1912)",
+   "strength_en": "Four battalions; 18 officers and 2,438 men according to one source, 27 officers and 2,159 men according to another.",
+   "origin_en": "Formed on 18 September 1912 at Mihalich and incorporated in the new 11th Division.",
+   "role_en": "Opened the assault at 04:00 on 12 March, driving back the pickets at the Maslak stream; on the 13th, with elements of the 54th, it took Tas Tabya."
   },
   "bg_23": {
-   "full_el": "23ο Πεζικό Σύνταγμα Σίπκας",
-   "parent_el": "8η Μεραρχία Τούντζας",
-   "commander_el": "Συνταγματάρχης Ιβάν Πασίνοφ",
-   "strength_el": "4 τάγματα· στην επιστράτευση 73 αξιωματικοί, 4.895 υπαξιωματικοί και στρατιώτες και 4 πολυβόλα.",
-   "origin_el": "Έδρα ειρήνης το Καζανλάκ. Σύνταγμα της 8ης Μεραρχίας, που για την έφοδο πολέμησε στον ανατολικό τομέα.",
-   "role_el": "Στις 12 Μαρτίου έκοψε τα συρματοπλέγματα και πήρε τα χαρακώματα και τρεις οθωμανικές πυροβολαρχίες· λίγο μετά τις 06:00 της 13ης κατέλαβε το Αϊβάζ Μπαμπά."
+   "full_en": "23rd Shipka Infantry Regiment",
+   "parent_en": "8th Tundzha Division",
+   "commander_en": "Colonel Ivan Pasinov",
+   "strength_en": "4 battalions; at mobilisation 73 officers, 4,895 non-commissioned officers and men and 4 machine guns.",
+   "origin_en": "Peacetime headquarters Kazanlak. A regiment of the 8th Division which for the assault fought in the eastern sector.",
+   "role_en": "On 12 March it cut the barbed wire and took the trenches and three Ottoman batteries; shortly after 06:00 on the 13th it captured Ayvaz Baba."
   },
   "bg_10": {
-   "full_el": "10ο Πεζικό Σύνταγμα Ροδόπης",
-   "parent_el": "8η Μεραρχία Τούντζας",
-   "commander_el": "Αντισυνταγματάρχης Γκεόργκι Γιάνκοφ, από τις 13 Ιανουαρίου 1913, μετά τον θάνατο του συνταγματάρχη Στογιάν Τοπούζοφ",
-   "strength_el": "Στην επιστράτευση 74 αξιωματικοί, 4.732 υπαξιωματικοί και στρατιώτες και 4 πολυβόλα.",
-   "origin_el": "Έδρα ειρήνης το Χάσκοβο. Πολεμούσε γύρω από την Αδριανούπολη από τον Οκτώβριο του 1912.",
-   "role_el": "Γύρω στη 01:45 της 13ης Μαρτίου μπήκε πρώτο στο Αϊτζίογλου και ως τις 07:30 τμήματά του πήραν με το 43ο το Κεστενλίκ. Στην έφοδο έχασε 185 νεκρούς."
+   "full_en": "10th Rhodope Infantry Regiment",
+   "parent_en": "8th Tundzha Division",
+   "commander_en": "Lieutenant Colonel Georgi Yankov, from 13 January 1913, after the death of Colonel Stoyan Topuzov",
+   "strength_en": "At mobilisation 74 officers, 4,732 non-commissioned officers and men and 4 machine guns.",
+   "origin_en": "Peacetime headquarters Haskovo. Had been fighting around Adrianople since October 1912.",
+   "role_en": "At about 01:45 on 13 March it was the first to enter Aydzhiolu, and by 07:30 elements of it took Kestenlik with the 43rd. In the assault it lost 185 killed."
   },
   "bg_32": {
-   "full_el": "32ο Πεζικό Σύνταγμα Ζαγοράς",
-   "parent_el": "3η Βαλκανική Μεραρχία (2η Ταξιαρχία στην επιστράτευση)",
-   "commander_el": "Συνταγματάρχης Πέταρ Μπαλέφσκι· το 1913 προσωρινά και ο αντισυνταγματάρχης Τοντόρ Ζλάτεφ",
-   "strength_el": "4.860 άνδρες και 4 πολυβόλα στην επιστράτευση.",
-   "origin_el": "Έδρα ειρήνης η Νόβα Ζαγόρα. Για την έφοδο του Μαρτίου βρισκόταν στον ανατολικό τομέα.",
-   "role_el": "Στις 13 Μαρτίου κατέλαβε το Κουρού Τσεσμέ, βγήκε στα νώτα του Γιλντίζ και ύστερα χτύπησε το Κιγίκ."
+   "full_en": "32nd Zagora Infantry Regiment",
+   "parent_en": "3rd Balkan Division (2nd Brigade at mobilisation)",
+   "commander_en": "Colonel Petar Balevski; in 1913 also temporarily Lieutenant Colonel Todor Zlatev",
+   "strength_en": "4,860 men and 4 machine guns at mobilisation.",
+   "origin_en": "Peacetime headquarters Nova Zagora. For the March assault it was in the eastern sector.",
+   "role_en": "On 13 March it captured Kuru Çeşme, came out in the rear of Yıldız and then struck Kıyık."
   },
   "bg_29": {
-   "full_el": "29ο Πεζικό Σύνταγμα Γιάμπολ",
-   "parent_el": "3η Βαλκανική Μεραρχία (2η Ταξιαρχία στην επιστράτευση)",
-   "commander_el": "Συνταγματάρχης Κράστιου Ζλάταρεφ, που ξαναπήρε τη διοίκηση στις 3 Μαρτίου 1913",
-   "strength_el": "4 τάγματα· στην επιστράτευση 53 αξιωματικοί, 4.479 υπαξιωματικοί και στρατιώτες και 4 πολυβόλα.",
-   "origin_el": "Έδρα ειρήνης το Γιάμπολ. Είχε πολεμήσει στην Τσατάλτζα τον Νοέμβριο του 1912· τον Μάρτιο του 1913 βρισκόταν στον ανατολικό τομέα της Αδριανούπολης.",
-   "role_el": "Στις 13 Μαρτίου χτύπησε το Γιλντίζ και ύστερα, μέσω Τοπγιολού, το Καυκάζ· μπήκε στην πόλη, όπου ο Μίχο Γκεόργκιεφ, από τις τάξεις του, ύψωσε τη σημαία στο Σελιμιέ."
+   "full_en": "29th Yambol Infantry Regiment",
+   "parent_en": "3rd Balkan Division (2nd Brigade at mobilisation)",
+   "commander_en": "Colonel Krastyu Zlatarev, who resumed command on 3 March 1913",
+   "strength_en": "4 battalions; at mobilisation 53 officers, 4,479 non-commissioned officers and men and 4 machine guns.",
+   "origin_en": "Peacetime headquarters Yambol. Had fought at Çatalca in November 1912; in March 1913 it was in the eastern sector of Adrianople.",
+   "role_en": "On 13 March it struck Yıldız and then, by way of Topyolu, Kavkaz; it entered the city, where Miho Georgiev, from its ranks, raised the flag on the Selimiye."
   },
   "tr_fwd": {
-   "full_el": "Προκεχωρημένη γραμμή του ανατολικού τομέα",
-   "parent_el": "ανατολικός τομέας",
-   "strength_el": "Τουλάχιστον 20 πυροβόλα, όσα χάθηκαν στις 12 Μαρτίου· η φρουρά έχασε τότε περίπου 1.000 άνδρες νεκρούς και αιχμαλώτους.",
-   "origin_el": "Χαρακώματα με πυροβολαρχίες μπροστά από τα ανατολικά οχυρά, σε μήκος 12 χλμ. από το Μασλάκ ως το Ντεμίρ Καπού.",
-   "role_el": "Έπεσε ως τις 08:00 της 12ης Μαρτίου στη σιωπηλή έφοδο του ανατολικού τομέα· περίπου 1.000 Οθωμανοί σκοτώθηκαν ή πιάστηκαν αιχμάλωτοι και χάθηκαν 20 πυροβόλα."
+   "full_en": "Advanced line of the eastern sector",
+   "parent_en": "eastern sector",
+   "strength_en": "At least 20 guns, the number lost on 12 March; the garrison then lost about 1,000 men killed and captured.",
+   "origin_en": "Trenches with batteries in front of the eastern forts, over a length of 12 km from Maslak to Demir Kapı.",
+   "role_en": "Fell by 08:00 on 12 March in the silent assault of the eastern sector; about 1,000 Ottomans were killed or taken prisoner and 20 guns were lost."
   },
   "bg_cav": {
-   "full_el": "Τμήμα του Συντάγματος Ιππικού της Φρουράς",
-   "parent_el": "Ιππικό Απόσπασμα της πολιορκίας, που συγκροτήθηκε το 1912 από το Σύνταγμα Ιππικού της Φρουράς, το σερβικό Σύνταγμα Ιππικού Τίμοκ και το 2ο Τάγμα του 54ου Συντάγματος και διαλύθηκε στις 15 Μαρτίου 1913.",
-   "commander_el": "Συνταγματάρχης Γκένκο Μαρχόλεφ (διοικητής του συντάγματος από τις 15 Νοεμβρίου 1912)",
-   "strength_el": "Το σύνταγμα είχε τρεις ίλες.",
-   "origin_el": "Έδρα ειρήνης η Σόφια.",
-   "role_el": "Πήρε μέρος στις επιθέσεις του ανατολικού τομέα στις 11–13 Μαρτίου· στις 09:00 της 13ης πέρασε από το ρήγμα προς την πόλη και συμμετείχε στη σύλληψη του Σουκρού πασά."
+   "full_en": "Part of the Guards Cavalry Regiment",
+   "parent_en": "Cavalry Detachment of the siege, formed in 1912 from the Guards Cavalry Regiment, the Serbian Timok Cavalry Regiment and the 2nd Battalion of the 54th Regiment, and disbanded on 15 March 1913.",
+   "commander_en": "Colonel Genko Marholev (commander of the regiment from 15 November 1912)",
+   "strength_en": "The regiment had three squadrons.",
+   "origin_en": "Peacetime headquarters Sofia.",
+   "role_en": "Took part in the attacks of the eastern sector on 11–13 March; at 09:00 on the 13th it passed through the breach towards the city and shared in the capture of Şükrü Pasha."
   },
   "tr_kiyik": {
-   "parent_el": "ανατολικός τομέας",
-   "strength_el": "≈ 300 άνδρες (τόσους χωρούσε καθένα από τα οχυρά της κύριας γραμμής)",
-   "origin_el": "Οχυρό του ανατολικού τομέα, ο πιο αδύναμος του φρουρίου. Η σειρά οχυρών από το Αϊτζίογλου ως το Κιγίκ ξαναχτίστηκε το 1885 με πλινθόκτιστα καταφύγια, και τα βαριά πυροβόλα της ήταν κυρίως σε βάσεις ακτοπυροβόλων.",
-   "role_el": "Το χτύπησε στις 13 Μαρτίου το 32ο Σύνταγμα· με αυτό έπεσαν, σε περίπου οκτώ ώρες, όλα τα ανατολικά οχυρά."
+   "parent_en": "eastern sector",
+   "strength_en": "≈ 300 men (the number each of the forts of the main line could hold)",
+   "origin_en": "Fort of the eastern sector, the weakest of the fortress. The row of forts from Aydzhiolu to Kıyık was rebuilt in 1885 with brick shelters, and its heavy guns were mostly on coast-artillery mountings.",
+   "role_en": "The 32nd Regiment struck it on 13 March; with it, in about eight hours, all the eastern forts fell."
   },
   "tr_garrison": {
-   "full_el": "Φρουρά της Αδριανούπολης",
-   "parent_el": "Ανατολική Στρατιά (Αμπντουλάχ πασάς), στην οποία υπαγόταν η Διοίκηση της Οχυρωμένης Περιοχής Αδριανούπολης· από τα τέλη Οκτωβρίου 1912 το φρούριο ήταν αποκομμένο.",
-   "commander_el": "Αντιστράτηγος Μεχμέτ Σουκρού πασάς",
-   "strength_el": "Η 10η και η 11η Μεραρχία, οι εφεδρικές Μεραρχίες Αδριανούπολης, Μπαμπαεσκί και Κομοτηνής, μία μεραρχία φρουρίου, το 4ο Σύνταγμα Τυφεκιοφόρων και το 12ο Ιππικού.",
-   "origin_el": "Η φρουρά του φρουρίου, ενισχυμένη με εφεδρικές μεραρχίες της Θράκης, κλείστηκε στις οχυρώσεις από τα τέλη Οκτωβρίου 1912.",
-   "role_el": "Παραδόθηκε στις 13 Μαρτίου 1913· αιχμαλωτίστηκαν από 33.500 ως 65.000 άνδρες κατά την πηγή και 413 πυροβόλα. Πολλοί πέθαναν από πείνα και χολέρα στο νησάκι Σαράι Εσκί."
+   "full_en": "Garrison of Adrianople",
+   "parent_en": "Eastern Army (Abdullah Pasha), to which the Command of the Adrianople Fortified Area was subordinate; from late October 1912 the fortress was cut off.",
+   "commander_en": "Lieutenant General Mehmed Şükrü Pasha",
+   "strength_en": "The 10th and 11th Divisions, the reserve Divisions of Adrianople, Babaeski and Komotini, one fortress division, the 4th Rifle Regiment and the 12th Cavalry Regiment.",
+   "origin_en": "The fortress garrison, reinforced with reserve divisions from Thrace, was shut inside the fortifications from late October 1912.",
+   "role_en": "Surrendered on 13 March 1913; from 33,500 to 65,000 men, according to the source, and 413 guns were captured. Many died of hunger and cholera on the islet of Sarayiçi."
   }
  }
 }

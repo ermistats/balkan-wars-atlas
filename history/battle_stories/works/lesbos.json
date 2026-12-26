@@ -4,7 +4,7 @@
   {
    "id": "w_mytilene_castle",
    "kind": "castle",
-   "name_el": "Κάστρο της Μυτιλήνης",
+   "name_en": "Mytilene Castle",
    "side": "turkish",
    "lon": 26.5624,
    "lat": 39.1115,
@@ -12,39 +12,39 @@
    "size_m": 440,
    "face_deg": 90,
    "material": "stone",
-   "built_el": "Πιθανώς βυζαντινό, της εποχής του Ιουστινιανού· ξαναχτίστηκε από τον Φραγκίσκο Α΄ Γατελούζο το 1373· οθωμανικές προσθήκες το 1501 (δύο μεγάλοι στρογγυλοί πύργοι), το 1644 και το 1756.",
-   "desc_el": "Το μεγάλο κάστρο της Μυτιλήνης, στη χερσόνησο ανάμεσα στο βόρειο λιμάνι (Επάνω Σκάλα) και το νότιο. Τον 19ο αιώνα απέκτησε στρατώνες και πυριτιδαποθήκη, αλλά τα τείχη του δεν άντεχαν πια στο πυροβολικό. Στις 8 Νοεμβρίου 1912 η φρουρά έφυγε από την πόλη χωρίς μάχη.",
+   "built_en": "Probably Byzantine, of the time of Justinian; rebuilt by Francesco I Gattilusio in 1373; Ottoman additions in 1501 (two large round towers), 1644 and 1756.",
+   "desc_en": "The great castle of Mytilene, on the peninsula between the northern harbour (Epano Skala) and the southern one. In the 19th century it acquired barracks and a powder magazine, but its walls could no longer withstand artillery. On 8 November 1912 the garrison left the town without a fight.",
    "fate": [
     {
      "step": 2,
      "state": "captured",
      "by": "greek",
-     "note_el": "Η οθωμανική φρουρά αποχώρησε προς την Καλλονή και οι Έλληνες πήραν την πόλη αμαχητί στις 8 Νοεμβρίου."
+     "note_en": "The Ottoman garrison withdrew towards Kalloni and the Greeks took the town without a fight on 8 November."
     }
    ],
    "certain": true,
-   "src": "osm (Κάστρο Μυτιλήνης, way 254803957)· en.wiki (Castle of Mytilene)"
+   "src": "osm (Mytilene Castle, way 254803957); en.wiki (Castle of Mytilene)"
   },
   {
    "id": "w_klapados_camp",
    "kind": "redoubt",
-   "name_el": "Οχυρωμένο στρατόπεδο του Κλαπάδου",
+   "name_en": "Fortified camp of Klapados",
    "side": "turkish",
    "at": "klapados",
    "shape": "irregular",
    "size_m": 300,
    "face_deg": 180,
    "material": "earth",
-   "guns_el": "Χωρίς πυροβολικό.",
-   "built_el": "Οχυρώθηκε την εποχή του ιταλοτουρκικού πολέμου (1911–1912), έναν χρόνο πριν από τη μάχη.",
-   "garrison_el": "Περίπου 2.000 άνδρες με τον ταγματάρχη Αμπντούλ Γκανί (1.314 κατά άλλη καταμέτρηση).",
-   "desc_el": "Το στρατόπεδο της οθωμανικής φρουράς στον Κλαπάδο, που έφραζε τους δρόμους προς το Σίγρι και τον Μόλυβο και κρατούσε ανοιχτή την υποχώρηση από τα λιμάνια της Πέτρας και του Μολύβου. Εδώ συγκεντρώθηκε η φρουρά μετά τις 8 Νοεμβρίου, και εδώ παρέδωσε τα όπλα στις 8 Δεκεμβρίου.",
+   "guns_en": "No artillery.",
+   "built_en": "Fortified at the time of the Italo-Turkish War (1911–1912), a year before the battle.",
+   "garrison_en": "About 2,000 men under Major Abdülgani (1,314 according to another count).",
+   "desc_en": "The camp of the Ottoman garrison at Klapados, which blocked the roads to Sigri and Molyvos and kept open the line of retreat from the harbours of Petra and Molyvos. The garrison assembled here after 8 November, and here it handed over its arms on 8 December.",
    "fate": [
     {
      "step": 10,
      "state": "captured",
      "by": "greek",
-     "note_el": "Μετά το πρωτόκολλο του Πετσοφά οι Οθωμανοί παρέδωσαν τα όπλα στον Κλαπάδο, από το μεσημέρι της 8ης Δεκεμβρίου."
+     "note_en": "After the Petsofas protocol the Ottomans handed over their arms at Klapados, from midday on 8 December."
     }
    ],
    "certain": false,
@@ -53,7 +53,7 @@
   {
    "id": "w_klapados_heights",
    "kind": "trench",
-   "name_el": "Οχυρώσεις στα υψώματα του Κλαπάδου",
+   "name_en": "Fortifications on the heights of Klapados",
    "side": "turkish",
    "path": [
     [
@@ -74,28 +74,27 @@
     ]
    ],
    "material": "earth",
-   "built_el": "Τα υψώματα γύρω από τον Κλαπάδο ήταν οχυρωμένα από την εποχή του ιταλοτουρκικού πολέμου.",
-   "desc_el": "Οι θέσεις στα υψώματα γύρω από τον Κλαπάδο, από την Οξεία Πέτρα και την Παλαιοφίλια ως το Σκοτεινοβούνι. Από εδώ οι Οθωμανοί χτύπησαν τη φάλαγγα του Μανουσάκη στις 5 Δεκεμβρίου. Η Παλαιοφίλια και η Οξεία Πέτρα έπεσαν στις 6 Δεκεμβρίου, το Σκοτεινοβούνι και ο Κλαπάδος στις 7.",
+   "built_en": "The heights around Klapados had been fortified since the time of the Italo-Turkish War.",
+   "desc_en": "The positions on the heights around Klapados, from Oxeia Petra and Palaiofilia to Skoteinovouni. From here the Ottomans struck Manousakis's column on 5 December. Palaiofilia and Oxeia Petra fell on 6 December, Skoteinovouni and Klapados on the 7th.",
    "fate": [
     {
      "step": 9,
      "state": "captured",
      "by": "greek",
-     "note_el": "Μετά τη γενική έφοδο της 7ης Δεκεμβρίου ο Κλαπάδος έπεσε γύρω στις 15:00 και οι Έλληνες κράτησαν όλα τα υψώματα."
+     "note_en": "After the general assault of 7 December Klapados fell at about 15:00 and the Greeks held all the heights."
     }
    ],
    "certain": false,
-   "src": "lesvospost.com (από τα υψώματα «ωχυρωμένα από της εποχής του Ιταλοτουρκικού πολέμου»)· stonisi.gr"
+   "src": "lesvospost.com (from the heights 'fortified since the time of the Italo-Turkish war'); stonisi.gr"
   }
  ],
- "notes_el": "Το κάστρο της Μυτιλήνης μπαίνει στο κέντρο του περιγράμματός του στον χάρτη «ΟπενΣτρίτΜαπ» (περίπου 440 × 310 μ.)· η Βικιπαίδεια δίνει για όλο το κάστρο έκταση περίπου 240 στρεμμάτων. Οι πηγές για το 1912 δεν λένε αν η φρουρά ήταν μέσα στο κάστρο· λένε μόνο ότι έφυγε από την πόλη. Για το στρατόπεδο του Κλαπάδου οι πηγές λένε ότι ήταν οχυρωμένο από τον προηγούμενο χρόνο και ότι τα γύρω υψώματα ήταν οχυρωμένα από την εποχή του ιταλοτουρκικού πολέμου, αλλά δεν περιγράφουν ούτε το σχήμα ούτε τη θέση των έργων. Το στρατόπεδο μπαίνει στον Κλαπάδο με εκτιμώμενο μέγεθος, και η γραμμή των οχυρώσεων ακολουθεί τη γραμμή της ιστορίας Οξεία Πέτρα–Παλαιοφίλια–Σκοτεινοβούνι–Κλαπάδος, πάνω σε υψώματα που κι αυτά έχουν τοποθετηθεί κατ' εκτίμηση. Η δύναμη της φρουράς διαφέρει: 1.314 άνδρες κατά μία μελέτη, περίπου 2.000 κατά τις περισσότερες τοπικές πηγές. Δεν σχεδιάζονται: οι θέσεις των τμημάτων κάλυψης στο Καμένο Δάσος, στο Σαϊτάρι, στον Κατσαρά και στο Παλαιόκαστρο, γιατί οι πηγές περιγράφουν συγκρούσεις εκεί αλλά όχι έργα· το κάστρο του Μολύβου, για το οποίο οι πηγές του 1912 δεν λένε τίποτα.",
  "sources": [
   {
-   "title": "110 χρόνια από τη μάχη του Κλαπάδου (stonisi.gr): the camp 'fortified since the previous year', blocking the roads to Sigri and Molyvos; no artillery; 1,314 men",
+   "title": "110 years since the battle of Klapados (stonisi.gr): the camp 'fortified since the previous year', blocking the roads to Sigri and Molyvos; no artillery; 1,314 men",
    "url": "https://www.stonisi.gr/post/48938/110-xronia-apo-th-maxh-toy-klapadoy"
   },
   {
-   "title": "Ιστορικό της μάχης του Κλαπάδου (lesvospost.com): 'the surrounding heights fortified since the Italo-Turkish war'",
+   "title": "History of the battle of Klapados (lesvospost.com): 'the surrounding heights fortified since the Italo-Turkish war'",
    "url": "https://www.lesvospost.com/2019/12/8-1912.html"
   },
   {
@@ -103,7 +102,7 @@
    "url": "https://en.wikipedia.org/wiki/Castle_of_Mytilene"
   },
   {
-   "title": "OpenStreetMap via Nominatim: Κάστρο Μυτιλήνης (way 254803957)",
+   "title": "OpenStreetMap via Nominatim: Mytilene Castle (way 254803957)",
    "url": "https://nominatim.openstreetmap.org/"
   },
   {

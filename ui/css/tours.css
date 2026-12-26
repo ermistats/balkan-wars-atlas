@@ -1,6 +1,6 @@
 /* tours.css: guided story tours: the shared story-card base (.tr-*; the Events war card reuses it; the Stories list's own
    layout is lists.css #toursBody) and the running story card (in the panel on desktop, over the map on phones).
-   Dec 2026 redesign: neutral surfaces, one sans family, no italics; war identity = 3px top bar + kicker + CTA
+   Neutral surfaces, one sans family, no italics; war identity = 3px top bar + kicker + CTA
   Map pulses and routes further down are cartography: unchanged. */
 :root{--tw1:#7a2e22; --tw2:#2f4a66; --twa:#1a1d23}
 /* one war colour per component (--trw), so every war-coloured rule below is written once */
@@ -85,7 +85,7 @@
 @keyframes tcSlot{from{opacity:0;transform:translateY(-4px)}}
 
 /* ---------- the panel while a story runs (desktop): brand row + the story card; the lists step away ----------
-   Its page ("Περισσότερα →", or a click on the map) opens under the card; the card then gives up room and scrolls. */
+   Its page ("Read more →", or a click on the map) opens under the card; the card then gives up room and scrolls. */
 @media (min-width:861px){
   body.touring #side :is(#sideSearch,#tabs){display:none}
   body.touring #side .pane:not(#pane-info){display:none}
@@ -122,7 +122,7 @@
 .tc-p{font:400 15px/1.6 var(--font);color:var(--text-2);margin:0;hyphens:auto;text-wrap:pretty}
 /* the text scrolls inside a short card: a fade at the bottom edge while more is below (tours.js tourFade) */
 .tc-body.tc-ovf{-webkit-mask-image:linear-gradient(#000 calc(100% - 28px),transparent);mask-image:linear-gradient(#000 calc(100% - 28px),transparent)}
-/* "Περισσότερα →" sits under the text, outside the scrolling part: never clipped */
+/* "Read more →" sits under the text, outside the scrolling part: never clipped */
 .tc-morerow{flex:none;padding:4px 16px 0}
 .tc-more{display:inline-flex;align-items:center;border:0;background:none;margin:0 0 0 -6px;padding:4px 6px;border-radius:var(--r-sm);
   color:var(--accent);font:600 13px/1.35 var(--font);cursor:pointer;transition:background .12s ease}

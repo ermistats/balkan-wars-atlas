@@ -4,7 +4,7 @@
   {
    "id": "w_driskos_line",
    "kind": "trench",
-   "name_el": "Αμυντική γραμμή του Δρίσκου",
+   "name_en": "Driskos defensive line",
    "side": "turkish",
    "path": [
     [
@@ -21,59 +21,59 @@
     ]
    ],
    "material": "earth",
-   "guns_el": "Δύο πυροβόλα στο στρατόπεδο του Δρίσκου ως τις 26 Νοεμβρίου.",
-   "garrison_el": "Περίπου 600 άνδρες στην αρχή της μάχης.",
-   "desc_el": "Οι οθωμανικές θέσεις στα υψώματα του Δρίσκου, ανατολικά της λίμνης, πάνω από τον δρόμο Μετσόβου–Ιωαννίνων. Τις πήραν οι Έλληνες τη νύχτα της 26ης Νοεμβρίου. Στις 28 οι Οθωμανοί ξαναπήραν τα υψώματα 1078 και 1053.",
+   "guns_en": "Two guns in the Driskos camp until 26 November.",
+   "garrison_en": "About 600 men at the start of the battle.",
+   "desc_en": "The Ottoman positions on the Driskos heights, east of the lake, above the Metsovo–Ioannina road. The Greeks took them on the night of 26 November. On the 28th the Ottomans retook Heights 1078 and 1053.",
    "fate": [
     {
      "step": 3,
      "state": "captured",
      "by": "greek",
-     "note_el": "Νυχτερινή έφοδος της 26ης Νοεμβρίου. Οι Οθωμανοί εγκατέλειψαν το στρατόπεδο με 42 σκηνές."
+     "note_en": "Night assault of 26 November. The Ottomans abandoned the camp with 42 tents."
     },
     {
      "step": 8,
      "state": "captured",
      "by": "turkish",
-     "note_el": "Στις 28 Νοεμβρίου οι Οθωμανοί ξαναπήραν τα υψώματα 1078 και 1053."
+     "note_en": "On 28 November the Ottomans retook Heights 1078 and 1053."
     }
    ],
    "certain": false,
-   "src": "en.wiki Battle of Driskos· διαδρομή στα σημεία της ιστορίας, σχηματική"
+   "src": "en.wiki Battle of Driskos; line through the story's points, schematic"
   },
   {
    "id": "w_kastritsa",
    "kind": "fort",
-   "name_el": "Οχυρό Καστρίτσας",
+   "name_en": "Kastritsa fort",
    "side": "turkish",
    "at": "kastritsa",
    "shape": "irregular",
    "size_m": 300,
    "face_deg": 135,
    "material": "mixed",
-   "built_el": "Μέρος της οχύρωσης των Ιωαννίνων που έγινε με σχέδια της γερμανικής αποστολής, από το 1909 ως το 1912.",
-   "desc_el": "Το μεγάλο οχυρό στον λόφο της Καστρίτσας (770 μ.), στη νοτιοανατολική άκρη της λίμνης. Από τις 27 ως τις 28 Νοεμβρίου κανονιοβολούσε τις ελληνικές θέσεις στον Δρίσκο, για να στηρίξει την αντεπίθεση της 19ης Μεραρχίας.",
+   "built_en": "Part of the fortification of Ioannina carried out to the plans of the German mission, from 1909 to 1912.",
+   "desc_en": "The large fort on the hill of Kastritsa (770 m), at the south-eastern end of the lake. From 27 to 28 November it bombarded the Greek positions at Driskos, to support the counter-attack of the 19th Division.",
    "certain": false,
-   "src": "en.wiki Battle of Driskos; en.wiki Battle of Bizani· κορυφή Λόφος Καστρίτσας (OSM)"
+   "src": "en.wiki Battle of Driskos; en.wiki Battle of Bizani; Kastritsa hill summit (OSM)"
   },
   {
    "id": "w_island_battery",
    "kind": "battery",
-   "name_el": "Πυροβολαρχία του Νησιού",
+   "name_en": "Island battery",
    "side": "turkish",
    "at": "island",
    "shape": "crescent",
    "size_m": 40,
    "face_deg": 95,
    "material": "earth",
-   "desc_el": "Οθωμανική πυροβολαρχία στο νησί της λίμνης των Ιωαννίνων. Στις 27 Νοεμβρίου χτυπούσε τις ελληνικές θέσεις απέναντι, μαζί με το οχυρό της Καστρίτσας.",
+   "desc_en": "Ottoman battery on the island in the lake of Ioannina. On 27 November it was shelling the Greek positions opposite, together with the Kastritsa fort.",
    "certain": false,
-   "src": "en.wiki Battle of Driskos· θέση στο σημείο της ιστορίας"
+   "src": "en.wiki Battle of Driskos; position at the story's point"
   },
   {
    "id": "w_lefka_battery",
    "kind": "battery",
-   "name_el": "Πυροβολείο στο χάνι της Λεύκας",
+   "name_en": "Gun position at the Lefka khan",
    "side": "turkish",
    "at": "lefka_khan",
    "shape": "crescent",
@@ -81,20 +81,19 @@
    "face_deg": 75,
    "material": "earth",
    "from_step": 7,
-   "desc_el": "Στις 28 Νοεμβρίου η οθωμανική πυροβολαρχία μεταφέρθηκε στο χάνι της Λεύκας, για να χτυπήσει από πιο κοντά τα υψώματα 1078 και 1053.",
+   "desc_en": "On 28 November the Ottoman battery was moved to the Lefka khan, to strike Heights 1078 and 1053 from closer range.",
    "fate": [
     {
      "step": 7,
      "state": "built",
      "by": "turkish",
-     "note_el": "Η πυροβολαρχία στήνεται στο χάνι της Λεύκας το πρωί της 28ης Νοεμβρίου."
+     "note_en": "The battery is set up at the Lefka khan on the morning of 28 November."
     }
    ],
    "certain": false,
-   "src": "en.wiki Battle of Driskos· θέση στο σημείο της ιστορίας"
+   "src": "en.wiki Battle of Driskos; position at the story's point"
   }
  ],
- "notes_el": "Οι πηγές για τη μάχη του Δρίσκου μιλούν για «αμυντική γραμμή», θέσεις και στρατόπεδο των Οθωμανών στο βουνό, όχι όμως για τη διαδρομή χαρακωμάτων ή για άλλα χωμάτινα έργα. Η γραμμή σχεδιάζεται σχηματικά από το στρατόπεδο του Δρίσκου ως τα υψώματα 1053 και 1078, πάνω στα σημεία της ιστορίας, που είναι κι αυτά κατά προσέγγιση. Η ελληνική γραμμή των υψωμάτων (Αγία Παρασκευή – 1078 – 1053 – Μάζια) δεν σχεδιάζεται ως έργο, γιατί καμία πηγή δεν λέει ότι οχυρώθηκε. Το οχυρό της Καστρίτσας μπαίνει στην κορυφή του λόφου, χωρίς γνωστή κάτοψη, με εκτιμώμενο μέγεθος. Η πυροβολαρχία του Νησιού και το πυροβολείο στο χάνι της Λεύκας μπαίνουν στα σημεία της ιστορίας, γιατί η ακριβής θέση τους δεν είναι γνωστή. Το Κοντοβράκι, όπου κατά το «Νέος Κόσμος» είχαν οχυρωθεί οι Οθωμανοί πριν συμπτυχθούν στην Καστρίτσα, δεν εντοπίστηκε. Οι δύο πηγές δεν διαφωνούν για τα έργα· απλώς κανένα κείμενο δεν τα περιγράφει λεπτομερώς.",
  "sources": [
   {
    "title": "Battle of Driskos (en.wiki)",
@@ -105,15 +104,15 @@
    "url": "https://en.wikipedia.org/wiki/Battle_of_Bizani"
   },
   {
-   "title": "Νέος Κόσμος: για τον Δρίσκο και τον Μαβίλη",
+   "title": "Neos Kosmos: on Driskos and Mavilis",
    "url": "https://neoskosmos.com/el/?p=25311"
   },
   {
-   "title": "Travel Ioannina: Μνημείο Λορέντζου Μαβίλη (Δρίσκος)",
+   "title": "Travel Ioannina: Lorentzos Mavilis Monument (Driskos)",
    "url": "https://travelioannina.com/en/sights/istorikes-topotesies-12/20-mnemeio-lorentzou-mabile-(driskos)"
   },
   {
-   "title": "OpenStreetMap: Λόφος Καστρίτσας",
+   "title": "OpenStreetMap: Kastritsa hill",
    "url": "https://www.openstreetmap.org/#map=15/39.6211/20.9165"
   }
  ]

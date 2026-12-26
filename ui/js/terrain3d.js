@@ -1,4 +1,4 @@
-/* terrain3d.js (3.27): a battle story over the ground in 3D. The story card's «3Δ» button lays the battlefield on
+/* terrain3d.js (3.27): a battle story over the ground in 3D. The story card's 3D button lays the battlefield on
    its real relief: an elevation grid (history/terrain/<story>.png, tools/terrain_build.py: open Terrain Tiles, laid
    out on the map's own pixels through the story's own fit) as a WebGL mesh, draped with the map's plain squares, with
    each step's ground, fronts and moves painted onto it. The units, towns and places stand on the ground as the 2D
@@ -27,7 +27,7 @@ const m4 = {
 
 /* ---------------- the card's button ---------------- */
 function t3Btn(){
-  return `<button class="tc-3d${T3.on ? ' on' : ''}" data-tact="t3" title="${T3.on ? 'Πίσω στον επίπεδο χάρτη' : 'Το πεδίο της μάχης σε τρεις διαστάσεις, με το πραγματικό ανάγλυφο'}" aria-pressed="${T3.on}">3Δ</button>`;
+  return `<button class="tc-3d${T3.on ? ' on' : ''}" data-tact="t3" title="${T3.on ? 'Back to the flat map' : 'The battlefield in three dimensions, on its real terrain'}" aria-pressed="${T3.on}">3D</button>`;
 }
 // a short message over the map (the 3D view could not open)
 function t3Toast(msg){
@@ -152,16 +152,17 @@ function t3TexSize(g){
   const tw = g.W >= g.Hh ? max : Math.round(max * g.W / g.Hh), th = g.W >= g.Hh ? Math.round(max * g.Hh / g.W) : max;
   return [tw, th];
 }
+// the deep squares (map.js BKPD) cover this rectangle
+const t3Deep = r => !!BKPD && r[0] >= BKPD.rect[0] && r[1] >= BKPD.rect[1] && r[2] <= BKPD.rect[2] && r[3] <= BKPD.rect[3];
 async function t3Base(g){
   if (g.baseTex) return g.baseTex;
   const gl = T3.gl, [tw, th] = t3TexSize(g), sc = tw / g.W;
   const c = document.createElement('canvas'); c.width = tw; c.height = th;
   const cx = c.getContext('2d'); cx.fillStyle = '#efe7d2'; cx.fillRect(0, 0, tw, th);
   // the level whose squares come nearest the texture's own resolution (a square: 256·2^L map px in 512 image px)
-  const fk = typeof FOCUS !== 'undefined' && BKP && BKP.focus[FOCUS] ? FOCUS : 'main';
-  const deep = BKPD && BKD_USE[fk] && g.rect[0] >= BKD_USE[fk][0] && g.rect[1] >= BKD_USE[fk][1] && g.rect[2] <= BKD_USE[fk][2] && g.rect[3] <= BKD_USE[fk][3];
+  const deep = t3Deep(g.rect);
   let L = Math.round(1 - Math.log2(sc)); L = clamp(L, deep ? 0 : 1, 5);
-  const span = 256 * 2 ** L, dir = L <= 0 ? `tiles_dig_plain_deep/${L}` : `tiles_dig_plain/${fk}/${L}`, ext = (L <= 0 ? BKPD : BKP) && ((L <= 0 ? BKPD : BKP).ext || 'webp');
+  const span = 256 * 2 ** L, dir = L <= 0 ? `tiles_dig_plain_deep/${L}` : `tiles_dig_plain/${L}`, ext = (L <= 0 ? BKPD : BKP) && ((L <= 0 ? BKPD : BKP).ext || 'webp');
   const i0 = Math.floor(g.rect[0] / span), i1 = Math.floor(g.rect[2] / span), j0 = Math.floor(g.rect[1] / span), j1 = Math.floor(g.rect[3] / span);
   const jobs = [];
   // one more try for a square the server dropped
@@ -230,8 +231,8 @@ function t3Lines(){
       out.push({kind, d, b: [x0, y0, x1, y1], p: null, pl: null});
     }
   };
-  add('.t-lakes.grp-main path', 'lake'); add('.t-coastline.grp-main.raw path', 'coast');
-  add('.t-minor_rivers.grp-main.raw path', 'minor'); add('.t-rivers.grp-main.raw path', 'river');
+  add('.t-lakes path', 'lake'); add('.t-coastline.raw path', 'coast');
+  add('.t-minor_rivers.raw path', 'minor'); add('.t-rivers.raw path', 'river');
   return (T3.lines = out);
 }
 // as the plain squares draw them (the map at its deepest zoom, the groups' opacity laid on the paper): css px wide at
@@ -352,10 +353,9 @@ async function t3Detail(){
   if (o && o.rect[0] <= r[0] && o.rect[1] <= r[1] && o.rect[2] >= r[2] && o.rect[3] >= r[3] && o.sc >= sc * .75) return;
   const gen = T3.detGen = (T3.detGen || 0) + 1;
   // the squares: the deepest level whose sharpness reaches this one
-  const fk = typeof FOCUS !== 'undefined' && BKP && BKP.focus[FOCUS] ? FOCUS : 'main';
-  const deep = BKPD && BKD_USE[fk] && r[0] >= BKD_USE[fk][0] && r[1] >= BKD_USE[fk][1] && r[2] <= BKD_USE[fk][2] && r[3] <= BKD_USE[fk][3];
+  const deep = t3Deep(r);
   const L = clamp(Math.round(1 - Math.log2(sc)), deep ? -1 : 1, 5), span = 256 * 2 ** L;
-  const dir = L <= 0 ? `tiles_dig_plain_deep/${L}` : `tiles_dig_plain/${fk}/${L}`, ext = ((L <= 0 ? BKPD : BKP) || {}).ext || 'webp';
+  const dir = L <= 0 ? `tiles_dig_plain_deep/${L}` : `tiles_dig_plain/${L}`, ext = ((L <= 0 ? BKPD : BKP) || {}).ext || 'webp';
   const W = Math.ceil(rw * sc), H = Math.ceil(rh * sc), c = document.createElement('canvas'); c.width = W; c.height = H;
   const cx = c.getContext('2d'); cx.fillStyle = '#efe7d2'; cx.fillRect(0, 0, W, H); cx.imageSmoothingQuality = 'high';
   const jobs = [];
@@ -476,33 +476,33 @@ async function t3On(){
   if (!T3.wrap){
     const w = T3.wrap = document.createElement('div'); w.id = 't3'; w.dataset.ui = '';
     w.innerHTML = `<canvas id="t3cv"></canvas><svg id="t3svg" xmlns="http://www.w3.org/2000/svg"></svg>
-      <div class="t3-ctl" role="toolbar" aria-label="Έλεγχος της τρισδιάστατης όψης">
-        <button data-t3="in" title="Πιο κοντά" aria-label="Πιο κοντά"><svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg></button>
-        <button data-t3="out" title="Πιο μακριά" aria-label="Πιο μακριά"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button>
-        <button data-t3="rl" title="Περιστροφή αριστερά" aria-label="Περιστροφή αριστερά"><svg viewBox="0 0 20 20"><path d="M6 6.5A5.5 5.5 0 1 1 4.6 12"/><path d="M6 2.8v3.9h3.9"/></svg></button>
-        <button data-t3="rr" title="Περιστροφή δεξιά" aria-label="Περιστροφή δεξιά"><svg viewBox="0 0 20 20"><path d="M14 6.5A5.5 5.5 0 1 0 15.4 12"/><path d="M14 2.8v3.9h-3.9"/></svg></button>
-        <button data-t3="up" title="Πιο κάθετη ματιά" aria-label="Πιο κάθετη ματιά"><svg viewBox="0 0 20 20"><path d="M5 12.5 10 7.5l5 5"/></svg></button>
-        <button data-t3="dn" title="Πιο πλάγια ματιά" aria-label="Πιο πλάγια ματιά"><svg viewBox="0 0 20 20"><path d="M5 7.5 10 12.5l5-5"/></svg></button>
-        <button data-t3="north" class="t3-n" title="Ο βορράς επάνω" aria-label="Ο βορράς επάνω"><svg viewBox="0 0 20 20"><path class="t3-nn" d="M10 3.5 13 10h-6z"/><path d="M10 16.5 7 10h6z"/></svg></button>
-        <button data-t3="ex" class="t3-ex" title="Κάθετη υπερβολή του ανάγλυφου" aria-label="Κάθετη υπερβολή"><b>×2</b></button>
-        <button data-t3="off" class="t3-off" title="Πίσω στον επίπεδο χάρτη" aria-label="Πίσω στον επίπεδο χάρτη"><b>2Δ</b></button>
+      <div class="t3-ctl" role="toolbar" aria-label="3D view controls">
+        <button data-t3="in" title="Closer" aria-label="Closer"><svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg></button>
+        <button data-t3="out" title="Farther" aria-label="Farther"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button>
+        <button data-t3="rl" title="Turn left" aria-label="Turn left"><svg viewBox="0 0 20 20"><path d="M6 6.5A5.5 5.5 0 1 1 4.6 12"/><path d="M6 2.8v3.9h3.9"/></svg></button>
+        <button data-t3="rr" title="Turn right" aria-label="Turn right"><svg viewBox="0 0 20 20"><path d="M14 6.5A5.5 5.5 0 1 0 15.4 12"/><path d="M14 2.8v3.9h-3.9"/></svg></button>
+        <button data-t3="up" title="Look more from above" aria-label="Look more from above"><svg viewBox="0 0 20 20"><path d="M5 12.5 10 7.5l5 5"/></svg></button>
+        <button data-t3="dn" title="Look more from the side" aria-label="Look more from the side"><svg viewBox="0 0 20 20"><path d="M5 7.5 10 12.5l5-5"/></svg></button>
+        <button data-t3="north" class="t3-n" title="North up" aria-label="North up"><svg viewBox="0 0 20 20"><path class="t3-nn" d="M10 3.5 13 10h-6z"/><path d="M10 16.5 7 10h6z"/></svg></button>
+        <button data-t3="ex" class="t3-ex" title="Vertical exaggeration of the terrain" aria-label="Vertical exaggeration"><b>×2</b></button>
+        <button data-t3="off" class="t3-off" title="Back to the flat map" aria-label="Back to the flat map"><b>2D</b></button>
       </div>
-      <div class="t3-hint" hidden></div><div class="t3-load" hidden>Φόρτωση του ανάγλυφου…</div>`;
+      <div class="t3-hint" hidden></div><div class="t3-load" hidden>Loading the terrain…</div>`;
     T3.cv = w.querySelector('#t3cv'); T3.svg = w.querySelector('#t3svg'); T3.ui = w.querySelector('.t3-ctl');
     t3Wire(w);
   }
-  if (!t3GL()){ t3Toast('Αυτή η συσκευή ή ο φυλλομετρητής δεν υποστηρίζει την τρισδιάστατη όψη (WebGL 2).'); return; }
+  if (!t3GL()){ t3Toast('This device or browser does not support the 3D view (WebGL 2).'); return; }
   view.appendChild(T3.wrap);
   T3.on = true; document.body.classList.add('t3on');
   if (BU.id) BU.anchor = () => { const o = T3.units.get(BU.id); return o && o.box && o.el && o.el.style.display !== 'none' ? o.box : null; };
   T3.wrap.querySelector('.t3-load').hidden = false;
   if (typeof paintTourCard === 'function') paintTourCard();
   try { await t3Story(t, BS.idx, true); }
-  catch (e){ console.error(e); T3.wrap.querySelector('.t3-load').hidden = true; t3Off(); t3Toast('Το ανάγλυφο δεν φορτώθηκε. Δοκίμασε ξανά.'); return; }
+  catch (e){ console.error(e); T3.wrap.querySelector('.t3-load').hidden = true; t3Off(); t3Toast('The terrain did not load. Try again.'); return; }
   T3.wrap.querySelector('.t3-load').hidden = true;
   if (!localStorage.getItem('bw.t3hint')){
     const h = T3.wrap.querySelector('.t3-hint');
-    h.textContent = typeof TOUCH !== 'undefined' && TOUCH.on ? 'Ένα δάχτυλο: μετακίνηση · δύο δάχτυλα: ζουμ, περιστροφή και κλίση' : 'Σύρε για μετακίνηση · δεξί κλικ και σύρσιμο για περιστροφή και κλίση · ροδέλα για ζουμ';
+    h.textContent = typeof TOUCH !== 'undefined' && TOUCH.on ? 'One finger: move · two fingers: zoom, turn and tilt' : 'Drag to move · right-click and drag to turn and tilt · wheel to zoom';
     h.hidden = false; setTimeout(() => { h.hidden = true; }, 6000);
     try { localStorage.setItem('bw.t3hint', '1'); } catch (_){}
   }
@@ -524,7 +524,7 @@ function t3Off(){
 async function t3Story(t, i, fly){
   const g = await t3Ground(t.id);
   if (!T3.on) return;
-  if (!g){ t3Off(); t3Toast('Για αυτή τη μάχη δεν υπάρχει ακόμη ανάγλυφο.'); return; }
+  if (!g){ t3Off(); t3Toast('There is no terrain for this battle yet.'); return; }
   if (T3.cur !== g){
     if (T3.cur) t3DetFree(T3.cur);
     T3.cur = g; T3.story = t;
@@ -644,7 +644,7 @@ function t3Draw(now){
 function t3UnitsStep(t, i){
   const s = t.steps[i], now = performance.now(), keep = new Set();
   for (const u of s.units || []){
-    const key = u.id || (u.side + ':' + u.name_el); keep.add(key);
+    const key = u.id || (u.side + ':' + u.name_en); keep.add(key);
     const o = T3.units.get(key);
     if (o){ const cur = t3UPos(o, now); o.from = cur; o.to = u.xy; o.t0 = now; o.u = u; o.out = false; }
     else T3.units.set(key, {u, from: u.xy, to: u.xy, t0: now, fresh: true});
@@ -736,7 +736,7 @@ function t3Units(now = performance.now()){
     const w = t3W(g, p.xy[0], p.xy[1]), sp = t3Scr(w); if (!sp) continue;
     const e = svgEl('g', {class: `t3-p${t3Hidden(w) ? ' hid' : ''}`, transform: `translate(${sp.x.toFixed(1)},${sp.y.toFixed(1)})`}, Lb.places);
     if (p.kind === 'hill' || p.kind === 'mountain') svgEl('path', {class: 'bs-pm', d: 'M-4.5,3 L0,-4 L4.5,3 Z'}, e); else svgEl('circle', {class: 'bs-pm', r: 2.6}, e);
-    svgEl('text', {class: 'bs-pl', x: 7, y: 3.5}, e).textContent = p.name_el;
+    svgEl('text', {class: 'bs-pl', x: 7, y: 3.5}, e).textContent = p.name_en;
   }
   Lb.hot.textContent = '';
   for (const p of T3.hot || []){
@@ -765,9 +765,9 @@ function t3Units(now = performance.now()){
   }
   for (let n = list.length - 1; n >= 0; n--){            // the farthest first: the nearest are drawn over them
     const {k, o, sp, hid, sc, lift} = list[n], u = o.u;
-    if (!o.el || o.sig !== [u.type, u.echelon, u.status, u.name_el, u.side].join('|')){
+    if (!o.el || o.sig !== [u.type, u.echelon, u.status, u.name_en, u.side].join('|')){
       if (o.el) o.el.remove();
-      o.sig = [u.type, u.echelon, u.status, u.name_el, u.side].join('|');
+      o.sig = [u.type, u.echelon, u.status, u.name_en, u.side].join('|');
       o.el = svgEl('g', {class: `t3-u bs-u st-${u.status || 'x'} t-${u.type || 'infantry'}`, style: `--c:${bsSide(u.side)}`});
       o.el.dataset.t3u = k;
       const stem = svgEl('g', {class: 't3-stem'}, o.el);
@@ -815,7 +815,7 @@ function t3Wire(w){
       // the pointer over a fortification: it lights up, and says what it is
       if (e.pointerType !== 'mouse' || typeof w3Pick !== 'function' || e.target.closest('.t3-ctl, .t3-u')) return;
       const r = w.getBoundingClientRect(), n = w3Pick(e.clientX - r.left, e.clientY - r.top);
-      if (n !== W3.hover){ W3.hover = n; w.style.cursor = n >= 0 ? 'pointer' : ''; w.title = n >= 0 ? W3.items[n].w.name_el : ''; T3.dirty = true; t3Kick(); }
+      if (n !== W3.hover){ W3.hover = n; w.style.cursor = n >= 0 ? 'pointer' : ''; w.title = n >= 0 ? W3.items[n].w.name_en : ''; T3.dirty = true; t3Kick(); }
       return;
     }
     const prev = ptr.get(e.pointerId); ptr.set(e.pointerId, {x: e.clientX, y: e.clientY});

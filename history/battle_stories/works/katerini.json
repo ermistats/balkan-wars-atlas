@@ -4,17 +4,17 @@
   {
    "id": "w_karakoli_petra",
    "kind": "blockhouse",
-   "name_el": "Καρακόλι της Πέτρας",
+   "name_en": "Petra karakol",
    "side": "turkish",
    "at": "karakoli",
    "shape": "square",
-   "desc_el": "Οθωμανικό φυλάκιο (καρακόλι) βόρεια της Μονής Πέτρας, στην έξοδο των στενών προς τον κάμπο της Πιερίας. Οι Οθωμανοί δεν υπερασπίστηκαν τα στενά· το πρωί της 15ης Οκτωβρίου ο Κλεομένους εξέδωσε από το καρακόλι τη διαταγή επιχειρήσεων για την Κατερίνη.",
+   "desc_en": "An Ottoman guard post (karakol) north of the Petra Monastery, at the exit of the pass towards the Pierian plain. The Ottomans did not defend the pass; on the morning of 15 October Kleomenous issued from the karakol the operation order for Katerini.",
    "fate": [
     {
      "step": 2,
      "state": "captured",
      "by": "greek",
-     "note_el": "Πέρασε στην 7η Μεραρχία στις 14 Οκτωβρίου, μετά τη λίγη αντίσταση των Βόσνιων εποίκων στην έξοδο των στενών."
+     "note_en": "Passed to the 7th Division on 14 October, after the slight resistance of the Bosnian settlers at the exit of the pass."
     }
    ],
    "certain": false,
@@ -23,23 +23,23 @@
   {
    "id": "w_kislas",
    "kind": "barracks",
-   "name_el": "Κισλάς Κατερίνης (στρατώνας)",
+   "name_en": "Kislas of Katerini (barracks)",
    "side": "turkish",
    "at": "kislas",
    "shape": "rect",
-   "desc_el": "Ο τουρκικός στρατώνας στη δυτική πλευρά της Κατερίνης, όπου σήμερα είναι το δημοτικό πάρκο. Η φρουρά του Σουκρού μπέη τον εγκατέλειψε τη νύχτα 15/16 Οκτωβρίου· το πρωί της 16ης εκεί περίμενε τον ελληνικό στρατό αντιπροσωπεία με τον επίσκοπο Παρθένιο Βαρδάκα.",
+   "desc_en": "The Turkish barracks on the western side of Katerini, where the municipal park is today. Şükrü Bey's garrison abandoned it on the night of 15/16 October; on the morning of the 16th a delegation with Bishop Parthenios Vardakas awaited the Greek army there.",
    "fate": [
     {
      "step": 5,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Εγκαταλείφθηκε τη νύχτα 15/16 Οκτωβρίου, με την υποχώρηση προς το Κίτρος."
+     "note_en": "Abandoned on the night of 15/16 October, with the retreat towards Kitros."
     },
     {
      "step": 6,
      "state": "captured",
      "by": "greek",
-     "note_el": "Στις 7:30 της 16ης Οκτωβρίου μπήκαν αμαχητί στην πόλη τα ελληνικά τμήματα."
+     "note_en": "At 7:30 on 16 October the Greek units entered the town without a fight."
     }
    ],
    "certain": false,
@@ -48,16 +48,16 @@
   {
    "id": "w_karaburnu",
    "kind": "fort",
-   "name_el": "Φρούριο Καραμπουρνού",
+   "name_en": "Karaburnu fort",
    "side": "turkish",
    "lon": 22.8179,
    "lat": 40.5015,
    "shape": "polygon",
    "size_m": 70,
    "face_deg": 290,
-   "guns_el": "βαριά πυροβόλα του θωρηκτού «Φετχί Μπουλέντ», μεταφερμένα το 1911· προβολέας που σάρωνε τον κόλπο",
-   "built_el": "οθωμανικό παράκτιο οχυρό, έργο Γερμανών μηχανικών· βαριά πυροβόλα μεταφέρθηκαν εκεί το 1911 και ενισχύθηκε το 1912 (η χρονολογία κατασκευής διαφέρει στις πηγές)",
-   "desc_el": "Παράκτιο οχυρό στο ακρωτήριο Μεγάλο Έμβολο, στην είσοδο του κόλπου της Θεσσαλονίκης. Τη νύχτα της 18ης Οκτωβρίου η τορπιλοβόλος 11 του Βότση πέρασε ολοταχώς κάτω από τα πυροβόλα του, χωρίς να την πιάσουν οι προβολείς, και τορπίλισε το «Φετχί Μπουλέντ».",
+   "guns_en": "heavy guns of the ironclad 'Feth-i Bülend', transferred in 1911; a searchlight that swept the gulf",
+   "built_en": "an Ottoman coastal fort, the work of German engineers; heavy guns were moved there in 1911 and it was strengthened in 1912 (the date of construction differs between the sources)",
+   "desc_en": "A coastal fort on Cape Megalo Emvolo, at the entrance to the gulf of Thessaloniki. On the night of 18 October Votsis's torpedo boat 11 passed at full speed beneath its guns, without being caught by the searchlights, and torpedoed the 'Feth-i Bülend'.",
    "from_step": 7,
    "certain": false,
    "src": "osm; navalhistory.gr; bonflaneur; Price"
@@ -65,7 +65,7 @@
   {
    "id": "w_mines_thermaikos",
    "kind": "mines",
-   "name_el": "Ναρκοπέδιο του Θερμαϊκού",
+   "name_en": "Thermaic minefield",
    "side": "turkish",
    "path": [
     [
@@ -81,40 +81,39 @@
      40.52
     ]
    ],
-   "desc_el": "Οι Οθωμανοί είχαν ποντίσει νάρκες στην είσοδο του κόλπου, αφήνοντας στενό πέρασμα στις αβαθείς εκβολές του Αξιού. Η τορπιλοβόλος 11, με βύθισμα δύο μέτρων, το παρέκαμψε προχωρώντας αργά με βολιδοσκόπηση και με ντόπιους ψαράδες για πλοηγούς.",
+   "desc_en": "The Ottomans had laid mines at the entrance to the gulf, leaving a narrow passage in the shallow mouth of the Vardar. Torpedo boat 11, with a draught of two metres, went round it, advancing slowly with soundings and with local fishermen as pilots.",
    "from_step": 7,
    "certain": false,
    "src": "navalhistory.gr"
   }
  ],
- "notes_el": "Οι πηγές για την Πιερία δεν περιγράφουν οθωμανικά οχυρωματικά έργα. Τα στενά της Πέτρας δεν υπερασπίστηκαν· στο Κολοκούρι οι Οθωμανοί έστησαν ενέδρα σε πυκνό δάσος από παλιούρια και ύστερα έβαλλαν από την άλλη όχθη του Πέλεκα, χωρίς να αναφέρονται χαρακώματα, γι' αυτό δεν σχεδιάστηκαν έργα εκεί. Η πληροφορία για πυροβόλο στη θέση Ταχνίτσα δεν επιβεβαιώνεται και η θέση δεν εντοπίστηκε. Στην Ελασσόνα, αφετηρία της 7ης Μεραρχίας, η μόνη οθωμανική θέση (πρόχειρα χαρακώματα βόρεια της πόλης) ανήκει στη μάχη της 6ης Οκτωβρίου και δίνεται στο αρχείο του Σαρανταπόρου. Θέσεις: το καρακόλι («βόρεια της Μονής Πέτρας») και ο Κισλάς (το σημερινό δημοτικό πάρκο) είναι στα σημεία κατ' εκτίμηση της ιστορίας· σχήμα και υλικό δεν δίνονται. Το φρούριο Καραμπουρνού έχει θέση από τον σημερινό χάρτη (ερείπια περίπου 70 μ.)· η μορφή του 1912 και η κατεύθυνση του μετώπου (προς τον δίαυλο του κόλπου) είναι εκτίμηση, και ο χρόνος κατασκευής διαφέρει στις πηγές. Το ναρκοπέδιο σχεδιάστηκε σχηματικά από το Καραμπουρνού προς τα αβαθή του Αξιού· οι πηγές λένε μόνο ότι κάλυπτε την είσοδο αφήνοντας πέρασμα στις εκβολές του Αξιού. Ώρα του τορπιλισμού: 23:35 κατά τη μία σελίδα του ναυτικού ιστορικού, 23:20 κατά την άλλη.",
  "sources": [
   {
-   "title": "Ο Ντελάλης, «Η μάχη στο Κολοκούρι (15.10.1912) και η απελευθέρωση της (Αι)Κατερίνης (16.10.1912)» (καρακόλι βόρεια της Μονής Πέτρας)",
+   "title": "O Delalis, 'The battle at Kolokouri (15.10.1912) and the liberation of (Ai)Katerini (16.10.1912)' (guard post north of Petra Monastery)",
    "url": "https://odelalis.gr/i-machi-sto-kolokoyri-15-10-1912-kai-i-apeleytherosi-tis-ai-katerinis-16-10-1912/"
   },
   {
-   "title": "katerini365, «Η απελευθέρωση Λιτοχώρου, Κατερίνης (16 Οκτωβρίου 1912)»",
+   "title": "katerini365, 'The liberation of Litochoro, Katerini (16 October 1912)'",
    "url": "http://katerini365.blogspot.com/2015/10/16-1912.html"
   },
   {
-   "title": "Πρακτορείο Ορθοδοξία, «110 χρόνια ελεύθερη Κατερίνη» (ο Κισλάς, τουρκικός στρατώνας, σήμερα δημοτικό πάρκο)",
+   "title": "Orthodoxia news agency, '110 years of free Katerini' (the Kislas, a Turkish barracks, today a municipal park)",
    "url": "https://www.orthodoxianewsagency.gr/epikairotita/110-xronia-eleytheri-katerini/"
   },
   {
-   "title": "Β. Νικόλτσιος, Ο Νικόλαος Βότσης και η βύθιση του «Φετχί Μπουλέντ» (navalhistory.gr: οχυρό Καραμπουρνού, προβολείς, ναρκοπέδιο στις εκβολές του Αξιού)",
+   "title": "V. Nikoltsios, Nikolaos Votsis and the sinking of the 'Feth-i Bülend' (navalhistory.gr: Karaburnu fort, searchlights, minefield at the mouth of the Vardar)",
    "url": "https://www.navalhistory.gr/?p=22437"
   },
   {
-   "title": "Το τορπιλοβόλο 11 στη Θεσσαλονίκη (navalhistory.gr: νάρκες με στενό πέρασμα στις εκβολές του Αξιού, «κάτω από τα κανόνια του Καραμπουρνού»)",
+   "title": "Torpedo boat 11 at Thessaloniki (navalhistory.gr: mines with a narrow passage at the mouth of the Vardar, 'beneath the guns of Karaburnu')",
    "url": "https://www.navalhistory.gr/?p=30817"
   },
   {
-   "title": "Bonflaneur, Naval Fortresses of Angelochori (γερμανοί μηχανικοί, πυροβόλα του «Φετχί Μπουλέντ», ενίσχυση 1912)",
+   "title": "Bonflaneur, Naval Fortresses of Angelochori (German engineers, guns of the 'Feth-i Bülend', reinforcement in 1912)",
    "url": "https://bonflaneur.com/en/thessaloniki_points/naval-fortresses-of-angelochori"
   },
   {
-   "title": "OpenStreetMap, Φρούριο Καραμπουρνού (way 19962651, historic=ruins)",
+   "title": "OpenStreetMap, Karaburnu fort (way 19962651, historic=ruins)",
    "url": "https://www.openstreetmap.org/way/19962651"
   },
   {
@@ -122,7 +121,7 @@
    "url": "https://en.wikipedia.org/wiki/Megalo_Embolo"
   },
   {
-   "title": "W. H. Crawfurd Price, The Balkan Cockpit (1915), κεφ. IV–IX",
+   "title": "W. H. Crawfurd Price, The Balkan Cockpit (1915), ch. IV–IX",
    "url": "https://archive.org/stream/balkancockpitpol00pricuoft/balkancockpitpol00pricuoft_djvu.txt"
   }
  ]

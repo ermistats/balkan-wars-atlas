@@ -4,7 +4,7 @@
   {
    "id": "w_slatina_line",
    "kind": "trench",
-   "name_el": "Οχυρωμένες θέσεις της Σλατίνας (Ζέμπρνιακ–Γκολούμπιτσα)",
+   "name_en": "Fortified positions of Slatina (Zebrnjak–Golubica)",
    "side": "turkish",
    "path": [
     [
@@ -29,15 +29,15 @@
     ]
    ],
    "material": "earth",
-   "built_el": "Πριν από τη μάχη· η σερβική επίσημη ιστορία τις ονομάζει «οχυρωμένες θέσεις της Σλατίνας»",
-   "garrison_el": "ΣΤ΄ Σώμα, από τη νύχτα της 9ης προς 10η Οκτωβρίου",
-   "desc_el": "Η γραμμή που έπιασε το ΣΤ΄ Σώμα τη νύχτα της 9ης προς 10η Οκτωβρίου, από το Ζέμπρνιακ μέσω της Σλατίνα Μαχαλά ως τη Γκολούμπιτσα (ύψ. 375) πάνω στην Πτσίνια. Κατά τη σερβική ιστορία τα έργα της ήταν ελλιπή και τα σημεία της δεν συνδέονταν μεταξύ τους.",
+   "built_en": "Before the battle; the Serbian official history calls them the \"fortified positions of Slatina\"",
+   "garrison_en": "VI Corps, from the night of 9–10 October",
+   "desc_en": "The line that VI Corps took up on the night of 9–10 October, from Zebrnjak by way of Slatina Mahala to Golubica (height 375) on the Pčinja. According to the Serbian history its works were incomplete and its points were not connected with one another.",
    "fate": [
     {
      "step": 8,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Η Δρίνος Ι πήρε το Ζέμπρνιακ ως τις 14:00 της 11ης Οκτωβρίου· η 13η Μεραρχία άφησε τη Γκολούμπιτσα."
+     "note_en": "The Drina I had taken Zebrnjak by 14:00 on 11 October; the 13th Division left Golubica."
     }
    ],
    "certain": false,
@@ -46,7 +46,7 @@
   {
    "id": "w_east_sector",
    "kind": "trench",
-   "name_el": "Ανατολικός οχυρωμένος τομέας του Ζ΄ Σώματος",
+   "name_en": "Eastern fortified sector of VII Corps",
    "side": "turkish",
    "path": [
     [
@@ -67,13 +67,13 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Ο τομέας του Ζ΄ Σώματος ανάμεσα στο Κουμάνοβο και το Ζέμπρνιακ, που η σερβική ιστορία λέει «ανατολικό οχυρωμένο τομέα»· από εκεί το Σώμα πήρε τμήματα για εφεδρεία τη νύχτα της 9ης Οκτωβρίου. Η διαδρομή του δεν δίνεται.",
+   "desc_en": "The sector of VII Corps between Kumanovo and Zebrnjak, which the Serbian history calls the \"eastern fortified sector\"; from it the Corps drew units for a reserve on the night of 9 October. Its course is not given.",
    "fate": [
     {
      "step": 8,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Γύρω στις 15:00 της 11ης Οκτωβρίου σερβικά τάγματα μπαίνουν στο Κουμάνοβο."
+     "note_en": "At about 15:00 on 11 October Serbian battalions enter Kumanovo."
     }
    ],
    "certain": false,
@@ -82,20 +82,20 @@
   {
    "id": "w_bat_zebrnjak",
    "kind": "battery",
-   "name_el": "Πυροβολαρχία του Ζέμπρνιακ",
+   "name_en": "Zebrnjak battery",
    "side": "turkish",
    "at": "zebrnjak",
    "shape": "crescent",
    "size_m": 80,
    "face_deg": 20,
-   "guns_el": "Μία πυροβολαρχία στο Ζέμπρνιακ και μία ακόμη στη ράχη ανατολικά του",
-   "desc_el": "Οθωμανική πυροβολαρχία στο Ζέμπρνιακ, το κλειδί της θέσης. Στις 11 Οκτωβρίου, μαζί με το 6ο Σύνταγμα Τυφεκιοφόρων, σταμάτησε με τα πυρά της το 5ο και το 6ο σερβικό Σύνταγμα, ώσπου τη σίγησαν οι πυροβολαρχίες της Δρίνου Ι.",
+   "guns_en": "One battery on Zebrnjak and another on the ridge to the east of it",
+   "desc_en": "Ottoman battery on Zebrnjak, the key to the position. On 11 October, together with the 6th Rifle Regiment, its fire stopped the Serbian 5th and 6th Regiments, until the batteries of the Drina I silenced it.",
    "fate": [
     {
      "step": 8,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Το ύψωμα είναι σερβικό ως τις 14:00 της 11ης Οκτωβρίου."
+     "note_en": "The height is Serbian by 14:00 on 11 October."
     }
    ],
    "certain": false,
@@ -104,19 +104,19 @@
   {
    "id": "w_bat_golubica",
    "kind": "battery",
-   "name_el": "Πυροβολαρχίες της Γκολούμπιτσας",
+   "name_en": "Golubica batteries",
    "side": "turkish",
    "at": "golubica",
    "shape": "crescent",
    "size_m": 80,
    "face_deg": 350,
-   "desc_el": "Από τη Γκολούμπιτσα, το Ζέμπρνιακ και τη ρεματιά Τσούτσινσκι τα οθωμανικά πυροβόλα χτυπούσαν με συγκεντρωτικά πυρά το οροπέδιο της Σρτέβιτσας και το Πρκιν Ριντ στις 10 και 11 Οκτωβρίου, προκαλώντας βαριές απώλειες στη Δούναβη Ι.",
+   "desc_en": "From Golubica, Zebrnjak and the Cucinski ravine the Ottoman guns bombarded the Srtevica plateau and Prkin Rid with concentrated fire on 10 and 11 October, inflicting heavy losses on the Danube I.",
    "fate": [
     {
      "step": 8,
      "state": "abandoned",
      "by": "turkish",
-     "note_el": "Η 13η Μεραρχία αρχίζει να συμπτύσσεται γύρω στις 14:00 της 11ης Οκτωβρίου."
+     "note_en": "The 13th Division begins to fall back at about 14:00 on 11 October."
     }
    ],
    "certain": false,
@@ -125,19 +125,19 @@
   {
    "id": "w_bat_343",
    "kind": "battery",
-   "name_el": "Πυροβολαρχία του υψώματος 343",
+   "name_en": "Battery on height 343",
    "side": "turkish",
    "at": "h343",
    "shape": "crescent",
    "size_m": 80,
    "face_deg": 10,
-   "desc_el": "Οθωμανική πυροβολαρχία στον λόφο νότια της Τζάμπινα Μαχαλά (ύψ. 343), με πεζικό στη ράχη νοτιοανατολικά του. Οι σερβικές πυροβολαρχίες την κατέστρεψαν εν μέρει, και το 4ο Σύνταγμα της Δρίνου Ι πήρε το ύψωμα το μεσημέρι της 11ης Οκτωβρίου.",
+   "desc_en": "Ottoman battery on the hill south of Džabina Mahala (height 343), with infantry on the ridge to the south-east of it. The Serbian batteries partly destroyed it, and the 4th Regiment of the Drina I took the height at midday on 11 October.",
    "fate": [
     {
      "step": 8,
      "state": "captured",
      "by": "serbian",
-     "note_el": "Το 4ο Σύνταγμα παίρνει το ύψωμα και προχωρά στη ράχη του Ζέμπρνιακ."
+     "note_en": "The 4th Regiment takes the height and advances to the Zebrnjak ridge."
     }
    ],
    "certain": false,
@@ -146,14 +146,14 @@
   {
    "id": "w_popovac",
    "kind": "redoubt",
-   "name_el": "Οχύρωμα του Πόποβατς",
+   "name_en": "Popovac earthwork",
    "side": "serbian",
    "at": "popovac",
    "shape": "square",
    "size_m": 40,
    "face_deg": 200,
-   "garrison_el": "Ένας λόχος της Δούναβη Ι",
-   "desc_el": "Κλειστό οχύρωμα για έναν λόχο στο Πόποβατς (ύψ. 519), στη γραμμή των σερβικών προφυλακών μπροστά από το Μλάντο Ναγκόριτσανε. Ως εκεί έφτασε μέσα στην ομίχλη της 10ης Οκτωβρίου η Εφεδρική Μεραρχία Μοναστηρίου, μπροστά στο 9ο Σύνταγμα.",
+   "garrison_en": "One company of the Danube I",
+   "desc_en": "Closed earthwork for one company at Popovac (height 519), on the line of the Serbian outposts in front of Mlado Nagoričane. The Monastir Reserve Division reached this point in the fog of 10 October, in front of the 9th Regiment.",
    "from_step": 2,
    "certain": false,
    "src": "velikirat.rs (JNA 1959)"
@@ -161,15 +161,15 @@
   {
    "id": "w_prkin_saddle",
    "kind": "redoubt",
-   "name_el": "Οχύρωμα στο διάσελο Πρκιν Ριντ–Σρτέβιτσα",
+   "name_en": "Earthwork on the Prkin Rid–Srtevica saddle",
    "side": "serbian",
    "lon": 21.8425,
    "lat": 42.1455,
    "shape": "square",
    "size_m": 40,
    "face_deg": 180,
-   "garrison_el": "Ένας λόχος της Δούναβη Ι",
-   "desc_el": "Δεύτερο κλειστό οχύρωμα για έναν λόχο, στο διάσελο ανάμεσα στο Πρκιν Ριντ και τη Σρτέβιτσα, στο αριστερό άκρο της σερβικής γραμμής. Γύρω του κρίθηκαν οι μάχες της 10ης και της 11ης Οκτωβρίου για τη Σρτέβιτσα.",
+   "garrison_en": "One company of the Danube I",
+   "desc_en": "A second closed earthwork for one company, on the saddle between Prkin Rid and Srtevica, at the left end of the Serbian line. The fighting for Srtevica on 10 and 11 October was decided around it.",
    "from_step": 2,
    "certain": false,
    "src": "velikirat.rs (JNA 1959)"
@@ -177,7 +177,7 @@
   {
    "id": "w_morava_trench",
    "kind": "trench",
-   "name_el": "Ορύγματα της Μοράβα Ι (Βάξιντσε–Τσέτιρτσε)",
+   "name_en": "Morava I trenches (Vaksince–Četirce)",
    "side": "serbian",
    "path": [
     [
@@ -194,32 +194,31 @@
     ]
    ],
    "material": "earth",
-   "desc_el": "Στον δεξιό τομέα της σερβικής γραμμής, από το Βάξιντσε ως το Τσέτιρτσε, η Μοράβα Ι είχε σκάψει εν μέρει ορύγματα για βολή από γονατιστή θέση. Αλλού το βραχώδες έδαφος και η πεποίθηση ότι δεν θα δεχτούν επίθεση άφησαν τις θέσεις σχεδόν χωρίς έργα.",
+   "desc_en": "In the right sector of the Serbian line, from Vaksince to Četirce, the Morava I had partly dug trenches for firing from a kneeling position. Elsewhere the rocky ground and the conviction that they would not be attacked left the positions almost without works.",
    "from_step": 2,
    "certain": false,
    "src": "velikirat.rs (JNA 1959)"
   }
  ],
- "notes_el": "Κύρια πηγή είναι η επίσημη σερβική ιστορία του Ιστορικού Ινστιτούτου του Γιουγκοσλαβικού Στρατού (1959), που δίνει ημερομηνίες με το νέο ημερολόγιο (23–24 Οκτωβρίου = 10–11 Οκτωβρίου π.η.). Το Κουμάνοβο ήταν μάχη συνάντησης και καμία πηγή δεν περιγράφει μόνιμα έργα. Η ιστορία ονομάζει «οχυρωμένες θέσεις της Σλατίνας» τη γραμμή Ζέμπρνιακ–Σλατίνα Μαχαλά–Γκολούμπιτσα και «ανατολικό οχυρωμένο τομέα» τις θέσεις του Ζ΄ Σώματος, αλλά προσθέτει ότι τα κύρια σημεία δεν ήταν αρκετά οχυρωμένα ούτε συνδεδεμένα. Η διαδρομή τους δεν δίνεται: σχεδιάζονται πάνω στο οθωμανικό μέτωπο της αφήγησης, και η Σλατίνα Μαχαλά, που δεν εντοπίστηκε σε ευρετήρια, μπαίνει σχηματικά ανάμεσα στο Ζέμπρνιακ και τη Γκολούμπιτσα. Οι πυροβολαρχίες μπαίνουν στα υψώματα όπου τις αναφέρει η ιστορία, όχι σε μετρημένες θέσεις. Τα δύο κλειστά οχυρώματα για έναν λόχο (Πόποβατς και διάσελο Πρκιν Ριντ–Σρτέβιτσα) ανήκαν στις σερβικές θέσεις· το κείμενο τα λέει «τουρκικά», χωρίς να εξηγεί αν προϋπήρχαν ή αν ήταν τουρκικού τύπου· το μέγεθος (40 μ.) είναι εκτίμηση για οχύρωμα λόχου, και η θέση του διάσελου σχηματική. Στο ύψωμα 343 η ιστορία δίνει πυροβολαρχία και έναν «λοφίσκο» (τσούβικ), όχι οχύρωμα· γι' αυτό σχεδιάζεται ως θέση πυροβολαρχίας, ενώ το κείμενο του 8ου βήματος μιλά για «οχύρωμα». Δεν σχεδιάζονται, επειδή δεν εντοπίστηκαν: η γραμμή Τρνόβσκι Ριντ (462)–Τσερ (576) που άρχισε να οχυρώνει η Τίμοκ ΙΙ το βράδυ της 10ης Οκτωβρίου, το οχύρωμα της Τσρκβίτσα πίσω από το 7ο Σύνταγμα, οι οθωμανικές θέσεις στα αμπέλια του Κουμάνοβου και οι πυροβολαρχίες στην καμπή της σιδηροδρομικής γραμμής βόρεια του Όπαε.",
  "sources": [
   {
-   "title": "Историјски институт ЈНА, Први балкански рат 1912–1913, књ. 1 (1959): Обострана ситуација уочи Кумановске битке",
+   "title": "Istorijski institut JNA, Prvi balkanski rat 1912–1913, knj. 1 (1959): Obostrana situacija uoči Kumanovske bitke",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/obostrana-situacija-uoci-kumanovske-bitke/"
   },
   {
-   "title": "Ibid.: Увођење резерви (Сртевица, Пркин Рид, Голубица)",
+   "title": "Ibid.: Uvođenje rezervi (Srtevica, Prkin Rid, Golubica)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/uvodjenje-rezervi/"
   },
   {
-   "title": "Ibid.: Сламање турског отпора на центру и десном крилу Прве армије (батерије на Зебрњаку и к. 343)",
+   "title": "Ibid.: Slamanje turskog otpora na centru i desnom krilu Prve armije (baterije na Zebrnjaku i k. 343)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/slamanje-turskog-otpora-na-centru-i-desnom-krilu-prve-armije/"
   },
   {
-   "title": "Ibid.: Наступање Прве српске армије 24 октобра после подне",
+   "title": "Ibid.: Nastupanje Prve srpske armije 24 oktobra posle podne",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/nastupanje-prve-srpske-armije-24-oktobra-posle-podne/"
   },
   {
-   "title": "Ibid.: Рад Дринске дивизије I и Другог армиског ешелона (Трновски Рид–Цер)",
+   "title": "Ibid.: Rad Drinske divizije I i Drugog armiskog ešelona (Trnovski Rid–Cer)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/rad-drinske-divizije-i-drugog-armiskog-esalona/"
   },
   {

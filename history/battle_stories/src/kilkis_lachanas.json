@@ -1,8 +1,8 @@
 {
  "id": "kilkis_lachanas",
- "title_el": "Κιλκίς–Λαχανάς: η πρώτη νίκη του Β΄ Βαλκανικού",
- "subtitle_el": "Κεντρική Μακεδονία · 19–21 Ιουνίου 1913",
- "cover_el": "Τρεις μέρες μετά τη βουλγαρική αιφνιδιαστική επίθεση, οκτώ ελληνικές μεραρχίες χτύπησαν την οχυρωμένη γραμμή Κιλκίς–Λαχανά. Με 8.828 νεκρούς και τραυματίες, από τις βαρύτερες απώλειες της νεότερης ελληνικής ιστορίας, διέσπασαν την 2η βουλγαρική Στρατιά, έδιωξαν οριστικά την απειλή από τη Θεσσαλονίκη και πέρασαν από την άμυνα στην επίθεση.",
+ "title_en": "Kilkis–Lachanas: the first victory of the Second Balkan War",
+ "subtitle_en": "Central Macedonia · 19–21 June 1913",
+ "cover_en": "Three days after the Bulgarian surprise attack, eight Greek divisions struck the fortified Kilkis–Lachanas line. At a cost of 8,828 killed and wounded, among the heaviest losses in modern Greek history, they broke through the Bulgarian 2nd Army, removed the threat to Thessaloniki for good and passed from defence to attack.",
  "war": 2,
  "event_ids": [
   "w2_bulgarian_attack",
@@ -13,30 +13,32 @@
   "w2_lachanas"
  ],
  "card_id": "w2_kilkis",
+ "site": "agios_georgios",
  "sides": [
   {
    "key": "greek",
-   "name_el": "Ελληνικός Στρατός",
-   "commander_el": "Βασιλιάς Κωνσταντίνος"
+   "name_en": "Greek Army",
+   "commander_en": "King Constantine"
   },
   {
    "key": "bulgarian",
-   "name_el": "2η βουλγαρική Στρατιά",
-   "commander_el": "Στρατηγός Νικόλα Ιβάνοφ"
+   "name_en": "2nd Bulgarian Army",
+   "commander_en": "General Nikola Ivanov"
   }
  ],
  "places": [
   {
    "id": "thessaloniki",
-   "name_el": "Θεσσαλονίκη",
+   "name_en": "Thessaloniki",
    "kind": "town",
    "lon": 22.9356,
    "lat": 40.6403,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 548
   },
   {
    "id": "white_tower",
-   "name_el": "Λευκός Πύργος",
+   "name_en": "White Tower",
    "kind": "fort",
    "lon": 22.9483,
    "lat": 40.6264,
@@ -44,7 +46,7 @@
   },
   {
    "id": "agia_sofia",
-   "name_el": "Αγία Σοφία",
+   "name_en": "Hagia Sophia",
    "kind": "camp",
    "lon": 22.9469,
    "lat": 40.6328,
@@ -52,7 +54,7 @@
   },
   {
    "id": "sindos",
-   "name_el": "Σίνδος",
+   "name_en": "Sindos",
    "kind": "village",
    "lon": 22.8056,
    "lat": 40.6706,
@@ -60,7 +62,7 @@
   },
   {
    "id": "liti",
-   "name_el": "Λητή",
+   "name_en": "Liti",
    "kind": "village",
    "lon": 22.9667,
    "lat": 40.7542,
@@ -68,7 +70,7 @@
   },
   {
    "id": "lagyna",
-   "name_el": "Λαγυνά",
+   "name_en": "Lagyna",
    "kind": "village",
    "lon": 23.005,
    "lat": 40.7233,
@@ -76,7 +78,7 @@
   },
   {
    "id": "melissochori",
-   "name_el": "Μελισσοχώρι (Μπάλτζα)",
+   "name_en": "Melissochori (Baltza)",
    "kind": "village",
    "lon": 22.9293,
    "lat": 40.7658,
@@ -84,7 +86,7 @@
   },
   {
    "id": "monolofo",
-   "name_el": "Μονόλοφο",
+   "name_en": "Monolofo",
    "kind": "village",
    "lon": 22.9078,
    "lat": 40.8031,
@@ -92,7 +94,7 @@
   },
   {
    "id": "nea_filadelfeia",
-   "name_el": "Νέα Φιλαδέλφεια (Νάρες)",
+   "name_en": "Nea Filadelfeia (Nares)",
    "kind": "village",
    "lon": 22.8406,
    "lat": 40.7981,
@@ -100,7 +102,7 @@
   },
   {
    "id": "agioneri",
-   "name_el": "Παλαιό Αγιονέρι",
+   "name_en": "Palaio Agioneri",
    "kind": "village",
    "lon": 22.7283,
    "lat": 40.8136,
@@ -108,15 +110,16 @@
   },
   {
    "id": "langadas",
-   "name_el": "Λαγκαδάς",
+   "name_en": "Lagkadas",
    "kind": "town",
    "lon": 23.0667,
    "lat": 40.75,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 546
   },
   {
    "id": "lofiskos",
-   "name_el": "Λοφίσκος",
+   "name_en": "Lofiskos",
    "kind": "village",
    "lon": 23.2233,
    "lat": 40.7733,
@@ -124,7 +127,7 @@
   },
   {
    "id": "axioupoli",
-   "name_el": "Αξιούπολη (Μπογιμίτσα)",
+   "name_en": "Axioupoli (Bogimitsa)",
    "kind": "town",
    "lon": 22.5417,
    "lat": 40.9858,
@@ -132,7 +135,7 @@
   },
   {
    "id": "axios",
-   "name_el": "Αξιός",
+   "name_en": "Vardar",
    "kind": "river",
    "lon": 22.5578,
    "lat": 40.99,
@@ -140,7 +143,7 @@
   },
   {
    "id": "polykastro",
-   "name_el": "Πολύκαστρο (Καρασούλι)",
+   "name_en": "Polykastro (Karasouli)",
    "kind": "town",
    "lon": 22.5714,
    "lat": 40.9954,
@@ -148,33 +151,34 @@
   },
   {
    "id": "gevgelija",
-   "name_el": "Γευγελή",
+   "name_en": "Gevgelija",
    "kind": "town",
    "lon": 22.5025,
    "lat": 41.1392,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 260
   },
   {
    "id": "kastro",
-   "name_el": "Κάστρο",
+   "name_en": "Kastro",
    "kind": "village",
    "lon": 22.6324,
    "lat": 41.0731,
-   "src": "wikidata (ταύτιση αβέβαιη)",
+   "src": "wikidata (identification uncertain)",
    "approx": true
   },
   {
    "id": "kalinovo",
-   "name_el": "Υψώματα Καλίνοβου",
+   "name_en": "Kalinovo heights",
    "kind": "hill",
    "lon": 22.6769,
    "lat": 41.0863,
-   "src": "wikidata (χωριό Σουλτογιανναίικα)",
+   "src": "wikidata (village of Soultogiannaiika)",
    "approx": true
   },
   {
    "id": "gioktseli",
-   "name_el": "Γκιόκτσελη",
+   "name_en": "Gioktseli",
    "kind": "village",
    "lon": 22.7073,
    "lat": 41.1328,
@@ -182,15 +186,16 @@
   },
   {
    "id": "star_dojran",
-   "name_el": "Δοϊράνη",
+   "name_en": "Doiran",
    "kind": "town",
    "lon": 22.7247,
    "lat": 41.1792,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 540
   },
   {
    "id": "lake_doiran",
-   "name_el": "Λίμνη Δοϊράνη",
+   "name_en": "Lake Doiran",
    "kind": "lake",
    "lon": 22.7714,
    "lat": 41.2197,
@@ -198,15 +203,16 @@
   },
   {
    "id": "strumica",
-   "name_el": "Στρώμνιτσα",
+   "name_en": "Strumica",
    "kind": "town",
    "lon": 22.6431,
    "lat": 41.4375,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 537
   },
   {
    "id": "palaio_gynaikokastro",
-   "name_el": "Γυναικόκαστρο (Αβρέτ Χισάρ)",
+   "name_en": "Gynaikokastro (Avret Hisar)",
    "kind": "village",
    "lon": 22.7453,
    "lat": 40.9497,
@@ -214,7 +220,7 @@
   },
   {
    "id": "pikrolimni",
-   "name_el": "Πικρολίμνη",
+   "name_en": "Pikrolimni",
    "kind": "lake",
    "lon": 22.8128,
    "lat": 40.8347,
@@ -222,7 +228,7 @@
   },
   {
    "id": "mavroneri",
-   "name_el": "Μαυρονέρι",
+   "name_en": "Mavroneri",
    "kind": "village",
    "lon": 22.8133,
    "lat": 40.8872,
@@ -230,7 +236,7 @@
   },
   {
    "id": "gallikos_village",
-   "name_el": "Γαλλικός (χωριό)",
+   "name_en": "Gallikos (village)",
    "kind": "village",
    "lon": 22.8761,
    "lat": 40.8581,
@@ -238,7 +244,7 @@
   },
   {
    "id": "gallikos_river",
-   "name_el": "π. Γαλλικός",
+   "name_en": "Gallikos R.",
    "kind": "river",
    "lon": 22.9388,
    "lat": 40.98,
@@ -246,7 +252,7 @@
   },
   {
    "id": "mandres",
-   "name_el": "Μάνδρες (Αμπάρκιοϊ)",
+   "name_en": "Mandres (Ambarkioi)",
    "kind": "village",
    "lon": 22.91,
    "lat": 40.8686,
@@ -254,7 +260,7 @@
   },
   {
    "id": "pedino",
-   "name_el": "Πεδινό (Χασάν Ομπασί)",
+   "name_en": "Pedino (Hasan Obasi)",
    "kind": "village",
    "lon": 22.8725,
    "lat": 40.91,
@@ -262,7 +268,7 @@
   },
   {
    "id": "kolchida",
-   "name_el": "Κολχίδα",
+   "name_en": "Kolchida",
    "kind": "village",
    "lon": 22.8953,
    "lat": 40.9403,
@@ -270,7 +276,7 @@
   },
   {
    "id": "mesiano",
-   "name_el": "Μεσιανό (Ντουρασανλή)",
+   "name_en": "Mesiano (Dourasanli)",
    "kind": "village",
    "lon": 22.8039,
    "lat": 40.9433,
@@ -278,7 +284,7 @@
   },
   {
    "id": "dafnochori",
-   "name_el": "Δαφνοχώρι",
+   "name_en": "Dafnochori",
    "kind": "village",
    "lon": 22.7906,
    "lat": 40.9594,
@@ -286,7 +292,7 @@
   },
   {
    "id": "kristoni",
-   "name_el": "Κρηστώνη (Σαρή Γκιόλ)",
+   "name_en": "Kristoni (Sari Giol)",
    "kind": "village",
    "lon": 22.8597,
    "lat": 40.9597,
@@ -294,7 +300,7 @@
   },
   {
    "id": "kato_potamia",
-   "name_el": "Κάτω Ποταμιά",
+   "name_en": "Kato Potamia",
    "kind": "village",
    "lon": 22.9344,
    "lat": 40.9567,
@@ -302,7 +308,7 @@
   },
   {
    "id": "ano_potamia",
-   "name_el": "Άνω Ποταμιά (Σαρή Κιόι)",
+   "name_en": "Ano Potamia (Sari Kioi)",
    "kind": "village",
    "lon": 22.9269,
    "lat": 40.9698,
@@ -310,7 +316,7 @@
   },
   {
    "id": "akropotamia",
-   "name_el": "Ακροποταμιά",
+   "name_en": "Akropotamia",
    "kind": "village",
    "lon": 22.9727,
    "lat": 40.9302,
@@ -318,7 +324,7 @@
   },
   {
    "id": "argyroupoli",
-   "name_el": "Αργυρούπολη (Στρέζοβο)",
+   "name_en": "Argyroupoli (Strezovo)",
    "kind": "village",
    "lon": 22.9284,
    "lat": 40.993,
@@ -326,7 +332,7 @@
   },
   {
    "id": "megali_vrysi",
-   "name_el": "Μεγάλη Βρύση",
+   "name_en": "Megali Vrysi",
    "kind": "village",
    "lon": 22.7969,
    "lat": 41.0089,
@@ -334,7 +340,7 @@
   },
   {
    "id": "metalliko",
-   "name_el": "Μεταλλικό (Γιάνες)",
+   "name_en": "Metalliko (Gianes)",
    "kind": "village",
    "lon": 22.8167,
    "lat": 41.0167,
@@ -342,15 +348,16 @@
   },
   {
    "id": "kilkis",
-   "name_el": "Κιλκίς",
+   "name_en": "Kilkis",
    "kind": "town",
    "lon": 22.8765,
    "lat": 40.9954,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 542
   },
   {
    "id": "agios_georgios",
-   "name_el": "Λόφος Αγίου Γεωργίου",
+   "name_en": "St George's Hill",
    "kind": "hill",
    "lon": 22.8746,
    "lat": 41.0015,
@@ -358,7 +365,7 @@
   },
   {
    "id": "zacharato",
-   "name_el": "Ζαχαράτο (Σεκερλί)",
+   "name_en": "Zacharato (Sekerli)",
    "kind": "village",
    "lon": 22.8894,
    "lat": 41.0256,
@@ -366,7 +373,7 @@
   },
   {
    "id": "xirovrysi",
-   "name_el": "Ξηρόβρυση",
+   "name_en": "Xirovrysi",
    "kind": "village",
    "lon": 22.8761,
    "lat": 41.0361,
@@ -374,7 +381,7 @@
   },
   {
    "id": "terpyllos",
-   "name_el": "Τέρπυλλος (Κουρκούτ)",
+   "name_en": "Terpyllos (Kourkout)",
    "kind": "village",
    "lon": 22.9547,
    "lat": 41.0383,
@@ -382,7 +389,7 @@
   },
   {
    "id": "metaxochori",
-   "name_el": "Μεταξοχώρι (Μουτούλοβο)",
+   "name_en": "Metaxochori (Moutoulovo)",
    "kind": "village",
    "lon": 22.9595,
    "lat": 41.0697,
@@ -390,7 +397,7 @@
   },
   {
    "id": "koromilia",
-   "name_el": "Κορομηλιά (Ιρικλί)",
+   "name_en": "Koromilia (Irikli)",
    "kind": "village",
    "lon": 22.8544,
    "lat": 41.0761,
@@ -398,7 +405,7 @@
   },
   {
    "id": "cherso",
-   "name_el": "Χέρσο (Χίρσοβα)",
+   "name_en": "Cherso (Chirsova)",
    "kind": "village",
    "lon": 22.7805,
    "lat": 41.0889,
@@ -406,7 +413,7 @@
   },
   {
    "id": "kalindria",
-   "name_el": "Καλίνδρια (Κιλιντίρ)",
+   "name_en": "Kalindria (Kilindir)",
    "kind": "village",
    "lon": 22.7906,
    "lat": 41.1142,
@@ -414,7 +421,7 @@
   },
   {
    "id": "dysoro",
-   "name_el": "Δύσωρο (Κρούσια)",
+   "name_en": "Dysoro (Krousia)",
    "kind": "mountain",
    "lon": 22.938,
    "lat": 41.1906,
@@ -422,7 +429,7 @@
   },
   {
    "id": "assiros",
-   "name_el": "Άσσηρος (Γβόζντοβο)",
+   "name_en": "Assiros (Gvozdovo)",
    "kind": "village",
    "lon": 23.031,
    "lat": 40.821,
@@ -430,16 +437,16 @@
   },
   {
    "id": "hill_480",
-   "name_el": "Ύψωμα 480",
+   "name_en": "Height 480",
    "kind": "hill",
    "lon": 23.085,
    "lat": 40.897,
-   "src": "bg.wiki (νότια των Καρτερών)",
+   "src": "bg.wiki (south of Karteres)",
    "approx": true
   },
   {
    "id": "germaniko",
-   "name_el": "Ύψ. Γερμανικό (Κλέπε)",
+   "name_en": "Germaniko Hgt (Klepe)",
    "kind": "hill",
    "lon": 23.0931,
    "lat": 40.9249,
@@ -447,7 +454,7 @@
   },
   {
    "id": "ossa",
-   "name_el": "Όσσα (Βισόκα)",
+   "name_en": "Ossa (Visoka)",
    "kind": "village",
    "lon": 23.205,
    "lat": 40.8367,
@@ -455,7 +462,7 @@
   },
   {
    "id": "vertiskos",
-   "name_el": "Βερτίσκος (Μπέροβο)",
+   "name_en": "Vertiskos (Berovo)",
    "kind": "village",
    "lon": 23.2264,
    "lat": 40.8822,
@@ -463,7 +470,7 @@
   },
   {
    "id": "nikopoli",
-   "name_el": "Νικόπολη (Ζάροβο)",
+   "name_en": "Nikopoli (Zarovo)",
    "kind": "village",
    "lon": 23.18,
    "lat": 40.8883,
@@ -471,7 +478,7 @@
   },
   {
    "id": "xylopoli",
-   "name_el": "Ξυλόπολη (Νέγκοβαν)",
+   "name_en": "Xylopoli (Negkovan)",
    "kind": "village",
    "lon": 23.1783,
    "lat": 40.9267,
@@ -479,7 +486,7 @@
   },
   {
    "id": "paliokastro_lachanas",
-   "name_el": "Παλιόκαστρο Λαχανά",
+   "name_en": "Paliokastro Lachana",
    "kind": "hill",
    "lon": 23.1863,
    "lat": 40.9608,
@@ -487,16 +494,16 @@
   },
   {
    "id": "profitis_ilias",
-   "name_el": "Ύψ. Προφήτης Ηλίας",
+   "name_en": "Profitis Ilias Hgt",
    "kind": "hill",
    "lon": 23.2066,
    "lat": 40.9525,
-   "src": "osm (λόφος του μνημείου της μάχης)",
+   "src": "osm (hill of the battle memorial)",
    "approx": true
   },
   {
    "id": "lachanas",
-   "name_el": "Λαχανάς",
+   "name_en": "Lachanas",
    "kind": "village",
    "lon": 23.2052,
    "lat": 40.9625,
@@ -504,7 +511,7 @@
   },
   {
    "id": "lachanas_heights",
-   "name_el": "Υψώματα Λαχανά",
+   "name_en": "Lachanas heights",
    "kind": "hill",
    "lon": 23.221,
    "lat": 40.9703,
@@ -512,7 +519,7 @@
   },
   {
    "id": "evangelistria",
-   "name_el": "Ευαγγελίστρια (Καρατζαλή)",
+   "name_en": "Evangelistria (Karatzali)",
    "kind": "village",
    "lon": 23.2363,
    "lat": 40.9837,
@@ -520,16 +527,16 @@
   },
   {
    "id": "orliako_bridge",
-   "name_el": "Γέφυρα Ορλιάκου (Στρυμόνας)",
+   "name_en": "Orliakos bridge (Struma)",
    "kind": "bridge",
    "lon": 23.3623,
    "lat": 41.0404,
-   "src": "osm (Στρυμόνας στο Στρυμονικό)",
+   "src": "osm (Struma at Strymoniko)",
    "approx": true
   },
   {
    "id": "sochos",
-   "name_el": "Σοχός",
+   "name_en": "Sochos",
    "kind": "village",
    "lon": 23.3542,
    "lat": 40.8164,
@@ -537,7 +544,7 @@
   },
   {
    "id": "skepasto",
-   "name_el": "Σκεπαστό (Σούλοβο)",
+   "name_en": "Skepasto (Soulovo)",
    "kind": "village",
    "lon": 23.5185,
    "lat": 40.807,
@@ -545,24 +552,25 @@
   },
   {
    "id": "nigrita",
-   "name_el": "Νιγρίτα",
+   "name_en": "Nigrita",
    "kind": "town",
    "lon": 23.5006,
    "lat": 40.9076,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 555
   }
  ],
  "steps": [
   {
    "date_os": "1913-06-16",
-   "time_el": "παραμονή της επίθεσης",
-   "title_el": "Δύο στρατοί αντιμέτωποι",
-   "text_el": "Στα μέσα Ιουνίου 1913 οι οκτώ μεραρχίες του βασιλιά Κωνσταντίνου, 117.861 άνδρες με 176 πυροβόλα, κρατούσαν τη γραμμή από την Αξιούπολη ως τις εκβολές του Στρυμόνα. Η 10η Μεραρχία στεκόταν στον Αξιό, η 3η και η 5η ανάμεσα στον Αξιό και τον Γαλλικό, η 4η και η 6η βόρεια της Θεσσαλονίκης, η 1η ανάμεσα στις λίμνες Λαγκαδά και Βόλβη και η 7η ανατολικά της Βόλβης· η 2η ήταν εφεδρεία στην πόλη. Απέναντι η 2η βουλγαρική Στρατιά του Ιβάνοφ, 75.076 άνδρες με 175 πυροβόλα κατά τη βουλγαρική διάταξη μάχης, κρατούσε το οχυρωμένο Κιλκίς, τα υψώματα του Καλίνοβου, τον Λαχανά και τον Σοχό. Μέσα στη Θεσσαλονίκη έμενε ακόμη βουλγαρική φρουρά.",
+   "time_en": "eve of the attack",
+   "title_en": "Two armies face to face",
+   "text_en": "In mid-June 1913 King Constantine's eight divisions, 117,861 men with 176 guns, held the line from Axioupoli to the mouth of the Struma. The 10th Division stood on the Vardar, the 3rd and 5th between the Vardar and the Gallikos, the 4th and 6th north of Thessaloniki, the 1st between Lakes Lagkadas and Volvi and the 7th east of Volvi; the 2nd was in reserve in the city. Opposite, Ivanov's Bulgarian 2nd Army, 75,076 men with 175 guns according to the Bulgarian order of battle, held fortified Kilkis, the Kalinovo heights, Lachanas and Sochos. A Bulgarian garrison still remained inside Thessaloniki.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Κωνσταντίνος)",
+     "name_en": "GHQ (Constantine)",
      "type": "hq",
      "echelon": "army",
      "at": "thessaloniki",
@@ -571,7 +579,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "thessaloniki",
@@ -580,7 +588,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "axioupoli",
@@ -589,7 +597,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "agioneri",
@@ -598,7 +606,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "nea_filadelfeia",
@@ -607,7 +615,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "melissochori",
@@ -616,7 +624,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "lagyna",
@@ -625,7 +633,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "lofiskos",
@@ -634,7 +642,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.62,
@@ -644,7 +652,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "at": "sindos",
@@ -653,7 +661,7 @@
     {
      "id": "bg_garrison",
      "side": "bulgarian",
-     "name_el": "Βουλγαρική φρουρά",
+     "name_en": "Bulgarian garrison",
      "type": "infantry",
      "echelon": "battalion",
      "at": "thessaloniki",
@@ -662,7 +670,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kalinovo",
@@ -671,7 +679,7 @@
     {
      "id": "bg_2_3",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 3ης Μερ.",
+     "name_en": "2nd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kilkis",
@@ -680,7 +688,7 @@
     {
      "id": "bg_1_10",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 10ης Μερ.",
+     "name_en": "1st Bde, 10th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "hill_480",
@@ -689,7 +697,7 @@
     {
      "id": "bg_drama",
      "side": "bulgarian",
-     "name_el": "Ταξ. Δράμας",
+     "name_en": "Drama Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "sochos",
@@ -725,14 +733,14 @@
   },
   {
    "date_os": "1913-06-17",
-   "time_el": "νύχτα 16/17 Ιουνίου",
-   "title_el": "Η βουλγαρική επίθεση",
-   "text_el": "Τη νύχτα της 16ης προς 17η Ιουνίου η Βουλγαρία χτύπησε τους συμμάχους της χωρίς κήρυξη πολέμου. Στα δυτικά η 3η Ταξιαρχία της 3ης Μεραρχίας έδιωξε τους Σέρβους από τη Γευγελή και απείλησε τη σύνδεση Ελλήνων και Σέρβων. Στα ανατολικά βουλγαρικά τμήματα πήραν τη Νιγρίτα και κατέβηκαν ως το Σούλοβο (Σκεπαστό), ενώ στο Παγγαίο η 11η Μεραρχία και η Ταξιαρχία Σερρών έδιωξαν τα ελληνικά φυλάκια από την Πράβιστα. Στο κέντρο η 2η Ταξιαρχία της 3ης Μεραρχίας και η 1η της 10ης οχύρωναν το Κιλκίς και τη Ξυλόπολη (Νέγκοβαν). Οι Βούλγαροι σχεδίαζαν να μπουν στη Θεσσαλονίκη στις 19 Ιουνίου, όμως το πρωί της 18ης το στρατηγείο τους πέρασε σε άμυνα.",
+   "time_en": "night of 16/17 June",
+   "title_en": "The Bulgarian attack",
+   "text_en": "On the night of 16 to 17 June Bulgaria struck her allies without a declaration of war. In the west the 3rd Brigade of the 3rd Division drove the Serbs out of Gevgelija and threatened the link between Greeks and Serbs. In the east Bulgarian troops took Nigrita and came down as far as Soulovo (Skepasto), while in the Pangaion the 11th Division and the Serres Brigade drove the Greek outposts out of Pravista. In the centre the 2nd Brigade of the 3rd Division and the 1st of the 10th were fortifying Kilkis and Xylopoli (Negkovan). The Bulgarians planned to enter Thessaloniki on 19 June, but on the morning of the 18th their headquarters went over to the defensive.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Κωνσταντίνος)",
+     "name_en": "GHQ (Constantine)",
      "type": "hq",
      "echelon": "army",
      "at": "thessaloniki",
@@ -741,7 +749,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "thessaloniki",
@@ -750,7 +758,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "axioupoli",
@@ -759,7 +767,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "agioneri",
@@ -768,7 +776,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "nea_filadelfeia",
@@ -777,7 +785,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "melissochori",
@@ -786,7 +794,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "lagyna",
@@ -795,7 +803,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "lofiskos",
@@ -804,7 +812,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.62,
@@ -814,7 +822,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "at": "sindos",
@@ -823,7 +831,7 @@
     {
      "id": "bg_garrison",
      "side": "bulgarian",
-     "name_el": "Βουλγαρική φρουρά",
+     "name_en": "Bulgarian garrison",
      "type": "infantry",
      "echelon": "battalion",
      "at": "thessaloniki",
@@ -832,7 +840,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kalinovo",
@@ -841,7 +849,7 @@
     {
      "id": "bg_2_3",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 3ης Μερ.",
+     "name_en": "2nd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kilkis",
@@ -850,7 +858,7 @@
     {
      "id": "bg_1_10",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 10ης Μερ.",
+     "name_en": "1st Bde, 10th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "hill_480",
@@ -859,7 +867,7 @@
     {
      "id": "bg_drama",
      "side": "bulgarian",
-     "name_el": "Ταξ. Δράμας",
+     "name_en": "Drama Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "sochos",
@@ -868,7 +876,7 @@
     {
      "id": "bg_nigrita",
      "side": "bulgarian",
-     "name_el": "Απόσπασμα Νιγρίτας",
+     "name_en": "Nigrita Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "skepasto",
@@ -884,7 +892,7 @@
       "kalinovo",
       "gevgelija"
      ],
-     "desc_el": "Τη νύχτα 16/17 Ιουνίου η ταξιαρχία κατεβαίνει από τα υψώματα του Καλίνοβου και διώχνει τους Σέρβους από τη Γευγελή, απειλώντας τη σύνδεση Ελλήνων και Σέρβων."
+     "desc_en": "On the night of 16/17 June the brigade comes down from the Kalinovo heights and drives the Serbs out of Gevgelija, threatening the link between Greeks and Serbs."
     },
     {
      "unit": "bg_nigrita",
@@ -894,7 +902,7 @@
       "nigrita",
       "skepasto"
      ],
-     "desc_el": "Στις 17 Ιουνίου βουλγαρικά τμήματα παίρνουν τη Νιγρίτα και κατεβαίνουν ως το Σούλοβο (Σκεπαστό)."
+     "desc_en": "On 17 June Bulgarian troops take Nigrita and come down as far as Soulovo (Skepasto)."
     },
     {
      "unit": "gr_7div",
@@ -910,7 +918,7 @@
        40.775
       ]
      ],
-     "desc_el": "Τα τμήματα της 7ης Μεραρχίας χάνουν τη Νιγρίτα στις 17 Ιουνίου και συμπτύσσονται προς το Σούλοβο (Σκεπαστό)."
+     "desc_en": "The troops of the 7th Division lose Nigrita on 17 June and fall back towards Soulovo (Skepasto)."
     }
    ],
    "lines": [
@@ -944,13 +952,13 @@
   {
    "date_os": "1913-06-17",
    "time": "18:30",
-   "title_el": "Μάχη στους δρόμους της Θεσσαλονίκης",
-   "text_el": "Το απόγευμα της 17ης Ιουνίου τμήματα της 2ης Μεραρχίας περικύκλωσαν τα κτίρια που κρατούσε η βουλγαρική φρουρά, από την παραλία κοντά στον Λευκό Πύργο ως τα σπίτια δίπλα στην Αγία Σοφία. Γύρω στις 4.30 ο στρατηγός Καλλάρης της έδωσε μία ώρα να καταθέσει τα όπλα· οι αξιωματικοί θα κρατούσαν τα ξίφη τους. Ο Γάλλος πρόξενος πέτυχε παράταση, αλλά οι Βούλγαροι αρνήθηκαν. Γύρω στις 6.30 άρχισαν τα πυρά στη λεωφόρο Χαμιδιέ και γύρω από τα κτίρια. Στην Αγία Σοφία οι αμυνόμενοι ύψωσαν λευκή σημαία και μετά πυροβόλησαν τους Κρητικούς που πλησίαζαν. Ως τις 8 το πρωί της 18ης όλα τα σημεία είχαν παραδοθεί: 19 αξιωματικοί, 1.260 στρατιώτες και 80 κομιτατζήδες αιχμαλωτίστηκαν.",
+   "title_en": "Battle in the streets of Thessaloniki",
+   "text_en": "On the afternoon of 17 June troops of the 2nd Division surrounded the buildings held by the Bulgarian garrison, from the waterfront near the White Tower to the houses next to Hagia Sophia. At about 4.30 General Kallaris gave it one hour to lay down its arms; the officers would keep their swords. The French consul obtained an extension, but the Bulgarians refused. At about 6.30 firing began on Hamidiye Boulevard and around the buildings. At Hagia Sophia the defenders raised a white flag and then fired on the approaching Cretans. By 8 in the morning of the 18th every post had surrendered: 19 officers, 1,260 soldiers and 80 komitadjis were taken prisoner.",
    "units": [
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "white_tower",
@@ -959,7 +967,7 @@
     {
      "id": "gr_crete",
      "side": "greek",
-     "name_el": "Κρητικό τμήμα",
+     "name_en": "Cretan detachment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.9445,
@@ -969,7 +977,7 @@
     {
      "id": "bg_garrison",
      "side": "bulgarian",
-     "name_el": "Βουλγαρική φρουρά",
+     "name_en": "Bulgarian garrison",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.9497,
@@ -979,7 +987,7 @@
     {
      "id": "bg_sofia",
      "side": "bulgarian",
-     "name_el": "Φυλάκιο Αγ. Σοφίας",
+     "name_en": "Hagia Sophia post",
      "type": "infantry",
      "echelon": "detachment",
      "at": "agia_sofia",
@@ -1001,7 +1009,7 @@
        40.6328
       ]
      ],
-     "desc_el": "Το βράδυ της 17ης Ιουνίου οι Κρητικοί πλησιάζουν τα σπίτια δίπλα στην Αγία Σοφία· οι αμυνόμενοι υψώνουν λευκή σημαία και ύστερα τους πυροβολούν."
+     "desc_en": "On the evening of 17 June the Cretans approach the houses next to Hagia Sophia; the defenders raise a white flag and then fire on them."
     },
     {
      "unit": "gr_2div",
@@ -1017,7 +1025,7 @@
        40.6292
       ]
      ],
-     "desc_el": "Από τις 6.30 περίπου τμήματα της 2ης Μεραρχίας χτυπούν τα κτίρια της φρουράς στην παραλία κοντά στον Λευκό Πύργο και στη λεωφόρο Χαμιδιέ· ως τις 8 το πρωί της 18ης όλα έχουν παραδοθεί."
+     "desc_en": "From about 6.30 troops of the 2nd Division attack the garrison's buildings on the waterfront near the White Tower and on Hamidiye Boulevard; by 8 in the morning of the 18th all have surrendered."
     }
    ],
    "lines": [],
@@ -1034,13 +1042,13 @@
   {
    "date_os": "1913-06-19",
    "time": "05:00",
-   "title_el": "Η γενική προέλαση και το πέρασμα του Γαλλικού",
-   "text_el": "Στις 18 Ιουνίου ο Κωνσταντίνος διέταξε γενική αντεπίθεση. Τα ξημερώματα της 19ης οι μεραρχίες κινήθηκαν βόρεια από τη γραμμή Γαλλικού–Λαγκαδά: η 10η πέρασε τον Αξιό στο Πολύκαστρο προς το Καλίνοβο, η 3η προχώρησε μέσω Γυναικόκαστρου, η 5η από τη Νέα Φιλαδέλφεια δίπλα στην Πικρολίμνη, η 4η από το Μονόλοφο πέρασε τον Γαλλικό στο ομώνυμο χωριό και η 2η κατευθύνθηκε στις Μάνδρες. Το Στρατηγείο εγκαταστάθηκε στις 8.30 στο Μελισσοχώρι. Στις Μάνδρες η 2η Μεραρχία πήρε με τη λόγχη τις βουλγαρικές προφυλακές και οι Βούλγαροι συμπτύχθηκαν στην κύρια γραμμή γύρω από το Κιλκίς. Το βουλγαρικό πυροβολικό χτυπούσε τον ανοιχτό κάμπο: μόνο η 5η Μεραρχία έχασε περίπου 1.275 άνδρες.",
+   "title_en": "The general advance and the crossing of the Gallikos",
+   "text_en": "On 18 June Constantine ordered a general counter-offensive. At dawn on the 19th the divisions moved north from the Gallikos–Lagkadas line: the 10th crossed the Vardar at Polykastro towards Kalinovo, the 3rd advanced by way of Gynaikokastro, the 5th from Nea Filadelfeia past Pikrolimni, the 4th from Monolofo crossed the Gallikos at the village of the same name and the 2nd headed for Mandres. General Headquarters established itself at Melissochori at 8.30. At Mandres the 2nd Division took the Bulgarian outposts at the point of the bayonet and the Bulgarians fell back to the main line around Kilkis. The Bulgarian artillery swept the open plain: the 5th Division alone lost about 1,275 men.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Κωνσταντίνος)",
+     "name_en": "GHQ (Constantine)",
      "type": "hq",
      "echelon": "army",
      "at": "melissochori",
@@ -1049,7 +1057,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kastro",
@@ -1058,7 +1066,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "lon": 22.69,
@@ -1068,7 +1076,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "palaio_gynaikokastro",
@@ -1077,7 +1085,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "mavroneri",
@@ -1086,7 +1094,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kolchida",
@@ -1095,7 +1103,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "mandres",
@@ -1104,7 +1112,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "liti",
@@ -1113,7 +1121,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "lofiskos",
@@ -1122,7 +1130,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.62,
@@ -1132,7 +1140,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kalinovo",
@@ -1141,7 +1149,7 @@
     {
      "id": "bg_2_3",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 3ης Μερ.",
+     "name_en": "2nd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kilkis",
@@ -1150,7 +1158,7 @@
     {
      "id": "bg_1_10",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 10ης Μερ.",
+     "name_en": "1st Bde, 10th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "hill_480",
@@ -1159,7 +1167,7 @@
     {
      "id": "bg_drama",
      "side": "bulgarian",
-     "name_el": "Ταξ. Δράμας",
+     "name_en": "Drama Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "sochos",
@@ -1168,7 +1176,7 @@
     {
      "id": "bg_nigrita",
      "side": "bulgarian",
-     "name_el": "Απόσπασμα Νιγρίτας",
+     "name_en": "Nigrita Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "skepasto",
@@ -1186,7 +1194,7 @@
       "polykastro",
       "kastro"
      ],
-     "desc_el": "Τα ξημερώματα της 19ης Ιουνίου η 10η Μεραρχία ξεκινά από την Αξιούπολη, περνά τον Αξιό στο Πολύκαστρο και προχωρά βόρεια προς το Καλίνοβο."
+     "desc_en": "At dawn on 19 June the 10th Division sets out from Axioupoli, crosses the Vardar at Polykastro and advances north towards Kalinovo."
     },
     {
      "unit": "gr_3div",
@@ -1196,7 +1204,7 @@
       "agioneri",
       "palaio_gynaikokastro"
      ],
-     "desc_el": "Στις 19 Ιουνίου η 3η Μεραρχία ξεκινά από το Αγιονέρι και προχωρά βόρεια μέσω του Γυναικόκαστρου."
+     "desc_en": "On 19 June the 3rd Division sets out from Agioneri and advances north by way of Gynaikokastro."
     },
     {
      "unit": "gr_5div",
@@ -1216,7 +1224,7 @@
        40.8872
       ]
      ],
-     "desc_el": "Η 5η Μεραρχία βγαίνει από τη Νέα Φιλαδέλφεια, περνά δίπλα στην Πικρολίμνη και φτάνει στο Μαυρονέρι· στον γυμνό κάμπο το βουλγαρικό πυροβολικό της στοιχίζει περίπου 1.275 άνδρες."
+     "desc_en": "The 5th Division moves out of Nea Filadelfeia, passes Pikrolimni and reaches Mavroneri; on the bare plain the Bulgarian artillery costs it about 1,275 men."
     },
     {
      "unit": "gr_4div",
@@ -1228,7 +1236,7 @@
       "pedino",
       "kolchida"
      ],
-     "desc_el": "Η 4η Μεραρχία ξεκινά από το Μονόλοφο, περνά τον Γαλλικό στο ομώνυμο χωριό και προχωρά μέσω Πεδινού ως την Κολχίδα."
+     "desc_en": "The 4th Division sets out from Monolofo, crosses the Gallikos at the village of the same name and advances by way of Pedino as far as Kolchida."
     },
     {
      "unit": "gr_2div",
@@ -1239,7 +1247,7 @@
       "monolofo",
       "mandres"
      ],
-     "desc_el": "Η 2η Μεραρχία κινείται από το Μελισσοχώρι μέσω Μονόλοφου προς τις Μάνδρες και παίρνει με τη λόγχη τις βουλγαρικές προφυλακές."
+     "desc_en": "The 2nd Division moves from Melissochori by way of Monolofo towards Mandres and takes the Bulgarian outposts with the bayonet."
     },
     {
      "unit": "gr_cav",
@@ -1255,7 +1263,7 @@
        40.96
       ]
      ],
-     "desc_el": "Η Ταξιαρχία Ιππικού ξεκινά από τη Σίνδο και προχωρά βόρεια, προς την περιοχή του Γυναικόκαστρου."
+     "desc_en": "The Cavalry Brigade sets out from Sindos and advances north, towards the Gynaikokastro area."
     },
     {
      "unit": "bg_2_3",
@@ -1265,7 +1273,7 @@
       "mandres",
       "ano_potamia"
      ],
-     "desc_el": "Οι βουλγαρικές προφυλακές που χάνουν τις Μάνδρες συμπτύσσονται βόρεια στην Άνω Ποταμιά, στην κύρια γραμμή γύρω από το Κιλκίς."
+     "desc_en": "The Bulgarian outposts that lose Mandres fall back north to Ano Potamia, on the main line around Kilkis."
     },
     {
      "unit": "bg_2_3",
@@ -1275,7 +1283,7 @@
       "palaio_gynaikokastro",
       "mesiano"
      ],
-     "desc_el": "Τα βουλγαρικά προκεχωρημένα τμήματα του Γυναικόκαστρου αποσύρονται στο Μεσιανό, πίσω στην κύρια γραμμή του Κιλκίς."
+     "desc_en": "The Bulgarian advanced troops at Gynaikokastro withdraw to Mesiano, back onto the main Kilkis line."
     }
    ],
    "lines": [
@@ -1320,14 +1328,14 @@
   },
   {
    "date_os": "1913-06-19",
-   "time_el": "19–20 Ιουνίου",
-   "title_el": "Η δεξιά πτέρυγα: Γερμανικό, Βερτίσκος, Νιγρίτα",
-   "text_el": "Ανατολικά, η 6η Μεραρχία ξεκίνησε από τη Λητή μέσω Ασσήρου και χτύπησε την 1η Ταξιαρχία της 10ης βουλγαρικής Μεραρχίας στο ύψωμα 480· ως το βράδυ πήρε το Γερμανικό, στη γραμμή Δίχαλο–Κλέπε, χάνοντας περίπου 530 άνδρες. Η 1η Μεραρχία, από τον Λοφίσκο, κατέλαβε την Όσσα και τον Βερτίσκο και πήρε έξι πυροβόλα. Οι Βούλγαροι συμπτύχθηκαν στη ράχη του Λαχανά, όπου έφτασαν ενισχύσεις από την Ταξιαρχία Δράμας. Στο Σούλοβο (Σκεπαστό) το 20ό Σύνταγμα της 7ης Μεραρχίας διέλυσε τρία βουλγαρικά τάγματα. Στις 20 Ιουνίου η 7η μπήκε στην πυρπολημένη Νιγρίτα, όπου παραδόθηκε ένα βουλγαρικό επιτελείο συντάγματος με 1.500 άνδρες, και οι 1η και 6η έφτασαν μπροστά στην κύρια θέση του Λαχανά.",
+   "time_en": "19–20 June",
+   "title_en": "The right wing: Germaniko, Vertiskos, Nigrita",
+   "text_en": "In the east, the 6th Division set out from Liti by way of Assiros and attacked the 1st Brigade of the Bulgarian 10th Division on Height 480; by evening it had taken Germaniko, on the Dichalo–Klepe line, losing about 530 men. The 1st Division, from Lofiskos, occupied Ossa and Vertiskos and took six guns. The Bulgarians fell back to the Lachanas ridge, where reinforcements arrived from the Drama Brigade. At Soulovo (Skepasto) the 20th Regiment of the 7th Division broke up three Bulgarian battalions. On 20 June the 7th entered burnt-out Nigrita, where a Bulgarian regimental staff surrendered with 1,500 men, and the 1st and 6th arrived before the main Lachanas position.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Κωνσταντίνος)",
+     "name_en": "GHQ (Constantine)",
      "type": "hq",
      "echelon": "army",
      "at": "melissochori",
@@ -1336,7 +1344,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kastro",
@@ -1345,7 +1353,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "lon": 22.69,
@@ -1355,7 +1363,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "palaio_gynaikokastro",
@@ -1364,7 +1372,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "mavroneri",
@@ -1373,7 +1381,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kolchida",
@@ -1382,7 +1390,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "mandres",
@@ -1391,7 +1399,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.155,
@@ -1401,7 +1409,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.205,
@@ -1411,7 +1419,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "nigrita",
@@ -1420,7 +1428,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kalinovo",
@@ -1429,7 +1437,7 @@
     {
      "id": "bg_2_3",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 3ης Μερ.",
+     "name_en": "2nd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kilkis",
@@ -1438,7 +1446,7 @@
     {
      "id": "bg_1_10",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 10ης Μερ.",
+     "name_en": "1st Bde, 10th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "lachanas",
@@ -1447,7 +1455,7 @@
     {
      "id": "bg_drama",
      "side": "bulgarian",
-     "name_el": "Ταξ. Δράμας",
+     "name_en": "Drama Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "lachanas_heights",
@@ -1456,7 +1464,7 @@
     {
      "id": "bg_nigrita",
      "side": "bulgarian",
-     "name_el": "Απόσπασμα Νιγρίτας",
+     "name_en": "Nigrita Det.",
      "type": "infantry",
      "echelon": "detachment",
      "at": "skepasto",
@@ -1490,7 +1498,7 @@
        40.94
       ]
      ],
-     "desc_el": "Στις 19 Ιουνίου η 6η Μεραρχία ξεκινά από τη Λητή, περνά από την Άσσηρο και χτυπά το ύψωμα 480· ως το βράδυ παίρνει το Γερμανικό (Κλέπε), χάνοντας περίπου 530 άνδρες."
+     "desc_en": "On 19 June the 6th Division sets out from Liti, passes through Assiros and attacks Height 480; by evening it takes Germaniko (Klepe), losing about 530 men."
     },
     {
      "unit": "gr_1div",
@@ -1514,7 +1522,7 @@
        40.94
       ]
      ],
-     "desc_el": "Η 1η Μεραρχία ξεκινά από τον Λοφίσκο, παίρνει την Όσσα και τον Βερτίσκο με έξι πυροβόλα και στις 20 Ιουνίου φτάνει μπροστά στην κύρια θέση του Λαχανά."
+     "desc_en": "The 1st Division sets out from Lofiskos, takes Ossa and Vertiskos with six guns and on 20 June arrives before the main Lachanas position."
     },
     {
      "unit": "gr_7div",
@@ -1534,7 +1542,7 @@
        40.9076
       ]
      ],
-     "desc_el": "Στο Σούλοβο (Σκεπαστό) το 20ό Σύνταγμα της μεραρχίας διαλύει τρία βουλγαρικά τάγματα· στις 20 Ιουνίου η 7η μπαίνει στην πυρπολημένη Νιγρίτα."
+     "desc_en": "At Soulovo (Skepasto) the division's 20th Regiment breaks up three Bulgarian battalions; on 20 June the 7th enters burnt-out Nigrita."
     },
     {
      "unit": "bg_1_10",
@@ -1544,7 +1552,7 @@
       "hill_480",
       "lachanas"
      ],
-     "desc_el": "Χτυπημένη στο ύψωμα 480 και στο Γερμανικό, η 1η Ταξιαρχία της 10ης Μεραρχίας συμπτύσσεται βόρεια στη ράχη του Λαχανά."
+     "desc_en": "Struck on Height 480 and at Germaniko, the 1st Brigade of the 10th Division falls back north to the Lachanas ridge."
     },
     {
      "unit": "bg_drama",
@@ -1555,7 +1563,7 @@
       "xylopoli",
       "lachanas_heights"
      ],
-     "desc_el": "Τμήματα της Ταξιαρχίας Δράμας έρχονται από τον Σοχό μέσω Ξυλόπολης και ενισχύουν τη θέση στα υψώματα του Λαχανά."
+     "desc_en": "Troops of the Drama Brigade come up from Sochos by way of Xylopoli and reinforce the position on the Lachanas heights."
     }
    ],
    "lines": [
@@ -1588,14 +1596,14 @@
   },
   {
    "date_os": "1913-06-20",
-   "time_el": "όλη η μέρα",
-   "title_el": "Στην ανοιχτή πεδιάδα του Κιλκίς",
-   "text_el": "Στις 20 Ιουνίου οι μεραρχίες χτύπησαν την κύρια γραμμή του Κιλκίς, που κρατούσαν 18–19 βουλγαρικά τάγματα σε βαθιά χαρακώματα, με τις αποστάσεις μετρημένες από πριν. Οι Έλληνες προχωρούσαν σε γυμνό κάμπο, μέσα σε καύσωνα, ενώ τα σιτάρια άρπαζαν φωτιά από τις οβίδες. Η 5η Μεραρχία ξεκίνησε στις 6 το πρωί και στη 1 καθηλώθηκε χίλια μέτρα νότια του σταθμού της Κρηστώνης. Στις 3.30, με σύνθημα δύο ομοβροντίες στον λόφο του Αγίου Γεωργίου, εξόρμησε και πήρε τον σταθμό και το νότιο άκρο της Κρηστώνης. Ως το βράδυ η ελληνική γραμμή έφτασε Μεγάλη Βρύση–Κρηστώνη–Ποταμιά–Ακροποταμιά, χωρίς διάσπαση. Στα αριστερά η 10η Μεραρχία ξαναπήρε τη Γευγελή.",
+   "time_en": "all day",
+   "title_en": "On the open plain of Kilkis",
+   "text_en": "On 20 June the divisions attacked the main Kilkis line, held by 18–19 Bulgarian battalions in deep trenches, with the ranges measured in advance. The Greeks advanced across a bare plain, in a heatwave, while the wheat caught fire from the shells. The 5th Division set out at 6 in the morning and at 1 was pinned down a thousand metres south of Kristoni station. At 3.30, on the signal of two salvoes on St George's Hill, it charged and took the station and the southern edge of Kristoni. By evening the Greek line had reached Megali Vrysi–Kristoni–Potamia–Akropotamia, without a breakthrough. On the left the 10th Division retook Gevgelija.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Κωνσταντίνος)",
+     "name_en": "GHQ (Constantine)",
      "type": "hq",
      "echelon": "army",
      "at": "melissochori",
@@ -1604,7 +1612,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "gevgelija",
@@ -1613,7 +1621,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "at": "dafnochori",
@@ -1622,7 +1630,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "megali_vrysi",
@@ -1631,7 +1639,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kristoni",
@@ -1640,7 +1648,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.903,
@@ -1650,7 +1658,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "akropotamia",
@@ -1659,7 +1667,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.155,
@@ -1669,7 +1677,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.205,
@@ -1679,7 +1687,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "nigrita",
@@ -1688,7 +1696,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kalinovo",
@@ -1697,7 +1705,7 @@
     {
      "id": "bg_2_3",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 3ης Μερ.",
+     "name_en": "2nd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kilkis",
@@ -1706,7 +1714,7 @@
     {
      "id": "bg_serres",
      "side": "bulgarian",
-     "name_el": "Ταξ. Σερρών",
+     "name_en": "Serres Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "metalliko",
@@ -1715,7 +1723,7 @@
     {
      "id": "bg_1_10",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 10ης Μερ.",
+     "name_en": "1st Bde, 10th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "lachanas",
@@ -1724,7 +1732,7 @@
     {
      "id": "bg_drama",
      "side": "bulgarian",
-     "name_el": "Ταξ. Δράμας",
+     "name_en": "Drama Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "lachanas_heights",
@@ -1740,7 +1748,7 @@
       "palaio_gynaikokastro",
       "megali_vrysi"
      ],
-     "desc_el": "Στις 20 Ιουνίου η 3η Μεραρχία προχωρά από το Γυναικόκαστρο και ως το βράδυ κρατά τη Μεγάλη Βρύση, στην αριστερή άκρη της γραμμής του Κιλκίς."
+     "desc_en": "On 20 June the 3rd Division advances from Gynaikokastro and by evening holds Megali Vrysi, at the left end of the Kilkis line."
     },
     {
      "unit": "gr_5div",
@@ -1750,7 +1758,7 @@
       "mavroneri",
       "kristoni"
      ],
-     "desc_el": "Η 5η Μεραρχία ξεκινά στις 6 το πρωί, καθηλώνεται στη 1 νότια του σταθμού της Κρηστώνης και στις 3.30 εξορμά και παίρνει τον σταθμό και το νότιο άκρο του χωριού."
+     "desc_en": "The 5th Division sets out at 6 in the morning, is pinned down at 1 south of Kristoni station and at 3.30 charges and takes the station and the southern edge of the village."
     },
     {
      "unit": "gr_4div",
@@ -1766,7 +1774,7 @@
        40.958
       ]
      ],
-     "desc_el": "Η 4η Μεραρχία χτυπά από την Κολχίδα προς τα βουλγαρικά χαρακώματα νότια του Κιλκίς, μέσα στον γυμνό κάμπο και στον καύσωνα."
+     "desc_en": "The 4th Division attacks from Kolchida towards the Bulgarian trenches south of Kilkis, across the bare plain in the heatwave."
     },
     {
      "unit": "gr_2div",
@@ -1776,7 +1784,7 @@
       "mandres",
       "akropotamia"
      ],
-     "desc_el": "Η 2η Μεραρχία προχωρά από τις Μάνδρες βόρεια και ως το βράδυ φτάνει στην Ακροποταμιά, στη δεξιά άκρη της γραμμής μπροστά στο Κιλκίς."
+     "desc_en": "The 2nd Division advances north from Mandres and by evening reaches Akropotamia, at the right end of the line before Kilkis."
     },
     {
      "unit": "gr_10div",
@@ -1786,7 +1794,7 @@
       "kastro",
       "gevgelija"
      ],
-     "desc_el": "Στις 20 Ιουνίου η 10η Μεραρχία ανεβαίνει από το Κάστρο κατά μήκος του Αξιού και ξαναπαίρνει τη Γευγελή."
+     "desc_en": "On 20 June the 10th Division moves up from Kastro along the Vardar and retakes Gevgelija."
     },
     {
      "unit": "gr_cav",
@@ -1802,7 +1810,7 @@
        40.9594
       ]
      ],
-     "desc_el": "Η Ταξιαρχία Ιππικού προχωρά ως το Δαφνοχώρι και αναφέρει τρένα με βουλγαρικές ενισχύσεις."
+     "desc_en": "The Cavalry Brigade advances as far as Dafnochori and reports trains carrying Bulgarian reinforcements."
     },
     {
      "unit": "bg_serres",
@@ -1812,7 +1820,7 @@
       "kalindria",
       "metalliko"
      ],
-     "desc_el": "Η Ταξιαρχία Σερρών, που έφτασε με τρένα από τον Στρυμόνα, προχωρά από την Καλίνδρια στο Μεταλλικό και στηρίζει τη βουλγαρική γραμμή."
+     "desc_en": "The Serres Brigade, which has arrived by train from the Struma, advances from Kalindria to Metalliko and supports the Bulgarian line."
     }
    ],
    "lines": [
@@ -1857,13 +1865,13 @@
   {
    "date_os": "1913-06-21",
    "time": "03:30",
-   "title_el": "Η νυχτερινή επίθεση της 2ης Μεραρχίας",
-   "text_el": "Το ιππικό ανέφερε τρένα με βουλγαρικές ενισχύσεις: ήταν η Ταξιαρχία Σερρών, που έφτασε από τον Στρυμόνα και στήριξε τη γραμμή. Το Στρατηγείο ανησύχησε· διέταξε τη 10η Μεραρχία να στείλει δυνάμεις νότια και τις 1η και 6η να διαθέσουν απόσπασμα έξι ταγμάτων. Τη νύχτα όμως μία μόνο μεραρχία κινήθηκε: η 2η του Καλλάρη. Στις 3.30 τα ξημερώματα της 21ης Ιουνίου δύο συντάγματά της πέρασαν τον Γαλλικό πάνω από την Ποταμιά, ανατολικά της πόλης, και πήραν την πρώτη σειρά χαρακωμάτων. Η βουλγαρική άμυνα υπερφαλαγγίστηκε από τα ανατολικά. Στις 5 το πρωί ο αγώνας ξανάρχισε σε όλο το μέτωπο.",
+   "title_en": "The night attack of the 2nd Division",
+   "text_en": "The cavalry reported trains carrying Bulgarian reinforcements: this was the Serres Brigade, which had arrived from the Struma and shored up the line. General Headquarters grew anxious; it ordered the 10th Division to send forces south and the 1st and 6th to provide a detachment of six battalions. During the night, however, only one division moved: Kallaris's 2nd. At 3.30 in the early hours of 21 June two of its regiments crossed the Gallikos above Potamia, east of the town, and took the first line of trenches. The Bulgarian defence was outflanked from the east. At 5 in the morning the fighting resumed along the whole front.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Κωνσταντίνος)",
+     "name_en": "GHQ (Constantine)",
      "type": "hq",
      "echelon": "army",
      "at": "melissochori",
@@ -1872,7 +1880,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "gevgelija",
@@ -1881,7 +1889,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "at": "dafnochori",
@@ -1890,7 +1898,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "megali_vrysi",
@@ -1899,7 +1907,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kristoni",
@@ -1908,7 +1916,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.903,
@@ -1918,7 +1926,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "argyroupoli",
@@ -1927,7 +1935,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.155,
@@ -1937,7 +1945,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.205,
@@ -1947,7 +1955,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "nigrita",
@@ -1956,7 +1964,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kalinovo",
@@ -1965,7 +1973,7 @@
     {
      "id": "bg_2_3",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 3ης Μερ.",
+     "name_en": "2nd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "agios_georgios",
@@ -1974,7 +1982,7 @@
     {
      "id": "bg_serres",
      "side": "bulgarian",
-     "name_el": "Ταξ. Σερρών",
+     "name_en": "Serres Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "metalliko",
@@ -1983,7 +1991,7 @@
     {
      "id": "bg_1_10",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 10ης Μερ.",
+     "name_en": "1st Bde, 10th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "lachanas",
@@ -1992,7 +2000,7 @@
     {
      "id": "bg_drama",
      "side": "bulgarian",
-     "name_el": "Ταξ. Δράμας",
+     "name_en": "Drama Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "lachanas_heights",
@@ -2009,7 +2017,7 @@
       "gallikos_river",
       "argyroupoli"
      ],
-     "desc_el": "Στις 3.30 τα ξημερώματα της 21ης Ιουνίου το ένα σύνταγμα της 2ης Μεραρχίας περνά τον Γαλλικό ανατολικά του Κιλκίς και πιάνει την πρώτη σειρά χαρακωμάτων προς την Αργυρούπολη."
+     "desc_en": "At 3.30 in the early hours of 21 June one regiment of the 2nd Division crosses the Gallikos east of Kilkis and seizes the first line of trenches towards Argyroupoli."
     },
     {
      "unit": "gr_2div",
@@ -2020,7 +2028,7 @@
       "gallikos_river",
       "ano_potamia"
      ],
-     "desc_el": "Την ίδια ώρα το δεύτερο σύνταγμα περνά τον Γαλλικό πάνω από την Ποταμιά και παίρνει τα χαρακώματα προς την Άνω Ποταμιά, υπερφαλαγγίζοντας την άμυνα από τα ανατολικά."
+     "desc_en": "At the same time the second regiment crosses the Gallikos above Potamia and takes the trenches towards Ano Potamia, outflanking the defence from the east."
     }
    ],
    "lines": [
@@ -2063,13 +2071,13 @@
   {
    "date_os": "1913-06-21",
    "time": "09:30",
-   "title_el": "Η πτώση του Κιλκίς",
-   "text_el": "Με το χάραμα επιτέθηκαν όλες οι μεραρχίες. Η 2η Μεραρχία πήρε τη δεύτερη και την τρίτη σειρά χαρακωμάτων ανατολικά της πόλης, και γύρω στις 9.30 η βουλγαρική γραμμή έσπασε. Μια βουλγαρική αντεπίθεση απέτυχε και οι υπερασπιστές άδειασαν το Κιλκίς προς την Ξηρόβρυση και το Δύσωρο, την Καλίνδρια και τη Δοϊράνη, καλυμμένοι από οπισθοφυλακές με πυροβολικό. Στις 11.20 ένα τάγμα του 22ου Συντάγματος της 5ης Μεραρχίας μπήκε στην πόλη, που καιγόταν από τις οβίδες και από πυρομαχικά που ανατίναξαν οι Βούλγαροι. Πιάστηκαν 500 αιχμάλωτοι και τρία πυροβόλα. Στο Κιλκίς οι Έλληνες είχαν 5.652 νεκρούς και τραυματίες, 2.123 από αυτούς στην 5η Μεραρχία.",
+   "title_en": "The fall of Kilkis",
+   "text_en": "At daybreak all the divisions attacked. The 2nd Division took the second and third lines of trenches east of the town, and at about 9.30 the Bulgarian line broke. A Bulgarian counter-attack failed and the defenders evacuated Kilkis towards Xirovrysi and Dysoro, Kalindria and Doiran, covered by rearguards with artillery. At 11.20 a battalion of the 22nd Regiment of the 5th Division entered the town, which was burning from the shells and from ammunition blown up by the Bulgarians. 500 prisoners and three guns were taken. At Kilkis the Greeks had 5,652 killed and wounded, 2,123 of them in the 5th Division.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Κωνσταντίνος)",
+     "name_en": "GHQ (Constantine)",
      "type": "hq",
      "echelon": "army",
      "at": "melissochori",
@@ -2078,7 +2086,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "gevgelija",
@@ -2087,7 +2095,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "lon": 22.8,
@@ -2097,7 +2105,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "metalliko",
@@ -2106,7 +2114,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kilkis",
@@ -2115,7 +2123,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.892,
@@ -2125,7 +2133,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.9,
@@ -2135,7 +2143,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.155,
@@ -2145,7 +2153,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.205,
@@ -2155,7 +2163,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "nigrita",
@@ -2164,7 +2172,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kalinovo",
@@ -2173,7 +2181,7 @@
     {
      "id": "bg_2_3",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 3ης Μερ.",
+     "name_en": "2nd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "xirovrysi",
@@ -2182,7 +2190,7 @@
     {
      "id": "bg_serres",
      "side": "bulgarian",
-     "name_el": "Ταξ. Σερρών",
+     "name_en": "Serres Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.805,
@@ -2192,7 +2200,7 @@
     {
      "id": "bg_1_10",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 10ης Μερ.",
+     "name_en": "1st Bde, 10th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "lachanas",
@@ -2201,7 +2209,7 @@
     {
      "id": "bg_drama",
      "side": "bulgarian",
-     "name_el": "Ταξ. Δράμας",
+     "name_en": "Drama Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "lachanas_heights",
@@ -2217,7 +2225,7 @@
       "kristoni",
       "kilkis"
      ],
-     "desc_el": "Μετά τη διάσπαση της βουλγαρικής γραμμής γύρω στις 9.30 η 5η Μεραρχία προχωρά από την Κρηστώνη· στις 11.20 ένα τάγμα του 22ου Συντάγματος μπαίνει στο φλεγόμενο Κιλκίς."
+     "desc_en": "After the Bulgarian line is broken at about 9.30, the 5th Division advances from Kristoni; at 11.20 a battalion of the 22nd Regiment enters burning Kilkis."
     },
     {
      "unit": "gr_4div",
@@ -2233,7 +2241,7 @@
        40.978
       ]
      ],
-     "desc_el": "Με το χάραμα της 21ης Ιουνίου η 4η Μεραρχία επιτίθεται από την Κολχίδα στα νότια χαρακώματα και φτάνει μπροστά στην πόλη."
+     "desc_en": "At daybreak on 21 June the 4th Division attacks the southern trenches from Kolchida and arrives before the town."
     },
     {
      "unit": "gr_2div",
@@ -2249,7 +2257,7 @@
        41.0
       ]
      ],
-     "desc_el": "Η 2η Μεραρχία παίρνει τη δεύτερη και την τρίτη σειρά χαρακωμάτων ανατολικά της πόλης· γύρω στις 9.30 η βουλγαρική γραμμή σπάει."
+     "desc_en": "The 2nd Division takes the second and third lines of trenches east of the town; at about 9.30 the Bulgarian line breaks."
     },
     {
      "unit": "gr_3div",
@@ -2259,7 +2267,7 @@
       "megali_vrysi",
       "metalliko"
      ],
-     "desc_el": "Στις 21 Ιουνίου η 3η Μεραρχία προχωρά από τη Μεγάλη Βρύση προς το Μεταλλικό, στη δυτική άκρη της βουλγαρικής γραμμής."
+     "desc_en": "On 21 June the 3rd Division advances from Megali Vrysi towards Metalliko, at the western end of the Bulgarian line."
     },
     {
      "unit": "gr_cav",
@@ -2279,7 +2287,7 @@
        41.05
       ]
      ],
-     "desc_el": "Το ιππικό καταδιώκει από το Δαφνοχώρι μέσω Μεγάλης Βρύσης προς το Μεταλλικό, πίσω από τους Βουλγάρους που αδειάζουν τη γραμμή."
+     "desc_en": "The cavalry pursues from Dafnochori by way of Megali Vrysi towards Metalliko, behind the Bulgarians who are abandoning the line."
     },
     {
      "unit": "bg_2_3",
@@ -2290,7 +2298,7 @@
       "xirovrysi",
       "metaxochori"
      ],
-     "desc_el": "Μετά την αποτυχημένη αντεπίθεση η ταξιαρχία αφήνει τον λόφο του Αγίου Γεωργίου και το Κιλκίς και υποχωρεί προς την Ξηρόβρυση, καλυμμένη από οπισθοφυλακές με πυροβολικό."
+     "desc_en": "After the failed counter-attack the brigade leaves St George's Hill and Kilkis and retreats towards Xirovrysi, covered by rearguards with artillery."
     },
     {
      "unit": "bg_serres",
@@ -2300,7 +2308,7 @@
       "metalliko",
       "kalindria"
      ],
-     "desc_el": "Η Ταξιαρχία Σερρών εγκαταλείπει το Μεταλλικό και συμπτύσσεται βόρεια στην Καλίνδρια."
+     "desc_en": "The Serres Brigade abandons Metalliko and falls back north to Kalindria."
     }
    ],
    "lines": [],
@@ -2321,13 +2329,13 @@
   {
    "date_os": "1913-06-21",
    "time": "16:00",
-   "title_el": "Λαχανάς: η λόγχη στα υψώματα",
-   "text_el": "Στον Λαχανά 20–21 βουλγαρικά τάγματα με πέντε πυροβολαρχίες κρατούσαν μια ράχη επτά χιλιομέτρων. Από το βράδυ της 20ής η 1η Μεραρχία, με το 2ο Σύνταγμα από τον Βερτίσκο και το 4ο από τη Νικόπολη, και η 6η στα αριστερά της βρίσκονταν στα 800–1.000 μέτρα από τα χαρακώματα. Το πρωί της 21ης βουλγαρική αντεπίθεση χτύπησε το 5ο Σύνταγμα, αλλά ένα τάγμα του τη συγκράτησε. Το απόγευμα οι μεραρχίες εξόρμησαν με τη λόγχη. Στις 3.45 το 4ο και το 17ο Σύνταγμα πήραν το ύψωμα Προφήτης Ηλίας· στην έφοδο σκοτώθηκε ο διοικητής του 4ου, συνταγματάρχης Παπακυριαζής. Ως τις 4 οι εύζωνοι του Βελισσαρίου μπήκαν στον Λαχανά. Οι Βούλγαροι έφυγαν άτακτα, αφήνοντας 16 πυροβόλα και 500 αιχμαλώτους.",
+   "title_en": "Lachanas: the bayonet on the heights",
+   "text_en": "At Lachanas 20–21 Bulgarian battalions with five batteries held a ridge seven kilometres long. From the evening of the 20th the 1st Division, with the 2nd Regiment from Vertiskos and the 4th from Nikopoli, and the 6th on its left were 800–1,000 metres from the trenches. On the morning of the 21st a Bulgarian counter-attack struck the 5th Regiment, but one of its battalions held it. In the afternoon the divisions charged with the bayonet. At 3.45 the 4th and 17th Regiments took the Profitis Ilias height; the commander of the 4th, Colonel Papakyriazis, was killed in the assault. By 4 Velissariou's Evzones had entered Lachanas. The Bulgarians fled in disorder, leaving 16 guns and 500 prisoners.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Κωνσταντίνος)",
+     "name_en": "GHQ (Constantine)",
      "type": "hq",
      "echelon": "army",
      "at": "melissochori",
@@ -2336,7 +2344,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kalinovo",
@@ -2345,7 +2353,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "metalliko",
@@ -2354,7 +2362,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kilkis",
@@ -2363,7 +2371,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.892,
@@ -2373,7 +2381,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 22.9,
@@ -2383,7 +2391,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "lon": 22.8,
@@ -2393,7 +2401,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "paliokastro_lachanas",
@@ -2402,7 +2410,7 @@
     {
      "id": "gr_9evz",
      "side": "greek",
-     "name_el": "9ο Τάγμα Ευζώνων",
+     "name_en": "9th Evzone Bn",
      "type": "infantry",
      "echelon": "battalion",
      "at": "lachanas",
@@ -2411,7 +2419,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "profitis_ilias",
@@ -2420,7 +2428,7 @@
     {
      "id": "gr_5reg",
      "side": "greek",
-     "name_el": "5ο Σύνταγμα",
+     "name_en": "5th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 23.222,
@@ -2430,7 +2438,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.45,
@@ -2440,7 +2448,7 @@
     {
      "id": "bg_1_10",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 10ης Μερ.",
+     "name_en": "1st Bde, 10th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "evangelistria",
@@ -2449,7 +2457,7 @@
     {
      "id": "bg_drama",
      "side": "bulgarian",
-     "name_el": "Ταξ. Δράμας",
+     "name_en": "Drama Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 23.255,
@@ -2472,7 +2480,7 @@
        40.9608
       ]
      ],
-     "desc_el": "Το απόγευμα της 21ης Ιουνίου η 6η Μεραρχία εξορμά με τη λόγχη προς το Παλιόκαστρο του Λαχανά· το 17ο Σύνταγμά της, μαζί με το 4ο, παίρνει στις 3.45 τον Προφήτη Ηλία."
+     "desc_en": "On the afternoon of 21 June the 6th Division charges with the bayonet towards Paliokastro of Lachanas; its 17th Regiment, together with the 4th, takes Profitis Ilias at 3.45."
     },
     {
      "unit": "gr_9evz",
@@ -2488,7 +2496,7 @@
        40.9625
       ]
      ],
-     "desc_el": "Οι εύζωνοι του Βελισσαρίου κατεβαίνουν από τα υψώματα και ως τις 4 το απόγευμα μπαίνουν στον Λαχανά."
+     "desc_en": "Velissariou's Evzones come down from the heights and by 4 in the afternoon enter Lachanas."
     },
     {
      "unit": "gr_1div",
@@ -2504,7 +2512,7 @@
        40.9525
       ]
      ],
-     "desc_el": "Η 1η Μεραρχία εξορμά με τη λόγχη· στις 3.45 το 4ο Σύνταγμα παίρνει το ύψωμα Προφήτης Ηλίας, όπου σκοτώνεται ο διοικητής του, συνταγματάρχης Παπακυριαζής."
+     "desc_en": "The 1st Division charges with the bayonet; at 3.45 the 4th Regiment takes the Profitis Ilias height, where its commander, Colonel Papakyriazis, is killed."
     },
     {
      "unit": "bg_1_10",
@@ -2514,7 +2522,7 @@
       "lachanas",
       "evangelistria"
      ],
-     "desc_el": "Μετά την έφοδο του απογεύματος οι υπερασπιστές του Λαχανά φεύγουν άτακτα βόρεια προς την Ευαγγελίστρια· πίσω μένουν 16 πυροβόλα και 500 αιχμάλωτοι."
+     "desc_en": "After the afternoon assault the defenders of Lachanas flee in disorder north towards Evangelistria; 16 guns and 500 prisoners are left behind."
     },
     {
      "unit": "bg_drama",
@@ -2530,7 +2538,7 @@
        40.99
       ]
      ],
-     "desc_el": "Τα τμήματα της Ταξιαρχίας Δράμας εγκαταλείπουν τα υψώματα του Λαχανά και υποχωρούν βόρεια προς την Ευαγγελίστρια."
+     "desc_en": "The troops of the Drama Brigade abandon the Lachanas heights and retreat north towards Evangelistria."
     },
     {
      "unit": "gr_7div",
@@ -2546,7 +2554,7 @@
        40.95
       ]
      ],
-     "desc_el": "Στις 21 Ιουνίου η 7η Μεραρχία ξεκινά από τη Νιγρίτα βόρεια, κατά μήκος του Στρυμόνα, προς τη γέφυρα του Ορλιάκου."
+     "desc_en": "On 21 June the 7th Division sets out north from Nigrita, along the Struma, towards the Orliakos bridge."
     }
    ],
    "lines": [
@@ -2576,14 +2584,14 @@
   },
   {
    "date_os": "1913-06-22",
-   "time_el": "21–23 Ιουνίου",
-   "title_el": "Η υποχώρηση προς Δοϊράνη και Στρυμόνα",
-   "text_el": "Το απόγευμα της 21ης Ιουνίου η 10η Μεραρχία πήρε και τα υψώματα του Καλίνοβου. Η 2η βουλγαρική Στρατιά είχε κοπεί στα δύο. Η 3η Ταξιαρχία της 3ης Μεραρχίας, με ενισχύσεις από την 6η Μεραρχία, συμπτύχθηκε προς τη Δοϊράνη και τον δρόμο της Στρώμνιτσας· οι ταξιαρχίες του Κιλκίς και του Λαχανά τράβηξαν προς τον Στρυμόνα και τα στενά του Ρούπελ. Η 7η Μεραρχία έφτασε στη γέφυρα του Ορλιάκου πολύ αργά για να κλείσει τον δρόμο της υποχώρησης. Οι Έλληνες μέτρησαν 8.828 νεκρούς και τραυματίες, οι Βούλγαροι 6.971 και χιλιάδες αιχμαλώτους. Η 4η, η 2η, η 5η, η 3η και η 10η Μεραρχία καταδίωξαν προς τη Δοϊράνη, που έπεσε στις 23 Ιουνίου.",
+   "time_en": "21–23 June",
+   "title_en": "The retreat towards Doiran and the Struma",
+   "text_en": "On the afternoon of 21 June the 10th Division also took the Kalinovo heights. The Bulgarian 2nd Army had been cut in two. The 3rd Brigade of the 3rd Division, with reinforcements from the 6th Division, fell back towards Doiran and the Strumica road; the Kilkis and Lachanas brigades made for the Struma and the Rupel pass. The 7th Division reached the Orliakos bridge too late to close the line of retreat. The Greeks counted 8,828 killed and wounded, the Bulgarians 6,971 and thousands of prisoners. The 4th, 2nd, 5th, 3rd and 10th Divisions pursued towards Doiran, which fell on 23 June.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Κωνσταντίνος)",
+     "name_en": "GHQ (Constantine)",
      "type": "hq",
      "echelon": "army",
      "at": "melissochori",
@@ -2592,7 +2600,7 @@
     {
      "id": "gr_10div",
      "side": "greek",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kalinovo",
@@ -2601,7 +2609,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ταξ. Ιππικού",
+     "name_en": "Cavalry Bde",
      "type": "cavalry",
      "echelon": "brigade",
      "at": "cherso",
@@ -2610,7 +2618,7 @@
     {
      "id": "gr_3div",
      "side": "greek",
-     "name_el": "3η Μεραρχία",
+     "name_en": "3rd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "metalliko",
@@ -2619,7 +2627,7 @@
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "koromilia",
@@ -2628,7 +2636,7 @@
     {
      "id": "gr_4div",
      "side": "greek",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kilkis",
@@ -2637,7 +2645,7 @@
     {
      "id": "gr_2div",
      "side": "greek",
-     "name_el": "2η Μεραρχία",
+     "name_en": "2nd Division",
      "type": "infantry",
      "echelon": "division",
      "at": "terpyllos",
@@ -2646,7 +2654,7 @@
     {
      "id": "gr_6div",
      "side": "greek",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "lachanas",
@@ -2655,7 +2663,7 @@
     {
      "id": "gr_1div",
      "side": "greek",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.28,
@@ -2665,7 +2673,7 @@
     {
      "id": "gr_7div",
      "side": "greek",
-     "name_el": "7η Μεραρχία",
+     "name_en": "7th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 23.4,
@@ -2675,7 +2683,7 @@
     {
      "id": "bg_3_3",
      "side": "bulgarian",
-     "name_el": "3η Ταξ. 3ης Μερ.",
+     "name_en": "3rd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "star_dojran",
@@ -2684,7 +2692,7 @@
     {
      "id": "bg_2_6",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 6ης Μερ.",
+     "name_en": "2nd Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "gioktseli",
@@ -2693,7 +2701,7 @@
     {
      "id": "bg_2_3",
      "side": "bulgarian",
-     "name_el": "2η Ταξ. 3ης Μερ.",
+     "name_en": "2nd Bde, 3rd Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "dysoro",
@@ -2702,7 +2710,7 @@
     {
      "id": "bg_serres",
      "side": "bulgarian",
-     "name_el": "Ταξ. Σερρών",
+     "name_en": "Serres Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kalindria",
@@ -2711,7 +2719,7 @@
     {
      "id": "bg_1_10",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 10ης Μερ.",
+     "name_en": "1st Bde, 10th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 23.395,
@@ -2721,7 +2729,7 @@
     {
      "id": "bg_drama",
      "side": "bulgarian",
-     "name_el": "Ταξ. Δράμας",
+     "name_en": "Drama Bde",
      "type": "infantry",
      "echelon": "brigade",
      "at": "orliako_bridge",
@@ -2737,7 +2745,7 @@
       "gevgelija",
       "kalinovo"
      ],
-     "desc_el": "Το απόγευμα της 21ης Ιουνίου η 10η Μεραρχία ανεβαίνει από τη Γευγελή και παίρνει τα υψώματα του Καλίνοβου."
+     "desc_en": "On the afternoon of 21 June the 10th Division moves up from Gevgelija and takes the Kalinovo heights."
     },
     {
      "unit": "bg_3_3",
@@ -2749,7 +2757,7 @@
       "star_dojran",
       "strumica"
      ],
-     "desc_el": "Χωρίς τα υψώματα του Καλίνοβου, η ταξιαρχία συμπτύσσεται μέσω Γκιόκτσελη προς τη Δοϊράνη και τον δρόμο της Στρώμνιτσας, με ενισχύσεις από την 6η Μεραρχία."
+     "desc_en": "Without the Kalinovo heights, the brigade falls back by way of Gioktseli towards Doiran and the Strumica road, with reinforcements from the 6th Division."
     },
     {
      "unit": "bg_2_3",
@@ -2760,7 +2768,7 @@
       "metaxochori",
       "dysoro"
      ],
-     "desc_el": "Από την Ξηρόβρυση η ταξιαρχία του Κιλκίς τραβά μέσω Μεταξοχωρίου και Δύσωρου προς τον Στρυμόνα και τα στενά του Ρούπελ."
+     "desc_en": "From Xirovrysi the Kilkis brigade makes its way by Metaxochori and Dysoro towards the Struma and the Rupel pass."
     },
     {
      "unit": "bg_serres",
@@ -2770,7 +2778,7 @@
       "kalindria",
       "star_dojran"
      ],
-     "desc_el": "Η Ταξιαρχία Σερρών υποχωρεί από την Καλίνδρια βόρεια προς τη Δοϊράνη."
+     "desc_en": "The Serres Brigade retreats from Kalindria north towards Doiran."
     },
     {
      "unit": "bg_1_10",
@@ -2790,7 +2798,7 @@
        41.07
       ]
      ],
-     "desc_el": "Οι ηττημένοι του Λαχανά περνούν τον Στρυμόνα στη γέφυρα του Ορλιάκου, που την κρατούν ως το πρωί της 22ας τμήματα της Ταξιαρχίας Δράμας, και τραβούν προς το Ρούπελ."
+     "desc_en": "The defeated troops of Lachanas cross the Struma at the Orliakos bridge, which units of the Drama Brigade hold until the morning of the 22nd, and make for Rupel."
     },
     {
      "unit": "gr_2div",
@@ -2800,7 +2808,7 @@
       "kilkis",
       "terpyllos"
      ],
-     "desc_el": "Μετά την πτώση του Κιλκίς η 2η Μεραρχία καταδιώκει βορειοανατολικά ως την Τέρπυλλο (Κουρκούτ)."
+     "desc_en": "After the fall of Kilkis the 2nd Division pursues north-east as far as Terpyllos (Kourkout)."
     },
     {
      "unit": "gr_5div",
@@ -2810,7 +2818,7 @@
       "kilkis",
       "koromilia"
      ],
-     "desc_el": "Η 5η Μεραρχία καταδιώκει από το Κιλκίς βόρεια ως την Κορομηλιά, στον δρόμο προς τη Δοϊράνη."
+     "desc_en": "The 5th Division pursues from Kilkis north as far as Koromilia, on the road to Doiran."
     },
     {
      "unit": "gr_cav",
@@ -2820,7 +2828,7 @@
       "metalliko",
       "cherso"
      ],
-     "desc_el": "Το ιππικό καταδιώκει από το Μεταλλικό βόρεια ως το Χέρσο, πίσω από τα βουλγαρικά τμήματα που φεύγουν προς τη Δοϊράνη."
+     "desc_en": "The cavalry pursues from Metalliko north as far as Cherso, behind the Bulgarian troops fleeing towards Doiran."
     },
     {
      "unit": "gr_1div",
@@ -2836,7 +2844,7 @@
        41.0
       ]
      ],
-     "desc_el": "Η 1η Μεραρχία καταδιώκει από τον Λαχανά βόρεια προς την Ευαγγελίστρια και τον Στρυμόνα."
+     "desc_en": "The 1st Division pursues from Lachanas north towards Evangelistria and the Struma."
     },
     {
      "unit": "gr_7div",
@@ -2852,7 +2860,7 @@
        41.0404
       ]
      ],
-     "desc_el": "Η 7η Μεραρχία φτάνει στη γέφυρα του Ορλιάκου πολύ αργά για να κλείσει τον δρόμο της βουλγαρικής υποχώρησης."
+     "desc_en": "The 7th Division reaches the Orliakos bridge too late to close the line of the Bulgarian retreat."
     }
    ],
    "lines": [],
@@ -2874,15 +2882,15 @@
  ],
  "sources": [
   {
-   "title": "Στρατιωτική Ιστορία (stratistoria): Μάχη του Κιλκίς (20–21 Ιουν 1913), με βάση την ιστορία ΓΕΣ/ΔΙΣ",
+   "title": "Military History (stratistoria): Battle of Kilkis (20–21 June 1913), based on the history of the Hellenic Army General Staff / Army History Directorate",
    "url": "https://stratistoria.wordpress.com/1901-1950/1912-1913-valkanikoi-polemoi/b-valkanikos/1913-kilkis/"
   },
   {
-   "title": "Στρατιωτική Ιστορία (stratistoria): Μάχη Λαχανά (20–21 Ιουν 1913), με βάση την ιστορία ΓΕΣ/ΔΙΣ",
+   "title": "Military History (stratistoria): Battle of Lachanas (20–21 June 1913), based on the history of the Hellenic Army General Staff / Army History Directorate",
    "url": "https://stratistoria.wordpress.com/1901-1950/1912-1913-valkanikoi-polemoi/b-valkanikos/1913-lahana/"
   },
   {
-   "title": "Στρατιωτική Ιστορία (stratistoria): Β΄ Βαλκανικός πόλεμος (16 Ιουν–21 Ιουλ 1913): διάταξη, Θεσσαλονίκη, διαταγή επίθεσης 19 Ιουνίου",
+   "title": "Military History (stratistoria): Second Balkan War (16 June–21 July 1913): order of battle, Thessaloniki, attack order of 19 June",
    "url": "https://stratistoria.wordpress.com/1901-1950/1912-1913-valkanikoi-polemoi/b-valkanikos/"
   },
   {
@@ -2890,16 +2898,16 @@
    "url": "https://en.wikipedia.org/wiki/Battle_of_Kilkis%E2%80%93Lachanas"
   },
   {
-   "title": "Βικιπαίδεια: Μάχη Κιλκίς-Λαχανά",
-   "url": "https://el.wikipedia.org/wiki/Μάχη_Κιλκίς-Λαχανά"
+   "title": "Greek Wikipedia: Battle of Kilkis-Lachanas",
+   "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%AC%CF%87%CE%B7_%CE%9A%CE%B9%CE%BB%CE%BA%CE%AF%CF%82-%CE%9B%CE%B1%CF%87%CE%B1%CE%BD%CE%AC"
   },
   {
-   "title": "Уикипедия: Битка при Кукуш",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Кукуш"
+   "title": "Uikipediya: Bitka pri Kukush",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9A%D1%83%D0%BA%D1%83%D1%88"
   },
   {
-   "title": "Уикипедия: Битка при Лахна",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Лахна"
+   "title": "Uikipediya: Bitka pri Lahna",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9B%D0%B0%D1%85%D0%BD%D0%B0"
   },
   {
    "title": "Wikipedia: Second Balkan War order of battle: Bulgarian Army",
@@ -2910,7 +2918,7 @@
    "url": "https://en.wikipedia.org/wiki/Second_Army_(Bulgaria)"
   },
   {
-   "title": "Crawfurd Price, The Balkan Cockpit (1915), κεφάλαια για το Κιλκίς, τον Λαχανά και τη Θεσσαλονίκη",
+   "title": "Crawfurd Price, The Balkan Cockpit (1915), chapters on Kilkis, Lachanas and Thessaloniki",
    "url": "https://archive.org/stream/balkancockpitpol00pricuoft/balkancockpitpol00pricuoft_djvu.txt"
   },
   {
@@ -2918,195 +2926,193 @@
    "url": "https://archive.org/stream/greekstriumphan00trap/greekstriumphan00trap_djvu.txt"
   },
   {
-   "title": "Νάτσιος, «Ἡ Μάχη τοῦ Κιλκίς» (tsamantas.com)",
+   "title": "Natsios, \"The Battle of Kilkis\" (tsamantas.com)",
    "url": "https://www.tsamantas.com/index.php/%CE%B1%CF%80%CF%8C%CF%88%CE%B5%CE%B9%CF%82-%CE%BA%CE%B5%CE%AF%CE%BC%CE%B5%CE%BD%CE%B1-%CE%AC%CF%81%CE%B8%CF%81%CE%B1-%CE%B5%CF%80%CE%B9%CF%86%CF%85%CE%BB%CE%BB%CE%AF%CE%B4%CE%B5%CF%82/%E1%BC%A9-%CE%9C%CE%AC%CF%87%CE%B7-%CF%84%CE%BF%E1%BF%A6-%CE%9A%CE%B9%CE%BB%CE%BA%CE%AF%CF%82.html"
   },
   {
-   "title": "Πρακτορείο Orthodoxia: η απελευθέρωση της Νιγρίτας (20 Ιουνίου 1913) και η μάχη στο Σούλοβο",
+   "title": "Orthodoxia news agency: the liberation of Nigrita (20 June 1913) and the battle at Soulovo",
    "url": "https://www.orthodoxianewsagency.gr/pdf.php?id=437950"
   },
   {
-   "title": "Уикипедия: Кукуш (дем) και Лъгадина (дем), κατάλογοι οικισμών με τα παλιά τοπωνύμια",
-   "url": "https://bg.wikipedia.org/wiki/Кукуш_(дем)"
+   "title": "Bulgarian Wikipedia: Kukush (municipality) and Lagadina (municipality), lists of settlements with the old place names",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9A%D1%83%D0%BA%D1%83%D1%88_(%D0%B4%D0%B5%D0%BC)"
   },
   {
    "title": "Wikipedia (fr): Bataille de Kilkís",
-   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Kilkís"
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Kilk%C3%ADs"
   },
   {
    "title": "Vikipedi (tr): Kılkış-Langaza Muharebesi",
-   "url": "https://tr.wikipedia.org/wiki/Kılkış-Langaza_Muharebesi"
+   "url": "https://tr.wikipedia.org/wiki/K%C4%B1lk%C4%B1%C5%9F-Langaza_Muharebesi"
   }
  ],
- "date_notes": "Όλες οι πηγές δίνουν για τη μάχη 19–21 Ιουνίου π.η. (2–4 Ιουλίου ν.η.), σε συμφωνία με το events.json (w2_kilkis και w2_lachanas στις 21 Ιουνίου). Η γαλλική Βικιπαίδεια ξεκινά τη μάχη στις 30 Ιουνίου ν.η. (17 Ιουνίου π.η.), μαζί με τη βουλγαρική επίθεση. Το stratistoria (ΓΕΣ) τιτλοφορεί και τις δύο μάχες «20–21 Ιουνίου», επειδή στις 19 οι μεραρχίες πήραν μόνο τις προφυλακές. Η ώρα της πτώσης του Κιλκίς διαφέρει: 09:30 (ελληνική Βικιπαίδεια), 09:40 η σημαία (Νάτσιος), γύρω στις 10:00 (Price), 11:20 η είσοδος τάγματος του 22ου Συντάγματος (ΓΕΣ/stratistoria), μεσημέρι η βουλγαρική αποχώρηση (βουλγαρική Βικιπαίδεια). Λαχανάς: 15:00 η έφοδος (Price, αγγλική Βικιπαίδεια), 15:45 το ύψωμα Προφήτης Ηλίας και 16:00 το χωριό (ΓΕΣ). Θεσσαλονίκη: το τελεσίγραφο δίνεται στις 15:00 (ΓΕΣ/stratistoria), περίπου στις 16:30 (κάρτα) ή στις 16:40 (Price)· τα πυρά άρχισαν το βράδυ της 17ης και η παράδοση ολοκληρώθηκε στις 08:00 της 18ης, ενώ η σύνοψη της κάρτας w2_thessaloniki_garrison γράφει «στις 18 Ιουνίου». Νιγρίτα: είσοδος της 7ης Μεραρχίας στις 20 Ιουνίου (αγγλική Βικιπαίδεια, ΓΕΣ, Orthodoxia, όπως το r_w2_nigrita)· ο Price την εντάσσει στις 2 Ιουλίου ν.η. (19 Ιουνίου π.η.). Δοϊράνη: 23 Ιουνίου (ΓΕΣ/stratistoria· Price 6 Ιουλίου ν.η.), ενώ το w2_doiran τυπώνεται 22 Ιουνίου. Η στάση της ξενάγησης για το Κιλκίς στο tours.json χρονολογείται 20 Ιουνίου. Κανένα γεγονός δεν άλλαξε.",
- "notes": "Η αφήγηση βασίζεται στις σελίδες του stratistoria (ιστορία ΓΕΣ/ΔΙΣ) για τη διάταξη, τη διαταγή επίθεσης της 19ης Ιουνίου, την 5η Μεραρχία στο Κιλκίς και την 1η Μεραρχία στον Λαχανά. Ελέγχθηκε με την αγγλική, ελληνική και βουλγαρική Βικιπαίδεια, τον Price (που δίνει τις διαταγές και τα τοπωνύμια της εποχής) και, με επιφύλαξη, τον Trapmann. Ο Trapmann αναφέρει «βουλγαρική 14η Μεραρχία», που δεν υπάρχει στη βουλγαρική διάταξη μάχης, και δεν χρησιμοποιήθηκε. Παλιά ονόματα ταυτίστηκαν με τους καταλόγους οικισμών της βουλγαρικής Βικιπαίδειας: Γιάνες = Μεταλλικό, Σαρή Γκιόλ = Κρηστώνη, Σεκερλί = Ζαχαράτο, Στρέζοβο = Αργυρούπολη, Σαρή Κιόι = Ποταμιά, Αμπάρκιοϊ = Μάνδρες, Κουρκούτ = Τέρπυλλος, Μουτούλοβο = Μεταξοχώρι, Νέγκοβαν = Ξυλόπολη, Ορλιάκο = Στρυμονικό. Για τις άγκυρες του αιτήματος: το «Καλίνοβο» είναι τα υψώματα της 10ης Μεραρχίας βόρεια του Πολυκάστρου (στο χωριό Σουλτογιανναίικα), όχι λόφος του Κιλκίς. Το «Κουρκούτ» (Τέρπυλλος) είναι το σημείο όπου σταμάτησε η 2η Μεραρχία μετά τη μάχη. Η «Κρυσταλλοπηγή» διαβάστηκε ως Κρηστώνη, αφού η Κρυσταλλοπηγή βρίσκεται στη Φλώρινα. Στον Λαχανά πολέμησαν η 1η και η 6η Μεραρχία, όχι η 3η, που χτύπησε το Κιλκίς από τα δυτικά. Σχηματικά: η βουλγαρική οχυρωμένη γραμμή του Κιλκίς σχεδιάζεται μέσα από χωριά, συνδυάζοντας το ημικύκλιο Γιάνες–Σαρή Γκιόλ–Σεκερλί της βουλγαρικής Βικιπαίδειας με τις θέσεις Σαρή Κιόι–Στρέζοβο του Price. Σχηματικές είναι επίσης η γραμμή του Λαχανά, οι θέσεις των μεραρχιών στις 20–21 Ιουνίου, η αφετηρία της 7ης Μεραρχίας, οι θέσεις του ιππικού και οι διαδρομές υποχώρησης. Κατά προσέγγιση είναι το ύψωμα 480, το ύψωμα Προφήτης Ηλίας (στον λόφο του μνημείου της μάχης), τα υψώματα του Καλίνοβου, το Κάστρο και η γέφυρα του Ορλιάκου. Το Μαυρονέρι μπήκε ως σημείο της διαδρομής της 5ης Μεραρχίας: η ΓΕΣ τη στέλνει ανατολικά της Πικρολίμνης, ο Price δυτικά. Η Ταξιαρχία Σερρών σχεδιάζεται να φτάνει από την Καλίνδρια, κατά μήκος της σιδηροδρομικής γραμμής. Αποκλίσεις: στον Λαχανά πιάστηκαν 16 πυροβόλα και 500 αιχμάλωτοι (ΓΕΣ, αγγλική Βικιπαίδεια) ή 21 πυροβόλα και 3 πολυβόλα (Price). Η αγγλική Βικιπαίδεια λέει ότι η 7η Μεραρχία άργησε στη γέφυρα του Ορλιάκου, ενώ ο Price ότι έκοψε μέρος της φάλαγγας. Οι απώλειες της 1ης (1.354) και της 6ης Μεραρχίας (1.347) δίνουν τις 2.701 της κάρτας w2_lachanas. Σχετικές κάρτες: w2_lachanas και w2_thessaloniki_garrison.",
  "roster": {
   "gr_hq": {
-   "full_el": "Γενικό Στρατηγείο του ελληνικού στρατού",
-   "parent_el": "Ελληνική κυβέρνηση του πρωθυπουργού Ελευθερίου Βενιζέλου",
-   "commander_el": "Αρχιστράτηγος ο βασιλιάς Κωνσταντίνος· επιτελάρχης ο Συνταγματάρχης Βίκτωρ Δούσμανης",
-   "strength_el": "8 μεραρχίες και 1 ταξιαρχία ιππικού: 117.861 άνδρες, 176 πυροβόλα",
-   "origin_el": "Έδρα του η Θεσσαλονίκη· το πρωί της 19ης Ιουνίου μεταφέρθηκε στο Μελισσοχώρι, πίσω από το κέντρο της προέλασης.",
-   "role_el": "Στις 18 Ιουνίου διέταξε γενική αντεπίθεση σε όλο το μέτωπο. Στις 22 Ιουνίου χώρισε τον στρατό σε τρεις ομάδες για την καταδίωξη προς τη Δοϊράνη, τον Στρυμόνα και τον Νέστο."
+   "full_en": "General Headquarters of the Greek army",
+   "parent_en": "Greek government of Prime Minister Eleftherios Venizelos",
+   "commander_en": "Commander-in-Chief King Constantine; Chief of Staff Colonel Viktor Dousmanis",
+   "strength_en": "8 divisions and 1 cavalry brigade: 117,861 men, 176 guns",
+   "origin_en": "Based in Thessaloniki; on the morning of 19 June it moved to Melissochori, behind the centre of the advance.",
+   "role_en": "On 18 June it ordered a general counter-offensive along the whole front. On 22 June it divided the army into three groups for the pursuit towards Doiran, the Struma and the Nestos."
   },
   "gr_2div": {
-   "full_el": "2η Μεραρχία Πεζικού",
-   "parent_el": "Εφεδρεία της Στρατιάς στη Θεσσαλονίκη, απευθείας υπό το Γενικό Στρατηγείο",
-   "commander_el": "Υποστράτηγος Κωνσταντίνος Καλλάρης",
-   "strength_el": "3 συντάγματα πεζικού (κατά τη σύνθεση του 1912 το 1ο, το 3ο και το 7ο)",
-   "origin_el": "Μεραρχία με έδρα την Αθήνα· στον Α΄ Βαλκανικό πολέμησε στην Ήπειρο, στο Μπιζάνι. Τον Ιούνιο του 1913 ήταν εφεδρεία του στρατού στη Θεσσαλονίκη.",
-   "role_el": "Στις 17–18 Ιουνίου αφόπλισε τη βουλγαρική φρουρά της Θεσσαλονίκης και στις 19 πήρε τις Μάνδρες, όπου σκοτώθηκε ο ταγματάρχης Φωκίων Διαλέτης του 1ου Συντάγματος. Με τη νυχτερινή της επίθεση της 21ης Ιουνίου υπερφαλάγγισε από τα ανατολικά την άμυνα του Κιλκίς."
+   "full_en": "2nd Infantry Division",
+   "parent_en": "Army reserve in Thessaloniki, directly under General Headquarters",
+   "commander_en": "Major General Konstantinos Kallaris",
+   "strength_en": "3 infantry regiments (in the 1912 composition the 1st, 3rd and 7th)",
+   "origin_en": "A division based in Athens; in the First Balkan War it fought in Epirus, at Bizani. In June 1913 it was the army's reserve in Thessaloniki.",
+   "role_en": "On 17–18 June it disarmed the Bulgarian garrison of Thessaloniki and on the 19th took Mandres, where Major Fokion Dialetis of the 1st Regiment was killed. With its night attack of 21 June it outflanked the Kilkis defence from the east."
   },
   "gr_10div": {
-   "full_el": "10η Μεραρχία Πεζικού",
-   "parent_el": "Ελληνική Στρατιά (αρχιστράτηγος ο βασιλιάς Κωνσταντίνος)",
-   "commander_el": "Συνταγματάρχης Λεωνίδας Παρασκευόπουλος",
-   "strength_el": "8 τάγματα ευζώνων",
-   "origin_el": "Συγκροτήθηκε τον Μάρτιο του 1913 από ανεξάρτητα τμήματα ευζώνων και μονάδες του εσωτερικού. Τον Ιούνιο κρατούσε την αριστερή άκρη της γραμμής, στην Αξιούπολη και τη Γουμένισσα.",
-   "role_el": "Πέρασε τον Αξιό στο Πολύκαστρο, ξαναπήρε τη Γευγελή στις 20 Ιουνίου και το απόγευμα της 21ης τα υψώματα του Καλίνοβου. Συνέχισε την καταδίωξη προς τη Δοϊράνη."
+   "full_en": "10th Infantry Division",
+   "parent_en": "Greek Army (Commander-in-Chief King Constantine)",
+   "commander_en": "Colonel Leonidas Paraskevopoulos",
+   "strength_en": "8 Evzone battalions",
+   "origin_en": "Formed in March 1913 from independent Evzone units and units from the interior. In June it held the left end of the line, at Axioupoli and Goumenissa.",
+   "role_en": "It crossed the Vardar at Polykastro, retook Gevgelija on 20 June and on the afternoon of the 21st the Kalinovo heights. It continued the pursuit towards Doiran."
   },
   "gr_3div": {
-   "full_el": "3η Μεραρχία Πεζικού",
-   "parent_el": "Ελληνική Στρατιά (αρχιστράτηγος ο βασιλιάς Κωνσταντίνος)· ως την έναρξη του πολέμου σχημάτιζε με την 5η τμήμα στρατιάς υπό τον Δαμιανό",
-   "commander_el": "Υποστράτηγος Κωνσταντίνος Δαμιανός",
-   "strength_el": "3 συντάγματα πεζικού (κατά τη σύνθεση του 1912 το 6ο, το 10ο και το 12ο)",
-   "origin_el": "Μεραρχία με έδρα στην ειρήνη το Μεσολόγγι, υπό τον Δαμιανό από το 1911. Τον Ιούνιο του 1913 κρατούσε τον τομέα Αξιοχωρίου–Αγιονερίου· μαζί με την 5η αποτελούσε τμήμα στρατιάς υπό τον διοικητή της.",
-   "role_el": "Προχώρησε στο αριστερό της 5ης, μέσω Γυναικόκαστρου ως τη Μεγάλη Βρύση, και στις 21 Ιουνίου κινήθηκε προς το Μεταλλικό. Από τις 22 Ιουνίου ο Δαμιανός διοικούσε την αριστερή ομάδα, με την 3η και τη 10η Μεραρχία."
+   "full_en": "3rd Infantry Division",
+   "parent_en": "Greek Army (Commander-in-Chief King Constantine); until the outbreak of the war it formed with the 5th an army section under Damianos",
+   "commander_en": "Major General Konstantinos Damianos",
+   "strength_en": "3 infantry regiments (in the 1912 composition the 6th, 10th and 12th)",
+   "origin_en": "A division based in peacetime at Missolonghi, under Damianos from 1911. In June 1913 it held the Axiochori–Agioneri sector; together with the 5th it formed an army section under its commander.",
+   "role_en": "It advanced on the left of the 5th, by way of Gynaikokastro as far as Megali Vrysi, and on 21 June moved towards Metalliko. From 22 June Damianos commanded the left group, with the 3rd and 10th Divisions."
   },
   "gr_5div": {
-   "full_el": "5η Μεραρχία Πεζικού",
-   "parent_el": "Ελληνική Στρατιά (αρχιστράτηγος ο βασιλιάς Κωνσταντίνος)· ως την έναρξη του πολέμου σχημάτιζε με την 3η τμήμα στρατιάς υπό τον Δαμιανό",
-   "commander_el": "Συνταγματάρχης Στέφανος Γεννάδης",
-   "strength_el": "Στο Κιλκίς το 16ο και το 22ο Σύνταγμα και δύο τάγματα του 23ου",
-   "origin_el": "Συγκροτήθηκε τον Σεπτέμβριο του 1912 στα Φάρσαλα. Τον Ιούνιο του 1913 κρατούσε τον τομέα Νέας Φιλαδέλφειας–Μεγάλης Μεσημβρίας–Ξηροχωρίου.",
-   "role_el": "Προχώρησε στον γυμνό κάμπο προς το κέντρο της θέσης του Κιλκίς και στις 20 Ιουνίου πήρε τον σταθμό της Κρηστώνης. Τάγμα του 22ου Συντάγματος μπήκε πρώτο στο Κιλκίς· η μεραρχία είχε τις βαρύτερες απώλειες, 2.123 νεκρούς και τραυματίες."
+   "full_en": "5th Infantry Division",
+   "parent_en": "Greek Army (Commander-in-Chief King Constantine); until the outbreak of the war it formed with the 3rd an army section under Damianos",
+   "commander_en": "Colonel Stefanos Gennadis",
+   "strength_en": "At Kilkis the 16th and 22nd Regiments and two battalions of the 23rd",
+   "origin_en": "Formed in September 1912 at Farsala. In June 1913 it held the Nea Filadelfeia–Megali Mesimvria–Xirochori sector.",
+   "role_en": "It advanced across the bare plain towards the centre of the Kilkis position and on 20 June took Kristoni station. A battalion of the 22nd Regiment was the first into Kilkis; the division had the heaviest losses, 2,123 killed and wounded."
   },
   "gr_4div": {
-   "full_el": "4η Μεραρχία Πεζικού",
-   "parent_el": "Ελληνική Στρατιά (αρχιστράτηγος ο βασιλιάς Κωνσταντίνος)",
-   "commander_el": "Υποστράτηγος Κωνσταντίνος Μοσχόπουλος",
-   "strength_el": "Ανάμεσα στα συντάγματά της το 8ο και το 9ο",
-   "origin_el": "Συγκροτήθηκε το 1912 στο Ναύπλιο· πολέμησε στη Μακεδονία και ύστερα στην Ήπειρο, στο Μπιζάνι. Τον Ιούνιο του 1913 κρατούσε τον τομέα Μελισσοχωρίου–Πουρναριού.",
-   "role_el": "Πέρασε τον Γαλλικό στο ομώνυμο χωριό και χτύπησε από την Κολχίδα τα νότια χαρακώματα του Κιλκίς. Στις 20 Ιουνίου σκοτώθηκε ο διοικητής του 8ου Συντάγματος, συνταγματάρχης Αν. Καμπάνης."
+   "full_en": "4th Infantry Division",
+   "parent_en": "Greek Army (Commander-in-Chief King Constantine)",
+   "commander_en": "Major General Konstantinos Moschopoulos",
+   "strength_en": "Among its regiments the 8th and 9th",
+   "origin_en": "Formed in 1912 at Nafplio; it fought in Macedonia and later in Epirus, at Bizani. In June 1913 it held the Melissochori–Pournari sector.",
+   "role_en": "It crossed the Gallikos at the village of the same name and attacked the southern trenches of Kilkis from Kolchida. On 20 June the commander of the 8th Regiment, Colonel An. Kampanis, was killed."
   },
   "gr_6div": {
-   "full_el": "6η Μεραρχία Πεζικού",
-   "parent_el": "Ελληνική Στρατιά (αρχιστράτηγος ο βασιλιάς Κωνσταντίνος)",
-   "commander_el": "Συνταγματάρχης Νικόλαος Δελαγραμμάτικας",
-   "strength_el": "Ανάμεσα στις μονάδες της το 17ο Σύνταγμα και το 1ο Σύνταγμα Ευζώνων, με το 8ο και το 9ο Τάγμα Ευζώνων",
-   "origin_el": "Συγκροτήθηκε στην επιστράτευση του 1912 και πολέμησε στην Ήπειρο, στο Μπιζάνι. Τον Ιούνιο του 1913 κρατούσε τον τομέα Λαγυνών–Λητής–Ασβεστοχωρίου.",
-   "role_el": "Στις 19 Ιουνίου πήρε το ύψωμα 480 και το Γερμανικό, χάνοντας περίπου 530 άνδρες· εκεί σκοτώθηκε ο ταγματάρχης Γ. Ιατρίδης του 8ου Τάγματος Ευζώνων. Στις 21 Ιουνίου το 17ο Σύνταγμά της και οι εύζωνοι του Βελισσαρίου πήραν τον Προφήτη Ηλία και τον Λαχανά."
+   "full_en": "6th Infantry Division",
+   "parent_en": "Greek Army (Commander-in-Chief King Constantine)",
+   "commander_en": "Colonel Nikolaos Delagrammatikas",
+   "strength_en": "Among its units the 17th Regiment and the 1st Evzone Regiment, with the 8th and 9th Evzone Battalions",
+   "origin_en": "Formed at the 1912 mobilisation and fought in Epirus, at Bizani. In June 1913 it held the Lagyna–Liti–Asvestochori sector.",
+   "role_en": "On 19 June it took Height 480 and Germaniko, losing about 530 men; Major G. Iatridis of the 8th Evzone Battalion was killed there. On 21 June its 17th Regiment and Velissariou's Evzones took Profitis Ilias and Lachanas."
   },
   "gr_1div": {
-   "full_el": "1η Μεραρχία Πεζικού",
-   "parent_el": "Ελληνική Στρατιά (αρχιστράτηγος ο βασιλιάς Κωνσταντίνος)",
-   "commander_el": "Υποστράτηγος Εμμανουήλ Μανουσογιαννάκης",
-   "strength_el": "2ο, 4ο και 5ο Σύνταγμα",
-   "origin_el": "Η παλαιότερη μεραρχία του στρατού, με έδρα στην ειρήνη τη Λάρισα. Τον Ιούνιο του 1913 κρατούσε τον τομέα ανάμεσα στις λίμνες Λαγκαδά και Βόλβη.",
-   "role_el": "Στις 19 Ιουνίου πήρε την Όσσα και τον Βερτίσκο με έξι πυροβόλα. Στις 21 Ιουνίου το 4ο Σύνταγμά της, μαζί με το 17ο, πήρε τον Προφήτη Ηλία, όπου σκοτώθηκε ο διοικητής του, συνταγματάρχης Ιωάννης Παπακυριαζής. Από τις 23 Ιουνίου ο Μανουσογιαννάκης διοικούσε τμήμα στρατιάς με την 1η, την 6η και την 7η Μεραρχία."
+   "full_en": "1st Infantry Division",
+   "parent_en": "Greek Army (Commander-in-Chief King Constantine)",
+   "commander_en": "Major General Emmanouil Manousogiannakis",
+   "strength_en": "2nd, 4th and 5th Regiments",
+   "origin_en": "The army's oldest division, based in peacetime at Larissa. In June 1913 it held the sector between Lakes Lagkadas and Volvi.",
+   "role_en": "On 19 June it took Ossa and Vertiskos with six guns. On 21 June its 4th Regiment, together with the 17th, took Profitis Ilias, where its commander, Colonel Ioannis Papakyriazis, was killed. From 23 June Manousogiannakis commanded an army section with the 1st, 6th and 7th Divisions."
   },
   "gr_7div": {
-   "full_el": "7η Μεραρχία Πεζικού",
-   "parent_el": "Ελληνική Στρατιά (αρχιστράτηγος ο βασιλιάς Κωνσταντίνος)",
-   "commander_el": "Συνταγματάρχης Ναπολέων Σωτήλης",
-   "strength_el": "3 συντάγματα πεζικού (κατά τη σύνθεση του 1912 το 19ο, το 20ό και το 21ο)",
-   "origin_el": "Νέα μεραρχία του 1912, υπό τον Σωτήλη από τις 28 Οκτωβρίου 1912. Φύλαγε τη γραμμή από τη Βόλβη ως τις εκβολές του Στρυμόνα και το Παγγαίο, όπου τον Μάιο είχε πολεμήσει στον Αγγίτη.",
-   "role_el": "Στις 17 Ιουνίου έχασε τη Νιγρίτα· με το 20ό Σύνταγμα διέλυσε τρία βουλγαρικά τάγματα στο Σούλοβο και στις 20 Ιουνίου μπήκε ξανά στη Νιγρίτα. Έφτασε στη γέφυρα του Ορλιάκου πολύ αργά για να κλείσει τον δρόμο της βουλγαρικής υποχώρησης."
+   "full_en": "7th Infantry Division",
+   "parent_en": "Greek Army (Commander-in-Chief King Constantine)",
+   "commander_en": "Colonel Napoleon Sotilis",
+   "strength_en": "3 infantry regiments (in the 1912 composition the 19th, 20th and 21st)",
+   "origin_en": "A new division of 1912, under Sotilis from 28 October 1912. It guarded the line from Volvi to the mouth of the Struma and the Pangaion, where in May it had fought on the Angitis.",
+   "role_en": "On 17 June it lost Nigrita; with the 20th Regiment it broke up three Bulgarian battalions at Soulovo and on 20 June re-entered Nigrita. It reached the Orliakos bridge too late to close the line of the Bulgarian retreat."
   },
   "gr_cav": {
-   "full_el": "Ταξιαρχία Ιππικού",
-   "parent_el": "Εφεδρεία της Στρατιάς, απευθείας υπό το Γενικό Στρατηγείο",
-   "commander_el": "Συνταγματάρχης Ζαχαρόπουλος",
-   "strength_el": "Μέρος των περίπου 1.000 ιππέων του ελληνικού στρατού στη Μακεδονία (κατά την ελληνική επίσημη ιστορία)",
-   "origin_el": "Πριν από τη μάχη στάθμευε στη Σίνδο, ως εφεδρεία του στρατού.",
-   "role_el": "Κινήθηκε στο αριστερό της προέλασης ως το Δαφνοχώρι και ανέφερε τα τρένα με την Ταξιαρχία Σερρών. Μετά την πτώση του Κιλκίς καταδίωξε μέσω Μεταλλικού ως το Χέρσο."
+   "full_en": "Cavalry Brigade",
+   "parent_en": "Army reserve, directly under General Headquarters",
+   "commander_en": "Colonel Zacharopoulos",
+   "strength_en": "Part of the Greek army's approximately 1,000 cavalrymen in Macedonia (according to the Greek official history)",
+   "origin_en": "Before the battle it was stationed at Sindos, as army reserve.",
+   "role_en": "It moved on the left of the advance as far as Dafnochori and reported the trains carrying the Serres Brigade. After the fall of Kilkis it pursued by way of Metalliko as far as Cherso."
   },
   "bg_garrison": {
-   "full_el": "Βουλγαρική φρουρά της Θεσσαλονίκης",
-   "parent_el": "14ο Μακεδονικό Σύνταγμα Πεζικού της 7ης Μεραρχίας Ρίλας",
-   "commander_el": "Ταγματάρχης Βελιζάρ Λαζάροφ, διοικητής του τάγματος της φρουράς· στην πόλη ήταν και ο Υποστράτηγος Χριστοφόρ Χεσαπτσίεφ, που πιάστηκε κι αυτός αιχμάλωτος",
-   "strength_el": "2 τάγματα κατά την ελληνική επίσημη ιστορία· κατά τον Πράις πάνω από 1.300 επίλεκτοι άνδρες",
-   "origin_el": "Έμενε στην πόλη από το φθινόπωρο του 1912, όταν μπήκαν σε αυτήν βουλγαρικά τμήματα αμέσως μετά τους Έλληνες.",
-   "role_el": "Δεν δέχτηκε το τελεσίγραφο του Καλλάρη και πολέμησε από τα κτίρια που κρατούσε, στην παραλία, στη λεωφόρο Χαμιδιέ και γύρω από την Αγία Σοφία. Ως το πρωί της 18ης Ιουνίου παραδόθηκε: αιχμαλωτίστηκαν 19 αξιωματικοί, 1.260 στρατιώτες και 80 κομιτατζήδες."
+   "full_en": "Bulgarian garrison of Thessaloniki",
+   "parent_en": "14th Macedonian Infantry Regiment of the 7th Rila Division",
+   "commander_en": "Major Velizar Lazarov, commander of the garrison battalion; also in the city was Major General Hristofor Hesapchiev, who was likewise taken prisoner",
+   "strength_en": "2 battalions according to the Greek official history; according to Price more than 1,300 picked men",
+   "origin_en": "It had remained in the city since the autumn of 1912, when Bulgarian troops entered it immediately after the Greeks.",
+   "role_en": "It did not accept Kallaris's ultimatum and fought from the buildings it held, on the waterfront, on Hamidiye Boulevard and around Hagia Sophia. By the morning of 18 June it had surrendered: 19 officers, 1,260 soldiers and 80 komitadjis were taken prisoner."
   },
   "bg_3_3": {
-   "full_el": "3η Ταξιαρχία της 3ης Βαλκανικής Μεραρχίας Πεζικού",
-   "parent_el": "3η Βαλκανική Μεραρχία (Υποστράτηγος Ιβάν Σαράφοφ), 2η Στρατιά",
-   "commander_el": "Συνταγματάρχης Κονσταντίν Καβαρναλίεφ",
-   "strength_el": "2 συντάγματα (κατά τη βουλγαρική διάταξη μάχης το 41ο και το 42ο)",
-   "origin_el": "Η 3η Μεραρχία, με έδρα στην ειρήνη το Σλίβεν, πολέμησε στον Α΄ Βαλκανικό στη Θράκη (Λοζενγκράντ, Τσατάλτζα, Αδριανούπολη) και πέρασε το 1913 στη Μακεδονία. Η ταξιαρχία κρατούσε τα υψώματα του Καλίνοβου, πάνω από το Πολύκαστρο.",
-   "role_el": "Τη νύχτα 16/17 Ιουνίου έδιωξε τους Σέρβους από τη Γευγελή. Το 41ο Σύνταγμα κράτησε επί τρεις μέρες τα στενά του Καλίνοβου απέναντι στη 10η Μεραρχία· στις 21 Ιουνίου η ταξιαρχία συμπτύχθηκε προς τη Δοϊράνη."
+   "full_en": "3rd Brigade of the 3rd Balkan Infantry Division",
+   "parent_en": "3rd Balkan Division (Major General Ivan Sarafov), 2nd Army",
+   "commander_en": "Colonel Konstantin Kavarnaliev",
+   "strength_en": "2 regiments (according to the Bulgarian order of battle the 41st and 42nd)",
+   "origin_en": "The 3rd Division, based in peacetime at Sliven, fought in Thrace in the First Balkan War (Lozengrad, Çatalca, Adrianople) and moved to Macedonia in 1913. The brigade held the Kalinovo heights, above Polykastro.",
+   "role_en": "On the night of 16/17 June it drove the Serbs out of Gevgelija. The 41st Regiment held the Kalinovo pass for three days against the 10th Division; on 21 June the brigade fell back towards Doiran."
   },
   "bg_2_3": {
-   "full_el": "2η Ταξιαρχία της 3ης Βαλκανικής Μεραρχίας Πεζικού",
-   "parent_el": "3η Βαλκανική Μεραρχία (Υποστράτηγος Ιβάν Σαράφοφ), 2η Στρατιά",
-   "commander_el": "Συνταγματάρχης Νικολά Ριμπάροφ",
-   "strength_el": "29ο Σύνταγμα (Γιάμπολ) και 32ο Σύνταγμα (Ζαγόρας): 8 τάγματα με πυροβολαρχίες",
-   "origin_el": "Ήρθε με την 3η Μεραρχία από τη Θράκη το 1913 και οχύρωσε το Κιλκίς, όπου ήταν και το στρατηγείο της μεραρχίας.",
-   "role_el": "Κράτησε τα χαρακώματα γύρω από το Κιλκίς, ενισχυμένη από την Ταξιαρχία Σερρών. Στις 21 Ιουνίου, υπερφαλαγγισμένη από τα ανατολικά, εγκατέλειψε την πόλη και υποχώρησε προς τον Στρυμόνα· οι βουλγαρικές απώλειες στο Κιλκίς ξεπέρασαν τις 3.200."
+   "full_en": "2nd Brigade of the 3rd Balkan Infantry Division",
+   "parent_en": "3rd Balkan Division (Major General Ivan Sarafov), 2nd Army",
+   "commander_en": "Colonel Nikola Ribarov",
+   "strength_en": "29th Regiment (Yambol) and 32nd Regiment (Zagora): 8 battalions with batteries",
+   "origin_en": "It came with the 3rd Division from Thrace in 1913 and fortified Kilkis, where the divisional headquarters also lay.",
+   "role_en": "It held the trenches around Kilkis, reinforced by the Serres Brigade. On 21 June, outflanked from the east, it abandoned the town and retreated towards the Struma; Bulgarian losses at Kilkis exceeded 3,200."
   },
   "bg_1_10": {
-   "full_el": "1η Ταξιαρχία της 10ης Μεραρχίας Πεζικού",
-   "parent_el": "10η Μεραρχία, 2η Στρατιά",
-   "strength_el": "16ο Σύνταγμα (Λόβετς) και 25ο Σύνταγμα (Ντραγκομάν): 8 τάγματα με 3 πυροβολαρχίες· το 25ο είχε στην αρχή του πολέμου 65 αξιωματικούς και 3.964 άνδρες",
-   "origin_el": "Μεταφέρθηκε το 1913 στη Μακεδονία· τον Ιούνιο κρατούσε μια θέση 7 χιλιομέτρων στο ύψωμα 480 και στο Γερμανικό (Κλέπε), μπροστά στον Λαχανά.",
-   "role_el": "Στις 19 Ιουνίου έχασε το ύψωμα 480 και το Γερμανικό και συμπτύχθηκε στη ράχη του Λαχανά. Με ενισχύσεις από την Ταξιαρχία Δράμας κράτησε ως το απόγευμα της 21ης και ύστερα υποχώρησε άτακτα προς τη γέφυρα του Ορλιάκου και το Ρούπελ."
+   "full_en": "1st Brigade of the 10th Infantry Division",
+   "parent_en": "10th Division, 2nd Army",
+   "strength_en": "16th Regiment (Lovech) and 25th Regiment (Dragoman): 8 battalions with 3 batteries; at the start of the war the 25th had 65 officers and 3,964 men",
+   "origin_en": "Transferred to Macedonia in 1913; in June it held a 7-kilometre position on Height 480 and at Germaniko (Klepe), in front of Lachanas.",
+   "role_en": "On 19 June it lost Height 480 and Germaniko and fell back to the Lachanas ridge. With reinforcements from the Drama Brigade it held until the afternoon of the 21st and then retreated in disorder towards the Orliakos bridge and Rupel."
   },
   "bg_drama": {
-   "full_el": "Ταξιαρχία Δράμας",
-   "parent_el": "2η Στρατιά",
-   "strength_el": "69ο και 70ό Σύνταγμα, 8 τάγματα",
-   "origin_el": "Συγκροτήθηκε τον Απρίλιο του 1913 στις Σέρρες, με πυρήνα τάγματα του 51ου και του 52ου Συντάγματος και νεοσύλλεκτους από τις νέες περιοχές. Κρατούσε τον τομέα Σοχού–Νιγρίτας.",
-   "role_el": "Έστειλε ενισχύσεις στη ράχη του Λαχανά και υποχώρησε μαζί με τους υπερασπιστές της. Το 69ο Σύνταγμα και δύο τάγματα του 70ού κάλυψαν την υποχώρηση στη γέφυρα του Ορλιάκου ως το πρωί της 22ας Ιουνίου."
+   "full_en": "Drama Brigade",
+   "parent_en": "2nd Army",
+   "strength_en": "69th and 70th Regiments, 8 battalions",
+   "origin_en": "Formed in April 1913 at Serres, around a nucleus of battalions of the 51st and 52nd Regiments and recruits from the new territories. It held the Sochos–Nigrita sector.",
+   "role_en": "It sent reinforcements to the Lachanas ridge and retreated together with its defenders. The 69th Regiment and two battalions of the 70th covered the retreat at the Orliakos bridge until the morning of 22 June."
   },
   "bg_nigrita": {
-   "full_el": "Βουλγαρικά τμήματα του τομέα της Νιγρίτας",
-   "parent_el": "Τομέας Σοχού–Νιγρίτας, που κρατούσε η Ταξιαρχία Δράμας",
-   "strength_el": "Τμήματα της Ταξιαρχίας Δράμας· τρία τάγματα διαλύθηκαν στο Σούλοβο, και ένα επιτελείο συντάγματος με ένα τάγμα παραδόθηκε με 10 αξιωματικούς και 1.500 άνδρες",
-   "origin_el": "Η Ταξιαρχία Δράμας σχηματίστηκε τον Απρίλιο του 1913 στις Σέρρες· κατά την ελληνική επίσημη ιστορία ήταν τοπική μονάδα με λίγη εκπαίδευση.",
-   "role_el": "Πήραν τη Νιγρίτα στις 17 Ιουνίου και κατέβηκαν ως το Σούλοβο (Σκεπαστό), όπου το 20ό Σύνταγμα της 7ης Μεραρχίας διέλυσε τρία τάγματα. Στις 20 Ιουνίου παραδόθηκε στη Νιγρίτα ένα επιτελείο συντάγματος με 1.500 άνδρες."
+   "full_en": "Bulgarian troops of the Nigrita sector",
+   "parent_en": "Sochos–Nigrita sector, held by the Drama Brigade",
+   "strength_en": "Units of the Drama Brigade; three battalions were broken up at Soulovo, and a regimental staff with one battalion surrendered with 10 officers and 1,500 men",
+   "origin_en": "The Drama Brigade was formed in April 1913 at Serres; according to the Greek official history it was a local unit with little training.",
+   "role_en": "They took Nigrita on 17 June and came down as far as Soulovo (Skepasto), where the 20th Regiment of the 7th Division broke up three battalions. On 20 June a regimental staff surrendered at Nigrita with 1,500 men."
   },
   "gr_crete": {
-   "parent_el": "Κρητική Χωροφυλακή (κατά την αγγλική Βικιπαίδεια)",
-   "origin_el": "Κατά την αγγλική Βικιπαίδεια, η Κρητική Χωροφυλακή είχε μεταφερθεί σχεδόν ολόκληρη στη Θεσσαλονίκη από τον Οκτώβριο του 1912 και στις 17 Ιουνίου 1913 πήρε διαταγή να πιάσει τα μικρά βουλγαρικά τμήματα της πόλης, ενώ τα μεγαλύτερα τα ανέλαβε η 2η Μεραρχία. Τμήμα της, του Χατζηιωάννου, συνέλαβε τη φρουρά του βουλγαρικού ταχυδρομείου, όπου ο Πράις βάζει τους Κρήτες να χτυπούν.",
-   "role_el": "Πολέμησε μαζί με χωροφύλακες γύρω από τα κτίρια της βουλγαρικής φρουράς. Στην Αγία Σοφία οι αμυνόμενοι ύψωσαν λευκή σημαία και ύστερα πυροβόλησαν· σκοτώθηκαν τρεις Κρητικοί."
+   "parent_en": "Cretan Gendarmerie (according to the English Wikipedia)",
+   "origin_en": "According to the English Wikipedia, almost the whole of the Cretan Gendarmerie had been transferred to Thessaloniki from October 1912 and on 17 June 1913 was ordered to seize the small Bulgarian detachments in the city, while the larger ones were dealt with by the 2nd Division. A detachment of it, under Chatziioannou, arrested the guard of the Bulgarian post office, where Price has the Cretans attacking.",
+   "role_en": "It fought alongside gendarmes around the buildings of the Bulgarian garrison. At Hagia Sophia the defenders raised a white flag and then opened fire; three Cretans were killed."
   },
   "bg_sofia": {
-   "full_el": "Βουλγαρικό φυλάκιο στην Αγία Σοφία",
-   "parent_el": "Βουλγαρική φρουρά της Θεσσαλονίκης",
-   "strength_el": "≈ 20 άνδρες (κατά τον Πράις)",
-   "origin_el": "Μέρος της βουλγαρικής φρουράς της Θεσσαλονίκης, που κρατούσε κτίρια στη λεωφόρο Χαμιδιέ και γύρω από την Αγία Σοφία, όπου ήταν και το βουλγαρικό φρουραρχείο (κατά τη βουλγαρική Βικιπαίδεια).",
-   "role_el": "Ύψωσε λευκή σημαία και ύστερα πυροβόλησε τους Κρητικούς που πλησίαζαν. Χωροφύλακες κατέλαβαν το κτίριο με έφοδο και οι υπερασπιστές του σκοτώθηκαν."
+   "full_en": "Bulgarian post at Hagia Sophia",
+   "parent_en": "Bulgarian garrison of Thessaloniki",
+   "strength_en": "≈ 20 men (according to Price)",
+   "origin_en": "Part of the Bulgarian garrison of Thessaloniki, which held buildings on Hamidiye Boulevard and around Hagia Sophia, where the Bulgarian garrison headquarters also lay (according to the Bulgarian Wikipedia).",
+   "role_en": "It raised a white flag and then fired on the approaching Cretans. Gendarmes took the building by storm and its defenders were killed."
   },
   "bg_serres": {
-   "full_el": "Ταξιαρχία Σερρών",
-   "parent_el": "2η Στρατιά",
-   "strength_el": "67ο και 68ο Σύνταγμα",
-   "origin_el": "Συγκροτήθηκε τον Μάρτιο του 1913 με τοπική στρατολογία: το 67ο Σύνταγμα στις Σέρρες, από τάγμα του 14ου, και το 68ο στην Καβάλα, από τάγμα του 41ου. Ήταν στη βόρεια πλευρά του Παγγαίου και στις 18 Ιουνίου άρχισε να επιβιβάζεται σε τρένα για το Κιλκίς.",
-   "role_el": "Έφτασε με τρένα από τον Στρυμόνα και στις 20 Ιουνίου ενίσχυσε τη γραμμή στο Μεταλλικό. Μετά την πτώση του Κιλκίς υποχώρησε μέσω Καλίνδριας προς τη Δοϊράνη."
+   "full_en": "Serres Brigade",
+   "parent_en": "2nd Army",
+   "strength_en": "67th and 68th Regiments",
+   "origin_en": "Formed in March 1913 by local recruitment: the 67th Regiment at Serres, from a battalion of the 14th, and the 68th at Kavala, from a battalion of the 41st. It was on the northern side of the Pangaion and on 18 June began entraining for Kilkis.",
+   "role_en": "It arrived by train from the Struma and on 20 June reinforced the line at Metalliko. After the fall of Kilkis it retreated by way of Kalindria towards Doiran."
   },
   "gr_9evz": {
-   "full_el": "9ο Τάγμα Ευζώνων",
-   "parent_el": "1ο Σύνταγμα Ευζώνων, 6η Μεραρχία",
-   "commander_el": "Ταγματάρχης Ιωάννης Βελισσαρίου",
-   "strength_el": "≈ 1.000 άνδρες (η κανονική σύνθεση ενός τάγματος)",
-   "origin_el": "Πολέμησε στον Α΄ Βαλκανικό στην Ήπειρο, στο Μπιζάνι. Στη μάχη του Λαχανά το 1ο Σύνταγμα Ευζώνων ενεργούσε με την 6η Μεραρχία.",
-   "role_el": "Στις 21 Ιουνίου εφόρμησε από τα υψώματα και ως τις 4 το απόγευμα μπήκε στον Λαχανά. Ο Βελισσαρίου σκοτώθηκε λίγες εβδομάδες αργότερα, στις 13 Ιουλίου, στο ύψωμα 1378 κοντά στην Τζουμαγιά."
+   "full_en": "9th Evzone Bn",
+   "parent_en": "1st Evzone Regiment, 6th Division",
+   "commander_en": "Major Ioannis Velissariou",
+   "strength_en": "≈ 1,000 men (the standard establishment of a battalion)",
+   "origin_en": "Fought in Epirus in the First Balkan War, at Bizani. At the battle of Lachanas the 1st Evzone Regiment operated with the 6th Division.",
+   "role_en": "On 21 June it charged from the heights and by 4 in the afternoon entered Lachanas. Velissariou was killed a few weeks later, on 13 July, on Height 1378 near Dzhumaya."
   },
   "gr_5reg": {
-   "full_el": "5ο Σύνταγμα Πεζικού",
-   "parent_el": "1η Μεραρχία",
-   "strength_el": "3 τάγματα",
-   "origin_el": "Σύνταγμα της 1ης Μεραρχίας, που τον Ιούνιο του 1913 κρατούσε τον τομέα ανάμεσα στις λίμνες Λαγκαδά και Βόλβη· στις 19 Ιουνίου η μεραρχία πήρε την Όσσα και τον Βερτίσκο.",
-   "role_el": "Ήταν εφεδρεία της μεραρχίας μπροστά στον Λαχανά. Το πρωί της 21ης Ιουνίου η βουλγαρική αντεπίθεση απώθησε το 1ο Τάγμα του κοντά στην Κυδωνιά· ο διοικητής του συντάγματος αντεπιτέθηκε με το 2ο Τάγμα και συγκράτησε την πίεση."
+   "full_en": "5th Infantry Regiment",
+   "parent_en": "1st Division",
+   "strength_en": "3 battalions",
+   "origin_en": "A regiment of the 1st Division, which in June 1913 held the sector between Lakes Lagkadas and Volvi; on 19 June the division took Ossa and Vertiskos.",
+   "role_en": "It was the divisional reserve before Lachanas. On the morning of 21 June the Bulgarian counter-attack pushed back its 1st Battalion near Kydonia; the regimental commander counter-attacked with the 2nd Battalion and contained the pressure."
   },
   "bg_2_6": {
-   "full_el": "2η Ταξιαρχία της 6ης Μεραρχίας Πεζικού (Βιδινίου)",
-   "parent_el": "6η Μεραρχία, εφεδρεία του βουλγαρικού στρατού",
-   "commander_el": "Συνταγματάρχης Χρίστο Πάκοφ",
-   "strength_el": "35ο Σύνταγμα (Βράτσας) και 36ο Σύνταγμα (Κοζλοντούι)",
-   "origin_el": "Βρισκόταν πίσω από το σερβικό μέτωπο, στην περιοχή Σούσεβο–Ζλέεβο κοντά στο Ιστίπ· στις 19–20 Ιουνίου πήρε διαταγή να κινηθεί προς τη Δοϊράνη.",
-   "role_el": "Τα πρώτα της τμήματα ενίσχυσαν την 3η Ταξιαρχία της 3ης Μεραρχίας στον δρόμο της Δοϊράνης· ολόκληρη η ταξιαρχία έφτασε εκεί στις 23 Ιουνίου."
+   "full_en": "2nd Brigade of the 6th (Vidin) Infantry Division",
+   "parent_en": "6th Division, reserve of the Bulgarian army",
+   "commander_en": "Colonel Hristo Pakov",
+   "strength_en": "35th Regiment (Vratsa) and 36th Regiment (Kozloduy)",
+   "origin_en": "It was behind the Serbian front, in the Sushevo–Zleovo area near Štip; on 19–20 June it was ordered to move towards Doiran.",
+   "role_en": "Its leading units reinforced the 3rd Brigade of the 3rd Division on the Doiran road; the whole brigade arrived there on 23 June."
   }
  }
 }

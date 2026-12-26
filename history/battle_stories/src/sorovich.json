@@ -1,8 +1,8 @@
 {
  "id": "sorovich",
- "title_el": "Σόροβιτς: η καταστροφή της 5ης Μεραρχίας",
- "subtitle_el": "Δυτική Μακεδονία · 21–24 Οκτωβρίου 1912",
- "cover_el": "Τον Οκτώβριο του 1912, ενώ ο ελληνικός στρατός έτρεχε προς τη Θεσσαλονίκη, η μοναχική 5η Μεραρχία που κάλυπτε το αριστερό του πλευρό προχώρησε από την Κοζάνη ως τη Μπάνιτσα και έπεσε πάνω στο οθωμανικό ΣΤ΄ Σώμα, που υποχωρούσε από τους Σέρβους. Κράτησε δύο μέρες στο Σόροβιτς, αλλά ένας αιφνιδιασμός με πολυβόλα τα ξημερώματα της 24ης Οκτωβρίου τη διέλυσε. Η ήττα, από τις λίγες οθωμανικές νίκες του πολέμου, καθυστέρησε την ελληνική προέλαση στη Δυτική Μακεδονία και άφησε το Μοναστήρι στους Σέρβους.",
+ "title_en": "Sorovich: the disaster of the 5th Division",
+ "subtitle_en": "Western Macedonia · 21–24 October 1912",
+ "cover_en": "In October 1912, while the Greek army was racing towards Thessaloniki, the lone 5th Division covering its left flank advanced from Kozani as far as Banitsa and ran into the Ottoman VI Corps, which was retreating from the Serbs. It held for two days at Sorovich, but a surprise attack with machine guns at daybreak on 24 October broke it up. The defeat, one of the few Ottoman victories of the war, delayed the Greek advance in Western Macedonia and left Monastir to the Serbs.",
  "war": 1,
  "event_ids": [
   "w1_kozani",
@@ -13,27 +13,28 @@
  "sides": [
   {
    "key": "greek",
-   "name_el": "5η Μεραρχία",
-   "commander_el": "Συνταγματάρχης Δημήτριος Ματθαιόπουλος"
+   "name_en": "5th Division",
+   "commander_en": "Colonel Dimitrios Matthaiopoulos"
   },
   {
    "key": "turkish",
-   "name_el": "ΣΤ΄ Σώμα της Στρατιάς του Βαρδάρη",
-   "commander_el": "Τζαβίτ πασάς"
+   "name_en": "VI Corps of the Vardar Army",
+   "commander_en": "Djavid Pasha"
   }
  ],
  "places": [
   {
    "id": "kozani",
-   "name_el": "Κοζάνη",
+   "name_en": "Kozani",
    "kind": "town",
    "lon": 21.789,
    "lat": 40.3007,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 536
   },
   {
    "id": "mavrodentri",
-   "name_el": "Μαυροδένδρι",
+   "name_en": "Mavrodendri",
    "kind": "village",
    "lon": 21.7727,
    "lat": 40.382,
@@ -41,7 +42,7 @@
   },
   {
    "id": "komanos",
-   "name_el": "Κόμανος",
+   "name_en": "Komanos",
    "kind": "village",
    "lon": 21.7631,
    "lat": 40.455,
@@ -49,7 +50,7 @@
   },
   {
    "id": "ptolemaida",
-   "name_el": "Πτολεμαΐδα (Καϊλάρια)",
+   "name_en": "Ptolemaida (Kailaria)",
    "kind": "town",
    "lon": 21.6786,
    "lat": 40.5147,
@@ -57,7 +58,7 @@
   },
   {
    "id": "perdikkas",
-   "name_el": "Περδίκκας (Ναλμπάνκιοϊ)",
+   "name_en": "Perdikkas (Nalbankioi)",
    "kind": "village",
    "lon": 21.6969,
    "lat": 40.5619,
@@ -65,7 +66,7 @@
   },
   {
    "id": "filotas",
-   "name_el": "Φιλώτας (Τσαλτζιλάρ)",
+   "name_en": "Filotas (Tsaltzilar)",
    "kind": "village",
    "lon": 21.7075,
    "lat": 40.6247,
@@ -73,7 +74,7 @@
   },
   {
    "id": "levaia",
-   "name_el": "Λεβαία (Έλλεβη)",
+   "name_en": "Levaia (Ellevi)",
    "kind": "village",
    "lon": 21.7025,
    "lat": 40.6467,
@@ -81,7 +82,7 @@
   },
   {
    "id": "sotiras",
-   "name_el": "Σωτήρας (Σώτερ)",
+   "name_en": "Sotiras (Soter)",
    "kind": "village",
    "lon": 21.6652,
    "lat": 40.674,
@@ -89,15 +90,16 @@
   },
   {
    "id": "amyntaio",
-   "name_el": "Σόροβιτς (Αμύνταιο)",
+   "name_en": "Sorovich",
    "kind": "town",
    "lon": 21.6797,
    "lat": 40.6897,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 532
   },
   {
    "id": "rodonas",
-   "name_el": "Ροδώνας (Γκιούλεντς)",
+   "name_en": "Rodonas (Giulents)",
    "kind": "village",
    "lon": 21.6314,
    "lat": 40.6628,
@@ -105,16 +107,16 @@
   },
   {
    "id": "height_640",
-   "name_el": "Ύψωμα 640",
+   "name_en": "Height 640",
    "kind": "hill",
    "lon": 21.647,
    "lat": 40.667,
-   "src": "εκτίμηση από την περιγραφή: ΒΑ του Ροδώνα, ΝΔ του Σωτήρα",
+   "src": "estimate from the description: NE of Rodonas, SW of Sotiras",
    "approx": true
   },
   {
    "id": "fanos",
-   "name_el": "Φανός (Σπάντσι)",
+   "name_en": "Fanos (Spantsi)",
    "kind": "village",
    "lon": 21.6015,
    "lat": 40.6738,
@@ -122,7 +124,7 @@
   },
   {
    "id": "xino_nero",
-   "name_el": "Ξινό Νερό (Εξί Σου)",
+   "name_en": "Xino Nero (Ekshi Su)",
    "kind": "village",
    "lon": 21.6233,
    "lat": 40.6892,
@@ -130,16 +132,16 @@
   },
   {
    "id": "anemodarto",
-   "name_el": "Ύψωμα Ανεμόδαρτο",
+   "name_en": "Anemodarto height",
    "kind": "hill",
    "lon": 21.6,
    "lat": 40.705,
-   "src": "εκτίμηση: αιολικό πάρκο Ανεμόδαρτο (gem.wiki) και κορυφή 1009 μ. ΒΔ του Ξινού Νερού (osm)",
+   "src": "estimate: Anemodarto wind farm (gem.wiki) and 1009 m peak NW of Xino Nero (osm)",
    "approx": true
   },
   {
    "id": "lake_chimaditida",
-   "name_el": "Λίμνη Χειμαδίτιδα (έλος Ρούντνικ)",
+   "name_en": "Lake Cheimaditida (Rudnik marsh)",
    "kind": "lake",
    "lon": 21.5671,
    "lat": 40.5956,
@@ -147,7 +149,7 @@
   },
   {
    "id": "petres",
-   "name_el": "Πέτρες (Πέτερσκο)",
+   "name_en": "Petres (Petersko)",
    "kind": "village",
    "lon": 21.6708,
    "lat": 40.7283,
@@ -155,7 +157,7 @@
   },
   {
    "id": "lake_petron",
-   "name_el": "Λίμνη Πετρών",
+   "name_en": "Lake Petron",
    "kind": "lake",
    "lon": 21.6994,
    "lat": 40.7269,
@@ -163,7 +165,7 @@
   },
   {
    "id": "lake_vegoritida",
-   "name_el": "Λίμνη Βεγορίτιδα (Οστρόβου)",
+   "name_en": "Lake Vegoritida (Ostrovo)",
    "kind": "lake",
    "lon": 21.7892,
    "lat": 40.7606,
@@ -171,7 +173,7 @@
   },
   {
    "id": "kirli_derven",
-   "name_el": "Στενά Κλειδιού (Κιρλί Δερβέν)",
+   "name_en": "Kleidi pass (Kirli Derven)",
    "kind": "pass",
    "lon": 21.6293,
    "lat": 40.7474,
@@ -179,7 +181,7 @@
   },
   {
    "id": "vevi",
-   "name_el": "Μπάνιτσα (Βεύη)",
+   "name_en": "Banitsa (Vevi)",
    "kind": "village",
    "lon": 21.6167,
    "lat": 40.7667,
@@ -187,7 +189,7 @@
   },
   {
    "id": "vevi_station",
-   "name_el": "Σταθμός Μπάνιτσας",
+   "name_en": "Banitsa station",
    "kind": "rail",
    "lon": 21.5707,
    "lat": 40.7732,
@@ -195,16 +197,16 @@
   },
   {
    "id": "profitis_ilias",
-   "name_el": "Υψώματα Προφήτη Ηλία",
+   "name_en": "Profitis Ilias heights",
    "kind": "hill",
    "lon": 21.6253,
    "lat": 40.783,
-   "src": "osm (κορυφή 850 μ. ΒΑ της Βεύης· ταύτιση αβέβαιη)",
+   "src": "osm (850 m peak NE of Vevi; identification uncertain)",
    "approx": true
   },
   {
    "id": "lofoi",
-   "name_el": "Ζαπύρδανη (Λόφοι)",
+   "name_en": "Zapyrdani (Lofoi)",
    "kind": "village",
    "lon": 21.5883,
    "lat": 40.795,
@@ -212,7 +214,7 @@
   },
   {
    "id": "neochoraki",
-   "name_el": "Νεοχωράκι (Νεοκάζι)",
+   "name_en": "Neochoraki (Neokazi)",
    "kind": "village",
    "lon": 21.5433,
    "lat": 40.8267,
@@ -220,7 +222,7 @@
   },
   {
    "id": "armenochori",
-   "name_el": "Αρμενοχώρι",
+   "name_en": "Armenochori",
    "kind": "village",
    "lon": 21.4608,
    "lat": 40.8017,
@@ -228,7 +230,7 @@
   },
   {
    "id": "flampouro",
-   "name_el": "Νεγοβάνη (Φλάμπουρο)",
+   "name_en": "Negovani (Flampouro)",
    "kind": "village",
    "lon": 21.5219,
    "lat": 40.7058,
@@ -236,23 +238,25 @@
   },
   {
    "id": "florina",
-   "name_el": "Φλώρινα",
+   "name_en": "Florina",
    "kind": "town",
    "lon": 21.4089,
    "lat": 40.7828,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 526
   },
   {
    "id": "monastir",
-   "name_el": "Μοναστήρι (Μπίτολα)",
+   "name_en": "Monastir",
    "kind": "town",
    "lon": 21.3347,
    "lat": 41.0319,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 524
   },
   {
    "id": "drosopigi",
-   "name_el": "Μπελκαμένη (Δροσοπηγή)",
+   "name_en": "Belkameni (Drosopigi)",
    "kind": "village",
    "lon": 21.4542,
    "lat": 40.6892,
@@ -260,7 +264,7 @@
   },
   {
    "id": "kleisoura",
-   "name_el": "Κλεισούρα",
+   "name_en": "Kleisoura",
    "kind": "village",
    "lon": 21.4694,
    "lat": 40.5358,
@@ -270,14 +274,14 @@
  "steps": [
   {
    "date_os": "1912-10-18",
-   "time_el": "15–18 Οκτωβρίου",
-   "title_el": "Από την Κοζάνη στο Σόροβιτς",
-   "text_el": "Ενώ ο όγκος του ελληνικού στρατού στρεφόταν ανατολικά, προς τα Γιαννιτσά και τη Θεσσαλονίκη, η 5η Μεραρχία του συνταγματάρχη Δημητρίου Ματθαιόπουλου (16ο, 22ο και 23ο Σύνταγμα, 20 πυροβόλα, μία ίλη ιππικού) κάλυπτε το αριστερό πλευρό, προχωρώντας βόρεια από την Κοζάνη. Στις 15 Οκτωβρίου μπήκε στα Καϊλάρια (Πτολεμαΐδα) και στις 16 διέλυσε στο Ναλμπάνκιοϊ (Περδίκκα) την αποδυναμωμένη οθωμανική 18η Μεραρχία, περίπου 1.800 άνδρες, που υποχώρησε προς το Κιρλί Δερβέν. Στις 18 Οκτωβρίου, κινούμενη δυτικά της λίμνης του Οστρόβου (Βεγορίτιδα), κατέλαβε το Σόροβιτς (Αμύνταιο). Στο δρόμο άφησε ισχυρά αποσπάσματα να φρουρούν τα μουσουλμανικά χωριά, και η μάχιμη δύναμή της έπεσε στους 7.000 περίπου άνδρες.",
+   "time_en": "15–18 October",
+   "title_en": "From Kozani to Sorovich",
+   "text_en": "While the bulk of the Greek army was turning east, towards Giannitsa and Thessaloniki, the 5th Division of Colonel Dimitrios Matthaiopoulos (16th, 22nd and 23rd Regiments, 20 guns, one squadron of cavalry) covered the left flank, advancing north from Kozani. On 15 October it entered Kailaria (Ptolemaida) and on the 16th at Nalbankioi (Perdikkas) it broke up the weakened Ottoman 18th Division, about 1,800 men, which retreated towards Kirli Derven. On 18 October, moving west of Lake Ostrovo (Vegoritida), it captured Sorovich. On the way it left strong detachments to guard the Muslim villages, and its fighting strength fell to about 7,000 men.",
    "units": [
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "amyntaio",
@@ -286,7 +290,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ίλη Ιππικού",
+     "name_en": "Cav. squadron",
      "type": "cavalry",
      "echelon": "detachment",
      "at": "sotiras",
@@ -295,7 +299,7 @@
     {
      "id": "gr_vill",
      "side": "greek",
-     "name_el": "Φρουρές χωριών",
+     "name_en": "Village garrisons",
      "type": "infantry",
      "echelon": "detachment",
      "at": "ptolemaida",
@@ -304,7 +308,7 @@
     {
      "id": "gr_kozani",
      "side": "greek",
-     "name_el": "Φρουρά Κοζάνης",
+     "name_en": "Kozani garrison",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kozani",
@@ -313,7 +317,7 @@
     {
      "id": "tr_18div",
      "side": "turkish",
-     "name_el": "18η Μεραρχία",
+     "name_en": "18th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kirli_derven",
@@ -334,7 +338,7 @@
       "filotas",
       "amyntaio"
      ],
-     "desc_el": "Από την Κοζάνη η μεραρχία προχώρησε βόρεια: στις 15 Οκτωβρίου μπήκε στα Καϊλάρια, στις 16 διέλυσε την 18η Μεραρχία στο Ναλμπάνκιοϊ και στις 18 κατέλαβε το Σόροβιτς."
+     "desc_en": "From Kozani the division advanced north: on 15 October it entered Kailaria, on the 16th it broke up the 18th Division at Nalbankioi and on the 18th captured Sorovich."
     },
     {
      "unit": "tr_18div",
@@ -346,7 +350,7 @@
       "amyntaio",
       "kirli_derven"
      ],
-     "desc_el": "Διαλυμένη στο Ναλμπάνκιοϊ στις 16 Οκτωβρίου, η 18η Μεραρχία υποχώρησε από τον Φιλώτα και το Σόροβιτς προς το Κιρλί Δερβέν."
+     "desc_en": "Broken at Nalbankioi on 16 October, the 18th Division retreated by way of Filotas and Sorovich towards Kirli Derven."
     }
    ],
    "lines": [],
@@ -383,14 +387,14 @@
   },
   {
    "date_os": "1912-10-20",
-   "time_el": "19–20 Οκτωβρίου",
-   "title_el": "Μέσα από το Κιρλί Δερβέν ως τη Μπάνιτσα",
-   "text_el": "Στις 19 Οκτωβρίου η μεραρχία πέρασε, ύστερα από σύντομη συμπλοκή, τα στενά του Κλειδιού (Κιρλί Δερβέν), ανάμεσα στη λίμνη Πετρών και στον κάμπο της Φλώρινας, και έφτασε στη Μπάνιτσα (Βεύη). Στις 20 η εμπροσθοφυλακή της απώθησε μικρό οθωμανικό τμήμα στη Νεγοβάνη (Φλάμπουρο). Ο Ματθαιόπουλος, χωρίς ιππικό για αναγνώριση, έκρινε ότι ο εχθρός ήταν αδύναμος· πρώτα πήρε θέσεις άμυνας στα υψώματα του Προφήτη Ηλία, βορειοανατολικά της Μπάνιτσας, και στα υψώματα του Κιρλί Δερβέν. Στην πραγματικότητα το οθωμανικό ΣΤ΄ Σώμα του Τζαβίτ πασά, που υποχωρούσε μπροστά στους Σέρβους, συγκεντρωνόταν από το Μοναστήρι στη Φλώρινα, στο Αρμενοχώρι και στο Νεοχωράκι, λίγα χιλιόμετρα δυτικά.",
+   "time_en": "19–20 October",
+   "title_en": "Through Kirli Derven to Banitsa",
+   "text_en": "On 19 October the division passed, after a brief engagement, through the Kleidi pass (Kirli Derven), between Lake Petron and the plain of Florina, and reached Banitsa (Vevi). On the 20th its advance guard drove back a small Ottoman unit at Negovani (Flampouro). Matthaiopoulos, with no cavalry for reconnaissance, judged that the enemy was weak; first he took up defensive positions on the Profitis Ilias heights, north-east of Banitsa, and on the heights of Kirli Derven. In reality the Ottoman VI Corps of Djavid Pasha, retreating before the Serbs, was concentrating from Monastir at Florina, Armenochori and Neochoraki, a few kilometres to the west.",
    "units": [
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "vevi",
@@ -399,7 +403,7 @@
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Ματθαιόπουλος)",
+     "name_en": "HQ (Matthaiopoulos)",
      "type": "hq",
      "echelon": "division",
      "at": "vevi",
@@ -408,7 +412,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ίλη Ιππικού",
+     "name_en": "Cav. squadron",
      "type": "cavalry",
      "echelon": "detachment",
      "at": "vevi",
@@ -417,7 +421,7 @@
     {
      "id": "gr_adv",
      "side": "greek",
-     "name_el": "Εμπροσθοφυλακή",
+     "name_en": "Advance guard",
      "type": "infantry",
      "echelon": "detachment",
      "at": "flampouro",
@@ -426,7 +430,7 @@
     {
      "id": "tr_6corps",
      "side": "turkish",
-     "name_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
+     "name_en": "VI Corps (Djavid Pasha)",
      "type": "hq",
      "echelon": "corps",
      "at": "florina",
@@ -435,7 +439,7 @@
     {
      "id": "tr_18div",
      "side": "turkish",
-     "name_el": "18η Μεραρχία",
+     "name_en": "18th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "neochoraki",
@@ -444,7 +448,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Μοναστηρίου",
+     "name_en": "Monastir Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "armenochori",
@@ -462,7 +466,7 @@
       "kirli_derven",
       "vevi"
      ],
-     "desc_el": "Στις 19 Οκτωβρίου πέρασε, ύστερα από σύντομη συμπλοκή, τα στενά του Κιρλί Δερβέν πλάι στις Πέτρες και έφτασε στη Μπάνιτσα (Βεύη)."
+     "desc_en": "On 19 October it passed, after a brief engagement, through the Kirli Derven pass past Petres and reached Banitsa (Vevi)."
     },
     {
      "unit": "gr_adv",
@@ -472,7 +476,7 @@
       "vevi",
       "flampouro"
      ],
-     "desc_el": "Στις 20 Οκτωβρίου η εμπροσθοφυλακή προχώρησε δυτικά από τη Μπάνιτσα και απώθησε μικρό οθωμανικό τμήμα στη Νεγοβάνη (Φλάμπουρο)."
+     "desc_en": "On 20 October the advance guard advanced west from Banitsa and drove back a small Ottoman unit at Negovani (Flampouro)."
     },
     {
      "unit": "tr_18div",
@@ -483,7 +487,7 @@
       "lofoi",
       "neochoraki"
      ],
-     "desc_el": "Η 18η Μεραρχία τραβήχτηκε από το Κιρλί Δερβέν δυτικά, μέσω Ζαπύρδανης, στο Νεοχωράκι."
+     "desc_en": "The 18th Division drew back from Kirli Derven westwards, by way of Zapyrdani, to Neochoraki."
     },
     {
      "unit": "tr_6corps",
@@ -493,7 +497,7 @@
       "monastir",
       "florina"
      ],
-     "desc_el": "Υποχωρώντας μπροστά στους Σέρβους, το ΣΤ΄ Σώμα συγκεντρωνόταν από το Μοναστήρι στη Φλώρινα, στο Αρμενοχώρι και στο Νεοχωράκι."
+     "desc_en": "Retreating before the Serbs, VI Corps was concentrating from Monastir at Florina, Armenochori and Neochoraki."
     }
    ],
    "lines": [
@@ -547,13 +551,13 @@
   {
    "date_os": "1912-10-21",
    "time": "11:00",
-   "title_el": "Η προέλαση προς τη Φλώρινα και το χτύπημα στη Ζαπύρδανη",
-   "text_el": "Το πρωί της 21ης Οκτωβρίου ο Ματθαιόπουλος άλλαξε γνώμη και διέταξε προέλαση προς τη Φλώρινα και το Μοναστήρι. Στις 10.30 η μεραρχία ξεκίνησε σε τρεις φάλαγγες. Η δεξιά σταμάτησε βόρεια της Ζαπύρδανης (Λόφοι) και στις 11 δέχτηκε επίθεση από την οθωμανική 18η Μεραρχία, που είχε φτάσει με τον σιδηρόδρομο από το Μοναστήρι· απειλούμενη με κύκλωση, διαλύθηκε και έτρεξε μέσα από τον κάμπο προς τη Μπάνιτσα. Η αριστερή φάλαγγα, που θα χτυπούσε τη Φλώρινα από τα νότια, σκόρπισε κοντά στη Νεγοβάνη μπροστά στην Εφεδρική Μεραρχία Μοναστηρίου. Οι ελληνικές επιθέσεις στα πλευρά του εχθρού, στη Ζαπύρδανη και στον σταθμό της Μπάνιτσας, απέτυχαν.",
+   "title_en": "The advance towards Florina and the blow at Zapyrdani",
+   "text_en": "On the morning of 21 October Matthaiopoulos changed his mind and ordered an advance towards Florina and Monastir. At 10.30 the division set out in three columns. The right one halted north of Zapyrdani (Lofoi) and at 11 was attacked by the Ottoman 18th Division, which had arrived by rail from Monastir; threatened with encirclement, it broke up and ran across the plain towards Banitsa. The left column, which was to strike Florina from the south, scattered near Negovani before the Monastir Reserve Division. The Greek attacks on the enemy's flanks, at Zapyrdani and at Banitsa station, failed.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Ματθαιόπουλος)",
+     "name_en": "HQ (Matthaiopoulos)",
      "type": "hq",
      "echelon": "division",
      "at": "vevi",
@@ -562,7 +566,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ίλη Ιππικού",
+     "name_en": "Cav. squadron",
      "type": "cavalry",
      "echelon": "detachment",
      "at": "vevi",
@@ -571,7 +575,7 @@
     {
      "id": "gr_col_r",
      "side": "greek",
-     "name_el": "Δεξιά φάλαγγα",
+     "name_en": "Right column",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 21.5905,
@@ -581,7 +585,7 @@
     {
      "id": "gr_col_c",
      "side": "greek",
-     "name_el": "Κεντρική φάλαγγα",
+     "name_en": "Centre column",
      "type": "infantry",
      "echelon": "detachment",
      "at": "vevi_station",
@@ -590,7 +594,7 @@
     {
      "id": "gr_col_l",
      "side": "greek",
-     "name_el": "Αριστερή φάλαγγα",
+     "name_en": "Left column",
      "type": "infantry",
      "echelon": "detachment",
      "at": "flampouro",
@@ -599,7 +603,7 @@
     {
      "id": "tr_18div",
      "side": "turkish",
-     "name_el": "18η Μεραρχία",
+     "name_en": "18th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.574,
@@ -609,7 +613,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Μοναστηρίου",
+     "name_en": "Monastir Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.478,
@@ -619,7 +623,7 @@
     {
      "id": "tr_6corps",
      "side": "turkish",
-     "name_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
+     "name_en": "VI Corps (Djavid Pasha)",
      "type": "hq",
      "echelon": "corps",
      "at": "florina",
@@ -641,7 +645,7 @@
        40.8025
       ]
      ],
-     "desc_el": "Στις 10:30 η δεξιά φάλαγγα ξεκίνησε από τη Μπάνιτσα και σταμάτησε βόρεια της Ζαπύρδανης (Λόφοι)."
+     "desc_en": "At 10:30 the right column set out from Banitsa and halted north of Zapyrdani (Lofoi)."
     },
     {
      "unit": "tr_18div",
@@ -657,7 +661,7 @@
        40.8025
       ]
      ],
-     "desc_el": "Φτάνοντας με τον σιδηρόδρομο από το Μοναστήρι, η 18η Μεραρχία επιτέθηκε στις 11:00 από το Νεοχωράκι στη δεξιά φάλαγγα στη Ζαπύρδανη."
+     "desc_en": "Arriving by rail from Monastir, the 18th Division attacked the right column at Zapyrdani at 11:00 from Neochoraki."
     },
     {
      "unit": "gr_col_r",
@@ -677,7 +681,7 @@
        40.7667
       ]
      ],
-     "desc_el": "Απειλούμενη με κύκλωση, η φάλαγγα διαλύθηκε και έτρεξε μέσα από τον κάμπο πίσω στη Μπάνιτσα."
+     "desc_en": "Threatened with encirclement, the column broke up and ran across the plain back to Banitsa."
     },
     {
      "unit": "gr_col_c",
@@ -687,7 +691,7 @@
       "vevi",
       "vevi_station"
      ],
-     "desc_el": "Η κεντρική φάλαγγα χτύπησε από τη Μπάνιτσα προς τον σιδηροδρομικό σταθμό, στο πλευρό του εχθρού, χωρίς επιτυχία."
+     "desc_en": "The centre column struck from Banitsa towards the railway station, on the enemy's flank, without success."
     },
     {
      "unit": "gr_col_l",
@@ -703,7 +707,7 @@
        40.748
       ]
      ],
-     "desc_el": "Η αριστερή φάλαγγα κινήθηκε από τη Νεγοβάνη προς το Αρμενοχώρι, για να χτυπήσει τη Φλώρινα από τα νότια."
+     "desc_en": "The left column moved from Negovani towards Armenochori, to strike Florina from the south."
     },
     {
      "unit": "tr_redif",
@@ -713,7 +717,7 @@
       "florina",
       "flampouro"
      ],
-     "desc_el": "Η Εφεδρική Μεραρχία Μοναστηρίου βγήκε από τη Φλώρινα και σκόρπισε την αριστερή ελληνική φάλαγγα κοντά στη Νεγοβάνη."
+     "desc_en": "The Monastir Reserve Division came out of Florina and scattered the left Greek column near Negovani."
     }
    ],
    "lines": [],
@@ -760,13 +764,13 @@
   {
    "date_os": "1912-10-21",
    "time": "18:00",
-   "title_el": "Νυχτερινή σύμπτυξη στο Σόροβιτς",
-   "text_el": "Στις 6 το απόγευμα, με τους άνδρες εξαντλημένους και εκτεθειμένους στα πυρά μέσα στον κάμπο, ο Ματθαιόπουλος διέταξε σύμπτυξη. Η μεραρχία ξαναπέρασε το Κιρλί Δερβέν και στρατοπέδευσε στο Σόροβιτς, δίπλα στη λίμνη Πετρών: περίπου 7.000 πεζοί βορειοανατολικά της κωμόπολης, τα 20 πυροβόλα στον Σωτήρα (Σώτερ) και οι 80 ιππείς στο Γκιούλεντς (Ροδώνας), στο αριστερό. Τρία τάγματα κάλυψης έμειναν στα υψώματα πάνω από τα στενά. Πίσω τους η Μπάνιτσα καιγόταν. Ένα τάγμα της αριστερής φάλαγγας αποκόπηκε στη Νεγοβάνη και ζητούσε μάταια διαταγές. Η 18η Μεραρχία προχώρησε ως τη Μπάνιτσα.",
+   "title_en": "Night withdrawal to Sorovich",
+   "text_en": "At 6 in the afternoon, with the men exhausted and exposed to fire on the plain, Matthaiopoulos ordered a withdrawal. The division passed back through Kirli Derven and encamped at Sorovich, beside Lake Petron: about 7,000 infantry north-east of the small town, the 20 guns at Sotiras (Soter) and the 80 troopers at Giulents (Rodonas), on the left. Three covering battalions remained on the heights above the pass. Behind them Banitsa was burning. One battalion of the left column was cut off at Negovani and asked in vain for orders. The 18th Division advanced as far as Banitsa.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Ματθαιόπουλος)",
+     "name_en": "HQ (Matthaiopoulos)",
      "type": "hq",
      "echelon": "division",
      "at": "sotiras",
@@ -775,7 +779,7 @@
     {
      "id": "gr_16",
      "side": "greek",
-     "name_el": "16ο Σύνταγμα",
+     "name_en": "16th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.6905,
@@ -785,7 +789,7 @@
     {
      "id": "gr_22",
      "side": "greek",
-     "name_el": "22ο Σύνταγμα",
+     "name_en": "22nd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.6765,
@@ -795,7 +799,7 @@
     {
      "id": "gr_23",
      "side": "greek",
-     "name_el": "23ο Σύνταγμα",
+     "name_en": "23rd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.7005,
@@ -805,7 +809,7 @@
     {
      "id": "gr_art",
      "side": "greek",
-     "name_el": "Πυροβολικό Μεραρχίας",
+     "name_en": "Div. artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "sotiras",
@@ -814,7 +818,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ίλη Ιππικού",
+     "name_en": "Cav. squadron",
      "type": "cavalry",
      "echelon": "detachment",
      "at": "rodonas",
@@ -823,7 +827,7 @@
     {
      "id": "gr_cover",
      "side": "greek",
-     "name_el": "Τάγματα κάλυψης",
+     "name_en": "Covering bns",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kirli_derven",
@@ -832,7 +836,7 @@
     {
      "id": "gr_col_l",
      "side": "greek",
-     "name_el": "Αριστερή φάλαγγα",
+     "name_en": "Left column",
      "type": "infantry",
      "echelon": "detachment",
      "at": "flampouro",
@@ -841,7 +845,7 @@
     {
      "id": "tr_18div",
      "side": "turkish",
-     "name_el": "18η Μεραρχία",
+     "name_en": "18th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "vevi",
@@ -850,7 +854,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Μοναστηρίου",
+     "name_en": "Monastir Reserve Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.497,
@@ -860,7 +864,7 @@
     {
      "id": "tr_6corps",
      "side": "turkish",
-     "name_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
+     "name_en": "VI Corps (Djavid Pasha)",
      "type": "hq",
      "echelon": "corps",
      "at": "vevi",
@@ -890,7 +894,7 @@
        40.7035
       ]
      ],
-     "desc_el": "Με τη διαταγή των 18:00 το σύνταγμα συμπτύχθηκε από τη Μπάνιτσα μέσα από το Κιρλί Δερβέν και τις Πέτρες και στρατοπέδευσε βορειοανατολικά του Σόροβιτς."
+     "desc_en": "On the order of 18:00 the regiment withdrew from Banitsa through Kirli Derven and Petres and encamped north-east of Sorovich."
     },
     {
      "unit": "gr_22",
@@ -914,7 +918,7 @@
        40.7005
       ]
      ],
-     "desc_el": "Από τον σταθμό της Μπάνιτσας το σύνταγμα ξαναπέρασε τη νύχτα το Κιρλί Δερβέν και στρατοπέδευσε στο Σόροβιτς."
+     "desc_en": "From Banitsa station the regiment passed back through Kirli Derven during the night and encamped at Sorovich."
     },
     {
      "unit": "gr_hq",
@@ -926,7 +930,7 @@
       "amyntaio",
       "sotiras"
      ],
-     "desc_el": "Το στρατηγείο γύρισε από τη Μπάνιτσα μέσα από τα στενά και εγκαταστάθηκε στον Σωτήρα (Σώτερ), όπου στήθηκαν και τα 20 πυροβόλα."
+     "desc_en": "Headquarters returned from Banitsa through the pass and was established at Sotiras (Soter), where the 20 guns were also emplaced."
     },
     {
      "unit": "tr_18div",
@@ -936,7 +940,7 @@
       "lofoi",
       "vevi"
      ],
-     "desc_el": "Η 18η Μεραρχία ακολούθησε από τη Ζαπύρδανη και προχώρησε ως τη Μπάνιτσα, που καιγόταν."
+     "desc_en": "The 18th Division followed from Zapyrdani and advanced as far as Banitsa, which was burning."
     }
    ],
    "lines": [
@@ -1006,13 +1010,13 @@
   {
    "date_os": "1912-10-22",
    "time": "08:00",
-   "title_el": "Επιθέσεις από το Εξί Σου και το Πέτερσκο",
-   "text_el": "Στις 8 το πρωί της 22ας Οκτωβρίου η 18η Μεραρχία επιτέθηκε σε δύο φάλαγγες. Η μία κατέβηκε από το ύψωμα Ανεμόδαρτο προς το Εξί Σου (Ξινό Νερό) και σταμάτησε κάτω από τα πυρά των ελληνικών πυροβόλων στον Σωτήρα. Η δεύτερη κινήθηκε από το Κιρλί Δερβέν στον δρόμο του Πέτερσκο (Πέτρες) και καθηλώθηκε γύρω στις 2 το μεσημέρι· νέα επίθεσή της αποκρούστηκε τη νύχτα. Ως τις 5 το απόγευμα κράτησε μονομαχία πυροβολικού ανάμεσα στο Σόροβιτς και στα στενά. Η μεραρχία ανασυγκροτούσε τα συντάγματά της στη γραμμή Σωτήρα–Σόροβιτς–λίμνη Πετρών. Στο μεταξύ έφταναν η 16η και η 17η οθωμανική Μεραρχία.",
+   "title_en": "Attacks from Ekshi Su and Petersko",
+   "text_en": "At 8 on the morning of 22 October the 18th Division attacked in two columns. One came down from Anemodarto height towards Ekshi Su (Xino Nero) and halted under the fire of the Greek guns at Sotiras. The second moved from Kirli Derven along the Petersko (Petres) road and was pinned down around 2 in the afternoon; a fresh attack by it was repulsed at night. Until 5 in the afternoon there was an artillery duel between Sorovich and the pass. The division was re-forming its regiments on the Sotiras–Sorovich–Lake Petron line. Meanwhile the Ottoman 16th and 17th Divisions were arriving.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Ματθαιόπουλος)",
+     "name_en": "HQ (Matthaiopoulos)",
      "type": "hq",
      "echelon": "division",
      "at": "sotiras",
@@ -1021,7 +1025,7 @@
     {
      "id": "gr_16",
      "side": "greek",
-     "name_el": "16ο Σύνταγμα",
+     "name_en": "16th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.6905,
@@ -1031,7 +1035,7 @@
     {
      "id": "gr_22",
      "side": "greek",
-     "name_el": "22ο Σύνταγμα",
+     "name_en": "22nd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.6765,
@@ -1041,7 +1045,7 @@
     {
      "id": "gr_23",
      "side": "greek",
-     "name_el": "23ο Σύνταγμα",
+     "name_en": "23rd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.7005,
@@ -1051,7 +1055,7 @@
     {
      "id": "gr_art",
      "side": "greek",
-     "name_el": "Πυροβολικό Μεραρχίας",
+     "name_en": "Div. artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "sotiras",
@@ -1060,7 +1064,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ίλη Ιππικού",
+     "name_en": "Cav. squadron",
      "type": "cavalry",
      "echelon": "detachment",
      "at": "rodonas",
@@ -1069,7 +1073,7 @@
     {
      "id": "tr_18div",
      "side": "turkish",
-     "name_el": "18η Μεραρχία",
+     "name_en": "18th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.6115,
@@ -1079,7 +1083,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Ορειβατικό πυροβολικό",
+     "name_en": "Mountain artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "anemodarto",
@@ -1088,7 +1092,7 @@
     {
      "id": "tr_18b",
      "side": "turkish",
-     "name_el": "Φάλαγγα 18ης Μερ.",
+     "name_en": "18th Div. column",
      "type": "infantry",
      "echelon": "detachment",
      "at": "petres",
@@ -1097,7 +1101,7 @@
     {
      "id": "tr_16div",
      "side": "turkish",
-     "name_el": "16η Μεραρχία",
+     "name_en": "16th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kirli_derven",
@@ -1106,7 +1110,7 @@
     {
      "id": "tr_17div",
      "side": "turkish",
-     "name_el": "17η Μεραρχία",
+     "name_en": "17th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "flampouro",
@@ -1115,7 +1119,7 @@
     {
      "id": "tr_6corps",
      "side": "turkish",
-     "name_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
+     "name_en": "VI Corps (Djavid Pasha)",
      "type": "hq",
      "echelon": "corps",
      "at": "vevi",
@@ -1141,7 +1145,7 @@
        40.6892
       ]
      ],
-     "desc_el": "Στις 8:00 της 22ας η μία φάλαγγα κατέβηκε από το ύψωμα Ανεμόδαρτο προς το Εξί Σου (Ξινό Νερό) και σταμάτησε κάτω από τα πυρά των πυροβόλων του Σωτήρα."
+     "desc_en": "At 8:00 on the 22nd one column came down from Anemodarto height towards Ekshi Su (Xino Nero) and halted under the fire of the guns at Sotiras."
     },
     {
      "unit": "tr_18b",
@@ -1161,7 +1165,7 @@
        40.7105
       ]
      ],
-     "desc_el": "Η δεύτερη φάλαγγα κινήθηκε από το Κιρλί Δερβέν στον δρόμο των Πετρών και καθηλώθηκε γύρω στις 14:00· νέα επίθεσή της αποκρούστηκε τη νύχτα."
+     "desc_en": "The second column moved from Kirli Derven along the Petres road and was pinned down around 14:00; a fresh attack by it was repulsed at night."
     },
     {
      "unit": "tr_16div",
@@ -1171,7 +1175,7 @@
       "vevi",
       "kirli_derven"
      ],
-     "desc_el": "Η 16η Μεραρχία έφτασε από τη Μπάνιτσα στο Κιρλί Δερβέν για να ενισχύσει την 18η."
+     "desc_en": "The 16th Division arrived by way of Banitsa at Kirli Derven to reinforce the 18th."
     },
     {
      "unit": "tr_17div",
@@ -1181,7 +1185,7 @@
       "florina",
       "flampouro"
      ],
-     "desc_el": "Η 17η Μεραρχία κατέβηκε από τη Φλώρινα στη Νεγοβάνη, στα δυτικά του πεδίου της μάχης."
+     "desc_en": "The 17th Division came down from Florina to Negovani, to the west of the battlefield."
     }
    ],
    "lines": [
@@ -1260,13 +1264,13 @@
   {
    "date_os": "1912-10-23",
    "time": "15:00",
-   "title_el": "Η αντεπίθεση προς τις Πέτρες",
-   "text_el": "Στις 9 το πρωί της 23ης Οκτωβρίου το οθωμανικό ορειβατικό πυροβολικό στο Ανεμόδαρτο άνοιξε πυρ, αλλά οι ελληνικές πυροβολαρχίες το σίγησαν, και οι περίπολοι βρήκαν το Εξί Σου άδειο. Ακολούθησαν ισχυρές επιθέσεις στο κέντρο και στο δεξί, δίπλα στη λίμνη, όπου το Ι/23, το ΙΙ/23 και το ΙΙΙ/16 Τάγμα τις απέκρουσαν, με μεγάλη σπατάλη πυρομαχικών. Στις 3 το απόγευμα η μεραρχία αντεπιτέθηκε: το 22ο Σύνταγμα στράφηκε προς τις Πέτρες, στο πλευρό του εχθρού, και το 16ο προχώρησε πέρα από τη σιδηροδρομική γραμμή. Οι Οθωμανοί αποσύρθηκαν προς το Κιρλί Δερβέν, χωρίς καταδίωξη. Τη νύχτα όμως το 22ο δέχτηκε πυρά στο πλευρό και συμπτύχθηκε άτακτα πίσω από τη γραμμή. Από την Κοζάνη έφτασε το Τάγμα Μηχανικού.",
+   "title_en": "The counter-attack towards Petres",
+   "text_en": "At 9 on the morning of 23 October the Ottoman mountain artillery on Anemodarto opened fire, but the Greek batteries silenced it, and the patrols found Ekshi Su empty. Strong attacks followed in the centre and on the right, beside the lake, where Battalions I/23, II/23 and III/16 repulsed them, with a great expenditure of ammunition. At 3 in the afternoon the division counter-attacked: the 22nd Regiment turned towards Petres, on the enemy's flank, and the 16th advanced beyond the railway line. The Ottomans withdrew towards Kirli Derven, without pursuit. During the night, however, the 22nd came under fire in the flank and fell back in disorder behind the line. The Engineer Battalion arrived from Kozani.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Ματθαιόπουλος)",
+     "name_en": "HQ (Matthaiopoulos)",
      "type": "hq",
      "echelon": "division",
      "at": "sotiras",
@@ -1275,7 +1279,7 @@
     {
      "id": "gr_23",
      "side": "greek",
-     "name_el": "23ο Σύνταγμα",
+     "name_en": "23rd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.6975,
@@ -1285,7 +1289,7 @@
     {
      "id": "gr_iii16",
      "side": "greek",
-     "name_el": "ΙΙΙ/16 Τάγμα",
+     "name_en": "Bn III/16",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 21.6895,
@@ -1295,7 +1299,7 @@
     {
      "id": "gr_16",
      "side": "greek",
-     "name_el": "16ο Σύνταγμα",
+     "name_en": "16th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.6715,
@@ -1305,7 +1309,7 @@
     {
      "id": "gr_22",
      "side": "greek",
-     "name_el": "22ο Σύνταγμα",
+     "name_en": "22nd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.6545,
@@ -1315,7 +1319,7 @@
     {
      "id": "gr_art",
      "side": "greek",
-     "name_el": "Πυροβολικό Μεραρχίας",
+     "name_en": "Div. artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "sotiras",
@@ -1324,7 +1328,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ίλη Ιππικού",
+     "name_en": "Cav. squadron",
      "type": "cavalry",
      "echelon": "detachment",
      "at": "rodonas",
@@ -1333,7 +1337,7 @@
     {
      "id": "gr_engbn",
      "side": "greek",
-     "name_el": "Τάγμα Μηχανικού",
+     "name_en": "Engineer Bn",
      "type": "engineers",
      "echelon": "battalion",
      "lon": 21.6565,
@@ -1343,7 +1347,7 @@
     {
      "id": "tr_art",
      "side": "turkish",
-     "name_el": "Ορειβατικό πυροβολικό",
+     "name_en": "Mountain artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "anemodarto",
@@ -1352,7 +1356,7 @@
     {
      "id": "tr_18div",
      "side": "turkish",
-     "name_el": "18η Μεραρχία",
+     "name_en": "18th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "anemodarto",
@@ -1361,7 +1365,7 @@
     {
      "id": "tr_16div",
      "side": "turkish",
-     "name_el": "16η Μεραρχία",
+     "name_en": "16th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kirli_derven",
@@ -1370,7 +1374,7 @@
     {
      "id": "tr_18b",
      "side": "turkish",
-     "name_el": "Φάλαγγα 18ης Μερ.",
+     "name_en": "18th Div. column",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kirli_derven",
@@ -1379,7 +1383,7 @@
     {
      "id": "tr_17div",
      "side": "turkish",
-     "name_el": "17η Μεραρχία",
+     "name_en": "17th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "flampouro",
@@ -1388,7 +1392,7 @@
     {
      "id": "tr_6corps",
      "side": "turkish",
-     "name_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
+     "name_en": "VI Corps (Djavid Pasha)",
      "type": "hq",
      "echelon": "corps",
      "at": "vevi",
@@ -1414,7 +1418,7 @@
        40.7165
       ]
      ],
-     "desc_el": "Στις 23 Οκτωβρίου η 16η χτύπησε δυνατά από το Κιρλί Δερβέν και τις Πέτρες το κέντρο και το δεξί δίπλα στη λίμνη, αλλά αποκρούστηκε."
+     "desc_en": "On 23 October the 16th struck hard from Kirli Derven and Petres at the centre and the right beside the lake, but was repulsed."
     },
     {
      "unit": "gr_22",
@@ -1430,7 +1434,7 @@
        40.7283
       ]
      ],
-     "desc_el": "Στις 15:00 το 22ο αντεπιτέθηκε από το Σόροβιτς προς τις Πέτρες, στο πλευρό του εχθρού."
+     "desc_en": "At 15:00 the 22nd counter-attacked from Sorovich towards Petres, on the enemy's flank."
     },
     {
      "unit": "gr_16",
@@ -1446,7 +1450,7 @@
        40.7155
       ]
      ],
-     "desc_el": "Στις 15:00 το 16ο προχώρησε από το Σόροβιτς πέρα από τη σιδηροδρομική γραμμή, προς τις Πέτρες."
+     "desc_en": "At 15:00 the 16th advanced from Sorovich beyond the railway line, towards Petres."
     },
     {
      "unit": "tr_18b",
@@ -1456,7 +1460,7 @@
       "petres",
       "kirli_derven"
      ],
-     "desc_el": "Οι Οθωμανοί αποσύρθηκαν από τις Πέτρες προς το Κιρλί Δερβέν, χωρίς να καταδιωχθούν."
+     "desc_en": "The Ottomans withdrew from Petres towards Kirli Derven, without being pursued."
     },
     {
      "unit": "gr_22",
@@ -1472,7 +1476,7 @@
        40.6875
       ]
      ],
-     "desc_el": "Τη νύχτα το 22ο δέχτηκε πυρά στο πλευρό και συμπτύχθηκε άτακτα από τις Πέτρες πίσω από τη σιδηροδρομική γραμμή, προς τον Σωτήρα."
+     "desc_en": "During the night the 22nd came under fire in the flank and fell back in disorder from Petres behind the railway line, towards Sotiras."
     },
     {
      "unit": "gr_engbn",
@@ -1492,7 +1496,7 @@
        40.6745
       ]
      ],
-     "desc_el": "Το Τάγμα Μηχανικού ήρθε το βράδυ από την Κοζάνη, μέσω Τσαλτζιλάρ και Έλλεβης, και στάθμευσε κοντά στον Σωτήρα."
+     "desc_en": "The Engineer Battalion came in the evening from Kozani, by way of Tsaltzilar and Ellevi, and halted near Sotiras."
     }
    ],
    "lines": [
@@ -1569,14 +1573,14 @@
   {
    "date_os": "1912-10-24",
    "time": "05:00",
-   "time_el": "νύχτα 23/24 Οκτωβρίου",
-   "title_el": "Η νύχτα πριν από τον αιφνιδιασμό",
-   "text_el": "Τη νύχτα της 23ης προς 24η, μέσα σε ομίχλη, η μεραρχία περίμενε νέα επίθεση από βορρά. Το Ι/23 και το ΙΙ/23 κρατούσαν τη γραμμή από τη νότια όχθη της λίμνης Πετρών ως τον σιδηρόδρομο, το 16ο ήταν εφεδρεία στη γραμμή και το ΙΙΙ/16 στη νότια άκρη του Σόροβιτς. Το 22ο ανασυντασσόταν πίσω από τον σιδηρόδρομο και το ΙΙ/22 νοτιοδυτικά του Σωτήρα, με φυλάκια προς τον Ροδώνα. Στο αριστερό, στο ύψωμα 640, κοιμόταν ο Λόχος Μηχανικού δίπλα στην 5/1 Πυροβολαρχία· το ιππικό είχε αποσυρθεί από τον Ροδώνα. Από το Σπάντσι (Φανός) ο υπολοχαγός Εσάτ, με πολυβόλα του 49ου Συντάγματος της 17ης Μεραρχίας και ντόπιους οδηγούς, πέρασε από τα καλάμια του έλους νότια του Ροδώνα.",
+   "time_en": "night of 23/24 October",
+   "title_en": "The night before the surprise",
+   "text_en": "On the night of 23 to 24, in mist, the division awaited a fresh attack from the north. I/23 and II/23 held the line from the southern shore of Lake Petron to the railway, the 16th was in reserve on the line and III/16 at the southern edge of Sorovich. The 22nd was re-forming behind the railway and II/22 south-west of Sotiras, with pickets towards Rodonas. On the left, on Height 640, the Engineer Company was sleeping beside Battery 5/1; the cavalry had withdrawn from Rodonas. From Spantsi (Fanos) Lieutenant Esat, with machine guns of the 49th Regiment of the 17th Division and local guides, passed through the reeds of the marsh south of Rodonas.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Ματθαιόπουλος)",
+     "name_en": "HQ (Matthaiopoulos)",
      "type": "hq",
      "echelon": "division",
      "at": "sotiras",
@@ -1585,7 +1589,7 @@
     {
      "id": "gr_23",
      "side": "greek",
-     "name_el": "23ο Σύνταγμα",
+     "name_en": "23rd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.6855,
@@ -1595,7 +1599,7 @@
     {
      "id": "gr_iii23",
      "side": "greek",
-     "name_el": "ΙΙΙ/23 Τάγμα",
+     "name_en": "Bn III/23",
      "type": "infantry",
      "echelon": "battalion",
      "at": "drosopigi",
@@ -1604,7 +1608,7 @@
     {
      "id": "gr_16",
      "side": "greek",
-     "name_el": "16ο Σύνταγμα",
+     "name_en": "16th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.6665,
@@ -1614,7 +1618,7 @@
     {
      "id": "gr_iii16",
      "side": "greek",
-     "name_el": "ΙΙΙ/16 Τάγμα",
+     "name_en": "Bn III/16",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 21.6805,
@@ -1624,7 +1628,7 @@
     {
      "id": "gr_22",
      "side": "greek",
-     "name_el": "22ο Σύνταγμα",
+     "name_en": "22nd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.6535,
@@ -1634,7 +1638,7 @@
     {
      "id": "gr_ii22",
      "side": "greek",
-     "name_el": "ΙΙ/22 Τάγμα",
+     "name_en": "Bn II/22",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 21.6555,
@@ -1644,7 +1648,7 @@
     {
      "id": "gr_5_22",
      "side": "greek",
-     "name_el": "5/22 Λόχος",
+     "name_en": "5/22 Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "rodonas",
@@ -1653,7 +1657,7 @@
     {
      "id": "gr_eng",
      "side": "greek",
-     "name_el": "Λόχος Μηχανικού",
+     "name_en": "Engineer Coy",
      "type": "engineers",
      "echelon": "detachment",
      "at": "height_640",
@@ -1662,7 +1666,7 @@
     {
      "id": "gr_bat51",
      "side": "greek",
-     "name_el": "5/1 Πυροβολαρχία",
+     "name_en": "Battery 5/1",
      "type": "artillery",
      "echelon": "group",
      "lon": 21.6505,
@@ -1672,7 +1676,7 @@
     {
      "id": "gr_bat6",
      "side": "greek",
-     "name_el": "Πυροβολαρχία Κοσκινά",
+     "name_en": "Koskinas battery",
      "type": "artillery",
      "echelon": "group",
      "lon": 21.6715,
@@ -1682,7 +1686,7 @@
     {
      "id": "gr_engbn",
      "side": "greek",
-     "name_el": "Τάγμα Μηχανικού",
+     "name_en": "Engineer Bn",
      "type": "engineers",
      "echelon": "battalion",
      "lon": 21.6575,
@@ -1692,7 +1696,7 @@
     {
      "id": "gr_cav",
      "side": "greek",
-     "name_el": "Ίλη Ιππικού",
+     "name_en": "Cav. squadron",
      "type": "cavalry",
      "echelon": "detachment",
      "at": "sotiras",
@@ -1701,7 +1705,7 @@
     {
      "id": "tr_essat",
      "side": "turkish",
-     "name_el": "Απόσπασμα Εσάτ (πολυβόλα)",
+     "name_en": "Esat Det. (MGs)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 21.6405,
@@ -1711,7 +1715,7 @@
     {
      "id": "tr_17div",
      "side": "turkish",
-     "name_el": "17η Μεραρχία",
+     "name_en": "17th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.5885,
@@ -1721,7 +1725,7 @@
     {
      "id": "tr_18div",
      "side": "turkish",
-     "name_el": "18η Μεραρχία",
+     "name_en": "18th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "anemodarto",
@@ -1730,7 +1734,7 @@
     {
      "id": "tr_16div",
      "side": "turkish",
-     "name_el": "16η Μεραρχία",
+     "name_en": "16th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kirli_derven",
@@ -1739,7 +1743,7 @@
     {
      "id": "tr_6corps",
      "side": "turkish",
-     "name_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
+     "name_en": "VI Corps (Djavid Pasha)",
      "type": "hq",
      "echelon": "corps",
      "at": "vevi",
@@ -1769,7 +1773,7 @@
        40.6575
       ]
      ],
-     "desc_el": "Τη νύχτα 23/24 ο υπολοχαγός Εσάτ, με πολυβόλα και ντόπιους οδηγούς, ξεκίνησε από το Σπάντσι (Φανός) και πέρασε από τα καλάμια του έλους νότια του Ροδώνα."
+     "desc_en": "On the night of 23/24 Lieutenant Esat, with machine guns and local guides, set out from Spantsi (Fanos) and passed through the reeds of the marsh south of Rodonas."
     },
     {
      "unit": "gr_cav",
@@ -1779,7 +1783,7 @@
       "rodonas",
       "sotiras"
      ],
-     "desc_el": "Η ίλη αποσύρθηκε από τον Ροδώνα στον Σωτήρα, αφήνοντας ακάλυπτο το αριστερό πλευρό της μεραρχίας."
+     "desc_en": "The squadron withdrew from Rodonas to Sotiras, leaving the division's left flank uncovered."
     }
    ],
    "lines": [
@@ -1854,13 +1858,13 @@
   {
    "date_os": "1912-10-24",
    "time": "06:30",
-   "title_el": "Πανικός με το χάραμα",
-   "text_el": "Στις 6.30 τα πολυβόλα του Εσάτ άνοιξαν πυρ από τα ερείπια της Νέας Κώμης πάνω στον Λόχο Μηχανικού στο ύψωμα 640. Ο λόχος τράπηκε σε φυγή αφήνοντας όπλα και εξοπλισμό, και ο πανικός απλώθηκε στη γραμμή. Η 5/1 Πυροβολαρχία έριξε λιγότερες από δέκα βολές και ο λοχαγός Σπυρίδων Δελαπόρτας σκοτώθηκε. Ο λοχαγός Θεόδωρος Κοσκινάς έμεινε στη θέση του περιμένοντας γραπτή διαταγή σύμπτυξης και σκοτώθηκε μαζί με τους ανθυπολοχαγούς του στις θέσεις των πυροβόλων. Οθωμανικά τμήματα από το Εξί Σου και το Κιρλί Δερβέν μπήκαν στις ελληνικές γραμμές. Το 16ο και το 23ο συμπτύχθηκαν από τον Σωτήρα μέσω Έλλεβης (Λεβαία) προς το Τσαλτζιλάρ (Φιλώτας), όπου πήγε και το στρατηγείο. Ως τις 10 η μεραρχία έφευγε άτακτα προς την Κοζάνη.",
+   "title_en": "Panic at daybreak",
+   "text_en": "At 6.30 Esat's machine guns opened fire from the ruins of Nea Komi on the Engineer Company on Height 640. The company fled, abandoning arms and equipment, and the panic spread along the line. Battery 5/1 fired fewer than ten rounds and Captain Spyridon Delaportas was killed. Captain Theodoros Koskinas stayed at his post waiting for a written order to withdraw and was killed with his second lieutenants at the gun positions. Ottoman units from Ekshi Su and Kirli Derven entered the Greek lines. The 16th and the 23rd withdrew from Sotiras by way of Ellevi (Levaia) towards Tsaltzilar (Filotas), where headquarters also went. By 10 the division was fleeing in disorder towards Kozani.",
    "units": [
     {
      "id": "tr_essat",
      "side": "turkish",
-     "name_el": "Απόσπασμα Εσάτ (πολυβόλα)",
+     "name_en": "Esat Det. (MGs)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "height_640",
@@ -1869,7 +1873,7 @@
     {
      "id": "gr_eng",
      "side": "greek",
-     "name_el": "Λόχος Μηχανικού",
+     "name_en": "Engineer Coy",
      "type": "engineers",
      "echelon": "detachment",
      "lon": 21.6755,
@@ -1879,7 +1883,7 @@
     {
      "id": "gr_bat51",
      "side": "greek",
-     "name_el": "5/1 Πυροβολαρχία",
+     "name_en": "Battery 5/1",
      "type": "artillery",
      "echelon": "group",
      "lon": 21.6505,
@@ -1889,7 +1893,7 @@
     {
      "id": "gr_bat6",
      "side": "greek",
-     "name_el": "Πυροβολαρχία Κοσκινά",
+     "name_en": "Koskinas battery",
      "type": "artillery",
      "echelon": "group",
      "lon": 21.6715,
@@ -1899,7 +1903,7 @@
     {
      "id": "gr_engbn",
      "side": "greek",
-     "name_el": "Τάγμα Μηχανικού",
+     "name_en": "Engineer Bn",
      "type": "engineers",
      "echelon": "battalion",
      "lon": 21.6655,
@@ -1909,7 +1913,7 @@
     {
      "id": "gr_ii22",
      "side": "greek",
-     "name_el": "ΙΙ/22 Τάγμα",
+     "name_en": "Bn II/22",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 21.6815,
@@ -1919,7 +1923,7 @@
     {
      "id": "gr_22",
      "side": "greek",
-     "name_el": "22ο Σύνταγμα",
+     "name_en": "22nd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.6945,
@@ -1929,7 +1933,7 @@
     {
      "id": "gr_16",
      "side": "greek",
-     "name_el": "16ο Σύνταγμα",
+     "name_en": "16th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "levaia",
@@ -1938,7 +1942,7 @@
     {
      "id": "gr_iii16",
      "side": "greek",
-     "name_el": "ΙΙΙ/16 Τάγμα",
+     "name_en": "Bn III/16",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 21.6905,
@@ -1948,7 +1952,7 @@
     {
      "id": "gr_23",
      "side": "greek",
-     "name_el": "23ο Σύνταγμα",
+     "name_en": "23rd Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 21.6985,
@@ -1958,7 +1962,7 @@
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Στρατηγείο (Ματθαιόπουλος)",
+     "name_en": "HQ (Matthaiopoulos)",
      "type": "hq",
      "echelon": "division",
      "at": "filotas",
@@ -1967,7 +1971,7 @@
     {
      "id": "tr_18div",
      "side": "turkish",
-     "name_el": "18η Μεραρχία",
+     "name_en": "18th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.6535,
@@ -1977,7 +1981,7 @@
     {
      "id": "tr_16div",
      "side": "turkish",
-     "name_el": "16η Μεραρχία",
+     "name_en": "16th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "amyntaio",
@@ -1986,7 +1990,7 @@
     {
      "id": "tr_17div",
      "side": "turkish",
-     "name_el": "17η Μεραρχία",
+     "name_en": "17th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "rodonas",
@@ -1995,7 +1999,7 @@
     {
      "id": "tr_6corps",
      "side": "turkish",
-     "name_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
+     "name_en": "VI Corps (Djavid Pasha)",
      "type": "hq",
      "echelon": "corps",
      "at": "vevi",
@@ -2017,7 +2021,7 @@
        40.667
       ]
      ],
-     "desc_el": "Στις 6:30 τα πολυβόλα άνοιξαν πυρ από τα ερείπια της Νέας Κώμης πάνω στον Λόχο Μηχανικού στο ύψωμα 640 και ο πανικός απλώθηκε στη γραμμή."
+     "desc_en": "At 6:30 the machine guns opened fire from the ruins of Nea Komi on the Engineer Company on Height 640 and the panic spread along the line."
     },
     {
      "unit": "tr_18div",
@@ -2037,7 +2041,7 @@
        40.6855
       ]
      ],
-     "desc_el": "Η 18η Μεραρχία κατέβηκε από το Ανεμόδαρτο και το Εξί Σου και μπήκε στις ελληνικές γραμμές προς τον Σωτήρα."
+     "desc_en": "The 18th Division came down from Anemodarto and Ekshi Su and entered the Greek lines towards Sotiras."
     },
     {
      "unit": "tr_16div",
@@ -2048,7 +2052,7 @@
       "petres",
       "amyntaio"
      ],
-     "desc_el": "Η 16η Μεραρχία προχώρησε από το Κιρλί Δερβέν και τις Πέτρες και μπήκε στο Σόροβιτς."
+     "desc_en": "The 16th Division advanced from Kirli Derven and Petres and entered Sorovich."
     },
     {
      "unit": "tr_17div",
@@ -2058,7 +2062,7 @@
       "fanos",
       "rodonas"
      ],
-     "desc_el": "Η 17η Μεραρχία ακολούθησε τα πολυβόλα του Εσάτ από το Σπάντσι προς τον Ροδώνα."
+     "desc_en": "The 17th Division followed Esat's machine guns from Spantsi towards Rodonas."
     },
     {
      "unit": "gr_eng",
@@ -2074,7 +2078,7 @@
        40.6595
       ]
      ],
-     "desc_el": "Ο λόχος τράπηκε σε φυγή από το ύψωμα 640 προς τον Σωτήρα, αφήνοντας όπλα και εξοπλισμό."
+     "desc_en": "The company fled from Height 640 towards Sotiras, abandoning arms and equipment."
     },
     {
      "unit": "gr_16",
@@ -2085,7 +2089,7 @@
       "sotiras",
       "levaia"
      ],
-     "desc_el": "Το 16ο συμπτύχθηκε από το Σόροβιτς μέσω Σωτήρα στην Έλλεβη (Λεβαία), με κατεύθυνση το Τσαλτζιλάρ."
+     "desc_en": "The 16th withdrew from Sorovich by way of Sotiras to Ellevi (Levaia), making for Tsaltzilar."
     },
     {
      "unit": "gr_23",
@@ -2105,7 +2109,7 @@
        40.6535
       ]
      ],
-     "desc_el": "Το 23ο συμπτύχθηκε από τις θέσεις του δίπλα στη λίμνη, μέσω Σόροβιτς, προς την Έλλεβη και το Τσαλτζιλάρ."
+     "desc_en": "The 23rd withdrew from its positions beside the lake, by way of Sorovich, towards Ellevi and Tsaltzilar."
     },
     {
      "unit": "gr_22",
@@ -2125,7 +2129,7 @@
        40.6385
       ]
      ],
-     "desc_el": "Το 22ο, που ανασυντασσόταν πίσω από τον σιδηρόδρομο, υποχώρησε από τον Σωτήρα προς την Έλλεβη."
+     "desc_en": "The 22nd, which was re-forming behind the railway, retreated from Sotiras towards Ellevi."
     },
     {
      "unit": "gr_hq",
@@ -2136,7 +2140,7 @@
       "levaia",
       "filotas"
      ],
-     "desc_el": "Το στρατηγείο έφυγε από τον Σωτήρα μέσω Έλλεβης στο Τσαλτζιλάρ (Φιλώτας)· ως τις 10:00 η μεραρχία έφευγε άτακτα προς την Κοζάνη."
+     "desc_en": "Headquarters left Sotiras by way of Ellevi for Tsaltzilar (Filotas); by 10:00 the division was fleeing in disorder towards Kozani."
     }
    ],
    "lines": [],
@@ -2180,14 +2184,14 @@
   },
   {
    "date_os": "1912-10-26",
-   "time_el": "25–26 Οκτωβρίου",
-   "title_el": "Η επιστροφή στην Κοζάνη και οι συνέπειες",
-   "text_el": "Ο δρόμος της υποχώρησης γέμισε πεταμένα όπλα, και ένοπλοι μουσουλμάνοι χωρικοί χτυπούσαν τους φυγάδες. Στην Κοζάνη ο φρούραρχος, με 300 στρατιώτες και 400 ένοπλους πολίτες, συγκράτησε τους περισσότερους, και στις 26 Οκτωβρίου αποκρούστηκε επίθεση άτακτων στα βορειοδυτικά υψώματα. Το ΙΙΙ/23, αποκομμένο στη Μπελκαμένη, τράβηξε προς την Κλεισούρα. Οι Οθωμανοί δεν προχώρησαν πέρα από τον Κόμανο και ο όγκος του ΣΤ΄ Σώματος στράφηκε πάλι βόρεια, κατά των Σέρβων. Οι ελληνικές πηγές δίνουν 211 νεκρούς, 320 τραυματίες, 22 αγνοούμενους και 10 αιχμαλώτους, και χάθηκαν ως εννέα πυροβόλα. Ο Ματθαιόπουλος απομακρύνθηκε· το Τμήμα Στρατιάς Κοζάνης ανέλαβε ο Στέφανος Γεννάδης. Ο Κόμανος ξαναπάρθηκε στις 4 Νοεμβρίου και το Σόροβιτς στις 6, όμως το Μοναστήρι το πήραν οι Σέρβοι.",
+   "time_en": "25–26 October",
+   "title_en": "The return to Kozani and the consequences",
+   "text_en": "The line of retreat was littered with discarded arms, and armed Muslim villagers attacked the fugitives. At Kozani the garrison commander, with 300 soldiers and 400 armed civilians, rallied most of them, and on 26 October an attack by irregulars on the north-western heights was repulsed. III/23, cut off at Belkameni, made off towards Kleisoura. The Ottomans did not advance beyond Komanos and the bulk of VI Corps turned north again, against the Serbs. Greek sources give 211 killed, 320 wounded, 22 missing and 10 taken prisoner, and up to nine guns were lost. Matthaiopoulos was removed; the Kozani Army Section was taken over by Stefanos Gennadis. Komanos was retaken on 4 November and Sorovich on the 6th, but Monastir was taken by the Serbs.",
    "units": [
     {
      "id": "gr_5div",
      "side": "greek",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "kozani",
@@ -2196,7 +2200,7 @@
     {
      "id": "gr_kozani",
      "side": "greek",
-     "name_el": "Φρουρά Κοζάνης",
+     "name_en": "Kozani garrison",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 21.7705,
@@ -2206,7 +2210,7 @@
     {
      "id": "gr_iii23",
      "side": "greek",
-     "name_el": "ΙΙΙ/23 Τάγμα",
+     "name_en": "Bn III/23",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kleisoura",
@@ -2215,7 +2219,7 @@
     {
      "id": "tr_bands",
      "side": "turkish",
-     "name_el": "Ένοπλοι χωρικοί",
+     "name_en": "Armed villagers",
      "type": "irregulars",
      "echelon": "group",
      "lon": 21.7385,
@@ -2225,7 +2229,7 @@
     {
      "id": "tr_fwd",
      "side": "turkish",
-     "name_el": "Οθωμανικά τμήματα",
+     "name_en": "Ottoman units",
      "type": "infantry",
      "echelon": "detachment",
      "at": "komanos",
@@ -2234,7 +2238,7 @@
     {
      "id": "tr_6corps",
      "side": "turkish",
-     "name_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
+     "name_en": "VI Corps (Djavid Pasha)",
      "type": "hq",
      "echelon": "corps",
      "at": "amyntaio",
@@ -2254,7 +2258,7 @@
       "mavrodentri",
       "kozani"
      ],
-     "desc_el": "Η μεραρχία υποχώρησε άτακτα από το Τσαλτζιλάρ μέσω Ναλμπάνκιοϊ, Καϊλαρίων και Κομάνου στην Κοζάνη, όπου ο φρούραρχος συγκράτησε τους περισσότερους."
+     "desc_en": "The division retreated in disorder from Tsaltzilar by way of Nalbankioi, Kailaria and Komanos to Kozani, where the garrison commander rallied most of them."
     },
     {
      "unit": "gr_iii23",
@@ -2264,7 +2268,7 @@
       "drosopigi",
       "kleisoura"
      ],
-     "desc_el": "Αποκομμένο στη Μπελκαμένη (Δροσοπηγή), το τάγμα δεν ακολούθησε τη μεραρχία και τράβηξε προς την Κλεισούρα."
+     "desc_en": "Cut off at Belkameni (Drosopigi), the battalion did not follow the division and made off towards Kleisoura."
     },
     {
      "unit": "tr_bands",
@@ -2280,7 +2284,7 @@
        40.3175
       ]
      ],
-     "desc_el": "Ένοπλοι μουσουλμάνοι χωρικοί χτυπούσαν τους φυγάδες στον δρόμο και στις 26 Οκτωβρίου επιτέθηκαν στα βορειοδυτικά υψώματα της Κοζάνης, όπου αποκρούστηκαν."
+     "desc_en": "Armed Muslim villagers attacked the fugitives on the road and on 26 October attacked the north-western heights of Kozani, where they were repulsed."
     },
     {
      "unit": "tr_fwd",
@@ -2291,7 +2295,7 @@
       "ptolemaida",
       "komanos"
      ],
-     "desc_el": "Οθωμανικά τμήματα ακολούθησαν από τον Περδίκκα και τα Καϊλάρια ως τον Κόμανο, αλλά δεν προχώρησαν πιο πέρα."
+     "desc_en": "Ottoman units followed by way of Perdikkas and Kailaria as far as Komanos, but advanced no further."
     },
     {
      "unit": "tr_6corps",
@@ -2301,7 +2305,7 @@
       "amyntaio",
       "kirli_derven"
      ],
-     "desc_el": "Ο όγκος του ΣΤ΄ Σώματος στράφηκε από το Σόροβιτς πάλι βόρεια, μέσα από το Κιρλί Δερβέν, κατά των Σέρβων."
+     "desc_en": "The bulk of VI Corps turned from Sorovich northwards again, through Kirli Derven, against the Serbs."
     }
    ],
    "lines": [],
@@ -2337,296 +2341,294 @@
  ],
  "sources": [
   {
-   "title": "Battle of Sorovich (αγγλική Βικιπαίδεια, ημερομηνίες π.η.)",
+   "title": "Battle of Sorovich (English Wikipedia, Old Style dates)",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Sorovich"
   },
   {
-   "title": "Soroviç Muharebesi (τουρκική Βικιπαίδεια: ΣΤ΄ Σώμα, Τζαβίτ πασάς, απώλειες κατά το τουρκικό ΓΕ)",
-   "url": "https://tr.wikipedia.org/wiki/Soroviç_Muharebesi"
+   "title": "Soroviç Muharebesi (Turkish Wikipedia: VI Corps, Djavid Pasha, losses according to the Turkish General Staff)",
+   "url": "https://tr.wikipedia.org/wiki/Sorovi%C3%A7_Muharebesi"
   },
   {
-   "title": "Бой при Горно Върбени (βουλγαρική Βικιπαίδεια: διάταξη των οθωμανικών μεραρχιών στις 21 Οκτωβρίου)",
-   "url": "https://bg.wikipedia.org/wiki/Бой_при_Горно_Върбени"
+   "title": "Battle of Gorno Varbeni (Bulgarian Wikipedia: dispositions of the Ottoman divisions on 21 October)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%BE%D0%B9_%D0%BF%D1%80%D0%B8_%D0%93%D0%BE%D1%80%D0%BD%D0%BE_%D0%92%D1%8A%D1%80%D0%B1%D0%B5%D0%BD%D0%B8"
   },
   {
-   "title": "Битва при Веви (ρωσική Βικιπαίδεια: η επιδρομή του Εσάτ, η 5η και η 6η πυροβολαρχία)",
-   "url": "https://ru.wikipedia.org/wiki/Битва_при_Веви"
+   "title": "Battle of Vevi (Russian Wikipedia: Esat's raid, the 5th and 6th batteries)",
+   "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%B2%D0%B0_%D0%BF%D1%80%D0%B8_%D0%92%D0%B5%D0%B2%D0%B8"
   },
   {
-   "title": "ΓΕΣ, Βαλκανικοί Πόλεμοι 1912–1913, συνοπτική στρατιωτική ιστορία (επιχειρήσεις προς Πτολεμαΐδα–Αμύνταιο–Βεύη)",
+   "title": "GES, The Balkan Wars 1912–1913, concise military history (operations towards Ptolemaida–Amyntaio–Vevi)",
    "url": "https://archive.org/details/u-1912-1913"
   },
   {
-   "title": "A. J. Cassavetti, Hellas and the Balkan Wars (1914), κεφ. VIII και X (ημερομηνίες ν.η.)",
+   "title": "A. J. Cassavetti, Hellas and the Balkan Wars (1914), ch. VIII and X (New Style dates)",
    "url": "https://archive.org/stream/cu31924028258824/cu31924028258824_djvu.txt"
   },
   {
-   "title": "Η μάχη του Σόροβιτς και η θυσία της πυροβολαρχίας Κοσκινά (διάταξη ταγμάτων τη νύχτα 23/24 Οκτωβρίου, κατά Μελά)",
+   "title": "The battle of Sorovich and the sacrifice of Koskinas's battery (dispositions of the battalions on the night of 23/24 October, according to Melas)",
    "url": "https://galanoleykoblog.wordpress.com/2014/10/24/%CE%B7-%CE%BC%CE%B1%CF%87%CE%B7-%CF%84%CE%BF%CF%85-%CF%83%CE%BF%CF%81%CE%BF%CE%B2%CE%B9%CF%84%CF%83-%CE%BA%CE%B1%CE%B9-%CE%B7-%CE%B8%CF%85%CF%83%CE%B9%CE%B1-%CF%84%CE%B7%CF%83-%CF%80%CF%85%CF%81%CE%BF/"
   },
   {
-   "title": "Το πολεμικό ημερολόγιο του Στέφανου Τζάνου, 23ο Σύνταγμα (e-ptolemeos.gr)",
+   "title": "The war diary of Stefanos Tzanos, 23rd Regiment (e-ptolemeos.gr)",
    "url": "https://e-ptolemeos.gr/oi-valkanikoi-polemoi-1912-1913-kai-to-polemikon-imerologion-tou-stefanou-tzanou-grafei-i-marina-kagka"
   },
   {
-   "title": "Ευάγγελος Ιωαννίδης, η απελευθέρωση του Αμυνταίου (stoxos.gr)",
+   "title": "Evangelos Ioannidis, the liberation of Amyntaio (stoxos.gr)",
    "url": "https://www.stoxos.gr/2026/11/12-13-1912.html"
   },
   {
-   "title": "Η μάχη του Σόροβιτς (cognoscoteam.gr)",
+   "title": "The battle of Sorovich (cognoscoteam.gr)",
    "url": "https://cognoscoteam.gr/archives/15291"
   },
   {
-   "title": "Μάχη Σόροβιτς – Εξί Σου (maxesditikismakedonias.gr)",
+   "title": "Battle of Sorovich – Ekshi Su (maxesditikismakedonias.gr)",
    "url": "https://maxesditikismakedonias.gr/en/simeio-machon/21-machi-sorovits-eksi-sou/"
   },
   {
-   "title": "Σ. Καπλάνογλου, Το «ατύχημα του Σόροβιτς» (efkozani.gr)",
+   "title": "S. Kaplanoglou, The 'mishap of Sorovich' (efkozani.gr)",
    "url": "https://efkozani.gr/apeleftherosi-tis-dytikis-makedonias-to-1912-i-poreia-tou-ellinikou-stratou-pros-ton-vorra-kai-to-atychima-tou-sorovits-stavros-p-kaplanoglou-istorikos-erevnitis-istoria/"
   },
   {
-   "title": "Θεόδωρος Κοσκινάς (ελληνική Βικιπαίδεια)",
-   "url": "https://el.wikipedia.org/wiki/Θεόδωρος_Κοσκινάς"
+   "title": "Theodoros Koskinas (Greek Wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/%CE%98%CE%B5%CF%8C%CE%B4%CF%89%CF%81%CE%BF%CF%82_%CE%9A%CE%BF%CF%83%CE%BA%CE%B9%CE%BD%CE%AC%CF%82"
   },
   {
-   "title": "Δημήτριος Ματθαιόπουλος (ελληνική Βικιπαίδεια)",
-   "url": "https://el.wikipedia.org/wiki/Δημήτριος_Ματθαιόπουλος"
+   "title": "Dimitrios Matthaiopoulos (Greek Wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/%CE%94%CE%B7%CE%BC%CE%AE%CF%84%CF%81%CE%B9%CE%BF%CF%82_%CE%9C%CE%B1%CF%84%CE%B8%CE%B1%CE%B9%CF%8C%CF%80%CE%BF%CF%85%CE%BB%CE%BF%CF%82"
   },
   {
-   "title": "Order of battle of the Hellenic Army in the First Balkan War (σύνθεση της 5ης Μεραρχίας)",
+   "title": "Order of battle of the Hellenic Army in the First Balkan War (composition of the 5th Division)",
    "url": "https://en.wikipedia.org/wiki/Order_of_battle_of_the_Hellenic_Army_in_the_First_Balkan_War"
   }
  ],
- "date_notes": "Τα όρια της μάχης 21–24 Οκτωβρίου π.η. (3–6 Νοεμβρίου ν.η.) του events.json (w1_sorovich) συμφωνούν με την αγγλική, τουρκική και ρωσική Βικιπαίδεια και τη συνοπτική ιστορία του ΓΕΣ (κίνηση και σύγκρουση στις 21, ισχυρή επίθεση στις 23, αιφνιδιασμός στις 06.30 της 24ης). Ο Cassavetti (ν.η.) δίνει την ίδια σειρά: επίθεση τη νύχτα της 2ας Νοεμβρίου ν.η., μαχόμενη σύμπτυξη στις 3, μονομαχία πυροβολικού στις 4, μάχη στις 5 και διάλυση τη νύχτα 5/6 Νοεμβρίου (= 24 Οκτωβρίου π.η.). Η Βικιπαίδεια για τον Κοσκινά και ορισμένες τοπικές πηγές ονομάζουν «μάχη του Σόροβιτς» μόνο τις 22–24 Οκτωβρίου (την άμυνα στο Σόροβιτς)· η βουλγαρική Βικιπαίδεια χρονολογεί την κύρια σύγκρουση στις 24. Για την προέλαση: Καϊλάρια 15 Οκτωβρίου και Ναλμπάνκιοϊ 16 Οκτωβρίου κατά τις ελληνικές τοπικές πηγές, τη βουλγαρική και τη ρωσική Βικιπαίδεια, ενώ ο Cassavetti γράφει 26 και 27 Οκτωβρίου ν.η. (13 και 14 π.η.)· ακολουθήθηκαν οι ελληνικές. Το Σόροβιτς καταλήφθηκε στις 18 Οκτωβρίου (όλες οι πηγές· Cassavetti 31 Οκτωβρίου ν.η.). Η Μπάνιτσα στις 19 Οκτωβρίου (ΓΕΣ, αγγλική Βικιπαίδεια, Cassavetti 1 Νοεμβρίου ν.η.)· η βουλγαρική Βικιπαίδεια βάζει την εγκατάσταση εκεί στις 20. Ανασυγκρότηση στην Κοζάνη στις 25 Οκτωβρίου (Μελάς, Cassavetti: βράδυ 7 Νοεμβρίου ν.η.) και επίθεση στην Κοζάνη στις 26. Ο Κόμανος ξαναπάρθηκε στις 3–4 Νοεμβρίου (Cassavetti 16–17 Νοεμβρίου ν.η.· συγχαρητήριο τηλεγράφημα του διαδόχου στις 4 Νοεμβρίου) και το Αμύνταιο στις 6 Νοεμβρίου (stoxos.gr, ρωσική Βικιπαίδεια). Το w1_kozani (12 Οκτωβρίου) αφορά το ιππικό και δεν συγκρούεται με την ιστορία.",
- "notes": "Θέσεις: τα χωριά, οι λίμνες, το Κιρλί Δερβέν (Wikidata) και οι σιδηροδρομικοί σταθμοί (OSM) είναι πραγματικά σημεία. Το ύψωμα 640, το Ανεμόδαρτο και τα υψώματα του Προφήτη Ηλία δεν έχουν καταχώριση και τοποθετήθηκαν κατά την περιγραφή (approx). Οι θέσεις των ελληνικών συνταγμάτων, ταγμάτων και πυροβολαρχιών γύρω από το Σόροβιτς είναι σχηματικές, με βάση τη διάταξη της νύχτας 23/24 Οκτωβρίου (blog κατά Μελά): «από τη νότια όχθη της λίμνης Πετρών ως τη σιδηροδρομική γραμμή δυτικά του Αμυνταίου», «νοτιοδυτικά του Σωτήρα», «νότια παρυφή του Αμυνταίου»· η θέση της πυροβολαρχίας Κοσκινά («στο κεντρικό σημείο») είναι εκτίμηση. Οι τρεις φάλαγγες της 21ης Οκτωβρίου δεν αντιστοιχίζονται σε συγκεκριμένα συντάγματα σε καμία πηγή που διαβάστηκε· η θέση της δεξιάς «βόρεια της Ζαπύρδανης» και η κατεύθυνση της αριστερής προς Φλώρινα από τον νότο είναι σχηματικές. Το αποκομμένο τάγμα του Cassavetti (προς Νεβολιάνη, μετά Νεγοβάνη, πέντε μέρες ως την Κοζάνη) ταυτίζεται εδώ, ως υπόθεση, με την αριστερή φάλαγγα και με το ΙΙΙ/23 της Μπελκαμένης, που κατά την αγγλική Βικιπαίδεια τράβηξε προς την Κλεισούρα. Οθωμανικές θέσεις: η 16η Μεραρχία στο Κιρλί Δερβέν, η 17η στη Νεγοβάνη και δυτικά του Φανού, και το στρατηγείο του Τζαβίτ πασά στη Μπάνιτσα είναι σχηματικές· οι πηγές λένε μόνο ότι η 16η και η 17η ενίσχυσαν την 18η στις 22 Οκτωβρίου (αγγλική Βικιπαίδεια) ή ότι το ΣΤ΄ Σώμα ήταν ήδη συγκεντρωμένο στη Φλώρινα στις 21 (βουλγαρική). Η διαδρομή του Εσάτ (Σπάντσι, νότια του Ροδώνα, Νέα Κώμη, ύψωμα 640) ακολουθεί το blog κατά Μελά, το stoxos.gr και τη ρωσική Βικιπαίδεια· τα ερείπια της Νέας Κώμης δεν εντοπίστηκαν. Διαφωνίες πηγών: ποιο σύνταγμα στάλθηκε προς τις Πέτρες στις 23 (22ο κατά maxesditikismakedonias και αγγλική Βικιπαίδεια, 16ο κατά stoxos.gr), και ποιο πλευρό του 22ου υποχώρησε τη νύχτα (δεξί κατά την αγγλική, αριστερό κατά stoxos/cognosco). Οθωμανική δύναμη: πάνω από 12.000 (Cassavetti), περίπου 12.000 (Andonyan, μέσω τουρκικής Βικιπαίδειας), 7.900 (τουρκικά στοιχεία, μέσω βουλγαρικής), 20.000 (ελληνική εκτίμηση). Απώλειες: 211 νεκροί, 320 τραυματίες, 22 αγνοούμενοι, 10 αιχμάλωτοι (ελληνικές πηγές, αγγλική Βικιπαίδεια)· 168 νεκροί και περίπου 196 τραυματίες κατά την Επίτομη Ιστορία του ΓΕΣ/ΔΙΣ (1987) και το τουρκικό ΓΕ. Πυροβόλα: μία πυροβολαρχία (αγγλική Βικιπαίδεια), εννέα πυροβόλα, τα επτά βρέθηκαν στα Ιωάννινα (Cassavetti)· οι τοπικές πηγές αναφέρουν απώλεια και της 5/1 και της πυροβολαρχίας Κοσκινά. Για την Κοζάνη: η αγγλική Βικιπαίδεια γράφει ότι η επίθεση της 26ης αποκρούστηκε, ενώ το stoxos.gr ότι τμήματα του 22ου και 23ου πανικοβλήθηκαν και έφυγαν ως τη γέφυρα του Αλιάκμονα. Το τέρμα της οθωμανικής προώθησης: ο Κόμανος κατά τον Cassavetti, ενώ η συνοπτική ιστορία του ΓΕΣ λέει ότι οι Τούρκοι δεν συνέχισαν νοτίως του Αμυνταίου· γι' αυτό το Καϊλάρια, ο Περδίκκας και ο Φιλώτας λείπουν από το held του τελευταίου βήματος. Γερμανική Βικιπαίδεια δεν έχει λήμμα για τη μάχη. Η ρωσική Βικιπαίδεια περιέχει και προφανή λάθη (π.χ. για τη Νάουσα και την Έδεσσα) και χρησιμοποιήθηκε μόνο όπου συμφωνεί με ελληνικές πηγές.",
  "roster": {
   "gr_5div": {
-   "parent_el": "Στρατιά Θεσσαλίας (διάδοχος Κωνσταντίνος)",
-   "commander_el": "Συνταγματάρχης Δημήτριος Ματθαιόπουλος",
-   "strength_el": "3 συντάγματα πεζικού (16ο, 22ο, 23ο), 20 πυροβόλα, 1 ίλη ιππικού· ≈7.000 μάχιμοι πεζοί στο Σόροβιτς",
-   "origin_el": "Μετά το Σαραντάπορο, όταν η Στρατιά στράφηκε ανατολικά, προχώρησε βόρεια από την Κοζάνη για να καλύψει το αριστερό πλευρό: Καϊλάρια στις 15 Οκτωβρίου, Σόροβιτς στις 18.",
-   "role_el": "Αιφνιδιάστηκε την αυγή της 24ης Οκτωβρίου και υποχώρησε άτακτα στην Κοζάνη. Έχασε 211 νεκρούς, 320 τραυματίες, 22 αγνοούμενους και 10 αιχμαλώτους κατά τις ελληνικές πηγές (168 νεκρούς και 194 τραυματίες κατά τη συνοπτική ιστορία του ΓΕΣ) και ως εννέα πυροβόλα."
+   "parent_en": "Army of Thessaly (Crown Prince Constantine)",
+   "commander_en": "Colonel Dimitrios Matthaiopoulos",
+   "strength_en": "3 infantry regiments (16th, 22nd, 23rd), 20 guns, 1 cavalry squadron; ≈7,000 infantry effectives at Sorovich",
+   "origin_en": "After Sarantaporo, when the Army turned east, it advanced north from Kozani to cover the left flank: Kailaria on 15 October, Sorovich on the 18th.",
+   "role_en": "It was surprised at dawn on 24 October and retreated in disorder to Kozani. It lost 211 killed, 320 wounded, 22 missing and 10 taken prisoner according to Greek sources (168 killed and 194 wounded according to the concise history of the GES) and up to nine guns."
   },
   "gr_cav": {
-   "full_el": "4η Ίλη του 3ου Συντάγματος Ιππικού",
-   "parent_el": "5η Μεραρχία (Ματθαιόπουλος)",
-   "strength_el": "80 ιππείς",
-   "origin_el": "Η μόνη ίλη ιππικού της μεραρχίας· ακολούθησε την προέλαση από την Κοζάνη.",
-   "role_el": "Μετά τη σύμπτυξη της 21ης κάλυπτε το αριστερό στο Γκιούλεντς (Ροδώνας). Αποσύρθηκε από εκεί πριν από τη νύχτα 23/24 Οκτωβρίου, αφήνοντας ακάλυπτο το αριστερό πλευρό."
+   "full_en": "4th Squadron of the 3rd Cavalry Regiment",
+   "parent_en": "5th Division (Matthaiopoulos)",
+   "strength_en": "80 troopers",
+   "origin_en": "The division's only cavalry squadron; it followed the advance from Kozani.",
+   "role_en": "After the withdrawal of the 21st it covered the left at Giulents (Rodonas). It withdrew from there before the night of 23/24 October, leaving the left flank uncovered."
   },
   "gr_vill": {
-   "full_el": "Αποσπάσματα φρουράς στα μουσουλμανικά χωριά",
-   "parent_el": "5η Μεραρχία (Ματθαιόπουλος)",
-   "strength_el": "Ισχυρά αποσπάσματα, κατά τον Κασσαβέτη· ο αριθμός τους δεν δίνεται",
-   "origin_el": "Αποσπάστηκαν από τη μεραρχία στον δρόμο από την Κοζάνη προς το Σόροβιτς.",
-   "role_el": "Φύλαγαν τα μουσουλμανικά χωριά πίσω από το μέτωπο· η απόσπασή τους μείωσε τη μάχιμη δύναμη της μεραρχίας σε ≈7.000 άνδρες."
+   "full_en": "Garrison detachments in the Muslim villages",
+   "parent_en": "5th Division (Matthaiopoulos)",
+   "strength_en": "Strong detachments, according to Cassavetti; their number is not given",
+   "origin_en": "Detached from the division on the road from Kozani to Sorovich.",
+   "role_en": "They guarded the Muslim villages behind the front; their detachment reduced the fighting strength of the division to ≈7,000 men."
   },
   "gr_kozani": {
-   "parent_el": "Φρουραρχείο Κοζάνης, στα μετόπισθεν της 5ης Μεραρχίας",
-   "strength_el": "300 στρατιώτες και 400 ένοπλοι πολίτες",
-   "origin_el": "Έμεινε στην Κοζάνη, τη βάση της μεραρχίας, όταν εκείνη προχώρησε βόρεια.",
-   "role_el": "Μετά την ήττα ο φρούραρχος συγκράτησε στην Κοζάνη τους περισσότερους φυγάδες, και στις 26 Οκτωβρίου αποκρούστηκε επίθεση άτακτων στα βορειοδυτικά υψώματα της πόλης."
+   "parent_en": "Kozani garrison command, in the rear of the 5th Division",
+   "strength_en": "300 soldiers and 400 armed civilians",
+   "origin_en": "It remained at Kozani, the division's base, when the division advanced north.",
+   "role_en": "After the defeat the garrison commander rallied most of the fugitives at Kozani, and on 26 October an attack by irregulars on the north-western heights of the town was repulsed."
   },
   "tr_18div": {
-   "full_el": "18η Μεραρχία Πεζικού",
-   "parent_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
-   "strength_el": "≈1.800 άνδρες στο Ναλμπάνκιοϊ στις 16 Οκτωβρίου (αποδυναμωμένη)",
-   "origin_el": "Μεραρχία με μονάδες από την περιοχή του Μοναστηρίου. Μετά το Ναλμπάνκιοϊ υποχώρησε στο Κιρλί Δερβέν και στις 21 Οκτωβρίου ξαναήρθε με τον σιδηρόδρομο από το Μοναστήρι.",
-   "role_el": "Στις 21 Οκτωβρίου διέλυσε τη δεξιά ελληνική φάλαγγα στη Ζαπύρδανη, στις 22 επιτέθηκε από το Ανεμόδαρτο και το Κιρλί Δερβέν, και την αυγή της 24ης μπήκε από το Εξί Σου στις ελληνικές γραμμές."
+   "full_en": "18th Infantry Division",
+   "parent_en": "VI Corps (Djavid Pasha)",
+   "strength_en": "≈1,800 men at Nalbankioi on 16 October (weakened)",
+   "origin_en": "A division with units from the Monastir area. After Nalbankioi it retreated to Kirli Derven and on 21 October came back by rail from Monastir.",
+   "role_en": "On 21 October it broke up the right Greek column at Zapyrdani, on the 22nd attacked from Anemodarto and Kirli Derven, and at dawn on the 24th entered the Greek lines from Ekshi Su."
   },
   "gr_hq": {
-   "full_el": "Στρατηγείο της 5ης Μεραρχίας",
-   "parent_el": "Στρατιά Θεσσαλίας",
-   "commander_el": "Συνταγματάρχης Δημήτριος Ματθαιόπουλος",
-   "strength_el": "Διοικούσε την 5η Μεραρχία: 16ο, 22ο και 23ο Σύνταγμα, 20 πυροβόλα και μία ίλη ιππικού, με ≈7.000 μάχιμους άνδρες στο Σόροβιτς",
-   "origin_el": "Ακολούθησε τη μεραρχία από την Κοζάνη και στις 19 Οκτωβρίου εγκαταστάθηκε στη Μπάνιτσα.",
-   "role_el": "Χωρίς ιππικό για αναγνώριση, ο Ματθαιόπουλος υποτίμησε τον εχθρό και στις 21 Οκτωβρίου διέταξε προέλαση προς τη Φλώρινα. Από τη σύμπτυξη ως την αυγή της 24ης το στρατηγείο ήταν στον Σωτήρα· μετά την ήττα ο μέραρχος απομακρύνθηκε και τη διοίκηση στην Κοζάνη ανέλαβε ο Στέφανος Γεννάδης."
+   "full_en": "Headquarters of the 5th Division",
+   "parent_en": "Army of Thessaly",
+   "commander_en": "Colonel Dimitrios Matthaiopoulos",
+   "strength_en": "It commanded the 5th Division: 16th, 22nd and 23rd Regiments, 20 guns and one cavalry squadron, with ≈7,000 effectives at Sorovich",
+   "origin_en": "It followed the division from Kozani and on 19 October was established at Banitsa.",
+   "role_en": "With no cavalry for reconnaissance, Matthaiopoulos underestimated the enemy and on 21 October ordered an advance towards Florina. From the withdrawal until dawn on the 24th headquarters was at Sotiras; after the defeat the divisional commander was removed and Stefanos Gennadis took over the command at Kozani."
   },
   "gr_adv": {
-   "full_el": "Εμπροσθοφυλακή της 5ης Μεραρχίας",
-   "parent_el": "5η Μεραρχία (Ματθαιόπουλος)",
-   "origin_el": "Βγήκε μπροστά από τη μεραρχία, που στις 19 Οκτωβρίου πέρασε τα στενά του Κιρλί Δερβέν και έφτασε στη Μπάνιτσα· στις 20 προχώρησε δυτικά, προς τη Νεγοβάνη.",
-   "role_el": "Στις 20 Οκτωβρίου απώθησε μικρό οθωμανικό τμήμα στη Νεγοβάνη (Φλάμπουρο), δυτικά της Μπάνιτσας."
+   "full_en": "Advance guard of the 5th Division",
+   "parent_en": "5th Division (Matthaiopoulos)",
+   "origin_en": "It went out ahead of the division, which on 19 October passed through the Kirli Derven pass and reached Banitsa; on the 20th it advanced west, towards Negovani.",
+   "role_en": "On 20 October it drove back a small Ottoman unit at Negovani (Flampouro), west of Banitsa."
   },
   "tr_6corps": {
-   "full_el": "ΣΤ΄ Σώμα Στρατού",
-   "parent_el": "Στρατιά του Βαρδάρη (Ζεκί πασάς)",
-   "commander_el": "Τζαβίτ πασάς· επιτελάρχης ο Ρεμζί μπέης",
-   "strength_el": "16η, 17η και 18η Μεραρχία και Εφεδρική Μεραρχία Μοναστηρίου· ≈12.000 άνδρες (7.900 κατά τουρκικά στοιχεία, ≈20.000 κατά ελληνική εκτίμηση)",
-   "origin_el": "Υποχώρησε μπροστά στους Σέρβους από το Κουμάνοβο και το Πρίλεπ στο Μοναστήρι και στάλθηκε στη Φλώρινα να καλύψει τα νότια απέναντι στην ελληνική 5η Μεραρχία.",
-   "role_el": "Νίκησε την 5η Μεραρχία στο Σόροβιτς, αλλά δεν προχώρησε πέρα από τον Κόμανο· ο όγκος του στράφηκε πάλι βόρεια, κατά των Σέρβων."
+   "full_en": "VI Army Corps",
+   "parent_en": "Vardar Army (Zeki Pasha)",
+   "commander_en": "Djavid Pasha; chief of staff Remzi Bey",
+   "strength_en": "16th, 17th and 18th Divisions and the Monastir Reserve Division; ≈12,000 men (7,900 according to Turkish data, ≈20,000 according to a Greek estimate)",
+   "origin_en": "It retreated before the Serbs from Kumanovo and Prilep to Monastir and was sent to Florina to cover the south against the Greek 5th Division.",
+   "role_en": "It defeated the 5th Division at Sorovich, but did not advance beyond Komanos; its bulk turned north again, against the Serbs."
   },
   "tr_redif": {
-   "full_el": "Εφεδρική Μεραρχία Μοναστηρίου",
-   "parent_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
-   "strength_el": "Στο Κουμάνοβο (10–11 Οκτωβρίου) είχε 7 τάγματα, 3 πυροβολαρχίες και 5.050–6.100 άνδρες· εκεί κατέρρευσε, και η δύναμή της στη Φλώρινα δεν είναι γνωστή",
-   "origin_el": "Εφεδρική μεραρχία της περιοχής του Μοναστηρίου· στις 20 Οκτωβρίου συγκεντρωνόταν στη Φλώρινα και στο Αρμενοχώρι.",
-   "role_el": "Στις 21 Οκτωβρίου σκόρπισε την αριστερή ελληνική φάλαγγα κοντά στη Νεγοβάνη."
+   "full_en": "Monastir Reserve Division",
+   "parent_en": "VI Corps (Djavid Pasha)",
+   "strength_en": "At Kumanovo (10–11 October) it had 7 battalions, 3 batteries and 5,050–6,100 men; there it collapsed, and its strength at Florina is not known",
+   "origin_en": "A reserve division of the Monastir area; on 20 October it was concentrating at Florina and Armenochori.",
+   "role_en": "On 21 October it scattered the left Greek column near Negovani."
   },
   "gr_col_r": {
-   "full_el": "Δεξιά φάλαγγα της 5ης Μεραρχίας",
-   "parent_el": "5η Μεραρχία (Ματθαιόπουλος)",
-   "strength_el": "Μέρος της μεραρχίας, που ξεκίνησε σε τρεις φάλαγγες με ≈7.000 μάχιμους συνολικά",
-   "origin_el": "Από τις θέσεις γύρω από τη Μπάνιτσα, όπου η μεραρχία είχε φτάσει στις 19 Οκτωβρίου, ξεκίνησε στις 10:30 της 21ης ως μία από τις τρεις φάλαγγες της προέλασης προς τη Φλώρινα.",
-   "role_el": "Στις 21 Οκτωβρίου σταμάτησε βόρεια της Ζαπύρδανης· στις 11:00 δέχτηκε επίθεση από την 18η Μεραρχία, απειλήθηκε με κύκλωση, διαλύθηκε και έτρεξε μέσα από τον κάμπο προς τη Μπάνιτσα."
+   "full_en": "Right column of the 5th Division",
+   "parent_en": "5th Division (Matthaiopoulos)",
+   "strength_en": "Part of the division, which set out in three columns with ≈7,000 effectives in all",
+   "origin_en": "From the positions around Banitsa, where the division had arrived on 19 October, it set out at 10:30 on the 21st as one of the three columns of the advance towards Florina.",
+   "role_en": "On 21 October it halted north of Zapyrdani; at 11:00 it was attacked by the 18th Division, was threatened with encirclement, broke up and ran across the plain towards Banitsa."
   },
   "gr_col_c": {
-   "full_el": "Κεντρική φάλαγγα της 5ης Μεραρχίας",
-   "parent_el": "5η Μεραρχία (Ματθαιόπουλος)",
-   "strength_el": "Μέρος της μεραρχίας, που ξεκίνησε σε τρεις φάλαγγες με ≈7.000 μάχιμους συνολικά",
-   "origin_el": "Από τις θέσεις γύρω από τη Μπάνιτσα, όπου η μεραρχία είχε φτάσει στις 19 Οκτωβρίου, ξεκίνησε στις 10:30 της 21ης ως μία από τις τρεις φάλαγγες της προέλασης προς τη Φλώρινα.",
-   "role_el": "Στις 21 Οκτωβρίου χτύπησε προς τον σταθμό της Μπάνιτσας, στο πλευρό του εχθρού, χωρίς επιτυχία."
+   "full_en": "Centre column of the 5th Division",
+   "parent_en": "5th Division (Matthaiopoulos)",
+   "strength_en": "Part of the division, which set out in three columns with ≈7,000 effectives in all",
+   "origin_en": "From the positions around Banitsa, where the division had arrived on 19 October, it set out at 10:30 on the 21st as one of the three columns of the advance towards Florina.",
+   "role_en": "On 21 October it struck towards Banitsa station, on the enemy's flank, without success."
   },
   "gr_col_l": {
-   "full_el": "Αριστερή φάλαγγα της 5ης Μεραρχίας",
-   "parent_el": "5η Μεραρχία (Ματθαιόπουλος)",
-   "strength_el": "Μέρος της μεραρχίας, που ξεκίνησε σε τρεις φάλαγγες με ≈7.000 μάχιμους συνολικά",
-   "origin_el": "Από τις θέσεις γύρω από τη Μπάνιτσα, όπου η μεραρχία είχε φτάσει στις 19 Οκτωβρίου, ξεκίνησε στις 10:30 της 21ης ως μία από τις τρεις φάλαγγες της προέλασης προς τη Φλώρινα.",
-   "role_el": "Θα χτυπούσε τη Φλώρινα από τα νότια, αλλά στις 21 Οκτωβρίου σκόρπισε κοντά στη Νεγοβάνη μπροστά στην Εφεδρική Μεραρχία Μοναστηρίου. Ένα τάγμα της αποκόπηκε εκεί και ζητούσε μάταια διαταγές."
+   "full_en": "Left column of the 5th Division",
+   "parent_en": "5th Division (Matthaiopoulos)",
+   "strength_en": "Part of the division, which set out in three columns with ≈7,000 effectives in all",
+   "origin_en": "From the positions around Banitsa, where the division had arrived on 19 October, it set out at 10:30 on the 21st as one of the three columns of the advance towards Florina.",
+   "role_en": "It was to strike Florina from the south, but on 21 October it scattered near Negovani before the Monastir Reserve Division. One of its battalions was cut off there and asked in vain for orders."
   },
   "gr_16": {
-   "full_el": "16ο Σύνταγμα Πεζικού",
-   "parent_el": "5η Μεραρχία (Ματθαιόπουλος)",
-   "commander_el": "Αντισυνταγματάρχης Αντώνιος Καμάρας",
-   "strength_el": "3 τάγματα",
-   "origin_el": "Ήρθε με τη μεραρχία από την Κοζάνη· στο Σαραντάπορο είχε χτυπήσει προς τους Λαζαράδες.",
-   "role_el": "Στις 23 Οκτωβρίου αντεπιτέθηκε πέρα από τη σιδηροδρομική γραμμή και τη νύχτα 23/24 ήταν εφεδρεία στη γραμμή. Την αυγή της 24ης συμπτύχθηκε από τον Σωτήρα μέσω Έλλεβης προς το Τσαλτζιλάρ."
+   "full_en": "16th Infantry Regiment",
+   "parent_en": "5th Division (Matthaiopoulos)",
+   "commander_en": "Lieutenant Colonel Antonios Kamaras",
+   "strength_en": "3 battalions",
+   "origin_en": "It came with the division from Kozani; at Sarantaporo it had struck towards Lazarades.",
+   "role_en": "On 23 October it counter-attacked beyond the railway line and on the night of 23/24 was in reserve on the line. At dawn on the 24th it withdrew from Sotiras by way of Ellevi towards Tsaltzilar."
   },
   "gr_22": {
-   "full_el": "22ο Σύνταγμα Πεζικού",
-   "parent_el": "5η Μεραρχία (Ματθαιόπουλος)",
-   "strength_el": "3 τάγματα",
-   "origin_el": "Ήρθε με τη μεραρχία από την Κοζάνη· στο Σαραντάπορο είχε χάσει τον διοικητή του, αντισυνταγματάρχη Μαυρομιχάλη.",
-   "role_el": "Στις 23 Οκτωβρίου στράφηκε προς τις Πέτρες, στο πλευρό του εχθρού, αλλά τη νύχτα δέχτηκε πυρά στο πλευρό και συμπτύχθηκε άτακτα πίσω από τη γραμμή. Την αυγή της 24ης διαλύθηκε και υποχώρησε προς την Έλλεβη."
+   "full_en": "22nd Infantry Regiment",
+   "parent_en": "5th Division (Matthaiopoulos)",
+   "strength_en": "3 battalions",
+   "origin_en": "It came with the division from Kozani; at Sarantaporo it had lost its commander, Lieutenant Colonel Mavromichalis.",
+   "role_en": "On 23 October it turned towards Petres, on the enemy's flank, but during the night came under fire in the flank and fell back in disorder behind the line. At dawn on the 24th it broke up and retreated towards Ellevi."
   },
   "gr_23": {
-   "full_el": "23ο Σύνταγμα Πεζικού",
-   "parent_el": "5η Μεραρχία (Ματθαιόπουλος)",
-   "commander_el": "Αντισυνταγματάρχης Ζούκης",
-   "strength_el": "3 τάγματα",
-   "origin_el": "Ήρθε με τη μεραρχία από την Κοζάνη· στο Σαραντάπορο είχε χτυπήσει προς τη Βογγόπετρα.",
-   "role_el": "Το Ι/23 και το ΙΙ/23 κρατούσαν τη γραμμή από τη λίμνη Πετρών ως τον σιδηρόδρομο και απέκρουσαν τις επιθέσεις της 23ης. Την αυγή της 24ης το σύνταγμα συμπτύχθηκε μέσω Έλλεβης προς το Τσαλτζιλάρ· το ΙΙΙ/23 αποκόπηκε στη Μπελκαμένη."
+   "full_en": "23rd Infantry Regiment",
+   "parent_en": "5th Division (Matthaiopoulos)",
+   "commander_en": "Lieutenant Colonel Zoukis",
+   "strength_en": "3 battalions",
+   "origin_en": "It came with the division from Kozani; at Sarantaporo it had struck towards Vongopetra.",
+   "role_en": "I/23 and II/23 held the line from Lake Petron to the railway and repulsed the attacks of the 23rd. At dawn on the 24th the regiment withdrew by way of Ellevi towards Tsaltzilar; III/23 was cut off at Belkameni."
   },
   "gr_art": {
-   "full_el": "Πυροβολικό της 5ης Μεραρχίας",
-   "parent_el": "5η Μεραρχία (Ματθαιόπουλος)",
-   "strength_el": "20 πυροβόλα: ΙΙΙ Μοίρα του 1ου Συντάγματος Πεδινού Πυροβολικού και 2η Μοίρα Ορειβατικού Πυροβολικού",
-   "origin_el": "Μετά τη σύμπτυξη της 21ης Οκτωβρίου στήθηκε στον Σωτήρα (Σώτερ).",
-   "role_el": "Σταμάτησε την επίθεση της 22ας προς το Εξί Σου και το πρωί της 23ης σίγησε το οθωμανικό ορειβατικό πυροβολικό στο Ανεμόδαρτο. Στον αιφνιδιασμό της 24ης χάθηκαν ως εννέα πυροβόλα."
+   "full_en": "Artillery of the 5th Division",
+   "parent_en": "5th Division (Matthaiopoulos)",
+   "strength_en": "20 guns: III Battalion of the 1st Field Artillery Regiment and 2nd Mountain Artillery Battalion",
+   "origin_en": "After the withdrawal of 21 October it was emplaced at Sotiras (Soter).",
+   "role_en": "It stopped the attack of the 22nd towards Ekshi Su and on the morning of the 23rd silenced the Ottoman mountain artillery on Anemodarto. In the surprise of the 24th up to nine guns were lost."
   },
   "gr_cover": {
-   "full_el": "Τάγματα κάλυψης στα στενά του Κιρλί Δερβέν",
-   "parent_el": "5η Μεραρχία (Ματθαιόπουλος)",
-   "strength_el": "3 τάγματα",
-   "origin_el": "Τάγματα της 5ης Μεραρχίας, που ήρθαν μαζί της από την Κοζάνη· όταν το βράδυ της 21ης Οκτωβρίου ο όγκος ξαναπέρασε το Κιρλί Δερβέν προς το Σόροβιτς, έμειναν πίσω στα υψώματα πάνω από τα στενά.",
-   "role_el": "Το βράδυ της 21ης Οκτωβρίου έμειναν στα υψώματα πάνω από τα στενά για να καλύψουν τη σύμπτυξη της μεραρχίας στο Σόροβιτς."
+   "full_en": "Covering battalions in the Kirli Derven pass",
+   "parent_en": "5th Division (Matthaiopoulos)",
+   "strength_en": "3 battalions",
+   "origin_en": "Battalions of the 5th Division, which came with it from Kozani; when on the evening of 21 October the bulk passed back through Kirli Derven towards Sorovich, they stayed behind on the heights above the pass.",
+   "role_en": "On the evening of 21 October they remained on the heights above the pass to cover the division's withdrawal to Sorovich."
   },
   "tr_art": {
-   "full_el": "Οθωμανικό ορειβατικό πυροβολικό στο Ανεμόδαρτο",
-   "parent_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
-   "origin_el": "Φάνηκε στο ύψωμα Ανεμόδαρτο το πρωί της 22ας Οκτωβρίου, μαζί με τη φάλαγγα της 18ης Μεραρχίας που κατέβηκε από εκεί προς το Εξί Σου· η 18η είχε έρθει την προηγούμενη μέρα με τον σιδηρόδρομο από το Μοναστήρι.",
-   "role_el": "Έβαλλε από το ύψωμα Ανεμόδαρτο στις 22 και 23 Οκτωβρίου· στις 9:00 της 23ης το σίγησαν οι ελληνικές πυροβολαρχίες."
+   "full_en": "Ottoman mountain artillery on Anemodarto",
+   "parent_en": "VI Corps (Djavid Pasha)",
+   "origin_en": "It appeared on Anemodarto height on the morning of 22 October, together with the column of the 18th Division that came down from there towards Ekshi Su; the 18th had come the previous day by rail from Monastir.",
+   "role_en": "It fired from Anemodarto height on 22 and 23 October; at 9:00 on the 23rd the Greek batteries silenced it."
   },
   "tr_18b": {
-   "full_el": "Δεύτερη φάλαγγα της 18ης Μεραρχίας",
-   "parent_el": "18η Μεραρχία, ΣΤ΄ Σώμα",
-   "origin_el": "Τμήμα της 18ης Μεραρχίας, που στις 21 Οκτωβρίου έφτασε με τον σιδηρόδρομο από το Μοναστήρι και προχώρησε ως τη Μπάνιτσα· στις 8 το πρωί της 22ας ξεκίνησε από το Κιρλί Δερβέν.",
-   "role_el": "Στις 22 Οκτωβρίου κινήθηκε από το Κιρλί Δερβέν στον δρόμο των Πετρών και καθηλώθηκε γύρω στις 14:00· νέα επίθεσή της αποκρούστηκε τη νύχτα. Στις 23 αποσύρθηκε προς το Κιρλί Δερβέν."
+   "full_en": "Second column of the 18th Division",
+   "parent_en": "18th Division, VI Corps",
+   "origin_en": "Part of the 18th Division, which on 21 October arrived by rail from Monastir and advanced as far as Banitsa; at 8 on the morning of the 22nd it set out from Kirli Derven.",
+   "role_en": "On 22 October it moved from Kirli Derven along the Petres road and was pinned down around 14:00; a fresh attack by it was repulsed at night. On the 23rd it withdrew towards Kirli Derven."
   },
   "tr_16div": {
-   "full_el": "16η Μεραρχία Πεζικού",
-   "parent_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
-   "strength_el": "≈2.000 άνδρες (2.019) στις αρχές Νοεμβρίου, στη μάχη του Μοναστηριού, κατά την επίσημη σερβική ιστορία",
-   "origin_el": "Ήρθε από το Μοναστήρι μέσω Μπάνιτσας και στις 22 Οκτωβρίου έφτασε στο Κιρλί Δερβέν για να ενισχύσει την 18η.",
-   "role_el": "Στις 23 Οκτωβρίου έκανε ισχυρές επιθέσεις στο κέντρο και δίπλα στη λίμνη και αποσύρθηκε μετά την ελληνική αντεπίθεση· την αυγή της 24ης μπήκε από το Κιρλί Δερβέν και τις Πέτρες στο Σόροβιτς."
+   "full_en": "16th Infantry Division",
+   "parent_en": "VI Corps (Djavid Pasha)",
+   "strength_en": "≈2,000 men (2,019) at the beginning of November, at the battle of Monastir, according to the official Serbian history",
+   "origin_en": "It came from Monastir by way of Banitsa and on 22 October reached Kirli Derven to reinforce the 18th.",
+   "role_en": "On 23 October it made strong attacks in the centre and beside the lake and withdrew after the Greek counter-attack; at dawn on the 24th it entered Sorovich from Kirli Derven and Petres."
   },
   "tr_17div": {
-   "full_el": "17η Μεραρχία Πεζικού",
-   "parent_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
-   "commander_el": "Μουσταφά πασάς (κατά την επίσημη σερβική ιστορία, που τον κατονομάζει διοικητή της στις μέρες μετά το Κουμάνοβο)",
-   "strength_el": "Στο Κουμάνοβο (10–11 Οκτωβρίου) είχε 6 τάγματα, 6 πυροβολαρχίες και 4.900–9.800 άνδρες· μετά την ήττα μαζεύτηκαν στον Περλεπέ μόλις ≈2.000 άνδρες της",
-   "origin_el": "Ήρθε από τη Φλώρινα στη Νεγοβάνη στις 22 Οκτωβρίου, για να ενισχύσει την 18η.",
-   "role_el": "Πολυβόλα του 49ου Συντάγματός της, υπό τον υπολοχαγό Εσάτ, έκαναν τον αιφνιδιασμό της 24ης· η μεραρχία ακολούθησε από το Σπάντσι στον Ροδώνα."
+   "full_en": "17th Infantry Division",
+   "parent_en": "VI Corps (Djavid Pasha)",
+   "commander_en": "Mustafa Pasha (according to the official Serbian history, which names him as its commander in the days after Kumanovo)",
+   "strength_en": "At Kumanovo (10–11 October) it had 6 battalions, 6 batteries and 4,900–9,800 men; after the defeat only ≈2,000 of its men were gathered at Prilep",
+   "origin_en": "It came from Florina to Negovani on 22 October, to reinforce the 18th.",
+   "role_en": "Machine guns of its 49th Regiment, under Lieutenant Esat, carried out the surprise of the 24th; the division followed from Spantsi to Rodonas."
   },
   "gr_iii16": {
-   "full_el": "ΙΙΙ Τάγμα του 16ου Συντάγματος Πεζικού",
-   "parent_el": "16ο Σύνταγμα, 5η Μεραρχία",
-   "strength_el": "≈ 1.000 άνδρες (η κανονική σύνθεση ενός τάγματος)",
-   "origin_el": "Τάγμα του 16ου Συντάγματος, που ήρθε με τη μεραρχία από την Κοζάνη· μετά τη σύμπτυξη της 21ης Οκτωβρίου πήρε θέση στη γραμμή Σωτήρα–Σόροβιτς–λίμνη Πετρών.",
-   "role_el": "Στις 23 Οκτωβρίου απέκρουσε μαζί με το Ι/23 και το ΙΙ/23 τις επιθέσεις δίπλα στη λίμνη· τη νύχτα 23/24 κρατούσε τη νότια άκρη του Σόροβιτς."
+   "full_en": "III Battalion of the 16th Infantry Regiment",
+   "parent_en": "16th Regiment, 5th Division",
+   "strength_en": "≈ 1,000 men (the standard establishment of a battalion)",
+   "origin_en": "A battalion of the 16th Regiment, which came with the division from Kozani; after the withdrawal of 21 October it took up position on the Sotiras–Sorovich–Lake Petron line.",
+   "role_en": "On 23 October, together with I/23 and II/23, it repulsed the attacks beside the lake; on the night of 23/24 it held the southern edge of Sorovich."
   },
   "gr_engbn": {
-   "full_el": "Τάγμα Γεφυροποιών (1ος και 2ος λόχος)",
-   "parent_el": "Υπηρεσίες μετόπισθεν της Στρατιάς",
-   "commander_el": "Ταγματάρχης Αλβανάκης (τραυματίστηκε στις 24 Οκτωβρίου)",
-   "strength_el": "2 λόχοι, χωρίς τον εξοπλισμό τους",
-   "origin_el": "Ήρθε από την Κοζάνη το βράδυ της 23ης Οκτωβρίου, με διαταγή των υπηρεσιών των μετόπισθεν, και στάθμευσε ανάμεσα στα υψώματα 601 και 612.",
-   "role_el": "Στον αιφνιδιασμό της 24ης παρασύρθηκε στη γενική υποχώρηση."
+   "full_en": "Bridging Battalion (1st and 2nd companies)",
+   "parent_en": "Army rear services",
+   "commander_en": "Major Alvanakis (wounded on 24 October)",
+   "strength_en": "2 companies, without their equipment",
+   "origin_en": "It came from Kozani on the evening of 23 October, on an order of the rear services, and halted between Heights 601 and 612.",
+   "role_en": "In the surprise of the 24th it was swept away in the general retreat."
   },
   "gr_iii23": {
-   "full_el": "ΙΙΙ Τάγμα του 23ου Συντάγματος Πεζικού",
-   "parent_el": "23ο Σύνταγμα, 5η Μεραρχία",
-   "strength_el": "≈ 1.000 άνδρες (η κανονική σύνθεση ενός τάγματος)",
-   "origin_el": "Τάγμα του 23ου Συντάγματος, που ήρθε με τη μεραρχία από την Κοζάνη· μετά τη σύμπτυξη της 21ης Οκτωβρίου πήρε θέση στη γραμμή Σωτήρα–Σόροβιτς–λίμνη Πετρών.",
-   "role_el": "Τη νύχτα 23/24 Οκτωβρίου κρατούσε το αγρόκτημα της Μπελκαμένης (Δροσοπηγή). Αποκομμένο μετά τον αιφνιδιασμό, τράβηξε προς την Κλεισούρα."
+   "full_en": "III Battalion of the 23rd Infantry Regiment",
+   "parent_en": "23rd Regiment, 5th Division",
+   "strength_en": "≈ 1,000 men (the standard establishment of a battalion)",
+   "origin_en": "A battalion of the 23rd Regiment, which came with the division from Kozani; after the withdrawal of 21 October it took up position on the Sotiras–Sorovich–Lake Petron line.",
+   "role_en": "On the night of 23/24 October it held the Belkameni (Drosopigi) farm. Cut off after the surprise, it made off towards Kleisoura."
   },
   "gr_ii22": {
-   "full_el": "ΙΙ Τάγμα του 22ου Συντάγματος Πεζικού",
-   "parent_el": "22ο Σύνταγμα, 5η Μεραρχία",
-   "strength_el": "≈ 1.000 άνδρες (η κανονική σύνθεση ενός τάγματος)",
-   "origin_el": "Τάγμα του 22ου Συντάγματος, που ήρθε με τη μεραρχία από την Κοζάνη· τη νύχτα 23/24 Οκτωβρίου είχε τον 5ο Λόχο του στα φυλάκια και τον 8ο Λόχο να φρουρεί την πυροβολαρχία 5/1 (Μελάς).",
-   "role_el": "Τη νύχτα 23/24 Οκτωβρίου κρατούσε θέση νοτιοδυτικά του Σωτήρα, με φυλάκια προς τον Ροδώνα· την αυγή της 24ης διαλύθηκε."
+   "full_en": "II Battalion of the 22nd Infantry Regiment",
+   "parent_en": "22nd Regiment, 5th Division",
+   "strength_en": "≈ 1,000 men (the standard establishment of a battalion)",
+   "origin_en": "A battalion of the 22nd Regiment, which came with the division from Kozani; on the night of 23/24 October it had its 5th Company on picket and its 8th Company guarding Battery 5/1 (Melas).",
+   "role_en": "On the night of 23/24 October it held a position south-west of Sotiras, with pickets towards Rodonas; at dawn on the 24th it broke up."
   },
   "gr_5_22": {
-   "full_el": "5ος Λόχος του 22ου Συντάγματος Πεζικού",
-   "parent_el": "ΙΙ/22 Τάγμα, 5η Μεραρχία",
-   "commander_el": "Λοχαγός Δημήτριος Επισκόπου",
-   "strength_el": "≈ 250 άνδρες (η κανονική σύνθεση ενός λόχου)",
-   "origin_el": "Λόχος του ΙΙ/22 Τάγματος, που ήρθε με τη μεραρχία από την Κοζάνη· τη νύχτα 23/24 Οκτωβρίου το τάγμα τον έστειλε στα φυλάκια.",
-   "role_el": "Τη νύχτα 23/24 Οκτωβρίου κρατούσε τα φυλάκια στα υψώματα 608 και 610, προς τον Ροδώνα."
+   "full_en": "5th Company of the 22nd Infantry Regiment",
+   "parent_en": "Battalion II/22, 5th Division",
+   "commander_en": "Captain Dimitrios Episkopou",
+   "strength_en": "≈ 250 men (the standard establishment of a company)",
+   "origin_en": "A company of Battalion II/22, which came with the division from Kozani; on the night of 23/24 October the battalion sent it on picket.",
+   "role_en": "On the night of 23/24 October it held the pickets on Heights 608 and 610, towards Rodonas."
   },
   "gr_eng": {
-   "full_el": "Λόχος Μηχανικού της 5ης Μεραρχίας",
-   "parent_el": "5η Μεραρχία (Ματθαιόπουλος)",
-   "strength_el": "Ένας λόχος (καθεμιά από τις επτά μεραρχίες της Στρατιάς Θεσσαλίας είχε έναν λόχο μηχανικού)· ≈ 250 άνδρες (η κανονική σύνθεση ενός λόχου)",
-   "origin_el": "Ο λόχος μηχανικού της μεραρχίας, που ήρθε μαζί της από την Κοζάνη· τη νύχτα 23/24 Οκτωβρίου είχε σταλεί στο ύψωμα 640 για να ασφαλίζει την πυροβολαρχία 5/1 (Μελάς).",
-   "role_el": "Στρατοπέδευε στο ύψωμα 640, δίπλα στην 5/1 Πυροβολαρχία. Στις 6:30 της 24ης δέχτηκε πρώτος τα πυρά των πολυβόλων του Εσάτ και τράπηκε σε φυγή αφήνοντας όπλα και εξοπλισμό."
+   "full_en": "Engineer Company of the 5th Division",
+   "parent_en": "5th Division (Matthaiopoulos)",
+   "strength_en": "One company (each of the seven divisions of the Army of Thessaly had one engineer company); ≈ 250 men (the standard establishment of a company)",
+   "origin_en": "The division's engineer company, which came with it from Kozani; on the night of 23/24 October it had been sent to Height 640 to secure Battery 5/1 (Melas).",
+   "role_en": "It was encamped on Height 640, beside Battery 5/1. At 6:30 on the 24th it was the first to come under the fire of Esat's machine guns and fled, abandoning arms and equipment."
   },
   "gr_bat51": {
-   "full_el": "Πυροβολαρχία 5/1",
-   "parent_el": "Πυροβολικό της 5ης Μεραρχίας",
-   "commander_el": "Λοχαγός Σπυρίδων Δελαπόρτας (σκοτώθηκε στις 24 Οκτωβρίου)",
-   "strength_el": "4 πυροβόλα (η κανονική σύνθεση μιας πυροβολαρχίας)",
-   "origin_el": "Πυροβολαρχία της μεραρχίας, που ήρθε μαζί της από την Κοζάνη· μετά τη σύμπτυξη της 21ης Οκτωβρίου στήθηκε με τα άλλα πυροβόλα στον Σωτήρα και τη νύχτα 23/24 ήταν στο ύψωμα 640, με τον 8/22 Λόχο και τον Λόχο Μηχανικού για ασφάλεια.",
-   "role_el": "Στο ύψωμα 640 έριξε λιγότερες από δέκα βολές πριν πέσει στα χέρια των Οθωμανών την αυγή της 24ης Οκτωβρίου· ο διοικητής της σκοτώθηκε."
+   "full_en": "Battery 5/1",
+   "parent_en": "Artillery of the 5th Division",
+   "commander_en": "Captain Spyridon Delaportas (killed on 24 October)",
+   "strength_en": "4 guns (the standard establishment of a battery)",
+   "origin_en": "A battery of the division, which came with it from Kozani; after the withdrawal of 21 October it was emplaced with the other guns at Sotiras and on the night of 23/24 was on Height 640, with the 8/22 Company and the Engineer Company as its guard.",
+   "role_en": "On Height 640 it fired fewer than ten rounds before falling into Ottoman hands at dawn on 24 October; its commander was killed."
   },
   "gr_bat6": {
-   "parent_el": "Μοίρα Ταμπακοπούλου, πυροβολικό της 5ης Μεραρχίας",
-   "commander_el": "Λοχαγός Θεόδωρος Κοσκινάς (σκοτώθηκε στις 24 Οκτωβρίου· προήχθη μετά θάνατον ταγματάρχης)",
-   "strength_el": "4 πυροβόλα (η κανονική σύνθεση μιας πυροβολαρχίας)",
-   "origin_el": "Είχε αντικαταστήσει στη θέση την πυροβολαρχία 6/ΙΙ, που είχε ξεμείνει από πυρομαχικά.",
-   "role_el": "Την αυγή της 24ης Οκτωβρίου ο Κοσκινάς έμεινε στη θέση του περιμένοντας γραπτή διαταγή σύμπτυξης, που ο ταγματάρχης Γουβέλης δεν έστειλε, και σκοτώθηκε στα πυροβόλα μαζί με τους ανθυπολοχαγούς Κωνσταντίνο Καθήκουρη και Νικόλαο Οικονομόπουλο."
+   "parent_en": "Tabakopoulos's battalion, artillery of the 5th Division",
+   "commander_en": "Captain Theodoros Koskinas (killed on 24 October; posthumously promoted to major)",
+   "strength_en": "4 guns (the standard establishment of a battery)",
+   "origin_en": "It had replaced in the position Battery 6/II, which had run out of ammunition.",
+   "role_en": "At dawn on 24 October Koskinas stayed at his post waiting for a written order to withdraw, which Major Gouvelis did not send, and was killed at the guns together with Second Lieutenants Konstantinos Kathikouris and Nikolaos Oikonomopoulos."
   },
   "tr_essat": {
-   "full_el": "Απόσπασμα πολυβόλων του υπολοχαγού Εσάτ",
-   "parent_el": "49ο Σύνταγμα Πεζικού, 17η Μεραρχία",
-   "commander_el": "Υπολοχαγός Εσάτ",
-   "strength_el": "Πολυβόλα του 49ου Συντάγματος, με ντόπιους οδηγούς (ένας λόχος κατά την αγγλική Βικιπαίδεια)",
-   "origin_el": "Ξεκίνησε τη νύχτα 23/24 Οκτωβρίου από το Σπάντσι (Φανός) και, με ντόπιους οδηγούς, πέρασε από τα καλάμια του έλους νότια του Ροδώνα.",
-   "role_el": "Στις 6:30 της 24ης άνοιξε πυρ από τα ερείπια της Νέας Κώμης στο ύψωμα 640· ο πανικός που προκάλεσε διέλυσε την ελληνική μεραρχία."
+   "full_en": "Machine-gun detachment of Lieutenant Esat",
+   "parent_en": "49th Infantry Regiment, 17th Division",
+   "commander_en": "Lieutenant Esat",
+   "strength_en": "Machine guns of the 49th Regiment, with local guides (one company according to the English Wikipedia)",
+   "origin_en": "It set out on the night of 23/24 October from Spantsi (Fanos) and, with local guides, passed through the reeds of the marsh south of Rodonas.",
+   "role_en": "At 6:30 on the 24th it opened fire from the ruins of Nea Komi on Height 640; the panic it caused broke up the Greek division."
   },
   "tr_bands": {
-   "full_el": "Ένοπλοι μουσουλμάνοι χωρικοί",
-   "parent_el": "Άτακτοι, χωρίς τακτική μονάδα· πολέμησαν στο πλευρό του ΣΤ΄ Σώματος (Τζαβίτ πασάς)",
-   "strength_el": "Πάνω από 200–250 χωρικοί, με λίγους στρατιώτες, σε ένα σημείο του δρόμου της υποχώρησης στις 24 Οκτωβρίου (κατά το ημερολόγιο του στρατιώτη Στέφανου Τζάνου)",
-   "origin_el": "Μουσουλμάνοι κάτοικοι των χωριών της περιοχής, που δεν είχαν αφοπλιστεί· πολλοί είχαν πολεμήσει με τον οθωμανικό στρατό στο Σαραντάπορο και μετά γύρισαν στα χωριά τους (Κασσαβέτης).",
-   "role_el": "Χτυπούσαν τους φυγάδες στον δρόμο της υποχώρησης· στις 26 Οκτωβρίου άτακτοι επιτέθηκαν στα βορειοδυτικά υψώματα της Κοζάνης και αποκρούστηκαν."
+   "full_en": "Armed Muslim villagers",
+   "parent_en": "Irregulars, with no regular unit; they fought on the side of VI Corps (Djavid Pasha)",
+   "strength_en": "More than 200–250 villagers, with a few soldiers, at one point on the line of retreat on 24 October (according to the diary of Private Stefanos Tzanos)",
+   "origin_en": "Muslim inhabitants of the villages of the area, who had not been disarmed; many had fought with the Ottoman army at Sarantaporo and then returned to their villages (Cassavetti).",
+   "role_en": "They attacked the fugitives on the line of retreat; on 26 October irregulars attacked the north-western heights of Kozani and were repulsed."
   },
   "tr_fwd": {
-   "full_el": "Προωθημένα τμήματα του ΣΤ΄ Σώματος",
-   "parent_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς)",
-   "origin_el": "Τμήματα του ΣΤ΄ Σώματος, που μετά τον αιφνιδιασμό της 24ης Οκτωβρίου ακολούθησαν από το Σόροβιτς την ελληνική υποχώρηση προς τα νότια.",
-   "role_el": "Ακολούθησαν την ελληνική υποχώρηση ως τον Κόμανο, χωρίς να προχωρήσουν πιο πέρα· ο Κόμανος ξαναπάρθηκε από τους Έλληνες στις 4 Νοεμβρίου."
+   "full_en": "Advanced units of VI Corps",
+   "parent_en": "VI Corps (Djavid Pasha)",
+   "origin_en": "Units of VI Corps, which after the surprise of 24 October followed the Greek retreat southwards from Sorovich.",
+   "role_en": "They followed the Greek retreat as far as Komanos, without advancing further; Komanos was retaken by the Greeks on 4 November."
   }
  }
 }

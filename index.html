@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="el">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Βαλκανικοί Πόλεμοι 1912–1913 · Ιστορικός χάρτης</title>
+<title>Balkan Wars 1912–1913 · Interactive historical atlas</title>
+<meta name="description" content="An interactive atlas of the Balkan Wars of 1912–1913: every place, event and army route on one map, a day-by-day timeline, and 34 battles step by step in 2D and 3D.">
+<link rel="icon" href="ui/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="ui/css/app.css">
 <link rel="stylesheet" href="ui/css/perf.css">
 <link rel="stylesheet" href="ui/css/play.css">
@@ -19,41 +21,31 @@
 <link rel="stylesheet" href="ui/css/plain.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- the look: studio (default, 3.16) or atlas (3.15, ?theme=atlas). The web fonts load in the background (never block the
-     page; the system fonts show until they arrive) -->
-<script>(function(){
-  var atlas = /[?&]theme=atlas\b/.test(location.search);
-  var fonts = atlas
-    ? 'family=Commissioner:wght@400..700&family=GFS+Didot&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400'
-    : 'family=Inter:wght@400..700';
-  var f = document.createElement('link');
-  f.rel = 'stylesheet'; f.href = 'https://fonts.googleapis.com/css2?' + fonts + '&display=swap';
-  document.head.appendChild(f);
-  document.write('<link rel="stylesheet" href="ui/css/' + (atlas ? 'atlas' : 'studio') + '.css">');
-})();</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="ui/css/studio.css">
 </head>
-<body data-mode="digital" class="tl-off">
+<body class="tl-off">
 <div id="app">
-  <aside id="side" data-sheet="half" aria-label="Πλευρική στήλη">
-    <div class="sheet-handle" id="sheetHandle" title="Σύρε ή πάτησε για αλλαγή μεγέθους"><span></span></div>
+  <aside id="side" data-sheet="half" aria-label="Sidebar">
+    <div class="sheet-handle" id="sheetHandle" title="Drag or tap to resize"><span></span></div>
     <header class="brand">
       <div class="brand-t">
-        <h1>Βαλκανικοί Πόλεμοι <span>1912–1913</span></h1>
-        <div class="sub">Ιστορικοί Χάρται Λουκοπούλου · ψηφιοποιημένος χάρτης τοίχου</div>
+        <h1>Balkan Wars <span>1912–1913</span></h1>
+        <div class="sub">Interactive historical atlas</div>
       </div>
-      <button class="icon-btn" id="sideHide" title="Απόκρυψη της πλευρικής στήλης" aria-label="Απόκρυψη της πλευρικής στήλης">
+      <button class="icon-btn" id="sideHide" title="Hide the sidebar" aria-label="Hide the sidebar">
         <svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6"/></svg>
       </button>
     </header>
     <!-- SEARCH: always visible on desktop (the Places search, places.js); on phones it opens from #plSearchBtn -->
     <div class="side-search" id="sideSearch">
       <div class="search" id="plSearchRow" hidden><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
-        <input id="search" type="search" placeholder="Αναζήτηση τόπων, ποταμών, ημερομηνιών…" autocomplete="off"></div>
+        <input id="search" type="search" placeholder="Search places, rivers, dates…" autocomplete="off"></div>
     </div>
     <nav class="tabs" id="tabs" role="tablist">
-      <button data-tab="places" role="tab"><svg viewBox="0 0 20 20"><path d="M10 17.5s-5.5-5.2-5.5-9.2a5.5 5.5 0 0 1 11 0c0 4-5.5 9.2-5.5 9.2z"/><circle cx="10" cy="8.3" r="2"/></svg><span>Περιοχές</span></button>
-      <button data-tab="tours" role="tab" title="Αφηγημένες περιηγήσεις στους πολέμους"><svg viewBox="0 0 20 20"><path d="M4 3.5h5.5a2 2 0 0 1 2 2V17a2 2 0 0 0-2-2H4zM16 3.5h-4.5"/><path d="M11.5 5.5a2 2 0 0 1 2-2H16V15h-2.5a2 2 0 0 0-2 2"/></svg><span>Ιστορικό</span></button>
-      <button data-tab="info" role="tab" title="Η ιστορία όποιου στοιχείου πατήσεις στον χάρτη"><svg viewBox="0 0 20 20"><path d="M4 3.5h9.5L16 6v10.5H4z"/><path d="M7 8h6M7 11h6M7 14h4"/></svg><span>Γεγονότα</span></button>
+      <button data-tab="places" role="tab"><svg viewBox="0 0 20 20"><path d="M10 17.5s-5.5-5.2-5.5-9.2a5.5 5.5 0 0 1 11 0c0 4-5.5 9.2-5.5 9.2z"/><circle cx="10" cy="8.3" r="2"/></svg><span>Places</span></button>
+      <button data-tab="tours" role="tab" title="Guided story tours of the wars"><svg viewBox="0 0 20 20"><path d="M4 3.5h5.5a2 2 0 0 1 2 2V17a2 2 0 0 0-2-2H4zM16 3.5h-4.5"/><path d="M11.5 5.5a2 2 0 0 1 2-2H16V15h-2.5a2 2 0 0 0-2 2"/></svg><span>History</span></button>
+      <button data-tab="info" role="tab" title="The story of whatever you click on the map"><svg viewBox="0 0 20 20"><path d="M4 3.5h9.5L16 6v10.5H4z"/><path d="M7 8h6M7 11h6M7 14h4"/></svg><span>Events</span></button>
     </nav>
 
     <!-- STORY CARD SLOT: on desktop the running story's card lives here, at the top of the panel (tours.js) -->
@@ -67,7 +59,7 @@
             <button class="tlx-ddb" id="plDDBtn" aria-haspopup="listbox" aria-expanded="false"><span id="plDDLbl"></span><em id="plDDN"></em><svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg></button>
             <div class="tlx-ddm" id="plDDMenu" role="listbox" hidden></div>
           </div>
-          <button class="tlx-sbtn" id="plSearchBtn" title="Αναζήτηση ( / )" aria-label="Αναζήτηση"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg></button>
+          <button class="tlx-sbtn" id="plSearchBtn" title="Search ( / )" aria-label="Search"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg></button>
         </div>
       </div>
       <div class="list" id="placeList"></div>
@@ -81,79 +73,58 @@
     <!-- INFO -->
     <section class="pane" id="pane-info" role="tabpanel">
       <div class="info-bar">
-        <button class="link-btn" id="infoBack" hidden>← Πίσω</button>
+        <button class="link-btn" id="infoBack" hidden>← Back</button>
         <span class="grow"></span>
-        <button class="icon-btn" id="infoClose" title="Κλείσιμο" aria-label="Κλείσιμο" hidden><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+        <button class="icon-btn" id="infoClose" title="Close" aria-label="Close" hidden><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
       </div>
       <div id="infoBody"></div>
     </section>
   </aside>
 
   <!-- the collapsed panel as a pill at the top left (desktop only); a click opens the panel again (shell.js) -->
-  <button id="sideShow" class="side-show" title="Εμφάνιση της πλευρικής στήλης" aria-label="Εμφάνιση της πλευρικής στήλης"><svg viewBox="0 0 20 20"><rect x="2.5" y="3.5" width="15" height="13" rx="2.5"/><path d="M7.5 3.5v13"/><path d="m11.5 8.5 1.8 1.5-1.8 1.5"/></svg><span>Βαλκανικοί Πόλεμοι 1912–1913</span></button>
+  <button id="sideShow" class="side-show" title="Show the sidebar" aria-label="Show the sidebar"><svg viewBox="0 0 20 20"><rect x="2.5" y="3.5" width="15" height="13" rx="2.5"/><path d="M7.5 3.5v13"/><path d="m11.5 8.5 1.8 1.5-1.8 1.5"/></svg><span>Balkan Wars 1912–1913</span></button>
 
   <main id="view">
     <div id="world"><svg id="ov" xmlns="http://www.w3.org/2000/svg"></svg></div>
-    <aside class="tools" id="tools" aria-label="Εργαλεία χάρτη" hidden>
-      <header class="tools-h"><b>Εργαλεία χάρτη</b><button class="icon-btn" id="toolsClose" title="Κλείσιμο" aria-label="Κλείσιμο"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button></header>
+    <aside class="tools" id="tools" aria-label="Map tools" hidden>
+      <header class="tools-h"><b>Map tools</b><button class="icon-btn" id="toolsClose" title="Close" aria-label="Close"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button></header>
       <div class="tools-b" id="pane-map">
         <div class="tq">
-          <div class="tq-h">Εμφάνιση</div>
-          <div class="mapbar-v" id="mapbar" aria-label="Επιλογή χάρτη"></div>
-        </div>
-        <div class="tq">
-          <div class="tq-h">Τεχνοτροπία χάρτη</div>
-          <div class="seg seg-3" id="modeSeg">
-            <button data-mode="digital" title="Ο ξανασχεδιασμένος χάρτης">Ψηφιακός</button><button data-mode="paper" title="Η σάρωση του εντύπου">Έντυπος</button><button data-mode="blend" title="Ο ξανασχεδιασμένος χάρτης πάνω από τη σάρωση">Μείξη</button>
-          </div>
-          <label class="slider-row" id="scanRow"><span>Ένταση σάρωσης</span><input type="range" id="scanOp" min="0.1" max="0.9" step="0.05"><output id="scanOut"></output></label>
-          <input type="range" id="scanOp2" min="0.1" max="0.9" step="0.05" hidden>
-          <p class="hint" id="modeHint"></p>
-        </div>
-        <div class="tq">
-          <div class="tq-h">Στον χάρτη</div>
+          <div class="tq-h">On the map</div>
           <div class="qtog" id="quickToggles"></div>
-          <label class="opt qrow"><input type="checkbox" id="optLetter" checked><span>Ονόματα τόπων</span></label>
-          <label class="opt qrow"><input type="checkbox" id="optGreg"><span>Ημερομηνίες και στο νέο ημερολόγιο <em>+13 ημέρες</em></span></label>
+          <label class="opt qrow"><input type="checkbox" id="optLetter" checked><span>Place names</span></label>
+          <label class="opt qrow"><input type="checkbox" id="optGreg"><span>Dates also in the modern calendar <em>+13 days</em></span></label>
         </div>
         <div class="tq">
-          <div class="tq-h">Οθόνη</div>
-          <label class="opt qrow"><input type="checkbox" id="optTouch"><span>Λειτουργία αφής <em>Μεγαλύτερα κουμπιά και κείμενα, εύκολο πάτημα</em></span></label>
+          <div class="tq-h">Display</div>
+          <label class="opt qrow"><input type="checkbox" id="optTouch"><span>Touch mode <em>larger buttons and text, easier taps</em></span></label>
         </div>
         <details class="tsec" data-k="layers">
-          <summary>Όλα τα επίπεδα</summary>
-          <div class="bh-act tline"><button data-vall="1">όλα</button><button data-vall="0">κανένα</button></div>
-          <div id="layerGroups"><p class="hint">Φόρτωση διανυσματικών επιπέδων…</p></div>
+          <summary>All layers</summary>
+          <div class="bh-act tline"><button data-vall="1">all</button><button data-vall="0">none</button></div>
+          <div id="layerGroups"><p class="hint">Loading vector layers…</p></div>
         </details>
         <details class="tsec" data-k="labels">
-          <summary>Ονόματα ανά είδος</summary>
-          <div class="bh-act tline"><button data-call="1">όλα</button><button data-call="0">κανένα</button></div>
+          <summary>Names by kind</summary>
+          <div class="bh-act tline"><button data-call="1">all</button><button data-call="0">none</button></div>
           <div class="chips cats" id="catChips"></div>
         </details>
-        <details class="tsec" data-k="scan">
-          <summary>Σάρωση και μεταγραφή</summary>
-          <label class="opt"><input type="checkbox" id="optBoxes"> <span id="optBoxesTxt">Πλαίσια επιγραφών στη σάρωση</span></label>
-          <label class="opt"><input type="checkbox" id="optFill"> Χρωματισμός πλαισίων επιγραφών</label>
-          <label class="opt"><input type="checkbox" id="optText"> Η μεταγραφή πάνω από τα πλαίσια</label>
-          <div class="tq-h tsub">Ονόματα από</div>
-          <div class="chips" id="areaChips"></div>
-        </details>
         <details class="tsec datastat" data-k="data">
-          <summary>Για τα δεδομένα</summary>
+          <summary>About the data</summary>
           <div id="dataStatus"></div>
         </details>
       </div>
     </aside>
     <div class="ctrl">
-      <button class="tools-tab" id="toolsTab" title="Εργαλεία χάρτη: ποιος χάρτης, η τεχνοτροπία του, τι σχεδιάζεται" aria-label="Εργαλεία χάρτη"><svg viewBox="0 0 20 20"><path d="M2.5 5 7.5 3l5 2 5-2v12l-5 2-5-2-5 2zM7.5 3v12M12.5 5v12"/></svg><span>Εργαλεία χάρτη</span></button>
+      <button class="tools-tab" id="toolsTab" title="Map tools: what is drawn on the map" aria-label="Map tools"><svg viewBox="0 0 20 20"><path d="M2.5 5 7.5 3l5 2 5-2v12l-5 2-5-2-5 2zM7.5 3v12M12.5 5v12"/></svg><span>Map tools</span></button>
     </div>
     <div class="zoomctl" id="zoomctl">
-      <button id="zin" title="Μεγέθυνση (+)" aria-label="Μεγέθυνση"><svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg></button>
-      <button id="zout" title="Σμίκρυνση (−)" aria-label="Σμίκρυνση"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button>
-      <button id="zhome" title="Ολόκληρος ο χάρτης (0)" aria-label="Ολόκληρος ο χάρτης"><svg viewBox="0 0 20 20"><path d="M3.5 7.5V3.5h4M16.5 7.5V3.5h-4M3.5 12.5v4h4M16.5 12.5v4h-4"/><rect x="7" y="7" width="6" height="6" rx="1"/></svg></button>
+      <button id="zin" title="Zoom in (+)" aria-label="Zoom in"><svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg></button>
+      <button id="zout" title="Zoom out (−)" aria-label="Zoom out"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button>
+      <button id="zhome" title="The whole map (0)" aria-label="The whole map"><svg viewBox="0 0 20 20"><path d="M3.5 7.5V3.5h4M16.5 7.5V3.5h-4M3.5 12.5v4h4M16.5 12.5v4h-4"/><rect x="7" y="7" width="6" height="6" rx="1"/></svg></button>
     </div>
     <!-- 3.17: the map opens without the timeline dock; this button brings it up (play.js tlDock) -->
-    <button id="tlShow" class="tl-show" type="button" data-ui title="Το χρονολόγιο των πολέμων, μέρα με τη μέρα" aria-controls="timeline"><i><svg viewBox="0 0 20 20"><path d="M3 10h14"/><path d="M6 6.5v7M10 5v10M14 7.5v5"/></svg></i><span>Χρονολόγιο</span><em>1912–1913</em></button>
+    <button id="tlShow" class="tl-show" type="button" data-ui title="The wars day by day" aria-controls="timeline"><i><svg viewBox="0 0 20 20"><path d="M3 10h14"/><path d="M6 6.5v7M10 5v10M14 7.5v5"/></svg></i><span>Timeline</span><em>1912–1913</em></button>
     <div id="legend" class="legend"></div>
     <div id="stagechip" class="stagechip" hidden></div>
     <div id="callout" class="callout" hidden></div>
@@ -164,12 +135,12 @@
        #warbar (war.js) and #playbar (play.js: play controls + the track) are always shown; #tlPop (cluster / phase / filter popovers)
        and #pane-events > #tlBody (the Events list drawer, stages.js renderTimeline) open upward over the map.
        Not inside #view: the map's drag/wheel handlers never see it. -->
-  <section id="timeline" class="tl" data-ui aria-label="Χρονολόγιο">
+  <section id="timeline" class="tl" data-ui aria-label="Timeline">
     <!-- 3.19: a day opened from a place or a battle keeps the close view; this takes the map back to the whole (play.js) -->
-    <button id="tlZoomOut" class="tl-zo" type="button" hidden><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5"/><path d="M12.2 12.2 16.5 16.5M6 8.5h5"/></svg><span>Σμίκρυνση στον χάρτη</span></button>
+    <button id="tlZoomOut" class="tl-zo" type="button" hidden><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5"/><path d="M12.2 12.2 16.5 16.5M6 8.5h5"/></svg><span>Back to the whole map</span></button>
     <div id="pane-events" class="tl-list" hidden><div id="tlBody"></div></div>
     <div id="tlPop" class="tl-pop" hidden></div>
-    <div class="warbar" id="warbar" aria-label="Επιλογή πολέμου"></div>
+    <div class="warbar" id="warbar" aria-label="Choose a war"></div>
     <div id="playbar" class="playbar" hidden></div>
   </section>
 </div>
@@ -180,7 +151,6 @@
 <script src="ui/js/map.js"></script>
 <script src="ui/js/chunks.js"></script>
 <script src="ui/js/carto.js"></script>
-<script src="ui/js/sheets.js"></script>
 <script src="ui/js/extmap.js"></script>
 <script src="ui/js/war.js"></script>
 <script src="ui/js/stages.js"></script>

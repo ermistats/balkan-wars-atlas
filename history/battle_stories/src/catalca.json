@@ -1,8 +1,8 @@
 {
  "id": "catalca",
- "title_el": "Οι γραμμές της Τσατάλτζας",
- "subtitle_el": "Ανατολική Θράκη · Νοέμβριος 1912 – Μάρτιος 1913",
- "cover_el": "Στα 30 χιλιόμετρα από την Κωνσταντινούπολη, ανάμεσα σε δύο λίμνες και δύο θάλασσες, η βουλγαρική προέλαση σταμάτησε. Στις 4–5 Νοεμβρίου 1912 οι στρατιές του Ράντκο Δημητρίεφ χτύπησαν τα οχυρά του Ναζίμ πασά μέσα στην ομίχλη και τη χολέρα, έχασαν πάνω από 12.000 άνδρες και σταμάτησαν. Τον χειμώνα του 1913 οι Οθωμανοί ξαναπήραν έδαφος, τον Μάρτιο οι Βούλγαροι το ανέκτησαν ως τον Καρασού, αλλά τα οχυρά της Τσατάλτζας δεν έπεσαν ποτέ.",
+ "title_en": "The Çatalca lines",
+ "subtitle_en": "Eastern Thrace · November 1912 – March 1913",
+ "cover_en": "At 30 kilometres from Constantinople, between two lakes and two seas, the Bulgarian advance stopped. On 4–5 November 1912 Radko Dimitriev's armies struck Nazım Pasha's forts in fog and cholera, lost more than 12,000 men and halted. In the winter of 1913 the Ottomans regained ground, in March the Bulgarians recovered it as far as the Karasu, but the Çatalca forts never fell.",
  "war": 1,
  "event_ids": [
   "w1_catalca",
@@ -15,28 +15,29 @@
  "sides": [
   {
    "key": "bulgarian",
-   "name_el": "1η και 3η βουλγαρική Στρατιά",
-   "commander_el": "Στρατηγός Ράντκο Δημητρίεφ"
+   "name_en": "Bulgarian 1st and 3rd Armies",
+   "commander_en": "General Radko Dimitriev"
   },
   {
    "key": "turkish",
-   "name_el": "Οθωμανική Στρατιά της Τσατάλτζας",
-   "commander_el": "Ναζίμ πασάς"
+   "name_en": "Ottoman Çatalca Army",
+   "commander_en": "Nazım Pasha"
   }
  ],
  "site": "catalca",
  "places": [
   {
    "id": "catalca",
-   "name_el": "Τσατάλτζα",
+   "name_en": "Çatalca",
    "kind": "town",
    "lon": 28.4583,
    "lat": 41.1425,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 518
   },
   {
    "id": "catalca_station",
-   "name_el": "Σταθμός Τσατάλτζας",
+   "name_en": "Çatalca station",
    "kind": "rail",
    "lon": 28.4802,
    "lat": 41.1506,
@@ -44,16 +45,16 @@
   },
   {
    "id": "catalca_heights",
-   "name_el": "Υψώματα δυτικά της Τσατάλτζας",
+   "name_en": "Heights west of Çatalca",
    "kind": "hill",
    "lon": 28.4462,
    "lat": 41.1365,
-   "src": "osm (Şehitlik Tepesi, στον δρόμο προς Ελμπασάν)",
+   "src": "osm (Şehitlik Tepesi, on the road to Elbasan)",
    "approx": true
   },
   {
    "id": "hadimkoy",
-   "name_el": "Χαντέμκιοϊ",
+   "name_en": "Hadımköy",
    "kind": "village",
    "lon": 28.6213,
    "lat": 41.1586,
@@ -61,7 +62,7 @@
   },
   {
    "id": "buyukcekmece",
-   "name_el": "Μπουγιούκ Τσεκμετζέ",
+   "name_en": "Büyükçekmece",
    "kind": "town",
    "lon": 28.5798,
    "lat": 41.0217,
@@ -69,7 +70,7 @@
   },
   {
    "id": "lake_bcekmece",
-   "name_el": "Λίμνη Μπουγιούκ Τσεκμετζέ",
+   "name_en": "Lake Büyükçekmece",
    "kind": "lake",
    "lon": 28.5531,
    "lat": 41.0667,
@@ -77,16 +78,16 @@
   },
   {
    "id": "lake_bcekmece_n",
-   "name_el": "Βόρειο άκρο της λίμνης",
+   "name_en": "North end of the lake",
    "kind": "lake",
    "lon": 28.545,
    "lat": 41.095,
-   "src": "osm (περίγραμμα λίμνης, βόρειο άκρο)",
+   "src": "osm (lake outline, northern end)",
    "approx": true
   },
   {
    "id": "lake_terkos",
-   "name_el": "Λίμνη Δέρκου (Τέρκος)",
+   "name_en": "Lake Terkos",
    "kind": "lake",
    "lon": 28.5711,
    "lat": 41.3399,
@@ -94,69 +95,69 @@
   },
   {
    "id": "bcekmece_bay",
-   "name_el": "Κόλπος Μπουγιούκ Τσεκμετζέ",
+   "name_en": "Büyükçekmece Bay",
    "kind": "sea",
    "lon": 28.575,
    "lat": 40.995,
-   "src": "osm (ακτογραμμή)· θέση πλοίων κατ' εκτίμηση",
+   "src": "osm (coastline); position of the ships estimated",
    "approx": true
   },
   {
    "id": "marmara_w",
-   "name_el": "Προποντίδα, ανοιχτά του Κουμπουργάζ",
+   "name_en": "Sea of Marmara, off Kumburgaz",
    "kind": "sea",
    "lon": 28.44,
    "lat": 41.008,
-   "src": "osm (ακτογραμμή)· θέση πλοίων κατ' εκτίμηση",
+   "src": "osm (coastline); position of the ships estimated",
    "approx": true
   },
   {
    "id": "black_sea",
-   "name_el": "Εύξεινος Πόντος, ανοιχτά του Καράμπουρνου",
+   "name_en": "Black Sea, off Karaburun",
    "kind": "sea",
    "lon": 28.7,
    "lat": 41.37,
-   "src": "osm (ακτογραμμή)· θέση πλοίων κατ' εκτίμηση",
+   "src": "osm (coastline); position of the ships estimated",
    "approx": true
   },
   {
    "id": "bahceis",
-   "name_el": "Ταμπιά Μπαχτσεΐς",
+   "name_en": "Bahçeis Tabya",
    "kind": "fort",
    "lon": 28.5623,
    "lat": 41.1255,
-   "src": "osm (περιοχή σταθμού Μπαχσαγίς)",
+   "src": "osm (Bahşayiş station area)",
    "approx": true
   },
   {
    "id": "ahmet_pasa",
-   "name_el": "Οχυρό Αχμέτ πασά",
+   "name_en": "Fort Ahmed Pasha",
    "kind": "fort",
    "lon": 28.561,
    "lat": 41.1379,
-   "src": "osm (ύψωμα Ahmetsırrıpaşa Tepe)",
+   "src": "osm (Ahmetsırrıpaşa Tepe height)",
    "approx": true
   },
   {
    "id": "hamidiye",
-   "name_el": "Οχυρά Χαμιδιέ",
+   "name_en": "Hamidiye forts",
    "kind": "fort",
    "lon": 28.5531,
    "lat": 41.152,
-   "src": "osm (ύψωμα Büyükhamidiye Tepe, 114 μ.)"
+   "src": "osm (Büyükhamidiye Tepe height, 114 m)"
   },
   {
    "id": "mahmudiye",
-   "name_el": "Οχυρό Μαχμουντιγιέ",
+   "name_en": "Fort Mahmudiye",
    "kind": "fort",
    "lon": 28.556,
    "lat": 41.17,
-   "src": "εκτίμηση από τη σειρά των έργων (Ashmead-Bartlett)",
+   "src": "estimate from the order of the works (Ashmead-Bartlett)",
    "approx": true
   },
   {
    "id": "nakkas",
-   "name_el": "Νακκάσκιοϊ",
+   "name_en": "Nakkaşköy",
    "kind": "village",
    "lon": 28.5561,
    "lat": 41.1873,
@@ -164,25 +165,25 @@
   },
   {
    "id": "kurtdere",
-   "name_el": "Οχυρό Κιουρτντερέ",
+   "name_en": "Fort Kürtdere",
    "kind": "fort",
    "lon": 28.566,
    "lat": 41.205,
-   "src": "εκτίμηση από τη σειρά των έργων (Ashmead-Bartlett)",
+   "src": "estimate from the order of the works (Ashmead-Bartlett)",
    "approx": true
   },
   {
    "id": "gazibayir",
-   "name_el": "Οχυρό Γαζή Μπαΐρ",
+   "name_en": "Fort Gazi Bayır",
    "kind": "fort",
    "lon": 28.585,
    "lat": 41.222,
-   "src": "εκτίμηση από τη σειρά των έργων (Ashmead-Bartlett)",
+   "src": "estimate from the order of the works (Ashmead-Bartlett)",
    "approx": true
   },
   {
    "id": "yassioren",
-   "name_el": "Γιασσίορεν",
+   "name_en": "Yassıören",
    "kind": "village",
    "lon": 28.5956,
    "lat": 41.2349,
@@ -190,16 +191,16 @@
   },
   {
    "id": "ileri_tabya",
-   "name_el": "Ιλερί Ταμπιά (ύψ. Κιζιλτζαλί)",
+   "name_en": "İleri Tabya (Kızılcalı ht)",
    "kind": "fort",
    "lon": 28.5594,
    "lat": 41.2362,
-   "src": "osm (χωριό Kızılcaali)· το ύψωμα του Lionel James δεν εντοπίστηκε",
+   "src": "osm (village of Kızılcaali); Lionel James's height was not located",
    "approx": true
   },
   {
    "id": "deliyunus",
-   "name_el": "Ντελή Γιουνούς",
+   "name_en": "Deli Yunus",
    "kind": "village",
    "lon": 28.5833,
    "lat": 41.2833,
@@ -207,15 +208,16 @@
   },
   {
    "id": "durusu",
-   "name_el": "Δέρκος (Ντούρουσου)",
+   "name_en": "Terkos",
    "kind": "village",
    "lon": 28.6775,
    "lat": 41.3008,
-   "src": "wikidata"
+   "src": "wikidata",
+   "label_id": 515
   },
   {
    "id": "karaburun",
-   "name_el": "Καράμπουρνου",
+   "name_en": "Karaburun",
    "kind": "village",
    "lon": 28.6819,
    "lat": 41.3458,
@@ -223,7 +225,7 @@
   },
   {
    "id": "izzettin",
-   "name_el": "Εζετίν",
+   "name_en": "İzzettin",
    "kind": "village",
    "lon": 28.5033,
    "lat": 41.1778,
@@ -231,7 +233,7 @@
   },
   {
    "id": "katirci",
-   "name_el": "Ρέμα Κατιρτζή",
+   "name_en": "Katırcı stream",
    "kind": "river",
    "lon": 28.5402,
    "lat": 41.1352,
@@ -239,7 +241,7 @@
   },
   {
    "id": "orcunlu",
-   "name_el": "Ορτζουνλού",
+   "name_en": "Orcunlu",
    "kind": "village",
    "lon": 28.5239,
    "lat": 41.2236,
@@ -247,7 +249,7 @@
   },
   {
    "id": "canakca",
-   "name_el": "Τσανάκτσα",
+   "name_en": "Çanakça",
    "kind": "village",
    "lon": 28.4953,
    "lat": 41.2467,
@@ -255,7 +257,7 @@
   },
   {
    "id": "yazlik",
-   "name_el": "Λαζάρκιοϊ",
+   "name_en": "Lazarköy",
    "kind": "village",
    "lon": 28.5167,
    "lat": 41.2942,
@@ -263,16 +265,16 @@
   },
   {
    "id": "dagyenice",
-   "name_el": "Υψώματα Γενίκιοϊ",
+   "name_en": "Yeniköy heights",
    "kind": "hill",
    "lon": 28.4826,
    "lat": 41.2734,
-   "src": "osm (Dağyenice)· ταύτιση με το Γενίκιοϊ των πηγών κατ' εκτίμηση",
+   "src": "osm (Dağyenice); identification with the Yeniköy of the sources estimated",
    "approx": true
   },
   {
    "id": "tarfa",
-   "name_el": "Τάρφα",
+   "name_en": "Tarfa",
    "kind": "village",
    "lon": 28.4811,
    "lat": 41.3289,
@@ -280,7 +282,7 @@
   },
   {
    "id": "celep",
-   "name_el": "Τζελέπκιοϊ",
+   "name_en": "Çelepköy",
    "kind": "village",
    "lon": 28.4997,
    "lat": 41.3675,
@@ -288,7 +290,7 @@
   },
   {
    "id": "kalfa",
-   "name_el": "Καλφάκιοϊ",
+   "name_en": "Kalfaköy",
    "kind": "village",
    "lon": 28.4397,
    "lat": 41.2903,
@@ -296,7 +298,7 @@
   },
   {
    "id": "akalan",
-   "name_el": "Ακαλάν",
+   "name_en": "Akalan",
    "kind": "village",
    "lon": 28.4194,
    "lat": 41.2564,
@@ -304,7 +306,7 @@
   },
   {
    "id": "subasi",
-   "name_el": "Σουμπασί",
+   "name_en": "Subaşı",
    "kind": "village",
    "lon": 28.4586,
    "lat": 41.2269,
@@ -312,7 +314,7 @@
   },
   {
    "id": "gokceali",
-   "name_el": "Γκιοκτσεαλή",
+   "name_en": "Gökçeali",
    "kind": "village",
    "lon": 28.4435,
    "lat": 41.2011,
@@ -320,15 +322,15 @@
   },
   {
    "id": "karasu",
-   "name_el": "π. Καρασού",
+   "name_en": "Karasu",
    "kind": "river",
    "lon": 28.4574,
    "lat": 41.1714,
-   "src": "osm (Sazlı Dere, ο Καρασού των πηγών)"
+   "src": "osm (Sazlı Dere, the Karasu of the sources)"
   },
   {
    "id": "karasu_low",
-   "name_el": "Κάτω Καρασού",
+   "name_en": "Lower Karasu",
    "kind": "river",
    "lon": 28.4942,
    "lat": 41.1325,
@@ -336,24 +338,24 @@
   },
   {
    "id": "kel_tepe",
-   "name_el": "Ράχη Κελ Τεπέ",
+   "name_en": "Kel Tepe ridge",
    "kind": "hill",
    "lon": 28.4888,
    "lat": 41.071,
-   "src": "osm (Kel Tepe, 131 μ.)"
+   "src": "osm (Kel Tepe, 131 m)"
   },
   {
    "id": "lahanatepe",
-   "name_el": "Λαχανά Τεπέ",
+   "name_en": "Lahana Tepe",
    "kind": "hill",
    "lon": 28.4949,
    "lat": 41.0903,
-   "src": "osm (τοπωνύμιο Lahanatepe)",
+   "src": "osm (place name Lahanatepe)",
    "approx": true
   },
   {
    "id": "kumburgaz",
-   "name_el": "Κουμπουργάζ",
+   "name_en": "Kumburgaz",
    "kind": "village",
    "lon": 28.4537,
    "lat": 41.0311,
@@ -361,16 +363,16 @@
   },
   {
    "id": "arnautkoy",
-   "name_el": "Αρναούτκιοϊ",
+   "name_en": "Arnavutköy",
    "kind": "village",
    "lon": 28.532,
    "lat": 41.032,
-   "src": "εκτίμηση: δυτική όχθη, απέναντι από το Μπουγιούκ Τσεκμετζέ",
+   "src": "estimate: western shore, opposite Büyükçekmece",
    "approx": true
   },
   {
    "id": "ormanli",
-   "name_el": "Ορμανλί",
+   "name_en": "Ormanlı",
    "kind": "village",
    "lon": 28.4525,
    "lat": 41.3939,
@@ -378,7 +380,7 @@
   },
   {
    "id": "karacakoy",
-   "name_el": "Καρατζάκιοϊ",
+   "name_en": "Karacaköy",
    "kind": "village",
    "lon": 28.3806,
    "lat": 41.4033,
@@ -386,7 +388,7 @@
   },
   {
    "id": "ciftlikkoy",
-   "name_el": "Τσιφλίκκιοϊ",
+   "name_en": "Çiftlikköy",
    "kind": "village",
    "lon": 28.4078,
    "lat": 41.3417,
@@ -394,7 +396,7 @@
   },
   {
    "id": "kabakca_st",
-   "name_el": "Σταθμός Καμπάκτσα",
+   "name_en": "Kabakça station",
    "kind": "rail",
    "lon": 28.3647,
    "lat": 41.2156,
@@ -402,7 +404,7 @@
   },
   {
    "id": "incegiz",
-   "name_el": "Ιντζεγκίζ",
+   "name_en": "İnceğiz",
    "kind": "village",
    "lon": 28.4039,
    "lat": 41.1864,
@@ -410,7 +412,7 @@
   },
   {
    "id": "elbasan",
-   "name_el": "Ελμπασάν",
+   "name_en": "Elbasan",
    "kind": "village",
    "lon": 28.4147,
    "lat": 41.1392,
@@ -418,7 +420,7 @@
   },
   {
    "id": "kadikoy",
-   "name_el": "Καντίκιοϊ",
+   "name_en": "Kadıköy",
    "kind": "village",
    "lon": 28.3647,
    "lat": 41.1372,
@@ -426,7 +428,7 @@
   },
   {
    "id": "ortakoy",
-   "name_el": "Σουργκιούνκιοϊ",
+   "name_en": "Sürgünköy",
    "kind": "village",
    "lon": 28.3759,
    "lat": 41.1015,
@@ -434,7 +436,7 @@
   },
   {
    "id": "selimpasa",
-   "name_el": "Επιβάτες",
+   "name_en": "Epivates",
    "kind": "town",
    "lon": 28.3666,
    "lat": 41.0547,
@@ -442,33 +444,34 @@
   },
   {
    "id": "silivri",
-   "name_el": "Σηλυβρία",
+   "name_en": "Silivri",
    "kind": "town",
    "lon": 28.2482,
    "lat": 41.0742,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 188
   },
   {
    "id": "arab_tepe",
-   "name_el": "Αράπ Τεπέ",
+   "name_en": "Arap Tepe",
    "kind": "hill",
    "lon": 28.3,
    "lat": 41.09,
-   "src": "εκτίμηση: το οχύρωμα ανατολικά της Σηλυβρίας (ru.wiki)",
+   "src": "estimate: the fortification east of Silivri (ru.wiki)",
    "approx": true
   }
  ],
  "steps": [
   {
    "date_os": "1912-10-31",
-   "time_el": "30–31 Οκτωβρίου",
-   "title_el": "Η τελευταία γραμμή πριν από την Πόλη",
-   "text_el": "Μετά τις ήττες στο Κιρκ Κιλισέ και στο Λουλέ Μπουργκάς, ο Ναζίμ πασάς μάζεψε τον στρατό του στις γραμμές της Τσατάλτζας, περίπου 30 χλμ. από τα τείχη της Κωνσταντινούπολης. Η γραμμή, μήκους 26–28 χλμ., έκλεινε τον ισθμό ανάμεσα στη λίμνη Μπουγιούκ Τσεκμετζέ, στην Προποντίδα, και στη λίμνη Δέρκου, στον Εύξεινο. Τα οχυρά της χτίζονταν από το 1878 και είχαν ενισχυθεί με τρία φρούρια από σκυρόδεμα. Το 1ο Σώμα κρατούσε τον νότο, το 2ο το κέντρο και το 3ο τον βορρά, με 316 πυροβόλα· στον βορρά μια προκεχωρημένη γραμμή απλωνόταν 6–7 χλμ. μπροστά από τα οχυρά. Στις 30–31 Οκτωβρίου έφτασαν οι βουλγαρικές εμπροσθοφυλακές, εξαντλημένες από τις πορείες και τη χολέρα.",
+   "time_en": "30–31 October",
+   "title_en": "The last line before the City",
+   "text_en": "After the defeats at Kirk Kilisse and Lule Burgas, Nazım Pasha gathered his army in the Çatalca lines, about 30 km from the walls of Constantinople. The line, 26–28 km long, closed the isthmus between Lake Büyükçekmece, on the Sea of Marmara, and Lake Terkos, on the Black Sea. Its forts had been building since 1878 and had been strengthened with three concrete strongholds. The 1st Corps held the south, the 2nd the centre and the 3rd the north, with 316 guns; in the north an advanced line stretched 6–7 km in front of the forts. On 30–31 October the Bulgarian advanced guards arrived, exhausted by the marches and cholera.",
    "units": [
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο της Στρατιάς",
+     "name_en": "Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "hadimkoy",
@@ -477,7 +480,7 @@
     {
      "id": "tr_c1",
      "side": "turkish",
-     "name_el": "1ο Σώμα",
+     "name_en": "1st Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.578,
@@ -487,7 +490,7 @@
     {
      "id": "tr_c2",
      "side": "turkish",
-     "name_el": "2ο Σώμα",
+     "name_en": "2nd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.582,
@@ -497,7 +500,7 @@
     {
      "id": "tr_c3",
      "side": "turkish",
-     "name_el": "3ο Σώμα",
+     "name_en": "3rd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.605,
@@ -507,7 +510,7 @@
     {
      "id": "tr_res",
      "side": "turkish",
-     "name_el": "Εφεδρικά σώματα",
+     "name_en": "Reserve corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.628,
@@ -517,7 +520,7 @@
     {
      "id": "tr_bahceis",
      "side": "turkish",
-     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "name_en": "Bahçeis Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "bahceis",
@@ -526,7 +529,7 @@
     {
      "id": "tr_ahmet",
      "side": "turkish",
-     "name_el": "Οχυρό Αχμέτ πασά",
+     "name_en": "Fort Ahmed Pasha",
      "type": "fort",
      "echelon": "fort",
      "at": "ahmet_pasa",
@@ -535,7 +538,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "Οχυρά Χαμιδιέ",
+     "name_en": "Hamidiye forts",
      "type": "fort",
      "echelon": "fort",
      "at": "hamidiye",
@@ -544,7 +547,7 @@
     {
      "id": "tr_mahmudiye",
      "side": "turkish",
-     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "name_en": "Fort Mahmudiye",
      "type": "fort",
      "echelon": "fort",
      "at": "mahmudiye",
@@ -553,7 +556,7 @@
     {
      "id": "tr_kurtdere",
      "side": "turkish",
-     "name_el": "Οχυρό Κιουρτντερέ",
+     "name_en": "Fort Kürtdere",
      "type": "fort",
      "echelon": "fort",
      "at": "kurtdere",
@@ -562,7 +565,7 @@
     {
      "id": "tr_gazibayir",
      "side": "turkish",
-     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "name_en": "Fort Gazi Bayır",
      "type": "fort",
      "echelon": "fort",
      "at": "gazibayir",
@@ -571,7 +574,7 @@
     {
      "id": "tr_ileri",
      "side": "turkish",
-     "name_el": "Ιλερί Ταμπιά",
+     "name_en": "İleri Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "ileri_tabya",
@@ -580,7 +583,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Βαλκανική",
+     "name_en": "3rd Balkan",
      "type": "infantry",
      "echelon": "division",
      "at": "kalfa",
@@ -589,7 +592,7 @@
     {
      "id": "bg_9div",
      "side": "bulgarian",
-     "name_el": "9η Πλέβνας",
+     "name_en": "9th Pleven",
      "type": "infantry",
      "echelon": "division",
      "at": "subasi",
@@ -598,7 +601,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Βιδινίου",
+     "name_en": "6th Vidin",
      "type": "infantry",
      "echelon": "division",
      "at": "izzettin",
@@ -607,7 +610,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Σόφιας",
+     "name_en": "1st Sofia",
      "type": "infantry",
      "echelon": "division",
      "at": "catalca_station",
@@ -616,7 +619,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "arnautkoy",
@@ -632,7 +635,7 @@
       "akalan",
       "kalfa"
      ],
-     "desc_el": "Στις 30–31 Οκτωβρίου η 3η Μεραρχία έφτασε από το Ακαλάν στο Καλφάκιοϊ, απέναντι από τη βόρεια πτέρυγα, εξαντλημένη από τις πορείες και τη χολέρα."
+     "desc_en": "On 30–31 October the 3rd Division arrived from Akalan at Kalfaköy, facing the northern wing, exhausted by the marches and cholera."
     },
     {
      "unit": "bg_9div",
@@ -642,7 +645,7 @@
       "gokceali",
       "subasi"
      ],
-     "desc_el": "Η 9η Μεραρχία προχώρησε από το Γκιοκτσεαλή στο Σουμπασί, νότια της 3ης."
+     "desc_en": "The 9th Division advanced from Gökçeali to Subaşı, south of the 3rd."
     },
     {
      "unit": "bg_6div",
@@ -653,7 +656,7 @@
       "karasu",
       "izzettin"
      ],
-     "desc_el": "Η 6η Μεραρχία πέρασε από το Ιντζεγκίζ τον ποταμό Καρασού και έφτασε στο Εζετίν, απέναντι από τα οχυρά Χαμιδιέ."
+     "desc_en": "The 6th Division crossed the Karasu river from İnceğiz and reached İzzettin, facing the Hamidiye forts."
     },
     {
      "unit": "bg_1div",
@@ -664,7 +667,7 @@
       "catalca",
       "catalca_station"
      ],
-     "desc_el": "Η 1η Μεραρχία προχώρησε από το Ελμπασάν μέσω της Τσατάλτζας ως τον σιδηροδρομικό σταθμό."
+     "desc_en": "The 1st Division advanced from Elbasan through Çatalca to the railway station."
     },
     {
      "unit": "bg_10div",
@@ -688,7 +691,7 @@
        41.032
       ]
      ],
-     "desc_el": "Η 10η Μεραρχία προχώρησε κατά μήκος της Προποντίδας, από τους Επιβάτες μέσω Κουμπουργάζ, ως το Αρναούτκιοϊ, δυτικά της λίμνης Μπουγιούκ Τσεκμετζέ."
+     "desc_en": "The 10th Division advanced along the Sea of Marmara, from Epivates by way of Kumburgaz, to Arnavutköy, west of Lake Büyükçekmece."
     }
    ],
    "lines": [
@@ -779,14 +782,14 @@
   },
   {
    "date_os": "1912-11-03",
-   "time_el": "παραμονή της επίθεσης",
-   "title_el": "Η παράταξη της παραμονής",
-   "text_el": "Ο Ράντκο Δημητρίεφ, με τη 1η Στρατιά του Κουτιντσέφ και την 3η δική του, παρέταξε από τον βορρά προς τον νότο την 3η Βαλκανική, την 9η Πλέβνας, την 6η Βιδινίου και την 1η Σόφιας. Η 10η στεκόταν δυτικά της λίμνης Μπουγιούκ Τσεκμετζέ, ενώ η 4η και η 5η έμεναν σε δεύτερη γραμμή. Περίπου 176.000 Βούλγαροι με 462 πυροβόλα αντίκριζαν 140.000 Οθωμανούς. Το κύριο χτύπημα θα έπεφτε στη βόρεια πτέρυγα. Οι πυροβολαρχίες στήθηκαν 4–6 χλμ. πίσω από το μέτωπο, χωρίς αρκετό βαρύ πυροβολικό. Στις 2 Νοεμβρίου τα θωρηκτά Μπαρμπαρός Χαϊρεντίν και Μεσουντιέ ήρθαν στον κόλπο του Μπουγιούκ Τσεκμετζέ· οθωμανικά πλοία κάλυπταν και το άκρο της γραμμής στον Εύξεινο.",
+   "time_en": "eve of the attack",
+   "title_en": "The array on the eve",
+   "text_en": "Radko Dimitriev, with Kutinchev's 1st Army and his own 3rd, deployed from north to south the 3rd Balkan, the 9th Pleven, the 6th Vidin and the 1st Sofia. The 10th stood west of Lake Büyükçekmece, while the 4th and 5th remained in second line. About 176,000 Bulgarians with 462 guns faced 140,000 Ottomans. The main blow was to fall on the northern wing. The batteries were set up 4–6 km behind the front, without enough heavy artillery. On 2 November the battleships Barbaros Hayreddin and Mesudiye came to Büyükçekmece Bay; Ottoman ships also covered the Black Sea end of the line.",
    "units": [
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο της Στρατιάς",
+     "name_en": "Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "hadimkoy",
@@ -795,7 +798,7 @@
     {
      "id": "tr_c1",
      "side": "turkish",
-     "name_el": "1ο Σώμα",
+     "name_en": "1st Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.578,
@@ -805,7 +808,7 @@
     {
      "id": "tr_c2",
      "side": "turkish",
-     "name_el": "2ο Σώμα",
+     "name_en": "2nd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.582,
@@ -815,7 +818,7 @@
     {
      "id": "tr_c3",
      "side": "turkish",
-     "name_el": "3ο Σώμα",
+     "name_en": "3rd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.605,
@@ -825,7 +828,7 @@
     {
      "id": "tr_res",
      "side": "turkish",
-     "name_el": "Εφεδρικά σώματα",
+     "name_en": "Reserve corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.628,
@@ -835,7 +838,7 @@
     {
      "id": "tr_bahceis",
      "side": "turkish",
-     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "name_en": "Bahçeis Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "bahceis",
@@ -844,7 +847,7 @@
     {
      "id": "tr_ahmet",
      "side": "turkish",
-     "name_el": "Οχυρό Αχμέτ πασά",
+     "name_en": "Fort Ahmed Pasha",
      "type": "fort",
      "echelon": "fort",
      "at": "ahmet_pasa",
@@ -853,7 +856,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "Οχυρά Χαμιδιέ",
+     "name_en": "Hamidiye forts",
      "type": "fort",
      "echelon": "fort",
      "at": "hamidiye",
@@ -862,7 +865,7 @@
     {
      "id": "tr_mahmudiye",
      "side": "turkish",
-     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "name_en": "Fort Mahmudiye",
      "type": "fort",
      "echelon": "fort",
      "at": "mahmudiye",
@@ -871,7 +874,7 @@
     {
      "id": "tr_kurtdere",
      "side": "turkish",
-     "name_el": "Οχυρό Κιουρτντερέ",
+     "name_en": "Fort Kürtdere",
      "type": "fort",
      "echelon": "fort",
      "at": "kurtdere",
@@ -880,7 +883,7 @@
     {
      "id": "tr_gazibayir",
      "side": "turkish",
-     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "name_en": "Fort Gazi Bayır",
      "type": "fort",
      "echelon": "fort",
      "at": "gazibayir",
@@ -889,7 +892,7 @@
     {
      "id": "tr_ileri",
      "side": "turkish",
-     "name_el": "Ιλερί Ταμπιά",
+     "name_en": "İleri Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "ileri_tabya",
@@ -898,7 +901,7 @@
     {
      "id": "tr_fleet",
      "side": "turkish",
-     "name_el": "Θωρηκτά Μπαρμπαρός και Μεσουντιέ",
+     "name_en": "Battleships Barbaros and Mesudiye",
      "type": "fleet",
      "echelon": "group",
      "at": "bcekmece_bay",
@@ -907,7 +910,7 @@
     {
      "id": "tr_ships_bs",
      "side": "turkish",
-     "name_el": "Πλοία στον Εύξεινο",
+     "name_en": "Ships in the Black Sea",
      "type": "fleet",
      "echelon": "group",
      "at": "black_sea",
@@ -916,7 +919,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Βαλκανική",
+     "name_en": "3rd Balkan",
      "type": "infantry",
      "echelon": "division",
      "at": "kalfa",
@@ -925,7 +928,7 @@
     {
      "id": "bg_9div",
      "side": "bulgarian",
-     "name_el": "9η Πλέβνας",
+     "name_en": "9th Pleven",
      "type": "infantry",
      "echelon": "division",
      "at": "subasi",
@@ -934,7 +937,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Βιδινίου",
+     "name_en": "6th Vidin",
      "type": "infantry",
      "echelon": "division",
      "at": "izzettin",
@@ -943,7 +946,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Σόφιας",
+     "name_en": "1st Sofia",
      "type": "infantry",
      "echelon": "division",
      "at": "catalca_station",
@@ -952,7 +955,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "arnautkoy",
@@ -961,7 +964,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Δούναβη",
+     "name_en": "5th Danube",
      "type": "infantry",
      "echelon": "division",
      "at": "akalan",
@@ -970,7 +973,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Πρεσλάβας",
+     "name_en": "4th Preslav",
      "type": "infantry",
      "echelon": "division",
      "at": "gokceali",
@@ -979,7 +982,7 @@
     {
      "id": "bg_art",
      "side": "bulgarian",
-     "name_el": "Βουλγαρικές πυροβολαρχίες",
+     "name_en": "Bulgarian batteries",
      "type": "artillery",
      "echelon": "group",
      "lon": 28.486,
@@ -1002,7 +1005,7 @@
        40.995
       ]
      ],
-     "desc_el": "Στις 2 Νοεμβρίου τα θωρηκτά Μπαρμπαρός Χαϊρεντίν και Μεσουντιέ μπήκαν στον κόλπο του Μπουγιούκ Τσεκμετζέ, μπροστά στο νότιο άκρο της γραμμής."
+     "desc_en": "On 2 November the battleships Barbaros Hayreddin and Mesudiye entered Büyükçekmece Bay, in front of the southern end of the line."
     }
    ],
    "lines": [
@@ -1107,13 +1110,13 @@
   {
    "date_os": "1912-11-04",
    "time": "05:00",
-   "title_el": "Έφοδος μέσα στην ομίχλη",
-   "text_el": "Στις 5 το πρωί, ακόμη στο σκοτάδι και μέσα σε πυκνή ομίχλη, οι βουλγαρικές μεραρχίες εξόρμησαν κατά των θέσεων του Γενίκιοϊ, του Κατιρτζή και του Καρασού. Η 3η Βαλκανική, αποδεκατισμένη από τη χολέρα, έκανε την κύρια επίθεση στη βόρεια πτέρυγα: πήρε το Λαζάρκιοϊ και τα γύρω υψώματα και οχυρώθηκε κάτω από σφοδρά πυρά. Το 4ο Σύνταγμα Πλέβνας κατέλαβε ένα έργο κοντά στο Τσανάκτσα, αλλά η 9η σταμάτησε 300–400 βήματα πριν από τα οχυρά. Η 6η πέρασε το ρέμα και έφτασε 600–700 βήματα από τα Χαμιδιέ. Η 1η, στα νότια, καθηλώθηκε από τα διασταυρούμενα πυρά της Μπαχτσεΐς, της Γκιούρ Ταμπιά και των Χαμιδιέ. Ως τις 9 το πρωί το πεζικό είχε κολλήσει στο έδαφος.",
+   "title_en": "Assault in the fog",
+   "text_en": "At 5 in the morning, still in darkness and in thick fog, the Bulgarian divisions stormed out against the positions of Yeniköy, Katırcı and the Karasu. The 3rd Balkan, decimated by cholera, made the main attack on the northern wing: it took Lazarköy and the surrounding heights and dug in under heavy fire. The 4th Pleven Regiment captured a work near Çanakça, but the 9th stopped 300–400 paces short of the forts. The 6th crossed the stream and got to within 600–700 paces of the Hamidiyes. The 1st, in the south, was pinned down by the crossfire of Bahçeis, Gür Tabya and the Hamidiyes. By 9 in the morning the infantry was stuck to the ground.",
    "units": [
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο της Στρατιάς",
+     "name_en": "Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "hadimkoy",
@@ -1122,7 +1125,7 @@
     {
      "id": "tr_c1",
      "side": "turkish",
-     "name_el": "1ο Σώμα",
+     "name_en": "1st Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.578,
@@ -1132,7 +1135,7 @@
     {
      "id": "tr_c2",
      "side": "turkish",
-     "name_el": "2ο Σώμα",
+     "name_en": "2nd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.582,
@@ -1142,7 +1145,7 @@
     {
      "id": "tr_c3",
      "side": "turkish",
-     "name_el": "3ο Σώμα",
+     "name_en": "3rd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.605,
@@ -1152,7 +1155,7 @@
     {
      "id": "tr_res",
      "side": "turkish",
-     "name_el": "Εφεδρικά σώματα",
+     "name_en": "Reserve corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.628,
@@ -1162,7 +1165,7 @@
     {
      "id": "tr_bahceis",
      "side": "turkish",
-     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "name_en": "Bahçeis Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "bahceis",
@@ -1171,7 +1174,7 @@
     {
      "id": "tr_ahmet",
      "side": "turkish",
-     "name_el": "Οχυρό Αχμέτ πασά",
+     "name_en": "Fort Ahmed Pasha",
      "type": "fort",
      "echelon": "fort",
      "at": "ahmet_pasa",
@@ -1180,7 +1183,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "Οχυρά Χαμιδιέ",
+     "name_en": "Hamidiye forts",
      "type": "fort",
      "echelon": "fort",
      "at": "hamidiye",
@@ -1189,7 +1192,7 @@
     {
      "id": "tr_mahmudiye",
      "side": "turkish",
-     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "name_en": "Fort Mahmudiye",
      "type": "fort",
      "echelon": "fort",
      "at": "mahmudiye",
@@ -1198,7 +1201,7 @@
     {
      "id": "tr_kurtdere",
      "side": "turkish",
-     "name_el": "Οχυρό Κιουρτντερέ",
+     "name_en": "Fort Kürtdere",
      "type": "fort",
      "echelon": "fort",
      "at": "kurtdere",
@@ -1207,7 +1210,7 @@
     {
      "id": "tr_gazibayir",
      "side": "turkish",
-     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "name_en": "Fort Gazi Bayır",
      "type": "fort",
      "echelon": "fort",
      "at": "gazibayir",
@@ -1216,7 +1219,7 @@
     {
      "id": "tr_ileri",
      "side": "turkish",
-     "name_el": "Ιλερί Ταμπιά",
+     "name_en": "İleri Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "ileri_tabya",
@@ -1225,7 +1228,7 @@
     {
      "id": "tr_fleet",
      "side": "turkish",
-     "name_el": "Θωρηκτά Μπαρμπαρός και Μεσουντιέ",
+     "name_en": "Battleships Barbaros and Mesudiye",
      "type": "fleet",
      "echelon": "group",
      "at": "bcekmece_bay",
@@ -1234,7 +1237,7 @@
     {
      "id": "tr_ships_bs",
      "side": "turkish",
-     "name_el": "Πλοία στον Εύξεινο",
+     "name_en": "Ships in the Black Sea",
      "type": "fleet",
      "echelon": "group",
      "at": "black_sea",
@@ -1243,7 +1246,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Βαλκανική",
+     "name_en": "3rd Balkan",
      "type": "infantry",
      "echelon": "division",
      "at": "yazlik",
@@ -1252,7 +1255,7 @@
     {
      "id": "bg_9div",
      "side": "bulgarian",
-     "name_el": "9η Πλέβνας",
+     "name_en": "9th Pleven",
      "type": "infantry",
      "echelon": "division",
      "at": "canakca",
@@ -1261,7 +1264,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Βιδινίου",
+     "name_en": "6th Vidin",
      "type": "infantry",
      "echelon": "division",
      "lon": 28.538,
@@ -1271,7 +1274,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Σόφιας",
+     "name_en": "1st Sofia",
      "type": "infantry",
      "echelon": "division",
      "at": "katirci",
@@ -1280,7 +1283,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "arnautkoy",
@@ -1289,7 +1292,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Δούναβη",
+     "name_en": "5th Danube",
      "type": "infantry",
      "echelon": "division",
      "at": "akalan",
@@ -1298,7 +1301,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Πρεσλάβας",
+     "name_en": "4th Preslav",
      "type": "infantry",
      "echelon": "division",
      "at": "gokceali",
@@ -1307,7 +1310,7 @@
     {
      "id": "bg_art",
      "side": "bulgarian",
-     "name_el": "Βουλγαρικές πυροβολαρχίες",
+     "name_en": "Bulgarian batteries",
      "type": "artillery",
      "echelon": "group",
      "lon": 28.486,
@@ -1325,7 +1328,7 @@
       "dagyenice",
       "yazlik"
      ],
-     "desc_el": "Στις 05:00, μέσα στην ομίχλη, η 3η Μεραρχία έκανε την κύρια επίθεση από το Καλφάκιοϊ μέσω των υψωμάτων του Γενίκιοϊ, πήρε το Λαζάρκιοϊ και οχυρώθηκε κάτω από σφοδρά πυρά."
+     "desc_en": "At 05:00, in the fog, the 3rd Division made the main attack from Kalfaköy across the Yeniköy heights, took Lazarköy and dug in under heavy fire."
     },
     {
      "unit": "bg_9div",
@@ -1335,7 +1338,7 @@
       "subasi",
       "canakca"
      ],
-     "desc_el": "Η 9η Μεραρχία χτύπησε από το Σουμπασί προς το Τσανάκτσα· το 4ο Σύνταγμα Πλέβνας πήρε ένα έργο, αλλά η μεραρχία σταμάτησε 300–400 βήματα πριν από τα οχυρά."
+     "desc_en": "The 9th Division struck from Subaşı towards Çanakça; the 4th Pleven Regiment took a work, but the division stopped 300–400 paces short of the forts."
     },
     {
      "unit": "bg_6div",
@@ -1345,7 +1348,7 @@
       "izzettin",
       "hamidiye"
      ],
-     "desc_el": "Η 6η Μεραρχία πέρασε το ρέμα από το Εζετίν και έφτασε 600–700 βήματα από τα οχυρά Χαμιδιέ, όπου καθηλώθηκε."
+     "desc_en": "The 6th Division crossed the stream from İzzettin and got to within 600–700 paces of the Hamidiye forts, where it was pinned down."
     },
     {
      "unit": "bg_1div",
@@ -1355,7 +1358,7 @@
       "catalca_station",
       "katirci"
      ],
-     "desc_el": "Η 1η Μεραρχία επιτέθηκε από τον σταθμό προς το ρέμα του Κατιρτζή και καθηλώθηκε από τα διασταυρούμενα πυρά της Μπαχτσεΐς, της Γκιούρ Ταμπιά και των Χαμιδιέ."
+     "desc_en": "The 1st Division attacked from the station towards the Katırcı stream and was pinned down by the crossfire of Bahçeis, Gür Tabya and the Hamidiyes."
     }
    ],
    "lines": [
@@ -1449,13 +1452,13 @@
   {
    "date_os": "1912-11-04",
    "time": "13:30",
-   "title_el": "Τα κανόνια του στόλου",
-   "text_el": "Το οθωμανικό πυροβολικό, με μεγαλύτερο βεληνεκές, είχε πάρει το πάνω χέρι από τις βουλγαρικές πυροβολαρχίες. Στις 13:30 μπήκαν στη μάχη και τα θωρηκτά από τον κόλπο του Μπουγιούκ Τσεκμετζέ, στηρίζοντας το 1ο Σώμα με παρατηρητές στην ξηρά. Η σκόπευση ήταν κακή, όμως οι βροντές των βαριών πυροβόλων ανέβασαν το ηθικό των αμυνομένων. Τις ίδιες μέρες οι οβίδες τους χτύπησαν και τις βουλγαρικές προφυλακές στη ράχη δυτικά της λίμνης, έβαλαν φωτιά σε δύο χωριά και γκρέμισαν καμάρες της παλιάς γέφυρας. Γύρω στις 5 το απόγευμα οθωμανικές αντεπιθέσεις έσπρωξαν πολλά βουλγαρικά τμήματα πίσω, προς τις αφετηρίες τους.",
+   "title_en": "The guns of the fleet",
+   "text_en": "The Ottoman artillery, with a longer range, had gained the upper hand over the Bulgarian batteries. At 13:30 the battleships too joined the battle from Büyükçekmece Bay, supporting the 1st Corps with observers ashore. The gunnery was poor, but the thunder of the heavy guns raised the morale of the defenders. In the same days their shells also struck the Bulgarian outposts on the ridge west of the lake, set two villages on fire and brought down arches of the old bridge. At about 5 in the afternoon Ottoman counter-attacks pushed many Bulgarian units back towards their starting points.",
    "units": [
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο της Στρατιάς",
+     "name_en": "Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "hadimkoy",
@@ -1464,7 +1467,7 @@
     {
      "id": "tr_c1",
      "side": "turkish",
-     "name_el": "1ο Σώμα",
+     "name_en": "1st Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.578,
@@ -1474,7 +1477,7 @@
     {
      "id": "tr_c2",
      "side": "turkish",
-     "name_el": "2ο Σώμα",
+     "name_en": "2nd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.582,
@@ -1484,7 +1487,7 @@
     {
      "id": "tr_c3",
      "side": "turkish",
-     "name_el": "3ο Σώμα",
+     "name_en": "3rd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.605,
@@ -1494,7 +1497,7 @@
     {
      "id": "tr_res",
      "side": "turkish",
-     "name_el": "Εφεδρικά σώματα",
+     "name_en": "Reserve corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.628,
@@ -1504,7 +1507,7 @@
     {
      "id": "tr_bahceis",
      "side": "turkish",
-     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "name_en": "Bahçeis Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "bahceis",
@@ -1513,7 +1516,7 @@
     {
      "id": "tr_ahmet",
      "side": "turkish",
-     "name_el": "Οχυρό Αχμέτ πασά",
+     "name_en": "Fort Ahmed Pasha",
      "type": "fort",
      "echelon": "fort",
      "at": "ahmet_pasa",
@@ -1522,7 +1525,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "Οχυρά Χαμιδιέ",
+     "name_en": "Hamidiye forts",
      "type": "fort",
      "echelon": "fort",
      "at": "hamidiye",
@@ -1531,7 +1534,7 @@
     {
      "id": "tr_mahmudiye",
      "side": "turkish",
-     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "name_en": "Fort Mahmudiye",
      "type": "fort",
      "echelon": "fort",
      "at": "mahmudiye",
@@ -1540,7 +1543,7 @@
     {
      "id": "tr_kurtdere",
      "side": "turkish",
-     "name_el": "Οχυρό Κιουρτντερέ",
+     "name_en": "Fort Kürtdere",
      "type": "fort",
      "echelon": "fort",
      "at": "kurtdere",
@@ -1549,7 +1552,7 @@
     {
      "id": "tr_gazibayir",
      "side": "turkish",
-     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "name_en": "Fort Gazi Bayır",
      "type": "fort",
      "echelon": "fort",
      "at": "gazibayir",
@@ -1558,7 +1561,7 @@
     {
      "id": "tr_ileri",
      "side": "turkish",
-     "name_el": "Ιλερί Ταμπιά",
+     "name_en": "İleri Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "ileri_tabya",
@@ -1567,7 +1570,7 @@
     {
      "id": "tr_fleet",
      "side": "turkish",
-     "name_el": "Θωρηκτά Μπαρμπαρός και Μεσουντιέ",
+     "name_en": "Battleships Barbaros and Mesudiye",
      "type": "fleet",
      "echelon": "group",
      "at": "bcekmece_bay",
@@ -1576,7 +1579,7 @@
     {
      "id": "tr_ships_bs",
      "side": "turkish",
-     "name_el": "Πλοία στον Εύξεινο",
+     "name_en": "Ships in the Black Sea",
      "type": "fleet",
      "echelon": "group",
      "at": "black_sea",
@@ -1585,7 +1588,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Βαλκανική",
+     "name_en": "3rd Balkan",
      "type": "infantry",
      "echelon": "division",
      "at": "yazlik",
@@ -1594,7 +1597,7 @@
     {
      "id": "bg_9div",
      "side": "bulgarian",
-     "name_el": "9η Πλέβνας",
+     "name_en": "9th Pleven",
      "type": "infantry",
      "echelon": "division",
      "at": "canakca",
@@ -1603,7 +1606,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Βιδινίου",
+     "name_en": "6th Vidin",
      "type": "infantry",
      "echelon": "division",
      "lon": 28.528,
@@ -1613,7 +1616,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Σόφιας",
+     "name_en": "1st Sofia",
      "type": "infantry",
      "echelon": "division",
      "lon": 28.525,
@@ -1623,7 +1626,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "arnautkoy",
@@ -1632,7 +1635,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Δούναβη",
+     "name_en": "5th Danube",
      "type": "infantry",
      "echelon": "division",
      "at": "akalan",
@@ -1641,7 +1644,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Πρεσλάβας",
+     "name_en": "4th Preslav",
      "type": "infantry",
      "echelon": "division",
      "at": "gokceali",
@@ -1650,7 +1653,7 @@
     {
      "id": "bg_art",
      "side": "bulgarian",
-     "name_el": "Βουλγαρικές πυροβολαρχίες",
+     "name_en": "Bulgarian batteries",
      "type": "artillery",
      "echelon": "group",
      "lon": 28.486,
@@ -1667,7 +1670,7 @@
       "bcekmece_bay",
       "kel_tepe"
      ],
-     "desc_el": "Τα θωρηκτά έβαλαν από τον κόλπο και κατά των βουλγαρικών προφυλακών στη ράχη Κελ Τεπέ, δυτικά της λίμνης."
+     "desc_en": "The battleships fired from the bay also on the Bulgarian outposts on the Kel Tepe ridge, west of the lake."
     },
     {
      "unit": "tr_fleet",
@@ -1677,7 +1680,7 @@
       "bcekmece_bay",
       "katirci"
      ],
-     "desc_el": "Από τις 13:30 τα θωρηκτά, με παρατηρητές στην ξηρά, έβαλαν κατά της 1ης Μεραρχίας στο ρέμα του Κατιρτζή· η σκόπευση ήταν κακή, αλλά οι βροντές ανέβασαν το ηθικό των αμυνομένων."
+     "desc_en": "From 13:30 the battleships, with observers ashore, fired on the 1st Division at the Katırcı stream; the gunnery was poor, but the thunder raised the morale of the defenders."
     },
     {
      "unit": "tr_c1",
@@ -1687,7 +1690,7 @@
       "ahmet_pasa",
       "katirci"
      ],
-     "desc_el": "Γύρω στις 17:00 το 1ο Σώμα αντεπιτέθηκε από το οχυρό Αχμέτ πασά και έσπρωξε βουλγαρικά τμήματα πίσω, προς τις αφετηρίες τους στο ρέμα του Κατιρτζή."
+     "desc_en": "At about 17:00 the 1st Corps counter-attacked from Fort Ahmed Pasha and pushed Bulgarian units back towards their starting points at the Katırcı stream."
     },
     {
      "unit": "tr_c2",
@@ -1697,7 +1700,7 @@
       "mahmudiye",
       "izzettin"
      ],
-     "desc_el": "Την ίδια ώρα το 2ο Σώμα αντεπιτέθηκε από το οχυρό Μαχμουντιγιέ προς το Εζετίν, κατά της 6ης Μεραρχίας."
+     "desc_en": "At the same time the 2nd Corps counter-attacked from Fort Mahmudiye towards İzzettin, against the 6th Division."
     }
    ],
    "lines": [
@@ -1786,13 +1789,13 @@
   {
    "date_os": "1912-11-05",
    "time": "01:00",
-   "title_el": "Νυχτερινή έφοδος στην Ιλερί Ταμπιά",
-   "text_el": "Τη νύχτα οι Βούλγαροι ξαναδοκίμασαν. Γύρω στη μία μετά τα μεσάνυχτα το 29ο Σύνταγμα Γιάμπολ της 3ης Μεραρχίας γλίστρησε μέσα στην ομίχλη ως την Ιλερί Ταμπιά, το προκεχωρημένο έργο στο ύψωμα Κιζιλτζαλί, και ξιφολόγχισε στον ύπνο το τάγμα εφέδρων της Αλάνιας: σκοτώθηκαν 7 αξιωματικοί και 157 άνδρες. Το σύνταγμα προχώρησε περίπου 500 μ. μέσα στη γραμμή. Μέσα στην ομίχλη η επιτυχία δεν έγινε γνωστή και κανείς δεν έσπευσε να τη στηρίξει. Νοτιότερα μια ταξιαρχία της Σόφιας πήρε φωλιές πολυβόλων και έφτασε 600–700 βήματα από τα οχυρά Αχμέτ πασά, Χαμιδιέ και Μαχμουντιγιέ. Τμήματα της 9ης μπήκαν στα χαρακώματα βόρεια του οχυρού Μεσελί, αλλά τα διασταυρούμενα πυρά τα έδιωξαν.",
+   "title_en": "Night assault on İleri Tabya",
+   "text_en": "During the night the Bulgarians tried again. At about one after midnight the 29th Yambol Regiment of the 3rd Division slipped through the fog as far as İleri Tabya, the advanced work on Kızılcalı height, and bayoneted the Alanya reserve battalion in its sleep: 7 officers and 157 men were killed. The regiment advanced about 500 m into the line. In the fog the success did not become known and no one hastened to support it. Further south a Sofia brigade took machine-gun nests and got to within 600–700 paces of the Ahmed Pasha, Hamidiye and Mahmudiye forts. Elements of the 9th entered the trenches north of Fort Meselli, but the crossfire drove them out.",
    "units": [
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο της Στρατιάς",
+     "name_en": "Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "hadimkoy",
@@ -1801,7 +1804,7 @@
     {
      "id": "tr_c1",
      "side": "turkish",
-     "name_el": "1ο Σώμα",
+     "name_en": "1st Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.578,
@@ -1811,7 +1814,7 @@
     {
      "id": "tr_c2",
      "side": "turkish",
-     "name_el": "2ο Σώμα",
+     "name_en": "2nd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.582,
@@ -1821,7 +1824,7 @@
     {
      "id": "tr_c3",
      "side": "turkish",
-     "name_el": "3ο Σώμα",
+     "name_en": "3rd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.605,
@@ -1831,7 +1834,7 @@
     {
      "id": "tr_res",
      "side": "turkish",
-     "name_el": "Εφεδρικά σώματα",
+     "name_en": "Reserve corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.628,
@@ -1841,7 +1844,7 @@
     {
      "id": "tr_bahceis",
      "side": "turkish",
-     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "name_en": "Bahçeis Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "bahceis",
@@ -1850,7 +1853,7 @@
     {
      "id": "tr_ahmet",
      "side": "turkish",
-     "name_el": "Οχυρό Αχμέτ πασά",
+     "name_en": "Fort Ahmed Pasha",
      "type": "fort",
      "echelon": "fort",
      "at": "ahmet_pasa",
@@ -1859,7 +1862,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "Οχυρά Χαμιδιέ",
+     "name_en": "Hamidiye forts",
      "type": "fort",
      "echelon": "fort",
      "at": "hamidiye",
@@ -1868,7 +1871,7 @@
     {
      "id": "tr_mahmudiye",
      "side": "turkish",
-     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "name_en": "Fort Mahmudiye",
      "type": "fort",
      "echelon": "fort",
      "at": "mahmudiye",
@@ -1877,7 +1880,7 @@
     {
      "id": "tr_kurtdere",
      "side": "turkish",
-     "name_el": "Οχυρό Κιουρτντερέ",
+     "name_en": "Fort Kürtdere",
      "type": "fort",
      "echelon": "fort",
      "at": "kurtdere",
@@ -1886,7 +1889,7 @@
     {
      "id": "tr_gazibayir",
      "side": "turkish",
-     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "name_en": "Fort Gazi Bayır",
      "type": "fort",
      "echelon": "fort",
      "at": "gazibayir",
@@ -1895,7 +1898,7 @@
     {
      "id": "tr_ileri",
      "side": "turkish",
-     "name_el": "Ιλερί Ταμπιά",
+     "name_en": "İleri Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "ileri_tabya",
@@ -1904,7 +1907,7 @@
     {
      "id": "tr_fleet",
      "side": "turkish",
-     "name_el": "Θωρηκτά Μπαρμπαρός και Μεσουντιέ",
+     "name_en": "Battleships Barbaros and Mesudiye",
      "type": "fleet",
      "echelon": "group",
      "at": "bcekmece_bay",
@@ -1913,7 +1916,7 @@
     {
      "id": "tr_ships_bs",
      "side": "turkish",
-     "name_el": "Πλοία στον Εύξεινο",
+     "name_en": "Ships in the Black Sea",
      "type": "fleet",
      "echelon": "group",
      "at": "black_sea",
@@ -1922,7 +1925,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Βαλκανική",
+     "name_en": "3rd Balkan",
      "type": "infantry",
      "echelon": "division",
      "at": "yazlik",
@@ -1931,7 +1934,7 @@
     {
      "id": "bg_29reg",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα Γιάμπολ",
+     "name_en": "29th Yambol Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 28.552,
@@ -1941,7 +1944,7 @@
     {
      "id": "bg_9div",
      "side": "bulgarian",
-     "name_el": "9η Πλέβνας",
+     "name_en": "9th Pleven",
      "type": "infantry",
      "echelon": "division",
      "at": "canakca",
@@ -1950,7 +1953,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Βιδινίου",
+     "name_en": "6th Vidin",
      "type": "infantry",
      "echelon": "division",
      "lon": 28.528,
@@ -1960,7 +1963,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Σόφιας",
+     "name_en": "1st Sofia",
      "type": "infantry",
      "echelon": "division",
      "lon": 28.548,
@@ -1970,7 +1973,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "arnautkoy",
@@ -1979,7 +1982,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Δούναβη",
+     "name_en": "5th Danube",
      "type": "infantry",
      "echelon": "division",
      "at": "akalan",
@@ -1988,7 +1991,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Πρεσλάβας",
+     "name_en": "4th Preslav",
      "type": "infantry",
      "echelon": "division",
      "at": "gokceali",
@@ -1997,7 +2000,7 @@
     {
      "id": "bg_art",
      "side": "bulgarian",
-     "name_el": "Βουλγαρικές πυροβολαρχίες",
+     "name_en": "Bulgarian batteries",
      "type": "artillery",
      "echelon": "group",
      "lon": 28.486,
@@ -2014,7 +2017,7 @@
       "yazlik",
       "ileri_tabya"
      ],
-     "desc_el": "Γύρω στη μία μετά τα μεσάνυχτα το 29ο Σύνταγμα γλίστρησε μέσα στην ομίχλη από το Λαζάρκιοϊ ως την Ιλερί Ταμπιά, ξιφολόγχισε το τάγμα της Αλάνιας και προχώρησε περίπου 500 μ."
+     "desc_en": "At about one after midnight the 29th Regiment slipped through the fog from Lazarköy to İleri Tabya, bayoneted the Alanya battalion and advanced about 500 m."
     },
     {
      "unit": "bg_1div",
@@ -2024,7 +2027,7 @@
       "katirci",
       "ahmet_pasa"
      ],
-     "desc_el": "Μια ταξιαρχία της 1ης Μεραρχίας πήρε φωλιές πολυβόλων και έφτασε 600–700 βήματα από τα οχυρά Αχμέτ πασά, Χαμιδιέ και Μαχμουντιγιέ."
+     "desc_en": "A brigade of the 1st Division took machine-gun nests and got to within 600–700 paces of the Ahmed Pasha, Hamidiye and Mahmudiye forts."
     },
     {
      "unit": "bg_9div",
@@ -2034,7 +2037,7 @@
       "canakca",
       "orcunlu"
      ],
-     "desc_el": "Τμήματα της 9ης Μεραρχίας χτύπησαν από το Τσανάκτσα και μπήκαν στα χαρακώματα βόρεια του οχυρού Μεσελί, αλλά τα διασταυρούμενα πυρά τα έδιωξαν."
+     "desc_en": "Elements of the 9th Division struck from Çanakça and entered the trenches north of Fort Meselli, but the crossfire drove them out."
     }
    ],
    "lines": [
@@ -2123,14 +2126,14 @@
   },
   {
    "date_os": "1912-11-05",
-   "time_el": "ξημέρωμα ως τις 16:00",
-   "title_el": "Αντεπίθεση και διαταγή για οχύρωση",
-   "text_el": "Με το φως ο Μαχμούτ Μουχτάρ πασάς οδήγησε ο ίδιος την αντεπίθεση του 3ου Σώματος στην Ιλερί Ταμπιά και τραυματίστηκε· το σώμα το ανέλαβε ο Αχμέτ Αμπούκ. Το έργο ξαναπέρασε σε οθωμανικά χέρια και περίπου 400 άνδρες του 29ου Συντάγματος σκοτώθηκαν. Στο βόρειο άκρο η 3η Βαλκανική, ενισχυμένη με ταξιαρχίες της 5ης και της 4ης, προχώρησε περίπου 4 χλμ. μέσα στην ομίχλη προς τη λίμνη Δέρκου. Οι Οθωμανοί αντεπιτίθεντο όλη μέρα σε όλο το μέτωπο. Γύρω στις 4 το απόγευμα ο Δημητρίεφ σταμάτησε την επίθεση και διέταξε οχύρωση, αν και είχε ακόμη εφεδρείες. Ο Κουτιντσέφ πίεσε λίγο ακόμη στον άξονα Χαμιδιέ–Μαχμουντιγιέ και σταμάτησε κι αυτός.",
+   "time_en": "dawn until 16:00",
+   "title_en": "Counter-attack and order to dig in",
+   "text_en": "When it grew light Mahmud Muhtar Pasha himself led the counter-attack of the 3rd Corps on İleri Tabya and was wounded; Ahmed Abuk took over the corps. The work passed back into Ottoman hands and about 400 men of the 29th Regiment were killed. At the northern end the 3rd Balkan, reinforced with brigades of the 5th and 4th, advanced about 4 km through the fog towards Lake Terkos. The Ottomans counter-attacked all day along the whole front. At about 4 in the afternoon Dimitriev halted the attack and ordered the troops to dig in, although he still had reserves. Kutinchev pressed a little longer on the Hamidiye–Mahmudiye axis and then halted too.",
    "units": [
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο της Στρατιάς",
+     "name_en": "Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "hadimkoy",
@@ -2139,7 +2142,7 @@
     {
      "id": "tr_c1",
      "side": "turkish",
-     "name_el": "1ο Σώμα",
+     "name_en": "1st Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.578,
@@ -2149,7 +2152,7 @@
     {
      "id": "tr_c2",
      "side": "turkish",
-     "name_el": "2ο Σώμα",
+     "name_en": "2nd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.582,
@@ -2159,7 +2162,7 @@
     {
      "id": "tr_c3",
      "side": "turkish",
-     "name_el": "3ο Σώμα",
+     "name_en": "3rd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.605,
@@ -2169,7 +2172,7 @@
     {
      "id": "tr_res",
      "side": "turkish",
-     "name_el": "Εφεδρικά σώματα",
+     "name_en": "Reserve corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.628,
@@ -2179,7 +2182,7 @@
     {
      "id": "tr_bahceis",
      "side": "turkish",
-     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "name_en": "Bahçeis Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "bahceis",
@@ -2188,7 +2191,7 @@
     {
      "id": "tr_ahmet",
      "side": "turkish",
-     "name_el": "Οχυρό Αχμέτ πασά",
+     "name_en": "Fort Ahmed Pasha",
      "type": "fort",
      "echelon": "fort",
      "at": "ahmet_pasa",
@@ -2197,7 +2200,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "Οχυρά Χαμιδιέ",
+     "name_en": "Hamidiye forts",
      "type": "fort",
      "echelon": "fort",
      "at": "hamidiye",
@@ -2206,7 +2209,7 @@
     {
      "id": "tr_mahmudiye",
      "side": "turkish",
-     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "name_en": "Fort Mahmudiye",
      "type": "fort",
      "echelon": "fort",
      "at": "mahmudiye",
@@ -2215,7 +2218,7 @@
     {
      "id": "tr_kurtdere",
      "side": "turkish",
-     "name_el": "Οχυρό Κιουρτντερέ",
+     "name_en": "Fort Kürtdere",
      "type": "fort",
      "echelon": "fort",
      "at": "kurtdere",
@@ -2224,7 +2227,7 @@
     {
      "id": "tr_gazibayir",
      "side": "turkish",
-     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "name_en": "Fort Gazi Bayır",
      "type": "fort",
      "echelon": "fort",
      "at": "gazibayir",
@@ -2233,7 +2236,7 @@
     {
      "id": "tr_ileri",
      "side": "turkish",
-     "name_el": "Ιλερί Ταμπιά",
+     "name_en": "İleri Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "ileri_tabya",
@@ -2242,7 +2245,7 @@
     {
      "id": "tr_fleet",
      "side": "turkish",
-     "name_el": "Θωρηκτά Μπαρμπαρός και Μεσουντιέ",
+     "name_en": "Battleships Barbaros and Mesudiye",
      "type": "fleet",
      "echelon": "group",
      "at": "bcekmece_bay",
@@ -2251,7 +2254,7 @@
     {
      "id": "tr_ships_bs",
      "side": "turkish",
-     "name_el": "Πλοία στον Εύξεινο",
+     "name_en": "Ships in the Black Sea",
      "type": "fleet",
      "echelon": "group",
      "at": "black_sea",
@@ -2260,7 +2263,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Βαλκανική",
+     "name_en": "3rd Balkan",
      "type": "infantry",
      "echelon": "division",
      "lon": 28.56,
@@ -2270,7 +2273,7 @@
     {
      "id": "bg_29reg",
      "side": "bulgarian",
-     "name_el": "29ο Σύνταγμα Γιάμπολ",
+     "name_en": "29th Yambol Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 28.532,
@@ -2280,7 +2283,7 @@
     {
      "id": "bg_9div",
      "side": "bulgarian",
-     "name_el": "9η Πλέβνας",
+     "name_en": "9th Pleven",
      "type": "infantry",
      "echelon": "division",
      "at": "canakca",
@@ -2289,7 +2292,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Βιδινίου",
+     "name_en": "6th Vidin",
      "type": "infantry",
      "echelon": "division",
      "lon": 28.535,
@@ -2299,7 +2302,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Σόφιας",
+     "name_en": "1st Sofia",
      "type": "infantry",
      "echelon": "division",
      "lon": 28.53,
@@ -2309,7 +2312,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "arnautkoy",
@@ -2318,7 +2321,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Δούναβη",
+     "name_en": "5th Danube",
      "type": "infantry",
      "echelon": "division",
      "at": "yazlik",
@@ -2327,7 +2330,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Πρεσλάβας",
+     "name_en": "4th Preslav",
      "type": "infantry",
      "echelon": "division",
      "at": "gokceali",
@@ -2336,7 +2339,7 @@
     {
      "id": "bg_art",
      "side": "bulgarian",
-     "name_el": "Βουλγαρικές πυροβολαρχίες",
+     "name_en": "Bulgarian batteries",
      "type": "artillery",
      "echelon": "group",
      "lon": 28.486,
@@ -2353,7 +2356,7 @@
       "yassioren",
       "ileri_tabya"
      ],
-     "desc_el": "Με το φως ο Μαχμούτ Μουχτάρ οδήγησε ο ίδιος την αντεπίθεση του 3ου Σώματος από το Γιασσίορεν στην Ιλερί Ταμπιά και τραυματίστηκε· το έργο ξαναπέρασε σε οθωμανικά χέρια."
+     "desc_en": "When it grew light Mahmud Muhtar himself led the counter-attack of the 3rd Corps from Yassıören on İleri Tabya and was wounded; the work passed back into Ottoman hands."
     },
     {
      "unit": "bg_29reg",
@@ -2363,7 +2366,7 @@
       "ileri_tabya",
       "yazlik"
      ],
-     "desc_el": "Αβοήθητο μέσα στην ομίχλη, το 29ο Σύνταγμα εκδιώχθηκε από την Ιλερί Ταμπιά και γύρισε στο Λαζάρκιοϊ, αφήνοντας περίπου 400 νεκρούς."
+     "desc_en": "Unsupported in the fog, the 29th Regiment was driven out of İleri Tabya and returned to Lazarköy, leaving about 400 dead."
     },
     {
      "unit": "bg_3div",
@@ -2379,7 +2382,7 @@
        41.29
       ]
      ],
-     "desc_el": "Ενισχυμένη με ταξιαρχίες της 5ης και της 4ης, η 3η Μεραρχία προχώρησε περίπου 4 χλμ. μέσα στην ομίχλη, από το Λαζάρκιοϊ προς το Ντελή Γιουνούς και τη λίμνη Δέρκου."
+     "desc_en": "Reinforced with brigades of the 5th and 4th, the 3rd Division advanced about 4 km through the fog, from Lazarköy towards Deli Yunus and Lake Terkos."
     },
     {
      "unit": "bg_6div",
@@ -2389,7 +2392,7 @@
       "izzettin",
       "mahmudiye"
      ],
-     "desc_el": "Η 6η Μεραρχία πίεσε από το Εζετίν στον άξονα Χαμιδιέ–Μαχμουντιγιέ, ώσπου ο Κουτιντσέφ σταμάτησε κι αυτός την επίθεση."
+     "desc_en": "The 6th Division pressed from İzzettin on the Hamidiye–Mahmudiye axis, until Kutinchev too halted the attack."
     },
     {
      "unit": "tr_c2",
@@ -2399,7 +2402,7 @@
       "hamidiye",
       "izzettin"
      ],
-     "desc_el": "Το 2ο Σώμα αντεπιτέθηκε από τα οχυρά Χαμιδιέ προς το Εζετίν· οι Οθωμανοί αντεπιτίθεντο όλη μέρα σε όλο το μέτωπο."
+     "desc_en": "The 2nd Corps counter-attacked from the Hamidiye forts towards İzzettin; the Ottomans counter-attacked all day along the whole front."
     }
    ],
    "lines": [
@@ -2490,14 +2493,14 @@
   },
   {
    "date_os": "1912-11-20",
-   "time_el": "6–20 Νοεμβρίου",
-   "title_el": "Απαγκίστρωση και ανακωχή",
-   "text_el": "Η επίθεση κόστισε στους Βουλγάρους 1.482 νεκρούς, 9.129 τραυματίες και 1.401 αγνοούμενους, ενώ η χολέρα σκότωσε ακόμη περίπου 1.600. Οι οθωμανικές απώλειες υπολογίζονται σε 5.000–10.000. Στις 6 Νοεμβρίου οθωμανικά τμήματα προχώρησαν λίγο βόρεια της λίμνης Δέρκου και επέστρεψαν στη γραμμή. Τις επόμενες μέρες οι βουλγαρικές μεραρχίες απομακρύνθηκαν από τα οχυρά και έκαψαν τον σταθμό της Τσατάλτζας, κρατώντας όμως τα υψώματα απέναντι από τη βόρεια οθωμανική πτέρυγα. Στις 20 Νοεμβρίου υπογράφηκε ανακωχή· ο Ναζίμ και ο Σάβοφ έσφιξαν τα χέρια σε ένα βαγόνι-εστιατόριο κοντά στις γραμμές. Η Ελλάδα δεν την υπέγραψε.",
+   "time_en": "6–20 November",
+   "title_en": "Disengagement and armistice",
+   "text_en": "The attack cost the Bulgarians 1,482 killed, 9,129 wounded and 1,401 missing, while cholera killed about 1,600 more. Ottoman losses are estimated at 5,000–10,000. On 6 November Ottoman units advanced a little north of Lake Terkos and returned to the line. In the following days the Bulgarian divisions drew away from the forts and burned Çatalca station, but kept the heights facing the northern Ottoman wing. On 20 November an armistice was signed; Nazım and Savov shook hands in a dining car near the lines. Greece did not sign it.",
    "units": [
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο της Στρατιάς",
+     "name_en": "Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "hadimkoy",
@@ -2506,7 +2509,7 @@
     {
      "id": "tr_c1",
      "side": "turkish",
-     "name_el": "1ο Σώμα",
+     "name_en": "1st Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.578,
@@ -2516,7 +2519,7 @@
     {
      "id": "tr_c2",
      "side": "turkish",
-     "name_el": "2ο Σώμα",
+     "name_en": "2nd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.582,
@@ -2526,7 +2529,7 @@
     {
      "id": "tr_c3",
      "side": "turkish",
-     "name_el": "3ο Σώμα",
+     "name_en": "3rd Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.605,
@@ -2536,7 +2539,7 @@
     {
      "id": "tr_res",
      "side": "turkish",
-     "name_el": "Εφεδρικά σώματα",
+     "name_en": "Reserve corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.628,
@@ -2546,7 +2549,7 @@
     {
      "id": "tr_bahceis",
      "side": "turkish",
-     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "name_en": "Bahçeis Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "bahceis",
@@ -2555,7 +2558,7 @@
     {
      "id": "tr_ahmet",
      "side": "turkish",
-     "name_el": "Οχυρό Αχμέτ πασά",
+     "name_en": "Fort Ahmed Pasha",
      "type": "fort",
      "echelon": "fort",
      "at": "ahmet_pasa",
@@ -2564,7 +2567,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "Οχυρά Χαμιδιέ",
+     "name_en": "Hamidiye forts",
      "type": "fort",
      "echelon": "fort",
      "at": "hamidiye",
@@ -2573,7 +2576,7 @@
     {
      "id": "tr_mahmudiye",
      "side": "turkish",
-     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "name_en": "Fort Mahmudiye",
      "type": "fort",
      "echelon": "fort",
      "at": "mahmudiye",
@@ -2582,7 +2585,7 @@
     {
      "id": "tr_kurtdere",
      "side": "turkish",
-     "name_el": "Οχυρό Κιουρτντερέ",
+     "name_en": "Fort Kürtdere",
      "type": "fort",
      "echelon": "fort",
      "at": "kurtdere",
@@ -2591,7 +2594,7 @@
     {
      "id": "tr_gazibayir",
      "side": "turkish",
-     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "name_en": "Fort Gazi Bayır",
      "type": "fort",
      "echelon": "fort",
      "at": "gazibayir",
@@ -2600,7 +2603,7 @@
     {
      "id": "tr_ileri",
      "side": "turkish",
-     "name_el": "Ιλερί Ταμπιά",
+     "name_en": "İleri Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "ileri_tabya",
@@ -2609,7 +2612,7 @@
     {
      "id": "tr_fleet",
      "side": "turkish",
-     "name_el": "Θωρηκτά Μπαρμπαρός και Μεσουντιέ",
+     "name_en": "Battleships Barbaros and Mesudiye",
      "type": "fleet",
      "echelon": "group",
      "at": "bcekmece_bay",
@@ -2618,7 +2621,7 @@
     {
      "id": "bg_3div",
      "side": "bulgarian",
-     "name_el": "3η Βαλκανική",
+     "name_en": "3rd Balkan",
      "type": "infantry",
      "echelon": "division",
      "at": "dagyenice",
@@ -2627,7 +2630,7 @@
     {
      "id": "bg_9div",
      "side": "bulgarian",
-     "name_el": "9η Πλέβνας",
+     "name_en": "9th Pleven",
      "type": "infantry",
      "echelon": "division",
      "at": "subasi",
@@ -2636,7 +2639,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Βιδινίου",
+     "name_en": "6th Vidin",
      "type": "infantry",
      "echelon": "division",
      "at": "izzettin",
@@ -2645,7 +2648,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Σόφιας",
+     "name_en": "1st Sofia",
      "type": "infantry",
      "echelon": "division",
      "at": "catalca",
@@ -2654,7 +2657,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "arnautkoy",
@@ -2663,7 +2666,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Δούναβη",
+     "name_en": "5th Danube",
      "type": "infantry",
      "echelon": "division",
      "at": "akalan",
@@ -2672,7 +2675,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Πρεσλάβας",
+     "name_en": "4th Preslav",
      "type": "infantry",
      "echelon": "division",
      "at": "gokceali",
@@ -2688,7 +2691,7 @@
       "canakca",
       "subasi"
      ],
-     "desc_el": "Τις μέρες μετά την επίθεση η 9η Μεραρχία απομακρύνθηκε από τα οχυρά, από το Τσανάκτσα πίσω στο Σουμπασί."
+     "desc_en": "In the days after the attack the 9th Division drew away from the forts, from Çanakça back to Subaşı."
     },
     {
      "unit": "bg_6div",
@@ -2704,7 +2707,7 @@
        41.178
       ]
      ],
-     "desc_el": "Η 6η Μεραρχία αποσύρθηκε από τα οχυρά Μαχμουντιγιέ και Χαμιδιέ πίσω στο Εζετίν."
+     "desc_en": "The 6th Division withdrew from the Mahmudiye and Hamidiye forts back to İzzettin."
     },
     {
      "unit": "bg_1div",
@@ -2715,7 +2718,7 @@
       "catalca_station",
       "catalca"
      ],
-     "desc_el": "Η 1η Μεραρχία αποσύρθηκε από το ρέμα του Κατιρτζή πίσω στην Τσατάλτζα· οι Βούλγαροι έκαψαν τον σταθμό καθώς έφευγαν."
+     "desc_en": "The 1st Division withdrew from the Katırcı stream back to Çatalca; the Bulgarians burned the station as they left."
     }
    ],
    "lines": [
@@ -2804,14 +2807,14 @@
   },
   {
    "date_os": "1913-01-23",
-   "time_el": "23 Ιανουαρίου – 2 Φεβρουαρίου",
-   "title_el": "Η οθωμανική επίθεση του χειμώνα",
-   "text_el": "Η ανακωχή έληξε στις 21 Ιανουαρίου 1913. Η Στρατιά της Τσατάλτζας του Αχμέτ Αμπούκ έπρεπε να καθηλώσει τους Βουλγάρους, ενώ το κύριο χτύπημα θα δινόταν στο Μπουλαΐρ και στο Σαρκιοΐ. Μπροστά της στεκόταν η 10η Μεραρχία με τρεις ταξιαρχίες της 4ης και της 9ης, υπό τον Κλίμεντ Μπογιάτζιεφ. Στις 23 Ιανουαρίου οι Οθωμανοί χτύπησαν τη βόρεια πτέρυγα και στις 24 διέσπασαν την 10η δίπλα στη λίμνη, στήνοντας προγεφύρωμα στη δυτική όχθη. Στις 27 η 10η άφησε το Αρναούτκιοϊ και στις 28 η 4η πέρασε στη δεύτερη, οχυρωμένη γραμμή, όπως προέβλεπε το βουλγαρικό σχέδιο. Οι Οθωμανοί κέρδισαν 10–15 χλμ. Νέες επιθέσεις ως τις 2 Φεβρουαρίου αποκρούστηκαν, και οι χιονοθύελλες πάγωσαν το μέτωπο.",
+   "time_en": "23 January – 2 February",
+   "title_en": "The Ottoman winter offensive",
+   "text_en": "The armistice expired on 21 January 1913. Ahmed Abuk's Çatalca Army was to pin down the Bulgarians, while the main blow would be delivered at Bulair and Şarköy. Facing it stood the 10th Division with three brigades of the 4th and the 9th, under Kliment Boyadzhiev. On 23 January the Ottomans struck the northern wing and on the 24th they broke through the 10th beside the lake, establishing a bridgehead on the western shore. On the 27th the 10th left Arnavutköy and on the 28th the 4th moved to the second, fortified line, as the Bulgarian plan provided. The Ottomans gained 10–15 km. Further attacks up to 2 February were repulsed, and blizzards froze the front.",
    "units": [
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο της Στρατιάς",
+     "name_en": "Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "hadimkoy",
@@ -2820,7 +2823,7 @@
     {
      "id": "tr_bahceis",
      "side": "turkish",
-     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "name_en": "Bahçeis Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "bahceis",
@@ -2829,7 +2832,7 @@
     {
      "id": "tr_ahmet",
      "side": "turkish",
-     "name_el": "Οχυρό Αχμέτ πασά",
+     "name_en": "Fort Ahmed Pasha",
      "type": "fort",
      "echelon": "fort",
      "at": "ahmet_pasa",
@@ -2838,7 +2841,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "Οχυρά Χαμιδιέ",
+     "name_en": "Hamidiye forts",
      "type": "fort",
      "echelon": "fort",
      "at": "hamidiye",
@@ -2847,7 +2850,7 @@
     {
      "id": "tr_mahmudiye",
      "side": "turkish",
-     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "name_en": "Fort Mahmudiye",
      "type": "fort",
      "echelon": "fort",
      "at": "mahmudiye",
@@ -2856,7 +2859,7 @@
     {
      "id": "tr_kurtdere",
      "side": "turkish",
-     "name_el": "Οχυρό Κιουρτντερέ",
+     "name_en": "Fort Kürtdere",
      "type": "fort",
      "echelon": "fort",
      "at": "kurtdere",
@@ -2865,7 +2868,7 @@
     {
      "id": "tr_gazibayir",
      "side": "turkish",
-     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "name_en": "Fort Gazi Bayır",
      "type": "fort",
      "echelon": "fort",
      "at": "gazibayir",
@@ -2874,7 +2877,7 @@
     {
      "id": "tr_ileri",
      "side": "turkish",
-     "name_el": "Ιλερί Ταμπιά",
+     "name_en": "İleri Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "ileri_tabya",
@@ -2883,7 +2886,7 @@
     {
      "id": "tr_n",
      "side": "turkish",
-     "name_el": "Οθωμανοί, βόρειος τομέας",
+     "name_en": "Ottomans, northern sector",
      "type": "infantry",
      "echelon": "group",
      "at": "dagyenice",
@@ -2892,7 +2895,7 @@
     {
      "id": "tr_c",
      "side": "turkish",
-     "name_el": "Οθωμανοί, κέντρο",
+     "name_en": "Ottomans, centre",
      "type": "infantry",
      "echelon": "group",
      "at": "catalca",
@@ -2901,7 +2904,7 @@
     {
      "id": "tr_s",
      "side": "turkish",
-     "name_el": "Οθωμανοί, νότιος τομέας",
+     "name_en": "Ottomans, southern sector",
      "type": "infantry",
      "echelon": "group",
      "at": "arnautkoy",
@@ -2910,7 +2913,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Πρεσλάβας",
+     "name_en": "4th Preslav",
      "type": "infantry",
      "echelon": "division",
      "at": "kalfa",
@@ -2919,7 +2922,7 @@
     {
      "id": "bg_9div",
      "side": "bulgarian",
-     "name_el": "9η Πλέβνας",
+     "name_en": "9th Pleven",
      "type": "infantry",
      "echelon": "division",
      "at": "akalan",
@@ -2928,7 +2931,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "arab_tepe",
@@ -2945,7 +2948,7 @@
       "canakca",
       "dagyenice"
      ],
-     "desc_el": "Στις 23 Ιανουαρίου οι Οθωμανοί της βόρειας πτέρυγας χτύπησαν από την Ιλερί Ταμπιά μέσω Τσανάκτσα προς τα υψώματα του Γενίκιοϊ."
+     "desc_en": "On 23 January the Ottomans of the northern wing struck from İleri Tabya by way of Çanakça towards the Yeniköy heights."
     },
     {
      "unit": "tr_c",
@@ -2956,7 +2959,7 @@
       "izzettin",
       "catalca"
      ],
-     "desc_el": "Στο κέντρο οι Οθωμανοί προχώρησαν από τα οχυρά Χαμιδιέ μέσω Εζετίν ως την Τσατάλτζα, καθώς οι Βούλγαροι περνούσαν στη δεύτερη γραμμή."
+     "desc_en": "In the centre the Ottomans advanced from the Hamidiye forts by way of İzzettin as far as Çatalca, as the Bulgarians moved to the second line."
     },
     {
      "unit": "tr_s",
@@ -2966,7 +2969,7 @@
       "buyukcekmece",
       "arnautkoy"
      ],
-     "desc_el": "Στις 24 Ιανουαρίου οι Οθωμανοί διέσπασαν τη 10η Μεραρχία δίπλα στη λίμνη, πέρασαν στη δυτική όχθη και έστησαν προγεφύρωμα στο Αρναούτκιοϊ."
+     "desc_en": "On 24 January the Ottomans broke through the 10th Division beside the lake, crossed to the western shore and established a bridgehead at Arnavutköy."
     },
     {
      "unit": "bg_4div",
@@ -2977,7 +2980,7 @@
       "dagyenice",
       "kalfa"
      ],
-     "desc_el": "Στις 28 Ιανουαρίου η 4η Μεραρχία άφησε το Λαζάρκιοϊ και πέρασε μέσω των υψωμάτων του Γενίκιοϊ στη δεύτερη, οχυρωμένη γραμμή στο Καλφάκιοϊ, όπως προέβλεπε το σχέδιο."
+     "desc_en": "On 28 January the 4th Division left Lazarköy and moved across the Yeniköy heights to the second, fortified line at Kalfaköy, as the plan provided."
     },
     {
      "unit": "bg_9div",
@@ -2988,7 +2991,7 @@
       "subasi",
       "akalan"
      ],
-     "desc_el": "Οι ταξιαρχίες της 9ης Μεραρχίας συμπτύχθηκαν από το Εζετίν μέσω Σουμπασί στη δεύτερη γραμμή, στο Ακαλάν."
+     "desc_en": "The brigades of the 9th Division fell back from İzzettin by way of Subaşı to the second line, at Akalan."
     },
     {
      "unit": "bg_10div",
@@ -3016,7 +3019,7 @@
        41.09
       ]
      ],
-     "desc_el": "Στις 27 Ιανουαρίου η 10η Μεραρχία άφησε το Αρναούτκιοϊ και υποχώρησε κατά μήκος της ακτής, μέσω Κουμπουργάζ και Επιβατών, ως το Αράπ Τεπέ."
+     "desc_en": "On 27 January the 10th Division left Arnavutköy and retreated along the coast, by way of Kumburgaz and Epivates, to Arap Tepe."
     }
    ],
    "lines": [
@@ -3139,14 +3142,14 @@
   },
   {
    "date_os": "1913-03-11",
-   "time_el": "11–13 Μαρτίου",
-   "title_el": "Η βουλγαρική αντεπίθεση του Μαρτίου",
-   "text_el": "Τον Φεβρουάριο και στις αρχές Μαρτίου οθωμανικές επιθέσεις στο Ακαλάν, στο Καντίκιοϊ και στο Αράπ Τεπέ αποκρούστηκαν. Στις 11 Μαρτίου, την ημέρα της εφόδου στην Αδριανούπολη, η 1η και η 9η Μεραρχία του Στέφαν Τόσεφ, περίπου 25.000 άνδρες απέναντι σε 50.000, πέρασαν στην επίθεση. Η 1η πήρε τους Επιβάτες, το Ιντζεγκίζ και τα υψώματα δυτικά της Τσατάλτζας, δεξιά και αριστερά του δρόμου από το Ελμπασάν. Η 2η Ταξιαρχία της 9ης πέρασε το ρέμα Σοφάς, κατέλαβε τα υψώματα του Γενίκιοϊ και, ύστερα από αλλεπάλληλες εφόδους, το Τσατάλ Τεπέ. Οι Οθωμανοί εγκατέλειψαν την Τσατάλτζα και ως τις 13 Μαρτίου είχαν συμπτυχθεί πίσω από τον Καρασού. Εκείνη τη μέρα τα θωρηκτά Μπαρμπαρός και Τουργκούτ Ρέις έβαλλαν από τη θάλασσα κατά της 1ης Μεραρχίας.",
+   "time_en": "11–13 March",
+   "title_en": "The Bulgarian counter-offensive of March",
+   "text_en": "In February and early March Ottoman attacks at Akalan, Kadıköy and Arap Tepe were repulsed. On 11 March, the day of the assault on Adrianople, Stefan Toshev's 1st and 9th Divisions, about 25,000 men against 50,000, went over to the attack. The 1st took Epivates, İnceğiz and the heights west of Çatalca, to right and left of the road from Elbasan. The 2nd Brigade of the 9th crossed the Sofas stream, captured the Yeniköy heights and, after repeated assaults, Çatal Tepe. The Ottomans abandoned Çatalca and by 13 March had fallen back behind the Karasu. That day the battleships Barbaros and Turgut Reis fired from the sea on the 1st Division.",
    "units": [
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο της Στρατιάς",
+     "name_en": "Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "hadimkoy",
@@ -3155,7 +3158,7 @@
     {
      "id": "tr_bahceis",
      "side": "turkish",
-     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "name_en": "Bahçeis Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "bahceis",
@@ -3164,7 +3167,7 @@
     {
      "id": "tr_ahmet",
      "side": "turkish",
-     "name_el": "Οχυρό Αχμέτ πασά",
+     "name_en": "Fort Ahmed Pasha",
      "type": "fort",
      "echelon": "fort",
      "at": "ahmet_pasa",
@@ -3173,7 +3176,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "Οχυρά Χαμιδιέ",
+     "name_en": "Hamidiye forts",
      "type": "fort",
      "echelon": "fort",
      "at": "hamidiye",
@@ -3182,7 +3185,7 @@
     {
      "id": "tr_mahmudiye",
      "side": "turkish",
-     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "name_en": "Fort Mahmudiye",
      "type": "fort",
      "echelon": "fort",
      "at": "mahmudiye",
@@ -3191,7 +3194,7 @@
     {
      "id": "tr_kurtdere",
      "side": "turkish",
-     "name_el": "Οχυρό Κιουρτντερέ",
+     "name_en": "Fort Kürtdere",
      "type": "fort",
      "echelon": "fort",
      "at": "kurtdere",
@@ -3200,7 +3203,7 @@
     {
      "id": "tr_gazibayir",
      "side": "turkish",
-     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "name_en": "Fort Gazi Bayır",
      "type": "fort",
      "echelon": "fort",
      "at": "gazibayir",
@@ -3209,7 +3212,7 @@
     {
      "id": "tr_ileri",
      "side": "turkish",
-     "name_el": "Ιλερί Ταμπιά",
+     "name_en": "İleri Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "ileri_tabya",
@@ -3218,7 +3221,7 @@
     {
      "id": "tr_n",
      "side": "turkish",
-     "name_el": "Οθωμανοί, βόρειος τομέας",
+     "name_en": "Ottomans, northern sector",
      "type": "infantry",
      "echelon": "group",
      "at": "canakca",
@@ -3227,7 +3230,7 @@
     {
      "id": "tr_c",
      "side": "turkish",
-     "name_el": "Οθωμανοί, κέντρο",
+     "name_en": "Ottomans, centre",
      "type": "infantry",
      "echelon": "group",
      "at": "catalca_station",
@@ -3236,7 +3239,7 @@
     {
      "id": "tr_s",
      "side": "turkish",
-     "name_el": "Οθωμανοί, νότιος τομέας",
+     "name_en": "Ottomans, southern sector",
      "type": "infantry",
      "echelon": "group",
      "at": "arnautkoy",
@@ -3245,7 +3248,7 @@
     {
      "id": "tr_fleet13",
      "side": "turkish",
-     "name_el": "Θωρηκτά Μπαρμπαρός και Τουργκούτ Ρέις",
+     "name_en": "Battleships Barbaros and Turgut Reis",
      "type": "fleet",
      "echelon": "group",
      "at": "marmara_w",
@@ -3254,7 +3257,7 @@
     {
      "id": "bg_9div",
      "side": "bulgarian",
-     "name_el": "9η Πλέβνας",
+     "name_en": "9th Pleven",
      "type": "infantry",
      "echelon": "division",
      "at": "dagyenice",
@@ -3263,7 +3266,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Σόφιας",
+     "name_en": "1st Sofia",
      "type": "infantry",
      "echelon": "division",
      "at": "catalca_heights",
@@ -3272,7 +3275,7 @@
     {
      "id": "bg_1div_s",
      "side": "bulgarian",
-     "name_el": "1η Σόφιας (νότια πτέρυγα)",
+     "name_en": "1st Sofia (south wing)",
      "type": "infantry",
      "echelon": "brigade",
      "at": "kumburgaz",
@@ -3281,7 +3284,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Βιδινίου",
+     "name_en": "6th Vidin",
      "type": "infantry",
      "echelon": "division",
      "at": "ortakoy",
@@ -3297,7 +3300,7 @@
       "akalan",
       "dagyenice"
      ],
-     "desc_el": "Στις 11 Μαρτίου η 2η Ταξιαρχία της 9ης Μεραρχίας πέρασε από το Ακαλάν το ρέμα Σοφάς, κατέλαβε τα υψώματα του Γενίκιοϊ και ύστερα από αλλεπάλληλες εφόδους το Τσατάλ Τεπέ."
+     "desc_en": "On 11 March the 2nd Brigade of the 9th Division crossed the Sofas stream from Akalan, captured the Yeniköy heights and, after repeated assaults, Çatal Tepe."
     },
     {
      "unit": "bg_1div",
@@ -3308,7 +3311,7 @@
       "elbasan",
       "catalca_heights"
      ],
-     "desc_el": "Η 1η Μεραρχία χτύπησε από το Καντίκιοϊ μέσω Ελμπασάν και πήρε τα υψώματα δυτικά της Τσατάλτζας, δεξιά και αριστερά του δρόμου."
+     "desc_en": "The 1st Division struck from Kadıköy by way of Elbasan and took the heights west of Çatalca, to right and left of the road."
     },
     {
      "unit": "bg_1div_s",
@@ -3332,7 +3335,7 @@
        41.04
       ]
      ],
-     "desc_el": "Η νότια πτέρυγα της 1ης Μεραρχίας προχώρησε από το Αράπ Τεπέ κατά μήκος της ακτής, πήρε τους Επιβάτες και έφτασε μπροστά στο Κουμπουργάζ, κάτω από τα πυρά των θωρηκτών."
+     "desc_en": "The southern wing of the 1st Division advanced from Arap Tepe along the coast, took Epivates and arrived in front of Kumburgaz, under the fire of the battleships."
     },
     {
      "unit": "tr_c",
@@ -3342,7 +3345,7 @@
       "catalca",
       "catalca_station"
      ],
-     "desc_el": "Οι Οθωμανοί εγκατέλειψαν την Τσατάλτζα και ως τις 13 Μαρτίου είχαν συμπτυχθεί από τον σταθμό πίσω από τον Καρασού."
+     "desc_en": "The Ottomans abandoned Çatalca and by 13 March had fallen back from the station behind the Karasu."
     },
     {
      "unit": "tr_n",
@@ -3352,7 +3355,7 @@
       "dagyenice",
       "canakca"
      ],
-     "desc_el": "Χάνοντας τα υψώματα του Γενίκιοϊ και το Τσατάλ Τεπέ, οι Οθωμανοί της βόρειας πτέρυγας υποχώρησαν στο Τσανάκτσα."
+     "desc_en": "Losing the Yeniköy heights and Çatal Tepe, the Ottomans of the northern wing retreated to Çanakça."
     },
     {
      "unit": "tr_s",
@@ -3376,7 +3379,7 @@
        41.04
       ]
      ],
-     "desc_el": "Στον νότο οι Οθωμανοί υποχώρησαν από τους Επιβάτες μέσω Κουμπουργάζ στο οχυρωμένο προγεφύρωμα του Αρναούτκιοϊ."
+     "desc_en": "In the south the Ottomans retreated from Epivates by way of Kumburgaz into the fortified bridgehead of Arnavutköy."
     },
     {
      "unit": "tr_fleet13",
@@ -3386,7 +3389,7 @@
       "marmara_w",
       "selimpasa"
      ],
-     "desc_el": "Στις 13 Μαρτίου τα θωρηκτά Μπαρμπαρός και Τουργκούτ Ρέις έβαλλαν από την Προποντίδα κατά της 1ης Μεραρχίας στην ακτή των Επιβατών."
+     "desc_en": "On 13 March the battleships Barbaros and Turgut Reis fired from the Sea of Marmara on the 1st Division on the coast at Epivates."
     }
    ],
    "lines": [
@@ -3530,14 +3533,14 @@
   },
   {
    "date_os": "1913-03-15",
-   "time_el": "15 Μαρτίου – 1 Απριλίου",
-   "title_el": "Αρναούτκιοϊ, Κουμπουργάζ και ανακωχή",
-   "text_el": "Στο προγεφύρωμα του Μπουγιούκ Τσεκμετζέ οι Οθωμανοί είχαν οχυρώσει τα έργα του Αρναούτκιοϊ και είχαν φέρει το 10ο Σώμα από το Σαρκιοΐ. Τη νύχτα της 15ης Μαρτίου το 37ο Σύνταγμα πήρε μέρος των έργων, αλλά τα γειτονικά τμήματα σταμάτησαν. Με πυρά από τρεις πλευρές, και από τη θάλασσα, έχασε σχεδόν το ένα τέταρτο της δύναμής του και αποσύρθηκε. Στις 17–18 Μαρτίου η οθωμανική αντεπίθεση προς το Κουμπουργάζ σταμάτησε στις εφεδρείες της 6ης Μεραρχίας. Τον Μάρτιο οι Βούλγαροι έχασαν περίπου 2.670 άνδρες και μέτρησαν 2.006 οθωμανικούς νεκρούς. Το μέτωπο πάγωσε στον κάτω Καρασού και στη Λαχανά Τεπέ, και την 1η Απριλίου υπογράφηκε νέα ανακωχή. Η γραμμή της Τσατάλτζας δεν έπεσε ποτέ και έμεινε οθωμανική.",
+   "time_en": "15 March – 1 April",
+   "title_en": "Arnavutköy, Kumburgaz and armistice",
+   "text_en": "In the Büyükçekmece bridgehead the Ottomans had fortified the works of Arnavutköy and had brought the 10th Corps from Şarköy. On the night of 15 March the 37th Regiment took part of the works, but the neighbouring units stopped. Under fire from three sides, and from the sea, it lost almost a quarter of its strength and withdrew. On 17–18 March the Ottoman counter-attack towards Kumburgaz was stopped at the reserves of the 6th Division. In March the Bulgarians lost about 2,670 men and counted 2,006 Ottoman dead. The front froze on the lower Karasu and at Lahana Tepe, and on 1 April a new armistice was signed. The Çatalca line never fell and remained Ottoman.",
    "units": [
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο της Στρατιάς",
+     "name_en": "Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "hadimkoy",
@@ -3546,7 +3549,7 @@
     {
      "id": "tr_bahceis",
      "side": "turkish",
-     "name_el": "Ταμπιά Μπαχτσεΐς",
+     "name_en": "Bahçeis Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "bahceis",
@@ -3555,7 +3558,7 @@
     {
      "id": "tr_ahmet",
      "side": "turkish",
-     "name_el": "Οχυρό Αχμέτ πασά",
+     "name_en": "Fort Ahmed Pasha",
      "type": "fort",
      "echelon": "fort",
      "at": "ahmet_pasa",
@@ -3564,7 +3567,7 @@
     {
      "id": "tr_hamidiye",
      "side": "turkish",
-     "name_el": "Οχυρά Χαμιδιέ",
+     "name_en": "Hamidiye forts",
      "type": "fort",
      "echelon": "fort",
      "at": "hamidiye",
@@ -3573,7 +3576,7 @@
     {
      "id": "tr_mahmudiye",
      "side": "turkish",
-     "name_el": "Οχυρό Μαχμουντιγιέ",
+     "name_en": "Fort Mahmudiye",
      "type": "fort",
      "echelon": "fort",
      "at": "mahmudiye",
@@ -3582,7 +3585,7 @@
     {
      "id": "tr_kurtdere",
      "side": "turkish",
-     "name_el": "Οχυρό Κιουρτντερέ",
+     "name_en": "Fort Kürtdere",
      "type": "fort",
      "echelon": "fort",
      "at": "kurtdere",
@@ -3591,7 +3594,7 @@
     {
      "id": "tr_gazibayir",
      "side": "turkish",
-     "name_el": "Οχυρό Γαζή Μπαΐρ",
+     "name_en": "Fort Gazi Bayır",
      "type": "fort",
      "echelon": "fort",
      "at": "gazibayir",
@@ -3600,7 +3603,7 @@
     {
      "id": "tr_ileri",
      "side": "turkish",
-     "name_el": "Ιλερί Ταμπιά",
+     "name_en": "İleri Tabya",
      "type": "fort",
      "echelon": "fort",
      "at": "ileri_tabya",
@@ -3609,7 +3612,7 @@
     {
      "id": "tr_n",
      "side": "turkish",
-     "name_el": "Οθωμανοί, βόρειος τομέας",
+     "name_en": "Ottomans, northern sector",
      "type": "infantry",
      "echelon": "group",
      "at": "canakca",
@@ -3618,7 +3621,7 @@
     {
      "id": "tr_c",
      "side": "turkish",
-     "name_el": "Οθωμανοί, κέντρο",
+     "name_en": "Ottomans, centre",
      "type": "infantry",
      "echelon": "group",
      "at": "catalca_station",
@@ -3627,7 +3630,7 @@
     {
      "id": "tr_s",
      "side": "turkish",
-     "name_el": "Οθωμανοί, νότιος τομέας",
+     "name_en": "Ottomans, southern sector",
      "type": "infantry",
      "echelon": "group",
      "at": "arnautkoy",
@@ -3636,7 +3639,7 @@
     {
      "id": "tr_c10",
      "side": "turkish",
-     "name_el": "10ο Σώμα",
+     "name_en": "10th Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 28.545,
@@ -3646,7 +3649,7 @@
     {
      "id": "tr_fleet13",
      "side": "turkish",
-     "name_el": "Θωρηκτά Μπαρμπαρός και Τουργκούτ Ρέις",
+     "name_en": "Battleships Barbaros and Turgut Reis",
      "type": "fleet",
      "echelon": "group",
      "at": "marmara_w",
@@ -3655,7 +3658,7 @@
     {
      "id": "bg_9div",
      "side": "bulgarian",
-     "name_el": "9η Πλέβνας",
+     "name_en": "9th Pleven",
      "type": "infantry",
      "echelon": "division",
      "at": "dagyenice",
@@ -3664,7 +3667,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Σόφιας",
+     "name_en": "1st Sofia",
      "type": "infantry",
      "echelon": "division",
      "at": "catalca_heights",
@@ -3673,7 +3676,7 @@
     {
      "id": "bg_1div_s",
      "side": "bulgarian",
-     "name_el": "1η Σόφιας (νότια πτέρυγα)",
+     "name_en": "1st Sofia (south wing)",
      "type": "infantry",
      "echelon": "brigade",
      "at": "lahanatepe",
@@ -3682,7 +3685,7 @@
     {
      "id": "bg_37reg",
      "side": "bulgarian",
-     "name_el": "37ο Σύνταγμα",
+     "name_en": "37th Regiment",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 28.49,
@@ -3692,7 +3695,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Βιδινίου",
+     "name_en": "6th Vidin",
      "type": "infantry",
      "echelon": "division",
      "lon": 28.44,
@@ -3715,7 +3718,7 @@
        41.038
       ]
      ],
-     "desc_el": "Τη νύχτα της 15ης Μαρτίου το 37ο Σύνταγμα χτύπησε από την περιοχή του Κουμπουργάζ και πήρε μέρος των έργων του Αρναούτκιοϊ, αλλά έμεινε αβοήθητο και αποσύρθηκε με βαριές απώλειες."
+     "desc_en": "On the night of 15 March the 37th Regiment struck from the Kumburgaz area and took part of the Arnavutköy works, but was left unsupported and withdrew with heavy losses."
     },
     {
      "unit": "tr_fleet13",
@@ -3731,7 +3734,7 @@
        41.04
       ]
      ],
-     "desc_el": "Τα θωρηκτά έβαλαν από τη θάλασσα κατά του 37ου Συντάγματος στα έργα του Αρναούτκιοϊ, που δεχόταν πυρά από τρεις πλευρές."
+     "desc_en": "The battleships fired from the sea on the 37th Regiment in the Arnavutköy works, which was under fire from three sides."
     },
     {
      "unit": "tr_s",
@@ -3747,7 +3750,7 @@
        41.038
       ]
      ],
-     "desc_el": "Στις 17–18 Μαρτίου οι Οθωμανοί αντεπιτέθηκαν από το Αρναούτκιοϊ προς το Κουμπουργάζ και σταμάτησαν στις εφεδρείες της 6ης Μεραρχίας."
+     "desc_en": "On 17–18 March the Ottomans counter-attacked from Arnavutköy towards Kumburgaz and were stopped at the reserves of the 6th Division."
     },
     {
      "unit": "bg_6div",
@@ -3763,7 +3766,7 @@
        41.041
       ]
      ],
-     "desc_el": "Οι εφεδρείες της 6ης Μεραρχίας έσπευσαν στο Κουμπουργάζ και σταμάτησαν την οθωμανική αντεπίθεση της 17ης–18ης Μαρτίου."
+     "desc_en": "The reserves of the 6th Division hastened to Kumburgaz and stopped the Ottoman counter-attack of 17–18 March."
     }
    ],
    "lines": [
@@ -3906,59 +3909,59 @@
  ],
  "sources": [
   {
-   "title": "Αγγλική Βικιπαίδεια: First Battle of Çatalca",
+   "title": "English Wikipedia: First Battle of Çatalca",
    "url": "https://en.wikipedia.org/wiki/First_Battle_of_%C3%87atalca"
   },
   {
-   "title": "Αγγλική Βικιπαίδεια: Second Battle of Çatalca",
+   "title": "English Wikipedia: Second Battle of Çatalca",
    "url": "https://en.wikipedia.org/wiki/Second_Battle_of_%C3%87atalca"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: Битка при Чаталджа (1912)",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Чаталджа_(1912)"
+   "title": "Bulgarian Wikipedia: Battle of Çatalca (1912)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%A7%D0%B0%D1%82%D0%B0%D0%BB%D0%B4%D0%B6%D0%B0_(1912)"
   },
   {
-   "title": "Βουλγαρική Βικιπαίδεια: Битка при Чаталджа (11–18 март 1913)",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Чаталджа_(11-18_март_1913)"
+   "title": "Bulgarian Wikipedia: Battle of Çatalca (11–18 March 1913)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%A7%D0%B0%D1%82%D0%B0%D0%BB%D0%B4%D0%B6%D0%B0_(11-18_%D0%BC%D0%B0%D1%80%D1%82_1913)"
   },
   {
-   "title": "Τουρκική Βικιπαίδεια: Birinci Çatalca Muharebesi",
-   "url": "https://tr.wikipedia.org/wiki/Birinci_Çatalca_Muharebesi"
+   "title": "Turkish Wikipedia: Birinci Çatalca Muharebesi",
+   "url": "https://tr.wikipedia.org/wiki/Birinci_%C3%87atalca_Muharebesi"
   },
   {
-   "title": "Τουρκική Βικιπαίδεια: İkinci Çatalca Muharebesi",
-   "url": "https://tr.wikipedia.org/wiki/İkinci_Çatalca_Muharebesi"
+   "title": "Turkish Wikipedia: İkinci Çatalca Muharebesi",
+   "url": "https://tr.wikipedia.org/wiki/%C4%B0kinci_%C3%87atalca_Muharebesi"
   },
   {
-   "title": "Ρωσική Βικιπαίδεια: Чаталджинское сражение",
-   "url": "https://ru.wikipedia.org/wiki/Чаталджинское_сражение"
+   "title": "Russian Wikipedia: Battle of Çatalca",
+   "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%82%D0%B0%D0%BB%D0%B4%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D1%81%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5"
   },
   {
-   "title": "Ρωσική Βικιπαίδεια: Второе сражение при Чаталдже",
-   "url": "https://ru.wikipedia.org/wiki/Второе_сражение_при_Чаталдже"
+   "title": "Russian Wikipedia: Second Battle of Çatalca",
+   "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%82%D0%BE%D1%80%D0%BE%D0%B5_%D1%81%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BF%D1%80%D0%B8_%D0%A7%D0%B0%D1%82%D0%B0%D0%BB%D0%B4%D0%B6%D0%B5"
   },
   {
-   "title": "Ρωσική Βικιπαίδεια: Третье сражение при Чаталдже",
-   "url": "https://ru.wikipedia.org/wiki/Третье_сражение_при_Чаталдже"
+   "title": "Russian Wikipedia: Third Battle of Çatalca",
+   "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D1%8C%D0%B5_%D1%81%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BF%D1%80%D0%B8_%D0%A7%D0%B0%D1%82%D0%B0%D0%BB%D0%B4%D0%B6%D0%B5"
   },
   {
-   "title": "Ρωσική Βικιπαίδεια: Четвёртое сражение при Чаталдже",
-   "url": "https://ru.wikipedia.org/wiki/Четвёртое_сражение_при_Чаталдже"
+   "title": "Russian Wikipedia: Fourth Battle of Çatalca",
+   "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%82%D0%B2%D1%91%D1%80%D1%82%D0%BE%D0%B5_%D1%81%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BF%D1%80%D0%B8_%D0%A7%D0%B0%D1%82%D0%B0%D0%BB%D0%B4%D0%B6%D0%B5"
   },
   {
-   "title": "Αγγλική Βικιπαίδεια: Ottoman battleship Barbaros Hayreddin",
+   "title": "English Wikipedia: Ottoman battleship Barbaros Hayreddin",
    "url": "https://en.wikipedia.org/wiki/Ottoman_battleship_Barbaros_Hayreddin"
   },
   {
-   "title": "Αγγλική Βικιπαίδεια: Ottoman battleship Mesudiye",
+   "title": "English Wikipedia: Ottoman battleship Mesudiye",
    "url": "https://en.wikipedia.org/wiki/Ottoman_battleship_Mesudiye"
   },
   {
-   "title": "Bulgarian Artillery: η μάχη της Τσατάλτζας (1912)",
+   "title": "Bulgarian Artillery: the battle of Çatalca (1912)",
    "url": "https://bulgarianartillery.it/Bulgarian%20Artillery%201/Testi/T_Chataldzha.htm"
   },
   {
-   "title": "Bulgarian Artillery: διάταξη μάχης, Τσατάλτζα 1913",
+   "title": "Bulgarian Artillery: order of battle, Çatalca 1913",
    "url": "https://bulgarianartillery.it/Bulgarian%20Artillery%201/T_OOB/Balkan%20war_Turkey_Chataldzha_1913.htm"
   },
   {
@@ -3970,230 +3973,228 @@
    "url": "https://archive.org/stream/withconqueredtur00jamerich/withconqueredtur00jamerich_djvu.txt"
   },
   {
-   "title": "OpenStreetMap (Overpass, Nominatim) και Wikidata για τις συντεταγμένες",
+   "title": "OpenStreetMap (Overpass, Nominatim) and Wikidata for the coordinates",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "date_notes": "Πρώτη μάχη: όλες οι πηγές δίνουν 4–5 Νοεμβρίου 1912 π.η. (17–18 Νοεμβρίου ν.η.), σε συμφωνία με το w1_catalca. Τα θωρηκτά έφτασαν στο Μπουγιούκ Τσεκμετζέ στις 2 Νοεμβρίου π.η. (15 ν.η.) και μπήκαν στη μάχη στις 13:30 της 4ης (αγγλική Βικιπαίδεια). Η ώρα της νυχτερινής εφόδου στην Ιλερί Ταμπιά (περίπου 01:00 της 5ης) και η διακοπή της επίθεσης γύρω στις 16:00 της 5ης ακολουθούν την τουρκική και την αγγλική Βικιπαίδεια· η βουλγαρική Βικιπαίδεια βάζει τη διαταγή για στάση αμέσως μετά τις νυχτερινές εφόδους. Για το τέλος της μάχης η βουλγαρική Βικιπαίδεια γράφει ότι οι Βούλγαροι γύρισαν στις αφετηρίες τους, ενώ η τουρκική ότι υποχώρησαν 15–20 χλμ. τη νύχτα της 5ης· η κάρτα w1_catalca_second δίνει την ίδια απόσταση για τη σκόπιμη σύμπτυξη του Ιανουαρίου 1913. Ο χάρτης ακολουθεί τον Ashmead-Bartlett: στις 8 Νοεμβρίου οι Βούλγαροι είχαν αφήσει τα οχυρά, είχαν κάψει τον σταθμό της Τσατάλτζας και κρατούσαν τα υψώματα απέναντι από τη βόρεια οθωμανική πτέρυγα. Η ανακωχή της 20ής Νοεμβρίου π.η. (3 Δεκεμβρίου ν.η.) συμφωνεί με το w1_armistice_1912. Δεύτερη μάχη: το w1_catalca_second αρχίζει στις 7 Φεβρουαρίου 1913 π.η. (20 Φεβρουαρίου ν.η., όπως η αγγλική Βικιπαίδεια) και τελειώνει στις 21 Μαρτίου π.η. Η ρωσική και η τουρκική Βικιπαίδεια τοποθετούν την οθωμανική επίθεση στις 5–15 Φεβρουαρίου ν.η., δηλαδή 23 Ιανουαρίου – 2 Φεβρουαρίου π.η., μαζί με την επιχείρηση του Μπουλαΐρ (26 Ιανουαρίου π.η., κάρτα)· η ιστορία ακολουθεί αυτή τη χρονολόγηση. Η ρωσική Βικιπαίδεια χωρίζει τις μάχες σε δεύτερη (23 Ιανουαρίου – 2 Φεβρουαρίου π.η.), τρίτη (5–8 Μαρτίου π.η., 18–21 Μαρτίου ν.η.) και τέταρτη (11–18 Μαρτίου π.η., 24–31 Μαρτίου ν.η.). Η αγγλική Βικιπαίδεια (θωρηκτό Μπαρμπαρός) δίνει πυρά στις 26 και 30 Μαρτίου ν.η., δηλαδή 13 και 17 Μαρτίου π.η. Η ανακωχή της 1ης Απριλίου π.η. συμφωνεί με το w1_armistice_april_1913. Κανένα γεγονός δεν άλλαξε.",
- "notes": "Η αφήγηση της πρώτης μάχης στηρίζεται στη βουλγαρική, την τουρκική, την αγγλική και τη ρωσική Βικιπαίδεια, ελεγμένη με τους ανταποκριτές Ashmead-Bartlett και Lionel James, που ήταν στην οθωμανική πλευρά. Η δεύτερη μάχη στηρίζεται κυρίως στη ρωσική Βικιπαίδεια, ελεγμένη με την τουρκική, τη βουλγαρική και την κάρτα. Θέσεις οχυρών: τα Χαμιδιέ μπήκαν στο ύψωμα Büyükhamidiye Tepe. Ο Αχμέτ πασάς μπήκε στο ύψωμα Ahmetsırrıpaşa Tepe και η Μπαχτσεΐς κοντά στον σταθμό Μπαχσαγίς, και οι δύο κατά προσέγγιση. Το Μαχμουντιγιέ, το Κιουρτντερέ και το Γαζή Μπαΐρ τοποθετήθηκαν κατ' εκτίμηση με τη σειρά που δίνει ο Ashmead-Bartlett (Χαμιδιέ, Μαχμουντιγιέ, Νακκάσκιοϊ, Κιουρτντερέ, Γαζή Μπαΐρ, από τον Μαρμαρά προς τον Εύξεινο). Η Γκιούρ Ταμπιά, το οχυρό Μεσελί και το Καρακόλ δεν εντοπίστηκαν και δεν σχεδιάζονται. Η Ιλερί Ταμπιά, που ο Lionel James ονομάζει ύψωμα Κιζιλτζαλί, μπήκε στο ομώνυμο χωριό. Το Γενίκιοϊ των πηγών ταυτίστηκε κατ' εκτίμηση με το Νταγγενίτζε. Ο Καρασού ταυτίστηκε με το σημερινό Sazlı Dere, που περνά από το Karasu Çiftliği, δίπλα από τον σταθμό της Τσατάλτζας, και χύνεται στη λίμνη Μπουγιούκ Τσεκμετζέ. Το Κατιρτζή είναι η θέση Katırcı με τη γέφυρά της, μπροστά από το οχυρό Αχμέτ πασά. Το Αρναούτκιοϊ δεν βρέθηκε σε σημερινό χάρτη. Μπήκε στη δυτική πλευρά της λίμνης, απέναντι από το Μπουγιούκ Τσεκμετζέ, όπου η κάρτα βάζει το προγεφύρωμα. Το Αράπ Τεπέ μπήκε κατ' εκτίμηση ανατολικά της Σηλυβρίας. Τα υψώματα δυτικά της Τσατάλτζας μπήκαν στο Şehitlik Tepesi, πάνω στον δρόμο προς το Ελμπασάν. Το Τσατάλ Τεπέ, το ρέμα Σοφάς και η θέση «Γιαλός» της τελικής γραμμής δεν εντοπίστηκαν. Σχηματικά: η οθωμανική οχυρή γραμμή χαράσσεται από το βόρειο άκρο της λίμνης Μπουγιούκ Τσεκμετζέ ως το Ντελή Γιουνούς στη λίμνη Δέρκου. Το κομμάτι Δέρκος–Καράμπουρνου στηρίζεται στον Ashmead-Bartlett, που περιγράφει ημικύκλιο ως το Καράμπουρνου. Η προκεχωρημένη γραμμή Λαζάρκιοϊ–Τσανάκτσα–Ορτζουνλού στηρίζεται στη μνεία ότι η βόρεια άμυνα απλωνόταν 6–7 χλμ. μπροστά από τα οχυρά. Επίσης σχηματικές είναι οι θέσεις των βουλγαρικών μεραρχιών, για τις οποίες οι πηγές δίνουν μόνο τη σειρά από βορρά προς νότο, και οι θέσεις των οθωμανικών σωμάτων πίσω από τους τομείς τους. Η προέλαση της 3ης Μεραρχίας στις 5 Νοεμβρίου γίνεται, κατά τη βουλγαρική Βικιπαίδεια, «ανάμεσα στη λίμνη Δέρκου και τον Εύξεινο». Το έδαφος δεν εντοπίστηκε, και το βέλος σχεδιάζεται ανατολικά του Λαζάρκιοϊ, νότια της λίμνης. Το νυχτερινό βέλος της 9ης προς το Ορτζουνλού είναι επίσης σχηματικό. Σχηματικό είναι και το βέλος της 1ης Μεραρχίας προς το Κατιρτζή: οι πηγές αναφέρουν τις θέσεις του Κατιρτζή ανάμεσα σε όσες δέχτηκαν επίθεση, και η 1η ήταν η νοτιότερη μεραρχία. Τα βέλη του Μαρτίου 1913 είναι σχηματικά: η 1η Μεραρχία από το Καντίκιοϊ προς τα υψώματα δυτικά της Τσατάλτζας και από το Αράπ Τεπέ προς τους Επιβάτες, η 9η από το Ακαλάν προς το Γενίκιοϊ, και τα πυρά της 13ης Μαρτίου προς τους Επιβάτες. Η «νότια πτέρυγα της 1ης» είναι βοηθητική μονάδα του χάρτη για τη δεύτερη στήλη της μεραρχίας. Οι θέσεις των πλοίων είναι κατ' εκτίμηση. Τα βέλη από τη θάλασσα δείχνουν πυρά, όχι κίνηση. Το βέλος προς το Κατιρτζή είναι σχηματικό: η πηγή λέει μόνο ότι τα θωρηκτά στήριζαν το 1ο Σώμα. Τα πλοία στον Εύξεινο στηρίζονται στη ρωσική Βικιπαίδεια και στον Lionel James, που γράφουν ότι ο στόλος κάλυπτε και τα δύο άκρα. Για το 1913 οι οθωμανικές δυνάμεις εμφανίζονται ανά τομέα, γιατί οι πηγές δεν δίνουν τη διάταξή τους. Η βουλγαρική πίσω γραμμή ακολουθεί τη ρωσική Βικιπαίδεια (Καρατζάκιοϊ–Τσιφλίκκιοϊ–Ακαλάν–σταθμός Καμπάκτσα και Καντίκιοϊ–Αράπ Τεπέ). Η αριστερή της πτέρυγα φτάνει ως το Ορμανλί, όπως σε μια υποσημείωση της ίδιας πηγής, που την περνά από τα υψώματα του Καλφάκιοϊ και του Γκιοκτσεαλή. Το οθωμανικό μέτωπο του Φεβρουαρίου χαράσσεται σχηματικά από τα χωριά που η ίδια πηγή δείχνει σε οθωμανικά χέρια τον Μάρτιο (Ιντζεγκίζ, Ελμπασάν, Σουργκιούνκιοϊ, Επιβάτες). Αποκλίσεις: η βουλγαρική δύναμη στην πρώτη μάχη δίνεται 176.400 (κάρτα) ή περίπου 118.000 (βουλγαρική Βικιπαίδεια) και η οθωμανική 140.571 (κάρτα) ή 138.176 (τουρκική Βικιπαίδεια). Οι οθωμανικές απώλειες είναι 5.000–10.000 κατά τον Erickson· ο Ashmead-Bartlett μεταφέρει την οθωμανική ανακοίνωση για 700. Για την αντεπίθεση της 17ης Μαρτίου, η αγγλική Βικιπαίδεια (θωρηκτό Μπαρμπαρός) γράφει ότι κέρδισε περίπου 1.500 μ. πριν την απωθήσει η 1η Ταξιαρχία της 1ης Μεραρχίας, ενώ η ρωσική ότι τη σταμάτησαν οι εφεδρείες της 6ης Μεραρχίας. Η τουρκική Βικιπαίδεια αναφέρει τον τορπιλισμό του καταδρομικού Χαμιδιέ, που όμως έγινε έξω από τη Βάρνα, και δεν περιλήφθηκε. Η απόσταση των 30 χλμ. μετριέται σε ευθεία από τη γραμμή ως τα τείχη. Η ξενάγηση γράφει «περίπου πενήντα χιλιόμετρα», όσο περίπου απέχει η πόλη της Τσατάλτζας από το κέντρο οδικώς. Ο Ναζίμ και ο Σάβοφ στο βαγόνι-εστιατόριο: λεζάντα φωτογραφίας στον Lionel James. Ο αριθμός των 7 αξιωματικών και 157 ανδρών της Αλάνιας και των περίπου 400 νεκρών του 29ου Συντάγματος προέρχεται από την τουρκική Βικιπαίδεια.",
  "roster": {
   "tr_hq": {
-   "full_el": "Στρατηγείο της Στρατιάς της Τσατάλτζας",
-   "parent_el": "Ανώτατη Διοίκηση του οθωμανικού στρατού· ο Ναζίμ πασάς ήταν ταυτόχρονα υπουργός Στρατιωτικών και αναπληρωτής αρχιστράτηγος.",
-   "commander_el": "Ναζίμ πασάς, υπουργός Στρατιωτικών και αρχιστράτηγος, ως τη δολοφονία του στις 10 Ιανουαρίου 1913· στη συνέχεια ο Αχμέτ Αμπούκ πασάς",
-   "strength_el": "Περίπου 140.000 άνδρες (140.571 ή 138.176 κατά τις πηγές) και 316 πυροβόλα τον Νοέμβριο του 1912.",
-   "origin_el": "Συγκροτήθηκε από τα σώματα που υποχώρησαν μετά το Λουλέ Μπουργκάς, ενισχυμένα με εφεδρικές μεραρχίες· το στρατηγείο βρισκόταν στο Χαντίμκιοϊ.",
-   "role_el": "Απέκρουσε τη βουλγαρική έφοδο της 4ης–5ης Νοεμβρίου 1912 και κράτησε τη γραμμή ως το τέλος του πολέμου· τον Ιανουάριο του 1913 έκανε επίθεση καθήλωσης."
+   "full_en": "Headquarters of the Çatalca Army",
+   "parent_en": "High Command of the Ottoman army; Nazım Pasha was at the same time Minister of War and deputy commander-in-chief.",
+   "commander_en": "Nazım Pasha, Minister of War and commander-in-chief, until his assassination on 10 January 1913; thereafter Ahmed Abuk Pasha",
+   "strength_en": "About 140,000 men (140,571 or 138,176 according to the sources) and 316 guns in November 1912.",
+   "origin_en": "Formed from the corps that retreated after Lule Burgas, reinforced with reserve divisions; the headquarters was at Hadımköy.",
+   "role_en": "Repulsed the Bulgarian assault of 4–5 November 1912 and held the line until the end of the war; in January 1913 it made a holding attack."
   },
   "tr_c1": {
-   "full_el": "1ο Σώμα Στρατού",
-   "parent_el": "Στρατιά της Τσατάλτζας",
-   "commander_el": "Ομέρ Γιαβέρ πασάς",
-   "strength_el": "2η και 3η Μεραρχία και το Απόσπασμα της Νότιας Πτέρυγας.",
-   "origin_el": "Ανασυντάχθηκε μετά το Λουλέ Μπουργκάς και κράτησε τον νότιο τομέα της γραμμής, ως τη λίμνη Μπουγιούκ Τσεκμετζέ.",
-   "role_el": "Στις 4 Νοεμβρίου, με τη στήριξη των θωρηκτών από τον κόλπο, καθήλωσε την 1η βουλγαρική Μεραρχία και το απόγευμα αντεπιτέθηκε."
+   "full_en": "1st Army Corps",
+   "parent_en": "Çatalca Army",
+   "commander_en": "Ömer Yaver Pasha",
+   "strength_en": "2nd and 3rd Divisions and the Southern Wing Detachment.",
+   "origin_en": "Reorganised after Lule Burgas and held the southern sector of the line, as far as Lake Büyükçekmece.",
+   "role_en": "On 4 November, with the support of the battleships from the bay, it pinned down the 1st Bulgarian Division and in the afternoon counter-attacked."
   },
   "tr_c2": {
-   "full_el": "2ο Σώμα Στρατού",
-   "parent_el": "Στρατιά της Τσατάλτζας",
-   "commander_el": "Χαμντί πασάς",
-   "strength_el": "4η, 5η και 12η Μεραρχία και το 10ο Σύνταγμα Ιππικού.",
-   "origin_el": "Συγκροτήθηκε από σώματα που υποχώρησαν μετά το Λουλέ Μπουργκάς και κράτησε το κέντρο της γραμμής, γύρω από τα οχυρά Χαμιδιέ και Μαχμουντιγιέ.",
-   "role_el": "Απέκρουσε την 6η και την 1η βουλγαρική Μεραρχία στις 4–5 Νοεμβρίου και αντεπιτέθηκε επανειλημμένα προς το Εζετίν."
+   "full_en": "2nd Army Corps",
+   "parent_en": "Çatalca Army",
+   "commander_en": "Hamdi Pasha",
+   "strength_en": "4th, 5th and 12th Divisions and the 10th Cavalry Regiment.",
+   "origin_en": "Formed from corps that retreated after Lule Burgas and held the centre of the line, around the Hamidiye and Mahmudiye forts.",
+   "role_en": "Repulsed the 6th and 1st Bulgarian Divisions on 4–5 November and counter-attacked repeatedly towards İzzettin."
   },
   "tr_c3": {
-   "full_el": "3ο Σώμα Στρατού",
-   "parent_el": "Στρατιά της Τσατάλτζας",
-   "commander_el": "Υποστράτηγος Μαχμούτ Μουχτάρ πασάς ως τις 5 Νοεμβρίου, όταν τραυματίστηκε· μετά ο Αχμέτ Αμπούκ πασάς",
-   "strength_el": "7η, 8η και 9η Μεραρχία· στο βόρειο άκρο το Απόσπασμα της Βόρειας Πτέρυγας του ταγματάρχη Ότο φον Λόσοφ.",
-   "origin_el": "Υποχώρησε με τάξη από το Μπουνάρ Χισάρ μέσω Σαράι και κράτησε τον βόρειο τομέα της γραμμής, ως τη λίμνη Δέρκου.",
-   "role_el": "Δέχτηκε την κύρια βουλγαρική επίθεση. Το πρωί της 5ης Νοεμβρίου ξαναπήρε την Ιλερί Ταμπιά με αντεπίθεση που οδήγησε ο ίδιος ο Μαχμούτ Μουχτάρ, ο οποίος τραυματίστηκε."
+   "full_en": "3rd Army Corps",
+   "parent_en": "Çatalca Army",
+   "commander_en": "Major General Mahmud Muhtar Pasha until 5 November, when he was wounded; afterwards Ahmed Abuk Pasha",
+   "strength_en": "7th, 8th and 9th Divisions; at the northern end the Northern Wing Detachment of Major Otto von Lossow.",
+   "origin_en": "Retreated in good order from Pınarhisar by way of Saray and held the northern sector of the line, as far as Lake Terkos.",
+   "role_en": "Received the main Bulgarian attack. On the morning of 5 November it retook İleri Tabya in a counter-attack led by Mahmud Muhtar himself, who was wounded."
   },
   "tr_res": {
-   "full_el": "Εφεδρικά σώματα της Στρατιάς της Τσατάλτζας",
-   "parent_el": "Στρατιά της Τσατάλτζας",
-   "commander_el": "Τον Νοέμβριο του 1912: το 1ο Εφεδρικό Σώμα ο αντιστράτηγος Αχμέτ Αμπούκ πασάς, το 2ο ο υποστράτηγος Τσουρούκσουλου Μαχμούτ πασάς, το 3ο ο αντιστράτηγος Ιζέτ Φουάτ πασάς.",
-   "strength_el": "Τρία εφεδρικά σώματα: η 29η Μεραρχία με τις εφεδρικές Ερεγλί και Καισάρειας· η 30ή με τις εφεδρικές Αμάσειας, Γιοζγκάτ και Σαμψούντας· οι εφεδρικές Σελιμιγιέ, Φατίχ και Αφιόν.",
-   "origin_el": "Μεραρχίες εφέδρων, πολλές από τη Μικρά Ασία, που μαζεύτηκαν πίσω από τη γραμμή μετά την υποχώρηση από τη Θράκη.",
-   "role_el": "Έμειναν πίσω από τη γραμμή ως εφεδρεία της στρατιάς."
+   "full_en": "Reserve corps of the Çatalca Army",
+   "parent_en": "Çatalca Army",
+   "commander_en": "In November 1912: the 1st Reserve Corps under Lieutenant General Ahmed Abuk Pasha, the 2nd under Major General Çürüksulu Mahmud Pasha, the 3rd under Lieutenant General İzzet Fuad Pasha.",
+   "strength_en": "Three reserve corps: the 29th Division with the Ereğli and Kayseri reserve divisions; the 30th with the Amasya, Yozgat and Samsun reserve divisions; the Selimiye, Fatih and Afyon reserve divisions.",
+   "origin_en": "Divisions of reservists, many from Asia Minor, gathered behind the line after the retreat from Thrace.",
+   "role_en": "Remained behind the line as the army reserve."
   },
   "tr_bahceis": {
-   "parent_el": "νότιος τομέας (1ο Σώμα)",
-   "strength_el": "Όπως τα άλλα έργα της κύριας γραμμής, μόνο μερικά παλιά πυροβόλα Κρουπ· λίγο πριν από τη μάχη σε πολλά έργα στήθηκε και πεδινό πυροβολικό (κατά τον Άσμιντ-Μπάρτλετ).",
-   "origin_el": "Ένα από τα έργα της γραμμής της Τσατάλτζας, που χτίζονταν από το 1878· από τα 37 προπύργια του αρχικού σχεδίου χτίστηκαν 21.",
-   "role_el": "Στις 4 Νοεμβρίου, μαζί με τη Γκιούρ Ταμπιά και τα Χαμιδιέ, καθήλωσε με διασταυρούμενα πυρά την 1η βουλγαρική Μεραρχία."
+   "parent_en": "southern sector (1st Corps)",
+   "strength_en": "Like the other works of the main line, only a few old Krupp guns; shortly before the battle field artillery was also set up in many works (according to Ashmead-Bartlett).",
+   "origin_en": "One of the works of the Çatalca line, which had been building since 1878; of the 37 bastions of the original plan 21 were built.",
+   "role_en": "On 4 November, together with Gür Tabya and the Hamidiyes, it pinned down the 1st Bulgarian Division with crossfire."
   },
   "tr_ahmet": {
-   "parent_el": "νότιος τομέας (1ο Σώμα)",
-   "strength_el": "Όπως τα άλλα έργα της κύριας γραμμής, μόνο μερικά παλιά πυροβόλα Κρουπ· λίγο πριν από τη μάχη σε πολλά έργα στήθηκε και πεδινό πυροβολικό (κατά τον Άσμιντ-Μπάρτλετ).",
-   "origin_el": "Ένα από τα έργα της γραμμής της Τσατάλτζας, που χτίζονταν από το 1878· από τα 37 προπύργια του αρχικού σχεδίου χτίστηκαν 21.",
-   "role_el": "Από εδώ αντεπιτέθηκε το 1ο Σώμα στις 4 Νοεμβρίου· τη νύχτα της 5ης μια ταξιαρχία της Σόφιας έφτασε 600–700 βήματα από αυτό, χωρίς να το πάρει."
+   "parent_en": "southern sector (1st Corps)",
+   "strength_en": "Like the other works of the main line, only a few old Krupp guns; shortly before the battle field artillery was also set up in many works (according to Ashmead-Bartlett).",
+   "origin_en": "One of the works of the Çatalca line, which had been building since 1878; of the 37 bastions of the original plan 21 were built.",
+   "role_en": "From here the 1st Corps counter-attacked on 4 November; on the night of the 5th a Sofia brigade got to within 600–700 paces of it, without taking it."
   },
   "tr_hamidiye": {
-   "parent_el": "κέντρο (2ο Σώμα)",
-   "strength_el": "Δίδυμα έργα· στην κορυφογραμμή τους τρεις πυροβολαρχίες, μία βόρεια και δύο οβιδοβόλων νότια (κατά τον Χοχβέχτερ, 2 Νοεμβρίου 1912).",
-   "origin_el": "Ένα από τα έργα της γραμμής της Τσατάλτζας, που χτίζονταν από το 1878· από τα 37 προπύργια του αρχικού σχεδίου χτίστηκαν 21.",
-   "role_el": "Η 6η βουλγαρική Μεραρχία έφτασε στις 4 Νοεμβρίου 600–700 βήματα από αυτά· τα πυρά τους χτυπούσαν και την 1η Μεραρχία. Δεν έπεσαν."
+   "parent_en": "centre (2nd Corps)",
+   "strength_en": "Twin works; on their ridge three batteries, one to the north and two of howitzers to the south (according to Hochwächter, 2 November 1912).",
+   "origin_en": "One of the works of the Çatalca line, which had been building since 1878; of the 37 bastions of the original plan 21 were built.",
+   "role_en": "The 6th Bulgarian Division got to within 600–700 paces of them on 4 November; their fire also struck the 1st Division. They did not fall."
   },
   "tr_mahmudiye": {
-   "parent_el": "κέντρο (2ο Σώμα)",
-   "strength_el": "Δύο πυροβολαρχίες και μία εφεδρική κοντά στο παλιό οχυρό, που χτυπούσαν την κοιλάδα του Νακκάσκιοϊ, και χαρακώματα πεζικού στις πλαγιές (κατά τον Χοχβέχτερ, 2 Νοεμβρίου 1912).",
-   "origin_el": "Ένα από τα έργα της γραμμής της Τσατάλτζας, που χτίζονταν από το 1878· από τα 37 προπύργια του αρχικού σχεδίου χτίστηκαν 21.",
-   "role_el": "Στόχος της 6ης και της 1ης Μεραρχίας στις 5 Νοεμβρίου· στον άξονα Χαμιδιέ–Μαχμουντιγιέ πίεσε τελευταίος ο Κουτιντσέφ, πριν σταματήσει."
+   "parent_en": "centre (2nd Corps)",
+   "strength_en": "Two batteries and one reserve battery near the old fort, which swept the Nakkaşköy valley, and infantry trenches on the slopes (according to Hochwächter, 2 November 1912).",
+   "origin_en": "One of the works of the Çatalca line, which had been building since 1878; of the 37 bastions of the original plan 21 were built.",
+   "role_en": "Objective of the 6th and 1st Divisions on 5 November; it was on the Hamidiye–Mahmudiye axis that Kutinchev pressed last, before halting."
   },
   "tr_kurtdere": {
-   "parent_el": "κέντρο (2ο Σώμα)",
-   "origin_el": "Ένα από τα έργα της γραμμής της Τσατάλτζας, που χτίζονταν από το 1878· από τα 37 προπύργια του αρχικού σχεδίου χτίστηκαν 21."
+   "parent_en": "centre (2nd Corps)",
+   "origin_en": "One of the works of the Çatalca line, which had been building since 1878; of the 37 bastions of the original plan 21 were built."
   },
   "tr_gazibayir": {
-   "parent_el": "κέντρο (2ο Σώμα), στο δεξί του άκρο",
-   "origin_el": "Ένα από τα έργα της γραμμής της Τσατάλτζας, που χτίζονταν από το 1878· από τα 37 προπύργια του αρχικού σχεδίου χτίστηκαν 21."
+   "parent_en": "centre (2nd Corps), at its right end",
+   "origin_en": "One of the works of the Çatalca line, which had been building since 1878; of the 37 bastions of the original plan 21 were built."
   },
   "tr_ileri": {
-   "full_el": "Ιλερί Ταμπιά, προκεχωρημένο έργο στο ύψωμα Κιζιλτζαλί",
-   "parent_el": "βόρειος τομέας (3ο Σώμα)",
-   "strength_el": "Φρουρά ένα τάγμα εφέδρων της Αλάνιας.",
-   "origin_el": "Προκεχωρημένο έργο της βόρειας πτέρυγας, μπροστά από την κύρια γραμμή των οχυρών.",
-   "role_el": "Τη νύχτα της 5ης Νοεμβρίου το κατέλαβε το 29ο Σύνταγμα και σκοτώθηκαν 7 αξιωματικοί και 157 άνδρες της φρουράς· με το φως το 25ο και το 26ο οθωμανικό Σύνταγμα το ξαναπήραν."
+   "full_en": "İleri Tabya, advanced work on Kızılcalı height",
+   "parent_en": "northern sector (3rd Corps)",
+   "strength_en": "Garrison of one Alanya reserve battalion.",
+   "origin_en": "Advanced work of the northern wing, in front of the main line of forts.",
+   "role_en": "On the night of 5 November the 29th Regiment captured it and 7 officers and 157 men of the garrison were killed; when it grew light the 25th and 26th Ottoman Regiments retook it."
   },
   "bg_3div": {
-   "full_el": "3η Πεζική Βαλκανική Μεραρχία",
-   "parent_el": "3η Στρατιά (αντιστράτηγος Ράντκο Δημητρίεφ)",
-   "commander_el": "Υποστράτηγος Ιβάν Σαράφοφ",
-   "strength_el": "Στην επιστράτευση 36.036 άνδρες και 72 πυροβόλα· στην Τσατάλτζα αποδεκατισμένη από τη χολέρα.",
-   "origin_el": "Έδρα ειρήνης το Σλίβεν. Μετά το Λουλέ Μπουργκάς προχώρησε ανατολικά και από το Ακαλάν έφτασε στο βόρειο άκρο του μετώπου.",
-   "role_el": "Έκανε την κύρια επίθεση στη βόρεια πτέρυγα: στις 4 Νοεμβρίου πήρε το Λαζάρκιοϊ και στις 5, ενισχυμένη με ταξιαρχίες της 5ης και της 4ης, προχώρησε περίπου 4 χλμ. προς τη λίμνη Δέρκου."
+   "full_en": "3rd Balkan Infantry Division",
+   "parent_en": "3rd Army (Lieutenant General Radko Dimitriev)",
+   "commander_en": "Major General Ivan Sarafov",
+   "strength_en": "36,036 men and 72 guns at mobilisation; at Çatalca decimated by cholera.",
+   "origin_en": "Peacetime headquarters Sliven. After Lule Burgas it advanced eastwards and from Akalan reached the northern end of the front.",
+   "role_en": "Made the main attack on the northern wing: on 4 November it took Lazarköy and on the 5th, reinforced with brigades of the 5th and 4th, advanced about 4 km towards Lake Terkos."
   },
   "bg_9div": {
-   "full_el": "9η Πεζική Μεραρχία Πλέβνας",
-   "parent_el": "3η Στρατιά",
-   "commander_el": "Υποστράτηγος Ραντόι Σιράκοφ",
-   "strength_el": "Τρεις ταξιαρχίες στην επιστράτευση.",
-   "origin_el": "Έδρα ειρήνης η Πλέβνα. Πολέμησε πρώτα με τη 2η Στρατιά γύρω από την Αδριανούπολη και μεταφέρθηκε στην 3η Στρατιά για την Τσατάλτζα.",
-   "role_el": "Στις 4 Νοεμβρίου το 4ο Σύνταγμά της πήρε ένα έργο κοντά στο Τσανάκτσα, αλλά η μεραρχία σταμάτησε μπροστά στα οχυρά. Τον Μάρτιο του 1913 η 2η Ταξιαρχία της πήρε τα υψώματα του Γενίκιοϊ και το Τσατάλ Τεπέ."
+   "full_en": "9th Pleven Infantry Division",
+   "parent_en": "3rd Army",
+   "commander_en": "Major General Radoy Sirakov",
+   "strength_en": "Three brigades at mobilisation.",
+   "origin_en": "Peacetime headquarters Pleven. Fought first with the 2nd Army around Adrianople and was transferred to the 3rd Army for Çatalca.",
+   "role_en": "On 4 November its 4th Regiment took a work near Çanakça, but the division stopped in front of the forts. In March 1913 its 2nd Brigade took the Yeniköy heights and Çatal Tepe."
   },
   "bg_6div": {
-   "full_el": "6η Πεζική Μεραρχία Βιδινίου",
-   "parent_el": "1η Στρατιά",
-   "commander_el": "Υποστράτηγος Πραβοσλάβ Τένεφ",
-   "strength_el": "Δύο ταξιαρχίες· στην επιστράτευση 346 αξιωματικοί και 23.256 άνδρες, 36 πυροβόλα.",
-   "origin_el": "Έδρα ειρήνης η Βράτσα. Μετά το Λουλέ Μπουργκάς πολέμησε με την 1η Στρατιά και έφτασε από το Ιντζεγκίζ στο κέντρο του μετώπου.",
-   "role_el": "Στις 4 Νοεμβρίου πέρασε το ρέμα και έφτασε 600–700 βήματα από τα Χαμιδιέ, χωρίς να τα πάρει. Τον Μάρτιο του 1913 οι εφεδρείες της σταμάτησαν την οθωμανική αντεπίθεση προς το Κουμπουργάζ."
+   "full_en": "6th Vidin Infantry Division",
+   "parent_en": "1st Army",
+   "commander_en": "Major General Pravoslav Tenev",
+   "strength_en": "Two brigades; at mobilisation 346 officers and 23,256 men, 36 guns.",
+   "origin_en": "Peacetime headquarters Vratsa. After Lule Burgas it fought with the 1st Army and arrived from İnceğiz at the centre of the front.",
+   "role_en": "On 4 November it crossed the stream and got to within 600–700 paces of the Hamidiyes, without taking them. In March 1913 its reserves stopped the Ottoman counter-attack towards Kumburgaz."
   },
   "bg_1div": {
-   "full_el": "1η Πεζική Μεραρχία Σόφιας",
-   "parent_el": "1η Στρατιά",
-   "commander_el": "Υποστράτηγος Στέφαν Τόσεφ",
-   "strength_el": "Στην επιστράτευση 374 αξιωματικοί και 24.567 άνδρες, 60 πυροβόλα.",
-   "origin_el": "Έδρα ειρήνης η Σόφια. Μετά το Λουλέ Μπουργκάς προχώρησε από το Ελμπασάν μέσω Τσατάλτζας ως τον σταθμό, στο νότιο τμήμα του μετώπου.",
-   "role_el": "Στις 4–5 Νοεμβρίου χτύπησε προς τη Μπαχτσεΐς και τα γειτονικά οχυρά και καθηλώθηκε από διασταυρούμενα πυρά. Τον Μάρτιο του 1913 πήρε τους Επιβάτες, το Ιντζεγκίζ και τα υψώματα δυτικά της Τσατάλτζας."
+   "full_en": "1st Sofia Infantry Division",
+   "parent_en": "1st Army",
+   "commander_en": "Major General Stefan Toshev",
+   "strength_en": "At mobilisation 374 officers and 24,567 men, 60 guns.",
+   "origin_en": "Peacetime headquarters Sofia. After Lule Burgas it advanced from Elbasan by way of Çatalca to the station, in the southern part of the front.",
+   "role_en": "On 4–5 November it struck towards Bahçeis and the neighbouring forts and was pinned down by crossfire. In March 1913 it took Epivates, İnceğiz and the heights west of Çatalca."
   },
   "bg_10div": {
-   "full_el": "10η Μικτή Πεζική Μεραρχία",
-   "parent_el": "1η Στρατιά",
-   "commander_el": "Υποστράτηγος Στόγιου Μπραντιστίλοφ",
-   "strength_el": "Δύο ταξιαρχίες, 16 τάγματα στην επιστράτευση· τον Ιανουάριο του 1913 με τρεις ταξιαρχίες της 4ης και της 9ης δίπλα της.",
-   "origin_el": "Συγκροτήθηκε στην επιστράτευση από ταξιαρχίες της 1ης και της 6ης Μεραρχίας· μετά το Λουλέ Μπουργκάς προχώρησε κατά μήκος της Προποντίδας ως το Αρναούτκιοϊ.",
-   "role_el": "Κρατούσε τη ζώνη δυτικά της λίμνης Μπουγιούκ Τσεκμετζέ. Στις 24 Ιανουαρίου 1913 διασπάστηκε δίπλα στη λίμνη και στις 27 άφησε το Αρναούτκιοϊ."
+   "full_en": "10th Composite Infantry Division",
+   "parent_en": "1st Army",
+   "commander_en": "Major General Stoyu Bradistilov",
+   "strength_en": "Two brigades, 16 battalions at mobilisation; in January 1913 with three brigades of the 4th and 9th beside it.",
+   "origin_en": "Formed at mobilisation from brigades of the 1st and 6th Divisions; after Lule Burgas it advanced along the Sea of Marmara as far as Arnavutköy.",
+   "role_en": "Held the zone west of Lake Büyükçekmece. On 24 January 1913 it was broken through beside the lake and on the 27th it left Arnavutköy."
   },
   "tr_fleet": {
-   "full_el": "Θωρηκτά Μπαρμπαρός Χαϊρεντίν και Μεσουντιέ",
-   "parent_el": "Οθωμανικός στόλος· στην αρχή του πολέμου το Μπαρμπαρός ανήκε στον Στόλο του Βοσπόρου (πλοίαρχος Ταχίρ μπέης) και το Μεσουντιέ στον Στόλο των Δαρδανελλίων.",
-   "commander_el": "Κυβερνήτες στην αρχή του πολέμου: του Μπαρμπαρός Χαϊρεντίν ο πλωτάρχης Ενβέρ Χακκί εφέντης, του Μεσουντιέ ο πλωτάρχης Τεβφίκ μπέης, που διοικούσε και τον Στόλο των Δαρδανελλίων.",
-   "strength_el": "Το Μπαρμπαρός Χαϊρεντίν με έξι πυροβόλα των 28 εκ.· το Μεσουντιέ με δώδεκα των 15 εκ., ενώ τα βαριά πυροβόλα των πυργίσκων του ήταν ξύλινα ομοιώματα.",
-   "origin_el": "Το Μπαρμπαρός ήταν το γερμανικό Κουρφίρστ Φρίντριχ Βίλχελμ, αγορασμένο το 1910· το Μεσουντιέ, βρετανικό του 1874–75, είχε ανακατασκευαστεί στη Γένοβα. Ήρθαν στον κόλπο στις 2 Νοεμβρίου.",
-   "role_el": "Στις 4 Νοεμβρίου έβαλαν με παρατηρητές στην ξηρά για να στηρίξουν το 1ο Σώμα· η σκόπευση ήταν κακή, αλλά ανέβασαν το ηθικό των αμυνομένων."
+   "full_en": "Battleships Barbaros Hayreddin and Mesudiye",
+   "parent_en": "Ottoman fleet; at the start of the war the Barbaros belonged to the Bosphorus Fleet (Captain Tahir Bey) and the Mesudiye to the Dardanelles Fleet.",
+   "commander_en": "Commanding officers at the start of the war: of the Barbaros Hayreddin Lieutenant Commander Enver Hakkı Efendi, of the Mesudiye Lieutenant Commander Tevfik Bey, who also commanded the Dardanelles Fleet.",
+   "strength_en": "The Barbaros Hayreddin with six 28 cm guns; the Mesudiye with twelve of 15 cm, while the heavy guns of its turrets were wooden dummies.",
+   "origin_en": "The Barbaros was the German Kurfürst Friedrich Wilhelm, bought in 1910; the Mesudiye, a British ship of 1874–75, had been rebuilt in Genoa. They came to the bay on 2 November.",
+   "role_en": "On 4 November they fired with observers ashore to support the 1st Corps; the gunnery was poor, but they raised the morale of the defenders."
   },
   "tr_ships_bs": {
-   "full_el": "Οθωμανικά πλοία στον Εύξεινο",
-   "parent_el": "Οθωμανικός στόλος",
-   "strength_el": "Κατά μία πηγή το θωρηκτό Τουργκούτ Ρέις, με έξι πυροβόλα των 28 εκ., που στήριζε από τα βόρεια το 3ο Σώμα· άλλες πηγές δεν κατονομάζουν τα πλοία.",
-   "origin_el": "Πολεμικά πλοία που κάλυπταν το βόρειο άκρο της γραμμής, στην ακτή του Ευξείνου.",
-   "role_el": "Κάλυπταν με τα πυροβόλα τους το σημείο όπου η βόρεια πτέρυγα ακουμπούσε στη θάλασσα."
+   "full_en": "Ottoman ships in the Black Sea",
+   "parent_en": "Ottoman fleet",
+   "strength_en": "According to one source the battleship Turgut Reis, with six 28 cm guns, which supported the 3rd Corps from the north; other sources do not name the ships.",
+   "origin_en": "Warships covering the northern end of the line, on the Black Sea coast.",
+   "role_en": "Covered with their guns the point where the northern wing rested on the sea."
   },
   "bg_5div": {
-   "full_el": "5η Πεζική Μεραρχία Δούναβη",
-   "parent_el": "3η Στρατιά",
-   "commander_el": "Υποστράτηγος Πάβελ Χρίστοφ",
-   "strength_el": "Στην επιστράτευση 25 τάγματα και 15 πυροβολαρχίες· 498 αξιωματικοί, 30.221 υπαξιωματικοί και στρατιώτες, 24 πολυβόλα και 72 πυροβόλα.",
-   "origin_el": "Έδρα ειρήνης το Ρούσε. Μετά τις βαριές απώλειες στο Μπουνάρ Χισάρ έμεινε σε δεύτερη γραμμή, στο Ακαλάν.",
-   "role_el": "Στις 5 Νοεμβρίου ταξιαρχίες της ενίσχυσαν την 3η Μεραρχία στην προέλαση προς τη λίμνη Δέρκου."
+   "full_en": "5th Danube Infantry Division",
+   "parent_en": "3rd Army",
+   "commander_en": "Major General Pavel Hristov",
+   "strength_en": "At mobilisation 25 battalions and 15 batteries; 498 officers, 30,221 non-commissioned officers and men, 24 machine guns and 72 guns.",
+   "origin_en": "Peacetime headquarters Ruse. After the heavy losses at Pınarhisar it remained in second line, at Akalan.",
+   "role_en": "On 5 November brigades of it reinforced the 3rd Division in the advance towards Lake Terkos."
   },
   "bg_4div": {
-   "full_el": "4η Πεζική Μεραρχία Πρεσλάβου",
-   "parent_el": "3η Στρατιά",
-   "commander_el": "Υποστράτηγος Κλίμεντ Μποϊαντζίεφ",
-   "strength_el": "Στην επιστράτευση 572 αξιωματικοί, 35.930 υπαξιωματικοί και στρατιώτες, 24 πολυβόλα και 72 πυροβόλα.",
-   "origin_el": "Έδρα ειρήνης το Σούμεν. Μετά το Λουλέ Μπουργκάς έμεινε σε δεύτερη γραμμή, στο Γκιοκτσεαλή.",
-   "role_el": "Στις 5 Νοεμβρίου ταξιαρχίες της ενίσχυσαν την 3η Μεραρχία. Τον Ιανουάριο του 1913 κρατούσε τη βόρεια πτέρυγα και στις 28 Ιανουαρίου πέρασε στη δεύτερη, οχυρωμένη γραμμή."
+   "full_en": "4th Preslav Infantry Division",
+   "parent_en": "3rd Army",
+   "commander_en": "Major General Kliment Boyadzhiev",
+   "strength_en": "At mobilisation 572 officers, 35,930 non-commissioned officers and men, 24 machine guns and 72 guns.",
+   "origin_en": "Peacetime headquarters Shumen. After Lule Burgas it remained in second line, at Gökçeali.",
+   "role_en": "On 5 November brigades of it reinforced the 3rd Division. In January 1913 it held the northern wing and on 28 January moved to the second, fortified line."
   },
   "bg_art": {
-   "full_el": "Βουλγαρικό πυροβολικό του μετώπου της Τσατάλτζας",
-   "parent_el": "1η και 3η Στρατιά, υπό την ενιαία διοίκηση του Ράντκο Δημητρίεφ",
-   "strength_el": "Περίπου 462 πυροβόλα σε όλο το μέτωπο, με λίγο βαρύ πυροβολικό.",
-   "origin_el": "Οι πυροβολαρχίες των μεραρχιών, που στήθηκαν 4–6 χλμ. πίσω από το μέτωπο.",
-   "role_el": "Στις 4 Νοεμβρίου το οθωμανικό πυροβολικό, με μεγαλύτερο βεληνεκές, πήρε το πάνω χέρι."
+   "full_en": "Bulgarian artillery of the Çatalca front",
+   "parent_en": "1st and 3rd Armies, under the unified command of Radko Dimitriev",
+   "strength_en": "About 462 guns along the whole front, with little heavy artillery.",
+   "origin_en": "The divisional batteries, which were set up 4–6 km behind the front.",
+   "role_en": "On 4 November the Ottoman artillery, with a longer range, gained the upper hand."
   },
   "bg_29reg": {
-   "full_el": "29ο Πεζικό Σύνταγμα Γιάμπολ",
-   "parent_el": "2η Ταξιαρχία, 3η Μεραρχία",
-   "commander_el": "Συνταγματάρχης Κράστιου Ζλάταρεφ, που τραυματίστηκε στις 5 Νοεμβρίου",
-   "strength_el": "4 τάγματα· στην επιστράτευση 53 αξιωματικοί, 4.479 υπαξιωματικοί και στρατιώτες και 4 πολυβόλα.",
-   "origin_el": "Έδρα ειρήνης το Γιάμπολ· πολέμησε με την 3η Μεραρχία από την αρχή του πολέμου.",
-   "role_el": "Τη νύχτα της 5ης Νοεμβρίου πήρε την Ιλερί Ταμπιά και προχώρησε περίπου 500 μ. μέσα στη γραμμή· αβοήθητο, εκδιώχθηκε με το φως και έχασε περίπου 400 νεκρούς."
+   "full_en": "29th Yambol Infantry Regiment",
+   "parent_en": "2nd Brigade, 3rd Division",
+   "commander_en": "Colonel Krastyu Zlatarev, who was wounded on 5 November",
+   "strength_en": "4 battalions; at mobilisation 53 officers, 4,479 non-commissioned officers and men and 4 machine guns.",
+   "origin_en": "Peacetime headquarters Yambol; fought with the 3rd Division from the start of the war.",
+   "role_en": "On the night of 5 November it took İleri Tabya and advanced about 500 m into the line; unsupported, it was driven out when it grew light and lost about 400 dead."
   },
   "tr_n": {
-   "full_el": "Οθωμανικά τμήματα του βόρειου τομέα",
-   "parent_el": "Στρατιά της Τσατάλτζας (Αχμέτ Αμπούκ πασάς)",
-   "strength_el": "Κατά μια κατανομή των αρχών του 1913, το 3ο Σώμα με την 7η, την 8η και την 9η Μεραρχία και το απόσπασμα του Ντενιζλί του φον Λόσοφ: 1.325 αξιωματικοί, 35.767 άνδρες, 146 πυροβόλα.",
-   "origin_el": "Το 3ο Σώμα κρατούσε τον βόρειο τομέα, ως τη λίμνη Δέρκου, από τον Νοέμβριο του 1912.",
-   "role_el": "Στις 23 Ιανουαρίου 1913 χτύπησαν τη βόρεια πτέρυγα και έφτασαν ως τα υψώματα του Γενίκιοϊ· τον Μάρτιο τα έχασαν μαζί με το Τσατάλ Τεπέ μπροστά στην 9η Μεραρχία."
+   "full_en": "Ottoman units of the northern sector",
+   "parent_en": "Çatalca Army (Ahmed Abuk Pasha)",
+   "strength_en": "According to one distribution of early 1913, the 3rd Corps with the 7th, 8th and 9th Divisions and von Lossow's Denizli detachment: 1,325 officers, 35,767 men, 146 guns.",
+   "origin_en": "The 3rd Corps held the northern sector, as far as Lake Terkos, from November 1912.",
+   "role_en": "On 23 January 1913 they struck the northern wing and reached as far as the Yeniköy heights; in March they lost them together with Çatal Tepe to the 9th Division."
   },
   "tr_c": {
-   "full_el": "Οθωμανικά τμήματα του κέντρου",
-   "parent_el": "Στρατιά της Τσατάλτζας (Αχμέτ Αμπούκ πασάς)",
-   "commander_el": "Αντιστράτηγος Χαμντί πασάς, που διοικούσε το 2ο Σώμα ήδη τον Νοέμβριο του 1912.",
-   "strength_el": "Κατά μια κατανομή των αρχών του 1913, το 2ο Σώμα με την 4η, την 5η και τη 12η Μεραρχία: 1.024 αξιωματικοί, 38.533 άνδρες, 112 πυροβόλα.",
-   "origin_el": "Το 2ο Σώμα κρατούσε το κέντρο της γραμμής, από τα Χαμιδιέ ως το Γαζή Μπαΐρ, από τον Νοέμβριο του 1912.",
-   "role_el": "Τον Ιανουάριο του 1913 προχώρησαν ως την Τσατάλτζα· στις 11–13 Μαρτίου την εγκατέλειψαν και συμπτύχθηκαν πίσω από τον Καρασού."
+   "full_en": "Ottoman units of the centre",
+   "parent_en": "Çatalca Army (Ahmed Abuk Pasha)",
+   "commander_en": "Lieutenant General Hamdi Pasha, who commanded the 2nd Corps already in November 1912.",
+   "strength_en": "According to one distribution of early 1913, the 2nd Corps with the 4th, 5th and 12th Divisions: 1,024 officers, 38,533 men, 112 guns.",
+   "origin_en": "The 2nd Corps held the centre of the line, from the Hamidiyes to Gazi Bayır, from November 1912.",
+   "role_en": "In January 1913 they advanced as far as Çatalca; on 11–13 March they abandoned it and fell back behind the Karasu."
   },
   "tr_s": {
-   "full_el": "Οθωμανικά τμήματα του νότιου τομέα",
-   "parent_el": "Στρατιά της Τσατάλτζας (Αχμέτ Αμπούκ πασάς)",
-   "commander_el": "Υποστράτηγος Χασάν Ιζέτ πασάς, αναπληρωτής διοικητής του 1ου Σώματος από τις 8 Ιανουαρίου 1913· στις 21 Φεβρουαρίου μετατέθηκε στην 18η Μεραρχία.",
-   "strength_el": "Κατά μια κατανομή των αρχών του 1913, το 1ο Σώμα με τη 2η και την 3η Μεραρχία και το απόσπασμα του Μπουγιούκ Τσεκμετζέ: 835 αξιωματικοί, 27.987 άνδρες, 83 πυροβόλα. Στις 12 Μαρτίου η αριστερή πτέρυγα είχε το 1ο Σώμα (2η Μεραρχία, εφεδρική Φατίχ) και το 10ο (4η και 31η Μεραρχία, εφεδρική Αμάσειας, ανεξάρτητη ταξιαρχία ιππικού).",
-   "origin_el": "Το 1ο Σώμα κρατούσε τον νότιο τομέα, από τη λίμνη Μπουγιούκ Τσεκμετζέ, από τον Νοέμβριο του 1912· τον Μάρτιο του 1913 η αριστερή πτέρυγα ενισχύθηκε με το 10ο Σώμα.",
-   "role_el": "Στις 24 Ιανουαρίου 1913 διέσπασαν τη 10η Μεραρχία δίπλα στη λίμνη και έστησαν προγεφύρωμα στο Αρναούτκιοϊ· τον Μάρτιο υποχώρησαν σε αυτό και στις 17–18 αντεπιτέθηκαν προς το Κουμπουργάζ."
+   "full_en": "Ottoman units of the southern sector",
+   "parent_en": "Çatalca Army (Ahmed Abuk Pasha)",
+   "commander_en": "Major General Hasan İzzet Pasha, deputy commander of the 1st Corps from 8 January 1913; on 21 February he was transferred to the 18th Division.",
+   "strength_en": "According to one distribution of early 1913, the 1st Corps with the 2nd and 3rd Divisions and the Büyükçekmece detachment: 835 officers, 27,987 men, 83 guns. On 12 March the left wing had the 1st Corps (2nd Division, Fatih reserve division) and the 10th (4th and 31st Divisions, Amasya reserve division, independent cavalry brigade).",
+   "origin_en": "The 1st Corps held the southern sector, from Lake Büyükçekmece, from November 1912; in March 1913 the left wing was reinforced with the 10th Corps.",
+   "role_en": "On 24 January 1913 they broke through the 10th Division beside the lake and established a bridgehead at Arnavutköy; in March they retreated into it and on 17–18 counter-attacked towards Kumburgaz."
   },
   "tr_fleet13": {
-   "full_el": "Θωρηκτά Μπαρμπαρός Χαϊρεντίν και Τουργκούτ Ρέις",
-   "parent_el": "Μεραρχία Θωρηκτών του οθωμανικού στόλου, που συγκροτήθηκε στις αρχές Δεκεμβρίου 1912 υπό τον πλοίαρχο Ραμίζ μπέη, με ναυαρχίδα το Μπαρμπαρός.",
-   "strength_el": "Έξι πυροβόλα των 28 εκ. το καθένα.",
-   "origin_el": "Δύο αδελφά θωρηκτά γερμανικής κατασκευής, αγορασμένα το 1910· έβαλλαν από την Προποντίδα, ανοιχτά του Κουμπουργάζ.",
-   "role_el": "Στις 13 Μαρτίου 1913 έβαλλαν κατά της 1ης Μεραρχίας και βοήθησαν να ανακοπεί η 2η Ταξιαρχία της· στις 15 Μαρτίου χτύπησαν από τη θάλασσα το 37ο Σύνταγμα στο Αρναούτκιοϊ."
+   "full_en": "Battleships Barbaros Hayreddin and Turgut Reis",
+   "parent_en": "Battleship Division of the Ottoman fleet, formed in early December 1912 under Captain Ramiz Bey, with the Barbaros as flagship.",
+   "strength_en": "Six 28 cm guns each.",
+   "origin_en": "Two sister battleships of German build, bought in 1910; they fired from the Sea of Marmara, off Kumburgaz.",
+   "role_en": "On 13 March 1913 they fired on the 1st Division and helped to check its 2nd Brigade; on 15 March they struck the 37th Regiment at Arnavutköy from the sea."
   },
   "bg_1div_s": {
-   "full_el": "Νότια πτέρυγα της 1ης Μεραρχίας Σόφιας",
-   "parent_el": "1η Μεραρχία",
-   "strength_el": "Σε αυτήν πολεμούσε η 2η Ταξιαρχία, με το 37ο και το 38ο Σύνταγμα (4.902 και 4.729 άνδρες στη συγκρότησή τους, τον Σεπτέμβριο του 1912). Όλη η μεραρχία είχε στις 21 Ιανουαρίου 1913 362 αξιωματικούς, 22.050 υπαξιωματικούς και στρατιώτες, 16 πολυβόλα και 62 πυροβόλα.",
-   "origin_el": "Τμήμα της 1ης Μεραρχίας, με έδρα ειρήνης τη Σόφια· η 2η Ταξιαρχία της είχε έδρα το Κιουστεντίλ και τα δύο συντάγματά της συγκροτήθηκαν τον Σεπτέμβριο του 1912, το 37ο στη Σόφια και το 38ο στο Ορχανιέ.",
-   "role_el": "Στις 11–13 Μαρτίου 1913 προχώρησε κατά μήκος της ακτής από το Αράπ Τεπέ ως το Κουμπουργάζ· εκεί τα πυρά των θωρηκτών βοήθησαν να ανακοπεί η 2η Ταξιαρχία της μεραρχίας."
+   "full_en": "Southern wing of the 1st Sofia Division",
+   "parent_en": "1st Division",
+   "strength_en": "In it fought the 2nd Brigade, with the 37th and 38th Regiments (4,902 and 4,729 men at their formation, in September 1912). The whole division had on 21 January 1913 362 officers, 22,050 non-commissioned officers and men, 16 machine guns and 62 guns.",
+   "origin_en": "Part of the 1st Division, with peacetime headquarters at Sofia; its 2nd Brigade was headquartered at Kyustendil and its two regiments were formed in September 1912, the 37th at Sofia and the 38th at Orhanie.",
+   "role_en": "On 11–13 March 1913 it advanced along the coast from Arap Tepe to Kumburgaz; there the fire of the battleships helped to check the division's 2nd Brigade."
   },
   "tr_c10": {
-   "full_el": "10ο Σώμα Στρατού",
-   "parent_el": "Αριστερή πτέρυγα της Στρατιάς της Τσατάλτζας, μαζί με το 1ο Σώμα (κατανομή της 12ης Μαρτίου 1913)",
-   "commander_el": "Χουρσίτ πασάς (στην απόβαση του Σαρκιοΐ, τον Ιανουάριο του 1913)",
-   "strength_el": "Η 31η και η 32η Μεραρχία.",
-   "origin_el": "Μετά την αποτυχημένη απόβαση στο Σαρκιοΐ (26–29 Ιανουαρίου 1913) επιβιβάστηκε ξανά και αργότερα μεταφέρθηκε στο προγεφύρωμα του Μπουγιούκ Τσεκμετζέ.",
-   "role_el": "Τον Μάρτιο ενίσχυσε τα έργα του Αρναούτκιοϊ, όπου απέκρουσε το 37ο Σύνταγμα, και στις 17–18 Μαρτίου πήρε μέρος στην αντεπίθεση προς το Κουμπουργάζ."
+   "full_en": "10th Army Corps",
+   "parent_en": "Left wing of the Çatalca Army, together with the 1st Corps (distribution of 12 March 1913)",
+   "commander_en": "Hurşid Pasha (at the Şarköy landing, in January 1913)",
+   "strength_en": "The 31st and 32nd Divisions.",
+   "origin_en": "After the failed landing at Şarköy (26–29 January 1913) it re-embarked and was later moved to the Büyükçekmece bridgehead.",
+   "role_en": "In March it reinforced the works of Arnavutköy, where it repulsed the 37th Regiment, and on 17–18 March took part in the counter-attack towards Kumburgaz."
   },
   "bg_37reg": {
-   "full_el": "37ο Πεζικό Σύνταγμα",
-   "parent_el": "2η Ταξιαρχία, 1η Μεραρχία",
-   "commander_el": "Συνταγματάρχης Στέφαν Παναγιότοφ (κατά τον βουλγαρικό εγκυκλοπαιδικό οδηγό)",
-   "strength_el": "4.902 αξιωματικοί, υπαξιωματικοί και στρατιώτες και 4 πολυβόλα στη συγκρότησή του, τον Σεπτέμβριο του 1912.",
-   "origin_el": "Σύνταγμα της 1ης Μεραρχίας Σόφιας, στη νότια πτέρυγα του μετώπου.",
-   "role_el": "Τη νύχτα της 15ης Μαρτίου 1913 πήρε μέρος των έργων του Αρναούτκιοϊ, αλλά έμεινε αβοήθητο· με πυρά από τρεις πλευρές και από τη θάλασσα έχασε σχεδόν το ένα τέταρτο της δύναμής του."
+   "full_en": "37th Infantry Regiment",
+   "parent_en": "2nd Brigade, 1st Division",
+   "commander_en": "Colonel Stefan Panayotov (according to the Bulgarian encyclopaedic guide)",
+   "strength_en": "4,902 officers, non-commissioned officers and men and 4 machine guns at its formation, in September 1912.",
+   "origin_en": "Regiment of the 1st Sofia Division, on the southern wing of the front.",
+   "role_en": "On the night of 15 March 1913 it took part of the Arnavutköy works, but was left unsupported; under fire from three sides and from the sea it lost almost a quarter of its strength."
   }
  }
 }

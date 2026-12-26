@@ -1,6 +1,6 @@
 /* visits.js (3.31): what visitors open, counted with Vercel Web Analytics (no cookies, nothing about the person).
    The script exists only on Vercel, so it is asked for only over https; the local copy counts nothing.
-   Besides the page view, three events, each with one name in Greek:
+   Besides the page view, three events, each with one name:
      Place        {place}    a place's page (a town, river, mountain, island, sea, state), from anywhere
      Battle page  {battle}   the page of an event that has a battle card
      Battle story {battle}   the battle step by step (tours.js startTour)
@@ -18,8 +18,8 @@ function visitCount(name, key, value){
   VISITS.seen.add(k);
   window.va('event', {name, data: {[key]: String(value).slice(0, 120)}});
 }
-// a battle by its story's short name («Μπιζάνι»), so its page and its story share one name; without a story, its title
-const visitStory = t => String(t.title_el || t.id).split(':')[0].trim();
+// a battle by its story's short name ("Bizani"), so its page and its story share one name; without a story, its title
+const visitStory = t => String(t.title_en || t.id).split(':')[0].trim();
 function visitBattle(key){
   const t = typeof BS !== 'undefined' && BS.list.find(q => q.card_id === key);
   return t ? visitStory(t) : evById[key] ? evTitle(evById[key]) : key;

@@ -72,7 +72,7 @@
 #placeList .pl-imp{display:inline-flex;gap:2px;align-items:flex-end;height:12px}
 #placeList .pl-imp b{width:3px;background:var(--line-2);border-radius:1px}
 #placeList .pl-imp b.on{background:var(--text-3)}
-/* the events badge: "N γεγ."; rows without one keep their pips in the same column */
+/* the events badge: "N ev."; rows without one keep their pips in the same column */
 #placeList .nev{min-width:52px;height:22px;display:inline-flex;align-items:center;justify-content:center;padding:0 8px;border-radius:var(--r-pill);
   background:var(--surface-3);font:600 11.5px/1 var(--font);font-style:normal;color:var(--text-2);white-space:nowrap;font-variant-numeric:tabular-nums}
 #placeList .pl.sel .nev{background:var(--surface)}

@@ -1,8 +1,8 @@
 {
  "id": "lule_burgas",
- "title_el": "Λουλέ Μπουργκάς–Μπουνάρ Χισάρ: η μεγάλη μάχη της Θράκης",
- "subtitle_el": "Ανατολική Θράκη · 15–20 Οκτωβρίου 1912",
- "cover_el": "Μία εβδομάδα μετά τις Σαράντα Εκκλησιές, περίπου 108.000 Βούλγαροι της 1ης και της 3ης Στρατιάς χτύπησαν περίπου 130.000 Οθωμανούς σε μέτωπο σχεδόν 50 χλμ., από το Λουλέ Μπουργκάς ως το Μπουνάρ Χισάρ και το Σογουτζάκ. Ενώ στον βορρά η 2η Ανατολική Στρατιά πίεζε το βουλγαρικό αριστερό, στον νότο η 1η κατέρρευσε. Στην πιο αιματηρή μάχη του Α΄ Βαλκανικού Πολέμου ο οθωμανικός στρατός έχασε όλη την Ανατολική Θράκη εκτός από την Αδριανούπολη και κατέφυγε στις γραμμές της Τσατάλτζας.",
+ "title_en": "Lule Burgas–Pınarhisar: the great battle of Thrace",
+ "subtitle_en": "Eastern Thrace · 15–20 October 1912",
+ "cover_en": "A week after Kirk Kilisse, about 108,000 Bulgarians of the 1st and 3rd Armies struck about 130,000 Ottomans on a front of almost 50 km, from Lule Burgas to Pınarhisar and Soğucak. While in the north the 2nd Eastern Army pressed the Bulgarian left, in the south the 1st collapsed. In the bloodiest battle of the First Balkan War the Ottoman army lost all of Eastern Thrace except Adrianople and took refuge in the Çatalca lines.",
  "war": 1,
  "event_ids": [
   "w1_lule_burgas"
@@ -12,19 +12,19 @@
  "sides": [
   {
    "key": "bulgarian",
-   "name_el": "1η και 3η βουλγαρική Στρατιά",
-   "commander_el": "Στρατηγός Ράντκο Δημητρίεφ (και Βασίλ Κουτίντσεφ)"
+   "name_en": "Bulgarian 1st and 3rd Armies",
+   "commander_en": "General Radko Dimitriev (and Vasil Kutinchev)"
   },
   {
    "key": "turkish",
-   "name_el": "1η και 2η οθωμανική Ανατολική Στρατιά",
-   "commander_el": "Αμπντουλάχ πασάς"
+   "name_en": "Ottoman 1st and 2nd Eastern Armies",
+   "commander_en": "Abdullah Pasha"
   }
  ],
  "places": [
   {
    "id": "kirklareli",
-   "name_el": "Σαράντα Εκκλησιές (Κιρκ Κιλισέ)",
+   "name_en": "Kirk Kilisse (Kırk Kilise)",
    "kind": "town",
    "lon": 27.2236,
    "lat": 41.737,
@@ -32,7 +32,7 @@
   },
   {
    "id": "babaeski",
-   "name_el": "Μπαμπαέσκι",
+   "name_en": "Babaeski",
    "kind": "town",
    "lon": 27.0918,
    "lat": 41.4303,
@@ -40,15 +40,16 @@
   },
   {
    "id": "luleburgaz",
-   "name_el": "Λουλέ Μπουργκάς",
+   "name_en": "Lule Burgas",
    "kind": "town",
    "lon": 27.3555,
    "lat": 41.4041,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 517
   },
   {
    "id": "lb_station",
-   "name_el": "Σταθμός Λουλέ Μπουργκάς",
+   "name_en": "Lule Burgas Station",
    "kind": "rail",
    "lon": 27.3325,
    "lat": 41.3554,
@@ -56,7 +57,7 @@
   },
   {
    "id": "ergene",
-   "name_el": "π. Εργίνης",
+   "name_en": "R. Ergene",
    "kind": "river",
    "lon": 27.3709,
    "lat": 41.3582,
@@ -64,16 +65,16 @@
   },
   {
    "id": "lb_heights",
-   "name_el": "Υψώματα ανατολικά του Λουλέ Μπουργκάς",
+   "name_en": "Heights east of Lule Burgas",
    "kind": "hill",
    "lon": 27.4,
    "lat": 41.385,
-   "src": "εκτίμηση από Ashmead-Bartlett (θέσεις του Δ΄ Σώματος)",
+   "src": "estimate from Ashmead-Bartlett (positions of IV Corps)",
    "approx": true
   },
   {
    "id": "celaliye",
-   "name_el": "Τζελαλιγιέ",
+   "name_en": "Celaliye",
    "kind": "village",
    "lon": 27.366,
    "lat": 41.5282,
@@ -81,7 +82,7 @@
   },
   {
    "id": "ceylankoy",
-   "name_el": "Τζεϊλάνκιοϊ",
+   "name_en": "Ceylanköy",
    "kind": "village",
    "lon": 27.4323,
    "lat": 41.552,
@@ -89,7 +90,7 @@
   },
   {
    "id": "turgutbey",
-   "name_el": "Τουρκμπέη (Τουργκούτμπεϊ)",
+   "name_en": "Türkbey (Turgutbey)",
    "kind": "village",
    "lon": 27.3888,
    "lat": 41.4591,
@@ -97,7 +98,7 @@
   },
   {
    "id": "umurca",
-   "name_el": "Ούμουρτζα",
+   "name_en": "Umurca",
    "kind": "village",
    "lon": 27.4348,
    "lat": 41.4287,
@@ -105,7 +106,7 @@
   },
   {
    "id": "karaagac",
-   "name_el": "Καραγάτς",
+   "name_en": "Karaağaç",
    "kind": "village",
    "lon": 27.4768,
    "lat": 41.5121,
@@ -113,16 +114,16 @@
   },
   {
    "id": "karaagac_heights",
-   "name_el": "Υψώματα ανατολικά του Καραγάτς",
+   "name_en": "Heights east of Karaağaç",
    "kind": "hill",
    "lon": 27.5133,
    "lat": 41.5174,
-   "src": "osm (Göldere Sırtı)· ταύτιση κατά προσέγγιση",
+   "src": "osm (Göldere Sırtı); approximate identification",
    "approx": true
   },
   {
    "id": "sakizkoy",
-   "name_el": "Σατίκιοϊ (Σακίζκιοϊ)",
+   "name_en": "Satıköy (Sakızköy)",
    "kind": "village",
    "lon": 27.472,
    "lat": 41.4383,
@@ -130,7 +131,7 @@
   },
   {
    "id": "ahmetbey",
-   "name_el": "Αχμέτμπεϊ",
+   "name_en": "Ahmetbey",
    "kind": "village",
    "lon": 27.5855,
    "lat": 41.4406,
@@ -138,7 +139,7 @@
   },
   {
    "id": "evrensekiz",
-   "name_el": "Εβρένσεκιζ",
+   "name_en": "Evrensekiz",
    "kind": "village",
    "lon": 27.4925,
    "lat": 41.3734,
@@ -146,7 +147,7 @@
   },
   {
    "id": "pasakoy",
-   "name_el": "Πασάκιοϊ",
+   "name_en": "Paşaköy",
    "kind": "village",
    "lon": 27.6164,
    "lat": 41.3896,
@@ -154,7 +155,7 @@
   },
   {
    "id": "buyukkaristiran",
-   "name_el": "Καριστιράν",
+   "name_en": "Karıştıran",
    "kind": "town",
    "lon": 27.543,
    "lat": 41.3003,
@@ -162,15 +163,16 @@
   },
   {
    "id": "pinarhisar",
-   "name_el": "Μπουνάρ Χισάρ",
+   "name_en": "Pınarhisar",
    "kind": "town",
    "lon": 27.5158,
    "lat": 41.6255,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 513
   },
   {
    "id": "erenler",
-   "name_el": "Ερενλέρ",
+   "name_en": "Erenler",
    "kind": "village",
    "lon": 27.5699,
    "lat": 41.6282,
@@ -178,7 +180,7 @@
   },
   {
    "id": "poyrali",
-   "name_el": "Ποϊραλί",
+   "name_en": "Poyralı",
    "kind": "village",
    "lon": 27.5962,
    "lat": 41.626,
@@ -186,7 +188,7 @@
   },
   {
    "id": "sogucak",
-   "name_el": "Σογουτζάκ",
+   "name_en": "Soğucak",
    "kind": "village",
    "lon": 27.6565,
    "lat": 41.6409,
@@ -194,7 +196,7 @@
   },
   {
    "id": "evrencik",
-   "name_el": "Εβρεντζίκ",
+   "name_en": "Evrencik",
    "kind": "village",
    "lon": 27.7127,
    "lat": 41.6505,
@@ -202,7 +204,7 @@
   },
   {
    "id": "cevizkoy",
-   "name_el": "Τσονγκαρά (Τζεβίζκιοϊ)",
+   "name_en": "Çongara (Cevizköy)",
    "kind": "village",
    "lon": 27.5936,
    "lat": 41.5473,
@@ -210,7 +212,7 @@
   },
   {
    "id": "topcukoy",
-   "name_el": "Τοπτσούκιοϊ",
+   "name_en": "Topçuköy",
    "kind": "village",
    "lon": 27.6868,
    "lat": 41.5146,
@@ -218,7 +220,7 @@
   },
   {
    "id": "musellim",
-   "name_el": "Μουσελίμ",
+   "name_en": "Müsellim",
    "kind": "village",
    "lon": 27.7536,
    "lat": 41.4877,
@@ -226,15 +228,16 @@
   },
   {
    "id": "vize",
-   "name_el": "Βιζύη",
+   "name_en": "Vize",
    "kind": "town",
    "lon": 27.767,
    "lat": 41.5729,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 514
   },
   {
    "id": "sinanli",
-   "name_el": "Σινανλί",
+   "name_en": "Sinanlı",
    "kind": "village",
    "lon": 27.7696,
    "lat": 41.3902,
@@ -242,7 +245,7 @@
   },
   {
    "id": "karamehmet",
-   "name_el": "Καραμεχμέτ",
+   "name_en": "Karamehmet",
    "kind": "village",
    "lon": 27.7877,
    "lat": 41.3051,
@@ -250,7 +253,7 @@
   },
   {
    "id": "saray",
-   "name_el": "Σαράι",
+   "name_en": "Saray",
    "kind": "town",
    "lon": 27.9214,
    "lat": 41.4427,
@@ -258,7 +261,7 @@
   },
   {
    "id": "corlu",
-   "name_el": "Τσορλού",
+   "name_en": "Çorlu",
    "kind": "town",
    "lon": 27.8041,
    "lat": 41.1591,
@@ -266,24 +269,25 @@
   },
   {
    "id": "catalca",
-   "name_el": "Τσατάλτζα",
+   "name_en": "Çatalca",
    "kind": "town",
    "lon": 28.4605,
    "lat": 41.1437,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 518
   }
  ],
  "steps": [
   {
    "date_os": "1912-10-14",
-   "time_el": "13–14 Οκτωβρίου",
-   "title_el": "Ο δρόμος προς το Λουλέ Μπουργκάς",
-   "text_el": "Μετά τη νίκη στις Σαράντα Εκκλησιές οι Βούλγαροι στάθηκαν δύο-τρεις μέρες και έχασαν την επαφή με τον εχθρό. Το βράδυ της 13ης Οκτωβρίου η Οδηγία αρ. 5 έστειλε την 1η Στρατιά του Κουτίντσεφ στη γραμμή Μπαμπαέσκι–Λουλέ Μπουργκάς και την 3η του Δημητρίεφ να υπερφαλαγγίσει το οθωμανικό δεξιό. Από τις 14 οι μεραρχίες κατέβηκαν νότια μέσα στη λάσπη· το βουλγαρικό ιππικό κρατούσε ήδη το Μπαμπαέσκι από τις 12. Απέναντι ο Ναζίμ πασάς αποφάσισε να δώσει μάχη εδώ αντί να υποχωρήσει πίσω από τον Εργίνη: η 1η Ανατολική Στρατιά (Α΄, Β΄ και Δ΄ Σώμα) πιάστηκε στη γραμμή Λουλέ Μπουργκάς–Τουρκμπέη–Καραγάτς, ενώ η 2η του Χαμντί πασά (Γ΄, ΙΖ΄ και ΙΗ΄ Σώμα) μαζευόταν γύρω από τη Βιζύη.",
+   "time_en": "13–14 October",
+   "title_en": "The road to Lule Burgas",
+   "text_en": "After the victory at Kirk Kilisse the Bulgarians halted for two or three days and lost contact with the enemy. On the evening of 13 October Directive No. 5 sent Kutinchev's 1st Army to the Babaeski–Lule Burgas line and Dimitriev's 3rd to outflank the Ottoman right. From the 14th the divisions moved south through the mud; the Bulgarian cavalry had already held Babaeski since the 12th. On the other side Nazım Pasha decided to give battle here instead of withdrawing behind the Ergene: the 1st Eastern Army (I, II and IV Corps) was deployed on the Lule Burgas–Türkbey–Karaağaç line, while Hamdi Pasha's 2nd (III, XVII and XVIII Corps) was gathering around Vize.",
    "units": [
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.42,
@@ -293,7 +297,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.36,
@@ -303,7 +307,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.3,
@@ -313,7 +317,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "babaeski",
@@ -322,7 +326,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.13,
@@ -332,7 +336,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μερ. Ιππικού",
+     "name_en": "Cav. Div.",
      "type": "cavalry",
      "echelon": "division",
      "lon": 27.2,
@@ -342,7 +346,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "name_en": "Abdullah HQ",
      "type": "hq",
      "echelon": "army",
      "at": "corlu",
@@ -351,7 +355,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "luleburgaz",
@@ -360,7 +364,7 @@
     {
      "id": "tr_cav",
      "side": "turkish",
-     "name_el": "Ιππικό Σαλίχ πασά",
+     "name_en": "Salih Pasha's Cav.",
      "type": "cavalry",
      "echelon": "division",
      "at": "lb_station",
@@ -369,7 +373,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "turgutbey",
@@ -378,7 +382,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "karaagac_heights",
@@ -387,7 +391,7 @@
     {
      "id": "tr_3corps",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα",
+     "name_en": "III Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "vize",
@@ -396,7 +400,7 @@
     {
      "id": "tr_17corps",
      "side": "turkish",
-     "name_el": "ΙΖ΄ Σώμα",
+     "name_en": "XVII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.8,
@@ -406,7 +410,7 @@
     {
      "id": "tr_18corps",
      "side": "turkish",
-     "name_el": "ΙΗ΄ Σώμα",
+     "name_en": "XVIII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.86,
@@ -433,7 +437,7 @@
        41.6255
       ]
      ],
-     "desc_el": "Από τις 14 Οκτωβρίου η 5η Μεραρχία κατέβηκε μέσα στη λάσπη από τις Σαράντα Εκκλησιές ως το Μπουνάρ Χισάρ, στο αριστερό της 3ης Στρατιάς."
+     "desc_en": "From 14 October the 5th Division came down through the mud from Kirk Kilisse to Pınarhisar, on the left of the 3rd Army."
     },
     {
      "unit": "bg_4div",
@@ -453,7 +457,7 @@
        41.552
       ]
      ],
-     "desc_el": "Η 4η Μεραρχία κατέβηκε νότια από τις Σαράντα Εκκλησιές προς το Τζεϊλάνκιοϊ, απέναντι από το Καραγάτς."
+     "desc_en": "The 4th Division came south from Kirk Kilisse towards Ceylanköy, facing Karaağaç."
     },
     {
      "unit": "bg_6div",
@@ -473,7 +477,7 @@
        41.5282
       ]
      ],
-     "desc_el": "Η 6η Μεραρχία βάδισε από τις Σαράντα Εκκλησιές νότια ως το Τζελαλιγιέ, στο δεξί της 3ης Στρατιάς."
+     "desc_en": "The 6th Division marched south from Kirk Kilisse to Celaliye, on the right of the 3rd Army."
     },
     {
      "unit": "bg_1div",
@@ -489,7 +493,7 @@
        41.42
       ]
      ],
-     "desc_el": "Σύμφωνα με την Οδηγία αρ. 5 η 1η Μεραρχία ξεκίνησε από το Μπαμπαέσκι στον δρόμο του Λουλέ Μπουργκάς."
+     "desc_en": "In accordance with Directive No. 5 the 1st Division set out from Babaeski on the road to Lule Burgas."
     },
     {
      "unit": "bg_cav",
@@ -505,7 +509,7 @@
        41.39
       ]
      ],
-     "desc_el": "Από το Μπαμπαέσκι, που κρατούσε από τις 12 Οκτωβρίου, το ιππικό πίεσε προς τον σταθμό του Λουλέ Μπουργκάς, που φύλαγε το οθωμανικό ιππικό."
+     "desc_en": "From Babaeski, which it had held since 12 October, the cavalry pressed towards Lule Burgas station, which the Ottoman cavalry was guarding."
     },
     {
      "unit": "tr_17corps",
@@ -525,7 +529,7 @@
        41.48
       ]
      ],
-     "desc_el": "Το ΙΖ΄ Σώμα, με εφέδρους από τη Μικρά Ασία, προχώρησε από την περιοχή του Σαράι μέσω Μουσελίμ προς το Τοπτσούκιοϊ, για να ενωθεί με τη 2η Ανατολική Στρατιά."
+     "desc_en": "The XVII Corps, with reservists from Asia Minor, advanced from the Saray area via Müsellim towards Topçuköy, to join the 2nd Eastern Army."
     },
     {
      "unit": "tr_18corps",
@@ -545,7 +549,7 @@
        41.5729
       ]
      ],
-     "desc_el": "Το ΙΗ΄ Σώμα ξεκίνησε από το Σαράι προς τη Βιζύη, όπου μαζευόταν η 2η Ανατολική Στρατιά του Χαμντί πασά."
+     "desc_en": "The XVIII Corps set out from Saray towards Vize, where Hamdi Pasha's 2nd Eastern Army was gathering."
     }
    ],
    "lines": [
@@ -599,14 +603,14 @@
   },
   {
    "date_os": "1912-10-15",
-   "time_el": "15 Οκτωβρίου",
-   "title_el": "Οι δύο στρατοί αντιμέτωποι",
-   "text_el": "Στις 15 Οκτωβρίου το βουλγαρικό πεζικό έφτασε μπροστά στην οθωμανική γραμμή, ύστερα από πορεία δύο-τριών ημερών στη λάσπη. Η 3η Στρατιά παρατάχθηκε με την 5η Μεραρχία (Δούναβη) αριστερά στο Μπουνάρ Χισάρ, την 4η (Πρεσλάβου) στο κέντρο απέναντι από το Καραγάτς και την 6η (Βιδινίου) δεξιά, απέναντι από το Τουρκμπέη και το Λουλέ Μπουργκάς· η 1η Στρατιά ερχόταν από το Μπαμπαέσκι. Η 1η Ανατολική Στρατιά, περίπου 65.000 άνδρες, είχε το Δ΄ Σώμα του Αμπούκ πασά στο Λουλέ Μπουργκάς, το Α΄ στο Τουρκμπέη και το Β΄ στον λόφο ανατολικά του Καραγάτς, όπου έγιναν οι πρώτες αψιμαχίες. Ο Αμπντουλάχ πασάς έφυγε βιαστικά για το Σατίκιοϊ, χωρίς καν τις αποσκευές του.",
+   "time_en": "15 October",
+   "title_en": "The two armies face to face",
+   "text_en": "On 15 October the Bulgarian infantry arrived in front of the Ottoman line, after a march of two or three days through the mud. The 3rd Army deployed with the 5th (Danube) Division on the left at Pınarhisar, the 4th (Preslav) in the centre facing Karaağaç and the 6th (Vidin) on the right, facing Türkbey and Lule Burgas; the 1st Army was coming up from Babaeski. The 1st Eastern Army, about 65,000 men, had Abuk Pasha's IV Corps at Lule Burgas, the I at Türkbey and the II on the hill east of Karaağaç, where the first skirmishes took place. Abdullah Pasha left in haste for Satıköy, without even his baggage.",
    "units": [
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "pinarhisar",
@@ -615,7 +619,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "ceylankoy",
@@ -624,7 +628,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "celaliye",
@@ -633,7 +637,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.24,
@@ -643,7 +647,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.22,
@@ -653,7 +657,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μερ. Ιππικού",
+     "name_en": "Cav. Div.",
      "type": "cavalry",
      "echelon": "division",
      "lon": 27.26,
@@ -663,7 +667,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "name_en": "Abdullah HQ",
      "type": "hq",
      "echelon": "army",
      "at": "sakizkoy",
@@ -672,7 +676,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "luleburgaz",
@@ -681,7 +685,7 @@
     {
      "id": "tr_cav",
      "side": "turkish",
-     "name_el": "Ιππικό Σαλίχ πασά",
+     "name_en": "Salih Pasha's Cav.",
      "type": "cavalry",
      "echelon": "division",
      "at": "lb_station",
@@ -690,7 +694,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "turgutbey",
@@ -699,7 +703,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "karaagac_heights",
@@ -708,7 +712,7 @@
     {
      "id": "tr_3corps",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα",
+     "name_en": "III Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "vize",
@@ -717,7 +721,7 @@
     {
      "id": "tr_17corps",
      "side": "turkish",
-     "name_el": "ΙΖ΄ Σώμα",
+     "name_en": "XVII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.73,
@@ -727,7 +731,7 @@
     {
      "id": "tr_18corps",
      "side": "turkish",
-     "name_el": "ΙΗ΄ Σώμα",
+     "name_en": "XVIII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.81,
@@ -750,7 +754,7 @@
        41.42
       ]
      ],
-     "desc_el": "Η 1η Μεραρχία συνέχισε από το Μπαμπαέσκι προς το Λουλέ Μπουργκάς, ύστερα από δύο-τρεις μέρες πορεία στη λάσπη."
+     "desc_en": "The 1st Division continued from Babaeski towards Lule Burgas, after two or three days' march through the mud."
     },
     {
      "unit": "bg_10div",
@@ -766,7 +770,7 @@
        41.38
       ]
      ],
-     "desc_el": "Η 10η Μεραρχία ακολούθησε από το Μπαμπαέσκι νοτιότερα, προς τον σιδηροδρομικό σταθμό του Λουλέ Μπουργκάς."
+     "desc_en": "The 10th Division followed from Babaeski further south, towards Lule Burgas railway station."
     },
     {
      "unit": "tr_hq",
@@ -786,7 +790,7 @@
        41.4383
       ]
      ],
-     "desc_el": "Ο Αμπντουλάχ πασάς έφυγε βιαστικά από το Τσορλού μέσω Καριστιράν για το Σατίκιοϊ, χωρίς καν τις αποσκευές του."
+     "desc_en": "Abdullah Pasha left in haste from Çorlu via Karıştıran for Satıköy, without even his baggage."
     },
     {
      "unit": "bg_4div",
@@ -796,7 +800,7 @@
       "ceylankoy",
       "karaagac"
      ],
-     "desc_el": "Οι εμπροσθοφυλακές της 4ης Μεραρχίας πλησίασαν από το Τζεϊλάνκιοϊ το Καραγάτς, όπου έγιναν οι πρώτες αψιμαχίες με το Β΄ Σώμα."
+     "desc_en": "The advance guards of the 4th Division approached Karaağaç from Ceylanköy, where the first skirmishes with the II Corps took place."
     }
    ],
    "lines": [
@@ -862,13 +866,13 @@
   {
    "date_os": "1912-10-16",
    "time": "14:00",
-   "title_el": "Η λόγχη στο Καραγάτς, η σημαία στο Λουλέ Μπουργκάς",
-   "text_el": "Το πρωί της 16ης Οκτωβρίου, μέσα στη βροχή, το βουλγαρικό πυροβολικό άνοιξε πυρ σε όλο το μέτωπο και η 3η Στρατιά επιτέθηκε. Η 4η Μεραρχία πέρασε τις απότομες όχθες του ρέματος του Καραγάτς και κατέλαβε με τη λόγχη τις πυροβολαρχίες στα υψώματα γύρω από το χωριό: πήρε 36 πυροβόλα, με βαριές απώλειες, αλλά το Β΄ Σώμα κράτησε ανατολικότερα. Δεξιά, η 1η Ταξιαρχία της 6ης Μεραρχίας κατέβηκε από τους λόφους βόρεια του Λουλέ Μπουργκάς· γύρω στις 2 το μεσημέρι η οθωμανική οπισθοφυλακή έμεινε χωρίς φυσίγγια και οι Βούλγαροι ύψωσαν σημαία στο τζαμί. Το ιππικό του Σαλίχ πασά, περίπου 800 άνδρες, έχασε 150 υπερασπίζοντας τον σταθμό. Στο νοτιοδυτικό άκρο έφτασε η 10η Μεραρχία της 1ης Στρατιάς.",
+   "title_en": "The bayonet at Karaağaç, the flag at Lule Burgas",
+   "text_en": "On the morning of 16 October, in the rain, the Bulgarian artillery opened fire along the whole front and the 3rd Army attacked. The 4th Division crossed the steep banks of the Karaağaç stream and captured with the bayonet the batteries on the heights around the village: it took 36 guns, with heavy losses, but the II Corps held further east. On the right, the 1st Brigade of the 6th Division came down from the hills north of Lule Burgas; at around 2 in the afternoon the Ottoman rearguard ran out of cartridges and the Bulgarians raised a flag on the mosque. Salih Pasha's cavalry, about 800 men, lost 150 defending the station. At the south-western end the 10th Division of the 1st Army arrived.",
    "units": [
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.585,
@@ -878,7 +882,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "karaagac",
@@ -887,7 +891,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.385,
@@ -897,7 +901,7 @@
     {
      "id": "bg_6_1",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 6ης Μερ.",
+     "name_en": "1st Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "luleburgaz",
@@ -906,7 +910,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.25,
@@ -916,7 +920,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.29,
@@ -926,7 +930,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μερ. Ιππικού",
+     "name_en": "Cav. Div.",
      "type": "cavalry",
      "echelon": "division",
      "lon": 27.3,
@@ -936,7 +940,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "name_en": "Abdullah HQ",
      "type": "hq",
      "echelon": "army",
      "at": "sakizkoy",
@@ -945,7 +949,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "lb_heights",
@@ -954,7 +958,7 @@
     {
      "id": "tr_cav",
      "side": "turkish",
-     "name_el": "Ιππικό Σαλίχ πασά",
+     "name_en": "Salih Pasha's Cav.",
      "type": "cavalry",
      "echelon": "division",
      "at": "lb_station",
@@ -963,7 +967,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "turgutbey",
@@ -972,7 +976,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "karaagac_heights",
@@ -981,7 +985,7 @@
     {
      "id": "tr_3corps",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα",
+     "name_en": "III Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.7,
@@ -991,7 +995,7 @@
     {
      "id": "tr_17corps",
      "side": "turkish",
-     "name_el": "ΙΖ΄ Σώμα",
+     "name_en": "XVII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.71,
@@ -1001,7 +1005,7 @@
     {
      "id": "tr_18corps",
      "side": "turkish",
-     "name_el": "ΙΗ΄ Σώμα",
+     "name_en": "XVIII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.77,
@@ -1018,7 +1022,7 @@
       "ceylankoy",
       "karaagac"
      ],
-     "desc_el": "Το πρωί της 16ης, μέσα στη βροχή, η 4η Μεραρχία πέρασε τις απότομες όχθες του ρέματος και πήρε με τη λόγχη τις πυροβολαρχίες γύρω από το Καραγάτς, με 36 πυροβόλα."
+     "desc_en": "On the morning of the 16th, in the rain, the 4th Division crossed the steep banks of the stream and took with the bayonet the batteries around Karaağaç, with 36 guns."
     },
     {
      "unit": "bg_6_1",
@@ -1034,7 +1038,7 @@
        41.4041
       ]
      ],
-     "desc_el": "Η 1η Ταξιαρχία της 6ης Μεραρχίας κατέβηκε από τους λόφους βόρεια της πόλης και γύρω στις 14:00, όταν η οθωμανική οπισθοφυλακή έμεινε χωρίς φυσίγγια, ύψωσε σημαία στο τζαμί."
+     "desc_en": "The 1st Brigade of the 6th Division came down from the hills north of the town and at around 14:00, when the Ottoman rearguard ran out of cartridges, raised a flag on the mosque."
     },
     {
      "unit": "bg_6div",
@@ -1050,7 +1054,7 @@
        41.48
       ]
      ],
-     "desc_el": "Η υπόλοιπη 6η Μεραρχία προχώρησε από το Τζελαλιγιέ προς το Τουρκμπέη, απέναντι από το Α΄ Σώμα."
+     "desc_en": "The rest of the 6th Division advanced from Celaliye towards Türkbey, facing the I Corps."
     },
     {
      "unit": "bg_10div",
@@ -1066,7 +1070,7 @@
        41.37
       ]
      ],
-     "desc_el": "Η 10η Μεραρχία της 1ης Στρατιάς έφτασε στο νοτιοδυτικό άκρο του μετώπου, κοντά στον σταθμό του Λουλέ Μπουργκάς."
+     "desc_en": "The 10th Division of the 1st Army reached the south-western end of the front, near Lule Burgas station."
     },
     {
      "unit": "bg_5div",
@@ -1082,7 +1086,7 @@
        41.62
       ]
      ],
-     "desc_el": "Η 5η Μεραρχία προχώρησε από το Μπουνάρ Χισάρ ως το Ποϊραλί, στον δρόμο προς το Σογουτζάκ και το Εβρεντζίκ."
+     "desc_en": "The 5th Division advanced from Pınarhisar to Poyralı, on the road to Soğucak and Evrencik."
     },
     {
      "unit": "tr_3corps",
@@ -1098,7 +1102,7 @@
        41.605
       ]
      ],
-     "desc_el": "Από τις 05:30 το Γ΄ Σώμα βγήκε από τη Βιζύη στον δρόμο του Μπουνάρ Χισάρ και έφτασε στο ρέμα του Σογουτζάκ."
+     "desc_en": "From 05:30 the III Corps marched out of Vize along the Pınarhisar road and reached the Soğucak stream."
     },
     {
      "unit": "tr_cav",
@@ -1114,7 +1118,7 @@
        41.34
       ]
      ],
-     "desc_el": "Το ιππικό του Σαλίχ πασά υπερασπίστηκε τον σταθμό, έχασε 150 από τους περίπου 800 άνδρες του και συμπτύχθηκε προς τη γέφυρα του Εργίνη."
+     "desc_en": "Salih Pasha's cavalry defended the station, lost 150 of its roughly 800 men and fell back towards the bridge over the Ergene."
     }
    ],
    "lines": [
@@ -1200,13 +1204,13 @@
   {
    "date_os": "1912-10-16",
    "time": "15:00",
-   "title_el": "Σογουτζάκ: ο Μαχμούτ Μουχτάρ μπαίνει στη μάχη",
-   "text_el": "Αριστερά, η 5η Μεραρχία προχώρησε από το Μπουνάρ Χισάρ προς το Σογουτζάκ και το Εβρεντζίκ· τμήματά της έφτασαν ως την Τσονγκαρά, μέσα από το κενό ανάμεσα στις δύο οθωμανικές στρατιές. Όμως από τις 5.30 το πρωί το Γ΄ Σώμα του Μαχμούτ Μουχτάρ πασά είχε βγει από τη Βιζύη στον δρόμο του Μπουνάρ Χισάρ. Στις 3 το απόγευμα τέσσερα βουλγαρικά τάγματα χτύπησαν στο ρέμα του Σογουτζάκ και αποκρούστηκαν. Το ΙΖ΄ Σώμα συγκεντρώθηκε στα υψώματα δυτικά του Τοπτσούκιοϊ και το ΙΗ΄ έκλεισε από τις 4.30 το κενό. Νότια, πριν νυχτώσει, η 12η Μεραρχία του Δ΄ Σώματος αντεπιτέθηκε στο Λουλέ Μπουργκάς· οι Βούλγαροι κράτησαν μόνο τη μισή πόλη. Το Β΄ Σώμα προχώρησε ως το σούρουπο και ύστερα απωθήθηκε.",
+   "title_en": "Soğucak: Mahmud Muhtar enters the battle",
+   "text_en": "On the left, the 5th Division advanced from Pınarhisar towards Soğucak and Evrencik; elements of it reached as far as Çongara, through the gap between the two Ottoman armies. But from 5.30 in the morning Mahmud Muhtar Pasha's III Corps had been marching out of Vize along the Pınarhisar road. At 3 in the afternoon four Bulgarian battalions struck at the Soğucak stream and were repulsed. The XVII Corps concentrated on the heights west of Topçuköy and the XVIII closed the gap from 4.30. In the south, before nightfall, the 12th Division of the IV Corps counter-attacked at Lule Burgas; the Bulgarians held only half the town. The II Corps advanced until dusk and was then driven back.",
    "units": [
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.615,
@@ -1216,7 +1220,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "karaagac",
@@ -1225,7 +1229,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.385,
@@ -1235,7 +1239,7 @@
     {
      "id": "bg_6_1",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 6ης Μερ.",
+     "name_en": "1st Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "luleburgaz",
@@ -1244,7 +1248,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.27,
@@ -1254,7 +1258,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.3,
@@ -1264,7 +1268,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μερ. Ιππικού",
+     "name_en": "Cav. Div.",
      "type": "cavalry",
      "echelon": "division",
      "lon": 27.3,
@@ -1274,7 +1278,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "name_en": "Abdullah HQ",
      "type": "hq",
      "echelon": "army",
      "at": "sakizkoy",
@@ -1283,7 +1287,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "lb_heights",
@@ -1292,7 +1296,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "turgutbey",
@@ -1301,7 +1305,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "karaagac_heights",
@@ -1310,7 +1314,7 @@
     {
      "id": "tr_3corps",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα",
+     "name_en": "III Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "sogucak",
@@ -1319,7 +1323,7 @@
     {
      "id": "tr_17corps",
      "side": "turkish",
-     "name_el": "ΙΖ΄ Σώμα",
+     "name_en": "XVII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.651,
@@ -1329,7 +1333,7 @@
     {
      "id": "tr_18corps",
      "side": "turkish",
-     "name_el": "ΙΗ΄ Σώμα",
+     "name_en": "XVIII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.66,
@@ -1356,7 +1360,7 @@
        41.636
       ]
      ],
-     "desc_el": "Στις 15:00 τέσσερα τάγματα της 5ης Μεραρχίας χτύπησαν από το Ποϊραλί στο ρέμα του Σογουτζάκ και αποκρούστηκαν από το Γ΄ Σώμα."
+     "desc_en": "At 15:00 four battalions of the 5th Division struck from Poyralı at the Soğucak stream and were repulsed by the III Corps."
     },
     {
      "unit": "bg_5div",
@@ -1376,7 +1380,7 @@
        41.5473
       ]
      ],
-     "desc_el": "Άλλα τμήματα της 5ης Μεραρχίας προχώρησαν από το Μπουνάρ Χισάρ ως την Τσονγκαρά, μέσα από το κενό ανάμεσα στις δύο οθωμανικές στρατιές."
+     "desc_en": "Other elements of the 5th Division advanced from Pınarhisar as far as Çongara, through the gap between the two Ottoman armies."
     },
     {
      "unit": "tr_3corps",
@@ -1396,7 +1400,7 @@
        41.633
       ]
      ],
-     "desc_el": "Το Γ΄ Σώμα ανέπτυξε τις μεραρχίες του στο ρέμα του Σογουτζάκ και απέκρουσε τα βουλγαρικά τάγματα."
+     "desc_en": "The III Corps deployed its divisions on the Soğucak stream and repulsed the Bulgarian battalions."
     },
     {
      "unit": "tr_17corps",
@@ -1412,7 +1416,7 @@
        41.515
       ]
      ],
-     "desc_el": "Το ΙΖ΄ Σώμα συγκεντρώθηκε στα υψώματα δυτικά του Τοπτσούκιοϊ."
+     "desc_en": "The XVII Corps concentrated on the heights west of Topçuköy."
     },
     {
      "unit": "tr_18corps",
@@ -1428,7 +1432,7 @@
        41.575
       ]
      ],
-     "desc_el": "Από τις 16:30 το ΙΗ΄ Σώμα προχώρησε από τη Βιζύη και έκλεισε το κενό ανάμεσα στο ΙΖ΄ και το Γ΄ Σώμα."
+     "desc_en": "From 16:30 the XVIII Corps advanced from Vize and closed the gap between the XVII and III Corps."
     },
     {
      "unit": "tr_4corps",
@@ -1438,7 +1442,7 @@
       "lb_heights",
       "luleburgaz"
      ],
-     "desc_el": "Πριν νυχτώσει, η 12η Μεραρχία του Δ΄ Σώματος αντεπιτέθηκε από τα υψώματα ανατολικά της πόλης· οι Βούλγαροι κράτησαν μόνο τη μισή πόλη."
+     "desc_en": "Before nightfall, the 12th Division of the IV Corps counter-attacked from the heights east of the town; the Bulgarians held only half the town."
     },
     {
      "unit": "tr_2corps",
@@ -1454,7 +1458,7 @@
        41.522
       ]
      ],
-     "desc_el": "Το Β΄ Σώμα αντεπιτέθηκε από τον λόφο ανατολικά του Καραγάτς προς το χωριό, προχώρησε ως το σούρουπο και ύστερα απωθήθηκε."
+     "desc_en": "The II Corps counter-attacked from the hill east of Karaağaç towards the village, advanced until dusk and was then driven back."
     }
    ],
    "lines": [
@@ -1563,14 +1567,14 @@
   },
   {
    "date_os": "1912-10-17",
-   "time_el": "17 Οκτωβρίου, πρωί–μεσημέρι",
-   "title_el": "Η οθωμανική αντεπίθεση στο Μπουνάρ Χισάρ",
-   "text_el": "Ο Ναζίμ πασάς ήθελε να συντρίψει το βουλγαρικό αριστερό με τη 2η Ανατολική Στρατιά. Στις 17 Οκτωβρίου περίπου 50.000 άνδρες του Γ΄, του ΙΖ΄ και του ΙΗ΄ Σώματος έπεσαν πάνω στην 5η Μεραρχία· ανάμεσα στην Τσονγκαρά και το Σογουτζάκ 101 οθωμανικά τάγματα με 132 πυροβόλα αντιμετώπιζαν 30 βουλγαρικά με 30 πυροβόλα. Τα υψώματα ανάμεσα στα ρέματα Σογουτζάκ και Καραγάτς άλλαξαν χέρια πολλές φορές. Χωρίς πυρομαχικά και με πολλούς αξιωματικούς νεκρούς, οι Βούλγαροι υποχώρησαν 6–7 χλμ. και οχυρώθηκαν στους λόφους ανατολικά του Μπουνάρ Χισάρ. Το ΙΖ΄ Σώμα πήρε τα υψώματα νότια της Τσονγκαράς, ενώ στο Καραγάτς μια πρωινή επίθεση του Β΄ Σώματος απέτυχε. Την ίδια μέρα ο Δημητρίεφ ανέλαβε και τις δύο βουλγαρικές στρατιές.",
+   "time_en": "17 October, morning to midday",
+   "title_en": "The Ottoman counter-attack at Pınarhisar",
+   "text_en": "Nazım Pasha wanted to crush the Bulgarian left with the 2nd Eastern Army. On 17 October about 50,000 men of the III, XVII and XVIII Corps fell upon the 5th Division; between Çongara and Soğucak 101 Ottoman battalions with 132 guns faced 30 Bulgarian ones with 30 guns. The heights between the Soğucak and Karaağaç streams changed hands many times. Out of ammunition and with many officers dead, the Bulgarians withdrew 6–7 km and dug in on the hills east of Pınarhisar. The XVII Corps took the heights south of Çongara, while at Karaağaç a morning attack by the II Corps failed. The same day Dimitriev took command of both Bulgarian armies.",
    "units": [
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "erenler",
@@ -1579,7 +1583,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "karaagac",
@@ -1588,7 +1592,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.385,
@@ -1598,7 +1602,7 @@
     {
      "id": "bg_6_1",
      "side": "bulgarian",
-     "name_el": "1η Ταξ. 6ης Μερ.",
+     "name_en": "1st Bde, 6th Div.",
      "type": "infantry",
      "echelon": "brigade",
      "at": "luleburgaz",
@@ -1607,7 +1611,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.3,
@@ -1617,7 +1621,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.3,
@@ -1627,7 +1631,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μερ. Ιππικού",
+     "name_en": "Cav. Div.",
      "type": "cavalry",
      "echelon": "division",
      "lon": 27.3,
@@ -1637,7 +1641,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "name_en": "Abdullah HQ",
      "type": "hq",
      "echelon": "army",
      "at": "sakizkoy",
@@ -1646,7 +1650,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "lb_heights",
@@ -1655,7 +1659,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "turgutbey",
@@ -1664,7 +1668,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "karaagac_heights",
@@ -1673,7 +1677,7 @@
     {
      "id": "tr_3corps",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα",
+     "name_en": "III Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.615,
@@ -1683,7 +1687,7 @@
     {
      "id": "tr_18corps",
      "side": "turkish",
-     "name_el": "ΙΗ΄ Σώμα",
+     "name_en": "XVIII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.625,
@@ -1693,7 +1697,7 @@
     {
      "id": "tr_17corps",
      "side": "turkish",
-     "name_el": "ΙΖ΄ Σώμα",
+     "name_en": "XVII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.59,
@@ -1720,7 +1724,7 @@
        41.628
       ]
      ],
-     "desc_el": "Το πρωί της 17ης το Γ΄ Σώμα χτύπησε από το Σογουτζάκ προς το Ποϊραλί· τα υψώματα ανάμεσα στα ρέματα άλλαξαν χέρια πολλές φορές."
+     "desc_en": "On the morning of the 17th the III Corps struck from Soğucak towards Poyralı; the heights between the streams changed hands many times."
     },
     {
      "unit": "tr_18corps",
@@ -1740,7 +1744,7 @@
        41.598
       ]
      ],
-     "desc_el": "Το ΙΗ΄ Σώμα επιτέθηκε από την περιοχή της Τσονγκαράς προς το Ποϊραλί, στο κέντρο της οθωμανικής επίθεσης κατά της 5ης Μεραρχίας."
+     "desc_en": "The XVIII Corps attacked from the Çongara area towards Poyralı, in the centre of the Ottoman attack on the 5th Division."
     },
     {
      "unit": "tr_17corps",
@@ -1760,7 +1764,7 @@
        41.585
       ]
      ],
-     "desc_el": "Το ΙΖ΄ Σώμα προχώρησε από το Τοπτσούκιοϊ, πήρε τα υψώματα νότια της Τσονγκαράς και πίεσε προς το Ερενλέρ."
+     "desc_en": "The XVII Corps advanced from Topçuköy, took the heights south of Çongara and pressed towards Erenler."
     },
     {
      "unit": "bg_5div",
@@ -1780,7 +1784,7 @@
        41.6282
       ]
      ],
-     "desc_el": "Χωρίς πυρομαχικά και με πολλούς αξιωματικούς νεκρούς, η 5η Μεραρχία υποχώρησε 6–7 χλμ. και οχυρώθηκε στους λόφους ανατολικά του Μπουνάρ Χισάρ, στο Ερενλέρ."
+     "desc_en": "Out of ammunition and with many officers dead, the 5th Division withdrew 6–7 km and dug in on the hills east of Pınarhisar, at Erenler."
     },
     {
      "unit": "tr_2corps",
@@ -1796,7 +1800,7 @@
        41.515
       ]
      ],
-     "desc_el": "Μια πρωινή επίθεση του Β΄ Σώματος από τον λόφο ανατολικά του Καραγάτς απέτυχε."
+     "desc_en": "A morning attack by the II Corps from the hill east of Karaağaç failed."
     }
    ],
    "lines": [
@@ -1915,14 +1919,14 @@
   {
    "date_os": "1912-10-17",
    "time": "15:40",
-   "time_el": "απόγευμα και νύχτα 17 Οκτωβρίου",
-   "title_el": "Το οθωμανικό αριστερό λυγίζει",
-   "text_el": "Στον νότο η μάχη γύρισε αλλιώς. Η 1η Μεραρχία (Σόφιας) του στρατηγού Τόσεφ απέκρουσε μια εφεδρική οθωμανική μεραρχία και ξαναπήρε το Λουλέ Μπουργκάς σε μάχη σώμα με σώμα. Βουλγαρικά τμήματα έπιασαν τον σιδηροδρομικό σταθμό και πλευροκόπησαν το Δ΄ Σώμα. Βόρεια της πόλης ο ίδιος ο στρατηγός Τένεφ οδήγησε τη 2η Ταξιαρχία της 6ης Μεραρχίας στις θέσεις του Τουρκμπέη, και η εφεδρική Μεραρχία Ουσάκ του Α΄ Σώματος τράπηκε σε φυγή. Γύρω στις 3.40 το Δ΄ Σώμα άρχισε να υποχωρεί. Στις 11 τη νύχτα ο Αμπντουλάχ πασάς διέταξε το Α΄, το Β΄ και το Δ΄ Σώμα να συμπτυχθούν πίσω από το ρέμα της Τσονγκαράς, στη γραμμή Τοπτσούκιοϊ–Τατάρλι–Πασάκιοϊ, και τα μεσάνυχτα μετέφερε το στρατηγείο του στο Αχμέτμπεϊ.",
+   "time_en": "afternoon and night, 17 October",
+   "title_en": "The Ottoman left gives way",
+   "text_en": "In the south the battle went the other way. General Toshev's 1st (Sofia) Division repulsed an Ottoman reserve division and retook Lule Burgas in hand-to-hand fighting. Bulgarian elements seized the railway station and took the IV Corps in flank. North of the town General Tenev himself led the 2nd Brigade of the 6th Division against the positions of Türkbey, and the Uşak Reserve Division of the I Corps was put to flight. At around 3.40 the IV Corps began to retreat. At 11 at night Abdullah Pasha ordered the I, II and IV Corps to fall back behind the Çongara stream, on the Topçuköy–Tatarlı–Paşaköy line, and at midnight moved his headquarters to Ahmetbey.",
    "units": [
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "at": "luleburgaz",
@@ -1931,7 +1935,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "lb_station",
@@ -1940,7 +1944,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "turgutbey",
@@ -1949,7 +1953,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "karaagac",
@@ -1958,7 +1962,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "erenler",
@@ -1967,7 +1971,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μερ. Ιππικού",
+     "name_en": "Cav. Div.",
      "type": "cavalry",
      "echelon": "division",
      "lon": 27.4,
@@ -1977,7 +1981,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "name_en": "Abdullah HQ",
      "type": "hq",
      "echelon": "army",
      "at": "ahmetbey",
@@ -1986,7 +1990,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.45,
@@ -1996,7 +2000,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "umurca",
@@ -2005,7 +2009,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "karaagac_heights",
@@ -2014,7 +2018,7 @@
     {
      "id": "tr_3corps",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα",
+     "name_en": "III Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.615,
@@ -2024,7 +2028,7 @@
     {
      "id": "tr_18corps",
      "side": "turkish",
-     "name_el": "ΙΗ΄ Σώμα",
+     "name_en": "XVIII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.625,
@@ -2034,7 +2038,7 @@
     {
      "id": "tr_17corps",
      "side": "turkish",
-     "name_el": "ΙΖ΄ Σώμα",
+     "name_en": "XVII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.59,
@@ -2057,7 +2061,7 @@
        41.4041
       ]
      ],
-     "desc_el": "Η 1η Μεραρχία του Τόσεφ απέκρουσε μια εφεδρική οθωμανική μεραρχία και ξαναπήρε το Λουλέ Μπουργκάς σε μάχη σώμα με σώμα."
+     "desc_en": "Toshev's 1st Division repulsed an Ottoman reserve division and retook Lule Burgas in hand-to-hand fighting."
     },
     {
      "unit": "bg_10div",
@@ -2073,7 +2077,7 @@
        41.3554
       ]
      ],
-     "desc_el": "Τμήματα της 10ης Μεραρχίας έπιασαν τον σιδηροδρομικό σταθμό και πλευροκόπησαν από τον νότο το Δ΄ Σώμα."
+     "desc_en": "Elements of the 10th Division seized the railway station and took the IV Corps in flank from the south."
     },
     {
      "unit": "bg_6div",
@@ -2089,7 +2093,7 @@
        41.4591
       ]
      ],
-     "desc_el": "Ο ίδιος ο Τένεφ οδήγησε τη 2η Ταξιαρχία της 6ης Μεραρχίας στις θέσεις του Τουρκμπέη και η εφεδρική Μεραρχία Ουσάκ τράπηκε σε φυγή."
+     "desc_en": "Tenev himself led the 2nd Brigade of the 6th Division against the positions of Türkbey and the Uşak Reserve Division was put to flight."
     },
     {
      "unit": "bg_cav",
@@ -2109,7 +2113,7 @@
        41.355
       ]
      ],
-     "desc_el": "Η Μεραρχία Ιππικού πέρασε από τον σταθμό προς τη γέφυρα του Εργίνη, στο νότιο πλευρό του Δ΄ Σώματος."
+     "desc_en": "The Cavalry Division passed from the station towards the bridge over the Ergene, on the southern flank of the IV Corps."
     },
     {
      "unit": "tr_4corps",
@@ -2125,7 +2129,7 @@
        41.375
       ]
      ],
-     "desc_el": "Γύρω στις 15:40 το Δ΄ Σώμα άρχισε να υποχωρεί από τα υψώματα ανατολικά του Λουλέ Μπουργκάς προς το Εβρένσεκιζ."
+     "desc_en": "At around 15:40 the IV Corps began to retreat from the heights east of Lule Burgas towards Evrensekiz."
     },
     {
      "unit": "tr_1corps",
@@ -2135,7 +2139,7 @@
       "turgutbey",
       "umurca"
      ],
-     "desc_el": "Μετά τη φυγή της Μεραρχίας Ουσάκ το Α΄ Σώμα άφησε το Τουρκμπέη και συμπτύχθηκε στο Ούμουρτζα."
+     "desc_en": "After the flight of the Uşak Division the I Corps left Türkbey and fell back to Umurca."
     },
     {
      "unit": "tr_hq",
@@ -2145,7 +2149,7 @@
       "sakizkoy",
       "ahmetbey"
      ],
-     "desc_el": "Στις 11 τη νύχτα ο Αμπντουλάχ πασάς διέταξε σύμπτυξη πίσω από το ρέμα της Τσονγκαράς και τα μεσάνυχτα μετέφερε το στρατηγείο του από το Σατίκιοϊ στο Αχμέτμπεϊ."
+     "desc_en": "At 11 at night Abdullah Pasha ordered a withdrawal behind the Çongara stream and at midnight moved his headquarters from Satıköy to Ahmetbey."
     }
    ],
    "lines": [
@@ -2296,13 +2300,13 @@
   {
    "date_os": "1912-10-18",
    "time": "08:30",
-   "title_el": "Διάσπαση μέσα στην ομίχλη",
-   "text_el": "Η νυχτερινή σύμπτυξη ξεκίνησε μέσα στο σκοτάδι και τον πανικό των εφέδρων. Τα ξημερώματα της 18ης Οκτωβρίου, μέσα σε πυκνή ομίχλη, η 1η Στρατιά του Κουτίντσεφ χτύπησε το οθωμανικό αριστερό στην κατεύθυνση Λουλέ Μπουργκάς–Σατίκιοϊ. Στις 8.30 η 6η Μεραρχία έπεσε πάνω στο Α΄ Σώμα την ώρα που αποχωρούσε, και η 4η διέσπασε τη γραμμή στο Καραγάτς. Το Α΄ Σώμα απωθήθηκε στο Τατάρλι και από εκεί προς το Σινανλί, το Β΄ στο Τοπτσούκιοϊ, ενώ το Δ΄, με το βουλγαρικό ιππικό στα νώτα του, διαλύθηκε στον δρόμο προς το Τσορλού. Η 6η Μεραρχία έφτασε ως το Σατίκιοϊ, το χθεσινό στρατηγείο του Αμπντουλάχ. Όμως το πυροβολικό καθυστερούσε στη λάσπη και ο Φίτσεφ διέταξε στάση για ανασυγκρότηση: καταδίωξη δεν έγινε.",
+   "title_en": "Breakthrough in the fog",
+   "text_en": "The night withdrawal began in darkness and amid the panic of the reservists. At daybreak on 18 October, in thick fog, Kutinchev's 1st Army struck the Ottoman left in the direction of Lule Burgas–Satıköy. At 8.30 the 6th Division fell upon the I Corps as it was pulling out, and the 4th broke through the line at Karaağaç. The I Corps was driven back to Tatarlı and from there towards Sinanlı, the II to Topçuköy, while the IV, with the Bulgarian cavalry in its rear, disintegrated on the road to Çorlu. The 6th Division got as far as Satıköy, Abdullah's headquarters of the day before. But the artillery was lagging in the mud and Fichev ordered a halt to reorganise: there was no pursuit.",
    "units": [
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "sakizkoy",
@@ -2311,7 +2315,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.46,
@@ -2321,7 +2325,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "evrensekiz",
@@ -2330,7 +2334,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μερ. Ιππικού",
+     "name_en": "Cav. Div.",
      "type": "cavalry",
      "echelon": "division",
      "lon": 27.5,
@@ -2340,7 +2344,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.545,
@@ -2350,7 +2354,7 @@
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "erenler",
@@ -2359,7 +2363,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "name_en": "Abdullah HQ",
      "type": "hq",
      "echelon": "army",
      "at": "corlu",
@@ -2368,7 +2372,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "sinanli",
@@ -2377,7 +2381,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "topcukoy",
@@ -2386,7 +2390,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "pasakoy",
@@ -2395,7 +2399,7 @@
     {
      "id": "tr_3corps",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα",
+     "name_en": "III Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.615,
@@ -2405,7 +2409,7 @@
     {
      "id": "tr_18corps",
      "side": "turkish",
-     "name_el": "ΙΗ΄ Σώμα",
+     "name_en": "XVIII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.625,
@@ -2415,7 +2419,7 @@
     {
      "id": "tr_17corps",
      "side": "turkish",
-     "name_el": "ΙΖ΄ Σώμα",
+     "name_en": "XVII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.59,
@@ -2433,7 +2437,7 @@
       "umurca",
       "sakizkoy"
      ],
-     "desc_el": "Στις 08:30, μέσα στην ομίχλη, η 6η Μεραρχία έπεσε πάνω στο Α΄ Σώμα την ώρα που αποχωρούσε και έφτασε μέσω Ούμουρτζα ως το Σατίκιοϊ."
+     "desc_en": "At 08:30, in the fog, the 6th Division fell upon the I Corps as it was pulling out and reached Satıköy via Umurca."
     },
     {
      "unit": "bg_1div",
@@ -2449,7 +2453,7 @@
        41.4
       ]
      ],
-     "desc_el": "Η 1η Μεραρχία χτύπησε από το Λουλέ Μπουργκάς ανατολικά, στην κατεύθυνση του Σατίκιοϊ, πάνω στο οθωμανικό αριστερό."
+     "desc_en": "The 1st Division struck eastwards from Lule Burgas, in the direction of Satıköy, on to the Ottoman left."
     },
     {
      "unit": "bg_10div",
@@ -2459,7 +2463,7 @@
       "lb_station",
       "evrensekiz"
      ],
-     "desc_el": "Η 10η Μεραρχία προχώρησε από τον σταθμό του Λουλέ Μπουργκάς ως το Εβρένσεκιζ, πίσω από το Δ΄ Σώμα που υποχωρούσε."
+     "desc_en": "The 10th Division advanced from Lule Burgas station to Evrensekiz, behind the retreating IV Corps."
     },
     {
      "unit": "bg_cav",
@@ -2475,7 +2479,7 @@
        41.33
       ]
      ],
-     "desc_el": "Το ιππικό βγήκε στα νώτα του Δ΄ Σώματος, προς το Καριστιράν και τον δρόμο του Τσορλού."
+     "desc_en": "The cavalry got into the rear of the IV Corps, towards Karıştıran and the Çorlu road."
     },
     {
      "unit": "bg_4div",
@@ -2495,7 +2499,7 @@
        41.545
       ]
      ],
-     "desc_el": "Η 4η Μεραρχία διέσπασε τη γραμμή στο Καραγάτς, πήρε τα υψώματα ανατολικά του χωριού και προχώρησε προς την Τσονγκαρά."
+     "desc_en": "The 4th Division broke through the line at Karaağaç, took the heights east of the village and advanced towards Çongara."
     },
     {
      "unit": "tr_1corps",
@@ -2515,7 +2519,7 @@
        41.3902
       ]
      ],
-     "desc_el": "Το Α΄ Σώμα απωθήθηκε από το Ούμουρτζα στο Τατάρλι και από εκεί υποχώρησε ανατολικά, προς το Σινανλί."
+     "desc_en": "The I Corps was driven back from Umurca to Tatarlı and from there retreated eastwards, towards Sinanlı."
     },
     {
      "unit": "tr_2corps",
@@ -2525,7 +2529,7 @@
       "karaagac_heights",
       "topcukoy"
      ],
-     "desc_el": "Μετά τη διάσπαση στο Καραγάτς το Β΄ Σώμα συμπτύχθηκε από τον λόφο ανατολικά του χωριού στο Τοπτσούκιοϊ."
+     "desc_en": "After the breakthrough at Karaağaç the II Corps fell back from the hill east of the village to Topçuköy."
     },
     {
      "unit": "tr_4corps",
@@ -2541,7 +2545,7 @@
        41.3896
       ]
      ],
-     "desc_el": "Μέρος του Δ΄ Σώματος υποχώρησε από το Εβρένσεκιζ προς το Πασάκιοϊ."
+     "desc_en": "Part of the IV Corps retreated from Evrensekiz towards Paşaköy."
     },
     {
      "unit": "tr_4corps",
@@ -2557,7 +2561,7 @@
        41.3003
       ]
      ],
-     "desc_el": "Το υπόλοιπο Δ΄ Σώμα, με το βουλγαρικό ιππικό στα νώτα του, διαλύθηκε στον δρόμο προς το Καριστιράν και το Τσορλού."
+     "desc_en": "The rest of the IV Corps, with the Bulgarian cavalry in its rear, disintegrated on the road towards Karıştıran and Çorlu."
     },
     {
      "unit": "tr_hq",
@@ -2577,7 +2581,7 @@
        41.1591
       ]
      ],
-     "desc_el": "Μετά τη διάσπαση ο Αμπντουλάχ πασάς γύρισε από το Αχμέτμπεϊ μέσω Καραμεχμέτ στο Τσορλού."
+     "desc_en": "After the breakthrough Abdullah Pasha went back from Ahmetbey via Karamehmet to Çorlu."
     },
     {
      "unit": "tr_3corps",
@@ -2593,7 +2597,7 @@
        41.627
       ]
      ],
-     "desc_el": "Στον βορρά το Γ΄ Σώμα κράτησε την πίεση στην 5η Μεραρχία, έξω από το Ερενλέρ."
+     "desc_en": "In the north the III Corps kept up the pressure on the 5th Division, outside Erenler."
     }
    ],
    "lines": [
@@ -2706,13 +2710,13 @@
   {
    "date_os": "1912-10-19",
    "time": "17:00",
-   "title_el": "Η τελευταία μάχη της 2ης Στρατιάς",
-   "text_el": "Με την 1η Ανατολική Στρατιά σχεδόν εκτός μάχης (της είχαν μείνει 30–35.000 άνδρες), ο Δημητρίεφ στράφηκε βόρεια. Τη νύχτα η 5η Μεραρχία αντεπιτέθηκε στο Γ΄ και στο ΙΖ΄ Σώμα και αποκρούστηκε· κατά τις τουρκικές πηγές έχασε τα τρία τέταρτα των αξιωματικών της. Το πρωί της 19ης Οκτωβρίου η 4η Μεραρχία χτύπησε στην Τσονγκαρά, ενώ μια ταξιαρχία της 3ης Μεραρχίας (Βαλκανικής) έφτασε μέσω Μπουνάρ Χισάρ και πίεσε το οθωμανικό δεξιό. Ο Μαχμούτ Μουχτάρ πασάς αντεπιτέθηκε με την εφεδρική Μεραρχία Σαμψούντας και κράτησε τις θέσεις του, αλλά γύρω στις 5 το απόγευμα τα πυροβόλα του έμειναν χωρίς βλήματα. Ο Ναζίμ πασάς διέταξε υποχώρηση. Οι βουλγαρικές πηγές γράφουν ότι η 4η Μεραρχία πήρε τις θέσεις Καραγάτς–Σογουτζάκ.",
+   "title_en": "The last battle of the 2nd Army",
+   "text_en": "With the 1st Eastern Army almost out of action (it had 30–35,000 men left), Dimitriev turned north. In the night the 5th Division counter-attacked the III and XVII Corps and was repulsed; according to Turkish sources it lost three quarters of its officers. On the morning of 19 October the 4th Division struck at Çongara, while a brigade of the 3rd (Balkan) Division arrived via Pınarhisar and pressed the Ottoman right. Mahmud Muhtar Pasha counter-attacked with the Samsun Reserve Division and held his positions, but at around 5 in the afternoon his guns ran out of shells. Nazım Pasha ordered a retreat. Bulgarian sources write that the 4th Division took the Karaağaç–Soğucak positions.",
    "units": [
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "erenler",
@@ -2721,7 +2725,7 @@
     {
      "id": "bg_3div_br",
      "side": "bulgarian",
-     "name_el": "Ταξ. 3ης Μερ.",
+     "name_en": "3rd Div. Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 27.565,
@@ -2731,7 +2735,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.565,
@@ -2741,7 +2745,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.625,
@@ -2751,7 +2755,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.46,
@@ -2761,7 +2765,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "evrensekiz",
@@ -2770,7 +2774,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μερ. Ιππικού",
+     "name_en": "Cav. Div.",
      "type": "cavalry",
      "echelon": "division",
      "lon": 27.5,
@@ -2780,7 +2784,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "name_en": "Abdullah HQ",
      "type": "hq",
      "echelon": "army",
      "at": "corlu",
@@ -2789,7 +2793,7 @@
     {
      "id": "tr_3corps",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα",
+     "name_en": "III Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.615,
@@ -2799,7 +2803,7 @@
     {
      "id": "tr_17corps",
      "side": "turkish",
-     "name_el": "ΙΖ΄ Σώμα",
+     "name_en": "XVII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.6,
@@ -2809,7 +2813,7 @@
     {
      "id": "tr_18corps",
      "side": "turkish",
-     "name_el": "ΙΗ΄ Σώμα",
+     "name_en": "XVIII Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "cevizkoy",
@@ -2818,7 +2822,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "topcukoy",
@@ -2827,7 +2831,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "sinanli",
@@ -2836,7 +2840,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "buyukkaristiran",
@@ -2858,7 +2862,7 @@
        41.627
       ]
      ],
-     "desc_el": "Τη νύχτα προς τις 19 Οκτωβρίου η 5η Μεραρχία αντεπιτέθηκε από το Ερενλέρ προς το Ποϊραλί και αποκρούστηκε· κατά τις τουρκικές πηγές έχασε τα τρία τέταρτα των αξιωματικών της."
+     "desc_en": "In the night leading to 19 October the 5th Division counter-attacked from Erenler towards Poyralı and was repulsed; according to Turkish sources it lost three quarters of its officers."
     },
     {
      "unit": "bg_3div_br",
@@ -2878,7 +2882,7 @@
        41.645
       ]
      ],
-     "desc_el": "Μια ταξιαρχία της 3ης Μεραρχίας έφτασε μέσω Μπουνάρ Χισάρ και, περνώντας από το Ερενλέρ, πίεσε το οθωμανικό δεξιό."
+     "desc_en": "A brigade of the 3rd Division arrived via Pınarhisar and, passing through Erenler, pressed the Ottoman right."
     },
     {
      "unit": "bg_4div",
@@ -2898,7 +2902,7 @@
        41.5473
       ]
      ],
-     "desc_el": "Το πρωί της 19ης η 4η Μεραρχία χτύπησε από τα υψώματα ανατολικά του Καραγάτς προς την Τσονγκαρά."
+     "desc_en": "On the morning of the 19th the 4th Division struck from the heights east of Karaağaç towards Çongara."
     },
     {
      "unit": "bg_6div",
@@ -2918,7 +2922,7 @@
        41.45
       ]
      ],
-     "desc_el": "Η 6η Μεραρχία προχώρησε από το Σατίκιοϊ μέσω Αχμέτμπεϊ προς το Τατάρλι, στη γραμμή όπου είχε συμπτυχθεί το οθωμανικό αριστερό."
+     "desc_en": "The 6th Division advanced from Satıköy via Ahmetbey towards Tatarlı, on the line to which the Ottoman left had fallen back."
     },
     {
      "unit": "tr_17corps",
@@ -2934,7 +2938,7 @@
        41.555
       ]
      ],
-     "desc_el": "Με την εφεδρική Μεραρχία Σαμψούντας του ΙΖ΄ Σώματος ο Μαχμούτ Μουχτάρ αντεπιτέθηκε νότια της Τσονγκαράς και κράτησε τις θέσεις ως το απόγευμα."
+     "desc_en": "With the Samsun Reserve Division of the XVII Corps Mahmud Muhtar counter-attacked south of Çongara and held the positions until the afternoon."
     }
    ],
    "lines": [
@@ -3038,14 +3042,14 @@
   },
   {
    "date_os": "1912-10-20",
-   "time_el": "20–21 Οκτωβρίου",
-   "title_el": "Η υποχώρηση προς την Τσατάλτζα",
-   "text_el": "Με τα τελευταία βλήματα, μέσα σε ομίχλη και βροχή, η 2η Ανατολική Στρατιά συμπτύχθηκε με τάξη· ως τη νύχτα της 20ής προς 21η Οκτωβρίου είχε περάσει όλη ανατολικά της Βιζύης, με κατεύθυνση το Σαράι και τις γραμμές της Τσατάλτζας. Τα σώματα της 1ης Στρατιάς έφευγαν άτακτα από κάθε μονοπάτι προς το Τσορλού και τον Εργίνη, ανάμεσα σε πρόσφυγες, και σύντομα τα χτύπησε η χολέρα. Η βουλγαρική διοίκηση δεν αντιλήφθηκε εγκαίρως την υποχώρηση, έχασε την επαφή και περίμενε περίπου πέντε μέρες. Η μάχη κόστισε στους Βουλγάρους 20.162 νεκρούς και τραυματίες, ανάμεσά τους 2.534 νεκρούς· οι Οθωμανοί έχασαν περίπου 22.000 νεκρούς και τραυματίες, 2.800 αιχμαλώτους και 45 πυροβόλα.",
+   "time_en": "20–21 October",
+   "title_en": "The retreat to Çatalca",
+   "text_en": "With its last shells, in fog and rain, the 2nd Eastern Army fell back in good order; by the night of 20–21 October it had all passed east of Vize, heading for Saray and the Çatalca lines. The corps of the 1st Army were fleeing in disorder by every track towards Çorlu and the Ergene, among refugees, and were soon struck by cholera. The Bulgarian command did not realise in time that there had been a retreat, lost contact and waited about five days. The battle cost the Bulgarians 20,162 killed and wounded, among them 2,534 killed; the Ottomans lost about 22,000 killed and wounded, 2,800 prisoners and 45 guns.",
    "units": [
     {
      "id": "bg_5div",
      "side": "bulgarian",
-     "name_el": "5η Μεραρχία",
+     "name_en": "5th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.615,
@@ -3055,7 +3059,7 @@
     {
      "id": "bg_3div_br",
      "side": "bulgarian",
-     "name_el": "Ταξ. 3ης Μερ.",
+     "name_en": "3rd Div. Bde",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 27.605,
@@ -3065,7 +3069,7 @@
     {
      "id": "bg_4div",
      "side": "bulgarian",
-     "name_el": "4η Μεραρχία",
+     "name_en": "4th Division",
      "type": "infantry",
      "echelon": "division",
      "at": "cevizkoy",
@@ -3074,7 +3078,7 @@
     {
      "id": "bg_6div",
      "side": "bulgarian",
-     "name_el": "6η Μεραρχία",
+     "name_en": "6th Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.625,
@@ -3084,7 +3088,7 @@
     {
      "id": "bg_1div",
      "side": "bulgarian",
-     "name_el": "1η Μεραρχία",
+     "name_en": "1st Division",
      "type": "infantry",
      "echelon": "division",
      "lon": 27.46,
@@ -3094,7 +3098,7 @@
     {
      "id": "bg_10div",
      "side": "bulgarian",
-     "name_el": "10η Μεραρχία",
+     "name_en": "10th Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "evrensekiz",
@@ -3103,7 +3107,7 @@
     {
      "id": "bg_cav",
      "side": "bulgarian",
-     "name_el": "Μερ. Ιππικού",
+     "name_en": "Cav. Div.",
      "type": "cavalry",
      "echelon": "division",
      "lon": 27.5,
@@ -3113,7 +3117,7 @@
     {
      "id": "tr_3corps",
      "side": "turkish",
-     "name_el": "Γ΄ Σώμα",
+     "name_en": "III Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "vize",
@@ -3122,7 +3126,7 @@
     {
      "id": "tr_18corps",
      "side": "turkish",
-     "name_el": "ΙΗ΄ Σώμα",
+     "name_en": "XVIII Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.84,
@@ -3132,7 +3136,7 @@
     {
      "id": "tr_17corps",
      "side": "turkish",
-     "name_el": "ΙΖ΄ Σώμα",
+     "name_en": "XVII Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "musellim",
@@ -3141,7 +3145,7 @@
     {
      "id": "tr_2corps",
      "side": "turkish",
-     "name_el": "Β΄ Σώμα",
+     "name_en": "II Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.775,
@@ -3151,7 +3155,7 @@
     {
      "id": "tr_1corps",
      "side": "turkish",
-     "name_el": "Α΄ Σώμα",
+     "name_en": "I Corps",
      "type": "infantry",
      "echelon": "corps",
      "lon": 27.8,
@@ -3161,7 +3165,7 @@
     {
      "id": "tr_4corps",
      "side": "turkish",
-     "name_el": "Δ΄ Σώμα",
+     "name_en": "IV Corps",
      "type": "infantry",
      "echelon": "corps",
      "at": "corlu",
@@ -3170,7 +3174,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Αμπντουλάχ",
+     "name_en": "Abdullah HQ",
      "type": "hq",
      "echelon": "army",
      "at": "corlu",
@@ -3200,7 +3204,7 @@
        41.4427
       ]
      ],
-     "desc_el": "Με τα τελευταία βλήματα, μέσα σε ομίχλη και βροχή, το Γ΄ Σώμα συμπτύχθηκε με τάξη από το Σογουτζάκ μέσω Βιζύης προς το Σαράι."
+     "desc_en": "With its last shells, in fog and rain, the III Corps fell back in good order from Soğucak via Vize towards Saray."
     },
     {
      "unit": "tr_18corps",
@@ -3220,7 +3224,7 @@
        41.545
       ]
      ],
-     "desc_el": "Το ΙΗ΄ Σώμα υποχώρησε από την Τσονγκαρά προς τη Βιζύη και ως τη νύχτα της 20ής προς 21η είχε περάσει ανατολικά της."
+     "desc_en": "The XVIII Corps retreated from Çongara towards Vize and by the night of 20–21 had passed east of it."
     },
     {
      "unit": "tr_17corps",
@@ -3240,7 +3244,7 @@
        41.4877
       ]
      ],
-     "desc_el": "Το ΙΖ΄ Σώμα συμπτύχθηκε από την Τσονγκαρά μέσω Τοπτσούκιοϊ στο Μουσελίμ."
+     "desc_en": "The XVII Corps fell back from Çongara via Topçuköy to Müsellim."
     },
     {
      "unit": "tr_2corps",
@@ -3251,7 +3255,7 @@
       "sinanli",
       "karamehmet"
      ],
-     "desc_el": "Το Β΄ Σώμα έφυγε άτακτα από το Τοπτσούκιοϊ μέσω Σινανλί προς το Καραμεχμέτ και το Τσορλού."
+     "desc_en": "The II Corps fled in disorder from Topçuköy via Sinanlı towards Karamehmet and Çorlu."
     },
     {
      "unit": "tr_1corps",
@@ -3267,7 +3271,7 @@
        41.24
       ]
      ],
-     "desc_el": "Το Α΄ Σώμα συνέχισε την υποχώρηση από το Σινανλί προς το Τσορλού, ανάμεσα σε πρόσφυγες."
+     "desc_en": "The I Corps continued its retreat from Sinanlı towards Çorlu, among refugees."
     },
     {
      "unit": "tr_4corps",
@@ -3277,7 +3281,7 @@
       "buyukkaristiran",
       "corlu"
      ],
-     "desc_el": "Τα υπολείμματα του Δ΄ Σώματος έφτασαν από το Καριστιράν στο Τσορλού."
+     "desc_en": "The remnants of the IV Corps reached Çorlu from Karıştıran."
     },
     {
      "unit": "tr_hq",
@@ -3297,7 +3301,7 @@
        41.1437
       ]
      ],
-     "desc_el": "Το στρατηγείο της Ανατολικής Στρατιάς πέρασε από το Τσορλού πίσω στις γραμμές της Τσατάλτζας."
+     "desc_en": "The headquarters of the Eastern Army moved from Çorlu back to the Çatalca lines."
     },
     {
      "unit": "tr_3corps",
@@ -3317,7 +3321,7 @@
        41.1437
       ]
      ],
-     "desc_el": "Από το Σαράι το Γ΄ Σώμα συνέχισε νότια, προς τις γραμμές της Τσατάλτζας."
+     "desc_en": "From Saray the III Corps continued south, towards the Çatalca lines."
     }
    ],
    "lines": [
@@ -3394,191 +3398,189 @@
  ],
  "sources": [
   {
-   "title": "Battle of Lule Burgas (αγγλική Βικιπαίδεια)",
+   "title": "Battle of Lule Burgas (English Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Lule_Burgas"
   },
   {
-   "title": "Люлебургаско-Бунархисарска операция (βουλγαρική Βικιπαίδεια)",
-   "url": "https://bg.wikipedia.org/wiki/Люлебургаско-Бунархисарска_операция"
+   "title": "Lule Burgas–Bunarhisar operation (Bulgarian Wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9B%D1%8E%D0%BB%D0%B5%D0%B1%D1%83%D1%80%D0%B3%D0%B0%D1%81%D0%BA%D0%BE-%D0%91%D1%83%D0%BD%D0%B0%D1%80%D1%85%D0%B8%D1%81%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F"
   },
   {
-   "title": "Lüleburgaz Muharebesi (τουρκική Βικιπαίδεια)",
+   "title": "Lüleburgaz Muharebesi (Turkish Wikipedia)",
    "url": "https://tr.wikipedia.org/wiki/L%C3%BCleburgaz_Muharebesi"
   },
   {
-   "title": "Schlacht von Lüleburgaz (γερμανική Βικιπαίδεια)",
+   "title": "Schlacht von Lüleburgaz (German Wikipedia)",
    "url": "https://de.wikipedia.org/wiki/Schlacht_von_L%C3%BCleburgaz"
   },
   {
-   "title": "Μάχη του Λουλέ Μπουργκάς (ελληνική Βικιπαίδεια)",
-   "url": "https://el.wikipedia.org/wiki/Μάχη_του_Λουλέ_Μπουργκάς"
+   "title": "Battle of Lule Burgas (Greek Wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%AC%CF%87%CE%B7_%CF%84%CE%BF%CF%85_%CE%9B%CE%BF%CF%85%CE%BB%CE%AD_%CE%9C%CF%80%CE%BF%CF%85%CF%81%CE%B3%CE%BA%CE%AC%CF%82"
   },
   {
-   "title": "Mahmud Muhtar Pascha, Meine Führung im Balkankriege 1912 (Berlin 1913), πλήρες κείμενο",
+   "title": "Mahmud Muhtar Pascha, Meine Führung im Balkankriege 1912 (Berlin 1913), full text",
    "url": "https://archive.org/stream/meinefuhrungim00mahm/meinefuhrungim00mahm_djvu.txt"
   },
   {
-   "title": "E. Ashmead-Bartlett, With the Turks in Thrace (1913), πλήρες κείμενο",
+   "title": "E. Ashmead-Bartlett, With the Turks in Thrace (1913), full text",
    "url": "https://archive.org/stream/withturksinthrac00ashmuoft/withturksinthrac00ashmuoft_djvu.txt"
   },
   {
-   "title": "H. Wagner, With the Victorious Bulgarians (1913), πλήρες κείμενο",
+   "title": "H. Wagner, With the Victorious Bulgarians (1913), full text",
    "url": "https://archive.org/stream/withvictoriousbu00wagn/withvictoriousbu00wagn_djvu.txt"
   },
   {
-   "title": "Разгромът на турската Източна армия, боевете за Люлебургаз и Бунархисар (bTV)",
+   "title": "Razgromat na turskata Iztochna armiya, boevete za Lyuleburgaz i Bunarhisar (bTV)",
    "url": "https://btvnovinite.bg/balkanskata/boini-deistvia/razgromt-na-turskata-iztochna-armiya-boevete-za-lyuleburgaz-i-bunarhisar.html"
   },
   {
-   "title": "Най-кървавата битка от Балканската война (bulgarianhistory.org)",
+   "title": "Nay-karvavata bitka ot Balkanskata voyna (bulgarianhistory.org)",
    "url": "https://bulgarianhistory.org/naj-kurvavata-bitka-ot-balkanskata-vojna/"
   },
   {
-   "title": "Люлебургаско-Бунархисарска операция (BgWars.net)",
+   "title": "Lyuleburgasko-Bunarhisarska operatsiya (BgWars.net)",
    "url": "http://bgwars.net/p-Liuleburgasko-Bunarhisarska-operatsiya-39"
   },
   {
-   "title": "Епичните боеве при Люлебургас–Бунархисар (Bulgarian Times)",
+   "title": "Epichnite boeve pri Lyuleburgas–Bunarhisar (Bulgarian Times)",
    "url": "https://bulgariantimes.co.uk/battle-of-luleburgaz-bunarhisar/"
   },
   {
-   "title": "Sakızköy, Lüleburgaz (αγγλική Βικιπαίδεια· παλιό όνομα Satık köy)",
+   "title": "Sakızköy, Lüleburgaz (English Wikipedia; old name Satık köy)",
    "url": "https://en.wikipedia.org/wiki/Sak%C4%B1zk%C3%B6y,_L%C3%BCleburgaz"
   },
   {
-   "title": "OpenStreetMap (συντεταγμένες χωριών, ρεμάτων και σταθμών μέσω Overpass)",
+   "title": "OpenStreetMap (coordinates of villages, streams and stations via Overpass)",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "date_notes": "Η αφήγηση ακολουθεί το events.json (w1_lule_burgas: 15–20 Οκτωβρίου π.η. = 28 Οκτωβρίου–2 Νοεμβρίου ν.η.) και την κάρτα της μάχης· δεν βρέθηκε ουσιαστική σύγκρουση. Το 1ο βήμα (13–14 Οκτωβρίου) δείχνει την προσέγγιση, πριν από την αρχή της μάχης κατά το events.json· εκείνες τις μέρες ο Αμπντουλάχ πασάς είχε ακόμη το στρατηγείο του στο Τσορλού (Ashmead-Bartlett, 27 Οκτ. ν.η.). Αποκλίσεις μέσα στις πηγές: (α) Η είσοδος στο Λουλέ Μπουργκάς: η βουλγαρική Βικιπαίδεια τη βάζει το βράδυ της πρώτης μέρας (28 Οκτ. ν.η. = 15 π.η.), ο αυτόπτης Ashmead-Bartlett γύρω στις 14:00 της 29 Οκτ. ν.η. (16 π.η.), η τουρκική Βικιπαίδεια στις 30 Οκτ. ν.η. (17 π.η.)· οι βουλγαρικές αφηγήσεις (bTV, bulgarianhistory) λύνουν τη διαφορά: η 1η Ταξιαρχία της 6ης Μεραρχίας μπήκε στις 16 π.η., δέχτηκε αντεπίθεση και η 1η Μεραρχία ξαναπήρε την πόλη στις 17 π.η. Αυτό ακολουθεί η ιστορία. (β) Η διάσπαση στο Σατίκιοϊ: 31 Οκτ. ν.η. = 18 π.η. (αγγλική Βικιπαίδεια, bTV), ενώ μία ιστοσελίδα τη βάζει 1 Νοεμβρίου ν.η. (γ) Το τέλος: η κάρτα και η αγγλική Βικιπαίδεια δίνουν τη γενική υποχώρηση τη νύχτα 19/20 π.η. (1–2 Νοεμ. ν.η.)· η τουρκική Βικιπαίδεια τη σταδιακή σύμπτυξη της 2ης Στρατιάς ως τη νύχτα 20/21 π.η. (2–3 Νοεμ. ν.η.) και η γερμανική Βικιπαίδεια ξεκινά τη μάχη στις 29 Οκτ. ν.η. (δ) Οι βουλγαρικές ιστοσελίδες χρονολογούν την «επιχείρηση» 14–20 ή 15–19 Οκτωβρίου π.η. (ε) Ο Wagner (ν.η.) βάζει την κατάρρευση του οθωμανικού αριστερού στις 30 Οκτ. και μια τελευταία οθωμανική επίθεση στις 2 Νοεμ., μία μέρα αργότερα από τις άλλες πηγές· δεν χρησιμοποιήθηκε για ημερομηνίες. Οι ώρες: 05:30 έξοδος του Γ΄ Σώματος από τη Βιζύη, 16:30 είσοδος του ΙΗ΄ Σώματος στο κενό και μεσάνυχτα 17/18 μετακίνηση του στρατηγείου στο Αχμέτμπεϊ (Mahmud Muhtar)· 14:00 Λουλέ Μπουργκάς (Ashmead-Bartlett)· 15:00 επίθεση της 5ης Μεραρχίας, 15:40 υποχώρηση του Δ΄ Σώματος, 23:00 διαταγή σύμπτυξης, 08:30 επίθεση της 6ης Μεραρχίας, 17:00 εξάντληση πυρομαχικών (τουρκική Βικιπαίδεια).",
- "notes": "Οι θέσεις των οθωμανικών σωμάτων στηρίζονται στο ημερολόγιο-απομνημόνευμα του Μαχμούτ Μουχτάρ πασά (Meine Führung im Balkankriege, με τις διαταγές και αναφορές της 2ης Ανατολικής Στρατιάς) και στον αυτόπτη Ashmead-Bartlett: Δ΄ Σώμα στο Λουλέ Μπουργκάς, Α΄ στο Τουρκμπέη, Β΄ στον λόφο ανατολικά του Καραγάτς, Γ΄ από τη Βιζύη στο ρέμα του Σογουτζάκ, ΙΖ΄ στα υψώματα 3 χλμ. δυτικά του Τοπτσούκιοϊ και μετά νότια της Τσονγκαράς, ΙΗ΄ στο κενό ανάμεσά τους· οι συγκεκριμένες συντεταγμένες είναι σχηματικές. Οι βουλγαρικές μεραρχίες τοποθετούνται κατά τη βουλγαρική Βικιπαίδεια και τις βουλγαρικές αφηγήσεις (5η στο Μπουνάρ Χισάρ, 4η στο Καραγάτς, 6η στο Τουρκμπέη–Λουλέ Μπουργκάς, 10η στο νοτιοδυτικό άκρο, 1η στο Λουλέ Μπουργκάς). Σχηματικά είναι: οι αφετηρίες των βουλγαρικών μεραρχιών στις 14–15 Οκτωβρίου (Τζελαλιγιέ, Τζεϊλάνκιοϊ), όλες οι θέσεις της 1ης και της 10ης Μεραρχίας και του βουλγαρικού ιππικού μετά τις 17 Οκτωβρίου, η διαδρομή της ταξιαρχίας της 3ης Μεραρχίας, οι θέσεις του ΙΖ΄ και του ΙΗ΄ Σώματος πριν από τη μάχη και οι γραμμές μετώπου. Κατά προσέγγιση: τα «Υψώματα ανατολικά του Καραγάτς» (στη ράχη Göldere Sırtı) και τα «Υψώματα ανατολικά του Λουλέ Μπουργκάς» (θέσεις του Δ΄ Σώματος). Ταυτίσεις: Σατίκιοϊ (Сатъкьой) = σημερινό Sakızköy, που αρχικά λεγόταν Satık köy· Τσονγκαρά = Cevizköy (τουρκική Βικιπαίδεια)· Τουρκ Μπέη = Turgutbey. Το Τατάρλι της οθωμανικής γραμμής Τοπτσούκιοϊ–Τατάρλι–Πασάκιοϊ δεν ταυτίστηκε (η τουρκική Βικιπαίδεια το συνδέει λανθασμένα με χωριό κοντά στη Ραιδεστό)· σχεδιάζεται ανάμεσα στο Τοπτσούκιοϊ και το Πασάκιοϊ, και εκεί τοποθετείται και η 6η Μεραρχία στις 19–20 Οκτωβρίου. Τα ρέματα Σογουτζάκ, Καραγάτς, Ποϊραλί και Τσονγκαρά δεν σχεδιάζονται· η θέση τους συνάγεται από τα χωριά (ρέουν προς τα νοτιοδυτικά, προς τον Εργίνη). Αμφισβητούμενα: η τουρκική Βικιπαίδεια γράφει ότι το Γ΄ Σώμα ξαναπήρε το Μπουνάρ Χισάρ στις 18 Οκτωβρίου π.η., αλλά οι διαταγές του ίδιου του Μαχμούτ Μουχτάρ δείχνουν τους Βουλγάρους να κρατούν θέση δυτικά του ρέματος του Καραγάτς κοντά στο Ποϊραλί και οι βουλγαρικές πηγές την 5η Μεραρχία στους λόφους ανατολικά της πόλης· η ιστορία κρατά την πόλη βουλγαρική. Η επίθεση της 4ης Μεραρχίας στις 19 Οκτωβρίου πέτυχε κατά τις βουλγαρικές πηγές και αποκρούστηκε κατά τις τουρκικές. Ο Wagner (Kavakdere, Τσερκέζκιοϊ) δεν ταιριάζει με τις άλλες πηγές και δεν χρησιμοποιήθηκε. Αριθμοί: Βούλγαροι 107.386–108.000 με 360 πυροβόλα και 116 πολυβόλα· Οθωμανοί 126.000–130.000 με 342 πυροβόλα· βουλγαρικές απώλειες 20.162 (νεκροί 2.534 ή 2.536)· οθωμανικές περίπου 22.000 νεκροί και τραυματίες (25–30.000 κατά βουλγαρικές πηγές), 2.800 αιχμάλωτοι, 45 πυροβόλα (42 ή 50 σε άλλες πηγές). Τα 36 πυροβόλα του Καραγάτς δίνονται από την αγγλική Βικιπαίδεια και βουλγαρικές αφηγήσεις.",
  "roster": {
   "bg_5div": {
-   "full_el": "5η Πεζική Μεραρχία Δούναβη",
-   "parent_el": "3η Στρατιά",
-   "commander_el": "Υποστράτηγος Πάβελ Χρίστοφ",
-   "strength_el": "Τρεις ταξιαρχίες· 498 αξιωματικοί και 30.221 άνδρες, 72 πυροβόλα στην επιστράτευση. Στις 17 Οκτωβρίου, στο μέτωπο Τσονγκαρά–Σογουτζάκ, περίπου 30 τάγματα με 30 πυροβόλα.",
-   "origin_el": "Έδρα ειρήνης το Ρούσε. Μετά τη νίκη στις Σαράντα Εκκλησιές κατέβηκε από τις 14 Οκτωβρίου στο Μπουνάρ Χισάρ, αριστερό άκρο της 3ης Στρατιάς.",
-   "role_el": "Δέχτηκε στις 17 Οκτωβρίου την επίθεση τριών οθωμανικών σωμάτων και υποχώρησε 6–7 χλμ.· στη νυχτερινή αντεπίθεση προς τις 19 έχασε, κατά τις τουρκικές πηγές, τα τρία τέταρτα των αξιωματικών της."
+   "full_en": "5th Danube Infantry Division",
+   "parent_en": "3rd Army",
+   "commander_en": "Major General Pavel Hristov",
+   "strength_en": "Three brigades; 498 officers and 30,221 men, 72 guns at mobilisation. On 17 October, on the Çongara–Soğucak front, about 30 battalions with 30 guns.",
+   "origin_en": "Peacetime headquarters at Ruse. After the victory at Kirk Kilisse it came down from 14 October to Pınarhisar, the left end of the 3rd Army.",
+   "role_en": "On 17 October it received the attack of three Ottoman corps and withdrew 6–7 km; in the night counter-attack leading to the 19th it lost, according to Turkish sources, three quarters of its officers."
   },
   "bg_4div": {
-   "full_el": "4η Πεζική Μεραρχία Πρεσλάβου",
-   "parent_el": "3η Στρατιά",
-   "commander_el": "Υποστράτηγος Κλίμεντ Μποϊαντζίεφ",
-   "strength_el": "Τρεις ταξιαρχίες· 572 αξιωματικοί και 35.930 άνδρες, 72 πυροβόλα, 24 πολυβόλα στην επιστράτευση.",
-   "origin_el": "Έδρα ειρήνης το Σούμεν. Μετά τις Σαράντα Εκκλησιές κατέβηκε νότια στο Τζεϊλάνκιοϊ, στο κέντρο της 3ης Στρατιάς, απέναντι από το Καραγάτς.",
-   "role_el": "Στις 16 Οκτωβρίου πήρε με τη λόγχη τις πυροβολαρχίες γύρω από το Καραγάτς και 36 πυροβόλα· στις 18 διέσπασε εκεί την οθωμανική γραμμή και στις 19 χτύπησε στην Τσονγκαρά."
+   "full_en": "4th Preslav Infantry Division",
+   "parent_en": "3rd Army",
+   "commander_en": "Major General Kliment Boyadzhiev",
+   "strength_en": "Three brigades; 572 officers and 35,930 men, 72 guns, 24 machine guns at mobilisation.",
+   "origin_en": "Peacetime headquarters at Shumen. After Kirk Kilisse it came south to Ceylanköy, in the centre of the 3rd Army, facing Karaağaç.",
+   "role_en": "On 16 October it took with the bayonet the batteries around Karaağaç and 36 guns; on the 18th it broke through the Ottoman line there and on the 19th struck at Çongara."
   },
   "bg_6div": {
-   "full_el": "6η Πεζική Μεραρχία Βιδινίου",
-   "parent_el": "3η Στρατιά",
-   "commander_el": "Υποστράτηγος Πραβοσλάβ Τένεφ",
-   "strength_el": "Δύο ταξιαρχίες· 346 αξιωματικοί και 23.256 άνδρες, 36 πυροβόλα, 16 πολυβόλα στην επιστράτευση.",
-   "origin_el": "Έδρα ειρήνης η Βράτσα. Μετά τις Σαράντα Εκκλησιές βάδισε νότια στο Τζελαλιγιέ, στο δεξί της 3ης Στρατιάς.",
-   "role_el": "Η 1η Ταξιαρχία της μπήκε στο Λουλέ Μπουργκάς στις 16 Οκτωβρίου και η 2η, με τον ίδιο τον Τένεφ, πήρε το Τουρκμπέη στις 17· στις 18 η μεραρχία χτύπησε το Α΄ Σώμα και έφτασε ως το Σατίκιοϊ."
+   "full_en": "6th Vidin Infantry Division",
+   "parent_en": "3rd Army",
+   "commander_en": "Major General Pravoslav Tenev",
+   "strength_en": "Two brigades; 346 officers and 23,256 men, 36 guns, 16 machine guns at mobilisation.",
+   "origin_en": "Peacetime headquarters at Vratsa. After Kirk Kilisse it marched south to Celaliye, on the right of the 3rd Army.",
+   "role_en": "Its 1st Brigade entered Lule Burgas on 16 October and the 2nd, with Tenev himself, took Türkbey on the 17th; on the 18th the division struck the I Corps and reached as far as Satıköy."
   },
   "bg_1div": {
-   "full_el": "1η Πεζική Μεραρχία Σόφιας",
-   "parent_el": "1η Στρατιά",
-   "commander_el": "Υποστράτηγος Στέφαν Τόσεφ",
-   "strength_el": "374 αξιωματικοί και 24.567 άνδρες, 60 πυροβόλα στην επιστράτευση.",
-   "origin_el": "Έδρα ειρήνης η Σόφια. Μετά το Σελιολού ήρθε με την 1η Στρατιά από το Μπαμπαέσκι, με βάση την Οδηγία αρ. 5 της 13ης Οκτωβρίου.",
-   "role_el": "Στις 17 Οκτωβρίου απέκρουσε εφεδρική οθωμανική μεραρχία και ξαναπήρε το Λουλέ Μπουργκάς σε μάχη σώμα με σώμα· στις 18 χτύπησε μέσα στην ομίχλη προς το Σατίκιοϊ."
+   "full_en": "1st Sofia Infantry Division",
+   "parent_en": "1st Army",
+   "commander_en": "Major General Stefan Toshev",
+   "strength_en": "374 officers and 24,567 men, 60 guns at mobilisation.",
+   "origin_en": "Peacetime headquarters at Sofia. After Seliolu it came with the 1st Army from Babaeski, on the basis of Directive No. 5 of 13 October.",
+   "role_en": "On 17 October it repulsed an Ottoman reserve division and retook Lule Burgas in hand-to-hand fighting; on the 18th it struck in the fog towards Satıköy."
   },
   "bg_10div": {
-   "full_el": "10η Μικτή Πεζική Μεραρχία",
-   "parent_el": "1η Στρατιά",
-   "commander_el": "Υποστράτηγος Στόγιου Μπραντιστίλοφ",
-   "strength_el": "Δύο ταξιαρχίες, 16 τάγματα.",
-   "origin_el": "Συγκροτήθηκε στην επιστράτευση του 1912 από μία ταξιαρχία της 1ης και μία της 6ης Μεραρχίας· ήρθε από το Μπαμπαέσκι με την 1η Στρατιά.",
-   "role_el": "Έφτασε στις 16 Οκτωβρίου στο νοτιοδυτικό άκρο του μετώπου· στις 17 τμήματά της έπιασαν τον σιδηροδρομικό σταθμό και πλευροκόπησαν το Δ΄ Σώμα, και στις 18 προχώρησε ως το Εβρένσεκιζ."
+   "full_en": "10th Composite Infantry Division",
+   "parent_en": "1st Army",
+   "commander_en": "Major General Stoyu Bradistilov",
+   "strength_en": "Two brigades, 16 battalions.",
+   "origin_en": "It was formed at the mobilisation of 1912 from one brigade of the 1st and one of the 6th Division; it came from Babaeski with the 1st Army.",
+   "role_en": "On 16 October it reached the south-western end of the front; on the 17th elements of it seized the railway station and took the IV Corps in flank, and on the 18th it advanced to Evrensekiz."
   },
   "bg_cav": {
-   "full_el": "Μεραρχία Ιππικού",
-   "parent_el": "Γενικό Στρατηγείο του βουλγαρικού στρατού: κατά τον Χάουελ ο διοικητής της ενεργούσε απευθείας με διαταγές του αρχιστρατήγου· κατά τον βουλγαρικό εγκυκλοπαιδικό οδηγό άρχισε τον πόλεμο στη σύνθεση της 1ης Στρατιάς.",
-   "commander_el": "Υποστράτηγος Ατανάς Ναζλάμοφ",
-   "strength_el": "Δύο ταξιαρχίες ιππικού· 132 αξιωματικοί και περίπου 3.000 ιππείς, 16 πυροβόλα.",
-   "origin_el": "Μετά τη μάχη των Σαράντα Εκκλησιών, όπου πήρε τη Γενιτζέ, έφτασε πρώτη στο Μπαμπαέσκι και το κρατούσε από τις 12 Οκτωβρίου.",
-   "role_el": "Κάλυψε το νότιο άκρο της 1ης Στρατιάς προς τον σιδηρόδρομο και τον Εργίνη· στις 18 Οκτωβρίου βγήκε στα νώτα του Δ΄ Σώματος, στον δρόμο του Τσορλού."
+   "full_en": "Cavalry Div.",
+   "parent_en": "General Headquarters of the Bulgarian army: according to Howell its commander acted directly on the orders of the commander-in-chief; according to the Bulgarian encyclopaedic guide it began the war as part of the 1st Army.",
+   "commander_en": "Major General Atanas Nazlamov",
+   "strength_en": "Two cavalry brigades; 132 officers and about 3,000 horsemen, 16 guns.",
+   "origin_en": "After the battle of Kirk Kilisse, where it took Yenice, it was the first to reach Babaeski and held it from 12 October.",
+   "role_en": "It covered the southern end of the 1st Army towards the railway and the Ergene; on 18 October it got into the rear of the IV Corps, on the Çorlu road."
   },
   "tr_hq": {
-   "full_el": "Στρατηγείο της Ανατολικής Στρατιάς",
-   "parent_el": "Ανώτατη Διοίκηση του οθωμανικού στρατού, υπό τον Ναζίμ πασά, υπουργό Στρατιωτικών και αναπληρωτή αρχιστράτηγο",
-   "commander_el": "Αντιστράτηγος Αμπντουλάχ πασάς",
-   "strength_el": "Η 1η Ανατολική Στρατιά (Α΄, Β΄ και Δ΄ Σώμα), περίπου 65.000 άνδρες.",
-   "origin_el": "Μετά τις Σαράντα Εκκλησιές το στρατηγείο είχε περάσει στο Τσορλού· στις 15 Οκτωβρίου πήγε βιαστικά στο Σατίκιοϊ, πίσω από το μέτωπο.",
-   "role_el": "Τη νύχτα της 17ης διέταξε σύμπτυξη πίσω από το ρέμα της Τσονγκαράς και πέρασε στο Αχμέτμπεϊ· μετά τη διάσπαση της 18ης γύρισε στο Τσορλού και από εκεί στην Τσατάλτζα."
+   "full_en": "Headquarters of the Eastern Army",
+   "parent_en": "Supreme Command of the Ottoman army, under Nazım Pasha, Minister of War and deputy commander-in-chief",
+   "commander_en": "Lieutenant General Abdullah Pasha",
+   "strength_en": "The 1st Eastern Army (I, II and IV Corps), about 65,000 men.",
+   "origin_en": "After Kirk Kilisse the headquarters had moved to Çorlu; on 15 October it went in haste to Satıköy, behind the front.",
+   "role_en": "On the night of the 17th it ordered a withdrawal behind the Çongara stream and moved to Ahmetbey; after the breakthrough of the 18th it returned to Çorlu and from there to Çatalca."
   },
   "tr_4corps": {
-   "full_el": "Δ΄ Σώμα Στρατού",
-   "parent_el": "1η Ανατολική Στρατιά",
-   "commander_el": "Αντιστράτηγος Αχμέτ Αμπούκ πασάς",
-   "strength_el": "Η 12η Μεραρχία και εφεδρικές μεραρχίες, φθαρμένες από τις Σαράντα Εκκλησιές.",
-   "origin_el": "Μετά τις Σαράντα Εκκλησιές μαζεύτηκε στο Μπαμπαέσκι και πιάστηκε στο Λουλέ Μπουργκάς, στο νότιο άκρο της οθωμανικής γραμμής.",
-   "role_el": "Στις 16 Οκτωβρίου η 12η Μεραρχία του ξαναπήρε τη μισή πόλη· στις 17 υποχώρησε από τις 15:40 και στις 18 διαλύθηκε στον δρόμο του Τσορλού. Κατά τις διαταγές της 15ης προς 16η ο Αμπούκ πασάς συντόνιζε και το Α΄ και το Β΄ Σώμα."
+   "full_en": "IV Army Corps",
+   "parent_en": "1st Eastern Army",
+   "commander_en": "Lieutenant General Ahmed Abuk Pasha",
+   "strength_en": "The 12th Division and reserve divisions, worn down since Kirk Kilisse.",
+   "origin_en": "After Kirk Kilisse it gathered at Babaeski and was deployed at Lule Burgas, at the southern end of the Ottoman line.",
+   "role_en": "On 16 October its 12th Division retook half the town; on the 17th it retreated from 15:40 and on the 18th disintegrated on the Çorlu road. According to the orders of the night of 15–16 Abuk Pasha also coordinated the I and II Corps."
   },
   "tr_cav": {
-   "full_el": "Οθωμανικό ιππικό του Σαλίχ πασά",
-   "parent_el": "1η Ανατολική Στρατιά",
-   "commander_el": "Σαλίχ πασάς",
-   "strength_el": "Περίπου 800 ιππείς στον σταθμό.",
-   "origin_el": "Κάλυπτε το νότιο άκρο της οθωμανικής γραμμής, στον σιδηροδρομικό σταθμό του Λουλέ Μπουργκάς.",
-   "role_el": "Στις 16 Οκτωβρίου υπερασπίστηκε τον σταθμό, έχασε 150 άνδρες και συμπτύχθηκε προς τη γέφυρα του Εργίνη."
+   "full_en": "Salih Pasha's Ottoman cavalry",
+   "parent_en": "1st Eastern Army",
+   "commander_en": "Salih Pasha",
+   "strength_en": "About 800 horsemen at the station.",
+   "origin_en": "It covered the southern end of the Ottoman line, at Lule Burgas railway station.",
+   "role_en": "On 16 October it defended the station, lost 150 men and fell back towards the bridge over the Ergene."
   },
   "tr_1corps": {
-   "full_el": "Α΄ Σώμα Στρατού",
-   "parent_el": "1η Ανατολική Στρατιά",
-   "commander_el": "Ομέρ Γιαβέρ πασάς",
-   "strength_el": "2η και 3η Μεραρχία, 1η Προσωρινή Μεραρχία και εφεδρική Μεραρχία Ουσάκ.",
-   "origin_el": "Μετά τη φυγή από το Σελιολού ανασυντάχθηκε πίσω από το Μπαμπαέσκι και πιάστηκε στο Τουρκμπέη.",
-   "role_el": "Στις 17 Οκτωβρίου η Μεραρχία Ουσάκ τράπηκε σε φυγή· στις 18 το σώμα δέχτηκε επίθεση την ώρα που αποχωρούσε και απωθήθηκε μέσω Τατάρλι προς το Σινανλί και το Τσορλού."
+   "full_en": "I Army Corps",
+   "parent_en": "1st Eastern Army",
+   "commander_en": "Ömer Yaver Pasha",
+   "strength_en": "2nd and 3rd Divisions, 1st Provisional Division and Uşak Reserve Division.",
+   "origin_en": "After the flight from Seliolu it reorganised behind Babaeski and was deployed at Türkbey.",
+   "role_en": "On 17 October the Uşak Division was put to flight; on the 18th the corps was attacked as it was pulling out and was driven back via Tatarlı towards Sinanlı and Çorlu."
   },
   "tr_2corps": {
-   "full_el": "Β΄ Σώμα Στρατού",
-   "parent_el": "1η Ανατολική Στρατιά",
-   "commander_el": "Σεβκέτ Τουργκούτ πασάς",
-   "strength_el": "4η και 5η Μεραρχία και εφεδρική Μεραρχία Κασταμονής· η 5η Μεραρχία είχε στο τέλος περίπου 2.000 άνδρες.",
-   "origin_el": "Μετά τις Σαράντα Εκκλησιές ανασυντάχθηκε και πιάστηκε στον λόφο ανατολικά του Καραγάτς.",
-   "role_el": "Έχασε στις 16 Οκτωβρίου τις πυροβολαρχίες του Καραγάτς αλλά κράτησε ανατολικότερα· η επίθεσή του το πρωί της 17ης απέτυχε και στις 18 υποχώρησε στο Τοπτσούκιοϊ και ύστερα νότια."
+   "full_en": "II Army Corps",
+   "parent_en": "1st Eastern Army",
+   "commander_en": "Şevket Turgut Pasha",
+   "strength_en": "4th and 5th Divisions and Kastamonu Reserve Division; the 5th Division had about 2,000 men at the end.",
+   "origin_en": "After Kirk Kilisse it reorganised and was deployed on the hill east of Karaağaç.",
+   "role_en": "On 16 October it lost the batteries of Karaağaç but held further east; its attack on the morning of the 17th failed and on the 18th it retreated to Topçuköy and then south."
   },
   "tr_3corps": {
-   "full_el": "Γ΄ Σώμα Στρατού",
-   "parent_el": "2η Ανατολική Στρατιά",
-   "commander_el": "Υποστράτηγος Μαχμούτ Μουχτάρ πασάς",
-   "strength_el": "7η, 8η και 9η Μεραρχία και εφεδρικές Μεραρχίες Ικονίου και Αμάσειας· πριν από τη μάχη 25 τάγματα και 13 πυροβολαρχίες, αργότερα περίπου 20.000 άνδρες.",
-   "origin_el": "Ανασυντάχθηκε δυτικά της Βιζύης μετά τις Σαράντα Εκκλησιές και συμπληρώθηκε με εφεδρικές μεραρχίες· βγήκε από τη Βιζύη στις 05:30 της 16ης Οκτωβρίου.",
-   "role_el": "Ο πυρήνας της επίθεσης κατά της 5ης βουλγαρικής Μεραρχίας στο Μπουνάρ Χισάρ. Έχασε περίπου το ένα πέμπτο της δύναμής του και υποχώρησε με τάξη, όταν τελείωσαν τα βλήματα του πυροβολικού."
+   "full_en": "III Army Corps",
+   "parent_en": "2nd Eastern Army",
+   "commander_en": "Major General Mahmud Muhtar Pasha",
+   "strength_en": "7th, 8th and 9th Divisions and the Konya and Amasya Reserve Divisions; before the battle 25 battalions and 13 batteries, later about 20,000 men.",
+   "origin_en": "It reorganised west of Vize after Kirk Kilisse and was made up to strength with reserve divisions; it marched out of Vize at 05:30 on 16 October.",
+   "role_en": "The core of the attack on the Bulgarian 5th Division at Pınarhisar. It lost about a fifth of its strength and retreated in good order, when the artillery shells ran out."
   },
   "tr_17corps": {
-   "full_el": "ΙΖ΄ Σώμα Στρατού (προσωρινό)",
-   "parent_el": "2η Ανατολική Στρατιά",
-   "commander_el": "Μαχμούτ πασάς",
-   "strength_el": "Εφεδρικές Μεραρχίες Σαμψούντας, Ερεγλί και Τραπεζούντας· στην αρχή 10 τάγματα και 4 πυροβολαρχίες.",
-   "origin_el": "Σώμα εφέδρων από τη Μικρά Ασία, που συγκεντρώθηκε στο Ουζούν Χατζή και στις 16 Οκτωβρίου στα υψώματα δυτικά του Τοπτσούκιοϊ.",
-   "role_el": "Στις 17 Οκτωβρίου πήρε τα υψώματα νότια της Τσονγκαράς· στις 19 η Μεραρχία Σαμψούντας του αντεπιτέθηκε και κράτησε τις θέσεις ως το απόγευμα, πριν από τη γενική υποχώρηση."
+   "full_en": "XVII Army Corps (provisional)",
+   "parent_en": "2nd Eastern Army",
+   "commander_en": "Mahmud Pasha",
+   "strength_en": "The Samsun, Ereğli and Trabzon Reserve Divisions; at first 10 battalions and 4 batteries.",
+   "origin_en": "A corps of reservists from Asia Minor, which concentrated at Uzunhacı and on 16 October on the heights west of Topçuköy.",
+   "role_en": "On 17 October it took the heights south of Çongara; on the 19th its Samsun Division counter-attacked and held the positions until the afternoon, before the general retreat."
   },
   "tr_18corps": {
-   "full_el": "ΙΗ΄ Σώμα Στρατού (προσωρινό)",
-   "parent_el": "2η Ανατολική Στρατιά",
-   "commander_el": "Αντιστράτηγος Αχμέτ Χαμντί πασάς, που διηύθυνε και τη 2η Ανατολική Στρατιά",
-   "strength_el": "Εφεδρικές Μεραρχίες Γιοζγκάτ, Άγκυρας και Αϊδινίου· στην αρχή 9 τάγματα και 3 πυροβολαρχίες.",
-   "origin_el": "Σώμα εφέδρων από τη Μικρά Ασία, που στάλθηκε από το Σαράι στη Βιζύη για να ενωθεί με το Γ΄ και το ΙΖ΄ Σώμα.",
-   "role_el": "Από τις 16:30 της 16ης Οκτωβρίου έκλεισε το κενό ανάμεσα στο ΙΖ΄ και το Γ΄ Σώμα, στο οποίο έδωσε 8 τάγματα και 3 πυροβολαρχίες· πήρε μέρος στην επίθεση της 17ης και υποχώρησε πέρα από τη Βιζύη."
+   "full_en": "XVIII Army Corps (provisional)",
+   "parent_en": "2nd Eastern Army",
+   "commander_en": "Lieutenant General Ahmed Hamdi Pasha, who also directed the 2nd Eastern Army",
+   "strength_en": "The Yozgat, Ankara and Aydın Reserve Divisions; at first 9 battalions and 3 batteries.",
+   "origin_en": "A corps of reservists from Asia Minor, which was sent from Saray to Vize to join the III and XVII Corps.",
+   "role_en": "From 16:30 on 16 October it closed the gap between the XVII and III Corps, to the latter of which it gave 8 battalions and 3 batteries; it took part in the attack of the 17th and retreated beyond Vize."
   },
   "bg_6_1": {
-   "full_el": "1η Ταξιαρχία της 6ης Μεραρχίας",
-   "parent_el": "6η Μεραρχία",
-   "commander_el": "Συνταγματάρχης Τοντόρ Καντάρτζιεφ",
-   "strength_el": "Δύο συντάγματα, το 3ο Βιδινίου και το 15ο Λομ.",
-   "origin_el": "Συντάγματα από το Βιδίνι και το Λομ, στον Δούναβη· κατέβηκε με την 6η Μεραρχία από τις Σαράντα Εκκλησιές.",
-   "role_el": "Κατέβηκε στις 16 Οκτωβρίου από τους λόφους βόρεια του Λουλέ Μπουργκάς και ύψωσε σημαία στο τζαμί γύρω στις 14:00· πριν νυχτώσει η αντεπίθεση της 12ης οθωμανικής Μεραρχίας της άφησε μόνο τη μισή πόλη."
+   "full_en": "1st Brigade of the 6th Division",
+   "parent_en": "6th Division",
+   "commander_en": "Colonel Todor Kantardzhiev",
+   "strength_en": "Two regiments, the 3rd Vidin and the 15th Lom.",
+   "origin_en": "Regiments from Vidin and Lom, on the Danube; it came down with the 6th Division from Kirk Kilisse.",
+   "role_en": "On 16 October it came down from the hills north of Lule Burgas and raised a flag on the mosque at around 14:00; before nightfall the counter-attack of the Ottoman 12th Division left it only half the town."
   },
   "bg_3div_br": {
-   "full_el": "Ταξιαρχία της 3ης Βαλκανικής Μεραρχίας",
-   "parent_el": "3η Μεραρχία",
-   "strength_el": "Δύο συντάγματα, 8 τάγματα, ≈ 8.000 τουφέκια (η κανονική σύνθεση μιας βουλγαρικής ταξιαρχίας).",
-   "origin_el": "Ταξιαρχία της μεραρχίας του Σλίβεν, που στάλθηκε για να ενισχύσει το βουλγαρικό αριστερό και έφτασε στις 19 Οκτωβρίου μέσω Μπουνάρ Χισάρ.",
-   "role_el": "Πίεσε το οθωμανικό δεξιό στις 19 Οκτωβρίου μαζί με την 5η Μεραρχία, την τελευταία μέρα της μάχης."
+   "full_en": "Brigade of the 3rd Balkan Division",
+   "parent_en": "3rd Division",
+   "strength_en": "Two regiments, 8 battalions, ≈ 8,000 rifles (the normal composition of a Bulgarian brigade).",
+   "origin_en": "A brigade of the Sliven division, which was sent to reinforce the Bulgarian left and arrived on 19 October via Pınarhisar.",
+   "role_en": "It pressed the Ottoman right on 19 October together with the 5th Division, on the last day of the battle."
   }
  }
 }

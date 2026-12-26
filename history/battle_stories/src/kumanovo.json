@@ -1,8 +1,8 @@
 {
  "id": "kumanovo",
- "title_el": "Κουμάνοβο: η μεγάλη σερβική νίκη",
- "subtitle_el": "Περιοχή Κουμάνοβου–Σκοπίων · 10–11 Οκτωβρίου 1912",
- "cover_el": "Στις 10–11 Οκτωβρίου 1912 η σερβική 1η Στρατιά και η οθωμανική Στρατιά του Βαρδάρη, προελαύνοντας η μία προς την άλλη, συγκρούστηκαν στους λόφους βόρεια και ανατολικά του Κουμάνοβου. Ο Ζεκί πασάς αιφνιδίασε τους Σέρβους την πρώτη μέρα, αλλά τη δεύτερη το κέντρο του έσπασε στο Ζέμπρνιακ. Η νίκη άνοιξε στους Σέρβους τον δρόμο για τα Σκόπια και έκρινε την τύχη της βόρειας Μακεδονίας.",
+ "title_en": "Kumanovo: the great Serbian victory",
+ "subtitle_en": "Kumanovo–Skopje area · 10–11 October 1912",
+ "cover_en": "On 10–11 October 1912 the Serbian 1st Army and the Ottoman Vardar Army, advancing towards each other, collided in the hills north and east of Kumanovo. Zeki Pasha surprised the Serbs on the first day, but on the second his centre broke at Zebrnjak. The victory opened the road to Skopje for the Serbs and decided the fate of northern Macedonia.",
  "war": 1,
  "event_ids": [
   "w1_kumanovo",
@@ -13,27 +13,28 @@
  "sides": [
   {
    "key": "serbian",
-   "name_el": "Σερβική 1η Στρατιά",
-   "commander_el": "Διάδοχος Αλέξανδρος (επιτελάρχης Πέταρ Μπόγιοβιτς)"
+   "name_en": "Serbian 1st Army",
+   "commander_en": "Crown Prince Alexander (chief of staff Petar Bojović)"
   },
   {
    "key": "turkish",
-   "name_el": "Οθωμανική Στρατιά του Βαρδάρη",
-   "commander_el": "Ζεκί πασάς"
+   "name_en": "Ottoman Vardar Army",
+   "commander_en": "Zeki Pasha"
   }
  ],
  "places": [
   {
    "id": "vranje",
-   "name_el": "Βράνιε",
+   "name_en": "Vranje",
    "kind": "town",
    "lon": 21.8979,
    "lat": 42.5544,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 117
   },
   {
    "id": "bujanovac",
-   "name_el": "Μπουγιάνοβατς",
+   "name_en": "Bujanovac",
    "kind": "town",
    "lon": 21.7671,
    "lat": 42.4598,
@@ -41,7 +42,7 @@
   },
   {
    "id": "presevo",
-   "name_el": "Πρέσεβο",
+   "name_en": "Preševo",
    "kind": "town",
    "lon": 21.6474,
    "lat": 42.3101,
@@ -49,7 +50,7 @@
   },
   {
    "id": "biljaca",
-   "name_el": "Μπίλιατσα",
+   "name_en": "Biljača",
    "kind": "village",
    "lon": 21.7506,
    "lat": 42.3554,
@@ -57,7 +58,7 @@
   },
   {
    "id": "samoljica",
-   "name_el": "Σαμόλιτσα",
+   "name_en": "Samoljica",
    "kind": "village",
    "lon": 21.7354,
    "lat": 42.3864,
@@ -65,7 +66,7 @@
   },
   {
    "id": "lukarce",
-   "name_el": "Λούκαρτσε",
+   "name_en": "Lukarce",
    "kind": "village",
    "lon": 21.8181,
    "lat": 42.3723,
@@ -73,7 +74,7 @@
   },
   {
    "id": "algunja",
-   "name_el": "Άλγκουνια",
+   "name_en": "Algunja",
    "kind": "village",
    "lon": 21.8166,
    "lat": 42.2607,
@@ -81,16 +82,16 @@
   },
   {
    "id": "mamin_brdo",
-   "name_el": "Ύψ. 576 (Μάμιντσε)",
+   "name_en": "Height 576 (Mamince)",
    "kind": "hill",
    "lon": 21.7237,
    "lat": 42.2656,
-   "src": "osm (Маминско брдо, 576 μ.)",
+   "src": "osm (Maminsko brdo, 576 m)",
    "approx": true
   },
   {
    "id": "karabicane",
-   "name_el": "Καραμπίτσανε",
+   "name_en": "Karabičane",
    "kind": "village",
    "lon": 21.7418,
    "lat": 42.2289,
@@ -98,7 +99,7 @@
   },
   {
    "id": "vaksince",
-   "name_el": "Βάξιντσε",
+   "name_en": "Vaksince",
    "kind": "village",
    "lon": 21.663,
    "lat": 42.2061,
@@ -106,7 +107,7 @@
   },
   {
    "id": "tabanovce",
-   "name_el": "Ταμπάνοβτσε",
+   "name_en": "Tabanovce",
    "kind": "village",
    "lon": 21.7081,
    "lat": 42.2143,
@@ -114,7 +115,7 @@
   },
   {
    "id": "cetirce",
-   "name_el": "Τσέτιρτσε",
+   "name_en": "Četirce",
    "kind": "village",
    "lon": 21.7614,
    "lat": 42.2156,
@@ -122,7 +123,7 @@
   },
   {
    "id": "susevo",
-   "name_el": "Σούσεβο",
+   "name_en": "Suševo",
    "kind": "village",
    "lon": 21.7655,
    "lat": 42.2469,
@@ -130,7 +131,7 @@
   },
   {
    "id": "nikuljane",
-   "name_el": "Νικούλιανε",
+   "name_en": "Nikuljane",
    "kind": "village",
    "lon": 21.7964,
    "lat": 42.2168,
@@ -138,7 +139,7 @@
   },
   {
    "id": "celopek",
-   "name_el": "Τσέλοπεκ",
+   "name_en": "Čelopek",
    "kind": "village",
    "lon": 21.8259,
    "lat": 42.2281,
@@ -146,7 +147,7 @@
   },
   {
    "id": "staro_nagoricane",
-   "name_el": "Στάρο Ναγκόριτσανε",
+   "name_en": "Staro Nagoričane",
    "kind": "village",
    "lon": 21.8294,
    "lat": 42.199,
@@ -154,7 +155,7 @@
   },
   {
    "id": "mlado_nagoricane",
-   "name_el": "Μλάντο Ναγκόριτσανε",
+   "name_en": "Mlado Nagoričane",
    "kind": "village",
    "lon": 21.8275,
    "lat": 42.1612,
@@ -162,60 +163,60 @@
   },
   {
    "id": "popovac",
-   "name_el": "Ύψ. Πόποβατς (519)",
+   "name_en": "Popovac height (519)",
    "kind": "hill",
    "lon": 21.806,
    "lat": 42.176,
-   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "src": "estimate from the description in the Serbian official history (JNA 1959)",
    "approx": true
   },
   {
    "id": "h343",
-   "name_el": "Ύψ. 343 (Τζάμπινα Μαχαλά)",
+   "name_en": "Ht 343 (Džabina Mahala)",
    "kind": "hill",
    "lon": 21.788,
    "lat": 42.166,
-   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "src": "estimate from the description in the Serbian official history (JNA 1959)",
    "approx": true
   },
   {
    "id": "prkin_rid",
-   "name_el": "Ύψ. Πρκιν Ριντ (465)",
+   "name_en": "Prkin Rid height (465)",
    "kind": "hill",
    "lon": 21.835,
    "lat": 42.15,
-   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "src": "estimate from the description in the Serbian official history (JNA 1959)",
    "approx": true
   },
   {
    "id": "srtevica",
-   "name_el": "Σρτέβιτσα",
+   "name_en": "Srtevica",
    "kind": "hill",
    "lon": 21.85,
    "lat": 42.141,
-   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "src": "estimate from the description in the Serbian official history (JNA 1959)",
    "approx": true
   },
   {
    "id": "golubica",
-   "name_el": "Ύψ. Γκολούμπιτσα (375)",
+   "name_en": "Golubica height (375)",
    "kind": "hill",
    "lon": 21.836,
    "lat": 42.126,
-   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "src": "estimate from the description in the Serbian official history (JNA 1959)",
    "approx": true
   },
   {
    "id": "zebrnjak",
-   "name_el": "Ζέμπρνιακ",
+   "name_en": "Zebrnjak",
    "kind": "hill",
    "lon": 21.7853,
    "lat": 42.1491,
-   "src": "osm (μνημείο στην κορυφή)"
+   "src": "osm (memorial on the summit)"
   },
   {
    "id": "pcinja",
-   "name_el": "π. Πτσίνια",
+   "name_en": "Pčinja",
    "kind": "river",
    "lon": 21.8636,
    "lat": 42.144,
@@ -223,7 +224,7 @@
   },
   {
    "id": "vojnik",
-   "name_el": "Βόινικ",
+   "name_en": "Vojnik",
    "kind": "village",
    "lon": 21.8718,
    "lat": 42.1589,
@@ -231,7 +232,7 @@
   },
   {
    "id": "strezovce",
-   "name_el": "Στρέζοβτσε",
+   "name_en": "Strezovce",
    "kind": "village",
    "lon": 21.873,
    "lat": 42.1498,
@@ -239,7 +240,7 @@
   },
   {
    "id": "dovezence",
-   "name_el": "Ντοβέζεντσε",
+   "name_en": "Dovezence",
    "kind": "village",
    "lon": 21.8997,
    "lat": 42.121,
@@ -247,7 +248,7 @@
   },
   {
    "id": "kriva_reka",
-   "name_el": "π. Κρίβα Ρέκα",
+   "name_en": "Kriva Reka",
    "kind": "river",
    "lon": 21.909,
    "lat": 42.12,
@@ -255,7 +256,7 @@
   },
   {
    "id": "klecevce",
-   "name_el": "Κλέτσεβτσε",
+   "name_en": "Klečevce",
    "kind": "village",
    "lon": 21.8561,
    "lat": 42.1163,
@@ -263,15 +264,16 @@
   },
   {
    "id": "kumanovo",
-   "name_el": "Κουμάνοβο",
+   "name_en": "Kumanovo",
    "kind": "town",
    "lon": 21.7185,
    "lat": 42.1359,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 493
   },
   {
    "id": "slupcane",
-   "name_el": "Σλούπτσανε",
+   "name_en": "Slupčane",
    "kind": "village",
    "lon": 21.6278,
    "lat": 42.1733,
@@ -279,7 +281,7 @@
   },
   {
    "id": "recica",
-   "name_el": "Ρέτσιτσα",
+   "name_en": "Rečica",
    "kind": "village",
    "lon": 21.695,
    "lat": 42.1743,
@@ -287,16 +289,16 @@
   },
   {
    "id": "belo_brdo",
-   "name_el": "Μπέλο Μπρντο",
+   "name_en": "Belo Brdo",
    "kind": "hill",
    "lon": 21.7,
    "lat": 42.166,
-   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "src": "estimate from the description in the Serbian official history (JNA 1959)",
    "approx": true
   },
   {
    "id": "gorno_konjare",
-   "name_el": "Γκόρνο Κόνιαρε",
+   "name_en": "Gorno Konjare",
    "kind": "village",
    "lon": 21.7273,
    "lat": 42.1812,
@@ -304,16 +306,16 @@
   },
   {
    "id": "mala_korija",
-   "name_el": "Μάλα Κόρια",
+   "name_en": "Mala Korija",
    "kind": "hill",
    "lon": 21.728,
    "lat": 42.196,
-   "src": "εκτίμηση από την περιγραφή της σερβικής επίσημης ιστορίας (JNA 1959)",
+   "src": "estimate from the description in the Serbian official history (JNA 1959)",
    "approx": true
   },
   {
    "id": "konjarska",
-   "name_el": "π. Κοΐναρσκα (Κόνιαρσκα)",
+   "name_en": "Kojnarska (Konjarska) r.",
    "kind": "river",
    "lon": 21.714,
    "lat": 42.165,
@@ -321,7 +323,7 @@
   },
   {
    "id": "rezanovce",
-   "name_el": "Ρεζάνοβτσε",
+   "name_en": "Režanovce",
    "kind": "village",
    "lon": 21.6753,
    "lat": 42.1574,
@@ -329,7 +331,7 @@
   },
   {
    "id": "opae",
-   "name_el": "Όπαε",
+   "name_en": "Opae",
    "kind": "village",
    "lon": 21.6548,
    "lat": 42.1606,
@@ -337,7 +339,7 @@
   },
   {
    "id": "lopate",
-   "name_el": "Λόπατε",
+   "name_en": "Lopate",
    "kind": "village",
    "lon": 21.6642,
    "lat": 42.1496,
@@ -345,7 +347,7 @@
   },
   {
    "id": "tromedja",
-   "name_el": "Τρόμετζα",
+   "name_en": "Tromeđa",
    "kind": "village",
    "lon": 21.764,
    "lat": 42.1348,
@@ -353,7 +355,7 @@
   },
   {
    "id": "biljanovce",
-   "name_el": "Μπιλιάνοβτσε",
+   "name_en": "Biljanovce",
    "kind": "village",
    "lon": 21.7332,
    "lat": 42.1101,
@@ -361,7 +363,7 @@
   },
   {
    "id": "supli_kamen",
-   "name_el": "Σούπλι Κάμεν",
+   "name_en": "Šupli Kamen",
    "kind": "village",
    "lon": 21.8051,
    "lat": 42.1038,
@@ -369,7 +371,7 @@
   },
   {
    "id": "orasac",
-   "name_el": "Όρασατς",
+   "name_en": "Orašac",
    "kind": "village",
    "lon": 21.7996,
    "lat": 42.0627,
@@ -377,7 +379,7 @@
   },
   {
    "id": "novoseljane",
-   "name_el": "Νοβοσέλιανε",
+   "name_en": "Novoseljane",
    "kind": "village",
    "lon": 21.8539,
    "lat": 42.0643,
@@ -385,7 +387,7 @@
   },
   {
    "id": "murgas",
-   "name_el": "Μούργκας",
+   "name_en": "Murgaš",
    "kind": "village",
    "lon": 21.901,
    "lat": 42.0693,
@@ -393,7 +395,7 @@
   },
   {
    "id": "kutlibeg",
-   "name_el": "Κουτλίμπεγκ",
+   "name_en": "Kutlibeg",
    "kind": "village",
    "lon": 21.9083,
    "lat": 42.0505,
@@ -401,7 +403,7 @@
   },
   {
    "id": "gradiste",
-   "name_el": "Γκράντιστε",
+   "name_en": "Gradište",
    "kind": "village",
    "lon": 21.8875,
    "lat": 42.024,
@@ -409,7 +411,7 @@
   },
   {
    "id": "pezovo",
-   "name_el": "Πέζοβο",
+   "name_en": "Pezovo",
    "kind": "village",
    "lon": 21.9272,
    "lat": 42.044,
@@ -417,7 +419,7 @@
   },
   {
    "id": "pavlesenci",
-   "name_el": "Παβλέσεντσι",
+   "name_en": "Pavlešenci",
    "kind": "village",
    "lon": 21.9015,
    "lat": 41.9991,
@@ -425,7 +427,7 @@
   },
   {
    "id": "zivinje",
-   "name_el": "Ζίβινιε",
+   "name_en": "Živinje",
    "kind": "village",
    "lon": 21.8091,
    "lat": 41.9795,
@@ -433,7 +435,7 @@
   },
   {
    "id": "agino_selo",
-   "name_el": "Άγκινο Σέλο",
+   "name_en": "Agino Selo",
    "kind": "village",
    "lon": 21.681,
    "lat": 42.048,
@@ -441,7 +443,7 @@
   },
   {
    "id": "studena_bara",
-   "name_el": "Στουντένα Μπάρα",
+   "name_en": "Studena Bara",
    "kind": "village",
    "lon": 21.7263,
    "lat": 42.0235,
@@ -449,7 +451,7 @@
   },
   {
    "id": "novo_selo",
-   "name_el": "Νόβο Σέλο",
+   "name_en": "Novo Selo",
    "kind": "village",
    "lon": 21.6323,
    "lat": 42.0957,
@@ -457,7 +459,7 @@
   },
   {
    "id": "nikustak",
-   "name_el": "Νίκουστακ",
+   "name_en": "Nikuštak",
    "kind": "village",
    "lon": 21.5924,
    "lat": 42.0818,
@@ -465,7 +467,7 @@
   },
   {
    "id": "aracinovo",
-   "name_el": "Αράτσινοβο",
+   "name_en": "Aračinovo",
    "kind": "village",
    "lon": 21.5578,
    "lat": 42.0253,
@@ -473,7 +475,7 @@
   },
   {
    "id": "stracin",
-   "name_el": "Στράτσιν",
+   "name_en": "Stracin",
    "kind": "village",
    "lon": 22.0322,
    "lat": 42.1511,
@@ -481,15 +483,16 @@
   },
   {
    "id": "skopje",
-   "name_el": "Σκόπια",
+   "name_en": "Skopje",
    "kind": "town",
    "lon": 21.4317,
    "lat": 41.9961,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 166
   },
   {
    "id": "katlanovo",
-   "name_el": "Κατλάνοβο",
+   "name_en": "Katlanovo",
    "kind": "village",
    "lon": 21.6809,
    "lat": 41.8921,
@@ -497,7 +500,7 @@
   },
   {
    "id": "sveti_nikole",
-   "name_el": "Σβέτι Νίκολε",
+   "name_en": "Sveti Nikole",
    "kind": "town",
    "lon": 21.9421,
    "lat": 41.8647,
@@ -505,40 +508,43 @@
   },
   {
    "id": "veles",
-   "name_el": "Βελεσά",
+   "name_en": "Veles",
    "kind": "town",
    "lon": 21.7706,
    "lat": 41.7189,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 170
   },
   {
    "id": "stip",
-   "name_el": "Ιστίπ",
+   "name_en": "Štip",
    "kind": "town",
    "lon": 22.1936,
    "lat": 41.7375,
-   "src": "osm"
+   "src": "osm",
+   "label_id": 171
   },
   {
    "id": "tetovo",
-   "name_el": "Τέτοβο",
+   "name_en": "Tetovo",
    "kind": "town",
    "lon": 20.967,
    "lat": 42.0,
-   "src": "en.wiki"
+   "src": "en.wiki",
+   "label_id": 496
   }
  ],
  "steps": [
   {
    "date_os": "1912-10-08",
-   "time_el": "7–9 Οκτωβρίου",
-   "title_el": "Δύο στρατοί σε πορεία σύγκρουσης",
-   "text_el": "Ο Πούτνικ περίμενε τη Στρατιά του Βαρδάρη στο Όβτσε Πόλε και έστειλε την 1η Στρατιά του διαδόχου Αλεξάνδρου νότια από το Βράνιε. Στις 7 Οκτωβρίου η στρατιά πέρασε τα σύνορα σε τρεις φάλαγγες: η Μεραρχία Μοράβα Ι προς το Ταμπάνοβτσε, η Δρίνου Ι προς το Νικούλιανε και η Δούναβη Ι μέσω Άλγκουνιας προς το Τσέλοπεκ· πίσω ακολουθούσαν η Τίμοκ ΙΙ, η Δούναβη ΙΙ και η Μεραρχία Ιππικού. Ο Ζεκί πασάς όμως δεν περίμενε. Στις 8 Οκτωβρίου το Ε΄ και το ΣΤ΄ Σώμα ξεκίνησαν από την περιοχή Ιστίπ–Βελεσών προς βορρά, μέσα από το Όβτσε Πόλε, για να χτυπήσουν το σερβικό αριστερό, ενώ το Ζ΄ Σώμα του Φετχί πασά κρατούσε το Κουμάνοβο. Ανατολικά η σερβική 2η Στρατιά έπιασε το Στράτσιν.",
+   "time_en": "7–9 October",
+   "title_en": "Two armies on a collision course",
+   "text_en": "Putnik expected the Vardar Army on the Ovče Pole and sent Crown Prince Alexander's 1st Army south from Vranje. On 7 October the army crossed the frontier in three columns: the Morava I Division towards Tabanovce, the Drina I towards Nikuljane and the Danube I by way of Algunja towards Čelopek; behind them followed the Timok II, the Danube II and the Cavalry Division. Zeki Pasha, however, did not wait. On 8 October V and VI Corps set out northwards from the Štip–Veles area, across the Ovče Pole, to strike the Serbian left, while Fethi Pasha's VII Corps held Kumanovo. To the east the Serbian 2nd Army took Stracin.",
    "units": [
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "name_en": "1st Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "biljaca",
@@ -547,7 +553,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "tabanovce",
@@ -556,7 +562,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "susevo",
@@ -565,7 +571,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "celopek",
@@ -574,7 +580,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "samoljica",
@@ -583,7 +589,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "lukarce",
@@ -592,7 +598,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "lon": 21.8,
@@ -602,7 +608,7 @@
     {
      "id": "sr_timok1",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ Ι (2η Στρατιά)",
+     "name_en": "Timok I Div. (2nd Army)",
      "type": "infantry",
      "echelon": "division",
      "at": "stracin",
@@ -611,7 +617,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ζεκί πασά",
+     "name_en": "Zeki Pasha's HQ",
      "type": "hq",
      "echelon": "army",
      "at": "sveti_nikole",
@@ -620,7 +626,7 @@
     {
      "id": "tr_skopje",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "name_en": "Skopje Res. Div. (VII)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.725,
@@ -630,7 +636,7 @@
     {
      "id": "tr_19",
      "side": "turkish",
-     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "name_en": "19th Div. (VII Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "rezanovce",
@@ -639,7 +645,7 @@
     {
      "id": "tr_13",
      "side": "turkish",
-     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "name_en": "13th Div. (V Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "gradiste",
@@ -648,7 +654,7 @@
     {
      "id": "tr_stip",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "name_en": "Štip Res. Div. (V)",
      "type": "infantry",
      "echelon": "division",
      "at": "pavlesenci",
@@ -657,7 +663,7 @@
     {
      "id": "tr_17",
      "side": "turkish",
-     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "name_en": "17th Div. (VI Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "zivinje",
@@ -666,7 +672,7 @@
     {
      "id": "tr_bitola",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "name_en": "Monastir Res. Div. (VI)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.86,
@@ -697,7 +703,7 @@
        42.2143
       ]
      ],
-     "desc_el": "Στις 7 Οκτωβρίου η Μοράβα Ι, δεξιά φάλαγγα της στρατιάς, περνά τα σύνορα και κατεβαίνει από την περιοχή του Μπουγιάνοβατς ως το Ταμπάνοβτσε, βόρεια του Κουμάνοβου."
+     "desc_en": "On 7 October the Morava I, the army's right-hand column, crosses the frontier and descends from the Bujanovac area as far as Tabanovce, north of Kumanovo."
     },
     {
      "unit": "sr_drina1",
@@ -717,7 +723,7 @@
        42.2469
       ]
      ],
-     "desc_el": "Η Δρίνου Ι, στο κέντρο, ξεκινά από το Λούκαρτσε και κατεβαίνει μέσω Άλγκουνιας προς το Νικούλιανε, ως το Σούσεβο."
+     "desc_en": "The Drina I, in the centre, sets out from Lukarce and descends by way of Algunja towards Nikuljane, as far as Suševo."
     },
     {
      "unit": "sr_danube1",
@@ -737,7 +743,7 @@
        42.2281
       ]
      ],
-     "desc_el": "Η Δούναβη Ι, αριστερή φάλαγγα, περνά τα σύνορα και μέσω Άλγκουνιας φτάνει στο Τσέλοπεκ, στον δρόμο προς το Στάρο Ναγκόριτσανε."
+     "desc_en": "The Danube I, the left-hand column, crosses the frontier and by way of Algunja reaches Čelopek, on the road to Staro Nagoričane."
     },
     {
      "unit": "sr_timok2",
@@ -748,7 +754,7 @@
       "bujanovac",
       "samoljica"
      ],
-     "desc_el": "Η Τίμοκ ΙΙ ακολουθεί στο δεύτερο κλιμάκιο, από το Βράνιε μέσω Μπουγιάνοβατς ως τη Σαμόλιτσα, πίσω από τη Μοράβα Ι."
+     "desc_en": "The Timok II follows in the second echelon, from Vranje by way of Bujanovac as far as Samoljica, behind the Morava I."
     },
     {
      "unit": "sr_danube2",
@@ -764,7 +770,7 @@
        42.3723
       ]
      ],
-     "desc_el": "Η Δούναβη ΙΙ ακολουθεί από την περιοχή του Βράνιε ως το Λούκαρτσε, πίσω από το κέντρο και μακριά από το αριστερό."
+     "desc_en": "The Danube II follows from the Vranje area as far as Lukarce, behind the centre and far from the left."
     },
     {
      "unit": "sr_timok1",
@@ -780,7 +786,7 @@
        42.1511
       ]
      ],
-     "desc_el": "Ανατολικά η Τίμοκ Ι της 2ης Στρατιάς προχωρά από την πλευρά του Κιουστεντίλ και πιάνει το Στράτσιν, στο ανατολικό πλευρό της 1ης Στρατιάς."
+     "desc_en": "To the east the Timok I of the 2nd Army advances from the direction of Kyustendil and takes Stracin, on the eastern flank of the 1st Army."
     },
     {
      "unit": "tr_13",
@@ -791,7 +797,7 @@
       "pavlesenci",
       "gradiste"
      ],
-     "desc_el": "Στις 8 Οκτωβρίου η 13η Μεραρχία ξεκινά από το Ιστίπ βόρεια, μέσα από το Όβτσε Πόλε, και μέσω Παβλέσεντσι φτάνει στο Γκράντιστε, για να χτυπήσει το σερβικό αριστερό."
+     "desc_en": "On 8 October the 13th Division sets out northwards from Štip, across the Ovče Pole, and by way of Pavlešenci reaches Gradište, to strike the Serbian left."
     },
     {
      "unit": "tr_17",
@@ -811,7 +817,7 @@
        41.9795
       ]
      ],
-     "desc_el": "Την ίδια μέρα η 17η Μεραρχία του ΣΤ΄ Σώματος κινείται βόρεια από την περιοχή Ιστίπ–Βελεσών, μέσω Σβέτι Νίκολε, ως το Ζίβινιε."
+     "desc_en": "On the same day the 17th Division of VI Corps moves north from the Štip–Veles area, by way of Sveti Nikole, as far as Živinje."
     }
    ],
    "lines": [],
@@ -863,14 +869,14 @@
   },
   {
    "date_os": "1912-10-09",
-   "time_el": "βράδυ 9 Οκτωβρίου",
-   "title_el": "Η παραμονή: οι δύο διατάξεις",
-   "text_el": "Το βράδυ της 9ης Οκτωβρίου η σερβική πρώτη γραμμή απλωνόταν σε 20 χιλιόμετρα: η Μοράβα Ι από το Βάξιντσε ως το Ταμπάνοβτσε και το Τσέτιρτσε, η Δρίνου Ι πιο πίσω, στα υψώματα του Νικούλιανε, και η Δούναβη Ι μπροστά, στο Μλάντο Ναγκόριτσανε, με προφυλακές από το Πόποβατς ως το Πρκιν Ριντ. Τη Σρτέβιτσα, πάνω από την Πτσίνια, την κρατούσαν μόνο τσέτνικ. Τη νύχτα το ΣΤ΄ Σώμα πέρασε την Πτσίνια στο Σούπλι Κάμεν για να πιάσει τη γραμμή Ζέμπρνιακ–Γκολούμπιτσα, το Ε΄ στάθηκε στο Νοβοσέλιανε και ο Ζεκί πασάς στρατοπέδευσε στο Όρασατς. Περίπου 110.000 Σέρβοι με 148 πυροβόλα αντίκριζαν 50–58.000 Οθωμανούς με 164 πυροβόλα.",
+   "time_en": "evening of 9 October",
+   "title_en": "The eve: the two dispositions",
+   "text_en": "On the evening of 9 October the Serbian first line stretched over 20 kilometres: the Morava I from Vaksince to Tabanovce and Četirce, the Drina I further back, on the heights of Nikuljane, and the Danube I in front, at Mlado Nagoričane, with outposts from Popovac to Prkin Rid. Srtevica, above the Pčinja, was held only by Chetniks. During the night VI Corps crossed the Pčinja at Šupli Kamen to take up the Zebrnjak–Golubica line, V Corps halted at Novoseljane and Zeki Pasha camped at Orašac. About 110,000 Serbs with 148 guns faced 50–58,000 Ottomans with 164 guns.",
    "units": [
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "name_en": "1st Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "biljaca",
@@ -879,7 +885,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "tabanovce",
@@ -888,7 +894,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "nikuljane",
@@ -897,7 +903,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "mlado_nagoricane",
@@ -906,7 +912,7 @@
     {
      "id": "sr_chetniks",
      "side": "serbian",
-     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "name_en": "Chetniks (Voivode Vuk)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "srtevica",
@@ -915,7 +921,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "mamin_brdo",
@@ -924,7 +930,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.8,
@@ -934,7 +940,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "vojnik",
@@ -943,7 +949,7 @@
     {
      "id": "sr_timok1",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ Ι (2η Στρατιά)",
+     "name_en": "Timok I Div. (2nd Army)",
      "type": "infantry",
      "echelon": "division",
      "at": "stracin",
@@ -952,7 +958,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ζεκί πασά",
+     "name_en": "Zeki Pasha's HQ",
      "type": "hq",
      "echelon": "army",
      "at": "orasac",
@@ -961,7 +967,7 @@
     {
      "id": "tr_albanians",
      "side": "turkish",
-     "name_el": "Αλβανοί άτακτοι",
+     "name_en": "Albanian irregulars",
      "type": "irregulars",
      "echelon": "group",
      "at": "slupcane",
@@ -970,7 +976,7 @@
     {
      "id": "tr_19",
      "side": "turkish",
-     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "name_en": "19th Div. (VII Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "rezanovce",
@@ -979,7 +985,7 @@
     {
      "id": "tr_skopje",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "name_en": "Skopje Res. Div. (VII)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.725,
@@ -989,7 +995,7 @@
     {
      "id": "tr_17",
      "side": "turkish",
-     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "name_en": "17th Div. (VI Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "supli_kamen",
@@ -998,7 +1004,7 @@
     {
      "id": "tr_bitola",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "name_en": "Monastir Res. Div. (VI)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.79,
@@ -1008,7 +1014,7 @@
     {
      "id": "tr_13",
      "side": "turkish",
-     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "name_en": "13th Div. (V Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "novoseljane",
@@ -1017,7 +1023,7 @@
     {
      "id": "tr_stip",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "name_en": "Štip Res. Div. (V)",
      "type": "infantry",
      "echelon": "division",
      "at": "kutlibeg",
@@ -1034,7 +1040,7 @@
       "staro_nagoricane",
       "mlado_nagoricane"
      ],
-     "desc_el": "Η Δούναβη Ι προχωρά από το Τσέλοπεκ μέσω Στάρο Ναγκόριτσανε στο Μλάντο Ναγκόριτσανε και στήνει προφυλακές από το Πόποβατς ως το Πρκιν Ριντ."
+     "desc_en": "The Danube I advances from Čelopek by way of Staro Nagoričane to Mlado Nagoričane and sets up outposts from Popovac to Prkin Rid."
     },
     {
      "unit": "sr_cav",
@@ -1054,7 +1060,7 @@
        42.1589
       ]
      ],
-     "desc_el": "Η Μεραρχία Ιππικού περνά από το Στάρο Ναγκόριτσανε στο Βόινικ, στο άκρο αριστερό της στρατιάς, πάνω από την κοιλάδα της Πτσίνιας."
+     "desc_en": "The Cavalry Division moves from Staro Nagoričane to Vojnik, on the extreme left of the army, above the Pčinja valley."
     },
     {
      "unit": "sr_timok2",
@@ -1064,7 +1070,7 @@
       "samoljica",
       "mamin_brdo"
      ],
-     "desc_el": "Η Τίμοκ ΙΙ προχωρά από τη Σαμόλιτσα στο ύψωμα 576 του Μάμιντσε και μένει εκεί εφεδρεία, πίσω από τη Μοράβα Ι."
+     "desc_en": "The Timok II advances from Samoljica to height 576 at Mamince and remains there in reserve, behind the Morava I."
     },
     {
      "unit": "tr_17",
@@ -1074,7 +1080,7 @@
       "zivinje",
       "supli_kamen"
      ],
-     "desc_el": "Τη νύχτα η 17η Μεραρχία φτάνει από το Ζίβινιε στην Πτσίνια και την περνά στο Σούπλι Κάμεν, για να πιάσει τη γραμμή Ζέμπρνιακ–Γκολούμπιτσα."
+     "desc_en": "During the night the 17th Division arrives at the Pčinja from Živinje and crosses it at Šupli Kamen, to take up the Zebrnjak–Golubica line."
     },
     {
      "unit": "tr_bitola",
@@ -1090,7 +1096,7 @@
        42.097
       ]
      ],
-     "desc_el": "Η Εφεδρική Μεραρχία Μοναστηρίου του ΣΤ΄ Σώματος ανεβαίνει τη νύχτα από τα νότια ως την Πτσίνια, δυτικά του Σούπλι Κάμεν."
+     "desc_en": "The Monastir Reserve Division of VI Corps comes up from the south during the night as far as the Pčinja, west of Šupli Kamen."
     },
     {
      "unit": "tr_13",
@@ -1101,7 +1107,7 @@
       "novoseljane",
       "golubica"
      ],
-     "desc_el": "Η 13η Μεραρχία προχωρά από το Γκράντιστε στο Νοβοσέλιανε, όπου σταματά το Ε΄ Σώμα, και σπρώχνει δυνάμεις ως το ύψωμα Γκολούμπιτσα, πάνω από την Πτσίνια."
+     "desc_en": "The 13th Division advances from Gradište to Novoseljane, where V Corps halts, and pushes forces as far as the Golubica height, above the Pčinja."
     },
     {
      "unit": "tr_stip",
@@ -1111,7 +1117,7 @@
       "pavlesenci",
       "kutlibeg"
      ],
-     "desc_el": "Η Εφεδρική Μεραρχία Ιστίπ ακολουθεί από το Παβλέσεντσι ως το Κουτλίμπεγκ, πίσω από τη 13η, ως εφεδρεία της στρατιάς."
+     "desc_en": "The Štip Reserve Division follows from Pavlešenci as far as Kutlibeg, behind the 13th, as the army's reserve."
     }
    ],
    "lines": [
@@ -1269,14 +1275,14 @@
   {
    "date_os": "1912-10-10",
    "time": "11:00",
-   "time_el": "06:00–14:00, 10 Οκτωβρίου",
-   "title_el": "Επίθεση μέσα στην ομίχλη",
-   "text_el": "Το πρωί της 10ης Οκτωβρίου πυκνή ομίχλη σκέπαζε τους λόφους και οι Σέρβοι ανιχνευτές πήραν τις οθωμανικές φάλαγγες για τμήματα που υποχωρούσαν. Η Εφεδρική Μεραρχία Μοναστηρίου πέρασε δυτικά του Ζέμπρνιακ και έφτασε ως το Πόποβατς, μπροστά στο 9ο Σύνταγμα. Η 17η Μεραρχία ανέβηκε από το Σούπλι Κάμεν στην κοιλάδα της Κουμάνιτσας και διέλυσε ένα τάγμα του 18ου Συντάγματος· ο διοικητής του, ταγματάρχης Βελιμίροβιτς, σκοτώθηκε. Στις 10:30 ο Ζεκί πασάς διέταξε γενική επίθεση και στις 11:00 άνοιξαν πυρ οι πυροβολαρχίες του. Η 13η Μεραρχία από τη Γκολούμπιτσα χτύπησε χωρίς επιτυχία το Πρκιν Ριντ, οι τσέτνικ όμως εγκατέλειψαν τη Σρτέβιτσα και το σερβικό ιππικό γύρισε στο Στάρο Ναγκόριτσανε. Η Δρίνου Ι, στο Νικούλιανε, άκουγε τα κανόνια και δεν κινήθηκε.",
+   "time_en": "06:00–14:00, 10 October",
+   "title_en": "Attack in the fog",
+   "text_en": "On the morning of 10 October thick fog covered the hills and the Serbian scouts took the Ottoman columns for units in retreat. The Monastir Reserve Division passed west of Zebrnjak and reached as far as Popovac, in front of the 9th Regiment. The 17th Division climbed from Šupli Kamen into the Kumanica valley and broke up a battalion of the 18th Regiment; its commander, Major Velimirović, was killed. At 10:30 Zeki Pasha ordered a general attack and at 11:00 his batteries opened fire. The 13th Division struck Prkin Rid from Golubica without success, but the Chetniks abandoned Srtevica and the Serbian cavalry fell back to Staro Nagoričane. The Drina I, at Nikuljane, heard the guns and did not move.",
    "units": [
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "name_en": "1st Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "biljaca",
@@ -1285,7 +1291,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "tabanovce",
@@ -1294,7 +1300,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "nikuljane",
@@ -1303,7 +1309,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "mlado_nagoricane",
@@ -1312,7 +1318,7 @@
     {
      "id": "sr_9reg",
      "side": "serbian",
-     "name_el": "9ο Σύνταγμα",
+     "name_en": "9th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "popovac",
@@ -1321,7 +1327,7 @@
     {
      "id": "sr_18reg",
      "side": "serbian",
-     "name_el": "18ο Σύνταγμα",
+     "name_en": "18th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "prkin_rid",
@@ -1330,7 +1336,7 @@
     {
      "id": "sr_chetniks",
      "side": "serbian",
-     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "name_en": "Chetniks (Voivode Vuk)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 21.846,
@@ -1340,7 +1346,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "staro_nagoricane",
@@ -1349,7 +1355,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "mamin_brdo",
@@ -1358,7 +1364,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.8,
@@ -1368,7 +1374,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ζεκί πασά",
+     "name_en": "Zeki Pasha's HQ",
      "type": "hq",
      "echelon": "army",
      "at": "orasac",
@@ -1377,7 +1383,7 @@
     {
      "id": "tr_albanians",
      "side": "turkish",
-     "name_el": "Αλβανοί άτακτοι",
+     "name_en": "Albanian irregulars",
      "type": "irregulars",
      "echelon": "group",
      "at": "slupcane",
@@ -1386,7 +1392,7 @@
     {
      "id": "tr_19",
      "side": "turkish",
-     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "name_en": "19th Div. (VII Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "rezanovce",
@@ -1395,7 +1401,7 @@
     {
      "id": "tr_skopje",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "name_en": "Skopje Res. Div. (VII)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.725,
@@ -1405,7 +1411,7 @@
     {
      "id": "tr_bitola",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "name_en": "Monastir Res. Div. (VI)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.795,
@@ -1415,7 +1421,7 @@
     {
      "id": "tr_17",
      "side": "turkish",
-     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "name_en": "17th Div. (VI Corps)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.816,
@@ -1425,7 +1431,7 @@
     {
      "id": "tr_13",
      "side": "turkish",
-     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "name_en": "13th Div. (V Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "golubica",
@@ -1434,7 +1440,7 @@
     {
      "id": "tr_stip",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "name_en": "Štip Res. Div. (V)",
      "type": "infantry",
      "echelon": "division",
      "at": "klecevce",
@@ -1460,7 +1466,7 @@
        42.167
       ]
      ],
-     "desc_el": "Το πρωί της 10ης Οκτωβρίου, μέσα στην ομίχλη, η Εφεδρική Μεραρχία Μοναστηρίου περνά δυτικά του Ζέμπρνιακ και φτάνει ως το Πόποβατς, μπροστά στο 9ο Σύνταγμα."
+     "desc_en": "On the morning of 10 October, in the fog, the Monastir Reserve Division passes west of Zebrnjak and reaches as far as Popovac, in front of the 9th Regiment."
     },
     {
      "unit": "tr_17",
@@ -1480,7 +1486,7 @@
        42.142
       ]
      ],
-     "desc_el": "Η 17η Μεραρχία ανεβαίνει σε δύο φάλαγγες από το Σούπλι Κάμεν στην κοιλάδα της Κουμάνιτσας και διαλύει ένα τάγμα του 18ου Συντάγματος, του οποίου ο διοικητής σκοτώνεται."
+     "desc_en": "The 17th Division climbs in two columns from Šupli Kamen into the Kumanica valley and breaks up a battalion of the 18th Regiment, whose commander is killed."
     },
     {
      "unit": "tr_13",
@@ -1490,7 +1496,7 @@
       "golubica",
       "prkin_rid"
      ],
-     "desc_el": "Μετά τη διαταγή γενικής επίθεσης των 10:30, η 13η Μεραρχία χτυπά από τη Γκολούμπιτσα το Πρκιν Ριντ, χωρίς επιτυχία."
+     "desc_en": "After the 10:30 order for a general attack, the 13th Division strikes Prkin Rid from Golubica, without success."
     },
     {
      "unit": "tr_stip",
@@ -1501,7 +1507,7 @@
       "novoseljane",
       "klecevce"
      ],
-     "desc_el": "Η Εφεδρική Μεραρχία Ιστίπ ανεβαίνει από το Κουτλίμπεγκ μέσω Νοβοσέλιανε στο Κλέτσεβτσε, κάτω από τη Σρτέβιτσα."
+     "desc_en": "The Štip Reserve Division climbs from Kutlibeg by way of Novoseljane to Klečevce, below Srtevica."
     },
     {
      "unit": "sr_chetniks",
@@ -1517,7 +1523,7 @@
        42.152
       ]
      ],
-     "desc_el": "Οι τσέτνικ του βοεβόδα Βουκ εγκαταλείπουν τη Σρτέβιτσα και σύρονται προς το Πρκιν Ριντ, αφήνοντας ακάλυπτο το άκρο αριστερό της Δούναβη Ι."
+     "desc_en": "Voivode Vuk's Chetniks abandon Srtevica and withdraw towards Prkin Rid, leaving the extreme left of the Danube I uncovered."
     },
     {
      "unit": "sr_cav",
@@ -1533,7 +1539,7 @@
        42.199
       ]
      ],
-     "desc_el": "Η Μεραρχία Ιππικού αφήνει τις θέσεις της μπροστά στο Μλάντο Ναγκόριτσανε και γυρίζει στο Στάρο Ναγκόριτσανε."
+     "desc_en": "The Cavalry Division leaves its positions in front of Mlado Nagoričane and falls back to Staro Nagoričane."
     }
    ],
    "lines": [
@@ -1683,14 +1689,14 @@
   {
    "date_os": "1912-10-10",
    "time": "16:00",
-   "time_el": "12:00–18:00, 10 Οκτωβρίου",
-   "title_el": "Το Ζ΄ Σώμα χτυπά βόρεια του Κουμάνοβου",
-   "text_el": "Στο σερβικό δεξιό το Ζ΄ Σώμα του Φετχί πασά κινήθηκε γύρω στις 12:00. Αλβανοί άτακτοι έδιωξαν το σερβικό ιππικό από το Σλούπτσανε προς το Βάξιντσε. Ως τις 14:00 η Εφεδρική Μεραρχία Σκοπίων και το 55ο Σύνταγμα έφτασαν στη γραμμή Μπέλο Μπρντο–Τσρνο Πόλε, το 56ο στάθηκε στη Ρέτσιτσα, και το 55ο προχώρησε ως το Γκόρνο Κόνιαρε. Στις 15:00 το πυροβολικό της Μοράβα Ι φρέναρε την επίθεση. Στις 16:00 ο ταγματάρχης Μαρίνκοβιτς οδήγησε με δική του πρωτοβουλία το τάγμα του από το 1ο Σύνταγμα σε αντεπίθεση στη Μάλα Κόρια· σκοτώθηκε, αλλά οι Οθωμανοί γύρισαν στις αφετηρίες τους, πίσω από την Κοΐναρσκα. Το βράδυ ενισχύσεις της Δρίνου Ι και της Τίμοκ ΙΙ έφτασαν στο Τσέτιρτσε· η Δούναβη ΙΙ δεν κινήθηκε.",
+   "time_en": "12:00–18:00, 10 October",
+   "title_en": "VII Corps strikes north of Kumanovo",
+   "text_en": "On the Serbian right Fethi Pasha's VII Corps moved at about 12:00. Albanian irregulars drove the Serbian cavalry from Slupčane towards Vaksince. By 14:00 the Skopje Reserve Division and the 55th Regiment had reached the Belo Brdo–Crno Pole line, the 56th had halted at Rečica, and the 55th pushed on as far as Gorno Konjare. At 15:00 the artillery of the Morava I checked the attack. At 16:00 Major Marinković on his own initiative led his battalion of the 1st Regiment in a counter-attack at Mala Korija; he was killed, but the Ottomans went back to their start lines, behind the Kojnarska. In the evening reinforcements from the Drina I and the Timok II reached Četirce; the Danube II did not move.",
    "units": [
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "name_en": "1st Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "biljaca",
@@ -1699,7 +1705,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "tabanovce",
@@ -1708,7 +1714,7 @@
     {
      "id": "sr_1reg",
      "side": "serbian",
-     "name_el": "1ο Σύνταγμα (Μοράβα Ι)",
+     "name_en": "1st Regt (Morava I)",
      "type": "infantry",
      "echelon": "regiment",
      "at": "mala_korija",
@@ -1717,7 +1723,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "nikuljane",
@@ -1726,7 +1732,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "cetirce",
@@ -1735,7 +1741,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "mlado_nagoricane",
@@ -1744,7 +1750,7 @@
     {
      "id": "sr_9reg",
      "side": "serbian",
-     "name_el": "9ο Σύνταγμα",
+     "name_en": "9th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "popovac",
@@ -1753,7 +1759,7 @@
     {
      "id": "sr_18reg",
      "side": "serbian",
-     "name_el": "18ο Σύνταγμα",
+     "name_en": "18th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "prkin_rid",
@@ -1762,7 +1768,7 @@
     {
      "id": "sr_chetniks",
      "side": "serbian",
-     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "name_en": "Chetniks (Voivode Vuk)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 21.846,
@@ -1772,7 +1778,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "staro_nagoricane",
@@ -1781,7 +1787,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.8,
@@ -1791,7 +1797,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ζεκί πασά",
+     "name_en": "Zeki Pasha's HQ",
      "type": "hq",
      "echelon": "army",
      "at": "orasac",
@@ -1800,7 +1806,7 @@
     {
      "id": "tr_albanians",
      "side": "turkish",
-     "name_el": "Αλβανοί άτακτοι",
+     "name_en": "Albanian irregulars",
      "type": "irregulars",
      "echelon": "group",
      "lon": 21.645,
@@ -1810,7 +1816,7 @@
     {
      "id": "tr_19",
      "side": "turkish",
-     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "name_en": "19th Div. (VII Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "recica",
@@ -1819,7 +1825,7 @@
     {
      "id": "tr_skopje",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "name_en": "Skopje Res. Div. (VII)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.716,
@@ -1829,7 +1835,7 @@
     {
      "id": "tr_bitola",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "name_en": "Monastir Res. Div. (VI)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.795,
@@ -1839,7 +1845,7 @@
     {
      "id": "tr_17",
      "side": "turkish",
-     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "name_en": "17th Div. (VI Corps)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.816,
@@ -1849,7 +1855,7 @@
     {
      "id": "tr_13",
      "side": "turkish",
-     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "name_en": "13th Div. (V Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "golubica",
@@ -1858,7 +1864,7 @@
     {
      "id": "tr_stip",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "name_en": "Štip Res. Div. (V)",
      "type": "infantry",
      "echelon": "division",
      "at": "klecevce",
@@ -1884,7 +1890,7 @@
        42.2061
       ]
      ],
-     "desc_el": "Γύρω στις 11:30 περίπου 200 Αλβανοί άτακτοι χτυπούν στο Σλούπτσανε το σερβικό ιππικό και το διώχνουν προς το Βάξιντσε."
+     "desc_en": "At about 11:30 some 200 Albanian irregulars attack the Serbian cavalry at Slupčane and drive it towards Vaksince."
     },
     {
      "unit": "tr_19",
@@ -1894,7 +1900,7 @@
       "rezanovce",
       "recica"
      ],
-     "desc_el": "Γύρω στις 12:00 κινείται το Ζ΄ Σώμα: η 19η Μεραρχία προχωρά από το Ρεζάνοβτσε και το 56ο Σύνταγμα σταματά στη Ρέτσιτσα, μπροστά στη Μοράβα Ι."
+     "desc_en": "At about 12:00 VII Corps moves: the 19th Division advances from Režanovce and the 56th Regiment halts at Rečica, in front of the Morava I."
     },
     {
      "unit": "tr_skopje",
@@ -1918,7 +1924,7 @@
        42.196
       ]
      ],
-     "desc_el": "Ως τις 14:00 η Εφεδρική Μεραρχία Σκοπίων με το 55ο Σύνταγμα φτάνει στη γραμμή Μπέλο Μπρντο–Τσρνο Πόλε και σπρώχνει ως το Γκόρνο Κόνιαρε και τη Μάλα Κόρια."
+     "desc_en": "By 14:00 the Skopje Reserve Division with the 55th Regiment reaches the Belo Brdo–Crno Pole line and pushes on as far as Gorno Konjare and Mala Korija."
     },
     {
      "unit": "sr_1reg",
@@ -1938,7 +1944,7 @@
        42.1812
       ]
      ],
-     "desc_el": "Στις 16:00 ο ταγματάρχης Μαρίνκοβιτς οδηγεί με δική του πρωτοβουλία το τάγμα του από το 1ο Σύνταγμα σε αντεπίθεση στη Μάλα Κόρια· σκοτώνεται, αλλά η επίθεση πετυχαίνει."
+     "desc_en": "At 16:00 Major Marinković on his own initiative leads his battalion of the 1st Regiment in a counter-attack at Mala Korija; he is killed, but the attack succeeds."
     },
     {
      "unit": "tr_skopje",
@@ -1958,7 +1964,7 @@
        42.16
       ]
      ],
-     "desc_el": "Φρεναρισμένοι από τις 15:00 από το πυροβολικό της Μοράβα Ι και χτυπημένοι από την αντεπίθεση, οι Οθωμανοί γυρίζουν στις αφετηρίες τους, πίσω από την Κοΐναρσκα."
+     "desc_en": "Checked since 15:00 by the artillery of the Morava I and struck by the counter-attack, the Ottomans go back to their start lines, behind the Kojnarska."
     },
     {
      "unit": "sr_drina1",
@@ -1968,7 +1974,7 @@
       "nikuljane",
       "cetirce"
      ],
-     "desc_el": "Το βράδυ ενισχύσεις της Δρίνου Ι κατεβαίνουν από το Νικούλιανε στο Τσέτιρτσε, για να στηρίξουν τη Μοράβα Ι."
+     "desc_en": "In the evening reinforcements from the Drina I come down from Nikuljane to Četirce, to support the Morava I."
     },
     {
      "unit": "sr_timok2",
@@ -1978,7 +1984,7 @@
       "mamin_brdo",
       "cetirce"
      ],
-     "desc_el": "Το βράδυ η Τίμοκ ΙΙ κατεβαίνει από το ύψωμα 576 στο Τσέτιρτσε, ως ενίσχυση πίσω από τη Μοράβα Ι."
+     "desc_en": "In the evening the Timok II comes down from height 576 to Četirce, as reinforcement behind the Morava I."
     }
    ],
    "lines": [
@@ -2132,14 +2138,14 @@
   {
    "date_os": "1912-10-10",
    "time": "17:00",
-   "time_el": "14:00–22:00, 10 Οκτωβρίου",
-   "title_el": "Σρτέβιτσα: η κρίση του σερβικού αριστερού",
-   "text_el": "Γύρω στις 14:00 ο Ζεκί πασάς έριξε μέρος της εφεδρείας του, επτά τάγματα του 5ου Συντάγματος Τυφεκιοφόρων και της Εφεδρικής Μεραρχίας Ιστίπ, μέσω της Σρτέβιτσας προς τον δρόμο Κουμάνοβου–Κρίβα Παλάνκα, για να στραφούν δυτικά και να πάρουν το Μλάντο Ναγκόριτσανε. Το 7ο Σύνταγμα του αντισυνταγματάρχη Γκλίσιτς έφτασε πρώτο: ένα τάγμα πήρε θέση στο Πρκιν Ριντ και δύο ανέβηκαν στη Σρτέβιτσα. Η οθωμανική φάλαγγα προχωρούσε αργά. Στις 17:00 οι Οθωμανοί ύψωσαν λευκές σημαίες και αξιωματικοί τους πλησίασαν· ακολούθησε συμπλοκή, όπου σκοτώθηκε ο Γκλίσιτς, αλλά οι επιτιθέμενοι απωθήθηκαν άτακτα προς την Πτσίνια. Τη νύχτα η Δούναβη Ι κρατούσε ακόμη Πρκιν Ριντ, Σρτέβιτσα και Μλάντο Ναγκόριτσανε.",
+   "time_en": "14:00–22:00, 10 October",
+   "title_en": "Srtevica: the crisis on the Serbian left",
+   "text_en": "At about 14:00 Zeki Pasha threw in part of his reserve, seven battalions of the 5th Rifle Regiment and the Štip Reserve Division, by way of Srtevica towards the Kumanovo–Kriva Palanka road, so that they could turn west and take Mlado Nagoričane. Lieutenant Colonel Glišić's 7th Regiment arrived first: one battalion took position on Prkin Rid and two went up Srtevica. The Ottoman column advanced slowly. At 17:00 the Ottomans raised white flags and some of their officers approached; a mêlée followed, in which Glišić was killed, but the attackers were driven back in disorder towards the Pčinja. During the night the Danube I still held Prkin Rid, Srtevica and Mlado Nagoričane.",
    "units": [
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "name_en": "1st Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "biljaca",
@@ -2148,7 +2154,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "tabanovce",
@@ -2157,7 +2163,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "cetirce",
@@ -2166,7 +2172,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "mlado_nagoricane",
@@ -2175,7 +2181,7 @@
     {
      "id": "sr_9reg",
      "side": "serbian",
-     "name_el": "9ο Σύνταγμα",
+     "name_en": "9th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "popovac",
@@ -2184,7 +2190,7 @@
     {
      "id": "sr_18reg",
      "side": "serbian",
-     "name_el": "18ο Σύνταγμα",
+     "name_en": "18th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "prkin_rid",
@@ -2193,7 +2199,7 @@
     {
      "id": "sr_7reg",
      "side": "serbian",
-     "name_el": "7ο Σύνταγμα",
+     "name_en": "7th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "srtevica",
@@ -2202,7 +2208,7 @@
     {
      "id": "sr_chetniks",
      "side": "serbian",
-     "name_el": "Τσέτνικ (βοεβόδας Βουκ)",
+     "name_en": "Chetniks (Voivode Vuk)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 21.846,
@@ -2212,7 +2218,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "staro_nagoricane",
@@ -2221,7 +2227,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "nikuljane",
@@ -2230,7 +2236,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.8,
@@ -2240,7 +2246,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ζεκί πασά",
+     "name_en": "Zeki Pasha's HQ",
      "type": "hq",
      "echelon": "army",
      "at": "orasac",
@@ -2249,7 +2255,7 @@
     {
      "id": "tr_albanians",
      "side": "turkish",
-     "name_el": "Αλβανοί άτακτοι",
+     "name_en": "Albanian irregulars",
      "type": "irregulars",
      "echelon": "group",
      "at": "slupcane",
@@ -2258,7 +2264,7 @@
     {
      "id": "tr_19",
      "side": "turkish",
-     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "name_en": "19th Div. (VII Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "rezanovce",
@@ -2267,7 +2273,7 @@
     {
      "id": "tr_skopje",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "name_en": "Skopje Res. Div. (VII)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.725,
@@ -2277,7 +2283,7 @@
     {
      "id": "tr_bitola",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "name_en": "Monastir Res. Div. (VI)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.795,
@@ -2287,7 +2293,7 @@
     {
      "id": "tr_17",
      "side": "turkish",
-     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "name_en": "17th Div. (VI Corps)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.816,
@@ -2297,7 +2303,7 @@
     {
      "id": "tr_13",
      "side": "turkish",
-     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "name_en": "13th Div. (V Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "golubica",
@@ -2306,7 +2312,7 @@
     {
      "id": "tr_stip",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "name_en": "Štip Res. Div. (V)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.856,
@@ -2333,7 +2339,7 @@
        42.141
       ]
      ],
-     "desc_el": "Το απόγευμα το 7ο Σύνταγμα του αντισυνταγματάρχη Γκλίσιτς ανεβαίνει από το Μλάντο Ναγκόριτσανε: ένα τάγμα πιάνει θέση στο Πρκιν Ριντ και δύο ανεβαίνουν στη Σρτέβιτσα."
+     "desc_en": "In the afternoon Lieutenant Colonel Glišić's 7th Regiment comes up from Mlado Nagoričane: one battalion takes position on Prkin Rid and two go up Srtevica."
     },
     {
      "unit": "tr_stip",
@@ -2353,7 +2359,7 @@
        42.141
       ]
      ],
-     "desc_el": "Από τις 14:00 επτά τάγματα της Εφεδρικής Μεραρχίας Ιστίπ και του 5ου Τυφεκιοφόρων ανεβαίνουν αργά από το Κλέτσεβτσε στη Σρτέβιτσα, για να στραφούν ύστερα στο Μλάντο Ναγκόριτσανε."
+     "desc_en": "From 14:00 seven battalions of the Štip Reserve Division and the 5th Rifle Regiment climb slowly from Klečevce to Srtevica, so as to turn afterwards towards Mlado Nagoričane."
     },
     {
      "unit": "tr_stip",
@@ -2369,7 +2375,7 @@
        42.13
       ]
      ],
-     "desc_el": "Στις 17:00, μετά τις λευκές σημαίες και τη συμπλοκή όπου σκοτώνεται ο Γκλίσιτς, η οθωμανική φάλαγγα απωθείται άτακτα από τη Σρτέβιτσα προς την Πτσίνια."
+     "desc_en": "At 17:00, after the white flags and the mêlée in which Glišić is killed, the Ottoman column is driven back in disorder from Srtevica towards the Pčinja."
     }
    ],
    "lines": [
@@ -2500,14 +2506,14 @@
   {
    "date_os": "1912-10-11",
    "time": "10:00",
-   "time_el": "05:30–12:00, 11 Οκτωβρίου",
-   "title_el": "Δεύτερη μέρα: το αριστερό αντέχει",
-   "text_el": "Τη νύχτα οι περισσότεροι έφεδροι της Μεραρχίας Σκοπίων λιποτάκτησαν, μαθαίνοντας ότι η σερβική 3η Στρατιά είχε πάρει την Πρίστινα. Ο Ζεκί πασάς πάντως επέμεινε. Στις 05:30 οι πυροβολαρχίες του ξανάνοιξαν πυρ και στις 10:00 η 13η Μεραρχία και η Εφεδρική Ιστίπ χτύπησαν τη Σρτέβιτσα από νότο και νοτιοδυτικά, ενώ μια φάλαγγα ανέβαινε την αριστερή όχθη της Πτσίνιας προς το Ντοβέζεντσε και το Βόινικ. Η κρίση κορυφώθηκε γύρω στις 11:00. Η Δούναβη ΙΙ όμως είχε ξεκινήσει στις 5 το πρωί· η εμπροσθοφυλακή της έφτασε στις 08:20 στο Στάρο Ναγκόριτσανε και ως το μεσημέρι το 8ο Σύνταγμά της στερέωσε τη Σρτέβιτσα. Η Μεραρχία Ιππικού πέρασε την Πτσίνια και σταμάτησε τη φάλαγγα του Ιστίπ.",
+   "time_en": "05:30–12:00, 11 October",
+   "title_en": "Second day: the left holds",
+   "text_en": "During the night most of the reservists of the Skopje Division deserted, on learning that the Serbian 3rd Army had taken Pristina. Zeki Pasha nevertheless persisted. At 05:30 his batteries opened fire again, and at 10:00 the 13th Division and the Štip Reserve struck Srtevica from the south and south-west, while a column went up the left bank of the Pčinja towards Dovezence and Vojnik. The crisis peaked at about 11:00. The Danube II, however, had set out at 5 in the morning; its advance guard reached Staro Nagoričane at 08:20 and by noon its 8th Regiment had secured Srtevica. The Cavalry Division crossed the Pčinja and stopped the Štip column.",
    "units": [
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "name_en": "1st Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "biljaca",
@@ -2516,7 +2522,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "tabanovce",
@@ -2525,7 +2531,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "vaksince",
@@ -2534,7 +2540,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "mlado_nagoricane",
@@ -2543,7 +2549,7 @@
     {
      "id": "sr_9reg",
      "side": "serbian",
-     "name_el": "9ο Σύνταγμα",
+     "name_en": "9th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "popovac",
@@ -2552,7 +2558,7 @@
     {
      "id": "sr_18reg",
      "side": "serbian",
-     "name_el": "18ο Σύνταγμα",
+     "name_en": "18th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "prkin_rid",
@@ -2561,7 +2567,7 @@
     {
      "id": "sr_7reg",
      "side": "serbian",
-     "name_el": "7ο Σύνταγμα",
+     "name_en": "7th Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "srtevica",
@@ -2570,7 +2576,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.842,
@@ -2580,7 +2586,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "lon": 21.886,
@@ -2590,7 +2596,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "nikuljane",
@@ -2599,7 +2605,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ζεκί πασά",
+     "name_en": "Zeki Pasha's HQ",
      "type": "hq",
      "echelon": "army",
      "at": "orasac",
@@ -2608,7 +2614,7 @@
     {
      "id": "tr_albanians",
      "side": "turkish",
-     "name_el": "Αλβανοί άτακτοι",
+     "name_en": "Albanian irregulars",
      "type": "irregulars",
      "echelon": "group",
      "at": "slupcane",
@@ -2617,7 +2623,7 @@
     {
      "id": "tr_19",
      "side": "turkish",
-     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "name_en": "19th Div. (VII Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "rezanovce",
@@ -2626,7 +2632,7 @@
     {
      "id": "tr_skopje",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "name_en": "Skopje Res. Div. (VII)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.725,
@@ -2636,7 +2642,7 @@
     {
      "id": "tr_bitola",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "name_en": "Monastir Res. Div. (VI)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.795,
@@ -2646,7 +2652,7 @@
     {
      "id": "tr_17",
      "side": "turkish",
-     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "name_en": "17th Div. (VI Corps)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.816,
@@ -2656,7 +2662,7 @@
     {
      "id": "tr_13",
      "side": "turkish",
-     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "name_en": "13th Div. (V Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "golubica",
@@ -2665,7 +2671,7 @@
     {
      "id": "tr_stip",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "name_en": "Štip Res. Div. (V)",
      "type": "infantry",
      "echelon": "division",
      "at": "dovezence",
@@ -2691,7 +2697,7 @@
        42.15
       ]
      ],
-     "desc_el": "Η Δούναβη ΙΙ ξεκινά στις 5 το πρωί· η εμπροσθοφυλακή της φτάνει στις 08:20 στο Στάρο Ναγκόριτσανε και ως το μεσημέρι το 8ο Σύνταγμα στερεώνει τη Σρτέβιτσα."
+     "desc_en": "The Danube II sets out at 5 in the morning; its advance guard reaches Staro Nagoričane at 08:20 and by noon the 8th Regiment secures Srtevica."
     },
     {
      "unit": "sr_cav",
@@ -2711,7 +2717,7 @@
        42.142
       ]
      ],
-     "desc_el": "Η Μεραρχία Ιππικού κατεβαίνει από το Στάρο Ναγκόριτσανε μέσω Βόινικ, περνά την Πτσίνια και σταματά τη φάλαγγα του Ιστίπ."
+     "desc_en": "The Cavalry Division comes down from Staro Nagoričane by way of Vojnik, crosses the Pčinja and stops the Štip column."
     },
     {
      "unit": "tr_13",
@@ -2721,7 +2727,7 @@
       "golubica",
       "srtevica"
      ],
-     "desc_el": "Στις 10:00 η 13η Μεραρχία χτυπά από τη Γκολούμπιτσα τη Σρτέβιτσα από νότο· η κρίση κορυφώνεται γύρω στις 11:00, αλλά η θέση κρατιέται."
+     "desc_en": "At 10:00 the 13th Division strikes Srtevica from the south, from Golubica; the crisis peaks at about 11:00, but the position is held."
     },
     {
      "unit": "tr_17",
@@ -2737,7 +2743,7 @@
        42.15
       ]
      ],
-     "desc_el": "Από νοτιοδυτικά, από την πλευρά της Κουμάνιτσας, πιέζουν και τμήματα της 17ης Μεραρχίας προς το Πρκιν Ριντ και τη Σρτέβιτσα."
+     "desc_en": "From the south-west, from the direction of the Kumanica, units of the 17th Division also press towards Prkin Rid and Srtevica."
     },
     {
      "unit": "tr_stip",
@@ -2757,7 +2763,7 @@
        42.142
       ]
      ],
-     "desc_el": "Μια φάλαγγα της Εφεδρικής Μεραρχίας Ιστίπ ανεβαίνει από το Κλέτσεβτσε την αριστερή όχθη της Πτσίνιας προς το Ντοβέζεντσε και το Βόινικ, ώσπου τη σταματά το σερβικό ιππικό."
+     "desc_en": "A column of the Štip Reserve Division goes up the left bank of the Pčinja from Klečevce towards Dovezence and Vojnik, until the Serbian cavalry stops it."
     }
    ],
    "lines": [
@@ -2898,14 +2904,14 @@
   {
    "date_os": "1912-10-11",
    "time": "10:30",
-   "time_el": "06:00–11:00, 11 Οκτωβρίου",
-   "title_el": "Η σερβική αντεπίθεση στο κέντρο και δεξιά",
-   "text_el": "Στις 6 το πρωί η Μοράβα Ι και η Τίμοκ ΙΙ πέρασαν στην επίθεση βόρεια του Κουμάνοβου. Το 2ο Σύνταγμα πήρε το Σλούπτσανε, με το 14ο της Τίμοκ ΙΙ να ακολουθεί, και οι Αλβανοί άτακτοι υποχώρησαν δυτικά. Το 13ο Σύνταγμα κατέλαβε στις 07:20 ένα ύψωμα πάνω από το Γκόρνο Κόνιαρε και στις 10:00 το Μπέλο Μπρντο, ενώ το 1ο έφτασε στο Τσρνο Πόλε· γύρω στις 09:30 η 19η Μεραρχία και ό,τι είχε μείνει από την Εφεδρική Σκοπίων σύρθηκαν προς το Κουμάνοβο. Στο κέντρο η Δρίνου Ι κατέβηκε από το Νικούλιανε προς το ύψωμα 343 και το Ζέμπρνιακ. Γύρω στις 10:00–10:30 η Εφεδρική Μεραρχία Μοναστηρίου κατέρρευσε και άρχισε να υποχωρεί προς την Τρόμετζα. Το οθωμανικό μέτωπο είχε σπάσει.",
+   "time_en": "06:00–11:00, 11 October",
+   "title_en": "The Serbian counter-attack in the centre and on the right",
+   "text_en": "At 6 in the morning the Morava I and the Timok II went over to the attack north of Kumanovo. The 2nd Regiment took Slupčane, with the 14th of the Timok II following, and the Albanian irregulars withdrew westwards. At 07:20 the 13th Regiment seized a height above Gorno Konjare and at 10:00 Belo Brdo, while the 1st reached Crno Pole; at about 09:30 the 19th Division and what was left of the Skopje Reserve withdrew towards Kumanovo. In the centre the Drina I came down from Nikuljane towards height 343 and Zebrnjak. At about 10:00–10:30 the Monastir Reserve Division collapsed and began to retreat towards Tromeđa. The Ottoman front had broken.",
    "units": [
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "name_en": "1st Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "biljaca",
@@ -2914,7 +2920,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "slupcane",
@@ -2923,7 +2929,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.716,
@@ -2933,7 +2939,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "h343",
@@ -2942,7 +2948,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "mlado_nagoricane",
@@ -2951,7 +2957,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.842,
@@ -2961,7 +2967,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "lon": 21.886,
@@ -2971,7 +2977,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ζεκί πασά",
+     "name_en": "Zeki Pasha's HQ",
      "type": "hq",
      "echelon": "army",
      "at": "orasac",
@@ -2980,7 +2986,7 @@
     {
      "id": "tr_albanians",
      "side": "turkish",
-     "name_el": "Αλβανοί άτακτοι",
+     "name_en": "Albanian irregulars",
      "type": "irregulars",
      "echelon": "group",
      "lon": 21.6,
@@ -2990,7 +2996,7 @@
     {
      "id": "tr_19",
      "side": "turkish",
-     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "name_en": "19th Div. (VII Corps)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.7,
@@ -3000,7 +3006,7 @@
     {
      "id": "tr_skopje",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "name_en": "Skopje Res. Div. (VII)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.725,
@@ -3010,7 +3016,7 @@
     {
      "id": "tr_bitola",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "name_en": "Monastir Res. Div. (VI)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.775,
@@ -3020,7 +3026,7 @@
     {
      "id": "tr_17",
      "side": "turkish",
-     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "name_en": "17th Div. (VI Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "zebrnjak",
@@ -3029,7 +3035,7 @@
     {
      "id": "tr_13",
      "side": "turkish",
-     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "name_en": "13th Div. (V Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "golubica",
@@ -3038,7 +3044,7 @@
     {
      "id": "tr_stip",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "name_en": "Štip Res. Div. (V)",
      "type": "infantry",
      "echelon": "division",
      "at": "dovezence",
@@ -3054,7 +3060,7 @@
       "vaksince",
       "slupcane"
      ],
-     "desc_el": "Στις 6 το πρωί η Τίμοκ ΙΙ περνά στην επίθεση από το Βάξιντσε· το 14ο Σύνταγμά της ακολουθεί το 2ο Σύνταγμα που παίρνει το Σλούπτσανε."
+     "desc_en": "At 6 in the morning the Timok II goes over to the attack from Vaksince; its 14th Regiment follows the 2nd Regiment, which takes Slupčane."
     },
     {
      "unit": "sr_morava1",
@@ -3065,7 +3071,7 @@
       "gorno_konjare",
       "belo_brdo"
      ],
-     "desc_el": "Στις 6 το πρωί επιτίθεται και η Μοράβα Ι από το Ταμπάνοβτσε· στον τομέα της το 13ο Σύνταγμα παίρνει στις 07:20 ένα ύψωμα πάνω από το Γκόρνο Κόνιαρε και στις 10:00 το Μπέλο Μπρντο."
+     "desc_en": "At 6 in the morning the Morava I also attacks from Tabanovce; in its sector the 13th Regiment takes a height above Gorno Konjare at 07:20 and Belo Brdo at 10:00."
     },
     {
      "unit": "sr_morava1",
@@ -3081,7 +3087,7 @@
        42.176
       ]
      ],
-     "desc_el": "Το 1ο Σύνταγμα προχωρά από τη Μάλα Κόρια ως το Τσρνο Πόλε, καθώς η 19η Μεραρχία και η Εφεδρική Σκοπίων σύρονται προς το Κουμάνοβο."
+     "desc_en": "The 1st Regiment advances from Mala Korija as far as Crno Pole, as the 19th Division and the Skopje Reserve withdraw towards Kumanovo."
     },
     {
      "unit": "sr_drina1",
@@ -3092,7 +3098,7 @@
       "popovac",
       "h343"
      ],
-     "desc_el": "Στο κέντρο η Δρίνου Ι κατεβαίνει από το Νικούλιανε μέσω Πόποβατς προς το οχυρωμένο ύψωμα 343 και το Ζέμπρνιακ."
+     "desc_en": "In the centre the Drina I comes down from Nikuljane by way of Popovac towards the fortified height 343 and Zebrnjak."
     },
     {
      "unit": "tr_albanians",
@@ -3108,7 +3114,7 @@
        42.16
       ]
      ],
-     "desc_el": "Μπροστά στο 2ο Σύνταγμα οι Αλβανοί άτακτοι αφήνουν το Σλούπτσανε και υποχωρούν δυτικά."
+     "desc_en": "In front of the 2nd Regiment the Albanian irregulars leave Slupčane and withdraw westwards."
     },
     {
      "unit": "tr_19",
@@ -3124,7 +3130,7 @@
        42.148
       ]
      ],
-     "desc_el": "Γύρω στις 09:30 η 19η Μεραρχία αφήνει τη Ρέτσιτσα και σύρεται νότια προς το Κουμάνοβο."
+     "desc_en": "At about 09:30 the 19th Division leaves Rečica and withdraws south towards Kumanovo."
     },
     {
      "unit": "tr_bitola",
@@ -3144,7 +3150,7 @@
        42.1348
       ]
      ],
-     "desc_el": "Γύρω στις 10:00–10:30 η Εφεδρική Μεραρχία Μοναστηρίου καταρρέει και υποχωρεί από τα υψώματα δυτικά του Ζέμπρνιακ προς την Τρόμετζα."
+     "desc_en": "At about 10:00–10:30 the Monastir Reserve Division collapses and retreats from the heights west of Zebrnjak towards Tromeđa."
     }
    ],
    "lines": [
@@ -3308,14 +3314,14 @@
   {
    "date_os": "1912-10-11",
    "time": "15:00",
-   "time_el": "11:00–16:00, 11 Οκτωβρίου",
-   "title_el": "Το Ζέμπρνιακ πέφτει, οι Σέρβοι στο Κουμάνοβο",
-   "text_el": "Με το κέντρο σπασμένο, το 4ο Σύνταγμα της Δρίνου Ι πήρε το οχύρωμα του υψώματος 343 και προχώρησε στη ράχη του Ζέμπρνιακ· ως τις 14:00 το ύψωμα, κλειδί της οθωμανικής θέσης, ήταν σερβικό. Στις 13:30 η 17η Μεραρχία άρχισε να υποχωρεί προς το Σούπλι Κάμεν και μισή ώρα αργότερα η 13η· το Ε΄ Σώμα πέρασε την Πτσίνια προς την Κρίβα Ρέκα. Γύρω στις 15:00 ένα τάγμα του 16ου Συντάγματος της Μοράβα Ι μπήκε στο Κουμάνοβο και λίγο αργότερα ένα του 6ου της Δρίνου Ι. Στις 16:15 η ομάδα της Τίμοκ ΙΙ πήρε το Όπαε και το Λόπατε. Τα υπολείμματα του Ζ΄ Σώματος και της Εφεδρικής Μοναστηρίου έφυγαν νοτιοδυτικά προς τα Σκόπια, αφήνοντας πίσω πυροβόλα και εφόδια.",
+   "time_en": "11:00–16:00, 11 October",
+   "title_en": "Zebrnjak falls, the Serbs enter Kumanovo",
+   "text_en": "With the centre broken, the 4th Regiment of the Drina I took the earthwork on height 343 and advanced to the Zebrnjak ridge; by 14:00 the height, the key to the Ottoman position, was Serbian. At 13:30 the 17th Division began to retreat towards Šupli Kamen and half an hour later the 13th; V Corps crossed the Pčinja towards the Kriva Reka. At about 15:00 a battalion of the Morava I's 16th Regiment entered Kumanovo and a little later one of the Drina I's 6th. At 16:15 the Timok II group took Opae and Lopate. The remnants of VII Corps and of the Monastir Reserve fled south-west towards Skopje, leaving guns and supplies behind.",
    "units": [
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "name_en": "1st Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "biljaca",
@@ -3324,7 +3330,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "lopate",
@@ -3333,7 +3339,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "kumanovo",
@@ -3342,7 +3348,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "zebrnjak",
@@ -3351,7 +3357,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "golubica",
@@ -3360,7 +3366,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "srtevica",
@@ -3369,7 +3375,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "vojnik",
@@ -3378,7 +3384,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ζεκί πασά",
+     "name_en": "Zeki Pasha's HQ",
      "type": "hq",
      "echelon": "army",
      "at": "orasac",
@@ -3387,7 +3393,7 @@
     {
      "id": "tr_19",
      "side": "turkish",
-     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "name_en": "19th Div. (VII Corps)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.65,
@@ -3397,7 +3403,7 @@
     {
      "id": "tr_skopje",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "name_en": "Skopje Res. Div. (VII)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.69,
@@ -3407,7 +3413,7 @@
     {
      "id": "tr_bitola",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "name_en": "Monastir Res. Div. (VI)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.765,
@@ -3417,7 +3423,7 @@
     {
      "id": "tr_17",
      "side": "turkish",
-     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "name_en": "17th Div. (VI Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "supli_kamen",
@@ -3426,7 +3432,7 @@
     {
      "id": "tr_13",
      "side": "turkish",
-     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "name_en": "13th Div. (V Corps)",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.85,
@@ -3436,7 +3442,7 @@
     {
      "id": "tr_stip",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "name_en": "Štip Res. Div. (V)",
      "type": "infantry",
      "echelon": "division",
      "at": "klecevce",
@@ -3452,7 +3458,7 @@
       "h343",
       "zebrnjak"
      ],
-     "desc_el": "Το 4ο Σύνταγμα της Δρίνου Ι παίρνει το οχύρωμα του υψώματος 343 και προχωρά στη ράχη του Ζέμπρνιακ· ως τις 14:00 το ύψωμα είναι σερβικό."
+     "desc_en": "The 4th Regiment of the Drina I takes the earthwork on height 343 and advances to the Zebrnjak ridge; by 14:00 the height is Serbian."
     },
     {
      "unit": "sr_drina1",
@@ -3472,7 +3478,7 @@
        42.1359
       ]
      ],
-     "desc_el": "Το 6ο Σύνταγμα στρέφεται από το ύψωμα 343 μέσω Τρόμετζας προς το Κουμάνοβο· ένα τάγμα του μπαίνει στην πόλη λίγο μετά το 16ο, πριν από τις 15:30."
+     "desc_en": "The 6th Regiment turns from height 343 by way of Tromeđa towards Kumanovo; one of its battalions enters the town shortly after the 16th, before 15:30."
     },
     {
      "unit": "sr_morava1",
@@ -3488,7 +3494,7 @@
        42.1359
       ]
      ],
-     "desc_el": "Γύρω στις 15:00 ένα τάγμα του 16ου Συντάγματος της Μοράβα Ι κατεβαίνει από βορρά και μπαίνει πρώτο στο Κουμάνοβο."
+     "desc_en": "At about 15:00 a battalion of the Morava I's 16th Regiment comes down from the north and is the first to enter Kumanovo."
     },
     {
      "unit": "sr_timok2",
@@ -3499,7 +3505,7 @@
       "opae",
       "lopate"
      ],
-     "desc_el": "Η ομάδα της Τίμοκ ΙΙ προχωρά από το Σλούπτσανε νότια και στις 16:15 παίρνει το Όπαε και το Λόπατε."
+     "desc_en": "The Timok II group advances south from Slupčane and at 16:15 takes Opae and Lopate."
     },
     {
      "unit": "sr_danube1",
@@ -3510,7 +3516,7 @@
       "prkin_rid",
       "golubica"
      ],
-     "desc_el": "Με την οθωμανική υποχώρηση η Δούναβη Ι προχωρά από το Μλάντο Ναγκόριτσανε μέσω Πρκιν Ριντ ως τη Γκολούμπιτσα, πάνω από την Πτσίνια."
+     "desc_en": "With the Ottoman retreat the Danube I advances from Mlado Nagoričane by way of Prkin Rid as far as Golubica, above the Pčinja."
     },
     {
      "unit": "tr_19",
@@ -3526,7 +3532,7 @@
        42.115
       ]
      ],
-     "desc_el": "Τα υπολείμματα του Ζ΄ Σώματος αφήνουν το Κουμάνοβο και φεύγουν νοτιοδυτικά προς τα Σκόπια, εγκαταλείποντας πυροβόλα και εφόδια."
+     "desc_en": "The remnants of VII Corps leave Kumanovo and flee south-west towards Skopje, abandoning guns and supplies."
     },
     {
      "unit": "tr_bitola",
@@ -3542,7 +3548,7 @@
        42.115
       ]
      ],
-     "desc_el": "Η διαλυμένη Εφεδρική Μεραρχία Μοναστηρίου φεύγει από την Τρόμετζα νότια, για να στραφεί ύστερα προς τα Σκόπια."
+     "desc_en": "The broken Monastir Reserve Division flees south from Tromeđa, to turn later towards Skopje."
     },
     {
      "unit": "tr_17",
@@ -3552,7 +3558,7 @@
       "zebrnjak",
       "supli_kamen"
      ],
-     "desc_el": "Στις 13:30 η 17η Μεραρχία αρχίζει να υποχωρεί από το Ζέμπρνιακ προς το Σούπλι Κάμεν και την Πτσίνια."
+     "desc_en": "At 13:30 the 17th Division begins to retreat from Zebrnjak towards Šupli Kamen and the Pčinja."
     },
     {
      "unit": "tr_13",
@@ -3572,7 +3578,7 @@
        42.1
       ]
      ],
-     "desc_el": "Μισή ώρα αργότερα υποχωρεί και η 13η Μεραρχία από τη Γκολούμπιτσα νότια, προς το Κλέτσεβτσε, και το Ε΄ Σώμα περνά την Πτσίνια."
+     "desc_en": "Half an hour later the 13th Division also retreats south from Golubica, towards Klečevce, and V Corps crosses the Pčinja."
     },
     {
      "unit": "tr_stip",
@@ -3583,7 +3589,7 @@
       "dovezence",
       "klecevce"
      ],
-     "desc_el": "Η φάλαγγα του Ιστίπ, που είχε φτάσει ως την Κρίβα Ρέκα, γυρίζει μέσω Ντοβέζεντσε στο Κλέτσεβτσε."
+     "desc_en": "The Štip column, which had got as far as the Kriva Reka, returns by way of Dovezence to Klečevce."
     }
    ],
    "lines": [
@@ -3674,14 +3680,14 @@
   },
   {
    "date_os": "1912-10-12",
-   "time_el": "12 Οκτωβρίου",
-   "title_el": "Η Στρατιά του Βαρδάρη διασπάται",
-   "text_el": "Η οθωμανική στρατιά χωρίστηκε στα δύο. Το Ζ΄ Σώμα και μέρος του ΣΤ΄ έφτασαν άτακτα στα Σκόπια, όπου οι έφεδροι σκόρπισαν, και το βράδυ μαζεύτηκαν στο Τέτοβο. Το Ε΄ Σώμα και η 17η Μεραρχία τράβηξαν μέσω Σβέτι Νίκολε και Κατλάνοβου προς τα Βελεσά· κοντά στο Γκράντιστε δύο οθωμανικές φάλαγγες πυροβόλησαν η μία την άλλη, νομίζοντας ότι ήταν Σέρβοι. Οι Σέρβοι προχώρησαν αργά, γιατί το επιτελείο πίστευε ακόμη ότι η κύρια οθωμανική δύναμη βρισκόταν στο Όβτσε Πόλε. Η Μοράβα Ι έφτασε κοντά στο Νίκουστακ, η Δρίνου Ι στο Άγκινο Σέλο, βρίσκοντας στον δρόμο περίπου 40 εγκαταλελειμμένα πυροβόλα, η Δούναβη Ι πέρασε την Πτσίνια ως το Γκράντιστε και το ιππικό, με βουβάλια να σέρνουν τα κανόνια στη λάσπη, ως το Πέζοβο.",
+   "time_en": "12 October",
+   "title_en": "The Vardar Army splits apart",
+   "text_en": "The Ottoman army split in two. VII Corps and part of VI reached Skopje in disorder, where the reservists scattered, and in the evening assembled at Tetovo. V Corps and the 17th Division made for Veles by way of Sveti Nikole and Katlanovo; near Gradište two Ottoman columns fired on each other, each taking the other for Serbs. The Serbs advanced slowly, because their staff still believed that the main Ottoman force was on the Ovče Pole. The Morava I got as far as near Nikuštak, the Drina I to Agino Selo, finding some 40 abandoned guns on the way, the Danube I crossed the Pčinja as far as Gradište and the cavalry, with buffaloes hauling the guns through the mud, reached Pezovo.",
    "units": [
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "name_en": "1st Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "biljaca",
@@ -3690,7 +3696,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "nikustak",
@@ -3699,7 +3705,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "novo_selo",
@@ -3708,7 +3714,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "agino_selo",
@@ -3717,7 +3723,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.845,
@@ -3727,7 +3733,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "lon": 21.815,
@@ -3737,7 +3743,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "pezovo",
@@ -3746,7 +3752,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ζεκί πασά",
+     "name_en": "Zeki Pasha's HQ",
      "type": "hq",
      "echelon": "army",
      "at": "veles",
@@ -3755,7 +3761,7 @@
     {
      "id": "tr_19",
      "side": "turkish",
-     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "name_en": "19th Div. (VII Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "skopje",
@@ -3764,7 +3770,7 @@
     {
      "id": "tr_skopje",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "name_en": "Skopje Res. Div. (VII)",
      "type": "infantry",
      "echelon": "division",
      "at": "skopje",
@@ -3773,7 +3779,7 @@
     {
      "id": "tr_bitola",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "name_en": "Monastir Res. Div. (VI)",
      "type": "infantry",
      "echelon": "division",
      "at": "skopje",
@@ -3782,7 +3788,7 @@
     {
      "id": "tr_17",
      "side": "turkish",
-     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "name_en": "17th Div. (VI Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "katlanovo",
@@ -3791,7 +3797,7 @@
     {
      "id": "tr_13",
      "side": "turkish",
-     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "name_en": "13th Div. (V Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "sveti_nikole",
@@ -3800,7 +3806,7 @@
     {
      "id": "tr_stip",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "name_en": "Štip Res. Div. (V)",
      "type": "infantry",
      "echelon": "division",
      "at": "sveti_nikole",
@@ -3826,7 +3832,7 @@
        41.9961
       ]
      ],
-     "desc_el": "Η 19η Μεραρχία φτάνει άτακτα με το Ζ΄ Σώμα από το Κουμάνοβο στα Σκόπια, όπου οι έφεδροι σκορπίζουν· το βράδυ το σώμα μαζεύεται στο Τέτοβο."
+     "desc_en": "The 19th Division arrives in disorder with VII Corps at Skopje from Kumanovo, where the reservists scatter; in the evening the corps assembles at Tetovo."
     },
     {
      "unit": "tr_17",
@@ -3838,7 +3844,7 @@
       "katlanovo",
       "veles"
      ],
-     "desc_el": "Η 17η Μεραρχία τραβά από το Σούπλι Κάμεν μέσω Όρασατς και Κατλάνοβου προς τα Βελεσά."
+     "desc_en": "The 17th Division makes for Veles from Šupli Kamen by way of Orašac and Katlanovo."
     },
     {
      "unit": "tr_13",
@@ -3866,7 +3872,7 @@
        41.7189
       ]
      ],
-     "desc_el": "Το Ε΄ Σώμα γυρίζει μέσω Νοβοσέλιανε, Γκράντιστε και Σβέτι Νίκολε στα Βελεσά· κοντά στο Γκράντιστε δύο οθωμανικές φάλαγγες πυροβολούν η μία την άλλη."
+     "desc_en": "V Corps returns to Veles by way of Novoseljane, Gradište and Sveti Nikole; near Gradište two Ottoman columns fire on each other."
     },
     {
      "unit": "tr_hq",
@@ -3877,7 +3883,7 @@
       "sveti_nikole",
       "veles"
      ],
-     "desc_el": "Ο Ζεκί πασάς αφήνει το Όρασατς και πηγαίνει με το στρατηγείο του μέσω Σβέτι Νίκολε στα Βελεσά."
+     "desc_en": "Zeki Pasha leaves Orašac and goes with his headquarters by way of Sveti Nikole to Veles."
     },
     {
      "unit": "sr_morava1",
@@ -3888,7 +3894,7 @@
       "novo_selo",
       "nikustak"
      ],
-     "desc_el": "Η Μοράβα Ι προχωρά αργά από το Κουμάνοβο μέσω Νόβο Σέλο ως κοντά στο Νίκουστακ, στον δρόμο των Σκοπίων."
+     "desc_en": "The Morava I advances slowly from Kumanovo by way of Novo Selo as far as near Nikuštak, on the Skopje road."
     },
     {
      "unit": "sr_drina1",
@@ -3899,7 +3905,7 @@
       "biljanovce",
       "agino_selo"
      ],
-     "desc_el": "Η Δρίνου Ι κατεβαίνει από το Ζέμπρνιακ μέσω Μπιλιάνοβτσε στο Άγκινο Σέλο, βρίσκοντας στον δρόμο περίπου 40 εγκαταλελειμμένα πυροβόλα."
+     "desc_en": "The Drina I comes down from Zebrnjak by way of Biljanovce to Agino Selo, finding some 40 abandoned guns on the way."
     },
     {
      "unit": "sr_danube1",
@@ -3919,7 +3925,7 @@
        42.045
       ]
      ],
-     "desc_el": "Η Δούναβη Ι περνά την Πτσίνια στο Σούπλι Κάμεν και προχωρά νότια προς το Γκράντιστε."
+     "desc_en": "The Danube I crosses the Pčinja at Šupli Kamen and advances south towards Gradište."
     },
     {
      "unit": "sr_cav",
@@ -3930,7 +3936,7 @@
       "dovezence",
       "pezovo"
      ],
-     "desc_el": "Το ιππικό κατεβαίνει από το Βόινικ μέσω Ντοβέζεντσε ως το Πέζοβο, με βουβάλια να σέρνουν τα κανόνια μέσα στη λάσπη."
+     "desc_en": "The cavalry comes down from Vojnik by way of Dovezence as far as Pezovo, with buffaloes hauling the guns through the mud."
     }
    ],
    "lines": [],
@@ -4012,14 +4018,14 @@
   {
    "date_os": "1912-10-13",
    "time": "17:00",
-   "time_el": "13 Οκτωβρίου",
-   "title_el": "Οι Σέρβοι στα Σκόπια",
-   "text_el": "Στις 13 Οκτωβρίου, γύρω στις 11:30, περίπολοι ιππικού της Μοράβα Ι μπήκαν στα Σκόπια, που οι Οθωμανοί είχαν εγκαταλείψει τη νύχτα της 11ης προς 12η. Οι πρόξενοι της Ρωσίας, της Βρετανίας, της Γαλλίας και της Αυστροουγγαρίας ζήτησαν να μπει γρήγορα ο στρατός, για να σταματήσουν οι λεηλασίες. Το 16ο Σύνταγμα ανέλαβε την πόλη και γύρω στις 17:00 μπήκε ο διάδοχος Αλέξανδρος. Σερβικό ιππικό έφτασε στο Σβέτι Νίκολε. Η μάχη κόστισε στην 1η Στρατιά 687 νεκρούς, 3.208 τραυματίες και 597 αγνοούμενους, σχεδόν τους μισούς στη Μεραρχία Δούναβη Ι. Οι Οθωμανοί έχασαν 98 πυροβόλα και χιλιάδες άνδρες, νεκρούς, τραυματίες και λιποτάκτες. Η Στρατιά του Βαρδάρη, μοιρασμένη ανάμεσα στο Τέτοβο και τα Βελεσά, δεν μπόρεσε να κρατήσει τη γραμμή του Αξιού.",
+   "time_en": "13 October",
+   "title_en": "The Serbs in Skopje",
+   "text_en": "On 13 October, at about 11:30, cavalry patrols of the Morava I entered Skopje, which the Ottomans had abandoned on the night of the 11th–12th. The consuls of Russia, Britain, France and Austria-Hungary asked for the army to come in quickly, to stop the looting. The 16th Regiment took charge of the city and at about 17:00 Crown Prince Alexander entered. Serbian cavalry reached Sveti Nikole. The battle cost the 1st Army 687 dead, 3,208 wounded and 597 missing, almost half of them in the Danube I Division. The Ottomans lost 98 guns and thousands of men, dead, wounded and deserters. The Vardar Army, divided between Tetovo and Veles, was unable to hold the line of the Vardar.",
    "units": [
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο 1ης Στρατιάς",
+     "name_en": "1st Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "skopje",
@@ -4028,7 +4034,7 @@
     {
      "id": "sr_morava1",
      "side": "serbian",
-     "name_el": "Μεραρχία Μοράβα Ι",
+     "name_en": "Morava I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "skopje",
@@ -4037,7 +4043,7 @@
     {
      "id": "sr_timok2",
      "side": "serbian",
-     "name_el": "Μεραρχία Τίμοκ ΙΙ",
+     "name_en": "Timok II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "aracinovo",
@@ -4046,7 +4052,7 @@
     {
      "id": "sr_drina1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δρίνου Ι",
+     "name_en": "Drina I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "studena_bara",
@@ -4055,7 +4061,7 @@
     {
      "id": "sr_danube1",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη Ι",
+     "name_en": "Danube I Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "pezovo",
@@ -4064,7 +4070,7 @@
     {
      "id": "sr_danube2",
      "side": "serbian",
-     "name_el": "Μεραρχία Δούναβη ΙΙ",
+     "name_en": "Danube II Div.",
      "type": "infantry",
      "echelon": "division",
      "at": "biljanovce",
@@ -4073,7 +4079,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Μεραρχία Ιππικού",
+     "name_en": "Cavalry Div.",
      "type": "cavalry",
      "echelon": "division",
      "at": "sveti_nikole",
@@ -4082,7 +4088,7 @@
     {
      "id": "tr_hq",
      "side": "turkish",
-     "name_el": "Στρατηγείο Ζεκί πασά",
+     "name_en": "Zeki Pasha's HQ",
      "type": "hq",
      "echelon": "army",
      "at": "veles",
@@ -4091,7 +4097,7 @@
     {
      "id": "tr_13",
      "side": "turkish",
-     "name_el": "13η Μερ. (Ε΄ Σώμα)",
+     "name_en": "13th Div. (V Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "veles",
@@ -4100,7 +4106,7 @@
     {
      "id": "tr_stip",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Ιστίπ (Ε΄ Σώμα)",
+     "name_en": "Štip Res. Div. (V)",
      "type": "infantry",
      "echelon": "division",
      "at": "veles",
@@ -4109,7 +4115,7 @@
     {
      "id": "tr_17",
      "side": "turkish",
-     "name_el": "17η Μερ. (ΣΤ΄ Σώμα)",
+     "name_en": "17th Div. (VI Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "veles",
@@ -4118,7 +4124,7 @@
     {
      "id": "tr_19",
      "side": "turkish",
-     "name_el": "19η Μερ. (Ζ΄ Σώμα)",
+     "name_en": "19th Div. (VII Corps)",
      "type": "infantry",
      "echelon": "division",
      "at": "tetovo",
@@ -4127,7 +4133,7 @@
     {
      "id": "tr_skopje",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Σκοπίων (Ζ΄ Σώμα)",
+     "name_en": "Skopje Res. Div. (VII)",
      "type": "infantry",
      "echelon": "division",
      "at": "tetovo",
@@ -4136,7 +4142,7 @@
     {
      "id": "tr_bitola",
      "side": "turkish",
-     "name_el": "Εφεδρ. Μερ. Μοναστηρίου (ΣΤ΄ Σώμα)",
+     "name_en": "Monastir Res. Div. (VI)",
      "type": "infantry",
      "echelon": "division",
      "at": "tetovo",
@@ -4152,7 +4158,7 @@
       "nikustak",
       "skopje"
      ],
-     "desc_el": "Στις 13 Οκτωβρίου, γύρω στις 11:30, περίπολοι ιππικού της Μοράβα Ι μπαίνουν από το Νίκουστακ στα Σκόπια· ακολουθεί το 16ο Σύνταγμα, που αναλαμβάνει την πόλη."
+     "desc_en": "On 13 October, at about 11:30, cavalry patrols of the Morava I enter Skopje from Nikuštak; the 16th Regiment follows and takes charge of the city."
     },
     {
      "unit": "sr_hq",
@@ -4163,7 +4169,7 @@
       "kumanovo",
       "skopje"
      ],
-     "desc_el": "Το στρατηγείο πηγαίνει από το Μπίλιατσα μέσω Κουμάνοβου στα Σκόπια· γύρω στις 17:00 μπαίνει στην πόλη ο διάδοχος Αλέξανδρος."
+     "desc_en": "Headquarters goes from Biljača by way of Kumanovo to Skopje; at about 17:00 Crown Prince Alexander enters the city."
     },
     {
      "unit": "sr_timok2",
@@ -4173,7 +4179,7 @@
       "novo_selo",
       "aracinovo"
      ],
-     "desc_el": "Η Τίμοκ ΙΙ προχωρά από το Νόβο Σέλο στο Αράτσινοβο, ανατολικά των Σκοπίων."
+     "desc_en": "The Timok II advances from Novo Selo to Aračinovo, east of Skopje."
     },
     {
      "unit": "sr_drina1",
@@ -4183,7 +4189,7 @@
       "agino_selo",
       "studena_bara"
      ],
-     "desc_el": "Η Δρίνου Ι προχωρά από το Άγκινο Σέλο στη Στουντένα Μπάρα."
+     "desc_en": "The Drina I advances from Agino Selo to Studena Bara."
     },
     {
      "unit": "sr_cav",
@@ -4194,7 +4200,7 @@
       "pavlesenci",
       "sveti_nikole"
      ],
-     "desc_el": "Η Μεραρχία Ιππικού κατεβαίνει από το Πέζοβο μέσω Παβλέσεντσι και φτάνει στο Σβέτι Νίκολε."
+     "desc_en": "The Cavalry Division comes down from Pezovo by way of Pavlešenci and reaches Sveti Nikole."
     },
     {
      "unit": "tr_19",
@@ -4204,7 +4210,7 @@
       "skopje",
       "tetovo"
      ],
-     "desc_el": "Η 19η Μεραρχία, που άφησε τα Σκόπια τη νύχτα της 11ης προς 12η, μαζεύεται στο Τέτοβο με το υπόλοιπο Ζ΄ Σώμα."
+     "desc_en": "The 19th Division, which left Skopje on the night of the 11th–12th, assembles at Tetovo with the rest of VII Corps."
     },
     {
      "unit": "tr_17",
@@ -4214,7 +4220,7 @@
       "katlanovo",
       "veles"
      ],
-     "desc_el": "Η 17η Μεραρχία φτάνει από το Κατλάνοβο στα Βελεσά, όπου μαζεύεται το άλλο μισό της Στρατιάς του Βαρδάρη."
+     "desc_en": "The 17th Division arrives at Veles from Katlanovo, where the other half of the Vardar Army assembles."
     }
    ],
    "lines": [],
@@ -4295,72 +4301,72 @@
  ],
  "sources": [
   {
-   "title": "Историјски институт ЈНА, Први балкански рат 1912–1913, књ. 1 (1959): Кумановска операција, прва етапа (velikirat.rs)",
+   "title": "Istorijski institut JNA, Prvi balkanski rat 1912–1913, knj. 1 (1959): Kumanovska operacija, prva etapa (velikirat.rs)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-prva-etapa/"
   },
   {
-   "title": "Ibid.: Други дан марша Прве армије (22. 10. ν.η.)",
+   "title": "Ibid.: Drugi dan marša Prve armije (22. 10. NS)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-prva-etapa/drugi-dan-marsa-prve-armije/"
   },
   {
-   "title": "Ibid.: Борбе бугарске 7 Рилске дивизије и марш-маневар Турака",
+   "title": "Ibid.: Borbe bugarske 7 Rilske divizije i marš-manevar Turaka",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-prva-etapa/borbe-bugarske-7-rilske-divizije-i-mars-manevar-turaka/"
   },
   {
-   "title": "Ibid.: Обострана ситуација уочи Кумановске битке (διατάξεις, δυνάμεις)",
+   "title": "Ibid.: Obostrana situacija uoči Kumanovske bitke (dispositions, strengths)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/obostrana-situacija-uoci-kumanovske-bitke/"
   },
   {
-   "title": "Ibid.: Развој догађаја на левом крилу Прве српске армије",
+   "title": "Ibid.: Razvoj događaja na levom krilu Prve srpske armije",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/razvoj-dogadaja-na-levom-krilu-prve-srpske-armije/"
   },
   {
-   "title": "Ibid.: Расветљивање ситуације пред фронтом Дунавске дивизије I и прелаз турских снага у напад",
+   "title": "Ibid.: Rasvetljivanje situacije pred frontom Dunavske divizije I i prelaz turskih snaga u napad",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/rasvetljivanje-situacije-pred-frontom-dunavske-divizije-i-i-prelaz-turskih-snaga-u-napad/"
   },
   {
-   "title": "Ibid.: Увођење резерви (Σρτέβιτσα, 23. 10. ν.η.)",
+   "title": "Ibid.: Uvođenje rezervi (Srtevica, 23. 10. NS)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/uvodjenje-rezervi/"
   },
   {
-   "title": "Ibid.: Борбе на десном крилу Прве армије",
+   "title": "Ibid.: Borbe na desnom krilu Prve armije",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/borbe-na-desnom-krilu-prve-armije/"
   },
   {
-   "title": "Ibid.: Рад Дринске дивизије I и Другог армиског ешелона",
+   "title": "Ibid.: Rad Drinske divizije I i Drugog armiskog ešelona",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/rad-drinske-divizije-i-drugog-armiskog-esalona/"
   },
   {
-   "title": "Ibid.: Обострана процена ситуације и намере другог дана Кумановске битке",
+   "title": "Ibid.: Obostrana procena situacije i namere drugog dana Kumanovske bitke",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/obostrana-procena-situacije-i-namere-drugog-dana-kumanovske-bitke/"
   },
   {
-   "title": "Ibid.: Дејства на левом крилу Прве армије 24 октобра пре подне",
+   "title": "Ibid.: Dejstva na levom krilu Prve armije 24 oktobra pre podne",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/dejstva-na-levom-krilu-prve-armije-24-oktobra-pre-podne/"
   },
   {
-   "title": "Ibid.: Сламање турског отпора на центру и десном крилу Прве армије",
+   "title": "Ibid.: Slamanje turskog otpora na centru i desnom krilu Prve armije",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/slamanje-turskog-otpora-na-centru-i-desnom-krilu-prve-armije/"
   },
   {
-   "title": "Ibid.: Наступање Прве српске армије 24 октобра после подне",
+   "title": "Ibid.: Nastupanje Prve srpske armije 24 oktobra posle podne",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/nastupanje-prve-srpske-armije-24-oktobra-posle-podne/"
   },
   {
-   "title": "Ibid.: Закључак о другом дану битке и преглед губитака Прве армије",
+   "title": "Ibid.: Zaključak o drugom danu bitke i pregled gubitaka Prve armije",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/zakljucak-o-drugom-danu-bitke-i-pregled-gubitaka-prve-armije-u-kumanovskoj-bici/"
   },
   {
-   "title": "Ibid.: Наступање Прве армије 25. октобра",
+   "title": "Ibid.: Nastupanje Prve armije 25. oktobra",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/nastupanje-prve-armije-25-oktobra/"
   },
   {
-   "title": "Ibid.: Избијање Прве армије на линију Скопље – Св. Никола",
+   "title": "Ibid.: Izbijanje Prve armije na liniju Skoplje – Sv. Nikola",
    "url": "https://velikirat.rs/balkanski-ratovi-page/prvi-balkanski-rat-page/kumanovska-operacija-druga-i-treca-etapa/izbijanje-prve-armije-na-liniju-skoplje-sv-nikola/"
   },
   {
-   "title": "Кумановска битка (sr.wikipedia)",
-   "url": "https://sr.wikipedia.org/wiki/Кумановска_битка"
+   "title": "Kumanovska bitka (sr.wikipedia)",
+   "url": "https://sr.wikipedia.org/wiki/%D0%9A%D1%83%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B0_%D0%B1%D0%B8%D1%82%D0%BA%D0%B0"
   },
   {
    "title": "Battle of Kumanovo (en.wikipedia)",
@@ -4371,184 +4377,182 @@
    "url": "https://tr.wikipedia.org/wiki/Kumanova_Muharebesi"
   },
   {
-   "title": "Битка при Куманово (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Битка_при_Куманово"
+   "title": "Bitka pri Kumanovo (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9A%D1%83%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE"
   },
   {
-   "title": "Кумановска битка (mk.wikipedia)",
-   "url": "https://mk.wikipedia.org/wiki/Кумановска_битка"
+   "title": "Kumanovska bitka (mk.wikipedia)",
+   "url": "https://mk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B0_%D0%B1%D0%B8%D1%82%D0%BA%D0%B0"
   },
   {
    "title": "Price, The Balkan Cockpit (1914), archive.org",
    "url": "https://archive.org/stream/balkancockpitpol00pricuoft/balkancockpitpol00pricuoft_djvu.txt"
   },
   {
-   "title": "OpenStreetMap (συντεταγμένες χωριών, Πτσίνια, μνημείο Ζέμπρνιακ)",
+   "title": "OpenStreetMap (coordinates of villages, Pčinja, Zebrnjak monument)",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "date_notes": "Όλες οι ώρες και οι κινήσεις προέρχονται από τη σερβική επίσημη ιστορία (Ιστορικό Ινστιτούτο JNA, 1959), που χρησιμοποιεί το νέο ημερολόγιο· εδώ μετατράπηκαν σε π.η. (−13 ημέρες): 20 Οκτ. ν.η. = 7 Οκτ. π.η. (διάβαση συνόρων), 22 = 9 (παραμονή), 23–24 = 10–11 (μάχη), 25 = 12, 26 = 13 (Σκόπια). (1) Το events.json δίνει για το w1_kumanovo λήξη 12 Οκτωβρίου· όλες οι πηγές (JNA, sr/en/bg/tr.wiki) δίνουν μάχη 10–11 Οκτωβρίου π.η. και είσοδο στο Κουμάνοβο στις 11 Οκτωβρίου γύρω στις 15:00· στις 12 Οκτωβρίου έγινε μόνο η αργή προέλαση χωρίς μάχη. Ο γερμανικός χάρτης του 1913 (Die Schlacht bei Kumanowo, «9.–10. Oktober a. St.») δίνει μία μέρα νωρίτερα· μάλλον μετρά από τις πρώτες επαφές περιπόλων της 9ης. (2) Η κάρτα της μάχης λέει ότι οι στρατοί «συναντήθηκαν» το απόγευμα της 9ης· κατά το JNA η 9η είχε μόνο επαφές περιπόλων, και η μάχη άρχισε το πρωί της 10ης (γενική επίθεση 10:30–11:00). (3) Το w1_skopje (13 Οκτωβρίου) συμφωνεί με το JNA (26 Οκτ. ν.η.)· η δεύτερη ημερομηνία του χάρτη (15 Οκτ.) ίσως αντιστοιχεί στη συγκέντρωση της 3ης Στρατιάς γύρω από τα Σκόπια ως τις 28 Οκτ. ν.η. και στην άφιξη της Μεραρχίας Μοράβα ΙΙ δύο μέρες μετά την είσοδο. (4) Ώρα πτώσης του Ζέμπρνιακ: en/bg.wiki και η κάρτα δίνουν 13:00 (κατά την κάρτα από το 6ο Σύνταγμα)· το JNA γράφει ότι το 4ο Σύνταγμα της Δρίνου Ι βρήκε τη θέση εγκαταλελειμμένη και ότι ως τις 14:00 η αριστερή πτέρυγα της μεραρχίας κρατούσε το Ζέμπρνιακ, ενώ το 6ο Σύνταγμα στράφηκε προς το Κουμάνοβο· η mk.wiki βάζει (χωρίς πηγή) την κατάληψη στις 12:30 της πρώτης μέρας. (5) Είσοδος στο Κουμάνοβο: κάρτα και wiki 15:00 (Μοράβα Ι)· JNA: τάγμα του 16ου (Μοράβα Ι) γύρω στις 15:00 και τάγμα του 6ου (Δρίνου Ι) πριν από τις 15:30.",
- "notes": "Προσεγγιστικές θέσεις (approx): τα υψώματα Πόποβατς (519), 343, Πρκιν Ριντ (465), Σρτέβιτσα, Γκολούμπιτσα (375), Μπέλο Μπρντο και Μάλα Κόρια δεν υπάρχουν σε τοπωνυμικά ευρετήρια· τοποθετήθηκαν από την περιγραφή του JNA (γραμμή προφυλακών Πόποβατς–Ζεγκλίγκοβσκι Κάμεν–Πρκιν Ριντ–Σρτέβιτσα ως την Πτσίνια, νότια και νοτιοανατολικά του Μλάντο Ναγκόριτσανε· Γκολούμπιτσα «πάνω στην Πτσίνια» στο άκρο της γραμμής Ζέμπρνιακ–Σλάτινα· Μπέλο Μπρντο κοντά στη Ρέτσιτσα, Μάλα Κόρια βόρεια του Γκόρνο Κόνιαρε). Το Ύψ. 576 ταυτίζεται με το «Τσερ (κ. 576)» του JNA επειδή το OSM δίνει εκεί το Маминско брдо με το ίδιο υψόμετρο. Με σκέτες συντεταγμένες (σχηματικά): το Μπουγκάρινιε (θέση Δούναβη ΙΙ και ιππικού στις 8–10 Οκτ.), που δεν βρέθηκε σε ευρετήρια, μπήκε περίπου 15 χλμ. βόρεια του Μλάντο Ναγκόριτσανε σύμφωνα με τις αποστάσεις πορείας του JNA· η κοιλάδα της Κουμάνιτσας, το Τσρνο Πόλε, το Ποτσίβαλοφ Ριντ, το Κίτκα (534), το Ορλόβατς και ο χείμαρρος Πετράσνιτσα· η Εφεδρική Μεραρχία Μοναστηρίου στις 8–9 Οκτ.· η Δούναβη Ι και ΙΙ στο Βέλικι Ριντ στις 12 Οκτ. Τα βέλη των πορειών προσέγγισης (βήμα 1) και των οθωμανικών υποχωρήσεων ακολουθούν τα χωριά που ονομάζει το JNA, όχι πραγματικούς δρόμους. Οι μονάδες των ταγμάτων/συνταγμάτων εμφανίζονται μόνο όπου η πηγή δίνει τη δράση τους. Η σερβική 3η Στρατιά (Πρίστινα) και η 7η βουλγαρική Μεραρχία δεν απεικονίζονται. Δυνάμεις: το JNA δίνει για την 1η Στρατιά στη μάχη 110.130 άνδρες, 148 πυροβόλα, και για τη Στρατιά του Βαρδάρη 49.550–58.400 άνδρες, 164 πυροβόλα· οι Ράτκοβιτς κ.ά. (1972) και η κάρτα δίνουν 132.000 έναντι 65.000. Απώλειες: πίνακας JNA 687 νεκροί, 3.208 τραυματίες, 597 αγνοούμενοι (Δούναβη Ι μόνη 2.143)· οθωμανικές απώλειες αβέβαιες (4.500 κατά Ράτκοβιτς, ~12.000 κατά σερβικούς ισχυρισμούς), 98 πυροβόλα ως τα Σκόπια. Το JNA αναφέρει ότι το Ζ΄ Σώμα και μέρος του ΣΤ΄ συγκεντρώθηκαν στο Τέτοβο το βράδυ της 12ης (π.η.)· οι πρόξενοι στα Σκόπια ζήτησαν να γίνει γρήγορα η είσοδος (το JNA δεν αναφέρει τυπική παράδοση· ο Price γράφει ότι πήγαν στο σερβικό στρατόπεδο για να την παραδώσουν).",
  "roster": {
   "sr_hq": {
-   "full_el": "Στρατηγείο της 1ης Σερβικής Στρατιάς",
-   "parent_el": "Σερβικός Στρατός· Ανώτατη Διοίκηση με αρχηγό επιτελείου τον στρατηγό Ραντομίρ Πούτνικ",
-   "commander_el": "Διάδοχος Αλέξανδρος Καραγεώργεβιτς· επιτελάρχης ο Συνταγματάρχης Πέταρ Μπόγιοβιτς",
-   "strength_el": "Όλη η στρατιά στη μάχη: 68 τάγματα, 32 ίλες, 39 πυροβολαρχίες· 110.130 άνδρες, 148 πυροβόλα, 100 πολυβόλα (επίσημη σερβική ιστορία· άλλες πηγές δίνουν περίπου 132.000 άνδρες)",
-   "origin_el": "Το επιτελείο μεταφέρθηκε με τρένο από το Πάρατσιν στη Βράνσκα Μπάνια την 1η Οκτωβρίου. Η στρατιά συγκεντρώθηκε γύρω από το Βράνιε και πέρασε τα σύνορα στις 7 Οκτωβρίου.",
-   "role_el": "Διηύθυνε τη μάχη από το Μπίλιατσα· ακόμη και μετά τη νίκη πίστευε ότι η κύρια οθωμανική δύναμη βρισκόταν στο Όβτσε Πόλε, γι' αυτό η καταδίωξη ήταν αργή. Η στρατιά έχασε 687 νεκρούς, 3.208 τραυματίες και 597 αγνοούμενους· μετά τη νίκη ο Μπόγιοβιτς προήχθη σε στρατηγό."
+   "full_en": "Headquarters of the Serbian 1st Army",
+   "parent_en": "Serbian Army; Supreme Command with General Radomir Putnik as chief of the general staff",
+   "commander_en": "Crown Prince Alexander Karađorđević; chief of staff Colonel Petar Bojović",
+   "strength_en": "The whole army in the battle: 68 battalions, 32 squadrons, 39 batteries; 110,130 men, 148 guns, 100 machine guns (official Serbian history; other sources give about 132,000 men)",
+   "origin_en": "The staff moved by train from Paraćin to Vranjska Banja on 1 October. The army concentrated around Vranje and crossed the frontier on 7 October.",
+   "role_en": "It directed the battle from Biljača; even after the victory it believed that the main Ottoman force was on the Ovče Pole, which is why the pursuit was slow. The army lost 687 dead, 3,208 wounded and 597 missing; after the victory Bojović was promoted to general."
   },
   "sr_morava1": {
-   "full_el": "Μεραρχία Πεζικού Μοράβα Ι (πρώτης κλήσης)",
-   "parent_el": "1η Στρατιά, δεξιά πτέρυγα",
-   "commander_el": "Συνταγματάρχης Ίλια Γκόικοβιτς",
-   "strength_el": "12 τάγματα (1ο, 2ο και 16ο Σύνταγμα· το 3ο είχε σταλεί στη Σκόπσκα Τσρνα Γκόρα), 3 ίλες, 8 πυροβολαρχίες· 20.540 άνδρες, 32 πυροβόλα, 16 πολυβόλα",
-   "origin_el": "Μόνιμη έδρα η Νις· το 1ο Σύνταγμα κινητοποιήθηκε στο Βράνιε, το 2ο στο Πρόκουπλιε και το 3ο στο Πίροτ. Συγκεντρώθηκε νοτιοδυτικά του Βράνιε ως τις 29 Σεπτεμβρίου.",
-   "role_el": "Κρατούσε το δεξιό, από το Βάξιντσε ως το Ταμπάνοβτσε και το Τσέτιρτσε, και στις 10 Οκτωβρίου απέκρουσε το Ζ΄ Σώμα. Στις 11 πέρασε στην αντεπίθεση και ένα τάγμα του 16ου μπήκε πρώτο στο Κουμάνοβο· στις 13 οι περίπολοί της μπήκαν στα Σκόπια. Απώλειες 864 άνδρες."
+   "full_en": "Morava I Infantry Division (first ban)",
+   "parent_en": "1st Army, right wing",
+   "commander_en": "Colonel Ilija Gojković",
+   "strength_en": "12 battalions (1st, 2nd and 16th Regiments; the 3rd had been sent to the Skopska Crna Gora), 3 squadrons, 8 batteries; 20,540 men, 32 guns, 16 machine guns",
+   "origin_en": "Peacetime station Niš; the 1st Regiment mobilised at Vranje, the 2nd at Prokuplje and the 3rd at Pirot. It concentrated south-west of Vranje by 29 September.",
+   "role_en": "It held the right, from Vaksince to Tabanovce and Četirce, and on 10 October repulsed VII Corps. On the 11th it went over to the counter-attack and a battalion of the 16th was the first into Kumanovo; on the 13th its patrols entered Skopje. Losses 864 men."
   },
   "sr_drina1": {
-   "full_el": "Μεραρχία Πεζικού Δρίνου Ι (πρώτης κλήσης)",
-   "parent_el": "1η Στρατιά, κέντρο",
-   "commander_el": "Συνταγματάρχης Πάβλε Γιούρισιτς Στουρμ (στρατηγός από τις 20 Οκτωβρίου 1912)",
-   "strength_el": "16 τάγματα (4ο, 5ο, 6ο και 17ο Σύνταγμα), 3 ίλες, 9 πυροβολαρχίες· 24.513 άνδρες, 36 πυροβόλα, 20 πολυβόλα",
-   "origin_el": "Κινητοποιήθηκε στο Βάλιεβο (το 6ο Σύνταγμα στο Κόσιεριτς). Βάδισε ως το Μλαντένοβατς και από εκεί πήγε με τρένο στο Πρίμποϊ, όπου τα μάχιμα τμήματά της συγκεντρώθηκαν ως τις 2 Οκτωβρίου.",
-   "role_el": "Στα υψώματα του Νικούλιανε, αρκετά πίσω από τις γειτονικές μεραρχίες, έμεινε σχεδόν αδρανής την πρώτη μέρα. Στις 11 Οκτωβρίου το 4ο Σύνταγμά της πήρε το ύψωμα 343 και ως τις 14:00 κρατούσε το Ζέμπρνιακ, κλειδί της οθωμανικής θέσης, ενώ ένα τάγμα του 6ου μπήκε στο Κουμάνοβο. Απώλειες 643 άνδρες."
+   "full_en": "Drina I Infantry Division (first ban)",
+   "parent_en": "1st Army, centre",
+   "commander_en": "Colonel Pavle Jurišić Šturm (general from 20 October 1912)",
+   "strength_en": "16 battalions (4th, 5th, 6th and 17th Regiments), 3 squadrons, 9 batteries; 24,513 men, 36 guns, 20 machine guns",
+   "origin_en": "Mobilised at Valjevo (the 6th Regiment at Kosjerić). It marched as far as Mladenovac and from there went by train to Priboj, where its combat units had concentrated by 2 October.",
+   "role_en": "On the heights of Nikuljane, well behind the neighbouring divisions, it remained almost inactive on the first day. On 11 October its 4th Regiment took height 343 and by 14:00 held Zebrnjak, the key to the Ottoman position, while a battalion of the 6th entered Kumanovo. Losses 643 men."
   },
   "sr_danube1": {
-   "full_el": "Μεραρχία Πεζικού Δούναβη Ι (πρώτης κλήσης)",
-   "parent_el": "1η Στρατιά, αριστερή πτέρυγα",
-   "commander_el": "Συνταγματάρχης Μίλος Μποζάνοβιτς",
-   "strength_el": "16 τάγματα (7ο, 8ο, 9ο και 18ο Σύνταγμα), 3 ίλες, 9 πυροβολαρχίες· 24.824 άνδρες, 36 πυροβόλα, 20 πολυβόλα",
-   "origin_el": "Κινητοποιήθηκε στο Βελιγράδι (7ο και 18ο Σύνταγμα) και στο Πόζαρεβατς (8ο και 9ο). Τα μάχιμα τμήματα ήρθαν με τρένο μέσω Νις στο Βράνιε και ως τις 29 Σεπτεμβρίου είχαν συγκεντρωθεί.",
-   "role_el": "Στο Μλάντο Ναγκόριτσανε δέχτηκε το κύριο βάρος της οθωμανικής επίθεσης από το ΣΤ΄ και το Ε΄ Σώμα και κράτησε το Πρκιν Ριντ και τη Σρτέβιτσα. Είχε τις βαρύτερες απώλειες της στρατιάς: 382 νεκρούς, 1.287 τραυματίες και 474 αγνοούμενους, συνολικά 2.143."
+   "full_en": "Danube I Infantry Division (first ban)",
+   "parent_en": "1st Army, left wing",
+   "commander_en": "Colonel Miloš Božanović",
+   "strength_en": "16 battalions (7th, 8th, 9th and 18th Regiments), 3 squadrons, 9 batteries; 24,824 men, 36 guns, 20 machine guns",
+   "origin_en": "Mobilised at Belgrade (7th and 18th Regiments) and at Požarevac (8th and 9th). The combat units came by train by way of Niš to Vranje and had concentrated by 29 September.",
+   "role_en": "At Mlado Nagoričane it took the main weight of the Ottoman attack by VI and V Corps and held Prkin Rid and Srtevica. It had the heaviest losses in the army: 382 dead, 1,287 wounded and 474 missing, 2,143 in all."
   },
   "sr_timok2": {
-   "full_el": "Μεραρχία Πεζικού Τίμοκ ΙΙ (δεύτερης κλήσης)",
-   "parent_el": "1η Στρατιά, δεύτερο κλιμάκιο",
-   "commander_el": "Συνταγματάρχης Ντραγκούτιν Μιλουτίνοβιτς",
-   "strength_el": "8 τάγματα (13ο και 14ο Σύνταγμα· το 15ο φύλαγε το φαράγγι του Κόντσουλ), 2½ ίλες, 2 πυροβολαρχίες· 11.764 άνδρες, 8 πυροβόλα, 10 πολυβόλα",
-   "origin_el": "Κινητοποιήθηκε στο Ζάγετσαρ, στο Νεγκότιν (13ο Σύνταγμα), στο Κνιάζεβατς (14ο) και στο Πάρατσιν (15ο). Βάδισε περίπου 185 χιλιόμετρα ως τη γέφυρα της Λεπένιτσας, όπου συγκεντρώθηκε ως τις 3 Οκτωβρίου.",
-   "role_el": "Το βράδυ της 10ης Οκτωβρίου κατέβηκε από το Μάμιντσε στο Τσέτιρτσε, για να ενισχύσει τη Μοράβα Ι. Στις 11 Οκτωβρίου ακολούθησε το 2ο Σύνταγμα της Μοράβα Ι στο Σλούπτσανε και στις 16:15 πήρε το Όπαε και το Λόπατε· στις 13 έφτασε στο Αράτσινοβο. Απώλειες 627 άνδρες."
+   "full_en": "Timok II Infantry Division (second ban)",
+   "parent_en": "1st Army, second echelon",
+   "commander_en": "Colonel Dragutin Milutinović",
+   "strength_en": "8 battalions (13th and 14th Regiments; the 15th was guarding the Končul gorge), 2½ squadrons, 2 batteries; 11,764 men, 8 guns, 10 machine guns",
+   "origin_en": "Mobilised at Zaječar, Negotin (13th Regiment), Knjaževac (14th) and Paraćin (15th). It marched some 185 kilometres to the Lepenica bridge, where it had concentrated by 3 October.",
+   "role_en": "On the evening of 10 October it came down from Mamince to Četirce, to reinforce the Morava I. On 11 October it followed the Morava I's 2nd Regiment to Slupčane and at 16:15 took Opae and Lopate; on the 13th it reached Aračinovo. Losses 627 men."
   },
   "sr_danube2": {
-   "full_el": "Μεραρχία Πεζικού Δούναβη ΙΙ (δεύτερης κλήσης)",
-   "parent_el": "1η Στρατιά, δεύτερο κλιμάκιο",
-   "commander_el": "Συνταγματάρχης Μιχαήλο Ράσιτς",
-   "strength_el": "16 τάγματα, 3 ίλες, 3 πυροβολαρχίες· 22.236 άνδρες, 12 πυροβόλα, 18 πολυβόλα· ενισχυμένη με το 4ο Υπεράριθμο Σύνταγμα (αντισυνταγματάρχης Ραντομίρ Αράντζελοβιτς)",
-   "origin_el": "Κινητοποιήθηκε στο Μλαντένοβατς και στο Βελιγράδι και πήγε με τρένο στο Πρίμποϊ, όπου τα μάχιμα τμήματα συγκεντρώθηκαν ως τις 5 Οκτωβρίου.",
-   "role_el": "Στεκόταν μακριά πίσω από το κέντρο και δεν κινήθηκε στις 10 Οκτωβρίου. Ξεκίνησε στις 5 το πρωί της 11ης· η εμπροσθοφυλακή της έφτασε στις 08:20 στο Στάρο Ναγκόριτσανε και ως το μεσημέρι το 8ο Σύνταγμα στερέωσε τη Σρτέβιτσα. Απώλειες 180 άνδρες."
+   "full_en": "Danube II Infantry Division (second ban)",
+   "parent_en": "1st Army, second echelon",
+   "commander_en": "Colonel Mihailo Rašić",
+   "strength_en": "16 battalions, 3 squadrons, 3 batteries; 22,236 men, 12 guns, 18 machine guns; reinforced with the 4th Supernumerary Regiment (Lieutenant Colonel Radomir Aranđelović)",
+   "origin_en": "Mobilised at Mladenovac and Belgrade and went by train to Priboj, where the combat units had concentrated by 5 October.",
+   "role_en": "It stood far behind the centre and did not move on 10 October. It set out at 5 in the morning of the 11th; its advance guard reached Staro Nagoričane at 08:20 and by noon the 8th Regiment had secured Srtevica. Losses 180 men."
   },
   "sr_cav": {
-   "parent_el": "1η Στρατιά",
-   "commander_el": "Πρίγκιπας Αρσένιος Καραγεώργεβιτς",
-   "strength_el": "16 ίλες (1ο, 2ο, 3ο και 4ο Σύνταγμα Ιππικού), 2 πυροβολαρχίες· 4.418 άνδρες, 8 πυροβόλα, 16 πολυβόλα",
-   "origin_el": "Μέρος της ήρθε με τρένο από το Βελιγράδι και το Πάρατσιν στο Πρίμποϊ και τα υπόλοιπα πεζή. Συγκεντρώθηκε στη δεξιά όχθη της Νότιας Μοράβας ως τις 2 Οκτωβρίου.",
-   "role_el": "Κάλυπτε το αριστερό της στρατιάς. Στις 10 Οκτωβρίου γύρισε στο Στάρο Ναγκόριτσανε· στις 11 πέρασε την Πτσίνια και σταμάτησε τη φάλαγγα του Ιστίπ, και ύστερα καταδίωξε ως το Πέζοβο και το Σβέτι Νίκολε. Απώλειες 35 άνδρες."
+   "parent_en": "1st Army",
+   "commander_en": "Prince Arsen Karađorđević",
+   "strength_en": "16 squadrons (1st, 2nd, 3rd and 4th Cavalry Regiments), 2 batteries; 4,418 men, 8 guns, 16 machine guns",
+   "origin_en": "Part of it came by train from Belgrade and Paraćin to Priboj and the rest on foot. It concentrated on the right bank of the South Morava by 2 October.",
+   "role_en": "It covered the left of the army. On 10 October it fell back to Staro Nagoričane; on the 11th it crossed the Pčinja and stopped the Štip column, and afterwards pursued as far as Pezovo and Sveti Nikole. Losses 35 men."
   },
   "sr_timok1": {
-   "full_el": "Μεραρχία Πεζικού Τίμοκ Ι (πρώτης κλήσης)",
-   "parent_el": "2η Στρατιά (στρατηγός Στέπα Στέπανοβιτς)",
-   "commander_el": "Συνταγματάρχης Βλαντιμίρ Κόντιτς",
-   "strength_el": "Τέσσερα συντάγματα πεζικού (13ο, 14ο, 15ο και 20ό) και σύνταγμα πυροβολικού με εννέα πυροβολαρχίες",
-   "origin_el": "Κινητοποιήθηκε στο Ζάγετσαρ, στο Νεγκότιν, στο Κνιάζεβατς και στο Πάρατσιν. Ως τις 4 Οκτωβρίου συγκεντρώθηκε στη Βουλγαρία, γύρω από το Κιουστεντίλ.",
-   "role_el": "Μαζί με τη βουλγαρική 7η Μεραρχία αποτελούσε τη 2η Στρατιά, που προχώρησε από το Κιουστεντίλ. Το βράδυ της 10ης Οκτωβρίου βρισκόταν στο Στράτσιν, με ένα σύνταγμα ήδη στο Κράτοβο, έξω από το κύριο πεδίο της μάχης."
+   "full_en": "Timok I Infantry Division (first ban)",
+   "parent_en": "2nd Army (General Stepa Stepanović)",
+   "commander_en": "Colonel Vladimir Kondić",
+   "strength_en": "Four infantry regiments (13th, 14th, 15th and 20th) and an artillery regiment with nine batteries",
+   "origin_en": "Mobilised at Zaječar, Negotin, Knjaževac and Paraćin. By 4 October it had concentrated in Bulgaria, around Kyustendil.",
+   "role_en": "Together with the Bulgarian 7th Division it formed the 2nd Army, which advanced from Kyustendil. On the evening of 10 October it was at Stracin, with one regiment already at Kratovo, outside the main battlefield."
   },
   "tr_hq": {
-   "full_el": "Στρατηγείο της Στρατιάς του Βαρδάρη",
-   "parent_el": "Δυτική Στρατιά (Αλή Ριζά πασάς)",
-   "commander_el": "Ζεκί πασάς (Χαλεπλή Ζεκί πασάς)",
-   "strength_el": "Όλη η στρατιά: 62 τάγματα, 28 ίλες, 41 πυροβολαρχίες· 49.550–58.400 άνδρες, 164 πυροβόλα, 104 πολυβόλα (επίσημη σερβική ιστορία)· άλλες πηγές δίνουν περίπου 65.000 άνδρες",
-   "origin_el": "Τα τρία σώματα συγκεντρώθηκαν γύρω από το Ιστίπ (Ε΄), τα Βελεσά (ΣΤ΄) και το Κουμάνοβο (Ζ΄). Στις 8 Οκτωβρίου ο Ζεκί κίνησε το Ε΄ και το ΣΤ΄ Σώμα βόρεια, για να χτυπήσει πρώτος.",
-   "role_el": "Από το Όρασατς διέταξε στις 10:30 της 10ης Οκτωβρίου γενική επίθεση. Μετά την ήττα της 11ης η στρατιά χωρίστηκε στα δύο και ο Ζεκί υποχώρησε μέσω Σβέτι Νίκολε στα Βελεσά· ως τα Σκόπια χάθηκαν 98 πυροβόλα."
+   "full_en": "Headquarters of the Vardar Army",
+   "parent_en": "Western Army (Ali Rıza Pasha)",
+   "commander_en": "Zeki Pasha (Halepli Zeki Pasha)",
+   "strength_en": "The whole army: 62 battalions, 28 squadrons, 41 batteries; 49,550–58,400 men, 164 guns, 104 machine guns (official Serbian history); other sources give about 65,000 men",
+   "origin_en": "The three corps concentrated around Štip (V), Veles (VI) and Kumanovo (VII). On 8 October Zeki moved V and VI Corps north, to strike first.",
+   "role_en": "From Orašac he ordered a general attack at 10:30 on 10 October. After the defeat of the 11th the army split in two and Zeki retreated by way of Sveti Nikole to Veles; 98 guns had been lost by the time Skopje was reached."
   },
   "tr_skopje": {
-   "full_el": "Εφεδρική (ρεντίφ) Μεραρχία Σκοπίων",
-   "parent_el": "Ζ΄ Σώμα (Φετχί πασάς), Στρατιά του Βαρδάρη",
-   "commander_el": "Καντρί πασάς (κατά την τουρκική Βικιπαίδεια)",
-   "strength_el": "10 τάγματα, 6 πυροβολαρχίες· 7.500–9.000 άνδρες, 24 πυροβόλα, 12 πολυβόλα",
-   "origin_el": "Έφεδροι της περιοχής των Σκοπίων, μαζί με το σύνταγμα του Γκνίλανε από την Εφεδρική Μεραρχία Πρίστινας. Συγκεντρώθηκε μπροστά στο Κουμάνοβο ως τις 5 Οκτωβρίου.",
-   "role_el": "Στις 10 Οκτωβρίου χτύπησε με το 55ο Σύνταγμα ως τη Μάλα Κόρια και αποκρούστηκε. Τη νύχτα οι περισσότεροι έφεδροί της λιποτάκτησαν, όταν έμαθαν ότι η σερβική 3η Στρατιά είχε πάρει την Πρίστινα· τα υπολείμματα έφυγαν στα Σκόπια και στο Τέτοβο."
+   "full_en": "Skopje Reserve (Redif) Division",
+   "parent_en": "VII Corps (Fethi Pasha), Vardar Army",
+   "commander_en": "Kadri Pasha (according to the Turkish Wikipedia)",
+   "strength_en": "10 battalions, 6 batteries; 7,500–9,000 men, 24 guns, 12 machine guns",
+   "origin_en": "Reservists of the Skopje region, together with the Gjilan regiment from the Pristina Reserve Division. It had concentrated in front of Kumanovo by 5 October.",
+   "role_en": "On 10 October it attacked with the 55th Regiment as far as Mala Korija and was repulsed. During the night most of its reservists deserted, when they learnt that the Serbian 3rd Army had taken Pristina; the remnants fled to Skopje and Tetovo."
   },
   "tr_19": {
-   "full_el": "19η Μεραρχία Πεζικού (νιζάμ)",
-   "parent_el": "Ζ΄ Σώμα (Φετχί πασάς), Στρατιά του Βαρδάρη",
-   "strength_el": "10 τάγματα, 6 πυροβολαρχίες· 7.500–9.000 άνδρες, 24 πυροβόλα, 12 πολυβόλα",
-   "origin_el": "Κινητοποιήθηκε στα Σκόπια, με συντάγματα από το Πρίζρεν, το Κουμάνοβο και το Πρέσεβο. Συγκεντρώθηκε γύρω από το Κουμάνοβο ως τις 5 Οκτωβρίου.",
-   "role_el": "Στις 10 Οκτωβρίου χτύπησε από το Ρεζάνοβτσε το σερβικό δεξιό και αποκρούστηκε. Στις 11 Οκτωβρίου σύμπτυξε στο Κουμάνοβο και από εκεί στα Σκόπια και στο Τέτοβο, απ' όπου το Ζ΄ Σώμα πήγε μέσω Γκοστιβάρ και Κιτσέβου προς τον Περλεπέ και το Μοναστήρι."
+   "full_en": "19th Infantry Division (Nizam)",
+   "parent_en": "VII Corps (Fethi Pasha), Vardar Army",
+   "strength_en": "10 battalions, 6 batteries; 7,500–9,000 men, 24 guns, 12 machine guns",
+   "origin_en": "Mobilised at Skopje, with regiments from Prizren, Kumanovo and Preševo. It had concentrated around Kumanovo by 5 October.",
+   "role_en": "On 10 October it attacked the Serbian right from Režanovce and was repulsed. On 11 October it fell back to Kumanovo and from there to Skopje and Tetovo, whence VII Corps went by way of Gostivar and Kičevo towards Prilep and Monastir."
   },
   "tr_13": {
-   "full_el": "13η Μεραρχία Πεζικού (νιζάμ)",
-   "parent_el": "Ε΄ Σώμα (Καρά Σαΐτ πασάς), Στρατιά του Βαρδάρη",
-   "strength_el": "10 τάγματα, 6 πυροβολαρχίες· 7.500–9.000 άνδρες, 24 πυροβόλα, 12 πολυβόλα",
-   "origin_el": "Κινητοποιήθηκε στη Θεσσαλονίκη, με συντάγματα από τη Θεσσαλονίκη, τη Γευγελή και τη Βέροια. Ήρθε με τρένο στα Βελεσά και πεζή στο Ιστίπ, απ' όπου ξεκίνησε βόρεια στις 8 Οκτωβρίου.",
-   "role_el": "Από τη Γκολούμπιτσα χτύπησε χωρίς επιτυχία το Πρκιν Ριντ στις 10 Οκτωβρίου και τη Σρτέβιτσα στις 11. Στις 14:00 της 11ης σύμπτυξε πέρα από την Πτσίνια και μέσω Σβέτι Νίκολε πήγε στα Βελεσά· αργότερα πολέμησε στη Μπαμπούνα."
+   "full_en": "13th Infantry Division (Nizam)",
+   "parent_en": "V Corps (Kara Said Pasha), Vardar Army",
+   "strength_en": "10 battalions, 6 batteries; 7,500–9,000 men, 24 guns, 12 machine guns",
+   "origin_en": "Mobilised at Thessaloniki, with regiments from Thessaloniki, Gevgelija and Veria. It came by train to Veles and on foot to Štip, whence it set out northwards on 8 October.",
+   "role_en": "From Golubica it struck without success at Prkin Rid on 10 October and at Srtevica on the 11th. At 14:00 on the 11th it fell back beyond the Pčinja and went by way of Sveti Nikole to Veles; later it fought at the Babuna."
   },
   "tr_stip": {
-   "full_el": "Εφεδρική (ρεντίφ) Μεραρχία Ιστίπ",
-   "parent_el": "Ε΄ Σώμα (Καρά Σαΐτ πασάς)· στη μάχη εφεδρεία της στρατιάς",
-   "strength_el": "10 τάγματα, 3 πυροβολαρχίες· 7.000–8.500 άνδρες, 12 πυροβόλα, 12 πολυβόλα",
-   "origin_el": "Κινητοποιήθηκε στο Ιστίπ και βάδισε βόρεια με το Ε΄ Σώμα, πίσω από τη 13η Μεραρχία.",
-   "role_el": "Το απόγευμα της 10ης Οκτωβρίου, με το 5ο Σύνταγμα Τυφεκιοφόρων (επτά τάγματα μαζί), χτύπησε τη Σρτέβιτσα και απωθήθηκε. Στις 11 ανέβηκε την Πτσίνια ως το Ντοβέζεντσε, όπου τη σταμάτησε το σερβικό ιππικό, και υποχώρησε στα Βελεσά."
+   "full_en": "Štip Reserve (Redif) Division",
+   "parent_en": "V Corps (Kara Said Pasha); in the battle the army's reserve",
+   "strength_en": "10 battalions, 3 batteries; 7,000–8,500 men, 12 guns, 12 machine guns",
+   "origin_en": "Mobilised at Štip and marched north with V Corps, behind the 13th Division.",
+   "role_en": "On the afternoon of 10 October, with the 5th Rifle Regiment (seven battalions together), it struck Srtevica and was driven back. On the 11th it went up the Pčinja as far as Dovezence, where the Serbian cavalry stopped it, and retreated to Veles."
   },
   "tr_17": {
-   "full_el": "17η Μεραρχία Πεζικού (νιζάμ)",
-   "parent_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς), Στρατιά του Βαρδάρη",
-   "commander_el": "Μουσταφά πασάς (κατά την επίσημη σερβική ιστορία, που τον κατονομάζει στις μέρες μετά τη μάχη)",
-   "strength_el": "6 τάγματα, 6 πυροβολαρχίες· 4.900–9.800 άνδρες, 24 πυροβόλα, 8 πολυβόλα",
-   "origin_el": "Κινητοποιήθηκε στο Μοναστήρι, με συντάγματα από το Κίτσεβο και τον Περλεπέ. Από τις 3 Οκτωβρίου βάδισε μέσω Περλεπέ στα Βελεσά, όπου έφτασε το βράδυ της 7ης.",
-   "role_el": "Στις 10 Οκτωβρίου ανέβηκε από το Σούπλι Κάμεν στην κοιλάδα της Κουμάνιτσας και διέλυσε ένα τάγμα του 18ου Συντάγματος. Στις 13:30 της 11ης άφησε το Ζέμπρνιακ και υποχώρησε στα Βελεσά· στον Περλεπέ μαζεύτηκαν μόλις περίπου 2.000 άνδρες της."
+   "full_en": "17th Infantry Division (Nizam)",
+   "parent_en": "VI Corps (Djavid Pasha), Vardar Army",
+   "commander_en": "Mustafa Pasha (according to the official Serbian history, which names him in the days after the battle)",
+   "strength_en": "6 battalions, 6 batteries; 4,900–9,800 men, 24 guns, 8 machine guns",
+   "origin_en": "Mobilised at Monastir, with regiments from Kičevo and Prilep. From 3 October it marched by way of Prilep to Veles, where it arrived on the evening of the 7th.",
+   "role_en": "On 10 October it climbed from Šupli Kamen into the Kumanica valley and broke up a battalion of the 18th Regiment. At 13:30 on the 11th it left Zebrnjak and retreated to Veles; only about 2,000 of its men assembled at Prilep."
   },
   "tr_bitola": {
-   "full_el": "Εφεδρική (ρεντίφ) Μεραρχία Μοναστηρίου",
-   "parent_el": "ΣΤ΄ Σώμα (Τζαβίτ πασάς), Στρατιά του Βαρδάρη",
-   "strength_el": "7 τάγματα, 3 πυροβολαρχίες· 5.050–6.100 άνδρες, 12 πυροβόλα, 8 πολυβόλα",
-   "origin_el": "Κινητοποιήθηκε στο Μοναστήρι και βάδισε με την 17η Μεραρχία από τις 3 Οκτωβρίου μέσω Περλεπέ στα Βελεσά. Τη νύχτα της 9ης προς 10η πέρασε την Πτσίνια με το ΣΤ΄ Σώμα.",
-   "role_el": "Το πρωί της 10ης Οκτωβρίου πέρασε δυτικά του Ζέμπρνιακ ως το Πόποβατς. Γύρω στις 10:00–10:30 της 11ης κατέρρευσε και τα υπολείμματά της σκόρπισαν προς τα Σκόπια· κατά την επίσημη σερβική ιστορία στις 12 Οκτωβρίου μέρος της σύμπτυξε στον Περλεπέ, όπου από το τάγμα του Κιτσέβου μαζεύτηκαν μόλις 50 άνδρες."
+   "full_en": "Monastir Reserve (Redif) Division",
+   "parent_en": "VI Corps (Djavid Pasha), Vardar Army",
+   "strength_en": "7 battalions, 3 batteries; 5,050–6,100 men, 12 guns, 8 machine guns",
+   "origin_en": "Mobilised at Monastir and marched with the 17th Division from 3 October by way of Prilep to Veles. On the night of the 9th–10th it crossed the Pčinja with VI Corps.",
+   "role_en": "On the morning of 10 October it passed west of Zebrnjak as far as Popovac. At about 10:00–10:30 on the 11th it collapsed and its remnants scattered towards Skopje; according to the official Serbian history, on 12 October part of it fell back to Prilep, where only 50 men of the Kičevo battalion assembled."
   },
   "sr_chetniks": {
-   "full_el": "Τσετνικό απόσπασμα του βοεβόδα Βουκ",
-   "parent_el": "Σερβικά εθελοντικά (τσετνικά) τμήματα, στο αριστερό της Μεραρχίας Δούναβη Ι",
-   "commander_el": "Βόιν Πόποβιτς, ο «βοεβόδας Βουκ»",
-   "role_el": "Κρατούσε τη Σρτέβιτσα, στο άκρο αριστερό της στρατιάς. Κατά την επίσημη σερβική ιστορία την εγκατέλειψε στις 10 Οκτωβρίου, ενώ η σερβική Βικιπαίδεια γράφει ότι το απόσπασμα, μαζί με το 7ο Σύνταγμα, απέκρουσε εκεί την οθωμανική επίθεση.",
-   "strength_el": "11 λόχοι (κατά την αγγλική Βικιπαίδεια)",
-   "origin_el": "Συγκροτήθηκε με την έκρηξη του πολέμου στη Μακεδονία, υπό τη σερβική ανώτατη διοίκηση, ως Απόσπασμα του Κόζιακ, με περιοχή δράσης από τη Σκόπσκα Τσρνα Γκόρα ως την Κρίβα Παλάνκα."
+   "full_en": "Chetnik detachment of Voivode Vuk",
+   "parent_en": "Serbian volunteer (Chetnik) units, on the left of the Danube I Division",
+   "commander_en": "Vojin Popović, \"Voivode Vuk\"",
+   "role_en": "It held Srtevica, on the extreme left of the army. According to the official Serbian history it abandoned it on 10 October, whereas the Serbian Wikipedia writes that the detachment, together with the 7th Regiment, repulsed the Ottoman attack there.",
+   "strength_en": "11 companies (according to the English Wikipedia)",
+   "origin_en": "Formed on the outbreak of war in Macedonia, under the Serbian supreme command, as the Kozjak Detachment, with an area of operations from the Skopska Crna Gora to Kriva Palanka."
   },
   "tr_albanians": {
-   "parent_el": "Άτακτοι στο πλευρό του Ζ΄ Σώματος",
-   "strength_el": "Περίπου 200 άνδρες στην επίθεση της 10ης Οκτωβρίου (επίσημη σερβική ιστορία)",
-   "role_el": "Γύρω στις 11:30 της 10ης Οκτωβρίου χτύπησαν στο Σλούπτσανε το σερβικό ιππικό και το απώθησαν προς το Βάξιντσε. Στις 11 Οκτωβρίου υποχώρησαν δυτικά μπροστά στη σερβική αντεπίθεση."
+   "parent_en": "Irregulars alongside VII Corps",
+   "strength_en": "About 200 men in the attack of 10 October (official Serbian history)",
+   "role_en": "At about 11:30 on 10 October they attacked the Serbian cavalry at Slupčane and drove it back towards Vaksince. On 11 October they withdrew westwards before the Serbian counter-attack."
   },
   "sr_9reg": {
-   "full_el": "9ο Σύνταγμα Πεζικού",
-   "parent_el": "Μεραρχία Δούναβη Ι",
-   "commander_el": "Αντισυνταγματάρχης Πάντα Γκρούιτς",
-   "strength_el": "4 τάγματα",
-   "origin_el": "Κινητοποιήθηκε στο Πόζαρεβατς.",
-   "role_el": "Βρισκόταν μπροστά, στο Πόποβατς, στο δεξιό της μεραρχίας. Το πρωί της 10ης Οκτωβρίου, μέσα στην ομίχλη, η Εφεδρική Μεραρχία Μοναστηρίου έφτασε ως μπροστά στις θέσεις του."
+   "full_en": "9th Infantry Regiment",
+   "parent_en": "Danube I Div.",
+   "commander_en": "Lieutenant Colonel Panta Grujić",
+   "strength_en": "4 battalions",
+   "origin_en": "Mobilised at Požarevac.",
+   "role_en": "It was in front, at Popovac, on the right of the division. On the morning of 10 October, in the fog, the Monastir Reserve Division reached right up to its positions."
   },
   "sr_18reg": {
-   "full_el": "18ο Σύνταγμα Πεζικού",
-   "parent_el": "Μεραρχία Δούναβη Ι",
-   "commander_el": "Αντισυνταγματάρχης Μιχαήλο Ζίσιτς",
-   "strength_el": "4 τάγματα",
-   "origin_el": "Κινητοποιήθηκε στο Βελιγράδι.",
-   "role_el": "Κρατούσε το Πρκιν Ριντ. Στις 10 Οκτωβρίου η 17η Μεραρχία διέλυσε στην κοιλάδα της Κουμάνιτσας το 2ο Τάγμα του, του οποίου ο διοικητής, ταγματάρχης Βόισλαβ Βελιμίροβιτς, σκοτώθηκε."
+   "full_en": "18th Infantry Regiment",
+   "parent_en": "Danube I Div.",
+   "commander_en": "Lieutenant Colonel Mihailo Žisić",
+   "strength_en": "4 battalions",
+   "origin_en": "Mobilised at Belgrade.",
+   "role_en": "It held Prkin Rid. On 10 October the 17th Division broke up its 2nd Battalion in the Kumanica valley; the battalion's commander, Major Vojislav Velimirović, was killed."
   },
   "sr_1reg": {
-   "full_el": "1ο Σύνταγμα Πεζικού",
-   "parent_el": "Μεραρχία Μοράβα Ι",
-   "commander_el": "Αντισυνταγματάρχης Ντούσαν Τουφέγκτζιτς",
-   "strength_el": "4 τάγματα",
-   "origin_el": "Κινητοποιήθηκε στο Βράνιε, κοντά στα σύνορα.",
-   "role_el": "Στις 16:00 της 10ης Οκτωβρίου ο ταγματάρχης Μίλαν Μαρίνκοβιτς οδήγησε με δική του πρωτοβουλία το 2ο Τάγμα σε αντεπίθεση στη Μάλα Κόρια και σκοτώθηκε, αλλά οι Οθωμανοί γύρισαν στις αφετηρίες τους. Στις 11 Οκτωβρίου το σύνταγμα προχώρησε ως το Τσρνο Πόλε."
+   "full_en": "1st Infantry Regiment",
+   "parent_en": "Morava I Div.",
+   "commander_en": "Lieutenant Colonel Dušan Tufegdžić",
+   "strength_en": "4 battalions",
+   "origin_en": "Mobilised at Vranje, near the frontier.",
+   "role_en": "At 16:00 on 10 October Major Milan Marinković on his own initiative led the 2nd Battalion in a counter-attack at Mala Korija and was killed, but the Ottomans went back to their start lines. On 11 October the regiment advanced as far as Crno Pole."
   },
   "sr_7reg": {
-   "full_el": "7ο Σύνταγμα Πεζικού",
-   "parent_el": "Μεραρχία Δούναβη Ι",
-   "commander_el": "Αντισυνταγματάρχης Αλεξάνταρ Γκλίσιτς (σκοτώθηκε στις 10 Οκτωβρίου)",
-   "strength_el": "4 τάγματα",
-   "origin_el": "Κινητοποιήθηκε στο Βελιγράδι.",
-   "role_el": "Το απόγευμα της 10ης Οκτωβρίου ένα τάγμα του πήρε θέση στο Πρκιν Ριντ και δύο ανέβηκαν στη Σρτέβιτσα. Στη συμπλοκή των 17:00 σκοτώθηκε ο Γκλίσιτς, ο διοικητής του 3ου Τάγματος πιάστηκε αιχμάλωτος και του 2ου τραυματίστηκε βαριά, αλλά η Σρτέβιτσα κρατήθηκε."
+   "full_en": "7th Infantry Regiment",
+   "parent_en": "Danube I Div.",
+   "commander_en": "Lieutenant Colonel Aleksandar Glišić (killed on 10 October)",
+   "strength_en": "4 battalions",
+   "origin_en": "Mobilised at Belgrade.",
+   "role_en": "On the afternoon of 10 October one of its battalions took position on Prkin Rid and two went up Srtevica. In the mêlée at 17:00 Glišić was killed, the commander of the 3rd Battalion was taken prisoner and that of the 2nd was severely wounded, but Srtevica was held."
   }
  }
 }

@@ -1,57 +1,43 @@
-/* stages.js: the map stages (stages/stages.json, insets/stages/stages.json) drawn over the map, with their chip;
+/* stages.js: the map stages (stages/stages.json) drawn over the map, with their chip;
    and the Events side of the timeline dock: the drawer list (renderTimeline), its filters, the dock's popover (#tlPop)
    and the calls other areas use (tlOpenList, tlFocusPhase, tlOpenEvent). The dock's body is play.js. */
 'use strict';
 
-const STG = {list: {main: [], inset1878: [], inset1913: []}, byId: {}, area: 'main', idx: 0, on: false, cur: null,
-  cache: new Map(), play: 0, loaded: false, fronts: [], ev: {idx: 0, list: []}};
-const AREA_BOX = {main: [3095, 1015, 12950, 11800],   // the sheet + the land added to the south and east
-  inset1878: [380, 2250, 3040, 4450], inset1913: [380, 4450, 3780, 9109]};
-const AREA_TITLE = {main: 'Main map', inset1878: '1878 inset', inset1913: '1913 inset'};
-const grpOfArea = a => a === 'main' ? 'main' : String(a).includes('1878') ? '1878' : '1913';
+const STG = {list: [], byId: {}, idx: 0, on: false, cur: null, cache: new Map(), play: 0, loaded: false, fronts: [], ev: {idx: 0, list: []}};
 
 async function loadStages(){
-  const [a, b] = await Promise.all([getJ('stages/stages.json', []), getJ('insets/stages/stages.json', [])]);
-  for (const [dir, arr] of [['stages/', a], ['insets/stages/', b]]){
-    for (const s of (Array.isArray(arr) ? arr : [])){
-      if (!s || !s.id) continue;
-      s._dir = dir;
-      s.area = s.area || (dir === 'stages/' ? 'main' : 'inset1913');
-      (STG.list[s.area] = STG.list[s.area] || []).push(s);
-      STG.byId[s.id] = s;
-    }
-  }
-  const key = s => [s.order ?? 1e9, s.date_greg || gregOf(s.date_os) || ''];
-  Object.values(STG.list).forEach(arr => arr.sort((x, y) => { const a = key(x), b = key(y); return a[0] - b[0] || a[1].localeCompare(b[1]); }));
-  STG.area = Object.keys(STG.list).find(k => STG.list[k].length) || 'main';
+  const a = await getJ('stages/stages.json', []);
+  STG.list = (Array.isArray(a) ? a : []).filter(s => s && s.id);
+  STG.list.forEach(s => { STG.byId[s.id] = s; });
+  STG.list.sort((x, y) => (x.order ?? 1e9) - (y.order ?? 1e9) || String(x.date_greg || gregOf(x.date_os) || '').localeCompare(String(y.date_greg || gregOf(y.date_os) || '')));
   STG.loaded = true;
   STG.ev.list = [...EVENTS].filter(e => e.date_os || e.date_greg).sort((x, y) => (x.date_greg || gregOf(x.date_os)).localeCompare(y.date_greg || gregOf(y.date_os)));
   renderTimeline();
 }
-const hasStages = () => Object.values(STG.list).some(a => a.length);
-const stageTxt = (s, f) => s ? (s[f + '_' + LANG] || s[f + '_en'] || s[f + '_el'] || '') : '';
+const hasStages = () => STG.list.length > 0;
+const stageTxt = (s, f) => tx(s, f);
 
-async function showStage(area, idx, opts = {}){
-  const arr = STG.list[area]; if (!arr || !arr.length) return;
-  idx = clamp(idx, 0, arr.length - 1); STG.area = area; STG.idx = idx;
+async function showStage(idx, opts = {}){
+  const arr = STG.list; if (!arr.length) return;
+  idx = clamp(idx, 0, arr.length - 1); STG.idx = idx;
   const s = arr[idx];
   let fc = STG.cache.get(s.id);
   if (!fc){
     renderTimeline(true);
-    fc = s.file ? await getJ(s._dir + s.file, null) : null;
+    fc = s.file ? await getJ('stages/' + s.file, null) : null;
     fc = fc && Array.isArray(fc.features) ? fc : {type: 'FeatureCollection', features: [], _missing: true};
     STG.cache.set(s.id, fc);
   }
-  if (STG.area !== area || STG.idx !== idx) return;          // a newer request won
+  if (STG.idx !== idx) return;          // a newer request won
   STG.cur = {s, fc}; STG.on = true;
   drawStage(); renderTimeline(); buildLegend();
   if (!opts.noHash) setHash('stage=' + encodeURIComponent(s.id));
   if (opts.fly !== false){
-    const b = AREA_BOX[area] || AREA_BOX.main;
+    const b = MAIN_RECT;
     if (!inView(b) || S < Math.min(view.clientWidth / (b[2] - b[0]), view.clientHeight / (b[3] - b[1])) * .6) fitArea(b);
   }
   const nx = arr[idx + 1];                                    // prefetch the next stage
-  if (nx && nx.file && !STG.cache.has(nx.id)) getJ(nx._dir + nx.file, null).then(j => { if (j && j.features) STG.cache.set(nx.id, j); });
+  if (nx && nx.file && !STG.cache.has(nx.id)) getJ('stages/' + nx.file, null).then(j => { if (j && j.features) STG.cache.set(nx.id, j); });
 }
 function fitArea(b){
   const {w, h} = visibleViewRect();
@@ -71,13 +57,13 @@ function ensureHatch(k){
 }
 function drawStage(){
   G.stage.textContent = ''; STG.fronts = [];
-  ov.classList.remove('stage-main', 'stage-1878', 'stage-1913');
+  ov.classList.remove('stage');
   if (typeof bkDraw === 'function') bkDraw();            // baked squares off while a period shows, back on after
   const chip = $('#stagechip');
   if (!STG.on || !STG.cur){ chip.hidden = true; if (typeof tlStageMarks === 'function') tlStageMarks(); return; }
   const {s, fc} = STG.cur;
-  ov.classList.add('stage-' + grpOfArea(s.area));
-  if (typeof bkDraw === 'function') bkDraw();            // the plain squares under a period of the main map
+  ov.classList.add('stage');
+  if (typeof bkDraw === 'function') bkDraw();            // the plain squares under a period
   const L = {};
   for (const k of ['control', 'change', 'line', 'front', 'label', 'siege']) L[k] = svgEl('g', {class: 'st-' + k + 's'}, G.stage);
   for (const f of fc.features || []){
@@ -113,7 +99,7 @@ function drawStage(){
       svgEl('use', {href: '#sym-siege'}, el);
     } else if (kind === 'label' && g.type === 'Point'){
       el = svgEl('text', {class: 'st-label', x: g.coordinates[0], y: g.coordinates[1], 'text-anchor': 'middle'}, L.label);
-      el.textContent = p['text_' + LANG] || p.text_en || p.text_el || '';
+      el.textContent = p.text_en || '';
     }
     if (el){
       el.classList.add('st-f');
@@ -123,12 +109,12 @@ function drawStage(){
     }
   }
   updateFronts();
-  const arr = STG.list[s.area];
+  const arr = STG.list;
   chip.hidden = false;
-  chip.innerHTML = `<button class="sc-b" data-step="-1" title="Προηγούμενο στιγμιότυπο" aria-label="Προηγούμενο στιγμιότυπο">‹</button>
-    <button class="sc-m" title="Άνοιγμα του χρονολογίου"><b>${esc(stageTxt(s, 'title'))}</b><span>${esc(fmtD(s.date_os))} π.η. · ${STG.idx + 1}/${arr.length}</span></button>
-    <button class="sc-b" data-step="1" title="Επόμενο στιγμιότυπο" aria-label="Επόμενο στιγμιότυπο">›</button><button class="sc-x" title="Απόκρυψη του στιγμιότυπου" aria-label="Απόκρυψη του στιγμιότυπου">×</button>`;
-  chip.querySelectorAll('[data-step]').forEach(b => b.onclick = () => showStage(STG.area, STG.idx + +b.dataset.step, {fly: false}));
+  chip.innerHTML = `<button class="sc-b" data-step="-1" title="Previous stage" aria-label="Previous stage">‹</button>
+    <button class="sc-m" title="Open the Timeline tab"><b>${esc(stageTxt(s, 'title'))}</b><span>${esc(fmtD(s.date_os))} O.S. · ${STG.idx + 1}/${arr.length}</span></button>
+    <button class="sc-b" data-step="1" title="Next stage" aria-label="Next stage">›</button><button class="sc-x" title="Hide the stage overlay" aria-label="Hide the stage overlay">×</button>`;
+  chip.querySelectorAll('[data-step]').forEach(b => b.onclick = () => showStage(STG.idx + +b.dataset.step, {fly: false}));
   chip.querySelector('.sc-m').onclick = () => tlOpenList(true);
   chip.querySelector('.sc-x').onclick = stageOff;
   if (typeof tlStageMarks === 'function') tlStageMarks();
@@ -153,14 +139,14 @@ function updateFronts(){
 }
 function stageFeatTitle(f){
   const p = f.properties || {}, k = p.kind;
-  if (k === 'control') return (p['label_' + LANG] || p.label_en || ctrlName(ctrlKey(p.controller), LANG) || 'Περιοχή υπό έλεγχο');
-  if (k === 'change') return `${ctrlName(ctrlKey(p.from), LANG) || p.from || '?'} → ${ctrlName(ctrlKey(p.to), LANG) || p.to || '?'}`;
-  if (k === 'front') return 'Μέτωπο: ' + (p.sides || []).map(x => ctrlName(ctrlKey(x), LANG) || x).join(' / ');
+  if (k === 'control') return (p.label_en || ctrlName(ctrlKey(p.controller)) || 'Controlled area');
+  if (k === 'change') return `${ctrlName(ctrlKey(p.from)) || p.from || '?'} → ${ctrlName(ctrlKey(p.to)) || p.to || '?'}`;
+  if (k === 'front') return 'Front: ' + (p.sides || []).map(x => ctrlName(ctrlKey(x)) || x).join(' / ');
   if (k === 'siege') return 'Siege of ' + placeName(p.place_key);
-  if (k === 'line') return p.name || 'Γραμμή';
-  return p['text_' + LANG] || p.text_en || '';
+  if (k === 'line') return p.name || 'Line';
+  return p.text_en || '';
 }
-function placeName(k){ const d = k && DOSS[k]; return d && d.names ? (LANG === 'el' ? d.names.map_el || d.names.modern_en : d.names.modern_en || d.names.map_el) : (k || '').replace(/_/g, ' '); }
+function placeName(k){ const d = k && DOSS[k]; return d ? placeTitle(d) : (k || '').replace(/_/g, ' '); }
 function openStageFeature(f, s, e){
   const r = view.getBoundingClientRect(), x = (e.clientX - r.left - TX) / S, y = (e.clientY - r.top - TY) / S;
   if ((f.properties || {}).kind === 'control' && typeof islandLabelAt === 'function'){ const isl = islandLabelAt(f.geometry, x, y); if (isl) return selectLabel(isl, false); }
@@ -177,15 +163,15 @@ function togglePlay(){
   const stepping = hasStages();
   STG.play = setInterval(() => {
     if (stepping){
-      const arr = STG.list[STG.area];
+      const arr = STG.list;
       if (STG.idx >= arr.length - 1){ stopPlay(); renderTimeline(); return; }
-      showStage(STG.area, STG.idx + 1, {fly: false});
+      showStage(STG.idx + 1, {fly: false});
     } else {
       if (STG.ev.idx >= STG.ev.list.length - 1){ stopPlay(); renderTimeline(); return; }
       stepEvent(STG.ev.idx + 1);
     }
   }, stepping ? 3800 : 3200);
-  if (stepping && !STG.on) showStage(STG.area, STG.idx);
+  if (stepping && !STG.on) showStage(STG.idx);
   if (!stepping) stepEvent(STG.ev.idx);
   renderTimeline();
 }
@@ -203,23 +189,17 @@ function stepEvent(i){
 // that day in the playback. The map stages sit in the list at their dates. During playback the list follows the day.
 const TL = {war: null, front: 'all', open: new Set(), now: null, pin: null, q: '', qRaw: '', army: null, verd: '',
   listOpen: false, sel: null, pop: null, about: false, cl: [], pre: [], post: [], dockN: 0, trackKey: ''};
-const T2 = (en, el) => LANG === 'el' ? el : en;
-const ARMY_EL = {greek: 'Ελληνικός', serbian: 'Σερβικός', bulgarian: 'Βουλγαρικός', montenegrin: 'Μαυροβουνιακός', romanian: 'Ρουμανικός', turkish: 'Οθωμανικός', ottoman: 'Οθωμανικός'};
-const armyNm = a => LANG === 'el' ? ARMY_EL[a] || a : ARMY_NAME[a] || a;
+const armyNm = a => ARMY_ADJ[a] || a;
 const TL_WARS = {
-  1: {from: '1912-09-25', to: '1913-05-17', play: '1912-09-25', k: 'Α΄',
-    t: ['First Balkan War', 'Α΄ Βαλκανικός πόλεμος'], d: ['Oct 1912 – May 1913', 'Οκτ. 1912 – Μάιος 1913'],
+  1: {from: '1912-09-25', to: '1913-05-17', play: '1912-09-25', t: 'First Balkan War',
     armies: ['bulgarian', 'serbian', 'greek', 'montenegrin', 'turkish'],
-    s: ['The Balkan League (Bulgaria, Serbia, Greece and Montenegro) attacked the Ottoman Empire in October 1912. Within six weeks the Ottomans had lost nearly all their European lands; Adrianople, Ioannina and Scutari held out until the spring of 1913, and the Treaty of London ended the war on 17 May 1913 (O.S.).',
-        'Η Βαλκανική Συμμαχία (Βουλγαρία, Σερβία, Ελλάδα, Μαυροβούνιο) επιτέθηκε στην Οθωμανική Αυτοκρατορία τον Οκτώβριο του 1912. Σε έξι εβδομάδες οι Οθωμανοί έχασαν σχεδόν όλα τα ευρωπαϊκά τους εδάφη· η Αδριανούπολη, τα Ιωάννινα και η Σκόδρα αντέστησαν ως την άνοιξη του 1913, και η Συνθήκη του Λονδίνου τερμάτισε τον πόλεμο στις 17 Μαΐου 1913 (π.η.).']},
-  2: {from: '1913-05-18', to: '1913-11-14', play: '1913-06-14', k: 'Β΄',
-    t: ['Second Balkan War', 'Β΄ Βαλκανικός πόλεμος'], d: ['June – July 1913', 'Ιούνιος – Ιούλιος 1913'],
+    s: 'The Balkan League (Bulgaria, Serbia, Greece and Montenegro) attacked the Ottoman Empire in October 1912. Within six weeks the Ottomans had lost nearly all their European lands; Adrianople, Ioannina and Scutari held out until the spring of 1913, and the Treaty of London ended the war on 17 May 1913 (O.S.).'},
+  2: {from: '1913-05-18', to: '1913-11-14', play: '1913-06-14', t: 'Second Balkan War',
     armies: ['bulgarian', 'greek', 'serbian', 'montenegrin', 'romanian', 'turkish'],
-    s: ['Dissatisfied with its share of Macedonia, Bulgaria attacked its former allies Serbia and Greece on the night of 16/17 June 1913 (O.S.). Defeats at Kilkis–Lachanas and on the Bregalnica, the Romanian march on Sofia and the Ottoman return to Adrianople left Bulgaria isolated; the Treaty of Bucharest (28 July 1913 O.S.) divided Macedonia.',
-        'Δυσαρεστημένη με το μερίδιό της στη Μακεδονία, η Βουλγαρία επιτέθηκε στους πρώην συμμάχους της Σερβία και Ελλάδα τη νύχτα 16/17 Ιουνίου 1913 (π.η.). Οι ήττες στο Κιλκίς–Λαχανά και στη Βρεγαλνίτσα, η ρουμανική προέλαση προς τη Σόφια και η επιστροφή των Οθωμανών στην Αδριανούπολη απομόνωσαν τη Βουλγαρία· η Συνθήκη του Βουκουρεστίου (28 Ιουλίου 1913 π.η.) μοίρασε τη Μακεδονία.']}
+    s: 'Dissatisfied with its share of Macedonia, Bulgaria attacked its former allies Serbia and Greece on the night of 16/17 June 1913 (O.S.). Defeats at Kilkis–Lachanas and on the Bregalnica, the Romanian march on Sofia and the Ottoman return to Adrianople left Bulgaria isolated; the Treaty of Bucharest (28 July 1913 O.S.) divided Macedonia.'}
 };
-const TL_FRONT = {macedonia: ['Macedonia', 'Μακεδονία'], thrace: ['Thrace', 'Θράκη'], epirus: ['Epirus', 'Ήπειρος'], aegean: ['Aegean & sea', 'Αιγαίο & θάλασσα'],
-  albania: ['Albania', 'Αλβανία'], kosovo_sanjak: ['Kosovo & Sanjak', 'Κόσοβο & Σαντζάκι'], bulgaria: ['Bulgaria', 'Βουλγαρία'], dobruja: ['Dobruja', 'Δοβρουτσά'], other: ['Diplomacy', 'Διπλωματία']};
+const TL_FRONT = {macedonia: 'Macedonia', thrace: 'Thrace', epirus: 'Epirus', aegean: 'Aegean & sea', albania: 'Albania', kosovo_sanjak: 'Kosovo & Sanjak',
+  bulgaria: 'Bulgaria', dobruja: 'Dobruja', other: 'Diplomacy'};
 const tlWarOf = e => { const d = e.date_os || ''; return +e.war === 2 || (+e.war !== 1 && d >= '1913-05-18') ? 2 : 1; };
 const tlFront = e => e.front || 'other';
 function tlKind(e){
@@ -239,7 +219,7 @@ const TL_ICON = {
   take: '<svg viewBox="0 0 20 20"><path d="M6 17V3M6 4h9l-2 3 2 3H6"/></svg>',
   ev: '<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="3"/></svg>'
 };
-const TL_KIND = {battle: ['Battle', 'Μάχη'], siege: ['Siege', 'Πολιορκία'], sea: ['At sea', 'Στη θάλασσα'], dip: ['Diplomacy', 'Διπλωματία'], take: ['Capture', 'Κατάληψη'], ev: ['Event', 'Γεγονός']};
+const TL_KIND = {battle: 'Battle', siege: 'Siege', sea: 'At sea', dip: 'Diplomacy', take: 'Capture', ev: 'Event'};
 
 // The Events tab: one war at a time (a search looks through both), a card about the war, search and filters,
 // then every dated fact phase by phase, with the map snapshots slotted in by date. Built once per war; the filters
@@ -247,23 +227,22 @@ const TL_KIND = {battle: ['Battle', 'Μάχη'], siege: ['Siege', 'Πολιορ�
 function renderTimeline(){
   const el = $('#tlBody'); if (!el) return;
   if (!TL.listOpen){ if (typeof tlSyncListBtn === 'function') tlSyncListBtn(); return; }   // the drawer renders when it opens
-  if (!STG.loaded || !EVENTS.length){ el.innerHTML = '<p class="hint pad">Φόρτωση των γεγονότων…</p>'; return; }
+  if (!STG.loaded || !EVENTS.length){ el.innerHTML = '<p class="hint pad">Loading the events…</p>'; return; }
   if (TL.war == null) TL.war = typeof WAR !== 'undefined' && (WAR === '1' || WAR === '2') ? +WAR : 0;
   const W = TL_WARS[TL.war];
   const dated = EVENTS.filter(e => e.date_os), nWar = w => dated.filter(e => tlWarOf(e) === w).length;
   const phOfWar = w => PHASES.filter(p => !w || tlWarOf({war: p.war, date_os: p.date_os_start || p.date_os_end || ''}) === w).length;
   const playing = typeof PLAYBACK !== 'undefined' && PLAYBACK.on;
   const armies = ['greek', 'serbian', 'bulgarian', 'montenegrin', 'romanian', 'turkish'].filter(a => EVENTS.some(e => (e.armies || []).some(x => x === a || (a === 'turkish' && x === 'ottoman'))));
-  const C = W ? {cls: 'w' + TL.war, kick: T2(...W.t), title: TL.war === 1 ? T2('The First Balkan War', 'Ο Α΄ Βαλκανικός Πόλεμος') : T2('The Second Balkan War', 'Ο Β΄ Βαλκανικός Πόλεμος'),
-                 sub: dualDate(W.from, null, TL.war === 1 ? W.to : '1913-07-28'), text: T2(...W.s), n: nWar(TL.war), ph: phOfWar(TL.war)}
-               : {cls: 'wa', kick: T2('Both wars', 'Και οι δύο πόλεμοι'), title: T2('Every event, 1912–1913', 'Όλα τα γεγονότα, 1912–1913'),
-                 sub: T2('From the Balkan League to the last peace treaty', 'Από τη Βαλκανική Συμμαχία ως την τελευταία συνθήκη ειρήνης'),
-                 text: T2('Every dated event of both wars and the treaties, in order and phase by phase. Pick a war above to read its story, or press play to watch the armies move day by day.',
-                          'Όλα τα χρονολογημένα γεγονότα και των δύο πολέμων και οι συνθήκες, με τη σειρά, φάση προς φάση. Διάλεξε πόλεμο για να διαβάσεις την ιστορία του ή πάτησε αναπαραγωγή για να δεις τους στρατούς να κινούνται μέρα με τη μέρα.'),
+  const C = W ? {cls: 'w' + TL.war, kick: W.t, title: TL.war === 1 ? 'The First Balkan War' : 'The Second Balkan War',
+                 sub: dualDate(W.from, null, TL.war === 1 ? W.to : '1913-07-28'), text: W.s, n: nWar(TL.war), ph: phOfWar(TL.war)}
+               : {cls: 'wa', kick: 'Both wars', title: 'Every event, 1912–1913',
+                 sub: 'From the Balkan League to the last peace treaty',
+                 text: 'Every dated event of both wars and the treaties, in order and phase by phase. Pick a war above to read its story, or press play to watch the armies move day by day.',
                  n: dated.length, ph: phOfWar(0)};
   const ic = {search: '<svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>', play: '<svg viewBox="0 0 20 20"><path d="M7 4.5 13.5 10 7 15.5z"/></svg>',
     chev: '<svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg>', x: '<svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg>'};
-  const close = T2('Close', 'Κλείσιμο');
+  const close = 'Close';
   // the drawer: a sticky head (Events · count · ×), the filters, the war card folded away, then the phases
   el.innerHTML = `
     <div class="tlx-dh"><b>${esc(TAB_NAME.events)}</b><em id="tlDN"></em><span class="tlx-dhw ${C.cls}">${esc(C.kick)}</span>
@@ -273,23 +252,23 @@ function renderTimeline(){
         <button class="tlx-ddb" id="tlFrontBtn" aria-haspopup="listbox" aria-expanded="false"><span id="tlFrontLbl"></span><em id="tlFrontN"></em>${ic.chev}</button>
         <div class="tlx-ddm" id="tlFronts" role="listbox" hidden></div>
       </div>
-      <button class="tlx-sbtn${TL.qRaw ? ' on' : ''}" id="tlSearchBtn" title="${T2('Search', 'Αναζήτηση')}" aria-label="${T2('Search', 'Αναζήτηση')}">${ic.search}</button>
+      <button class="tlx-sbtn${TL.qRaw ? ' on' : ''}" id="tlSearchBtn" title="${'Search'}" aria-label="${'Search'}">${ic.search}</button>
     </div>
     <div class="tlx-search" id="tlSearchRow"${TL.qRaw ? '' : ' hidden'}>
-      <div class="search">${ic.search}<input id="evSearch" type="search" placeholder="${T2('Search events, places, people…', 'Αναζήτηση γεγονότων, τόπων, προσώπων…')}" autocomplete="off" value="${esc(TL.qRaw || '')}"></div>
+      <div class="search">${ic.search}<input id="evSearch" type="search" placeholder="${'Search events, places, people…'}" autocomplete="off" value="${esc(TL.qRaw || '')}"></div>
     </div>
     <div class="tlx-armyf">${armies.map(a => `<button class="chip sm" data-tla="${a}" title="${esc(armyNm(a))}"><i style="background:${armyCol(a)}"></i>${esc(armyNm(a))}</button>`).join('')}</div>
     <div class="tlx-count" id="tlCount"></div>
-    <details class="tlx-about ${C.cls}"${TL.about ? ' open' : ''}><summary><span>${T2('About this war', 'Για τον πόλεμο')}</span><em>${esc(C.kick)} · ${C.n} ${T2('events', 'γεγονότα')}</em></summary>
+    <details class="tlx-about ${C.cls}"${TL.about ? ' open' : ''}><summary><span>${'About this war'}</span><em>${esc(C.kick)} · ${C.n} ${'events'}</em></summary>
     <article class="tr-card tlx-hero ${C.cls}">
       <div class="tr-band"><span class="tr-war">${esc(C.kick)}</span></div>
       <h3>${esc(C.title)}</h3>
       <div class="tr-sub">${C.sub}</div>
       <p class="tr-cover">${typeof lk === 'function' ? lk(C.text) : esc(C.text)}</p>
       ${W ? `<div class="tlx-armies">${W.armies.map(a => `<span class="army-pill"><i style="background:${armyCol(a)}"></i>${esc(armyNm(a))}</span>`).join('')}</div>` : ''}
-      <div class="tr-foot"><span class="tr-meta"><b>${C.n}</b> ${T2('events', 'γεγονότα')} · <b>${C.ph}</b> ${T2('phases', 'φάσεις')}</span>
-        ${W ? `<button class="tlx-only" data-tlmap="1" title="${T2('Show only this war’s armies on the map', 'Μόνο οι στρατοί αυτού του πολέμου στον χάρτη')}">${T2('Only this war', 'Μόνο αυτός')}</button>` : ''}
-        <button class="tr-go" data-tlplay="1">${playing ? T2('Playing', 'Παίζει') : T2('Play', 'Αναπαραγωγή')}${ic.play}</button></div>
+      <div class="tr-foot"><span class="tr-meta"><b>${C.n}</b> ${'events'} · <b>${C.ph}</b> ${'phases'}</span>
+        ${W ? `<button class="tlx-only" data-tlmap="1" title="${'Show only this war’s armies on the map'}">${'Only this war'}</button>` : ''}
+        <button class="tr-go" data-tlplay="1">${playing ? 'Playing' : 'Play'}${ic.play}</button></div>
     </article></details>
     <div class="tlx-list" id="tlList"></div>`;
   el.querySelector('[data-tlclose]').onclick = () => tlOpenList(false);
@@ -318,7 +297,7 @@ document.addEventListener('pointerdown', e => {          // a click elsewhere cl
 function tlPass(e){
   if (TL.army && !(e.armies || []).some(a => a === TL.army || (TL.army === 'turkish' && a === 'ottoman'))) return false;
   if (TL.verd && e.verified !== TL.verd) return false;
-  if (TL.q && !norm([e.title_en, e.title_el, e.place, e.place_modern, e.event, e.event_el, e.map_text, e.result,
+  if (TL.q && !norm([e.title_en, e.place, e.place_modern, e.event, e.map_text, e.result,
     ...(e.commanders || []).map(c => typeof c === 'string' ? c : c.name)].join(' ')).includes(TL.q)) return false;
   return true;
 }
@@ -332,7 +311,7 @@ function tlRenderList(){
   const fronts = {}; base.forEach(e => fronts[tlFront(e)] = (fronts[tlFront(e)] || 0) + 1);
   if (TL.front !== 'all' && !fronts[TL.front]) TL.front = 'all';
   const evs = base.filter(e => TL.front === 'all' || tlFront(e) === TL.front);
-  const FR = [['all', T2('All fronts', 'Όλα τα μέτωπα'), base.length], ...Object.keys(TL_FRONT).filter(k => fronts[k]).map(k => [k, T2(...TL_FRONT[k]), fronts[k]])];
+  const FR = [['all', 'All fronts', base.length], ...Object.keys(TL_FRONT).filter(k => fronts[k]).map(k => [k, TL_FRONT[k], fronts[k]])];
   const curF = FR.find(f => f[0] === TL.front) || FR[0];
   $('#tlFrontLbl').textContent = curF[1]; $('#tlFrontN').textContent = curF[2];
   $('#tlFrontBtn').classList.toggle('set', TL.front !== 'all');
@@ -340,10 +319,10 @@ function tlRenderList(){
   $$('#tlFronts [data-tlf]').forEach(b => b.onclick = () => { TL.front = b.dataset.tlf; $('#tlFronts').hidden = true; $('#tlFrontBtn').setAttribute('aria-expanded', 'false'); tlRenderList(); });
   $$('#tlBody [data-tla]').forEach(b => b.classList.toggle('on', b.dataset.tla === TL.army));
   const filtered = searching || TL.army || TL.verd || TL.front !== 'all';
-  $('#tlCount').innerHTML = filtered ? `${evs.length} ${T2(evs.length === 1 ? 'event' : 'events', 'γεγονότα')}${searching && TL.war ? ' · ' + T2('both wars', 'και οι δύο πόλεμοι') : ''} <button class="link-btn" id="tlClear">${T2('Clear filters', 'Καθαρισμός')}</button>` : '';
+  $('#tlCount').innerHTML = filtered ? `${evs.length} ${(evs.length === 1 ? 'event' : 'events')}${searching && TL.war ? ' · ' + 'both wars' : ''} <button class="link-btn" id="tlClear">${'Clear filters'}</button>` : '';
   // the head names what the list covers: a search looks through both wars
   const dhw = $('#tlBody .tlx-dhw');
-  if (dhw && TL.war){ dhw.className = 'tlx-dhw ' + (searching ? 'wa' : 'w' + TL.war); dhw.textContent = searching ? T2('Both wars', 'Και οι δύο πόλεμοι') : T2(...TL_WARS[TL.war].t); }
+  if (dhw && TL.war){ dhw.className = 'tlx-dhw ' + (searching ? 'wa' : 'w' + TL.war); dhw.textContent = searching ? 'Both wars' : TL_WARS[TL.war].t; }
   // the folded card about one war does not sit over results from both
   const ab = $('#tlBody .tlx-about'); if (ab) ab.hidden = searching && !!TL.war;
   const clr = $('#tlClear'); if (clr) clr.onclick = () => { TL.q = ''; TL.qRaw = ''; TL.army = null; TL.verd = ''; TL.front = 'all'; renderTimeline(); };
@@ -354,16 +333,16 @@ function tlRenderList(){
   const loose = {p: null, items: []};
   evs.forEach(e => { const p = phOf(e); (p ? groups.get(p.id) : loose).items.push({e, d: e.date_os}); });
   if (!filtered){
-    const stages = (STG.list.main || []).filter(s => s.date_os && (!TL.war || (TL.war === 1 ? s.date_os < '1913-05-18' : s.date_os >= '1913-05-18')));
+    const stages = STG.list.filter(s => s.date_os && (!TL.war || (TL.war === 1 ? s.date_os < '1913-05-18' : s.date_os >= '1913-05-18')));
     stages.forEach(s => { const p = phs.find(q => (!q.date_os_start || s.date_os >= q.date_os_start) && (!q.date_os_end || s.date_os <= q.date_os_end)); (p ? groups.get(p.id) : loose).items.push({s, d: s.date_os}); });
   }
   const G = [...groups.values(), loose].filter(g => g.items.length);
   G.forEach(g => g.items.sort((a, b) => a.d.localeCompare(b.d) || (a.s ? -1 : 1)));
   L.innerHTML = G.map(g => `
       <section class="tlx-ph">
-        ${g.p ? `<header class="tlx-phh" data-ph="${esc(g.p.id)}"><div class="tlx-phk">${+g.p.war === 2 ? 'Β΄ · ' : +g.p.war === 1 ? 'Α΄ · ' : ''}${T2('Phase', 'Φάση')} ${esc(g.p.order ?? '')}${(r => r ? `<span class="tlx-phd"> · ${esc(r)}</span>` : '')(dateRange(g.p.date_os_start, g.p.date_os_end, LANG))}</div><h3>${esc(stageTxt(g.p, 'title'))}</h3>${stageTxt(g.p, 'summary') ? `<details class="tlx-phs"><summary>${T2('About this phase', 'Για τη φάση')}</summary><p>${typeof lk === 'function' ? lk(stageTxt(g.p, 'summary')) : esc(stageTxt(g.p, 'summary'))}</p></details>` : ''}</header>` : ''}
+        ${g.p ? `<header class="tlx-phh" data-ph="${esc(g.p.id)}"><div class="tlx-phk">${esc(tlPhKick(g.p))}${(r => r ? `<span class="tlx-phd"> · ${esc(r)}</span>` : '')(dateRange(g.p.date_os_start, g.p.date_os_end))}</div><h3>${esc(stageTxt(g.p, 'title'))}</h3>${stageTxt(g.p, 'summary') ? `<details class="tlx-phs"><summary>${'About this phase'}</summary><p>${typeof lk === 'function' ? lk(stageTxt(g.p, 'summary')) : esc(stageTxt(g.p, 'summary'))}</p></details>` : ''}</header>` : ''}
         <ol class="tlx-items">${g.items.map(it => it.s ? tlStageRow(it.s) : tlRow(it.e)).join('')}</ol>
-      </section>`).join('') || `<p class="hint pad">${T2('No events match these filters.', 'Κανένα γεγονός με αυτά τα φίλτρα.')}</p>`;
+      </section>`).join('') || `<p class="hint pad">${'No events match these filters.'}</p>`;
   L.querySelectorAll('.tlx-it[data-tlev]').forEach(li => {
     li.querySelector('.tlx-head').onclick = () => { const id = li.dataset.tlev; TL.open.has(id) ? TL.open.delete(id) : TL.open.add(id); li.classList.toggle('open'); li.querySelector('.tlx-more').innerHTML = TL.open.has(id) ? tlMore(evById[id]) : ''; tlWireMore(li);
       // desktop: the map frames the event beside the drawer; on phones the drawer covers the map, so the map moves only
@@ -371,8 +350,8 @@ function tlRenderList(){
       if (TL.open.has(id) && !isNarrow()) focusEvent(evById[id]); };
     tlWireMore(li);
   });
-  L.querySelectorAll('[data-tlstage]').forEach(b => b.onclick = () => { const s = STG.byId[b.dataset.tlstage]; if (!s) return; const i = STG.list[s.area].indexOf(s); STG.on && STG.idx === i ? stageOff() : showStage(s.area, i); });
-  setHud(`${evs.length} ${T2('events', 'γεγονότα')}`);
+  L.querySelectorAll('[data-tlstage]').forEach(b => b.onclick = () => { const s = STG.byId[b.dataset.tlstage]; if (!s) return; const i = STG.list.indexOf(s); STG.on && STG.idx === i ? stageOff() : showStage(i); });
+  setHud(`${evs.length} ${'events'}`);
   const dn = $('#tlDN'); if (dn) dn.textContent = evs.length;
   // the dock follows the filters: its clusters, the list button's count and dot
   if (typeof tlBuildTrack === 'function') tlBuildTrack();
@@ -382,25 +361,25 @@ function tlRenderList(){
 function tlRow(e){
   const k = tlKind(e), open = TL.open.has(e.id), arm = (e.armies || []).slice(0, 3);
   const g = e.date_greg || gregOf(e.date_os), d = e.date_os, d2 = e.date_os_end && e.date_os_end !== d ? e.date_os_end : '';
-  const day = s => { const [y, m, dd] = s.split('-'); return +dd + ' ' + (LANG === 'el' ? MON_EL : MON_EN)[+m - 1] + (+y < 1912 ? ' ' + y : ''); };
+  const day = s => { const [y, m, dd] = s.split('-'); return +dd + ' ' + MON[+m - 1] + (+y < 1912 ? ' ' + y : ''); };
   return `<li class="tlx-it k-${k}${open ? ' open' : ''}" data-tlev="${esc(e.id)}" data-d="${esc(d)}">
     <button class="tlx-head" aria-expanded="${open}">
-      <span class="tlx-date"><b><span>${day(d)}${d2 ? '–' : ''}</span>${d2 ? `<span>${day(d2)}</span>` : ''}</b><em>${esc(fmtD(g, LANG))}</em></span>
+      <span class="tlx-date"><b><span>${day(d)}${d2 ? '–' : ''}</span>${d2 ? `<span>${day(d2)}</span>` : ''}</b><em>${esc(fmtD(g))}</em></span>
       <span class="tlx-dot" style="--c:${arm.length ? armyCol(arm[0]) : '#8a919c'}">${TL_ICON[k]}</span>
-      <span class="tlx-txt"><b>${esc(evTitle(e))}</b>${tlRes(e) ? `<em>${esc(tlRes(e))}</em>` : ''}<i>${arm.map(a => `<s style="background:${armyCol(a)}" title="${esc(armyNm(a))}"></s>`).join('')}${esc(T2(...TL_KIND[k]))}${evPlaceText(e) ? ' · ' + esc(evPlaceText(e)) : ''}</i></span>
+      <span class="tlx-txt"><b>${esc(evTitle(e))}</b>${tlRes(e) ? `<em>${esc(tlRes(e))}</em>` : ''}<i>${arm.map(a => `<s style="background:${armyCol(a)}" title="${esc(armyNm(a))}"></s>`).join('')}${esc(TL_KIND[k])}${evPlaceText(e) ? ' · ' + esc(evPlaceText(e)) : ''}</i></span>
     </button>
     <div class="tlx-more">${open ? tlMore(e) : ''}</div>
   </li>`;
 }
-const tlRes = e => LANG === 'el' ? e.result_el || '' : e.result || '';
+const tlRes = e => e.result || '';
 function tlMore(e){
   if (!e) return '';
   const cm = (e.commanders || []).map(c => typeof c === 'string' ? c : c.name).filter(Boolean);
   return `<p>${typeof lk === 'function' ? lk(evText(e)) : esc(evText(e))}</p>
-    ${cm.length ? `<p class="tlx-cm"><b>${T2('Commanders', 'Διοικητές')}:</b> ${cm.map(c => typeof lk === 'function' ? lk(c) : esc(c)).join(', ')}</p>` : ''}
-    ${tx(e, 'significance') ? `<p class="tlx-why"><b>${T2('Why it mattered', 'Γιατί μέτρησε')}:</b> ${typeof lk === 'function' ? lk(tx(e, 'significance')) : esc(tx(e, 'significance'))}</p>` : ''}
+    ${cm.length ? `<p class="tlx-cm"><b>${'Commanders'}:</b> ${cm.map(c => typeof lk === 'function' ? lk(c) : esc(c)).join(', ')}</p>` : ''}
+    ${tx(e, 'significance') ? `<p class="tlx-why"><b>${'Why it mattered'}:</b> ${typeof lk === 'function' ? lk(tx(e, 'significance')) : esc(tx(e, 'significance'))}</p>` : ''}
     ${evMapNote(e) ? `<p class="tlx-where">${esc(evMapNote(e))}</p>` : ''}
-    <div class="tlx-acts"><button class="tlx-btn" data-tlopen="${esc(e.id)}">${T2('Full page', 'Πλήρης σελίδα')} →</button><button class="tlx-btn" data-tlfly="${esc(e.id)}">${T2('Show on the map', 'Στον χάρτη')}</button>${typeof playSetDate === 'function' ? `<button class="tlx-btn pl" data-tlday="${esc(e.date_os)}"><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>${T2('Watch this day', 'Δες αυτή τη μέρα')}</button>` : ''}</div>`;
+    <div class="tlx-acts"><button class="tlx-btn" data-tlopen="${esc(e.id)}">${'Full page'} →</button><button class="tlx-btn" data-tlfly="${esc(e.id)}">${'Show on the map'}</button>${typeof playSetDate === 'function' ? `<button class="tlx-btn pl" data-tlday="${esc(e.date_os)}"><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>${'Watch this day'}</button>` : ''}</div>`;
 }
 // a row's buttons; on phones the drawer steps aside so the map shows (on desktop the map frames right of it: tlDrawerL)
 function tlWireMore(li){
@@ -411,9 +390,9 @@ function tlWireMore(li){
 }
 function tlStageRow(s){
   const on = STG.on && STG.cur && STG.cur.s === s;
-  return `<li class="tlx-stage${on ? ' on' : ''}" data-d="${esc(s.date_os)}"><button data-tlstage="${esc(s.id)}" title="${T2('Show the map as it was at this date', 'Ο χάρτης όπως ήταν αυτή την ημερομηνία')}">
+  return `<li class="tlx-stage${on ? ' on' : ''}" data-d="${esc(s.date_os)}"><button data-tlstage="${esc(s.id)}" title="${'Show the map as it was at this date'}">
     <svg viewBox="0 0 20 20"><path d="M2.5 5 7.5 3l5 2 5-2v12l-5 2-5-2-5 2zM7.5 3v12M12.5 5v12"/></svg>
-    <span><em>${T2('Map snapshot', 'Ο χάρτης')} · ${esc(fmtD(s.date_os, LANG))}</em><b>${esc(stageTxt(s, 'title'))}</b></span><i>${on ? T2('shown', 'εμφανίζεται') : T2('show', 'εμφάνιση')}</i></button></li>`;
+    <span><em>${'Map snapshot'} · ${esc(fmtD(s.date_os))}</em><b>${esc(stageTxt(s, 'title'))}</b></span><i>${on ? 'shown' : 'show'}</i></button></li>`;
 }
 // playback → the list: mark the latest fact up to the day being played and keep it in view
 function tlSync(date, force){
@@ -452,7 +431,7 @@ function tlBrief(e){
   const sn = x => norm(String(x || '')).replace(/[^\p{L}\p{N}]+/gu, '');
   let src = evText(e); if (!src || sn(src) === sn(evTitle(e))) src = tx(e, 'significance') || src;
   const t = typeof firstSent === 'function' ? firstSent(src, 240) : src, r = tlRes(e);
-  return `<div class="tlx-brief"><p>${typeof lk === 'function' ? lk(t) : esc(t)}</p>${r ? `<p class="tlx-res">${esc(r)}</p>` : ''}<button class="tlx-btn" data-tlopen="${esc(e.id)}">${T2('Full page', 'Πλήρης σελίδα')} →</button></div>`;
+  return `<div class="tlx-brief"><p>${typeof lk === 'function' ? lk(t) : esc(t)}</p>${r ? `<p class="tlx-res">${esc(r)}</p>` : ''}<button class="tlx-btn" data-tlopen="${esc(e.id)}">${'Full page'} →</button></div>`;
 }
 // bring the day's row into view below the sticky phase header: a short glide, or a jump when it is far away
 function tlScrollTo(li){
@@ -465,19 +444,19 @@ function tlScrollTo(li){
   p.scrollTo({top: p.scrollTop + d, behavior: Math.abs(d) < p.clientHeight * 1.5 ? 'smooth' : 'auto'});
 }
 
-/* ---------------- Events state + renderEvents (moved from panel.js, Dec 2026 structure round) ---------------- */
+/* ---------------- Events state + renderEvents ---------------- */
 const EVF = {war: '1', army: null, front: '', verd: '', q: ''};     // kept for older callers (war switch, links)
 function initEvents(){}
 function evPass(e){
-  if (EVF.war !== 'all' && String(e.war ?? (e.inset ? 0 : '')) !== EVF.war) return false;
+  if (EVF.war !== 'all' && String(e.war ?? (e.settlement ? 0 : '')) !== EVF.war) return false;
   if (EVF.army && !(e.armies || []).some(a => a === EVF.army || (EVF.army === 'turkish' && a === 'ottoman'))) return false;
   if (EVF.front && evFront(e) !== EVF.front) return false;
   if (EVF.verd && e.verified !== EVF.verd) return false;
-  if (EVF.q && !norm([e.title_en, e.title_el, e.place, e.place_modern, e.event, e.event_el, e.map_text].join(' ')).includes(EVF.q)) return false;
+  if (EVF.q && !norm([e.title_en, e.place, e.place_modern, e.event, e.map_text].join(' ')).includes(EVF.q)) return false;
   return true;
 }
 function renderEvents(){
-  // the war switch picks the war the drawer lists; a re-render (language, data) keeps the war picked
+  // the war switch picks the war the drawer lists; a re-render keeps the war picked
   if (typeof TL !== 'undefined' && EVF.war !== EVF._seen){ EVF._seen = EVF.war; const w = EVF.war === '1' || EVF.war === '2' ? +EVF.war : 0; if (TL.war !== w){ TL.war = w; TL.front = 'all'; } }
   tlPopClose();
   if (TL.listOpen) renderTimeline();
@@ -485,7 +464,7 @@ function renderEvents(){
   tlSyncListBtn();
 }
 
-/* ---------------- the timeline dock: the Events drawer, the popover, opening an event (Dec 2026 structure round) ---------------- */
+/* ---------------- the timeline dock: the Events drawer, the popover, opening an event ---------------- */
 // the events the drawer lists: the war it follows (a search looks through both), the army/check/search filters, the front
 function tlListEvents(){
   if (TL.war == null) TL.war = typeof WAR !== 'undefined' && (WAR === '1' || WAR === '2') ? +WAR : 0;
@@ -601,11 +580,11 @@ function tlTween(to){
 
 /* the popover over the dock: a cluster's events, the events before/after the span, a phase card */
 function tlPopRows(evs){
-  const day = s => { const [y, m, d] = s.split('-'); return +d + ' ' + (LANG === 'el' ? MON_EL : MON_EN)[+m - 1] + ' ' + y; };
+  const day = s => { const [y, m, d] = s.split('-'); return +d + ' ' + MON[+m - 1] + ' ' + y; };
   return `<div class="tlp-list">${evs.map(e => { const k = tlKind(e), arm = (e.armies || []).slice(0, 4);
     return `<button class="tlp-r${TL.sel === e.id ? ' sel' : ''}" type="button" data-tlpev="${esc(e.id)}"><span class="tlp-d">${esc(day(e.date_os))}</span>
       <span class="tlp-i w${tlWarOf(e)} k-${k}">${TL_ICON[k]}</span>
-      <span class="tlp-t"><b>${esc(evTitle(e))}</b><i>${arm.map(a => `<s style="background:${armyCol(a)}" title="${esc(armyNm(a))}"></s>`).join('')}${esc(T2(...TL_KIND[k]))}${evPlaceText(e) ? ' · ' + esc(evPlaceText(e)) : ''}</i></span></button>`; }).join('')}</div>`;
+      <span class="tlp-t"><b>${esc(evTitle(e))}</b><i>${arm.map(a => `<s style="background:${armyCol(a)}" title="${esc(armyNm(a))}"></s>`).join('')}${esc(TL_KIND[k])}${evPlaceText(e) ? ' · ' + esc(evPlaceText(e)) : ''}</i></span></button>`; }).join('')}</div>`;
 }
 function tlPopOpen(kind, key, anchor, pinned){
   const pop = $('#tlPop'), tl = $('#timeline'); if (!pop || !tl) return;
@@ -613,19 +592,19 @@ function tlPopOpen(kind, key, anchor, pinned){
   if (kind === 'c' || kind === 'e'){
     const evs = kind === 'c' ? ((TL.cl || [])[key] || {}).evs : key < 0 ? TL.pre : TL.post;
     if (!evs || !evs.length) return tlPopClose();
-    const head = kind === 'e' ? T2(key < 0 ? 'Earlier' : 'Later', key < 0 ? 'Νωρίτερα' : 'Αργότερα') : dateRange(evs[0].date_os, evs[evs.length - 1].date_os, LANG);
-    h = `<div class="tlp-h"><b>${esc(head)}</b><em>${evs.length} ${T2(evs.length === 1 ? 'event' : 'events', 'γεγονότα')}</em></div>${tlPopRows(evs)}`;
+    const head = kind === 'e' ? (key < 0 ? 'Earlier' : 'Later') : dateRange(evs[0].date_os, evs[evs.length - 1].date_os);
+    h = `<div class="tlp-h"><b>${esc(head)}</b><em>${evs.length} ${(evs.length === 1 ? 'event' : 'events')}</em></div>${tlPopRows(evs)}`;
   } else {
     const p = phById[key]; if (!p) return tlPopClose();
     const sum = stageTxt(p, 'summary'), w = tlPhWar(p);
     const n = EVENTS.filter(e => e.date_os && (e.phase_id ? e.phase_id === p.id : tlPhOf(e.date_os) === p)).length;
-    const d = dateRange(p.date_os_start, p.date_os_end, LANG);
+    const d = dateRange(p.date_os_start, p.date_os_end);
     cls += ' tlp-phc w' + w;
     h = `<div class="tlp-ph"><div class="tlp-k">${esc(tlPhKick(p))}${d ? ' · ' + esc(d) : ''}</div><h4>${esc(stageTxt(p, 'title'))}</h4>
       ${sum ? `<p>${typeof lk === 'function' ? lk(sum) : esc(sum)}</p>` : ''}
-      <div class="tlp-n"><b>${n}</b> ${T2('events', 'γεγονότα')}</div>
-      <div class="tlp-acts"><button class="tlp-btn pri" type="button" data-tlpplay="${esc(p.id)}"><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>${T2('Play this phase', 'Αναπαραγωγή φάσης')}</button>
-        <button class="tlp-btn" type="button" data-tlplist="${esc(p.id)}">${T2('In the list', 'Στη λίστα')}</button></div></div>`;
+      <div class="tlp-n"><b>${n}</b> ${'events'}</div>
+      <div class="tlp-acts"><button class="tlp-btn pri" type="button" data-tlpplay="${esc(p.id)}"><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>${'Play this phase'}</button>
+        <button class="tlp-btn" type="button" data-tlplist="${esc(p.id)}">${'In the list'}</button></div></div>`;
   }
   if (TL.pop && TL.pop.anchor && TL.pop.anchor !== anchor) TL.pop.anchor.classList.remove('pop');
   pop.className = cls; pop.innerHTML = h; pop.hidden = false; pop.scrollTop = 0;

@@ -1,8 +1,8 @@
 {
  "id": "vidin",
- "title_el": "Βιδίνιο: η σερβική πολιορκία του 1913",
- "subtitle_el": "Βορειοδυτική Βουλγαρία · 5–18 Ιουλίου 1913",
- "cover_el": "Τον Ιούλιο του 1913, με τον βουλγαρικό στρατό μακριά στον νότο, η σερβική Στρατιά του Τίμοκ πήρε την Κούλα και το Μπελογκράντσικ και περικύκλωσε το Βιδίνιο, το παλιό φρούριο του Δούναβη. Ο στρατηγός Κράστιου Μαρίνοφ, με πολιτοφύλακες, εθελοντές και απαρχαιωμένα πυροβόλα, πλημμύρισε τον κάμπο, απέκρουσε τις εφόδους της 17ης και της 18ης Ιουλίου και κράτησε την πόλη ως την ανακωχή: μία από τις λίγες βουλγαρικές επιτυχίες των τελευταίων εβδομάδων του πολέμου.",
+ "title_en": "Vidin: the Serbian siege of 1913",
+ "subtitle_en": "North-western Bulgaria · 5–18 July 1913",
+ "cover_en": "In July 1913, with the Bulgarian army far away to the south, the Serbian Timok Army took Kula and Belogradchik and surrounded Vidin, the old fortress on the Danube. General Krastyu Marinov, with militiamen, volunteers and obsolete guns, flooded the plain, repulsed the assaults of 17 and 18 July and held the town until the armistice: one of the few Bulgarian successes of the last weeks of the war.",
  "war": 2,
  "event_ids": [
   "w2_vidin_siege"
@@ -12,27 +12,28 @@
  "sides": [
   {
    "key": "serbian",
-   "name_el": "Σερβική Στρατιά του Τίμοκ",
-   "commander_el": "Βούκομαν Αράτσιτς"
+   "name_en": "Serbian Timok Army",
+   "commander_en": "Vukoman Aračić"
   },
   {
    "key": "bulgarian",
-   "name_el": "Βουλγαρική φρουρά Βιδινίου",
-   "commander_el": "Κράστιου Μαρίνοφ"
+   "name_en": "Bulgarian Vidin garrison",
+   "commander_en": "Krastyu Marinov"
   }
  ],
  "places": [
   {
    "id": "vidin",
-   "name_el": "Βιδίνιο",
+   "name_en": "Vidin",
    "kind": "town",
    "lon": 22.8741,
    "lat": 43.9887,
-   "src": "wikidata Q178531"
+   "src": "wikidata Q178531",
+   "label_id": 37
   },
   {
    "id": "vidin_fortress",
-   "name_el": "Φρούριο Βιδινίου (Κάλε)",
+   "name_en": "Vidin fortress (Kale)",
    "kind": "fort",
    "lon": 22.8764,
    "lat": 43.9853,
@@ -40,7 +41,7 @@
   },
   {
    "id": "baba_vida",
-   "name_el": "Μπάμπα Βίντα",
+   "name_en": "Baba Vida",
    "kind": "fort",
    "lon": 22.8867,
    "lat": 43.9931,
@@ -48,7 +49,7 @@
   },
   {
    "id": "novoseltsi",
-   "name_el": "Νοβοσέλτσι",
+   "name_en": "Novoseltsi",
    "kind": "village",
    "lon": 22.8246,
    "lat": 43.9857,
@@ -56,16 +57,16 @@
   },
   {
    "id": "smardan",
-   "name_el": "Σμάρνταν (σήμερα Ίνοβο)",
+   "name_en": "Smardan (today Inovo)",
    "kind": "village",
    "lon": 22.8311,
    "lat": 44.0303,
-   "src": "bg.wiki / wikidata Q1078605 (Ίνοβο· το Σμάρνταν συγχωνεύτηκε σε αυτό το 1960)",
+   "src": "bg.wiki / wikidata Q1078605 (Inovo; Smardan was merged into it in 1960)",
    "approx": true
   },
   {
    "id": "kapitanovtsi",
-   "name_el": "Καπιτάνοβτσι",
+   "name_en": "Kapitanovtsi",
    "kind": "village",
    "lon": 22.881,
    "lat": 44.0339,
@@ -73,7 +74,7 @@
   },
   {
    "id": "pokrayna",
-   "name_el": "Ποκράινα",
+   "name_en": "Pokrayna",
    "kind": "village",
    "lon": 22.9074,
    "lat": 44.0315,
@@ -81,34 +82,34 @@
   },
   {
    "id": "tatardzhik",
-   "name_el": "Οχυρό Ταταρτζίκ",
+   "name_en": "Tatarjik fort",
    "kind": "fort",
    "lon": 22.85,
    "lat": 43.957,
-   "src": "εκτίμηση: νότιος τομέας κατά bg.wiki, χωρίς λήμμα σε γαζετέερ",
+   "src": "estimate: southern sector according to bg.wiki, no gazetteer entry",
    "approx": true
   },
   {
    "id": "flood",
-   "name_el": "Πλημμυρισμένος κάμπος",
+   "name_en": "Flooded plain",
    "kind": "lake",
    "lon": 22.846,
    "lat": 43.94,
-   "src": "εκτίμηση: νότιος τομέας, πεδιάδα Βιδινίου (bg.wiki, ru.wiki)",
+   "src": "estimate: southern sector, Vidin plain (bg.wiki, ru.wiki)",
    "approx": true
   },
   {
    "id": "danube",
-   "name_el": "π. Δούναβης",
+   "name_en": "R. Danube",
    "kind": "river",
    "lon": 22.905,
    "lat": 43.99,
-   "src": "osm (κοίτη ανάμεσα σε Βιδίνιο και Καλαφάτ)",
+   "src": "osm (riverbed between Vidin and Calafat)",
    "approx": true
   },
   {
    "id": "calafat",
-   "name_el": "Καλαφάτ",
+   "name_en": "Calafat",
    "kind": "town",
    "lon": 22.9575,
    "lat": 43.9858,
@@ -116,7 +117,7 @@
   },
   {
    "id": "bela_rada",
-   "name_el": "Μπέλα Ράντα",
+   "name_en": "Bela Rada",
    "kind": "village",
    "lon": 22.7576,
    "lat": 43.9762,
@@ -124,7 +125,7 @@
   },
   {
    "id": "musumane",
-   "name_el": "Μουσουμάνε (Γκενεράλ Μαρίνοβο)",
+   "name_en": "Musumane (Gen. Marinovo)",
    "kind": "village",
    "lon": 22.7478,
    "lat": 44.0004,
@@ -132,7 +133,7 @@
   },
   {
    "id": "tarnyane",
-   "name_el": "Τάρνιανε",
+   "name_en": "Tarnyane",
    "kind": "village",
    "lon": 22.7972,
    "lat": 43.922,
@@ -140,7 +141,7 @@
   },
   {
    "id": "dunavtsi",
-   "name_el": "Ντουνάβτσι",
+   "name_en": "Dunavtsi",
    "kind": "town",
    "lon": 22.8119,
    "lat": 43.9103,
@@ -148,15 +149,15 @@
   },
   {
    "id": "vidbol_mouth",
-   "name_el": "Εκβολή του Βίντμπολ",
+   "name_en": "Mouth of the Vidbol",
    "kind": "river",
    "lon": 22.8386,
    "lat": 43.8981,
-   "src": "bg.wiki (Видбол, εκβολή)"
+   "src": "bg.wiki (Vidbol, mouth)"
   },
   {
    "id": "dinkovitsa",
-   "name_el": "Ντινκόβιτσα",
+   "name_en": "Dinkovitsa",
    "kind": "village",
    "lon": 22.7778,
    "lat": 44.038,
@@ -164,7 +165,7 @@
   },
   {
    "id": "negovanovtsi",
-   "name_el": "Νεγκοβάνοβτσι",
+   "name_en": "Negovanovtsi",
    "kind": "village",
    "lon": 22.8637,
    "lat": 44.0887,
@@ -172,7 +173,7 @@
   },
   {
    "id": "gomotartsi",
-   "name_el": "Γκομοτάρτσι",
+   "name_en": "Gomotartsi",
    "kind": "village",
    "lon": 22.9733,
    "lat": 44.091,
@@ -180,7 +181,7 @@
   },
   {
    "id": "bregovo",
-   "name_el": "Μπρέγκοβο",
+   "name_en": "Bregovo",
    "kind": "town",
    "lon": 22.6393,
    "lat": 44.1513,
@@ -188,7 +189,7 @@
   },
   {
    "id": "negotin",
-   "name_el": "Νεγκότιν",
+   "name_en": "Negotin",
    "kind": "town",
    "lon": 22.5306,
    "lat": 44.2292,
@@ -196,7 +197,7 @@
   },
   {
    "id": "zajecar",
-   "name_el": "Ζάγετσαρ",
+   "name_en": "Zaječar",
    "kind": "town",
    "lon": 22.2847,
    "lat": 43.9042,
@@ -204,7 +205,7 @@
   },
   {
    "id": "vrashka_chuka",
-   "name_el": "Διάσελο Βράσκα Τσούκα",
+   "name_en": "Vrška Čuka pass",
    "kind": "pass",
    "lon": 22.3883,
    "lat": 43.8475,
@@ -212,7 +213,7 @@
   },
   {
    "id": "kula",
-   "name_el": "Κούλα",
+   "name_en": "Kula",
    "kind": "town",
    "lon": 22.5213,
    "lat": 43.8875,
@@ -220,7 +221,7 @@
   },
   {
    "id": "golemanovo",
-   "name_el": "Γκολεμάνοβο",
+   "name_en": "Golemanovo",
    "kind": "village",
    "lon": 22.4441,
    "lat": 43.9215,
@@ -228,7 +229,7 @@
   },
   {
    "id": "brankovtsi",
-   "name_el": "Μπράνκοβτσι",
+   "name_en": "Brankovtsi",
    "kind": "village",
    "lon": 22.5682,
    "lat": 43.8274,
@@ -236,7 +237,7 @@
   },
   {
    "id": "rabisha",
-   "name_el": "Ράμπισα",
+   "name_en": "Rabisha",
    "kind": "village",
    "lon": 22.601,
    "lat": 43.7182,
@@ -244,7 +245,7 @@
   },
   {
    "id": "voynitsa",
-   "name_el": "Βόινιτσα",
+   "name_en": "Voynitsa",
    "kind": "village",
    "lon": 22.6987,
    "lat": 43.9368,
@@ -252,7 +253,7 @@
   },
   {
    "id": "gramada",
-   "name_el": "Γκράμαντα",
+   "name_en": "Gramada",
    "kind": "town",
    "lon": 22.661,
    "lat": 43.8348,
@@ -260,15 +261,16 @@
   },
   {
    "id": "belogradchik",
-   "name_el": "Μπελογκράντσικ",
+   "name_en": "Belogradchik",
    "kind": "town",
    "lon": 22.6866,
    "lat": 43.6251,
-   "src": "wikidata Q407234 / bg.wiki"
+   "src": "wikidata Q407234 / bg.wiki",
+   "label_id": 79
   },
   {
    "id": "belogradchik_fort",
-   "name_el": "Φρούριο Μπελογκράντσικ",
+   "name_en": "Belogradchik fortress",
    "kind": "fort",
    "lon": 22.6772,
    "lat": 43.6233,
@@ -276,7 +278,7 @@
   },
   {
    "id": "chuprene",
-   "name_el": "Τσούπρενε",
+   "name_en": "Chuprene",
    "kind": "village",
    "lon": 22.6665,
    "lat": 43.5193,
@@ -284,7 +286,7 @@
   },
   {
    "id": "sveti_nikola",
-   "name_el": "Διάσελο Αγίου Νικολάου",
+   "name_en": "St Nicholas pass",
    "kind": "pass",
    "lon": 22.5894,
    "lat": 43.4483,
@@ -292,7 +294,7 @@
   },
   {
    "id": "lom",
-   "name_el": "Λομ",
+   "name_en": "Lom",
    "kind": "town",
    "lon": 23.2374,
    "lat": 43.8254,
@@ -302,13 +304,13 @@
  "steps": [
   {
    "date_os": "1913-07-05",
-   "title_el": "Ο Μαρίνοφ αναλαμβάνει το Βιδίνιο",
-   "text_el": "Στις αρχές Ιουλίου η βουλγαρική 1η Στρατιά είχε σταλεί νότια, και στις 5 Ιουλίου μεγάλο μέρος της 9ης Μεραρχίας στασίασε και παραδόθηκε στους Ρουμάνους κοντά στο Φερδινάνδ. Το στρατηγείο είχε αποφασίσει να εγκαταλείψει το παλιό φρούριο, αλλά με την υποστήριξη του Ράντκο Δημητρίεφ ανέλαβε την ίδια μέρα διοικητής ο στρατηγός Κράστιου Μαρίνοφ. Είχε πολιτοφύλακες, εθελοντές, τραυματίες του νοσοκομείου, το 1ο Τάγμα πολιτοφυλακής του ταγματάρχη Μάνοφ και παλιά πυροβόλα φρουρίου. Δύο λόχοι κρατούσαν την Κούλα, και ένα απόσπασμα από τμήματα της 9ης Μεραρχίας και τρία τάγματα πολιτοφυλακής το Μπελογκράντσικ. Απέναντι, η σερβική Στρατιά του Τίμοκ του συνταγματάρχη Βούκομαν Αράτσιτς, 20.719 άνδρες με 103 πυροβόλα, κυρίως έφεδροι τρίτης κλήσης, είχε διαταχθεί μετά το πέρασμα των Ρουμάνων στον Δούναβη να προχωρήσει προς την Κούλα, το Μπελογκράντσικ και το Βιδίνιο.",
+   "title_en": "Marinov takes over Vidin",
+   "text_en": "In early July the Bulgarian 1st Army had been sent south, and on 5 July a large part of the 9th Division mutinied and surrendered to the Romanians near Ferdinand. General headquarters had decided to abandon the old fortress, but with the support of Radko Dimitriev General Krastyu Marinov took over as commander that same day. He had militiamen, volunteers, wounded men from the hospital, Major Manov's 1st Militia Battalion and old fortress guns. Two companies held Kula, and a detachment of units of the 9th Division and three militia battalions held Belogradchik. Opposite, Colonel Vukoman Aračić's Serbian Timok Army, 20,719 men with 103 guns, mostly third-ban reservists, had been ordered, after the Romanians crossed the Danube, to advance towards Kula, Belogradchik and Vidin.",
    "units": [
     {
      "id": "bg_hq",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο Μαρίνοφ",
+     "name_en": "Marinov's HQ",
      "type": "hq",
      "echelon": "fort",
      "at": "vidin_fortress",
@@ -317,7 +319,7 @@
     {
      "id": "bg_fortart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "name_en": "Vidin fortress artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "vidin",
@@ -326,7 +328,7 @@
     {
      "id": "bg_babavida",
      "side": "bulgarian",
-     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "name_en": "Baba Vida (obs. post)",
      "type": "fort",
      "echelon": "fort",
      "at": "baba_vida",
@@ -335,7 +337,7 @@
     {
      "id": "bg_novoselo",
      "side": "bulgarian",
-     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "name_en": "Novoseltsi earthwork",
      "type": "fort",
      "echelon": "fort",
      "at": "novoseltsi",
@@ -344,7 +346,7 @@
     {
      "id": "bg_smardan",
      "side": "bulgarian",
-     "name_el": "Θέσεις Σμάρνταν",
+     "name_en": "Smardan positions",
      "type": "fort",
      "echelon": "fort",
      "at": "smardan",
@@ -353,7 +355,7 @@
     {
      "id": "bg_tatar",
      "side": "bulgarian",
-     "name_el": "Οχυρό Ταταρτζίκ",
+     "name_en": "Tatarjik fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tatardzhik",
@@ -362,7 +364,7 @@
     {
      "id": "bg_1opal",
      "side": "bulgarian",
-     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "name_en": "1st Militia Bn (Manov)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vidin",
@@ -371,7 +373,7 @@
     {
      "id": "bg_avg",
      "side": "bulgarian",
-     "name_el": "Εμπροσθοφυλακή (2 λόχοι)",
+     "name_en": "Advance guard (2 coys)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kula",
@@ -380,7 +382,7 @@
     {
      "id": "bg_belofort",
      "side": "bulgarian",
-     "name_el": "Φρούριο Μπελογκράντσικ",
+     "name_en": "Belogradchik fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "belogradchik_fort",
@@ -389,7 +391,7 @@
     {
      "id": "bg_17",
      "side": "bulgarian",
-     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "name_en": "Bn, 17th Dorostol Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "belogradchik",
@@ -398,7 +400,7 @@
     {
      "id": "bg_31",
      "side": "bulgarian",
-     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "name_en": "2 coys, 31st Regiment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.7,
@@ -408,7 +410,7 @@
     {
      "id": "bg_vidopal",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "name_en": "Vidin Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.672,
@@ -418,7 +420,7 @@
     {
      "id": "bg_mtn",
      "side": "bulgarian",
-     "name_el": "Ορειβατική πυροβολαρχία",
+     "name_en": "Mountain battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.69,
@@ -428,7 +430,7 @@
     {
      "id": "bg_beloopal",
      "side": "bulgarian",
-     "name_el": "Τάγματα πολιτοφυλακής Μπελογκράντσικ",
+     "name_en": "Belogradchik militia",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.7,
@@ -438,7 +440,7 @@
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "name_en": "Timok Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "zajecar",
@@ -447,7 +449,7 @@
     {
      "id": "sr_r2",
      "side": "serbian",
-     "name_el": "2ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "2nd Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.33,
@@ -457,7 +459,7 @@
     {
      "id": "sr_r8",
      "side": "serbian",
-     "name_el": "8ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "8th Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.34,
@@ -467,7 +469,7 @@
     {
      "id": "sr_r13",
      "side": "serbian",
-     "name_el": "13ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "13th Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.322,
@@ -477,7 +479,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Ιππικό (2 ίλες)",
+     "name_en": "Cavalry (2 sqns)",
      "type": "cavalry",
      "echelon": "detachment",
      "lon": 22.31,
@@ -487,7 +489,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "name_en": "Right col. guns (6 bty)",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.315,
@@ -497,7 +499,7 @@
     {
      "id": "sr_r7",
      "side": "serbian",
-     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "name_en": "7th 3rd-ban (Ristić)",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.36,
@@ -507,7 +509,7 @@
     {
      "id": "sr_r7bty",
      "side": "serbian",
-     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "name_en": "7th Regt field battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.352,
@@ -517,7 +519,7 @@
     {
      "id": "sr_3pr",
      "side": "serbian",
-     "name_el": "3ο Υπεράριθμο Σύνταγμα",
+     "name_en": "3rd Supernumerary Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "sveti_nikola",
@@ -526,7 +528,7 @@
     {
      "id": "sr_negotin",
      "side": "serbian",
-     "name_el": "Απόσπασμα Νεγκότιν",
+     "name_en": "Negotin Detachment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.615,
@@ -619,14 +621,14 @@
   },
   {
    "date_os": "1913-07-06",
-   "time_el": "απόγευμα – βράδυ",
-   "title_el": "Δύο φάλαγγες στα σύνορα: πέφτει η Κούλα",
-   "text_el": "Το απόγευμα της 6ης Ιουλίου η Στρατιά του Τίμοκ πέρασε τα σύνορα σε δύο φάλαγγες. Η δεξιά, τα 2ο, 8ο και 13ο Σύνταγμα τρίτης κλήσης με δύο ίλες ιππικού και έξι πυροβολαρχίες, κατέβηκε από το διάσελο Βράσκα Τσούκα, απώθησε τους δύο βουλγαρικούς λόχους της εμπροσθοφυλακής και λίγο πριν νυχτώσει μπήκε στην Κούλα, όπου διανυκτέρευσε. Η αριστερή, το 7ο Σύνταγμα τρίτης κλήσης με μία πεδινή πυροβολαρχία, υπό τον αντισυνταγματάρχη Σρέτεν Ρίστιτς, βρήκε λίγη αντίσταση και σταμάτησε με το σκοτάδι στα υψώματα πάνω από το Γκολεμάνοβο, στον δρόμο για το Βιδίνιο. Νότια, το 3ο Υπεράριθμο Σύνταγμα της σερβικής 2ης Στρατιάς, που είχε πάρει το διάσελο του Αγίου Νικολάου, κατέβηκε στο Τσούπρενε με κατεύθυνση το Μπελογκράντσικ.",
+   "time_en": "afternoon – evening",
+   "title_en": "Two columns at the frontier: Kula falls",
+   "text_en": "On the afternoon of 6 July the Timok Army crossed the frontier in two columns. The right one, the 2nd, 8th and 13th Third-ban Regiments with two cavalry squadrons and six batteries, came down from the Vrška Čuka pass, pushed back the two Bulgarian companies of the advance guard and shortly before nightfall entered Kula, where it spent the night. The left one, the 7th Third-ban Regiment with one field battery, under Lieutenant Colonel Sreten Ristić, met little resistance and halted at dark on the heights above Golemanovo, on the road to Vidin. To the south, the 3rd Supernumerary Regiment of the Serbian 2nd Army, which had taken the St Nicholas pass, descended to Chuprene, heading for Belogradchik.",
    "units": [
     {
      "id": "bg_hq",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο Μαρίνοφ",
+     "name_en": "Marinov's HQ",
      "type": "hq",
      "echelon": "fort",
      "at": "vidin_fortress",
@@ -635,7 +637,7 @@
     {
      "id": "bg_fortart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "name_en": "Vidin fortress artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "vidin",
@@ -644,7 +646,7 @@
     {
      "id": "bg_babavida",
      "side": "bulgarian",
-     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "name_en": "Baba Vida (obs. post)",
      "type": "fort",
      "echelon": "fort",
      "at": "baba_vida",
@@ -653,7 +655,7 @@
     {
      "id": "bg_novoselo",
      "side": "bulgarian",
-     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "name_en": "Novoseltsi earthwork",
      "type": "fort",
      "echelon": "fort",
      "at": "novoseltsi",
@@ -662,7 +664,7 @@
     {
      "id": "bg_smardan",
      "side": "bulgarian",
-     "name_el": "Θέσεις Σμάρνταν",
+     "name_en": "Smardan positions",
      "type": "fort",
      "echelon": "fort",
      "at": "smardan",
@@ -671,7 +673,7 @@
     {
      "id": "bg_tatar",
      "side": "bulgarian",
-     "name_el": "Οχυρό Ταταρτζίκ",
+     "name_en": "Tatarjik fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tatardzhik",
@@ -680,7 +682,7 @@
     {
      "id": "bg_1opal",
      "side": "bulgarian",
-     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "name_en": "1st Militia Bn (Manov)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vidin",
@@ -689,7 +691,7 @@
     {
      "id": "bg_avg",
      "side": "bulgarian",
-     "name_el": "Εμπροσθοφυλακή (2 λόχοι)",
+     "name_en": "Advance guard (2 coys)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.6,
@@ -699,7 +701,7 @@
     {
      "id": "bg_belofort",
      "side": "bulgarian",
-     "name_el": "Φρούριο Μπελογκράντσικ",
+     "name_en": "Belogradchik fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "belogradchik_fort",
@@ -708,7 +710,7 @@
     {
      "id": "bg_17",
      "side": "bulgarian",
-     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "name_en": "Bn, 17th Dorostol Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "belogradchik",
@@ -717,7 +719,7 @@
     {
      "id": "bg_31",
      "side": "bulgarian",
-     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "name_en": "2 coys, 31st Regiment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.7,
@@ -727,7 +729,7 @@
     {
      "id": "bg_vidopal",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "name_en": "Vidin Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.672,
@@ -737,7 +739,7 @@
     {
      "id": "bg_mtn",
      "side": "bulgarian",
-     "name_el": "Ορειβατική πυροβολαρχία",
+     "name_en": "Mountain battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.69,
@@ -747,7 +749,7 @@
     {
      "id": "bg_beloopal",
      "side": "bulgarian",
-     "name_el": "Τάγματα πολιτοφυλακής Μπελογκράντσικ",
+     "name_en": "Belogradchik militia",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.7,
@@ -757,7 +759,7 @@
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "name_en": "Timok Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "zajecar",
@@ -766,7 +768,7 @@
     {
      "id": "sr_r8",
      "side": "serbian",
-     "name_el": "8ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "8th Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "kula",
@@ -775,7 +777,7 @@
     {
      "id": "sr_r2",
      "side": "serbian",
-     "name_el": "2ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "2nd Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.5,
@@ -785,7 +787,7 @@
     {
      "id": "sr_r13",
      "side": "serbian",
-     "name_el": "13ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "13th Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.488,
@@ -795,7 +797,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Ιππικό (2 ίλες)",
+     "name_en": "Cavalry (2 sqns)",
      "type": "cavalry",
      "echelon": "detachment",
      "lon": 22.548,
@@ -805,7 +807,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "name_en": "Right col. guns (6 bty)",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.47,
@@ -815,7 +817,7 @@
     {
      "id": "sr_r7",
      "side": "serbian",
-     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "name_en": "7th 3rd-ban (Ristić)",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.462,
@@ -825,7 +827,7 @@
     {
      "id": "sr_r7bty",
      "side": "serbian",
-     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "name_en": "7th Regt field battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.452,
@@ -835,7 +837,7 @@
     {
      "id": "sr_3pr",
      "side": "serbian",
-     "name_el": "3ο Υπεράριθμο Σύνταγμα",
+     "name_en": "3rd Supernumerary Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "chuprene",
@@ -844,7 +846,7 @@
     {
      "id": "sr_negotin",
      "side": "serbian",
-     "name_el": "Απόσπασμα Νεγκότιν",
+     "name_en": "Negotin Detachment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.615,
@@ -861,7 +863,7 @@
       "vrashka_chuka",
       "kula"
      ],
-     "desc_el": "Το απόγευμα της 6ης Ιουλίου το 8ο Σύνταγμα κατεβαίνει από το διάσελο Βράσκα Τσούκα, απωθεί τους δύο βουλγαρικούς λόχους και λίγο πριν νυχτώσει μπαίνει στην Κούλα."
+     "desc_en": "On the afternoon of 6 July the 8th Regiment comes down from the Vrška Čuka pass, pushes back the two Bulgarian companies and shortly before nightfall enters Kula."
     },
     {
      "unit": "sr_r2",
@@ -881,7 +883,7 @@
        43.872
       ]
      ],
-     "desc_el": "Το 2ο Σύνταγμα ακολουθεί από το Ζάγετσαρ μέσω του διάσελου Βράσκα Τσούκα και διανυκτερεύει με τη δεξιά φάλαγγα στην Κούλα."
+     "desc_en": "The 2nd Regiment follows from Zaječar by way of the Vrška Čuka pass and spends the night at Kula with the right column."
     },
     {
      "unit": "sr_r7",
@@ -901,7 +903,7 @@
        43.932
       ]
      ],
-     "desc_el": "Η αριστερή φάλαγγα, το 7ο Σύνταγμα του Ρίστιτς, περνά τα σύνορα, βρίσκει λίγη αντίσταση και με το σκοτάδι σταματά στα υψώματα πάνω από το Γκολεμάνοβο."
+     "desc_en": "The left column, Ristić's 7th Regiment, crosses the frontier, meets little resistance and at dark halts on the heights above Golemanovo."
     },
     {
      "unit": "sr_3pr",
@@ -911,7 +913,7 @@
       "sveti_nikola",
       "chuprene"
      ],
-     "desc_el": "Νότια, το 3ο Υπεράριθμο Σύνταγμα κατεβαίνει από το διάσελο του Αγίου Νικολάου στο Τσούπρενε, με κατεύθυνση το Μπελογκράντσικ."
+     "desc_en": "To the south, the 3rd Supernumerary Regiment descends from the St Nicholas pass to Chuprene, heading for Belogradchik."
     },
     {
      "unit": "bg_avg",
@@ -927,7 +929,7 @@
        43.905
       ]
      ],
-     "desc_el": "Οι δύο λόχοι της εμπροσθοφυλακής, απωθημένοι από την Κούλα, υποχωρούν ανατολικά στον δρόμο προς το Βιδίνιο."
+     "desc_en": "The two companies of the advance guard, pushed out of Kula, withdraw eastwards along the road to Vidin."
     }
    ],
    "lines": [
@@ -1016,14 +1018,14 @@
   },
   {
    "date_os": "1913-07-07",
-   "time_el": "όλη τη μέρα",
-   "title_el": "Ενέδρα στη Βόινιτσα",
-   "text_el": "Στις 7 Ιουλίου οι δύο φάλαγγες χώρισαν. Η δεξιά στράφηκε νότια, προς το Μπελογκράντσικ: πέρασε από το Μπράνκοβτσι χωρίς σοβαρή αντίσταση και διανυκτέρευσε στη Ράμπισα, ενώ το ιππικό της έκοψε τις τηλεφωνικές και τηλεγραφικές γραμμές Βιδινίου – Μπελογκράντσικ. Η αριστερή προχώρησε στον δρόμο Κούλας – Βιδινίου και σκόνταψε στη Βόινιτσα. Εκεί είκοσι Βούλγαροι εθελοντές είχαν πιάσει ένα σπίτι στην άκρη του χωριού και χτυπούσαν τη φάλαγγα που πλησίαζε. Οι Σέρβοι πήραν τις θέσεις μόνο ύστερα από τετράωρη μάχη, με 70 απώλειες, και έβαλαν φωτιά στο χωριό· από τους είκοσι επέζησε μόνο ένας, βαριά τραυματισμένος. Ο Ρίστιτς πήρε έπειτα διαταγή να αποφεύγει τις σοβαρές συγκρούσεις.",
+   "time_en": "all day",
+   "title_en": "Ambush at Voynitsa",
+   "text_en": "On 7 July the two columns separated. The right one turned south, towards Belogradchik: it passed through Brankovtsi without serious resistance and spent the night at Rabisha, while its cavalry cut the Vidin – Belogradchik telephone and telegraph lines. The left one advanced along the Kula – Vidin road and stumbled at Voynitsa. There twenty Bulgarian volunteers had occupied a house at the edge of the village and were firing on the approaching column. The Serbs took the positions only after a four-hour fight, with 70 casualties, and set fire to the village; of the twenty only one survived, severely wounded. Ristić then received orders to avoid serious engagements.",
    "units": [
     {
      "id": "bg_hq",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο Μαρίνοφ",
+     "name_en": "Marinov's HQ",
      "type": "hq",
      "echelon": "fort",
      "at": "vidin_fortress",
@@ -1032,7 +1034,7 @@
     {
      "id": "bg_fortart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "name_en": "Vidin fortress artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "vidin",
@@ -1041,7 +1043,7 @@
     {
      "id": "bg_babavida",
      "side": "bulgarian",
-     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "name_en": "Baba Vida (obs. post)",
      "type": "fort",
      "echelon": "fort",
      "at": "baba_vida",
@@ -1050,7 +1052,7 @@
     {
      "id": "bg_novoselo",
      "side": "bulgarian",
-     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "name_en": "Novoseltsi earthwork",
      "type": "fort",
      "echelon": "fort",
      "at": "novoseltsi",
@@ -1059,7 +1061,7 @@
     {
      "id": "bg_smardan",
      "side": "bulgarian",
-     "name_el": "Θέσεις Σμάρνταν",
+     "name_en": "Smardan positions",
      "type": "fort",
      "echelon": "fort",
      "at": "smardan",
@@ -1068,7 +1070,7 @@
     {
      "id": "bg_tatar",
      "side": "bulgarian",
-     "name_el": "Οχυρό Ταταρτζίκ",
+     "name_en": "Tatarjik fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tatardzhik",
@@ -1077,7 +1079,7 @@
     {
      "id": "bg_1opal",
      "side": "bulgarian",
-     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "name_en": "1st Militia Bn (Manov)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vidin",
@@ -1086,7 +1088,7 @@
     {
      "id": "bg_voyn",
      "side": "bulgarian",
-     "name_el": "Ενέδρα Βόινιτσας (20 εθελοντές)",
+     "name_en": "Voynitsa ambush (20 vols)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "voynitsa",
@@ -1095,7 +1097,7 @@
     {
      "id": "bg_avg",
      "side": "bulgarian",
-     "name_el": "Εμπροσθοφυλακή (2 λόχοι)",
+     "name_en": "Advance guard (2 coys)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.735,
@@ -1105,7 +1107,7 @@
     {
      "id": "bg_belofort",
      "side": "bulgarian",
-     "name_el": "Φρούριο Μπελογκράντσικ",
+     "name_en": "Belogradchik fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "belogradchik_fort",
@@ -1114,7 +1116,7 @@
     {
      "id": "bg_17",
      "side": "bulgarian",
-     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "name_en": "Bn, 17th Dorostol Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "belogradchik",
@@ -1123,7 +1125,7 @@
     {
      "id": "bg_31",
      "side": "bulgarian",
-     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "name_en": "2 coys, 31st Regiment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.7,
@@ -1133,7 +1135,7 @@
     {
      "id": "bg_vidopal",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "name_en": "Vidin Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.672,
@@ -1143,7 +1145,7 @@
     {
      "id": "bg_mtn",
      "side": "bulgarian",
-     "name_el": "Ορειβατική πυροβολαρχία",
+     "name_en": "Mountain battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.69,
@@ -1153,7 +1155,7 @@
     {
      "id": "bg_beloopal",
      "side": "bulgarian",
-     "name_el": "Τάγματα πολιτοφυλακής Μπελογκράντσικ",
+     "name_en": "Belogradchik militia",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.7,
@@ -1163,7 +1165,7 @@
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "name_en": "Timok Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "kula",
@@ -1172,7 +1174,7 @@
     {
      "id": "sr_r8",
      "side": "serbian",
-     "name_el": "8ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "8th Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "rabisha",
@@ -1181,7 +1183,7 @@
     {
      "id": "sr_r2",
      "side": "serbian",
-     "name_el": "2ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "2nd Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.585,
@@ -1191,7 +1193,7 @@
     {
      "id": "sr_r13",
      "side": "serbian",
-     "name_el": "13ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "13th Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.615,
@@ -1201,7 +1203,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Ιππικό (2 ίλες)",
+     "name_en": "Cavalry (2 sqns)",
      "type": "cavalry",
      "echelon": "detachment",
      "lon": 22.7,
@@ -1211,7 +1213,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "name_en": "Right col. guns (6 bty)",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.578,
@@ -1221,7 +1223,7 @@
     {
      "id": "sr_r7",
      "side": "serbian",
-     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "name_en": "7th 3rd-ban (Ristić)",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.672,
@@ -1231,7 +1233,7 @@
     {
      "id": "sr_r7bty",
      "side": "serbian",
-     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "name_en": "7th Regt field battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.655,
@@ -1241,7 +1243,7 @@
     {
      "id": "sr_3pr",
      "side": "serbian",
-     "name_el": "3ο Υπεράριθμο Σύνταγμα",
+     "name_en": "3rd Supernumerary Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.668,
@@ -1251,7 +1253,7 @@
     {
      "id": "sr_negotin",
      "side": "serbian",
-     "name_el": "Απόσπασμα Νεγκότιν",
+     "name_en": "Negotin Detachment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.615,
@@ -1269,7 +1271,7 @@
       "brankovtsi",
       "rabisha"
      ],
-     "desc_el": "Στις 7 Ιουλίου η δεξιά φάλαγγα στρέφεται νότια: περνά από το Μπράνκοβτσι χωρίς σοβαρή αντίσταση και διανυκτερεύει στη Ράμπισα."
+     "desc_en": "On 7 July the right column turns south: it passes through Brankovtsi without serious resistance and spends the night at Rabisha."
     },
     {
      "unit": "sr_cav",
@@ -1285,7 +1287,7 @@
        43.765
       ]
      ],
-     "desc_el": "Το ιππικό της δεξιάς φάλαγγας προχωρεί προς τη Γκράμαντα και κόβει τις τηλεφωνικές και τηλεγραφικές γραμμές Βιδινίου – Μπελογκράντσικ."
+     "desc_en": "The cavalry of the right column advances towards Gramada and cuts the Vidin – Belogradchik telephone and telegraph lines."
     },
     {
      "unit": "sr_r7",
@@ -1305,7 +1307,7 @@
        43.9368
       ]
      ],
-     "desc_el": "Στον δρόμο Κούλας – Βιδινίου το 7ο Σύνταγμα σκοντάφτει στη Βόινιτσα σε είκοσι εθελοντές· παίρνει το χωριό ύστερα από τετράωρη μάχη, με 70 απώλειες, και το καίει."
+     "desc_en": "On the Kula – Vidin road the 7th Regiment stumbles upon twenty volunteers at Voynitsa; it takes the village after a four-hour fight, with 70 casualties, and burns it."
     },
     {
      "unit": "sr_3pr",
@@ -1321,7 +1323,7 @@
        43.572
       ]
      ],
-     "desc_el": "Το 3ο Υπεράριθμο Σύνταγμα προχωρεί από το Τσούπρενε βόρεια, προς το Μπελογκράντσικ."
+     "desc_en": "The 3rd Supernumerary Regiment advances north from Chuprene, towards Belogradchik."
     },
     {
      "unit": "bg_avg",
@@ -1341,7 +1343,7 @@
        43.958
       ]
      ],
-     "desc_el": "Η εμπροσθοφυλακή συνεχίζει την υποχώρηση από τη Βόινιτσα προς τη Μπέλα Ράντα, 9 χλμ. από το Βιδίνιο."
+     "desc_en": "The advance guard continues its withdrawal from Voynitsa towards Bela Rada, 9 km from Vidin."
     }
    ],
    "lines": [
@@ -1430,14 +1432,14 @@
   },
   {
    "date_os": "1913-07-08",
-   "time_el": "πρωί",
-   "title_el": "Έφοδος στο Μπελογκράντσικ",
-   "text_el": "Το πρωί της 8ης Ιουλίου η δεξιά φάλαγγα από τη Ράμπισα και το 3ο Υπεράριθμο Σύνταγμα από το Τσούπρενε χτύπησαν το Μπελογκράντσικ ομόκεντρα, από δύο πλευρές, ύστερα από ισχυρή προπαρασκευή πυροβολικού. Μέρος της πολιτοφυλακής του αποσπάσματος σκόρπισε· το βάρος σήκωσαν τα τακτικά τμήματα της 9ης Μεραρχίας Πλέβνας, με τα παλιά πυροβόλα του φρουρίου, και το σερβικό πεζικό καθηλώθηκε 600–800 μέτρα μπροστά στα οχυρώματα. Την ίδια μέρα η αριστερή φάλαγγα του Ρίστιτς έφτασε στις θέσεις της Μπέλα Ράντα, 9 χλμ. από το Βιδίνιο, και σταμάτησε μπροστά στη βουλγαρική εμπροσθοφυλακή. Οι Βούλγαροι απείλησαν να την υπερφαλαγγίσουν από τα δεξιά, και ο Ρίστιτς ζήτησε βοήθεια: του στάλθηκε αμέσως ένα τάγμα του 1ου Μικτού Συντάγματος τρίτης κλήσης.",
+   "time_en": "morning",
+   "title_en": "Assault on Belogradchik",
+   "text_en": "On the morning of 8 July the right column from Rabisha and the 3rd Supernumerary Regiment from Chuprene struck Belogradchik concentrically, from two sides, after a heavy artillery preparation. Part of the detachment's militia scattered; the weight was borne by the regular units of the 9th Pleven Division, with the old guns of the fortress, and the Serbian infantry was pinned down 600–800 metres in front of the fortifications. The same day Ristić's left column reached the positions of Bela Rada, 9 km from Vidin, and halted in front of the Bulgarian advance guard. The Bulgarians threatened to outflank it from the right, and Ristić asked for help: a battalion of the 1st Composite Third-ban Regiment was sent to him at once.",
    "units": [
     {
      "id": "bg_hq",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο Μαρίνοφ",
+     "name_en": "Marinov's HQ",
      "type": "hq",
      "echelon": "fort",
      "at": "vidin_fortress",
@@ -1446,7 +1448,7 @@
     {
      "id": "bg_fortart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "name_en": "Vidin fortress artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "vidin",
@@ -1455,7 +1457,7 @@
     {
      "id": "bg_babavida",
      "side": "bulgarian",
-     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "name_en": "Baba Vida (obs. post)",
      "type": "fort",
      "echelon": "fort",
      "at": "baba_vida",
@@ -1464,7 +1466,7 @@
     {
      "id": "bg_novoselo",
      "side": "bulgarian",
-     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "name_en": "Novoseltsi earthwork",
      "type": "fort",
      "echelon": "fort",
      "at": "novoseltsi",
@@ -1473,7 +1475,7 @@
     {
      "id": "bg_smardan",
      "side": "bulgarian",
-     "name_el": "Θέσεις Σμάρνταν",
+     "name_en": "Smardan positions",
      "type": "fort",
      "echelon": "fort",
      "at": "smardan",
@@ -1482,7 +1484,7 @@
     {
      "id": "bg_tatar",
      "side": "bulgarian",
-     "name_el": "Οχυρό Ταταρτζίκ",
+     "name_en": "Tatarjik fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tatardzhik",
@@ -1491,7 +1493,7 @@
     {
      "id": "bg_1opal",
      "side": "bulgarian",
-     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "name_en": "1st Militia Bn (Manov)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vidin",
@@ -1500,7 +1502,7 @@
     {
      "id": "bg_avg",
      "side": "bulgarian",
-     "name_el": "Εμπροσθοφυλακή (2 λόχοι)",
+     "name_en": "Advance guard (2 coys)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.772,
@@ -1510,7 +1512,7 @@
     {
      "id": "bg_belofort",
      "side": "bulgarian",
-     "name_el": "Φρούριο Μπελογκράντσικ",
+     "name_en": "Belogradchik fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "belogradchik_fort",
@@ -1519,7 +1521,7 @@
     {
      "id": "bg_17",
      "side": "bulgarian",
-     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "name_en": "Bn, 17th Dorostol Regt",
      "type": "infantry",
      "echelon": "battalion",
      "at": "belogradchik",
@@ -1528,7 +1530,7 @@
     {
      "id": "bg_31",
      "side": "bulgarian",
-     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "name_en": "2 coys, 31st Regiment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.7,
@@ -1538,7 +1540,7 @@
     {
      "id": "bg_vidopal",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "name_en": "Vidin Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.672,
@@ -1548,7 +1550,7 @@
     {
      "id": "bg_mtn",
      "side": "bulgarian",
-     "name_el": "Ορειβατική πυροβολαρχία",
+     "name_en": "Mountain battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.69,
@@ -1558,7 +1560,7 @@
     {
      "id": "bg_beloopal",
      "side": "bulgarian",
-     "name_el": "Τάγματα πολιτοφυλακής Μπελογκράντσικ",
+     "name_en": "Belogradchik militia",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.715,
@@ -1568,7 +1570,7 @@
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "name_en": "Timok Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "kula",
@@ -1577,7 +1579,7 @@
     {
      "id": "sr_r8",
      "side": "serbian",
-     "name_el": "8ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "8th Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.684,
@@ -1587,7 +1589,7 @@
     {
      "id": "sr_r2",
      "side": "serbian",
-     "name_el": "2ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "2nd Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.664,
@@ -1597,7 +1599,7 @@
     {
      "id": "sr_r13",
      "side": "serbian",
-     "name_el": "13ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "13th Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.704,
@@ -1607,7 +1609,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "name_en": "Right col. guns (6 bty)",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.66,
@@ -1617,7 +1619,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Ιππικό (2 ίλες)",
+     "name_en": "Cavalry (2 sqns)",
      "type": "cavalry",
      "echelon": "detachment",
      "lon": 22.72,
@@ -1627,7 +1629,7 @@
     {
      "id": "sr_3pr",
      "side": "serbian",
-     "name_el": "3ο Υπεράριθμο Σύνταγμα",
+     "name_en": "3rd Supernumerary Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.684,
@@ -1637,7 +1639,7 @@
     {
      "id": "sr_r7",
      "side": "serbian",
-     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "name_en": "7th 3rd-ban (Ristić)",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.737,
@@ -1647,7 +1649,7 @@
     {
      "id": "sr_r7bty",
      "side": "serbian",
-     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "name_en": "7th Regt field battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.726,
@@ -1657,7 +1659,7 @@
     {
      "id": "sr_1komb",
      "side": "serbian",
-     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "name_en": "Bn, 1st Comp. 3rd-ban",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.748,
@@ -1667,7 +1669,7 @@
     {
      "id": "sr_negotin",
      "side": "serbian",
-     "name_el": "Απόσπασμα Νεγκότιν",
+     "name_en": "Negotin Detachment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.615,
@@ -1694,7 +1696,7 @@
        43.633
       ]
      ],
-     "desc_el": "Το πρωί της 8ης Ιουλίου, μετά από ισχυρή προπαρασκευή πυροβολικού, το 8ο Σύνταγμα χτυπά από τη Ράμπισα το Μπελογκράντσικ και καθηλώνεται 600–800 μ. μπροστά στα οχυρώματα."
+     "desc_en": "On the morning of 8 July, after a heavy artillery preparation, the 8th Regiment strikes Belogradchik from Rabisha and is pinned down 600–800 m in front of the fortifications."
     },
     {
      "unit": "sr_r2",
@@ -1714,7 +1716,7 @@
        43.63
       ]
      ],
-     "desc_el": "Το 2ο Σύνταγμα επιτίθεται από τη Ράμπισα στο φρούριο του Μπελογκράντσικ, όπου τα τακτικά τμήματα της 9ης Μεραρχίας κρατούν με τα παλιά πυροβόλα."
+     "desc_en": "The 2nd Regiment attacks from Rabisha the fortress of Belogradchik, where the regular units of the 9th Division hold out with the old guns."
     },
     {
      "unit": "sr_3pr",
@@ -1734,7 +1736,7 @@
        43.618
       ]
      ],
-     "desc_el": "Από τον νότο, από το Τσούπρενε, το 3ο Υπεράριθμο Σύνταγμα χτυπά ταυτόχρονα το Μπελογκράντσικ, ώστε η επίθεση να γίνει ομόκεντρη."
+     "desc_en": "From the south, from Chuprene, the 3rd Supernumerary Regiment strikes Belogradchik at the same time, so that the attack becomes concentric."
     },
     {
      "unit": "sr_r7",
@@ -1750,7 +1752,7 @@
        43.972
       ]
      ],
-     "desc_el": "Το 7ο Σύνταγμα προχωρεί από τη Βόινιτσα ως τις θέσεις της Μπέλα Ράντα, 9 χλμ. από το Βιδίνιο, και σταματά μπροστά στη βουλγαρική εμπροσθοφυλακή."
+     "desc_en": "The 7th Regiment advances from Voynitsa as far as the positions of Bela Rada, 9 km from Vidin, and halts in front of the Bulgarian advance guard."
     },
     {
      "unit": "sr_1komb",
@@ -1766,7 +1768,7 @@
        43.955
       ]
      ],
-     "desc_el": "Όταν οι Βούλγαροι απειλούν να υπερφαλαγγίσουν τον Ρίστιτς από τα δεξιά, του στέλνεται αμέσως ένα τάγμα του 1ου Μικτού Συντάγματος, που φτάνει στη Μπέλα Ράντα."
+     "desc_en": "When the Bulgarians threaten to outflank Ristić from the right, a battalion of the 1st Composite Regiment is sent to him at once and arrives at Bela Rada."
     }
    ],
    "lines": [
@@ -1886,14 +1888,14 @@
   },
   {
    "date_os": "1913-07-09",
-   "time_el": "8 Ιουλίου σούρουπο – 9 Ιουλίου 15:00",
-   "title_el": "Η έξοδος της φρουράς στη Μπέλα Ράντα",
-   "text_el": "Η εμπροσθοφυλακή ανέφερε ότι απέναντί της στη Μπέλα Ράντα ήταν δύο ή τρία σερβικά τάγματα με δύο πυροβόλα και ότι από το Μπρέγκοβο δεν είχε περάσει ακόμη κανείς. Ο Μαρίνοφ αποφάσισε να χτυπήσει πρώτος: το σούρουπο της 8ης Ιουλίου έκανε έξοδο με δύο τάγματα και μία πυροβολαρχία. Η μάχη κράτησε όλη την επομένη. Οι Βούλγαροι πίεσαν κυρίως την αριστερή, βόρεια πτέρυγα των Σέρβων, που έριξαν στη μάχη πέντε τάγματα, μία οβιδοβόλο πυροβολαρχία και έξι πεδινά πυροβόλα. Η επίθεση αποκρούστηκε γύρω στις 15:00, όταν η πτέρυγα ενισχύθηκε με ένα τάγμα και δύο πεδινές πυροβολαρχίες· οι Σέρβοι έχασαν περίπου 130 άνδρες. Κατά τον Μαρίνοφ, η μάχη έκανε τους Σέρβους επιφυλακτικούς, καθυστέρησε τον αποκλεισμό και κράτησε ανοιχτό τον δρόμο για όσους υποχωρούσαν από το Μπελογκράντσικ.",
+   "time_en": "8 July dusk – 9 July 15:00",
+   "title_en": "The garrison's sortie at Bela Rada",
+   "text_en": "The advance guard reported that facing it at Bela Rada were two or three Serbian battalions with two guns and that no one had yet crossed from Bregovo. Marinov decided to strike first: at dusk on 8 July he made a sortie with two battalions and one battery. The fight lasted all the next day. The Bulgarians pressed mainly on the left, northern wing of the Serbs, who threw into the battle five battalions, one howitzer battery and six field guns. The attack was repulsed at about 15:00, when the wing was reinforced with a battalion and two field batteries; the Serbs lost about 130 men. According to Marinov, the fight made the Serbs cautious, delayed the blockade and kept the road open for those retreating from Belogradchik.",
    "units": [
     {
      "id": "bg_hq",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο Μαρίνοφ",
+     "name_en": "Marinov's HQ",
      "type": "hq",
      "echelon": "fort",
      "at": "vidin_fortress",
@@ -1902,7 +1904,7 @@
     {
      "id": "bg_fortart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "name_en": "Vidin fortress artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "vidin",
@@ -1911,7 +1913,7 @@
     {
      "id": "bg_babavida",
      "side": "bulgarian",
-     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "name_en": "Baba Vida (obs. post)",
      "type": "fort",
      "echelon": "fort",
      "at": "baba_vida",
@@ -1920,7 +1922,7 @@
     {
      "id": "bg_novoselo",
      "side": "bulgarian",
-     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "name_en": "Novoseltsi earthwork",
      "type": "fort",
      "echelon": "fort",
      "at": "novoseltsi",
@@ -1929,7 +1931,7 @@
     {
      "id": "bg_smardan",
      "side": "bulgarian",
-     "name_el": "Θέσεις Σμάρνταν",
+     "name_en": "Smardan positions",
      "type": "fort",
      "echelon": "fort",
      "at": "smardan",
@@ -1938,7 +1940,7 @@
     {
      "id": "bg_tatar",
      "side": "bulgarian",
-     "name_el": "Οχυρό Ταταρτζίκ",
+     "name_en": "Tatarjik fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tatardzhik",
@@ -1947,7 +1949,7 @@
     {
      "id": "bg_1opal",
      "side": "bulgarian",
-     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "name_en": "1st Militia Bn (Manov)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vidin",
@@ -1956,7 +1958,7 @@
     {
      "id": "bg_sortie",
      "side": "bulgarian",
-     "name_el": "Έξοδος: 2 τάγματα, 1 πυροβολαρχία",
+     "name_en": "Sortie: 2 bns, 1 battery",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.752,
@@ -1966,7 +1968,7 @@
     {
      "id": "bg_avg",
      "side": "bulgarian",
-     "name_el": "Εμπροσθοφυλακή (2 λόχοι)",
+     "name_en": "Advance guard (2 coys)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.775,
@@ -1976,7 +1978,7 @@
     {
      "id": "bg_17",
      "side": "bulgarian",
-     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "name_en": "Bn, 17th Dorostol Regt",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.74,
@@ -1986,7 +1988,7 @@
     {
      "id": "bg_31",
      "side": "bulgarian",
-     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "name_en": "2 coys, 31st Regiment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.748,
@@ -1996,7 +1998,7 @@
     {
      "id": "bg_vidopal",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "name_en": "Vidin Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.73,
@@ -2006,7 +2008,7 @@
     {
      "id": "bg_mtn",
      "side": "bulgarian",
-     "name_el": "Ορειβατική πυροβολαρχία",
+     "name_en": "Mountain battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.735,
@@ -2016,7 +2018,7 @@
     {
      "id": "bg_beloopal",
      "side": "bulgarian",
-     "name_el": "Τάγματα πολιτοφυλακής Μπελογκράντσικ",
+     "name_en": "Belogradchik militia",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.83,
@@ -2026,7 +2028,7 @@
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "name_en": "Timok Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "kula",
@@ -2035,7 +2037,7 @@
     {
      "id": "sr_r7",
      "side": "serbian",
-     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "name_en": "7th 3rd-ban (Ristić)",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.737,
@@ -2045,7 +2047,7 @@
     {
      "id": "sr_r7bty",
      "side": "serbian",
-     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "name_en": "7th Regt field battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.726,
@@ -2055,7 +2057,7 @@
     {
      "id": "sr_how",
      "side": "serbian",
-     "name_el": "Οβιδοβόλος πυροβολαρχία",
+     "name_en": "Howitzer battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.722,
@@ -2065,7 +2067,7 @@
     {
      "id": "sr_1komb",
      "side": "serbian",
-     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "name_en": "Bn, 1st Comp. 3rd-ban",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.75,
@@ -2075,7 +2077,7 @@
     {
      "id": "sr_rein",
      "side": "serbian",
-     "name_el": "Ενίσχυση: 1 τάγμα, 2 πυροβολαρχίες",
+     "name_en": "Reinf.: 1 bn, 2 batteries",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.733,
@@ -2085,7 +2087,7 @@
     {
      "id": "sr_r8",
      "side": "serbian",
-     "name_el": "8ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "8th Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "belogradchik",
@@ -2094,7 +2096,7 @@
     {
      "id": "sr_r2",
      "side": "serbian",
-     "name_el": "2ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "2nd Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.67,
@@ -2104,7 +2106,7 @@
     {
      "id": "sr_r13",
      "side": "serbian",
-     "name_el": "13ο Σύνταγμα Γ΄ κλήσης",
+     "name_en": "13th Third-ban Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.7,
@@ -2114,7 +2116,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "name_en": "Right col. guns (6 bty)",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.66,
@@ -2124,7 +2126,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Ιππικό (2 ίλες)",
+     "name_en": "Cavalry (2 sqns)",
      "type": "cavalry",
      "echelon": "detachment",
      "lon": 22.725,
@@ -2134,7 +2136,7 @@
     {
      "id": "sr_3pr",
      "side": "serbian",
-     "name_el": "3ο Υπεράριθμο Σύνταγμα",
+     "name_en": "3rd Supernumerary Regt",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.684,
@@ -2144,7 +2146,7 @@
     {
      "id": "sr_negotin",
      "side": "serbian",
-     "name_el": "Απόσπασμα Νεγκότιν",
+     "name_en": "Negotin Detachment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.615,
@@ -2171,7 +2173,7 @@
        43.994
       ]
      ],
-     "desc_el": "Το σούρουπο της 8ης Ιουλίου δύο τάγματα με μία πυροβολαρχία βγαίνουν από τη γραμμή του Νοβοσέλτσι και χτυπούν τη βόρεια πτέρυγα των Σέρβων στη Μπέλα Ράντα· η μάχη κρατά όλη την επομένη."
+     "desc_en": "At dusk on 8 July two battalions with one battery come out of the Novoseltsi line and strike the northern wing of the Serbs at Bela Rada; the fight lasts all the next day."
     },
     {
      "unit": "bg_avg",
@@ -2187,7 +2189,7 @@
        43.968
       ]
      ],
-     "desc_el": "Η εμπροσθοφυλακή χτυπά μαζί με το απόσπασμα της εξόδου τις σερβικές θέσεις της Μπέλα Ράντα."
+     "desc_en": "The advance guard strikes the Serbian positions of Bela Rada together with the sortie detachment."
     },
     {
      "unit": "sr_rein",
@@ -2203,7 +2205,7 @@
        43.998
       ]
      ],
-     "desc_el": "Γύρω στις 15:00 της 9ης Ιουλίου ένα σερβικό τάγμα με δύο πεδινές πυροβολαρχίες φτάνει στη βόρεια πτέρυγα, στην περιοχή του Μουσουμάνε, και η βουλγαρική επίθεση αποκρούεται."
+     "desc_en": "At about 15:00 on 9 July a Serbian battalion with two field batteries arrives at the northern wing, in the area of Musumane, and the Bulgarian attack is repulsed."
     },
     {
      "unit": "bg_beloopal",
@@ -2219,7 +2221,7 @@
        43.7
       ]
      ],
-     "desc_el": "Οι πολιτοφύλακες του Μπελογκράντσικ, που είχαν σκορπίσει στην έφοδο, φεύγουν βορειοανατολικά· μερικοί τραβούν προς το Λομ και αφοπλίζονται από τους Ρουμάνους."
+     "desc_en": "The Belogradchik militiamen, who had scattered in the assault, flee north-eastwards; some make for Lom and are disarmed by the Romanians."
     },
     {
      "unit": "bg_17",
@@ -2235,7 +2237,7 @@
        43.725
       ]
      ],
-     "desc_el": "Τη νύχτα, με βαριές απώλειες και σχεδόν χωρίς βλήματα, το τάγμα του 17ου αφήνει το Μπελογκράντσικ και τα πυροβόλα του και τραβά βόρεια προς το Βιδίνιο."
+     "desc_en": "During the night, with heavy losses and almost out of shells, the battalion of the 17th abandons Belogradchik and its guns and makes north towards Vidin."
     }
    ],
    "lines": [
@@ -2341,14 +2343,14 @@
   },
   {
    "date_os": "1913-07-10",
-   "time_el": "9 Ιουλίου – νύχτα 9 προς 10 Ιουλίου",
-   "title_el": "Το Μπελογκράντσικ εγκαταλείπεται",
-   "text_el": "Η φρουρά του Μπελογκράντσικ, με βαριές απώλειες και σχεδόν χωρίς βλήματα, είχε εκμεταλλευτεί τη νύχτα για να υποχωρήσει προς το Βιδίνιο, αφήνοντας όλα τα πυροβόλα της. Η υποχώρηση έγινε άτακτη: μερικοί πολιτοφύλακες σκόρπισαν, άλλοι τράβηξαν προς το Λομ και αφοπλίστηκαν από τους Ρουμάνους. Στις 9 Ιουλίου η δεξιά σερβική φάλαγγα μπήκε στην άδεια πόλη, άφησε εκεί ένα σύνταγμα και έσπευσε προς το Βιδίνιο· το 3ο Υπεράριθμο γύρισε στο Πιρότ. Το σερβικό ιππικό έκοψε τις χερσαίες συγκοινωνίες του Βιδινίου με την υπόλοιπη Βουλγαρία. Τη νύχτα της 9ης προς 10η μπήκαν στο φρούριο ένα τάγμα του 17ου Συντάγματος Ντοροστόλ, δύο λόχοι του 31ου, το Τάγμα πολιτοφυλακής Βιδινίου, μία ορειβατική πυροβολαρχία, μια ομάδα τηλεγράφου και 17 ιππείς.",
+   "time_en": "9 July – night of 9–10 July",
+   "title_en": "Belogradchik is abandoned",
+   "text_en": "The garrison of Belogradchik, with heavy losses and almost out of shells, had used the night to withdraw towards Vidin, leaving all its guns behind. The withdrawal was disorderly: some militiamen scattered, others made for Lom and were disarmed by the Romanians. On 9 July the right Serbian column entered the empty town, left one regiment there and hurried towards Vidin; the 3rd Supernumerary returned to Pirot. The Serbian cavalry cut Vidin's overland communications with the rest of Bulgaria. On the night of 9–10 July there entered the fortress one battalion of the 17th Dorostol Regiment, two companies of the 31st, the Vidin Militia Battalion, one mountain battery, a telegraph section and 17 horsemen.",
    "units": [
     {
      "id": "bg_hq",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο Μαρίνοφ",
+     "name_en": "Marinov's HQ",
      "type": "hq",
      "echelon": "fort",
      "at": "vidin_fortress",
@@ -2357,7 +2359,7 @@
     {
      "id": "bg_fortart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "name_en": "Vidin fortress artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "vidin",
@@ -2366,7 +2368,7 @@
     {
      "id": "bg_babavida",
      "side": "bulgarian",
-     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "name_en": "Baba Vida (obs. post)",
      "type": "fort",
      "echelon": "fort",
      "at": "baba_vida",
@@ -2375,7 +2377,7 @@
     {
      "id": "bg_novoselo",
      "side": "bulgarian",
-     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "name_en": "Novoseltsi earthwork",
      "type": "fort",
      "echelon": "fort",
      "at": "novoseltsi",
@@ -2384,7 +2386,7 @@
     {
      "id": "bg_smardan",
      "side": "bulgarian",
-     "name_el": "Θέσεις Σμάρνταν",
+     "name_en": "Smardan positions",
      "type": "fort",
      "echelon": "fort",
      "at": "smardan",
@@ -2393,7 +2395,7 @@
     {
      "id": "bg_tatar",
      "side": "bulgarian",
-     "name_el": "Οχυρό Ταταρτζίκ",
+     "name_en": "Tatarjik fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tatardzhik",
@@ -2402,7 +2404,7 @@
     {
      "id": "bg_1opal",
      "side": "bulgarian",
-     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "name_en": "1st Militia Bn (Manov)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vidin",
@@ -2411,7 +2413,7 @@
     {
      "id": "bg_17",
      "side": "bulgarian",
-     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "name_en": "Bn, 17th Dorostol Regt",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.858,
@@ -2421,7 +2423,7 @@
     {
      "id": "bg_31",
      "side": "bulgarian",
-     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "name_en": "2 coys, 31st Regiment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.866,
@@ -2431,7 +2433,7 @@
     {
      "id": "bg_vidopal",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "name_en": "Vidin Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.85,
@@ -2441,7 +2443,7 @@
     {
      "id": "bg_mtn",
      "side": "bulgarian",
-     "name_el": "Ορειβατική πυροβολαρχία",
+     "name_en": "Mountain battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.862,
@@ -2451,7 +2453,7 @@
     {
      "id": "sr_hq",
      "side": "serbian",
-     "name_el": "Στρατηγείο Στρατιάς Τίμοκ",
+     "name_en": "Timok Army HQ",
      "type": "hq",
      "echelon": "army",
      "at": "kula",
@@ -2460,7 +2462,7 @@
     {
      "id": "sr_belo",
      "side": "serbian",
-     "name_el": "Φρουρά Μπελογκράντσικ (1 σύνταγμα)",
+     "name_en": "Belogradchik garrison (1 regt)",
      "type": "infantry",
      "echelon": "regiment",
      "at": "belogradchik",
@@ -2469,7 +2471,7 @@
     {
      "id": "sr_rcol",
      "side": "serbian",
-     "name_el": "Δεξιά φάλαγγα (2 συντάγματα Γ΄ κλ.)",
+     "name_en": "Right column (2 3rd-ban)",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.722,
@@ -2479,7 +2481,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "name_en": "Right col. guns (6 bty)",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.71,
@@ -2489,7 +2491,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Ιππικό (2 ίλες)",
+     "name_en": "Cavalry (2 sqns)",
      "type": "cavalry",
      "echelon": "detachment",
      "lon": 22.8,
@@ -2499,7 +2501,7 @@
     {
      "id": "sr_3pr",
      "side": "serbian",
-     "name_el": "3ο Υπεράριθμο Σύνταγμα",
+     "name_en": "3rd Supernumerary Regt",
      "type": "infantry",
      "echelon": "regiment",
      "at": "chuprene",
@@ -2508,7 +2510,7 @@
     {
      "id": "sr_r7",
      "side": "serbian",
-     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "name_en": "7th 3rd-ban (Ristić)",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.737,
@@ -2518,7 +2520,7 @@
     {
      "id": "sr_r7bty",
      "side": "serbian",
-     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "name_en": "7th Regt field battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.726,
@@ -2528,7 +2530,7 @@
     {
      "id": "sr_how",
      "side": "serbian",
-     "name_el": "Οβιδοβόλος πυροβολαρχία",
+     "name_en": "Howitzer battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.722,
@@ -2538,7 +2540,7 @@
     {
      "id": "sr_1komb",
      "side": "serbian",
-     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "name_en": "Bn, 1st Comp. 3rd-ban",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.75,
@@ -2548,7 +2550,7 @@
     {
      "id": "sr_negotin",
      "side": "serbian",
-     "name_el": "Απόσπασμα Νεγκότιν",
+     "name_en": "Negotin Detachment",
      "type": "infantry",
      "echelon": "detachment",
      "at": "bregovo",
@@ -2578,7 +2580,7 @@
        43.978
       ]
      ],
-     "desc_el": "Το τάγμα του 17ου φτάνει μέσω Ντουνάβτσι στο Βιδίνιο και μπαίνει στο φρούριο τη νύχτα της 9ης προς 10η Ιουλίου, μαζί με τους λόχους του 31ου, το τάγμα πολιτοφυλακής και την ορειβατική πυροβολαρχία."
+     "desc_en": "The battalion of the 17th reaches Vidin by way of Dunavtsi and enters the fortress on the night of 9–10 July, together with the companies of the 31st, the militia battalion and the mountain battery."
     },
     {
      "unit": "sr_rcol",
@@ -2598,7 +2600,7 @@
        43.83
       ]
      ],
-     "desc_el": "Στις 9 Ιουλίου η δεξιά φάλαγγα μπαίνει στο άδειο Μπελογκράντσικ, αφήνει εκεί ένα σύνταγμα και με τα άλλα δύο σπεύδει μέσω Ράμπισας και Γκράμαντας προς το Βιδίνιο."
+     "desc_en": "On 9 July the right column enters the empty Belogradchik, leaves one regiment there and with the other two hurries by way of Rabisha and Gramada towards Vidin."
     },
     {
      "unit": "sr_cav",
@@ -2618,7 +2620,7 @@
        43.9
       ]
      ],
-     "desc_el": "Το σερβικό ιππικό προχωρεί από τη Γκράμαντα προς το Ντουνάβτσι και κόβει τις χερσαίες συγκοινωνίες του Βιδινίου με την υπόλοιπη Βουλγαρία."
+     "desc_en": "The Serbian cavalry advances from Gramada towards Dunavtsi and cuts Vidin's overland communications with the rest of Bulgaria."
     },
     {
      "unit": "sr_3pr",
@@ -2628,7 +2630,7 @@
       "belogradchik",
       "chuprene"
      ],
-     "desc_el": "Μετά την πτώση της πόλης το 3ο Υπεράριθμο Σύνταγμα γυρίζει από το Μπελογκράντσικ μέσω Τσούπρενε στο Πιρότ."
+     "desc_en": "After the fall of the town the 3rd Supernumerary Regiment returns from Belogradchik by way of Chuprene to Pirot."
     },
     {
      "unit": "sr_negotin",
@@ -2644,7 +2646,7 @@
        44.1513
       ]
      ],
-     "desc_el": "Το Απόσπασμα Νεγκότιν περνά στη Βουλγαρία από το Μπρέγκοβο, για να κλείσει το Βιδίνιο από τον βορρά."
+     "desc_en": "The Negotin Detachment crosses into Bulgaria from Bregovo, to close off Vidin from the north."
     }
    ],
    "lines": [
@@ -2727,13 +2729,13 @@
   },
   {
    "date_os": "1913-07-12",
-   "title_el": "Ο κλοιός κλείνει",
-   "text_el": "Ως τις 12 Ιουλίου 21 σερβικά τάγματα με 54 πυροβόλα είχαν φτάσει σε μια γραμμή που ξεκινούσε από τον Δούναβη στις εκβολές του Βίντμπολ, περνούσε από τη Μπέλα Ράντα και ξανάβγαινε στον Δούναβη βόρεια της πόλης· το Βιδίνιο ήταν πια περικυκλωμένο. Η κύρια βουλγαρική γραμμή, 3–4 χλμ. μπροστά από το παλιό φρούριο, ήταν καλά οχυρωμένη και ακουμπούσε με τα δύο άκρα της στον Δούναβη· στη δύση την κρατούσε ο τομέας του Νοβοσέλτσι, στον νότο το οχυρό Ταταρτζίκ. Ο Μαρίνοφ άνοιξε τα νερά του Δούναβη στις τάφρους του φρουρίου· ξεχείλισαν και πλημμύρισαν τον κάμπο, κυρίως στον νότιο τομέα, σταματώντας τους Σέρβους μερικά χιλιόμετρα έξω από την πόλη. Οι Σέρβοι υπολόγιζαν τη φρουρά σε 4.200 άνδρες με πάνω από 50 πυροβόλα· βουλγαρικές πηγές δίνουν 5.727, τα δύο τρίτα εθελοντές και τραυματίες.",
+   "title_en": "The ring closes",
+   "text_en": "By 12 July 21 Serbian battalions with 54 guns had reached a line that started from the Danube at the mouth of the Vidbol, passed through Bela Rada and came out on the Danube again north of the town; Vidin was now surrounded. The main Bulgarian line, 3–4 km in front of the old fortress, was well fortified and rested with both ends on the Danube; in the west it was held by the Novoseltsi sector, in the south by the Tatarjik fort. Marinov let the waters of the Danube into the fortress moats; they overflowed and flooded the plain, chiefly in the southern sector, stopping the Serbs a few kilometres outside the town. The Serbs estimated the garrison at 4,200 men with more than 50 guns; Bulgarian sources give 5,727, two thirds of them volunteers and wounded.",
    "units": [
     {
      "id": "bg_hq",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο Μαρίνοφ",
+     "name_en": "Marinov's HQ",
      "type": "hq",
      "echelon": "fort",
      "at": "vidin_fortress",
@@ -2742,7 +2744,7 @@
     {
      "id": "bg_fortart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "name_en": "Vidin fortress artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "vidin",
@@ -2751,7 +2753,7 @@
     {
      "id": "bg_babavida",
      "side": "bulgarian",
-     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "name_en": "Baba Vida (obs. post)",
      "type": "fort",
      "echelon": "fort",
      "at": "baba_vida",
@@ -2760,7 +2762,7 @@
     {
      "id": "bg_novoselo",
      "side": "bulgarian",
-     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "name_en": "Novoseltsi earthwork",
      "type": "fort",
      "echelon": "fort",
      "at": "novoseltsi",
@@ -2769,7 +2771,7 @@
     {
      "id": "bg_smardan",
      "side": "bulgarian",
-     "name_el": "Θέσεις Σμάρνταν",
+     "name_en": "Smardan positions",
      "type": "fort",
      "echelon": "fort",
      "at": "smardan",
@@ -2778,7 +2780,7 @@
     {
      "id": "bg_tatar",
      "side": "bulgarian",
-     "name_el": "Οχυρό Ταταρτζίκ",
+     "name_en": "Tatarjik fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tatardzhik",
@@ -2787,7 +2789,7 @@
     {
      "id": "bg_1opal",
      "side": "bulgarian",
-     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "name_en": "1st Militia Bn (Manov)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vidin",
@@ -2796,7 +2798,7 @@
     {
      "id": "bg_17",
      "side": "bulgarian",
-     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "name_en": "Bn, 17th Dorostol Regt",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.86,
@@ -2806,7 +2808,7 @@
     {
      "id": "bg_31",
      "side": "bulgarian",
-     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "name_en": "2 coys, 31st Regiment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.864,
@@ -2816,7 +2818,7 @@
     {
      "id": "bg_vidopal",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "name_en": "Vidin Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.858,
@@ -2826,7 +2828,7 @@
     {
      "id": "bg_mtn",
      "side": "bulgarian",
-     "name_el": "Ορειβατική πυροβολαρχία",
+     "name_en": "Mountain battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.868,
@@ -2836,7 +2838,7 @@
     {
      "id": "bg_ruse",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Ρούσε",
+     "name_en": "Ruse Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.885,
@@ -2846,7 +2848,7 @@
     {
      "id": "sr_r7",
      "side": "serbian",
-     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "name_en": "7th 3rd-ban (Ristić)",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.77,
@@ -2856,7 +2858,7 @@
     {
      "id": "sr_1komb",
      "side": "serbian",
-     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "name_en": "Bn, 1st Comp. 3rd-ban",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.772,
@@ -2866,7 +2868,7 @@
     {
      "id": "sr_rcol",
      "side": "serbian",
-     "name_el": "Δεξιά φάλαγγα (2 συντάγματα Γ΄ κλ.)",
+     "name_en": "Right column (2 3rd-ban)",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.765,
@@ -2876,7 +2878,7 @@
     {
      "id": "sr_r7bty",
      "side": "serbian",
-     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "name_en": "7th Regt field battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.752,
@@ -2886,7 +2888,7 @@
     {
      "id": "sr_how",
      "side": "serbian",
-     "name_el": "Οβιδοβόλος πυροβολαρχία",
+     "name_en": "Howitzer battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.756,
@@ -2896,7 +2898,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "name_en": "Right col. guns (6 bty)",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.762,
@@ -2906,7 +2908,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Ιππικό (2 ίλες)",
+     "name_en": "Cavalry (2 sqns)",
      "type": "cavalry",
      "echelon": "detachment",
      "lon": 22.8,
@@ -2916,7 +2918,7 @@
     {
      "id": "sr_negotin",
      "side": "serbian",
-     "name_el": "Απόσπασμα Νεγκότιν",
+     "name_en": "Negotin Detachment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.866,
@@ -2926,7 +2928,7 @@
     {
      "id": "sr_belo",
      "side": "serbian",
-     "name_el": "Φρουρά Μπελογκράντσικ (1 σύνταγμα)",
+     "name_en": "Belogradchik garrison (1 regt)",
      "type": "infantry",
      "echelon": "regiment",
      "at": "belogradchik",
@@ -2952,7 +2954,7 @@
        44.012
       ]
      ],
-     "desc_el": "Η δεξιά φάλαγγα φτάνει από τη Γκράμαντα μέσω Βόινιτσας στο Μουσουμάνε, στη δυτική πλευρά του κλοιού, που ως τις 12 Ιουλίου κλείνει γύρω από το Βιδίνιο."
+     "desc_en": "The right column arrives from Gramada by way of Voynitsa at Musumane, on the western side of the ring, which by 12 July closes around Vidin."
     },
     {
      "unit": "sr_negotin",
@@ -2972,7 +2974,7 @@
        44.08
       ]
      ],
-     "desc_el": "Το Απόσπασμα Νεγκότιν κατεβαίνει από το Μπρέγκοβο στο Νεγκοβάνοβτσι και κλείνει τον κλοιό από τον βορρά, ως τον Δούναβη."
+     "desc_en": "The Negotin Detachment comes down from Bregovo to Negovanovtsi and closes the ring from the north, as far as the Danube."
     }
    ],
    "lines": [
@@ -3105,13 +3107,13 @@
   {
    "date_os": "1913-07-14",
    "time": "12:00",
-   "title_el": "Τελεσίγραφο και βομβαρδισμός",
-   "text_el": "Στις 14 Ιουλίου ο Αράτσιτς έστειλε στον Μαρίνοφ γραπτή πρόταση να του παραδοθούν «στο όνομα της ανθρωπότητας» η πόλη και η φρουρά, με προθεσμία ως τις 12:00· αλλιώς θα βομβάρδιζε το Βιδίνιο. Ο Μαρίνοφ αρνήθηκε· κατά την παράδοση απάντησε ότι τον είχαν μάθει να παίρνει φρούρια, όχι να τα παραδίδει. Ο Αράτσιτς ήθελε να λυγίσει τη φρουρά με το πυροβολικό και να γλιτώσει το πεζικό του. Τα σερβικά πυροβόλα, ανάμεσά τους μια οβιδοβόλος πυροβολαρχία, χτυπούσαν τρεις μέρες τους προμαχώνες και την πόλη, με μικρό αποτέλεσμα και λίγες απώλειες σε στρατιώτες και αμάχους. Κατά τον Μαρίνοφ, από τις 15 Ιουλίου άρχισαν και επιθέσεις στον τομέα του Νοβοσέλτσι, που αποκρούστηκαν όλες. Ο Μαρίνοφ αρνήθηκε συνολικά δύο φορές να παραδοθεί.",
+   "title_en": "Ultimatum and bombardment",
+   "text_en": "On 14 July Aračić sent Marinov a written proposal that the town and garrison surrender to him «in the name of humanity», with a time limit of 12:00; otherwise he would bombard Vidin. Marinov refused; according to tradition he replied that he had been taught to take fortresses, not to surrender them. Aračić wanted to break the garrison with artillery and spare his infantry. The Serbian guns, among them a howitzer battery, pounded the bastions and the town for three days, with little effect and few casualties among soldiers and civilians. According to Marinov, from 15 July attacks also began on the Novoseltsi sector, all of which were repulsed. In all, Marinov twice refused to surrender.",
    "units": [
     {
      "id": "bg_hq",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο Μαρίνοφ",
+     "name_en": "Marinov's HQ",
      "type": "hq",
      "echelon": "fort",
      "at": "vidin_fortress",
@@ -3120,7 +3122,7 @@
     {
      "id": "bg_fortart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "name_en": "Vidin fortress artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "vidin",
@@ -3129,7 +3131,7 @@
     {
      "id": "bg_babavida",
      "side": "bulgarian",
-     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "name_en": "Baba Vida (obs. post)",
      "type": "fort",
      "echelon": "fort",
      "at": "baba_vida",
@@ -3138,7 +3140,7 @@
     {
      "id": "bg_novoselo",
      "side": "bulgarian",
-     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "name_en": "Novoseltsi earthwork",
      "type": "fort",
      "echelon": "fort",
      "at": "novoseltsi",
@@ -3147,7 +3149,7 @@
     {
      "id": "bg_smardan",
      "side": "bulgarian",
-     "name_el": "Θέσεις Σμάρνταν",
+     "name_en": "Smardan positions",
      "type": "fort",
      "echelon": "fort",
      "at": "smardan",
@@ -3156,7 +3158,7 @@
     {
      "id": "bg_tatar",
      "side": "bulgarian",
-     "name_el": "Οχυρό Ταταρτζίκ",
+     "name_en": "Tatarjik fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tatardzhik",
@@ -3165,7 +3167,7 @@
     {
      "id": "bg_1opal",
      "side": "bulgarian",
-     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "name_en": "1st Militia Bn (Manov)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vidin",
@@ -3174,7 +3176,7 @@
     {
      "id": "bg_17",
      "side": "bulgarian",
-     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "name_en": "Bn, 17th Dorostol Regt",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.86,
@@ -3184,7 +3186,7 @@
     {
      "id": "bg_31",
      "side": "bulgarian",
-     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "name_en": "2 coys, 31st Regiment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.864,
@@ -3194,7 +3196,7 @@
     {
      "id": "bg_vidopal",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "name_en": "Vidin Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.858,
@@ -3204,7 +3206,7 @@
     {
      "id": "bg_mtn",
      "side": "bulgarian",
-     "name_el": "Ορειβατική πυροβολαρχία",
+     "name_en": "Mountain battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.868,
@@ -3214,7 +3216,7 @@
     {
      "id": "bg_ruse",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Ρούσε",
+     "name_en": "Ruse Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.885,
@@ -3224,7 +3226,7 @@
     {
      "id": "sr_r7",
      "side": "serbian",
-     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "name_en": "7th 3rd-ban (Ristić)",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.77,
@@ -3234,7 +3236,7 @@
     {
      "id": "sr_1komb",
      "side": "serbian",
-     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "name_en": "Bn, 1st Comp. 3rd-ban",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.772,
@@ -3244,7 +3246,7 @@
     {
      "id": "sr_rcol",
      "side": "serbian",
-     "name_el": "Δεξιά φάλαγγα (2 συντάγματα Γ΄ κλ.)",
+     "name_en": "Right column (2 3rd-ban)",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.765,
@@ -3254,7 +3256,7 @@
     {
      "id": "sr_r7bty",
      "side": "serbian",
-     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "name_en": "7th Regt field battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.752,
@@ -3264,7 +3266,7 @@
     {
      "id": "sr_how",
      "side": "serbian",
-     "name_el": "Οβιδοβόλος πυροβολαρχία",
+     "name_en": "Howitzer battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.756,
@@ -3274,7 +3276,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "name_en": "Right col. guns (6 bty)",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.762,
@@ -3284,7 +3286,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Ιππικό (2 ίλες)",
+     "name_en": "Cavalry (2 sqns)",
      "type": "cavalry",
      "echelon": "detachment",
      "lon": 22.8,
@@ -3294,7 +3296,7 @@
     {
      "id": "sr_negotin",
      "side": "serbian",
-     "name_el": "Απόσπασμα Νεγκότιν",
+     "name_en": "Negotin Detachment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.866,
@@ -3304,7 +3306,7 @@
     {
      "id": "sr_belo",
      "side": "serbian",
-     "name_el": "Φρουρά Μπελογκράντσικ (1 σύνταγμα)",
+     "name_en": "Belogradchik garrison (1 regt)",
      "type": "infantry",
      "echelon": "regiment",
      "at": "belogradchik",
@@ -3326,7 +3328,7 @@
        43.984
       ]
      ],
-     "desc_el": "Κατά τον Μαρίνοφ, από τις 15 Ιουλίου οι Σέρβοι της Μπέλα Ράντα χτυπούν τον τομέα του Νοβοσέλτσι· όλες οι επιθέσεις αποκρούονται."
+     "desc_en": "According to Marinov, from 15 July the Serbs at Bela Rada strike the Novoseltsi sector; all the attacks are repulsed."
     }
    ],
    "lines": [
@@ -3459,13 +3461,13 @@
   {
    "date_os": "1913-07-17",
    "time": "13:00",
-   "title_el": "Η γενική έφοδος στον δυτικό τομέα",
-   "text_el": "Το πρωί της 17ης Ιουλίου η σερβική Ανώτατη Διοίκηση διέταξε τον Αράτσιτς να επισπεύσει την κατάληψη, γιατί είχε πληροφορίες ότι οι Βούλγαροι σκόπευαν να παραδώσουν το Βιδίνιο στους Ρουμάνους. Στις 13:00, ύστερα από προπαρασκευή πυροβολικού, το σερβικό πεζικό εξόρμησε κατά του δυτικού τομέα, ανάμεσα στο Νοβοσέλτσι και το Σμάρνταν. Το δέχτηκαν πυκνά πυρά πυροβολικού, πολυβόλων και τυφεκίων· καθηλώθηκε ή γύρισε στις αφετηρίες του. Και δεύτερη έφοδος σε όλο το μέτωπο απέτυχε, αν και σε μερικά σημεία έφτασαν στη λόγχη. Επειδή ο πλημμυρισμένος νότος κρατιόταν εύκολα, ο Μαρίνοφ μετέφερε δυνάμεις στον απειλούμενο τομέα. Κατά την αναφορά του, στις επιθέσεις αυτών των ημερών οι Σέρβοι έριξαν περίπου τρία συντάγματα με 28–30 πυροβόλα.",
+   "title_en": "The general assault on the western sector",
+   "text_en": "On the morning of 17 July the Serbian Supreme Command ordered Aračić to hasten the capture, because it had information that the Bulgarians intended to hand Vidin over to the Romanians. At 13:00, after an artillery preparation, the Serbian infantry charged the western sector, between Novoseltsi and Smardan. It was met by heavy artillery, machine-gun and rifle fire; it was pinned down or returned to its starting positions. A second assault along the whole front also failed, although at some points they got to the bayonet. Since the flooded south was easily held, Marinov moved forces to the threatened sector. According to his report, in the attacks of these days the Serbs threw in about three regiments with 28–30 guns.",
    "units": [
     {
      "id": "bg_hq",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο Μαρίνοφ",
+     "name_en": "Marinov's HQ",
      "type": "hq",
      "echelon": "fort",
      "at": "vidin_fortress",
@@ -3474,7 +3476,7 @@
     {
      "id": "bg_fortart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "name_en": "Vidin fortress artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "vidin",
@@ -3483,7 +3485,7 @@
     {
      "id": "bg_babavida",
      "side": "bulgarian",
-     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "name_en": "Baba Vida (obs. post)",
      "type": "fort",
      "echelon": "fort",
      "at": "baba_vida",
@@ -3492,7 +3494,7 @@
     {
      "id": "bg_novoselo",
      "side": "bulgarian",
-     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "name_en": "Novoseltsi earthwork",
      "type": "fort",
      "echelon": "fort",
      "at": "novoseltsi",
@@ -3501,7 +3503,7 @@
     {
      "id": "bg_smardan",
      "side": "bulgarian",
-     "name_el": "Θέσεις Σμάρνταν",
+     "name_en": "Smardan positions",
      "type": "fort",
      "echelon": "fort",
      "at": "smardan",
@@ -3510,7 +3512,7 @@
     {
      "id": "bg_tatar",
      "side": "bulgarian",
-     "name_el": "Οχυρό Ταταρτζίκ",
+     "name_en": "Tatarjik fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tatardzhik",
@@ -3519,7 +3521,7 @@
     {
      "id": "bg_1opal",
      "side": "bulgarian",
-     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "name_en": "1st Militia Bn (Manov)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vidin",
@@ -3528,7 +3530,7 @@
     {
      "id": "bg_17",
      "side": "bulgarian",
-     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "name_en": "Bn, 17th Dorostol Regt",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.829,
@@ -3538,7 +3540,7 @@
     {
      "id": "bg_31",
      "side": "bulgarian",
-     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "name_en": "2 coys, 31st Regiment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.833,
@@ -3548,7 +3550,7 @@
     {
      "id": "bg_vidopal",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "name_en": "Vidin Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.83,
@@ -3558,7 +3560,7 @@
     {
      "id": "bg_mtn",
      "side": "bulgarian",
-     "name_el": "Ορειβατική πυροβολαρχία",
+     "name_en": "Mountain battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.842,
@@ -3568,7 +3570,7 @@
     {
      "id": "bg_ruse",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Ρούσε",
+     "name_en": "Ruse Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.885,
@@ -3578,7 +3580,7 @@
     {
      "id": "sr_r7",
      "side": "serbian",
-     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "name_en": "7th 3rd-ban (Ristić)",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.795,
@@ -3588,7 +3590,7 @@
     {
      "id": "sr_1komb",
      "side": "serbian",
-     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "name_en": "Bn, 1st Comp. 3rd-ban",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.8,
@@ -3598,7 +3600,7 @@
     {
      "id": "sr_rcol",
      "side": "serbian",
-     "name_el": "Δεξιά φάλαγγα (2 συντάγματα Γ΄ κλ.)",
+     "name_en": "Right column (2 3rd-ban)",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.797,
@@ -3608,7 +3610,7 @@
     {
      "id": "sr_r7bty",
      "side": "serbian",
-     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "name_en": "7th Regt field battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.752,
@@ -3618,7 +3620,7 @@
     {
      "id": "sr_how",
      "side": "serbian",
-     "name_el": "Οβιδοβόλος πυροβολαρχία",
+     "name_en": "Howitzer battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.756,
@@ -3628,7 +3630,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "name_en": "Right col. guns (6 bty)",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.762,
@@ -3638,7 +3640,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Ιππικό (2 ίλες)",
+     "name_en": "Cavalry (2 sqns)",
      "type": "cavalry",
      "echelon": "detachment",
      "lon": 22.8,
@@ -3648,7 +3650,7 @@
     {
      "id": "sr_negotin",
      "side": "serbian",
-     "name_el": "Απόσπασμα Νεγκότιν",
+     "name_en": "Negotin Detachment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.868,
@@ -3658,7 +3660,7 @@
     {
      "id": "sr_belo",
      "side": "serbian",
-     "name_el": "Φρουρά Μπελογκράντσικ (1 σύνταγμα)",
+     "name_en": "Belogradchik garrison (1 regt)",
      "type": "infantry",
      "echelon": "regiment",
      "at": "belogradchik",
@@ -3674,7 +3676,7 @@
       "bela_rada",
       "novoseltsi"
      ],
-     "desc_el": "Στις 13:00 της 17ης Ιουλίου, μετά από προπαρασκευή πυροβολικού, το 7ο Σύνταγμα εξορμά από τη Μπέλα Ράντα κατά του Νοβοσέλτσι· τα πυκνά πυρά το καθηλώνουν."
+     "desc_en": "At 13:00 on 17 July, after an artillery preparation, the 7th Regiment charges from Bela Rada against Novoseltsi; the heavy fire pins it down."
     },
     {
      "unit": "sr_1komb",
@@ -3694,7 +3696,7 @@
        43.978
       ]
      ],
-     "desc_el": "Το τάγμα του 1ου Μικτού Συντάγματος εξορμά μαζί με το 7ο κατά του Νοβοσέλτσι και γυρίζει με αυτό στις αφετηρίες."
+     "desc_en": "The battalion of the 1st Composite Regiment charges together with the 7th against Novoseltsi and returns with it to the starting positions."
     },
     {
      "unit": "sr_rcol",
@@ -3714,7 +3716,7 @@
        44.0303
       ]
      ],
-     "desc_el": "Η δεξιά φάλαγγα χτυπά από το Μουσουμάνε μέσω Ντινκόβιτσας το Σμάρνταν· και η δεύτερη έφοδος αποτυγχάνει, αν και σε μερικά σημεία φτάνει στη λόγχη."
+     "desc_en": "The right column strikes from Musumane by way of Dinkovitsa at Smardan; the second assault also fails, although at some points it gets to the bayonet."
     },
     {
      "unit": "sr_negotin",
@@ -3734,7 +3736,7 @@
        44.044
       ]
      ],
-     "desc_el": "Στον βορρά το Απόσπασμα Νεγκότιν προχωρεί από το Νεγκοβάνοβτσι προς το Καπιτάνοβτσι και αποκρούεται, όπως σε όλο το μέτωπο."
+     "desc_en": "In the north the Negotin Detachment advances from Negovanovtsi towards Kapitanovtsi and is repulsed, as along the whole front."
     },
     {
      "unit": "bg_17",
@@ -3750,7 +3752,7 @@
        43.993
       ]
      ],
-     "desc_el": "Ο Μαρίνοφ μεταφέρει δυνάμεις στον απειλούμενο δυτικό τομέα· ο χάρτης δείχνει το τάγμα του 17ου να πηγαίνει από την πόλη στο Νοβοσέλτσι (οι πηγές δεν ονομάζουν τις μονάδες)."
+     "desc_en": "Marinov moves forces to the threatened western sector; the map shows the battalion of the 17th going from the town to Novoseltsi (the sources do not name the units)."
     },
     {
      "unit": "bg_31",
@@ -3766,7 +3768,7 @@
        44.02
       ]
      ],
-     "desc_el": "Οι δύο λόχοι του 31ου βγαίνουν από την πόλη και ενισχύουν τις θέσεις του Σμάρνταν (σχηματικά: οι πηγές δεν ονομάζουν τις μονάδες που μετακινήθηκαν)."
+     "desc_en": "The two companies of the 31st come out of the town and reinforce the Smardan positions (schematically: the sources do not name the units that were moved)."
     },
     {
      "unit": "bg_vidopal",
@@ -3782,7 +3784,7 @@
        43.976
       ]
      ],
-     "desc_el": "Από τον πλημμυρισμένο νότο, που κρατιέται εύκολα, το Τάγμα πολιτοφυλακής Βιδινίου μεταφέρεται στον τομέα του Νοβοσέλτσι (σχηματικά)."
+     "desc_en": "From the flooded south, which is easily held, the Vidin Militia Battalion is moved to the Novoseltsi sector (schematically)."
     }
    ],
    "lines": [
@@ -3915,14 +3917,14 @@
   {
    "date_os": "1913-07-18",
    "time": "12:00",
-   "time_el": "πρωί – 15:00",
-   "title_el": "Η ανακωχή: το Βιδίνιο δεν πέφτει",
-   "text_el": "Στις 18 Ιουλίου οι Σέρβοι ξανάρχισαν τον βομβαρδισμό. Ύστερα από δύο ώρες, τη στιγμή που το πεζικό ετοιμαζόταν να επιτεθεί, έφτασε τηλεγράφημα: η Διάσκεψη του Βουκουρεστίου αποφάσισε πενθήμερη ανακωχή από τις 12:00. Ο Αράτσιτς διέταξε να σταματήσουν όλοι ως τις 12:00 και να μείνουν στις θέσεις τους· μόνο το Απόσπασμα Νεγκότιν, που δεν πήρε εγκαίρως τη διαταγή, πολέμησε ως τις 15:00. Στον βορρά μια τελευταία σερβική επίθεση αποκρούστηκε με αντεπίθεση του Τάγματος πολιτοφυλακής του Ρούσε. Την ίδια μέρα δύο Ρουμάνοι αξιωματικοί πέρασαν με βάρκα από το Καλαφάτ με λευκή σημαία. Το Βιδίνιο δεν έπεσε. Κατά τον Μαρίνοφ, η φρουρά είχε 45 νεκρούς, 328 τραυματίες, 70 κλονισμένους και 23 αγνοούμενους· της έμεναν 52 πυροβόλα με 19.819 βλήματα. Μετά τη Συνθήκη του Βουκουρεστίου οι Σέρβοι αποσύρθηκαν.",
+   "time_en": "morning – 15:00",
+   "title_en": "The armistice: Vidin does not fall",
+   "text_en": "On 18 July the Serbs resumed the bombardment. After two hours, at the moment when the infantry was preparing to attack, a telegram arrived: the Bucharest Conference had decided on a five-day armistice from 12:00. Aračić ordered everyone to stop by 12:00 and remain in their positions; only the Negotin Detachment, which did not receive the order in time, fought until 15:00. In the north a last Serbian attack was repulsed by a counter-attack of the Ruse Militia Battalion. The same day two Romanian officers crossed by boat from Calafat under a white flag. Vidin did not fall. According to Marinov, the garrison had 45 killed, 328 wounded, 70 shell-shocked and 23 missing; it had 52 guns left with 19,819 shells. After the Treaty of Bucharest the Serbs withdrew.",
    "units": [
     {
      "id": "bg_hq",
      "side": "bulgarian",
-     "name_el": "Στρατηγείο Μαρίνοφ",
+     "name_en": "Marinov's HQ",
      "type": "hq",
      "echelon": "fort",
      "at": "vidin_fortress",
@@ -3931,7 +3933,7 @@
     {
      "id": "bg_fortart",
      "side": "bulgarian",
-     "name_el": "Πυροβολικό φρουρίου Βιδινίου",
+     "name_en": "Vidin fortress artillery",
      "type": "artillery",
      "echelon": "group",
      "at": "vidin",
@@ -3940,7 +3942,7 @@
     {
      "id": "bg_babavida",
      "side": "bulgarian",
-     "name_el": "Μπάμπα Βίντα (παρατηρητήριο)",
+     "name_en": "Baba Vida (obs. post)",
      "type": "fort",
      "echelon": "fort",
      "at": "baba_vida",
@@ -3949,7 +3951,7 @@
     {
      "id": "bg_novoselo",
      "side": "bulgarian",
-     "name_el": "Οχύρωμα Νοβοσέλτσι",
+     "name_en": "Novoseltsi earthwork",
      "type": "fort",
      "echelon": "fort",
      "at": "novoseltsi",
@@ -3958,7 +3960,7 @@
     {
      "id": "bg_smardan",
      "side": "bulgarian",
-     "name_el": "Θέσεις Σμάρνταν",
+     "name_en": "Smardan positions",
      "type": "fort",
      "echelon": "fort",
      "at": "smardan",
@@ -3967,7 +3969,7 @@
     {
      "id": "bg_tatar",
      "side": "bulgarian",
-     "name_el": "Οχυρό Ταταρτζίκ",
+     "name_en": "Tatarjik fort",
      "type": "fort",
      "echelon": "fort",
      "at": "tatardzhik",
@@ -3976,7 +3978,7 @@
     {
      "id": "bg_1opal",
      "side": "bulgarian",
-     "name_el": "1ο Τάγμα πολιτοφυλακής (Μάνοφ)",
+     "name_en": "1st Militia Bn (Manov)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vidin",
@@ -3985,7 +3987,7 @@
     {
      "id": "bg_17",
      "side": "bulgarian",
-     "name_el": "Τάγμα 17ου Συντ. Ντοροστόλ",
+     "name_en": "Bn, 17th Dorostol Regt",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.829,
@@ -3995,7 +3997,7 @@
     {
      "id": "bg_31",
      "side": "bulgarian",
-     "name_el": "2 λόχοι 31ου Συντάγματος",
+     "name_en": "2 coys, 31st Regiment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.833,
@@ -4005,7 +4007,7 @@
     {
      "id": "bg_vidopal",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Βιδινίου",
+     "name_en": "Vidin Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.83,
@@ -4015,7 +4017,7 @@
     {
      "id": "bg_mtn",
      "side": "bulgarian",
-     "name_el": "Ορειβατική πυροβολαρχία",
+     "name_en": "Mountain battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.842,
@@ -4025,7 +4027,7 @@
     {
      "id": "bg_ruse",
      "side": "bulgarian",
-     "name_el": "Τάγμα πολιτοφυλακής Ρούσε",
+     "name_en": "Ruse Militia Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.878,
@@ -4035,7 +4037,7 @@
     {
      "id": "sr_r7",
      "side": "serbian",
-     "name_el": "7ο Σύνταγμα Γ΄ κλήσης (Ρίστιτς)",
+     "name_en": "7th 3rd-ban (Ristić)",
      "type": "infantry",
      "echelon": "regiment",
      "lon": 22.77,
@@ -4045,7 +4047,7 @@
     {
      "id": "sr_1komb",
      "side": "serbian",
-     "name_el": "Τάγμα 1ου Μικτού Συντ. Γ΄ κλ.",
+     "name_en": "Bn, 1st Comp. 3rd-ban",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 22.772,
@@ -4055,7 +4057,7 @@
     {
      "id": "sr_rcol",
      "side": "serbian",
-     "name_el": "Δεξιά φάλαγγα (2 συντάγματα Γ΄ κλ.)",
+     "name_en": "Right column (2 3rd-ban)",
      "type": "infantry",
      "echelon": "brigade",
      "lon": 22.765,
@@ -4065,7 +4067,7 @@
     {
      "id": "sr_r7bty",
      "side": "serbian",
-     "name_el": "Πεδινή πυροβολαρχία 7ου Συντ.",
+     "name_en": "7th Regt field battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.752,
@@ -4075,7 +4077,7 @@
     {
      "id": "sr_how",
      "side": "serbian",
-     "name_el": "Οβιδοβόλος πυροβολαρχία",
+     "name_en": "Howitzer battery",
      "type": "artillery",
      "echelon": "battalion",
      "lon": 22.756,
@@ -4085,7 +4087,7 @@
     {
      "id": "sr_art",
      "side": "serbian",
-     "name_el": "Πυροβολικό δεξιάς φάλαγγας (6 πυροβ.)",
+     "name_en": "Right col. guns (6 bty)",
      "type": "artillery",
      "echelon": "group",
      "lon": 22.762,
@@ -4095,7 +4097,7 @@
     {
      "id": "sr_cav",
      "side": "serbian",
-     "name_el": "Ιππικό (2 ίλες)",
+     "name_en": "Cavalry (2 sqns)",
      "type": "cavalry",
      "echelon": "detachment",
      "lon": 22.8,
@@ -4105,7 +4107,7 @@
     {
      "id": "sr_negotin",
      "side": "serbian",
-     "name_el": "Απόσπασμα Νεγκότιν",
+     "name_en": "Negotin Detachment",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 22.868,
@@ -4115,7 +4117,7 @@
     {
      "id": "sr_belo",
      "side": "serbian",
-     "name_el": "Φρουρά Μπελογκράντσικ (1 σύνταγμα)",
+     "name_en": "Belogradchik garrison (1 regt)",
      "type": "infantry",
      "echelon": "regiment",
      "at": "belogradchik",
@@ -4141,7 +4143,7 @@
        44.066
       ]
      ],
-     "desc_el": "Στις 18 Ιουλίου, στον βορρά, το Τάγμα πολιτοφυλακής του Ρούσε αντεπιτίθεται από το Καπιτάνοβτσι και αποκρούει την τελευταία σερβική επίθεση."
+     "desc_en": "On 18 July, in the north, the Ruse Militia Battalion counter-attacks from Kapitanovtsi and repulses the last Serbian attack."
     },
     {
      "unit": "sr_negotin",
@@ -4161,7 +4163,7 @@
        44.0887
       ]
      ],
-     "desc_el": "Το Απόσπασμα Νεγκότιν, που δεν πήρε εγκαίρως τη διαταγή για την ανακωχή των 12:00, πολεμά ως τις 15:00 και πέφτει πίσω κοντά στο Νεγκοβάνοβτσι."
+     "desc_en": "The Negotin Detachment, which did not receive the order for the 12:00 armistice in time, fights until 15:00 and falls back near Negovanovtsi."
     }
    ],
    "lines": [
@@ -4294,294 +4296,294 @@
  ],
  "roster": {
   "bg_hq": {
-   "full_el": "Στρατηγείο του φρουρίου Βιδινίου",
-   "parent_el": "Βουλγαρική 1η Στρατιά",
-   "commander_el": "Υποστράτηγος Κράστιου Μαρίνοφ (από τις 5 Ιουλίου)· επιτελάρχης ο Ταγματάρχης Στρέζοφ",
-   "strength_el": "Η φρουρά: ≈ 4.200 άνδρες κατά τη σερβική αφήγηση, 5.727 κατά βουλγαρικές πηγές, τα δύο τρίτα εθελοντές και τραυματίες· 52 πυροβόλα",
-   "origin_el": "Το στρατηγείο είχε αποφασίσει να εγκαταλείψει το φρούριο, αλλά στις 5 Ιουλίου, με την υποστήριξη του Ράντκο Δημητρίεφ, ανέλαβε τη διοίκηση ο Μαρίνοφ.",
-   "role_el": "Ο Μαρίνοφ χτύπησε πρώτος με την έξοδο της 8ης–9ης Ιουλίου, πλημμύρισε τον κάμπο, αρνήθηκε δύο φορές να παραδοθεί και απέκρουσε την έφοδο της 17ης Ιουλίου. Το Βιδίνιο δεν έπεσε ως την ανακωχή."
+   "full_en": "Headquarters of the Vidin fortress",
+   "parent_en": "Bulgarian 1st Army",
+   "commander_en": "Major General Krastyu Marinov (from 5 July); chief of staff, Major Strezov",
+   "strength_en": "The garrison: ≈ 4,200 men according to the Serbian account, 5,727 according to Bulgarian sources, two thirds of them volunteers and wounded; 52 guns",
+   "origin_en": "General headquarters had decided to abandon the fortress, but on 5 July, with the support of Radko Dimitriev, Marinov took over command.",
+   "role_en": "Marinov struck first with the sortie of 8–9 July, flooded the plain, twice refused to surrender and repulsed the assault of 17 July. Vidin had not fallen by the armistice."
   },
   "bg_fortart": {
-   "full_el": "Πυροβολικό του φρουρίου Βιδινίου",
-   "parent_el": "Φρουρά Βιδινίου",
-   "strength_el": "Στο τέλος της πολιορκίας 52 πυροβόλα με 19.819 βλήματα, τα περισσότερα παλαιού τύπου. Τον Ιούνιο είχαν μείνει για το φρούριο 6 πυροβόλα 57 χλστ., 6 των 9 λιβρών, 6 κοντά των 24 λιβρών, 4 όλμοι 6 ιντσών και 4 πολυβόλα",
-   "role_el": "Απαντούσε στον σερβικό βομβαρδισμό από τις 14 Ιουλίου. Στις 17 Ιουλίου, μαζί με τα πολυβόλα και τα τυφέκια, καθήλωσε την έφοδο στον δυτικό τομέα.",
-   "commander_el": "Αντισυνταγματάρχης Κονσταντίν Κίρκοφ, διοικητής του Τάγματος Φρουρίου Βιδινίου, που γύρισε στο φρούριο στις 31 Μαΐου 1913· το τάγμα των τριών λόχων που σχημάτισε από τους πυροβολητές για τη φύλαξη του πυροβολικού του φρουρίου δόθηκε στον λοχαγό Μίλκο Ζελέζοφ",
-   "origin_el": "Τα πυροβόλα του Τάγματος Φρουρίου Βιδινίου, παλιά ρωσικά του 1867 και 8 πυργίσκοι Γκρούζον 57 χλστ. Στον πόλεμο του 1912 οι μονάδες του σκόρπισαν στη Βάρνα, τη Σούμλα και τη Σόφια· τον Μάιο και τον Ιούνιο του 1913 ομάδες του γύρισαν στο Βιδίνιο με τρένο και ποταμόπλοια του Δούναβη (31 Μαΐου το στρατηγείο και η ομάδα της Σούμλας, 15 Ιουνίου η ομάδα της Βάρνας με δύο πυροβολαρχίες πολυβόλων)."
+   "full_en": "Vidin fortress artillery",
+   "parent_en": "Vidin garrison",
+   "strength_en": "At the end of the siege 52 guns with 19,819 shells, most of them of old pattern. In June there had remained for the fortress six 57 mm guns, six 9-pounders, six short 24-pounders, four 6-inch mortars and 4 machine guns",
+   "role_en": "It replied to the Serbian bombardment from 14 July. On 17 July, together with the machine guns and rifles, it pinned down the assault on the western sector.",
+   "commander_en": "Lieutenant Colonel Konstantin Kirkov, commander of the Vidin Fortress Battalion, who returned to the fortress on 31 May 1913; the battalion of three companies that he formed from the gunners to guard the fortress artillery was given to Captain Milko Zhelezov",
+   "origin_en": "The guns of the Vidin Fortress Battalion, old Russian pieces of 1867 and 8 Gruson 57 mm turrets. In the war of 1912 its units were dispersed to Varna, Shumen and Sofia; in May and June 1913 parties of it returned to Vidin by train and Danube river steamers (31 May the headquarters and the Shumen party, 15 June the Varna party with two machine-gun batteries)."
   },
   "bg_babavida": {
-   "full_el": "Μεσαιωνικό κάστρο Μπάμπα Βίντα",
-   "parent_el": "Φρουρά Βιδινίου",
-   "role_el": "Το παλιό κάστρο στην όχθη του Δούναβη χρησίμευε στην πολιορκία ως παρατηρητήριο της φρουράς.",
-   "strength_el": "Κάστρο με δύο ομόκεντρους περιβόλους τειχών, 4 πύργους και 4 προμαχώνες, περίπου 60–65 × 80 μ.· η δύναμη που το κρατούσε το 1913 δεν δίνεται",
-   "origin_el": "Το μεσαιωνικό κάστρο του Βιδινίου, χτισμένο από τον 10ο αιώνα πάνω σε μέρος του ρωμαϊκού φρουρίου Βονωνία και επεκταμένο τον 14ο αιώνα από τον τσάρο Ιβάν Σρατσιμίρ. Στα οθωμανικά χρόνια έγινε η ακρόπολη του φρουρίου του Βιδινίου, στην όχθη του Δούναβη· στα τέλη της οθωμανικής κυριαρχίας χρησίμευε ως οπλοστάσιο και φυλακή."
+   "full_en": "Medieval castle of Baba Vida",
+   "parent_en": "Vidin garrison",
+   "role_en": "In the siege the old castle on the bank of the Danube served as an observation post of the garrison.",
+   "strength_en": "A castle with two concentric wall circuits, 4 towers and 4 bastions, about 60–65 × 80 m; the strength that held it in 1913 is not given",
+   "origin_en": "The medieval castle of Vidin, built from the 10th century on part of the Roman fortress of Bononia and extended in the 14th century by Tsar Ivan Sratsimir. In Ottoman times it became the citadel of the fortress of Vidin, on the bank of the Danube; at the end of Ottoman rule it served as an arsenal and prison."
   },
   "bg_novoselo": {
-   "full_el": "Τομέας του Νοβοσέλτσι",
-   "parent_el": "Κύρια βουλγαρική γραμμή, 3–4 χλμ. μπροστά από το παλιό φρούριο",
-   "role_el": "Ο δυτικός τομέας της άμυνας. Από εκεί βγήκε η έξοδος της 8ης Ιουλίου· από τις 15 Ιουλίου δέχτηκε τις σερβικές επιθέσεις και στις 17 Ιουλίου τη γενική έφοδο, που αποκρούστηκαν όλες.",
-   "origin_el": "Τομέας της κύριας βουλγαρικής γραμμής, που κατά τη σερβική επίσημη αφήγηση ήταν στέρεα οχυρωμένη, 3–4 χλμ. μπροστά από το παλιό φρούριο, με τα δύο άκρα της στον Δούναβη. Η αναφορά του Μαρίνοφ τον ονομάζει από το χωριό Νοβοσέλτσι, δυτικά της πόλης."
+   "full_en": "Novoseltsi sector",
+   "parent_en": "Main Bulgarian line, 3–4 km in front of the old fortress",
+   "role_en": "The western sector of the defence. From there the sortie of 8 July set out; from 15 July it received the Serbian attacks and on 17 July the general assault, all of which were repulsed.",
+   "origin_en": "A sector of the main Bulgarian line, which according to the Serbian official account was solidly fortified, 3–4 km in front of the old fortress, with both ends on the Danube. Marinov's report names it after the village of Novoseltsi, west of the town."
   },
   "bg_smardan": {
-   "full_el": "Θέσεις του Σμάρνταν",
-   "parent_el": "Κύρια βουλγαρική γραμμή, δυτικός τομέας",
-   "role_el": "Στο νότιο άκρο του δυτικού τομέα. Στις 17 Ιουλίου το σερβικό πεζικό εξόρμησε ανάμεσα στο Νοβοσέλτσι και το Σμάρνταν και καθηλώθηκε ή γύρισε πίσω.",
-   "origin_el": "Θέσεις της κύριας γραμμής προς το χωριό Σμάρνταν. Η κατεύθυνση από το Σμάρνταν και το Ίνοβο ήταν και στην πολιορκία του 1877–78 το αδύναμο σημείο του φρουρίου· οι Οθωμανοί την είχαν ενισχύσει τότε με 3 ρεντούτες και ορύγματα."
+   "full_en": "Smardan positions",
+   "parent_en": "Main Bulgarian line, western sector",
+   "role_en": "At the southern end of the western sector. On 17 July the Serbian infantry charged between Novoseltsi and Smardan and was pinned down or turned back.",
+   "origin_en": "Positions of the main line towards the village of Smardan. The approach from Smardan and Inovo had also been the weak point of the fortress in the siege of 1877–78; the Ottomans had then strengthened it with 3 redoubts and trenches."
   },
   "bg_tatar": {
-   "full_el": "Οχυρό Ταταρτζίκ",
-   "parent_el": "Κύρια βουλγαρική γραμμή, νότιος τομέας",
-   "role_el": "Κρατούσε τον νότιο τομέα, που τα νερά του Δούναβη πλημμύρισαν. Επειδή εκεί η άμυνα κρατιόταν εύκολα, ο Μαρίνοφ πήρε από τον νότο δυνάμεις για τον απειλούμενο δυτικό τομέα.",
-   "origin_el": "Οχυρό του νότιου τομέα της κύριας γραμμής, που ήταν στέρεα οχυρωμένη και απείχε 3–4 χλμ. από το παλιό φρούριο. Βρισκόταν στον κάμπο νότια της πόλης, που η φρουρά πλημμύρισε με τα νερά του Δούναβη."
+   "full_en": "Tatarjik fort",
+   "parent_en": "Main Bulgarian line, southern sector",
+   "role_en": "It held the southern sector, which the waters of the Danube flooded. Since the defence there was easily maintained, Marinov took forces from the south for the threatened western sector.",
+   "origin_en": "A fort of the southern sector of the main line, which was solidly fortified and lay 3–4 km from the old fortress. It stood in the plain south of the town, which the garrison flooded with the waters of the Danube."
   },
   "bg_1opal": {
-   "full_el": "1ο Τάγμα πολιτοφυλακής",
-   "parent_el": "Φρουρά Βιδινίου",
-   "commander_el": "Ταγματάρχης Ατανάς Μάνοφ",
-   "strength_el": "3 λόχοι",
-   "origin_el": "Συγκροτήθηκε στη στρατολογική περιοχή της Βάρνας από τους πατέρες στρατιωτών του 8ου Συντάγματος Πριμόρσκι. Φύλαγε πρώτα την ακτή από τη Βάρνα ως τα ρουμανικά σύνορα και έπειτα στάλθηκε στο Βιδίνιο.",
-   "role_el": "Έμεινε στη φρουρά ως την ανακωχή· η θέση του μέσα στην άμυνα δεν είναι γνωστή."
+   "full_en": "1st Militia Battalion",
+   "parent_en": "Vidin garrison",
+   "commander_en": "Major Atanas Manov",
+   "strength_en": "3 companies",
+   "origin_en": "Formed in the Varna recruiting district from the fathers of soldiers of the 8th Primorski Regiment. It first guarded the coast from Varna to the Romanian frontier and was then sent to Vidin.",
+   "role_en": "It remained with the garrison until the armistice; its place in the defence is not known."
   },
   "bg_avg": {
-   "full_el": "Εμπροσθοφυλακή της φρουράς",
-   "parent_el": "Φρουρά Βιδινίου",
-   "strength_el": "2 λόχοι",
-   "role_el": "Κρατούσε την Κούλα ως τις 6 Ιουλίου και υποχώρησε μέσω Βόινιτσας στη Μπέλα Ράντα, όπου σταμάτησε τη σερβική αριστερή φάλαγγα. Στις 9 Ιουλίου χτύπησε μαζί με την έξοδο της φρουράς.",
-   "origin_el": "Εμπροσθοφυλακή της φρουράς του Βιδινίου στην Κούλα, όπου η φρουρά είχε στείλει από τις 22 Ιουνίου το Απόσπασμα Κούλας."
+   "full_en": "Advance guard of the garrison",
+   "parent_en": "Vidin garrison",
+   "strength_en": "2 companies",
+   "role_en": "It held Kula until 6 July and withdrew by way of Voynitsa to Bela Rada, where it stopped the Serbian left column. On 9 July it struck together with the garrison's sortie.",
+   "origin_en": "The advance guard of the Vidin garrison at Kula, where the garrison had sent the Kula Detachment from 22 June."
   },
   "bg_belofort": {
-   "full_el": "Φρούριο του Μπελογκράντσικ",
-   "parent_el": "Απόσπασμα Μπελογκράντσικ",
-   "role_el": "Με τα παλιά πυροβόλα του στήριξε στις 8 Ιουλίου τα τακτικά τμήματα της 9ης Μεραρχίας. Τη νύχτα η φρουρά το εγκατέλειψε αφήνοντας όλα τα πυροβόλα, και στις 9 Ιουλίου οι Σέρβοι μπήκαν στην άδεια πόλη.",
-   "strength_el": "Τείχη πάχους πάνω από 2 μ. στη βάση και ύψους ως 12 μ., σε τρεις χωριστές αυλές (10.210 τ.μ.)· παλιά πυροβόλα, ο αριθμός τους δεν δίνεται",
-   "origin_el": "Κάστρο της ρωμαϊκής εποχής, χτισμένο ανάμεσα σε φυσικούς βράχους ύψους πάνω από 70 μ.· το επέκτεινε τον 14ο αιώνα ο τσάρος Ιβάν Σρατσιμίρ και το ξανάχτισαν σχεδόν ολόκληρο οι Οθωμανοί στις αρχές του 19ου αιώνα, με Γάλλους και Ιταλούς μηχανικούς. Τελευταία φορά είχε πολεμήσει στον σερβοβουλγαρικό πόλεμο του 1885."
+   "full_en": "Belogradchik fortress",
+   "parent_en": "Belogradchik Detachment",
+   "role_en": "With its old guns it supported the regular units of the 9th Division on 8 July. During the night the garrison abandoned it, leaving all the guns, and on 9 July the Serbs entered the empty town.",
+   "strength_en": "Walls more than 2 m thick at the base and up to 12 m high, in three separate courtyards (10,210 sq m); old guns, their number not given",
+   "origin_en": "A castle of Roman times, built among natural rocks more than 70 m high; extended in the 14th century by Tsar Ivan Sratsimir and almost wholly rebuilt by the Ottomans in the early 19th century, with French and Italian engineers. It had last fought in the Serbo-Bulgarian War of 1885."
   },
   "bg_17": {
-   "full_el": "Τάγμα του 17ου Συντάγματος Πεζικού Ντοροστόλ",
-   "parent_el": "9η Μεραρχία Πλέβνας· στο Απόσπασμα Μπελογκράντσικ",
-   "strength_el": "1 τάγμα",
-   "origin_el": "Από τα τακτικά τμήματα της 9ης Μεραρχίας που έμειναν στο Μπελογκράντσικ μαζί με τρία τάγματα πολιτοφυλακής.",
-   "role_el": "Σήκωσε το βάρος της άμυνας του Μπελογκράντσικ στις 8 Ιουλίου, υποχώρησε τη νύχτα και μπήκε στο Βιδίνιο τη νύχτα της 9ης προς 10η. Ο χάρτης το δείχνει στις 17 Ιουλίου στον δυτικό τομέα, αν και οι πηγές δεν λένε ποιες μονάδες μετακινήθηκαν εκεί."
+   "full_en": "Battalion of the 17th Dorostol Infantry Regiment",
+   "parent_en": "9th Pleven Division; with the Belogradchik Detachment",
+   "strength_en": "1 battalion",
+   "origin_en": "One of the regular units of the 9th Division that remained at Belogradchik together with three militia battalions.",
+   "role_en": "It bore the weight of the defence of Belogradchik on 8 July, withdrew during the night and entered Vidin on the night of 9–10 July. The map shows it on 17 July in the western sector, although the sources do not say which units were moved there."
   },
   "bg_31": {
-   "full_el": "Δύο λόχοι του 31ου Συντάγματος Πεζικού",
-   "parent_el": "Απόσπασμα Μπελογκράντσικ",
-   "strength_el": "2 λόχοι",
-   "role_el": "Κατά την αναφορά του Μαρίνοφ μπήκαν στο φρούριο τη νύχτα της 9ης προς 10η Ιουλίου, ερχόμενοι από το Μπελογκράντσικ. Άλλη, μη επιβεβαιωμένη απαρίθμηση της φρουράς δίνει στη θέση τους δύο λόχους του 33ου Συντάγματος Σβίστοφ.",
-   "origin_el": "Από το 31ο Σύνταγμα Πεζικού Βάρνας, που ανήκε στη 2η Ταξιαρχία (έδρα η Βάρνα) της 4ης Μεραρχίας Πρεσλάβου."
+   "full_en": "Two companies of the 31st Infantry Regiment",
+   "parent_en": "Belogradchik Detachment",
+   "strength_en": "2 companies",
+   "role_en": "According to Marinov's report they entered the fortress on the night of 9–10 July, coming from Belogradchik. Another, unconfirmed enumeration of the garrison gives in their place two companies of the 33rd Svishtov Regiment.",
+   "origin_en": "From the 31st Varna Infantry Regiment, which belonged to the 2nd Brigade (based at Varna) of the 4th Preslav Division."
   },
   "bg_vidopal": {
-   "full_el": "Τάγμα πολιτοφυλακής Βιδινίου",
-   "parent_el": "Απόσπασμα Μπελογκράντσικ",
-   "strength_el": "1 τάγμα",
-   "role_el": "Πολέμησε στο Μπελογκράντσικ και μπήκε στο Βιδίνιο τη νύχτα της 9ης προς 10η Ιουλίου. Στον χάρτη μεταφέρεται στις 17 Ιουλίου στον δυτικό τομέα, σχηματικά.",
-   "origin_el": "Τάγμα πολιτοφυλακής με το όνομα του Βιδινίου. Τα τάγματα πολιτοφυλακής είχαν μεγαλύτερους σε ηλικία εφέδρους με παλιό οπλισμό και φύλαγαν το εσωτερικό της χώρας όσο τα τακτικά συντάγματα ήταν στο μέτωπο· όσα πολέμησαν στο Μπελογκράντσικ είχαν σταλεί εκεί από το Βιδίνιο."
+   "full_en": "Vidin Militia Bn",
+   "parent_en": "Belogradchik Detachment",
+   "strength_en": "1 battalion",
+   "role_en": "It fought at Belogradchik and entered Vidin on the night of 9–10 July. On the map it is moved on 17 July to the western sector, schematically.",
+   "origin_en": "A militia battalion bearing the name of Vidin. The militia battalions had older reservists with old weapons and guarded the interior of the country while the regular regiments were at the front; those that fought at Belogradchik had been sent there from Vidin."
   },
   "bg_mtn": {
-   "full_el": "Ορειβατική πυροβολαρχία",
-   "parent_el": "Απόσπασμα Μπελογκράντσικ",
-   "strength_el": "1 πυροβολαρχία ορειβατικών πυροβόλων, όχι ταχυβόλων",
-   "role_el": "Βρισκόταν με το απόσπασμα του Μπελογκράντσικ και μπήκε στο Βιδίνιο τη νύχτα της 9ης προς 10η Ιουλίου· στην έφοδο της 17ης Ιουλίου ο χάρτης τη δείχνει να βάλλει από τον δυτικό τομέα."
+   "full_en": "Mountain battery",
+   "parent_en": "Belogradchik Detachment",
+   "strength_en": "1 battery of mountain guns, not quick-firing",
+   "role_en": "It was with the Belogradchik detachment and entered Vidin on the night of 9–10 July; in the assault of 17 July the map shows it firing from the western sector."
   },
   "bg_beloopal": {
-   "full_el": "Τάγματα πολιτοφυλακής του Μπελογκράντσικ",
-   "parent_el": "Απόσπασμα Μπελογκράντσικ",
-   "strength_el": "3 τάγματα πολιτοφυλακής",
-   "role_el": "Στην έφοδο της 8ης Ιουλίου μέρος τους σκόρπισε. Στην υποχώρηση μερικοί πολιτοφύλακες σκόρπισαν, ενώ άλλοι τράβηξαν προς το Λομ και αφοπλίστηκαν από τους Ρουμάνους.",
-   "origin_el": "Τάγματα πολιτοφυλακής, από μεγαλύτερους σε ηλικία εφέδρους με παλιό οπλισμό, που ήρθαν από το Βιδίνιο. Μαζί με τμήματα της 9ης Μεραρχίας Πλέβνας σχημάτισαν βιαστικά το Απόσπασμα Μπελογκράντσικ, όταν οι Σέρβοι πλησίαζαν από τα δυτικά."
+   "full_en": "Belogradchik militia battalions",
+   "parent_en": "Belogradchik Detachment",
+   "strength_en": "3 militia battalions",
+   "role_en": "In the assault of 8 July part of them scattered. In the withdrawal some militiamen scattered, while others made for Lom and were disarmed by the Romanians.",
+   "origin_en": "Militia battalions of older reservists with old weapons, which came from Vidin. Together with units of the 9th Pleven Division they hastily formed the Belogradchik Detachment when the Serbs were approaching from the west."
   },
   "sr_hq": {
-   "full_el": "Στρατηγείο της Στρατιάς του Τίμοκ",
-   "commander_el": "Συνταγματάρχης εφεδρείας Βούκομαν Αράτσιτς· επιτελάρχης ο αντισυνταγματάρχης ιππικού εφεδρείας Τζόρτζε Τζόρτζεβιτς",
-   "strength_el": "Η στρατιά: 20.719 άνδρες και 103 πυροβόλα (1 Ιουλίου)· γύρω από το Βιδίνιο, στις 12 Ιουλίου, 21 τάγματα με 54 πυροβόλα",
-   "origin_el": "Στο Ζάγετσαρ, όπου η στρατιά είχε κρατήσει την πόλη στην επίθεση της βουλγαρικής 1ης Στρατιάς. Από τις 7 Ιουλίου μεταφέρθηκε στην Κούλα.",
-   "role_el": "Διηύθυνε την προέλαση σε δύο φάλαγγες, έστειλε στις 14 Ιουλίου το τελεσίγραφο και διέταξε τη γενική έφοδο της 17ης. Στις 18 Ιουλίου σταμάτησε τις επιχειρήσεις στις 12:00, με την ανακωχή.",
-   "parent_el": "Σερβικός Στρατός (Ανώτατη Διοίκηση, αρχηγός επιτελείου ο βοεβόδας Ραντομίρ Πούτνικ)"
+   "full_en": "Timok Army headquarters",
+   "commander_en": "Reserve Colonel Vukoman Aračić; chief of staff, Reserve Lieutenant Colonel of cavalry Đorđe Đorđević",
+   "strength_en": "The army: 20,719 men and 103 guns (1 July); around Vidin, on 12 July, 21 battalions with 54 guns",
+   "origin_en": "At Zaječar, where the army had held the town against the attack of the Bulgarian 1st Army. From 7 July it moved to Kula.",
+   "role_en": "It directed the advance in two columns, sent the ultimatum on 14 July and ordered the general assault of the 17th. On 18 July it halted operations at 12:00, with the armistice.",
+   "parent_en": "Serbian Army (Supreme Command, chief of staff Vojvoda Radomir Putnik)"
   },
   "sr_r2": {
-   "full_el": "2ο Σύνταγμα Πεζικού Γ΄ κλήσης",
-   "parent_el": "Δεξιά φάλαγγα της Στρατιάς του Τίμοκ",
-   "origin_el": "Από τα συντάγματα εφέδρων τρίτης κλήσης που υπερασπίζονταν το Ζάγετσαρ στα τέλη Ιουνίου.",
-   "role_el": "Πέρασε τα σύνορα στις 6 Ιουλίου, διανυκτέρευσε στην Κούλα και στις 8 Ιουλίου χτύπησε από τη Ράμπισα το Μπελογκράντσικ. Δεν είναι γνωστό αν ήταν αυτό το σύνταγμα που έμεινε φρουρά στην πόλη.",
-   "strength_el": "4 τάγματα: τη νύχτα 23/24 Ιουνίου, στην άμυνα του Ζάγετσαρ, τα 2 ήταν στη θέση Καραούλα – Τρέσνιεβο Πόλιε και τα άλλα 2 στον ανατολικό τομέα"
+   "full_en": "2nd Third-ban Infantry Regiment",
+   "parent_en": "Right column of the Timok Army",
+   "origin_en": "One of the third-ban reserve regiments that defended Zaječar at the end of June.",
+   "role_en": "It crossed the frontier on 6 July, spent the night at Kula and on 8 July struck Belogradchik from Rabisha. It is not known whether it was this regiment that remained as garrison in the town.",
+   "strength_en": "4 battalions: on the night of 23/24 June, in the defence of Zaječar, 2 were at the Karaula – Trešnjevo Polje position and the other 2 in the eastern sector"
   },
   "sr_r8": {
-   "full_el": "8ο Σύνταγμα Πεζικού Γ΄ κλήσης",
-   "parent_el": "Δεξιά φάλαγγα της Στρατιάς του Τίμοκ",
-   "origin_el": "Από τα συντάγματα εφέδρων τρίτης κλήσης που υπερασπίζονταν το Ζάγετσαρ στα τέλη Ιουνίου.",
-   "role_el": "Στις 6 Ιουλίου κατέβηκε από τη Βράσκα Τσούκα και πήρε την Κούλα, στις 7 πέρασε από το Μπράνκοβτσι στη Ράμπισα και στις 8 χτύπησε το Μπελογκράντσικ. Δεν είναι γνωστό αν ήταν αυτό το σύνταγμα που έμεινε φρουρά στην πόλη.",
-   "strength_el": "4 τάγματα: τη νύχτα 23/24 Ιουνίου ο ανατολικός τομέας του Ζάγετσαρ είχε 8 τάγματα, 2 του 12ου Συντάγματος Β΄ κλήσης, 2 του 2ου Συντάγματος Γ΄ κλήσης και ολόκληρο το 8ο"
+   "full_en": "8th Third-ban Infantry Regiment",
+   "parent_en": "Right column of the Timok Army",
+   "origin_en": "One of the third-ban reserve regiments that defended Zaječar at the end of June.",
+   "role_en": "On 6 July it came down from the Vrška Čuka and took Kula, on the 7th it passed through Brankovtsi to Rabisha and on the 8th it struck Belogradchik. It is not known whether it was this regiment that remained as garrison in the town.",
+   "strength_en": "4 battalions: on the night of 23/24 June the eastern sector of Zaječar had 8 battalions, 2 of the 12th Second-ban Regiment, 2 of the 2nd Third-ban Regiment and the whole of the 8th"
   },
   "sr_r13": {
-   "full_el": "13ο Σύνταγμα Πεζικού Γ΄ κλήσης",
-   "parent_el": "Δεξιά φάλαγγα της Στρατιάς του Τίμοκ",
-   "origin_el": "Από τα συντάγματα εφέδρων τρίτης κλήσης του Ζάγετσαρ· ένα τάγμα του είχε φράξει στις 24 Ιουνίου τα στενά της Βρατάρνιτσας.",
-   "role_el": "Προχώρησε με τη δεξιά φάλαγγα μέσω Κούλας και Ράμπισας και πήρε μέρος στην ομόκεντρη επίθεση της 8ης Ιουλίου στο Μπελογκράντσικ. Δεν είναι γνωστό αν ήταν αυτό το σύνταγμα που έμεινε φρουρά στην πόλη.",
-   "strength_el": "4 τάγματα: τη νύχτα 23/24 Ιουνίου, στην άμυνα του Ζάγετσαρ, τα 3 ήταν στη θέση Καραούλα – Τρέσνιεβο Πόλιε και το 1 στα στενά της Βρατάρνιτσας"
+   "full_en": "13th Third-ban Infantry Regiment",
+   "parent_en": "Right column of the Timok Army",
+   "origin_en": "One of the third-ban reserve regiments of Zaječar; one of its battalions had blocked the Vratarnica defile on 24 June.",
+   "role_en": "It advanced with the right column by way of Kula and Rabisha and took part in the concentric attack of 8 July on Belogradchik. It is not known whether it was this regiment that remained as garrison in the town.",
+   "strength_en": "4 battalions: on the night of 23/24 June, in the defence of Zaječar, 3 were at the Karaula – Trešnjevo Polje position and 1 in the Vratarnica defile"
   },
   "sr_cav": {
-   "full_el": "Ιππικό της δεξιάς φάλαγγας",
-   "parent_el": "Δεξιά φάλαγγα της Στρατιάς του Τίμοκ",
-   "strength_el": "2 ίλες",
-   "role_el": "Στις 7 Ιουλίου έκοψε τις τηλεφωνικές και τηλεγραφικές γραμμές Βιδινίου – Μπελογκράντσικ και από τις 10 Ιουλίου τις χερσαίες συγκοινωνίες του Βιδινίου με την υπόλοιπη Βουλγαρία. Στον χάρτη της πολιορκίας σχεδιάζεται στον νότο, όπου έκοβε τους δρόμους.",
-   "origin_el": "Από το ιππικό της Στρατιάς του Τίμοκ, που τον Ιούνιο είχε στην άμυνα του Ζάγετσαρ την Ίλη Ιππικού Γ΄ κλήσης του Τίμοκ. Πέρασε τα σύνορα με τη δεξιά φάλαγγα το απόγευμα της 6ης Ιουλίου, από τη Βράσκα Τσούκα προς την Κούλα."
+   "full_en": "Cavalry of the right column",
+   "parent_en": "Right column of the Timok Army",
+   "strength_en": "2 squadrons",
+   "role_en": "On 7 July it cut the Vidin – Belogradchik telephone and telegraph lines and from 10 July Vidin's overland communications with the rest of Bulgaria. On the map of the siege it is drawn in the south, where it was cutting the roads.",
+   "origin_en": "From the cavalry of the Timok Army, which in June had the Timok Third-ban Cavalry Squadron in the defence of Zaječar. It crossed the frontier with the right column on the afternoon of 6 July, from the Vrška Čuka towards Kula."
   },
   "sr_art": {
-   "full_el": "Πυροβολικό της δεξιάς φάλαγγας",
-   "parent_el": "Δεξιά φάλαγγα της Στρατιάς του Τίμοκ",
-   "strength_el": "6 πυροβολαρχίες",
-   "role_el": "Έκανε την ισχυρή προπαρασκευή πριν από την έφοδο στο Μπελογκράντσικ στις 8 Ιουλίου. Γύρω από το Βιδίνιο βομβάρδιζε από τις 14 Ιουλίου τους προμαχώνες και την πόλη, με μικρό αποτέλεσμα.",
-   "origin_el": "Πυροβολαρχίες της Στρατιάς του Τίμοκ, που τον Ιούνιο είχε στο οχυρωμένο στρατόπεδο του Ζάγετσαρ περίπου 60 πυροβόλα διάφορων διαμετρημάτων (την 1η Ιουλίου 103). Πέρασαν τα σύνορα με τη δεξιά φάλαγγα στις 6 Ιουλίου."
+   "full_en": "Artillery of the right column",
+   "parent_en": "Right column of the Timok Army",
+   "strength_en": "6 batteries",
+   "role_en": "It carried out the heavy preparation before the assault on Belogradchik on 8 July. Around Vidin it bombarded the bastions and the town from 14 July, with little effect.",
+   "origin_en": "Batteries of the Timok Army, which in June had about 60 guns of various calibres in the fortified camp of Zaječar (103 on 1 July). They crossed the frontier with the right column on 6 July."
   },
   "sr_r7": {
-   "full_el": "7ο Σύνταγμα Πεζικού Γ΄ κλήσης",
-   "parent_el": "Αριστερή φάλαγγα της Στρατιάς του Τίμοκ",
-   "commander_el": "Αντισυνταγματάρχης Σρέτεν Ρίστιτς",
-   "strength_el": "Ένα σύνταγμα εφέδρων τρίτης κλήσης με μία πεδινή πυροβολαρχία",
-   "origin_el": "Έφτασε με τρένο στο Ζάγετσαρ στις 23 Ιουνίου, ως ενίσχυση της Στρατιάς του Τίμοκ.",
-   "role_el": "Πέρασε τη Βόινιτσα ύστερα από τετράωρη μάχη, με 70 απώλειες, και στάθηκε στη Μπέλα Ράντα, όπου στις 9 Ιουλίου δέχτηκε την έξοδο της φρουράς. Στις 17 Ιουλίου εξόρμησε κατά του Νοβοσέλτσι και καθηλώθηκε."
+   "full_en": "7th Third-ban Infantry Regiment",
+   "parent_en": "Left column of the Timok Army",
+   "commander_en": "Lieutenant Colonel Sreten Ristić",
+   "strength_en": "One third-ban reserve regiment with one field battery",
+   "origin_en": "It arrived by train at Zaječar on 23 June, as a reinforcement for the Timok Army.",
+   "role_en": "It got past Voynitsa after a four-hour fight, with 70 casualties, and took up its stand at Bela Rada, where on 9 July it met the sortie of the garrison. On 17 July it charged against Novoseltsi and was pinned down."
   },
   "sr_r7bty": {
-   "full_el": "Πεδινή πυροβολαρχία του 7ου Συντάγματος Γ΄ κλήσης",
-   "parent_el": "Αριστερή φάλαγγα της Στρατιάς του Τίμοκ",
-   "strength_el": "1 πεδινή πυροβολαρχία",
-   "role_el": "Συνόδευε το 7ο Σύνταγμα από τα σύνορα ως τη Βόινιτσα και τη Μπέλα Ράντα και έβαλλε στην πολιορκία κατά του τομέα του Νοβοσέλτσι."
+   "full_en": "Field battery of the 7th Third-ban Regiment",
+   "parent_en": "Left column of the Timok Army",
+   "strength_en": "1 field battery",
+   "role_en": "It accompanied the 7th Regiment from the frontier to Voynitsa and Bela Rada and in the siege fired on the Novoseltsi sector."
   },
   "sr_3pr": {
-   "full_el": "3ο Υπεράριθμο Σύνταγμα Πεζικού",
-   "parent_el": "Σερβική 2η Στρατιά (Στρατηγός Στέπα Στεπάνοβιτς)",
-   "origin_el": "Σύνταγμα της σερβικής 2ης Στρατιάς, που κρατούσε το Πιρότ· είχε πάρει το διάσελο του Αγίου Νικολάου πριν κατεβεί στη Βουλγαρία.",
-   "role_el": "Από το Τσούπρενε χτύπησε στις 8 Ιουλίου το Μπελογκράντσικ από τον νότο, μαζί με τη δεξιά φάλαγγα. Μετά την πτώση της πόλης γύρισε στο Πιρότ."
+   "full_en": "3rd Supernumerary Infantry Regiment",
+   "parent_en": "Serbian 2nd Army (General Stepa Stepanović)",
+   "origin_en": "A regiment of the Serbian 2nd Army, which held Pirot; it had taken the St Nicholas pass before descending into Bulgaria.",
+   "role_en": "From Chuprene it struck Belogradchik from the south on 8 July, together with the right column. After the fall of the town it returned to Pirot."
   },
   "sr_negotin": {
-   "full_el": "Απόσπασμα Νεγκότιν",
-   "parent_el": "Στρατιά του Τίμοκ",
-   "strength_el": "2 τάγματα εφέδρων της τελευταίας άμυνας και 1 πυροβολαρχία θέσεως",
-   "origin_el": "Απόσπασμα της Στρατιάς του Τίμοκ με βάση το Νεγκότιν, στη βόρεια άκρη του μετώπου· στις 10 Ιουλίου πέρασε στη Βουλγαρία από το Μπρέγκοβο.",
-   "role_el": "Έκλεισε τον κλοιό από τον βορρά, ως τον Δούναβη. Στις 18 Ιουλίου δεν πήρε εγκαίρως τη διαταγή της ανακωχής και πολέμησε ως τις 15:00· ότι η βόρεια επίθεση που απέκρουσε το τάγμα του Ρούσε ήταν δική του είναι συμπέρασμα."
+   "full_en": "Negotin Detachment",
+   "parent_en": "Timok Army",
+   "strength_en": "2 battalions of last-defence reservists and 1 position battery",
+   "origin_en": "A detachment of the Timok Army based at Negotin, at the northern end of the front; on 10 July it crossed into Bulgaria from Bregovo.",
+   "role_en": "It closed the ring from the north, as far as the Danube. On 18 July it did not receive the armistice order in time and fought until 15:00; that the northern attack repulsed by the Ruse battalion was its own is an inference."
   },
   "bg_voyn": {
-   "full_el": "Εθελοντές στη Βόινιτσα",
-   "strength_el": "20 εθελοντές",
-   "role_el": "Στις 7 Ιουλίου πιάστηκαν σε ένα σπίτι στην άκρη της Βόινιτσας και κράτησαν το 7ο Σύνταγμα τέσσερις ώρες, προκαλώντας του 70 απώλειες. Από τους είκοσι επέζησε μόνο ένας, βαριά τραυματισμένος.",
-   "origin_el": "Τους έστειλε ο Μαρίνοφ από τη φρουρά του Βιδινίου, για να στήσουν ενέδρα στον δρόμο Κούλας – Βιδινίου και να καθυστερήσουν την προέλαση των Σέρβων.",
-   "parent_el": "Φρουρά Βιδινίου"
+   "full_en": "Volunteers at Voynitsa",
+   "strength_en": "20 volunteers",
+   "role_en": "On 7 July they were caught in a house at the edge of Voynitsa and held the 7th Regiment for four hours, causing it 70 casualties. Of the twenty only one survived, severely wounded.",
+   "origin_en": "Marinov sent them from the Vidin garrison to lay an ambush on the Kula – Vidin road and delay the Serbian advance.",
+   "parent_en": "Vidin garrison"
   },
   "sr_1komb": {
-   "full_el": "Τάγμα του 1ου Μικτού Συντάγματος Γ΄ κλήσης",
-   "parent_el": "Στρατιά του Τίμοκ· στάλθηκε στην αριστερή φάλαγγα",
-   "strength_el": "1 τάγμα",
-   "origin_el": "Στάλθηκε αμέσως στις 8 Ιουλίου, όταν ο Ρίστιτς ζήτησε βοήθεια επειδή οι Βούλγαροι απειλούσαν να τον υπερφαλαγγίσουν από τα δεξιά.",
-   "role_el": "Στάθηκε δίπλα στο 7ο Σύνταγμα στη Μπέλα Ράντα και στις 17 Ιουλίου εξόρμησε μαζί του κατά του Νοβοσέλτσι."
+   "full_en": "Battalion of the 1st Composite Third-ban Regiment",
+   "parent_en": "Timok Army; sent to the left column",
+   "strength_en": "1 battalion",
+   "origin_en": "Sent at once on 8 July, when Ristić asked for help because the Bulgarians were threatening to outflank him from the right.",
+   "role_en": "It stood beside the 7th Regiment at Bela Rada and on 17 July charged with it against Novoseltsi."
   },
   "bg_sortie": {
-   "full_el": "Απόσπασμα της εξόδου",
-   "parent_el": "Φρουρά Βιδινίου",
-   "strength_el": "2 τάγματα και 1 πυροβολαρχία· η σύνθεσή τους δεν δίνεται",
-   "role_el": "Βγήκε το σούρουπο της 8ης Ιουλίου και πολέμησε όλη την επομένη στη Μπέλα Ράντα, πιέζοντας τη βόρεια πτέρυγα των Σέρβων ώσπου αποκρούστηκε γύρω στις 15:00. Κατά τον Μαρίνοφ, η μάχη καθυστέρησε τον αποκλεισμό και κράτησε ανοιχτό τον δρόμο για όσους έρχονταν από το Μπελογκράντσικ.",
-   "origin_el": "Από τη φρουρά του Βιδινίου. Ο Μαρίνοφ το έβγαλε από το φρούριο το σούρουπο της 8ης Ιουλίου, όταν η εμπροσθοφυλακή ανέφερε στη Μπέλα Ράντα 2–3 σερβικά τάγματα με 2 πυροβόλα και ότι από το Μπρέγκοβο δεν είχε περάσει ακόμη κανείς."
+   "full_en": "Sortie detachment",
+   "parent_en": "Vidin garrison",
+   "strength_en": "2 battalions and 1 battery; their composition is not given",
+   "role_en": "It came out at dusk on 8 July and fought all the next day at Bela Rada, pressing the northern wing of the Serbs until it was repulsed at about 15:00. According to Marinov, the fight delayed the blockade and kept the road open for those coming from Belogradchik.",
+   "origin_en": "From the Vidin garrison. Marinov brought it out of the fortress at dusk on 8 July, when the advance guard reported 2–3 Serbian battalions with 2 guns at Bela Rada and that no one had yet crossed from Bregovo."
   },
   "sr_how": {
-   "full_el": "Οβιδοβόλος πυροβολαρχία",
-   "parent_el": "Στρατιά του Τίμοκ",
-   "strength_el": "1 πυροβολαρχία",
-   "role_el": "Πήρε μέρος στη μάχη της Μπέλα Ράντα στις 9 Ιουλίου και από τις 14 Ιουλίου στον τριήμερο βομβαρδισμό του φρουρίου και της πόλης."
+   "full_en": "Howitzer battery",
+   "parent_en": "Timok Army",
+   "strength_en": "1 battery",
+   "role_en": "It took part in the fight at Bela Rada on 9 July and from 14 July in the three-day bombardment of the fortress and town."
   },
   "sr_rein": {
-   "full_el": "Σερβική ενίσχυση της βόρειας πτέρυγας",
-   "parent_el": "Στρατιά του Τίμοκ",
-   "strength_el": "1 τάγμα και 2 πεδινές πυροβολαρχίες",
-   "role_el": "Έφτασε γύρω στις 15:00 της 9ης Ιουλίου στη βόρεια πτέρυγα στη Μπέλα Ράντα, και η βουλγαρική έξοδος αποκρούστηκε."
+   "full_en": "Serbian reinforcement of the northern wing",
+   "parent_en": "Timok Army",
+   "strength_en": "1 battalion and 2 field batteries",
+   "role_en": "It arrived at about 15:00 on 9 July at the northern wing at Bela Rada, and the Bulgarian sortie was repulsed."
   },
   "sr_belo": {
-   "full_el": "Σερβική φρουρά του Μπελογκράντσικ",
-   "parent_el": "Δεξιά φάλαγγα της Στρατιάς του Τίμοκ",
-   "strength_el": "1 σύνταγμα Γ΄ κλήσης· οι πηγές δεν λένε ποιο από τα 2ο, 8ο και 13ο",
-   "role_el": "Έμεινε στην πόλη από τις 9 Ιουλίου, όταν η δεξιά φάλαγγα μπήκε στο άδειο Μπελογκράντσικ, ενώ τα άλλα δύο συντάγματα έσπευσαν προς το Βιδίνιο.",
-   "origin_el": "Το άφησε η δεξιά φάλαγγα της Στρατιάς του Τίμοκ στο άδειο Μπελογκράντσικ στις 9 Ιουλίου, πριν σπεύσει προς το Βιδίνιο. Η σερβική επίσημη αφήγηση το ονομάζει «σύνταγμα της τελευταίας άμυνας», όπως λεγόταν η Γ΄ κλήση, οι μεγαλύτεροι σε ηλικία έφεδροι."
+   "full_en": "Serbian garrison of Belogradchik",
+   "parent_en": "Right column of the Timok Army",
+   "strength_en": "1 third-ban regiment; the sources do not say which of the 2nd, 8th and 13th",
+   "role_en": "It remained in the town from 9 July, when the right column entered the empty Belogradchik, while the other two regiments hurried towards Vidin.",
+   "origin_en": "The right column of the Timok Army left it in the empty Belogradchik on 9 July, before hurrying towards Vidin. The Serbian official account calls it a «regiment of the last defence», as the third ban, the older reservists, was called."
   },
   "sr_rcol": {
-   "full_el": "Δεξιά φάλαγγα της Στρατιάς του Τίμοκ",
-   "parent_el": "Στρατιά του Τίμοκ",
-   "strength_el": "Δύο από τα 2ο, 8ο και 13ο Σύνταγμα Γ΄ κλήσης, αφού το τρίτο έμεινε στο Μπελογκράντσικ",
-   "role_el": "Από τις 9 Ιουλίου έσπευσε μέσω Ράμπισας και Γκράμαντας προς το Βιδίνιο και στάθηκε στη δυτική πλευρά του κλοιού, στο Μουσουμάνε. Στις 17 Ιουλίου χτύπησε το Σμάρνταν και αποκρούστηκε.",
-   "origin_el": "Τα 2ο, 8ο και 13ο Σύνταγμα Γ΄ κλήσης ήταν τον Ιούνιο, μαζί με το 12ο Σύνταγμα Β΄ κλήσης, η φρουρά του οχυρωμένου στρατοπέδου του Ζάγετσαρ. Στις 6 Ιουλίου πέρασαν τα σύνορα ως δεξιά φάλαγγα, μέσω Βράσκα Τσούκα και Κούλας προς το Μπελογκράντσικ."
+   "full_en": "Right column of the Timok Army",
+   "parent_en": "Timok Army",
+   "strength_en": "Two of the 2nd, 8th and 13th Third-ban Regiments, since the third remained at Belogradchik",
+   "role_en": "From 9 July it hurried by way of Rabisha and Gramada towards Vidin and took up position on the western side of the ring, at Musumane. On 17 July it struck Smardan and was repulsed.",
+   "origin_en": "The 2nd, 8th and 13th Third-ban Regiments were in June, together with the 12th Second-ban Regiment, the garrison of the fortified camp of Zaječar. On 6 July they crossed the frontier as the right column, by way of the Vrška Čuka and Kula towards Belogradchik."
   },
   "bg_ruse": {
-   "full_el": "Τάγμα πολιτοφυλακής του Ρούσε",
-   "parent_el": "Φρουρά Βιδινίου",
-   "strength_el": "1 τάγμα",
-   "role_el": "Στις 18 Ιουλίου, στον βόρειο τομέα, απέκρουσε με αντεπίθεση την τελευταία σερβική επίθεση πριν από την ανακωχή. Η θέση του στην άμυνα πριν από εκείνη τη μέρα δεν είναι γνωστή.",
-   "origin_el": "Τάγμα πολιτοφυλακής με το όνομα του Ρούσε, από μεγαλύτερους σε ηλικία εφέδρους με παλιό οπλισμό."
+   "full_en": "Ruse Militia Battalion",
+   "parent_en": "Vidin garrison",
+   "strength_en": "1 battalion",
+   "role_en": "On 18 July, in the northern sector, it repulsed by a counter-attack the last Serbian attack before the armistice. Its place in the defence before that day is not known.",
+   "origin_en": "A militia battalion bearing the name of Ruse, of older reservists with old weapons."
   }
  },
  "sources": [
   {
-   "title": "Наступање Тимочке војске према Белоградчику, Кули и Видину (velikirat.rs· σερβική επίσημη αφήγηση, ημερομηνίες ν.η.)",
+   "title": "Nastupanje Timočke vojske prema Belogradčiku, Kuli i Vidinu (velikirat.rs; Serbian official account, NS dates)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/drugi-balkanski-rat-page/operacije-nakon-bregalnicke-bitke/nastupanje-timocke-vojske-prema-belogradciku-kuli-i-vidinu/"
   },
   {
-   "title": "Операције на фронту Тимочке војске: офанзива бугарске 1. армије према Књажевцу и Зајечару (velikirat.rs· σύνθεση της Στρατιάς του Τίμοκ)",
+   "title": "Operacije na frontu Timočke vojske: ofanziva bugarske 1. armije prema Knjaževcu i Zaječaru (velikirat.rs; composition of the Timok Army)",
    "url": "https://velikirat.rs/balkanski-ratovi-page/drugi-balkanski-rat-page/operacije-nakon-bregalnicke-bitke/operacije-na-frontu-timocke-vojske-ofanziva-bugarske-1-armije-prema-knjazevcu-i-zajecaru/"
   },
   {
-   "title": "Паметник «Бдинци – Победен щурм» (strannik.bg· αναφορά του Κ. Μαρίνοφ της 2ας Αυγούστου 1913, π.η.)",
+   "title": "Pametnik «Bdintsi – Pobeden shturm» (strannik.bg; K. Marinov's report of 2 August 1913, OS)",
    "url": "https://strannik.bg/o/5799/pametnik-ploshtad-bdintsi-pobeden-shturm"
   },
   {
-   "title": "Siege of Vidin (1913) (en.wikipedia· κατά Hristov 1945, Darvingov 1925)",
+   "title": "Siege of Vidin (1913) (en.wikipedia; after Hristov 1945, Darvingov 1925)",
    "url": "https://en.wikipedia.org/wiki/Siege_of_Vidin_(1913)"
   },
   {
-   "title": "Обсада на Видин (1913) (bg.wikipedia)",
-   "url": "https://bg.wikipedia.org/wiki/Обсада_на_Видин_(1913)"
+   "title": "Obsada na Vidin (1913) (bg.wikipedia)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%9E%D0%B1%D1%81%D0%B0%D0%B4%D0%B0_%D0%BD%D0%B0_%D0%92%D0%B8%D0%B4%D0%B8%D0%BD_(1913)"
   },
   {
-   "title": "Осада Видина (1913) (ru.wikipedia)",
-   "url": "https://ru.wikipedia.org/wiki/Осада_Видина_(1913)"
+   "title": "Osada Vidina (1913) (ru.wikipedia)",
+   "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%B0%D0%B4%D0%B0_%D0%92%D0%B8%D0%B4%D0%B8%D0%BD%D0%B0_(1913)"
   },
   {
-   "title": "Опсада Видина (sr.wikipedia)",
-   "url": "https://sr.wikipedia.org/wiki/Опсада_Видина"
+   "title": "Opsada Vidina (sr.wikipedia)",
+   "url": "https://sr.wikipedia.org/wiki/%D0%9E%D0%BF%D1%81%D0%B0%D0%B4%D0%B0_%D0%92%D0%B8%D0%B4%D0%B8%D0%BD%D0%B0"
   },
   {
-   "title": "Вукоман Арачић (sr.wikipedia)",
-   "url": "https://sr.wikipedia.org/wiki/Вукоман_Арачић"
+   "title": "Vukoman Aračić (sr.wikipedia)",
+   "url": "https://sr.wikipedia.org/wiki/%D0%92%D1%83%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD_%D0%90%D1%80%D0%B0%D1%87%D0%B8%D1%9B"
   },
   {
-   "title": "Белоградчик (bg.wikipedia· η πτώση της πόλης, 8–9 Ιουλίου 1913)",
-   "url": "https://bg.wikipedia.org/wiki/Белоградчик"
+   "title": "Belogradchik (bg.wikipedia; the fall of the town, 8–9 July 1913)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%87%D0%B8%D0%BA"
   },
   {
-   "title": "Видинска крепост (bg.wikipedia· οι τρεις οχυρωματικοί δακτύλιοι και η τάφρος)",
-   "url": "https://bg.wikipedia.org/wiki/Видинска_крепост"
+   "title": "Vidinska krepost (bg.wikipedia; the three fortification rings and the moat)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%92%D0%B8%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B0_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82"
   },
   {
-   "title": "The Fortress Artillery during the Balkan Wars (bulgarianartillery.it· πυροβολικό φρουρίου Βιδινίου 1913)",
+   "title": "The Fortress Artillery during the Balkan Wars (bulgarianartillery.it; Vidin fortress artillery 1913)",
    "url": "https://bulgarianartillery.it/Bulgarian%20Artillery%201/Testi/TB_Fortress%20Artillery%201912-13.htm"
   },
   {
-   "title": "104 години от обсадата на Видин (niebg.net· Βόινιτσα, Μπάμπα Βίντα, Ρουμάνοι αξιωματικοί)",
+   "title": "104 godini ot obsadata na Vidin (niebg.net; Voynitsa, Baba Vida, Romanian officers)",
    "url": "https://niebg.net/novini/104-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B8-%D0%BE%D1%82-%D0%BE%D0%B1%D1%81%D0%B0%D0%B4%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%B2%D0%B8%D0%B4%D0%B8%D0%BD-%D0%B8-%D0%B3%D0%B5%D1%80%D0%BE%D0%B8%D1%87%D0%BD/"
   },
   {
-   "title": "Генерал-майор Кръстю Маринов спасява Видин през 1913 г. (otbrana.com)",
+   "title": "General-mayor Krastyu Marinov spasyava Vidin prez 1913 g. (otbrana.com)",
    "url": "https://www.otbrana.com/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8_7567"
   },
   {
-   "title": "Генерал Кръстю Маринов (bgnow.eu, από το desant.net)",
+   "title": "General Krastyu Marinov (bgnow.eu, from desant.net)",
    "url": "http://www.bgnow.eu/news.php?cat=2&cp=4&newsid=46197"
   },
   {
-   "title": "След превземането на Белоградчик (юли 1913 г.) сърбите настъпват към Видин (bvtoshev.wordpress.com· 1ο τάγμα πολιτοφυλακής, Μάνοφ)",
-   "url": "https://bvtoshev.wordpress.com/2017/04/10/след-превземането-на-белоградчик-юли-19/"
+   "title": "Sled prevzemaneto na Belogradchik (yuli 1913 g.) sarbite nastapvat kam Vidin (bvtoshev.wordpress.com; 1st militia battalion, Manov)",
+   "url": "https://bvtoshev.wordpress.com/2017/04/10/%D1%81%D0%BB%D0%B5%D0%B4-%D0%BF%D1%80%D0%B5%D0%B2%D0%B7%D0%B5%D0%BC%D0%B0%D0%BD%D0%B5%D1%82%D0%BE-%D0%BD%D0%B0-%D0%B1%D0%B5%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%87%D0%B8%D0%BA-%D1%8E%D0%BB%D0%B8-19/"
   },
   {
-   "title": "Генерал Мариново, Новоселци, Иново (bg.wikipedia· Μουσουμάνε, Σμάρνταν)",
-   "url": "https://bg.wikipedia.org/wiki/Генерал_Мариново"
+   "title": "General Marinovo, Novoseltsi, Inovo (bg.wikipedia; Musumane, Smardan)",
+   "url": "https://bg.wikipedia.org/wiki/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB_%D0%9C%D0%B0%D1%80%D0%B8%D0%BD%D0%BE%D0%B2%D0%BE"
   },
   {
-   "title": "Генерал Кръстю Маринов – спасителят на Видинската крепост (namegdana.com· Μουσουμάνε)",
+   "title": "General Krastyu Marinov – spasitelyat na Vidinskata krepost (namegdana.com; Musumane)",
    "url": "https://namegdana.com/general-krastio-marinov-spasitelqt-na-vidinskata-krepost/"
   },
   {
@@ -4589,10 +4591,8 @@
    "url": "https://en.wikipedia.org/wiki/First_Army_(Bulgaria)"
   },
   {
-   "title": "Wikidata: συντεταγμένες χωριών, πόλεων και διασέλων (ερωτήματα SPARQL)",
+   "title": "Wikidata: coordinates of villages, towns and passes (SPARQL queries)",
    "url": "https://www.wikidata.org"
   }
- ],
- "date_notes": "Όλες οι ημερομηνίες είναι π.η. Η σερβική επίσημη αφήγηση (velikirat.rs) δίνει ν.η.: έναρξη προέλασης το απόγευμα της 19 Ιουλ. ν.η. = 6 Ιουλ. π.η., Κούλα το ίδιο βράδυ· Ράμπισα και Βόινιτσα 20 Ιουλ. ν.η. = 7· έφοδος στο Μπελογκράντσικ το πρωί της 21 Ιουλ. ν.η. = 8, είσοδος 22 Ιουλ. ν.η. = 9· Μπέλα Ράντα 21–22 Ιουλ. ν.η. = 8–9· κλοιός 25 Ιουλ. ν.η. = 12· πρόταση παράδοσης 27 Ιουλ. ν.η. = 14· γενική έφοδος 13:00 της 30 Ιουλ. ν.η. = 17· ανακωχή 12:00 της 31 Ιουλ. ν.η. = 18 Ιουλ. π.η. Η αναφορά του Μαρίνοφ (π.η.) συμφωνεί για Κούλα (6 Ιουλ.), Μπέλα Ράντα (8–9 Ιουλ.) και την είσοδο των τμημάτων του Μπελογκράντσικ στο Βιδίνιο (νύχτα 9/10 Ιουλ.)· όμως γράφει ότι οι Σέρβοι απέκλεισαν το φρούριο μόλις στις 15 Ιουλ. και επιτέθηκαν στον τομέα του Νοβοσέλτσι στις 15, 17 και 18 Ιουλ., και ότι οι εχθροπραξίες έληξαν «το σούρουπο» της 18ης. Η ιστορία ακολουθεί τη σερβική αφήγηση για τον κλοιό (12 Ιουλ.) και τις ώρες. Ώρα εφόδου 17 Ιουλ.: 13:00 κατά τη σερβική αφήγηση, «αργά το απόγευμα» κατά en/bg.wiki. Η βουλγαρική εκδοχή ότι οι Σέρβοι επιτέθηκαν από βορρά αφού ανακοίνωσαν την ανακωχή (bg/en.wiki) δεν ταυτίζεται ρητά με το Απόσπασμα Νεγκότιν που πολέμησε ως τις 15:00· η ru.wiki βάζει τη γενική κατάπαυση του πυρός την επομένη. Το events.json (w2_vidin_siege, 12–18 Ιουλ. π.η.) συμφωνεί με τις πηγές· η ιστορία αρχίζει νωρίτερα, στις 5 Ιουλ. (ανάληψη διοίκησης από τον Μαρίνοφ· ru.wiki «5(18) июля»), για να καλύψει Κούλα και Μπελογκράντσικ. Το r_w2_belogradchik_link βάζει τη συνάντηση Ρουμάνων και Σέρβων στο Μπελογκράντσικ στις 12 Ιουλ.· η bg.wiki (Белоградчик) τη βάζει στις 9 Ιουλ., κατά την είσοδο των Σέρβων. Η sr.wiki (Вукоман Арачић) δίνει αντεπίθεση από 2/15 Ιουλ. και Μπελογκράντσικ «21 Ιουλίου» (ν.η.)· η sr.wiki «Опсада Видина» και το riznica.net δίνουν 25–31 Ιουλ. ν.η. Το historyofbg.com γράφει «14 Ιουνίου» (τυπογραφικό) και ο δήμος Βιδινίου «10–15 Ιουλίου». Η αφήγηση του Κνιάζεβατς γράφει ότι η σερβική αντεπίθεση ξεκίνησε 2 Ιουλ. και πήρε την Κούλα· οι πηγές αυτής της ιστορίας δίνουν για την Κούλα 6 Ιουλ.",
- "notes": "Συντεταγμένες από Wikidata (ερωτήματα SPARQL) και τα infobox της bg/en.wiki. Το Σμάρνταν συγχωνεύτηκε στο Ίνοβο το 1960 και σχεδιάστηκε στο κέντρο του Ίνοβο (κατά προσέγγιση). Το Μουσουμάνε είναι το σημερινό Γκενεράλ Μαρίνοβο (μετονομασία 1934)· κατά το namegdana.com εκεί δόθηκαν οι κύριες μάχες με τους Σέρβους. Το «Гулманово» της σερβικής αφήγησης ταυτίστηκε με το Γκολεμάνοβο (Големаново), δυτικά της Κούλας· η ταύτιση είναι υπόθεση. Το «Рајков сават» (κοντά στο σερβικό Βέλικι Ίζβορ) δεν σχεδιάστηκε. Το οχυρό Ταταρτζίκ (bg.wiki: νότιος τομέας, πλημμυρισμένος) δεν έχει λήμμα σε γαζετέερ· τοποθετήθηκε 3,5 χλμ. νοτιονοτιοδυτικά του φρουρίου, όπως και το σημάδι του πλημμυρισμένου κάμπου, κατά προσέγγιση. Ο σερβικός κλοιός ορίζεται στην πηγή ως «Δούναβης – Вибдол – Грљане – Бела Рада – Чунгуруз – Δούναβης»· το Вибдол ερμηνεύτηκε ως ο ποταμός Βίντμπολ (εκβολή κοντά στο Ντουνάβτσι), ενώ το Грљане και το Чунгуруз δεν ταυτίστηκαν. Γι' αυτό η γραμμή κλοιού είναι σχηματική: εκβολή Βίντμπολ – Τάρνιανε – Μπέλα Ράντα – Μουσουμάνε – Ντινκόβιτσα – Νεγκοβάνοβτσι – Δούναβης στο Γκομοτάρτσι. Η βουλγαρική κύρια γραμμή είναι επίσης σχηματική, 3–4 χλμ. από το παλιό φρούριο, με άκρα στον Δούναβη (πηγή: σερβική αφήγηση)· το βόρειο άκρο κοντά στο Καπιτάνοβτσι και την Ποκράινα είναι εκτίμηση. Οι πηγές ονομάζουν μόνο τον τομέα του Νοβοσέλτσι (δύση· «Новоселски участък» στην αναφορά του Μαρίνοφ), τον νότιο τομέα (Ταταρτζίκ) και τον βόρειο (επίθεση της 18ης). Θέσεις μονάδων: στην πολιορκία οι πηγές δίνουν ρητά μόνο την αριστερή φάλαγγα (7ο Σύνταγμα, τάγμα 1ου Μικτού) στη Μπέλα Ράντα και τον τομέα της εφόδου (Νοβοσέλτσι – Σμάρνταν). Η δεξιά φάλαγγα (δύο συντάγματα, αφού ένα έμεινε φρουρά στο Μπελογκράντσικ· η πηγή δεν λέει ποιο) σχεδιάστηκε δυτικά–βορειοδυτικά, στο Μουσουμάνε· το ιππικό στον νότο, όπου έκοβε τους δρόμους· το Απόσπασμα Νεγκότιν (2 τάγματα «τελευταίας άμυνας» και 1 πυροβολαρχία θέσεως) στον βορρά, ερχόμενο από το Μπρέγκοβο. Ότι η βόρεια επίθεση της 18ης που απέκρουσε το τάγμα του Ρούσε ήταν του Αποσπάσματος Νεγκότιν είναι συμπέρασμα, όχι δεδομένο των πηγών. Επειδή δεν είναι γνωστό ποιο από τα 2ο, 8ο και 13ο Σύνταγμα έμεινε στο Μπελογκράντσικ, από το βήμα 6 εμφανίζονται ως «Δεξιά φάλαγγα» και «Φρουρά Μπελογκράντσικ». Οι βουλγαρικές μονάδες που ήρθαν από το Μπελογκράντσικ δείχνονται ως εφεδρεία μέσα στην πόλη και στις 17 Ιουλ. να μετακινούνται στον δυτικό τομέα· οι πηγές λένε μόνο ότι ο Μαρίνοφ μετέφερε δυνάμεις από τον νότο στον απειλούμενο τομέα, όχι ποιες. Οι θέσεις του 1ου τάγματος πολιτοφυλακής (Μάνοφ) και του τάγματος του Ρούσε μέσα στην άμυνα δεν είναι γνωστές· το δεύτερο σχεδιάστηκε στον βορρά, όπου αντεπιτέθηκε. Η σύνθεση του αποσπάσματος της εξόδου (8–9 Ιουλ.) δεν δίνεται πέρα από «δύο τάγματα και μία πυροβολαρχία». Ως «τάγματα πολιτοφυλακής» αποδίδονται οι βουλγαρικές «опълченски дружини». Το στρατηγείο της Στρατιάς του Τίμοκ σχεδιάστηκε στο Ζάγετσαρ και από τις 7 Ιουλ. στην Κούλα (φωτογραφία του επιτελείου στην Κούλα, Ιούλιος 1913, sr.wiki)· στα βήματα της πολιορκίας παραλείπεται. Οι διαδρομές Μπελογκράντσικ – Βιδίνιο (δεξιά φάλαγγα, ιππικό, υποχώρηση της βουλγαρικής φρουράς) και η πορεία της αριστερής φάλαγγας ως τη Βόινιτσα είναι σχηματικές. Δυνάμεις: η Στρατιά του Τίμοκ είχε 20.719 άνδρες και 103 πυροβόλα την 1η Ιουλ. π.η.· γύρω από το Βιδίνιο 21 τάγματα και 54 πυροβόλα (σερβική αφήγηση· bg/ru.wiki: 16–21 τάγματα Γ΄ κλήσης, 54 πυροβόλα με έξι ταχυβόλες και οβιδοβόλες πυροβολαρχίες)· ο πίνακας της en.wiki δίνει 8.500 χωρίς πηγή και βουλγαρικά δημοσιεύματα 32.000. Φρουρά: 4.200 άνδρες και 52 πυροβόλα (σερβική αφήγηση, bg/en.wiki) ή 5.727 (otbrana.com, desant.net, ru.wiki). Κατά το bulgarianartillery.it, τον Ιούνιο έμεναν για την άμυνα του φρουρίου 6 πυροβόλα 57 χλστ., 6 των 9 λιβρών, 6 κοντά των 24 λιβρών, 4 όλμοι 6 ιντσών και 4 πολυβόλα. Το 31ο Σύνταγμα είναι όπως στην αναφορά του Μαρίνοφ· άλλη, μη επιβεβαιωμένη απαρίθμηση της φρουράς δίνει «5 τάγματα πολιτοφυλακής, 1 συμπληρωματικό τάγμα, 1 τάγμα του 17ου Ντοροστόλ και 2 λόχους του 33ου Σβίστοφ». Απώλειες: η αναφορά του Μαρίνοφ (2 αξιωματικοί και 43 οπλίτες νεκροί, 1 και 327 τραυματίες, 20 και 50 κλονισμένοι, 23 αγνοούμενοι, μαζί με τις εξόδους) διαφέρει από τους 84 νεκρούς και τραυματίες του Ντάρβινγκοφ (en.wiki, κάρτα μάχης). Σερβικές απώλειες: 70 στη Βόινιτσα, περίπου 130 στη Μπέλα Ράντα· σύνολο άγνωστο. Η ρουμανική στρατιά (αφοπλισμός πολιτοφυλάκων κοντά στο Λομ, αξιωματικοί από το Καλαφάτ στις 18 Ιουλ.) αναφέρεται στα κείμενα αλλά δεν σχεδιάζεται. Η ενέδρα της Βόινιτσας: niebg.net (19 νεκροί, 1 επιζών), otbrana.com και desant.net γράφουν «Бойница»· η σερβική αφήγηση έχει «Војница», που ταιριάζει με τον δρόμο Κούλας – Βιδινίου."
+ ]
 }

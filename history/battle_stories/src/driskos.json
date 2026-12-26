@@ -1,8 +1,8 @@
 {
  "id": "driskos",
- "title_el": "Δρίσκος: οι Γαριβαλδινοί και ο Μαβίλης",
- "subtitle_el": "Ήπειρος · 26–28 Νοεμβρίου 1912",
- "cover_el": "Στα τέλη Νοεμβρίου 1912, ενώ ο Στρατός της Ηπείρου πλησίαζε το Μπιζάνι, το Απόσπασμα Μετσόβου, με αιχμή τους ερυθροχίτωνες εθελοντές του Γαριβάλδη, πήρε με νυχτερινή έφοδο τον Δρίσκο, την κορυφογραμμή πάνω από την ανατολική όχθη της Παμβώτιδας. Η οθωμανική 19η Μεραρχία, που μόλις είχε φτάσει από το Μοναστήρι, αντεπιτέθηκε δύο μέρες και έδιωξε τους εθελοντές, που είχαν μείνει χωρίς πυρομαχικά. Εκεί σκοτώθηκε ο ποιητής Λορέντζος Μαβίλης, και η τελευταία γαριβαλδινή εκστρατεία για την Ελλάδα τελείωσε με τη διάλυση της λεγεώνας.",
+ "title_en": "Driskos: the Garibaldini and Mavilis",
+ "subtitle_en": "Epirus · 26–28 November 1912",
+ "cover_en": "In late November 1912, while the Army of Epirus was approaching Bizani, the Metsovo Detachment, spearheaded by Garibaldi's red-shirted volunteers, took by night assault Driskos, the ridge above the eastern shore of Lake Pamvotis. The Ottoman 19th Division, which had only just arrived from Monastir, counter-attacked for two days and drove off the volunteers, who had been left without ammunition. The poet Lorentzos Mavilis was killed there, and the last Garibaldian expedition for Greece ended with the disbandment of the legion.",
  "war": 1,
  "event_ids": [
   "w1_driskos"
@@ -12,27 +12,28 @@
  "sides": [
   {
    "key": "greek",
-   "name_el": "Απόσπασμα Μετσόβου και ερυθροχίτωνες",
-   "commander_el": "Συνταγματάρχης Δημήτριος Ματθαιόπουλος · Ριτσιότι Γαριβάλδης"
+   "name_en": "Metsovo Detachment and Redshirts",
+   "commander_en": "Colonel Dimitrios Matthaiopoulos · Ricciotti Garibaldi"
   },
   {
    "key": "turkish",
-   "name_el": "Σώμα Ιωαννίνων και 19η Μεραρχία",
-   "commander_el": "Εσάτ πασάς · Φαΐκ μπέης"
+   "name_en": "Ioannina Corps and 19th Division",
+   "commander_en": "Esat Pasha · Faik Bey"
   }
  ],
  "places": [
   {
    "id": "metsovo",
-   "name_el": "Μέτσοβο",
+   "name_en": "Metsovo",
    "kind": "town",
    "lon": 21.1839,
    "lat": 39.7703,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 595
   },
   {
    "id": "chrysovitsa",
-   "name_el": "Χρυσοβίτσα",
+   "name_en": "Chrysovitsa",
    "kind": "village",
    "lon": 21.0746,
    "lat": 39.7796,
@@ -40,25 +41,25 @@
   },
   {
    "id": "baldouma",
-   "name_el": "Γέφυρα Μπαλντούμα",
+   "name_en": "Baldouma Bridge",
    "kind": "bridge",
    "lon": 20.9985,
    "lat": 39.697,
-   "src": "osm (οικισμός Μπαλτούμα, Δήμος Μετσόβου)· η γέφυρα στο πέρασμα του ποταμού δίπλα στον οικισμό",
+   "src": "osm (settlement of Baltouma, Municipality of Metsovo); the bridge at the river crossing beside the settlement",
    "approx": true
   },
   {
    "id": "kamber_aga",
-   "name_el": "Χάνι Καμπέρ Αγά",
+   "name_en": "Kamber Aga Khan",
    "kind": "camp",
    "lon": 20.963,
    "lat": 39.7242,
-   "src": "osm (Γεφύρι Καμπέρ Αγά)· το χάνι δίπλα στο γεφύρι, βορειοανατολικά της Κρυόβρυσης (en.wiki)",
+   "src": "osm (Kamber Aga Bridge); the khan beside the bridge, north-east of Kryovrysi (en.wiki)",
    "approx": true
   },
   {
    "id": "greveniti",
-   "name_el": "Γρεβενίτι",
+   "name_en": "Greveniti",
    "kind": "village",
    "lon": 21.0041,
    "lat": 39.8057,
@@ -66,7 +67,7 @@
   },
   {
    "id": "tristeno",
-   "name_el": "Τρίστενο",
+   "name_en": "Tristeno",
    "kind": "village",
    "lon": 21.0007,
    "lat": 39.793,
@@ -74,15 +75,15 @@
   },
   {
    "id": "kryovrysi",
-   "name_el": "Γοβριτσά (Κρυόβρυση)",
+   "name_en": "Govritsa (Kryovrysi)",
    "kind": "village",
    "lon": 20.9478,
    "lat": 39.6972,
-   "src": "el.wiki (παλιά ονομασία Γοβριτσά· η «Giobourtza»/«Γιοβουρτσά» των πηγών)"
+   "src": "el.wiki (former name Govritsa; the 'Giobourtza'/'Giovourtsa' of the sources)"
   },
   {
    "id": "ligkiades",
-   "name_el": "Λιγκιάδες",
+   "name_en": "Lingiades",
    "kind": "village",
    "lon": 20.89,
    "lat": 39.69,
@@ -90,7 +91,7 @@
   },
   {
    "id": "mazia",
-   "name_el": "Μάζια (Μάζι)",
+   "name_en": "Mazia (Mazi)",
    "kind": "village",
    "lon": 20.9489,
    "lat": 39.6731,
@@ -98,7 +99,7 @@
   },
   {
    "id": "loggades",
-   "name_el": "Λογγάδες",
+   "name_en": "Longades",
    "kind": "village",
    "lon": 20.9392,
    "lat": 39.6589,
@@ -106,7 +107,7 @@
   },
   {
    "id": "vasiliki",
-   "name_el": "Βασιλική (Γιάνιστα)",
+   "name_en": "Vasiliki (Gianista)",
    "kind": "village",
    "lon": 20.9475,
    "lat": 39.642,
@@ -114,59 +115,59 @@
   },
   {
    "id": "driskos",
-   "name_el": "Δρίσκος",
+   "name_en": "Driskos",
    "kind": "mountain",
    "lon": 20.9728,
    "lat": 39.6686,
-   "src": "geonames (όρος Δρίσκος, ~943 μ.)· εδώ και το οθωμανικό στρατόπεδο"
+   "src": "geonames (Mount Driskos, ~943 m); the Ottoman camp is placed here too"
   },
   {
    "id": "h1053",
-   "name_el": "Ύψωμα 1053",
+   "name_en": "Height 1053",
    "kind": "hill",
    "lon": 20.9745,
    "lat": 39.6635,
-   "src": "εκτίμηση: στην κορυφογραμμή του Δρίσκου, ανάμεσα στο στρατόπεδο και την Αγία Παρασκευή",
+   "src": "estimate: on the Driskos ridge, between the camp and Agia Paraskevi",
    "approx": true
   },
   {
    "id": "h1078",
-   "name_el": "Ύψωμα 1078",
+   "name_en": "Height 1078",
    "kind": "hill",
    "lon": 20.977,
    "lat": 39.6575,
-   "src": "εκτίμηση: στην κορυφογραμμή του Δρίσκου (ύψος 1.078 μ. κατά athensmagazine), βόρεια της Αγίας Παρασκευής",
+   "src": "estimate: on the Driskos ridge (height 1,078 m according to athensmagazine), north of Agia Paraskevi",
    "approx": true
   },
   {
    "id": "agia_paraskevi",
-   "name_el": "Αγία Παρασκευή – μονή Τζιόρας",
+   "name_en": "Agia Paraskevi – Tziora Monastery",
    "kind": "pass",
    "lon": 20.9762,
    "lat": 39.6508,
-   "src": "osm: ναΐσκος Αγ. Παρασκευής (39.6510, 20.9774) και ναός Αγ. Νικολάου (39.6507, 20.9751) στην παλαιά οδό Ιωαννίνων–Μετσόβου, δίπλα στο μνημείο Μαβίλη (39.6506, 20.9723, travelioannina)· ταύτιση με τη μονή Αγ. Νικολάου Τζιόρας κατά poimin.gr («δυτική πλαγιά του Δρίσκου, 3 χλμ. από τη Βασιλική»)",
+   "src": "osm: chapel of Ag. Paraskevi (39.6510, 20.9774) and church of Ag. Nikolaos (39.6507, 20.9751) on the old Ioannina–Metsovo road, beside the Mavilis monument (39.6506, 20.9723, travelioannina); identified with the monastery of Ag. Nikolaos Tzioras according to poimin.gr ('western slope of Driskos, 3 km from Vasiliki')",
    "approx": true
   },
   {
    "id": "lefka_khan",
-   "name_el": "Χάνι της Λεύκας",
+   "name_en": "Lefka Khan",
    "kind": "camp",
    "lon": 20.934,
    "lat": 39.646,
-   "src": "εκτίμηση: «κοντά στη λίμνη» (athensmagazine, ellinonfos)· ανατολική όχθη, ανάμεσα σε Λογγάδες και Βασιλική",
+   "src": "estimate: 'near the lake' (athensmagazine, ellinonfos); eastern shore, between Longades and Vasiliki",
    "approx": true
   },
   {
    "id": "kastritsa",
-   "name_el": "Καστρίτσα",
+   "name_en": "Kastritsa",
    "kind": "fort",
    "lon": 20.9165,
    "lat": 39.6211,
-   "src": "osm (Λόφος Καστρίτσας, 770 μ.)"
+   "src": "osm (Kastritsa hill, 770 m)"
   },
   {
    "id": "koutselio",
-   "name_el": "Κουτσελιό",
+   "name_en": "Koutselio",
    "kind": "village",
    "lon": 20.9124,
    "lat": 39.5883,
@@ -174,15 +175,16 @@
   },
   {
    "id": "ioannina",
-   "name_el": "Ιωάννινα",
+   "name_en": "Ioannina",
    "kind": "town",
    "lon": 20.8522,
    "lat": 39.6636,
-   "src": "el.wiki"
+   "src": "el.wiki",
+   "label_id": 584
   },
   {
    "id": "island",
-   "name_el": "Νησί Ιωαννίνων",
+   "name_en": "Ioannina Island",
    "kind": "village",
    "lon": 20.8753,
    "lat": 39.6775,
@@ -190,7 +192,7 @@
   },
   {
    "id": "lake",
-   "name_el": "Λίμνη Παμβώτιδα",
+   "name_en": "Lake Pamvotis",
    "kind": "lake",
    "lon": 20.885,
    "lat": 39.6625,
@@ -200,14 +202,14 @@
  "steps": [
   {
    "date_os": "1912-11-24",
-   "time_el": "17–24 Νοεμβρίου",
-   "title_el": "Το Απόσπασμα Μετσόβου",
-   "text_el": "Από τις 17 ως τις 20 Νοεμβρίου έφτασαν στο Μέτσοβο οι ερυθροχίτωνες του Ριτσιότι Γαριβάλδη: 2.224 εθελοντές σε τέσσερα τάγματα, μόνο 140–200 από αυτούς Ιταλοί, με παλιά τουφέκια Γκρα και χωρίς χειμερινές χλαίνες. Δύο από τα τάγματα αποτελούσαν το Σώμα Ελλήνων Ερυθροχιτώνων του κόμη Αλέξανδρου Ρώμα, έξι λόχοι των 200 περίπου ανδρών. Μαζί με ένα τάγμα τακτικού σχημάτισαν το Απόσπασμα Μετσόβου, περίπου 3.800 άνδρες, που ανέλαβε στις 23 ο συνταγματάρχης Δημήτριος Ματθαιόπουλος. Στις 24 ο Σαπουντζάκης διέταξε τον Ρώμα να πάρει τον Δρίσκο και τη βορειοανατολική όχθη της Παμβώτιδας, και οι λόχοι του ξεκίνησαν μέσω Χρυσοβίτσας. Ο Πεππίνο Γαριβάλδης βάδιζε ήδη με 500 άνδρες προς τη γέφυρα του Μπαλντούμα. Στον Δρίσκο φύλαγαν περίπου 600 Οθωμανοί με δύο πυροβόλα.",
+   "time_en": "17–24 November",
+   "title_en": "The Metsovo Detachment",
+   "text_en": "From 17 to 20 November Ricciotti Garibaldi's Redshirts arrived at Metsovo: 2,224 volunteers in four battalions, only 140–200 of them Italians, with old Gras rifles and without winter greatcoats. Two of the battalions made up Count Alexandros Romas's Corps of Greek Redshirts, six companies of about 200 men each. Together with one regular battalion they formed the Metsovo Detachment, about 3,800 men, which Colonel Dimitrios Matthaiopoulos took over on the 23rd. On the 24th Sapountzakis ordered Romas to take Driskos and the north-eastern shore of Lake Pamvotis, and his companies set out via Chrysovitsa. Peppino Garibaldi was already marching with 500 men towards the Baldouma bridge. About 600 Ottomans with two guns were guarding Driskos.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "name_en": "Matthaiopoulos (Metsovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "metsovo",
@@ -216,7 +218,7 @@
     {
      "id": "gr_regbat",
      "side": "greek",
-     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "name_en": "Regular Bn (Metsovo)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "metsovo",
@@ -225,7 +227,7 @@
     {
      "id": "gr_dil",
      "side": "greek",
-     "name_el": "Διλοχία τακτικού",
+     "name_en": "Two regular coys",
      "type": "infantry",
      "echelon": "detachment",
      "at": "metsovo",
@@ -234,7 +236,7 @@
     {
      "id": "gr_mtn",
      "side": "greek",
-     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "name_en": "Mountain guns (3)",
      "type": "artillery",
      "echelon": "group",
      "at": "metsovo",
@@ -243,7 +245,7 @@
     {
      "id": "gr_gar2",
      "side": "greek",
-     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "name_en": "Garibaldini main body",
      "type": "infantry",
      "echelon": "battalion",
      "at": "metsovo",
@@ -252,7 +254,7 @@
     {
      "id": "gr_cret_b",
      "side": "greek",
-     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "name_en": "Kriaris – Makris Cretans (270)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "metsovo",
@@ -261,7 +263,7 @@
     {
      "id": "gr_romas",
      "side": "greek",
-     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "name_en": "Romas – Bardopoulos",
      "type": "hq",
      "echelon": "detachment",
      "at": "chrysovitsa",
@@ -270,7 +272,7 @@
     {
      "id": "gr_rs1",
      "side": "greek",
-     "name_el": "1ος λόχος (Δαπόντες)",
+     "name_en": "1st Coy (Dapontes)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 21.12,
@@ -280,7 +282,7 @@
     {
      "id": "gr_rs2",
      "side": "greek",
-     "name_el": "2ος λόχος",
+     "name_en": "2nd Coy",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 21.12,
@@ -290,7 +292,7 @@
     {
      "id": "gr_rs3",
      "side": "greek",
-     "name_el": "3ος λόχος (Βέργης)",
+     "name_en": "3rd Coy (Vergis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "chrysovitsa",
@@ -299,7 +301,7 @@
     {
      "id": "gr_rs4",
      "side": "greek",
-     "name_el": "4ος λόχος (Κονδύλης)",
+     "name_en": "4th Coy (Kondylis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "chrysovitsa",
@@ -308,7 +310,7 @@
     {
      "id": "gr_rs5",
      "side": "greek",
-     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "name_en": "5th Coy (Mantzouranis)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 21.04,
@@ -318,7 +320,7 @@
     {
      "id": "gr_rs6",
      "side": "greek",
-     "name_el": "Λόχος Γιοβάνη",
+     "name_en": "Giovanis's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 21.04,
@@ -328,7 +330,7 @@
     {
      "id": "gr_pep",
      "side": "greek",
-     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "name_en": "Peppino's Garibaldini (500)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "baldouma",
@@ -337,7 +339,7 @@
     {
      "id": "gr_vol_grev",
      "side": "greek",
-     "name_el": "Εθελοντές Γρεβενιτίου",
+     "name_en": "Greveniti volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "greveniti",
@@ -346,7 +348,7 @@
     {
      "id": "gr_vol_tris",
      "side": "greek",
-     "name_el": "Εθελοντές Τριστένου",
+     "name_en": "Tristeno volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "tristeno",
@@ -355,7 +357,7 @@
     {
      "id": "tr_chass",
      "side": "turkish",
-     "name_el": "23ο Τάγμα Κυνηγών",
+     "name_en": "23rd Rifle Bn",
      "type": "infantry",
      "echelon": "battalion",
      "at": "driskos",
@@ -364,7 +366,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "name_en": "Redif Bn (Mallakastër)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "driskos",
@@ -373,7 +375,7 @@
     {
      "id": "tr_obty",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Δρίσκου (2 πυρ.)",
+     "name_en": "Driskos battery (2 guns)",
      "type": "artillery",
      "echelon": "group",
      "at": "driskos",
@@ -382,7 +384,7 @@
     {
      "id": "tr_esat",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "name_en": "Esat Pasha (Ioannina Corps)",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -391,7 +393,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -400,7 +402,7 @@
     {
      "id": "tr_island",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Νησιού",
+     "name_en": "Island battery",
      "type": "artillery",
      "echelon": "group",
      "at": "island",
@@ -417,7 +419,7 @@
       "chrysovitsa",
       "baldouma"
      ],
-     "desc_el": "Ο Πεππίνο Γαριβάλδης βαδίζει ήδη με 500 άνδρες από το Μέτσοβο, μέσω Χρυσοβίτσας, προς τη γέφυρα του Μπαλντούμα, στον δρόμο για τα Γιάννενα."
+     "desc_en": "Peppino Garibaldi is already marching with 500 men from Metsovo, via Chrysovitsa, towards the Baldouma bridge, on the road to Ioannina."
     },
     {
      "unit": "gr_romas",
@@ -427,7 +429,7 @@
       "metsovo",
       "chrysovitsa"
      ],
-     "desc_el": "Στις 24 Νοεμβρίου ο Σαπουντζάκης διατάζει τον Ρώμα να πάρει τον Δρίσκο· οι έξι λόχοι του ξεκινούν από το Μέτσοβο μέσω Χρυσοβίτσας."
+     "desc_en": "On 24 November Sapountzakis orders Romas to take Driskos; his six companies set out from Metsovo via Chrysovitsa."
     }
    ],
    "lines": [],
@@ -469,14 +471,14 @@
   },
   {
    "date_os": "1912-11-25",
-   "time_el": "απόγευμα",
-   "title_el": "Στο χάνι του Καμπέρ Αγά",
-   "text_el": "Στις 25 Νοεμβρίου οι 500 του Πεππίνο έφτασαν χωρίς αντίσταση στο χάνι του Καμπέρ Αγά, βορειοανατολικά της Γοβριτσάς (σήμερα Κρυόβρυση), στον παλιό δρόμο προς τα Γιάννενα. Πίσω τους, από τη γέφυρα του Μπαλντούμα, ανέβαιναν οι έξι λόχοι του Ρώμα με επιτελάρχη τον ταγματάρχη Δημήτριο Μπαρδόπουλο· ακολουθούσαν το κύριο σώμα των Γαριβαλδινών και 270 Κρητικοί. Το απόγευμα έγινε σύσκεψη στους πρόποδες του Δρίσκου και αποφασίστηκε αναγνώριση με 60 άνδρες υπό τον λοχαγό Παλιούρα. Ο Ματθαιόπουλος διέταξε τους εθελοντές του Τριστένου και του Γρεβενιτίου να κατέβουν προς την Κρυόβρυση. Απέναντι, το 23ο Τάγμα Κυνηγών, ένα τάγμα ρεντίφ και μια πυροβολαρχία κρατούσαν την κορυφογραμμή του Δρίσκου πάνω από τον δρόμο.",
+   "time_en": "afternoon",
+   "title_en": "At the Kamber Aga khan",
+   "text_en": "On 25 November Peppino's 500 reached, unopposed, the Kamber Aga khan, north-east of Govritsa (today Kryovrysi), on the old road to Ioannina. Behind them, from the Baldouma bridge, came Romas's six companies with Major Dimitrios Bardopoulos as chief of staff; the main body of the Garibaldini and 270 Cretans followed. In the afternoon a council was held at the foot of Driskos and a reconnaissance with 60 men under Captain Paliouras was decided on. Matthaiopoulos ordered the volunteers of Tristeno and Greveniti to come down towards Kryovrysi. Opposite, the 23rd Rifle Battalion, a Redif battalion and a battery held the Driskos ridge above the road.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "name_en": "Matthaiopoulos (Metsovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "metsovo",
@@ -485,7 +487,7 @@
     {
      "id": "gr_regbat",
      "side": "greek",
-     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "name_en": "Regular Bn (Metsovo)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "metsovo",
@@ -494,7 +496,7 @@
     {
      "id": "gr_dil",
      "side": "greek",
-     "name_el": "Διλοχία τακτικού",
+     "name_en": "Two regular coys",
      "type": "infantry",
      "echelon": "detachment",
      "at": "metsovo",
@@ -503,7 +505,7 @@
     {
      "id": "gr_mtn",
      "side": "greek",
-     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "name_en": "Mountain guns (3)",
      "type": "artillery",
      "echelon": "group",
      "at": "metsovo",
@@ -512,7 +514,7 @@
     {
      "id": "gr_gar2",
      "side": "greek",
-     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "name_en": "Garibaldini main body",
      "type": "infantry",
      "echelon": "battalion",
      "at": "baldouma",
@@ -521,7 +523,7 @@
     {
      "id": "gr_cret_b",
      "side": "greek",
-     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "name_en": "Kriaris – Makris Cretans (270)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "chrysovitsa",
@@ -530,7 +532,7 @@
     {
      "id": "gr_pep",
      "side": "greek",
-     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "name_en": "Peppino's Garibaldini (500)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kamber_aga",
@@ -539,7 +541,7 @@
     {
      "id": "gr_romas",
      "side": "greek",
-     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "name_en": "Romas – Bardopoulos",
      "type": "hq",
      "echelon": "detachment",
      "lon": 20.9555,
@@ -549,7 +551,7 @@
     {
      "id": "gr_rs1",
      "side": "greek",
-     "name_el": "1ος λόχος (Δαπόντες)",
+     "name_en": "1st Coy (Dapontes)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kamber_aga",
@@ -558,7 +560,7 @@
     {
      "id": "gr_rs2",
      "side": "greek",
-     "name_el": "2ος λόχος",
+     "name_en": "2nd Coy",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.9555,
@@ -568,7 +570,7 @@
     {
      "id": "gr_rs3",
      "side": "greek",
-     "name_el": "3ος λόχος (Βέργης)",
+     "name_en": "3rd Coy (Vergis)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.9555,
@@ -578,7 +580,7 @@
     {
      "id": "gr_rs4",
      "side": "greek",
-     "name_el": "4ος λόχος (Κονδύλης)",
+     "name_en": "4th Coy (Kondylis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kamber_aga",
@@ -587,7 +589,7 @@
     {
      "id": "gr_rs5",
      "side": "greek",
-     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "name_en": "5th Coy (Mantzouranis)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.9555,
@@ -597,7 +599,7 @@
     {
      "id": "gr_rs6",
      "side": "greek",
-     "name_el": "Λόχος Γιοβάνη",
+     "name_en": "Giovanis's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kamber_aga",
@@ -606,7 +608,7 @@
     {
      "id": "gr_vol_grev",
      "side": "greek",
-     "name_el": "Εθελοντές Γρεβενιτίου",
+     "name_en": "Greveniti volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "greveniti",
@@ -615,7 +617,7 @@
     {
      "id": "gr_vol_tris",
      "side": "greek",
-     "name_el": "Εθελοντές Τριστένου",
+     "name_en": "Tristeno volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "tristeno",
@@ -624,7 +626,7 @@
     {
      "id": "tr_chass",
      "side": "turkish",
-     "name_el": "23ο Τάγμα Κυνηγών",
+     "name_en": "23rd Rifle Bn",
      "type": "infantry",
      "echelon": "battalion",
      "at": "driskos",
@@ -633,7 +635,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "name_en": "Redif Bn (Mallakastër)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "driskos",
@@ -642,7 +644,7 @@
     {
      "id": "tr_obty",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Δρίσκου (2 πυρ.)",
+     "name_en": "Driskos battery (2 guns)",
      "type": "artillery",
      "echelon": "group",
      "at": "driskos",
@@ -651,7 +653,7 @@
     {
      "id": "tr_esat",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "name_en": "Esat Pasha (Ioannina Corps)",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -660,7 +662,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -669,7 +671,7 @@
     {
      "id": "tr_island",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Νησιού",
+     "name_en": "Island battery",
      "type": "artillery",
      "echelon": "group",
      "at": "island",
@@ -685,7 +687,7 @@
       "baldouma",
       "kamber_aga"
      ],
-     "desc_el": "Στις 25 Νοεμβρίου οι 500 του Πεππίνο φτάνουν χωρίς αντίσταση στο χάνι του Καμπέρ Αγά, βορειοανατολικά της Γοβριτσάς, στον παλιό δρόμο προς τα Γιάννενα."
+     "desc_en": "On 25 November Peppino's 500 reach, unopposed, the Kamber Aga khan, north-east of Govritsa, on the old road to Ioannina."
     },
     {
      "unit": "gr_romas",
@@ -709,7 +711,7 @@
        39.712
       ]
      ],
-     "desc_el": "Οι έξι λόχοι του Ρώμα, με επιτελάρχη τον ταγματάρχη Μπαρδόπουλο, ανεβαίνουν από τη γέφυρα του Μπαλντούμα ως το χάνι του Καμπέρ Αγά· το απόγευμα γίνεται σύσκεψη στους πρόποδες του Δρίσκου."
+     "desc_en": "Romas's six companies, with Major Bardopoulos as chief of staff, climb from the Baldouma bridge to the Kamber Aga khan; in the afternoon a council is held at the foot of Driskos."
     },
     {
      "unit": "gr_gar2",
@@ -720,7 +722,7 @@
       "chrysovitsa",
       "baldouma"
      ],
-     "desc_el": "Το κύριο σώμα των Γαριβαλδινών ακολουθεί από το Μέτσοβο, μέσω Χρυσοβίτσας, ως τη γέφυρα του Μπαλντούμα."
+     "desc_en": "The main body of the Garibaldini follows from Metsovo, via Chrysovitsa, to the Baldouma bridge."
     },
     {
      "unit": "gr_cret_b",
@@ -730,7 +732,7 @@
       "metsovo",
       "chrysovitsa"
      ],
-     "desc_el": "Οι 270 Κρητικοί των Κριάρη και Μακρή ξεκινούν από το Μέτσοβο πίσω από τους ερυθροχίτωνες, μέσω Χρυσοβίτσας."
+     "desc_en": "The 270 Cretans of Kriaris and Makris set out from Metsovo behind the Redshirts, via Chrysovitsa."
     }
    ],
    "lines": [],
@@ -775,13 +777,13 @@
   {
    "date_os": "1912-11-26",
    "time": "02:00",
-   "title_el": "Νυχτερινή έφοδος στον Δρίσκο",
-   "text_el": "Στις 2 τα ξημερώματα της 26ης οι Έλληνες ερυθροχίτωνες χτύπησαν αιφνιδιαστικά. Ο 2ος λόχος, ο 3ος του Βέργη και ο 5ος του Μαντζουράνη πέρασαν από τη Γοβριτσά· ο 2ος έπιασε τα στενά των Λιγκιάδων και οι άλλοι δύο όρμησαν με τη λόγχη στο στρατόπεδο του Δρίσκου. Ο Γιοβάνης πήρε τον λόφο αριστερά της Βίγλας, ο Κονδύλης τα υψώματα δεξιά και ο Δαπόντες τα υψώματα πάνω από το Μάζι. Οι περίπου 600 της φρουράς έφυγαν άτακτα προς τη Βασιλική και την όχθη της λίμνης και άφησαν πίσω 42 σκηνές και όπλα. Ως τις 8 το πρωί το στρατόπεδο ήταν ελληνικό· οι ερυθροχίτωνες στεγάστηκαν στο Μάζι και στη μονή της Κοιμήσεως της Θεοτόκου.",
+   "title_en": "Night assault on Driskos",
+   "text_en": "At 2 in the morning on the 26th the Greek Redshirts struck by surprise. The 2nd Company, Vergis's 3rd and Mantzouranis's 5th passed through Govritsa; the 2nd seized the Lingiades defile and the other two charged the Driskos camp with the bayonet. Giovanis took the hill to the left of Vigla, Kondylis the heights to the right and Dapontes the heights above Mazi. The roughly 600 men of the garrison fled in disorder towards Vasiliki and the lake shore, leaving behind 42 tents and weapons. By 8 in the morning the camp was Greek; the Redshirts took shelter in Mazi and in the Monastery of the Dormition of the Mother of God.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "name_en": "Matthaiopoulos (Metsovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "metsovo",
@@ -790,7 +792,7 @@
     {
      "id": "gr_regbat",
      "side": "greek",
-     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "name_en": "Regular Bn (Metsovo)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "metsovo",
@@ -799,7 +801,7 @@
     {
      "id": "gr_dil",
      "side": "greek",
-     "name_el": "Διλοχία τακτικού",
+     "name_en": "Two regular coys",
      "type": "infantry",
      "echelon": "detachment",
      "at": "metsovo",
@@ -808,7 +810,7 @@
     {
      "id": "gr_mtn",
      "side": "greek",
-     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "name_en": "Mountain guns (3)",
      "type": "artillery",
      "echelon": "group",
      "at": "metsovo",
@@ -817,7 +819,7 @@
     {
      "id": "gr_gar2",
      "side": "greek",
-     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "name_en": "Garibaldini main body",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kamber_aga",
@@ -826,7 +828,7 @@
     {
      "id": "gr_cret_b",
      "side": "greek",
-     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "name_en": "Kriaris – Makris Cretans (270)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "baldouma",
@@ -835,7 +837,7 @@
     {
      "id": "gr_pep",
      "side": "greek",
-     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "name_en": "Peppino's Garibaldini (500)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kryovrysi",
@@ -844,7 +846,7 @@
     {
      "id": "gr_romas",
      "side": "greek",
-     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "name_en": "Romas – Bardopoulos",
      "type": "hq",
      "echelon": "detachment",
      "at": "driskos",
@@ -853,7 +855,7 @@
     {
      "id": "gr_rs2",
      "side": "greek",
-     "name_el": "2ος λόχος",
+     "name_en": "2nd Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "ligkiades",
@@ -862,7 +864,7 @@
     {
      "id": "gr_rs3",
      "side": "greek",
-     "name_el": "3ος λόχος (Βέργης)",
+     "name_en": "3rd Coy (Vergis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "driskos",
@@ -871,7 +873,7 @@
     {
      "id": "gr_rs5",
      "side": "greek",
-     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "name_en": "5th Coy (Mantzouranis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "driskos",
@@ -880,7 +882,7 @@
     {
      "id": "gr_rs6",
      "side": "greek",
-     "name_el": "Λόχος Γιοβάνη",
+     "name_en": "Giovanis's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.981,
@@ -890,7 +892,7 @@
     {
      "id": "gr_rs4",
      "side": "greek",
-     "name_el": "4ος λόχος (Κονδύλης)",
+     "name_en": "4th Coy (Kondylis)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.962,
@@ -900,7 +902,7 @@
     {
      "id": "gr_rs1",
      "side": "greek",
-     "name_el": "1ος λόχος (Δαπόντες)",
+     "name_en": "1st Coy (Dapontes)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.957,
@@ -910,7 +912,7 @@
     {
      "id": "gr_cret_a",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές",
+     "name_en": "Cretan volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "driskos",
@@ -919,7 +921,7 @@
     {
      "id": "gr_vol_grev",
      "side": "greek",
-     "name_el": "Εθελοντές Γρεβενιτίου",
+     "name_en": "Greveniti volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "greveniti",
@@ -928,7 +930,7 @@
     {
      "id": "gr_vol_tris",
      "side": "greek",
-     "name_el": "Εθελοντές Τριστένου",
+     "name_en": "Tristeno volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "tristeno",
@@ -937,7 +939,7 @@
     {
      "id": "tr_chass",
      "side": "turkish",
-     "name_el": "23ο Τάγμα Κυνηγών",
+     "name_en": "23rd Rifle Bn",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vasiliki",
@@ -946,7 +948,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "name_en": "Redif Bn (Mallakastër)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "loggades",
@@ -955,7 +957,7 @@
     {
      "id": "tr_obty",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Δρίσκου (2 πυρ.)",
+     "name_en": "Driskos battery (2 guns)",
      "type": "artillery",
      "echelon": "group",
      "at": "vasiliki",
@@ -964,7 +966,7 @@
     {
      "id": "tr_esat",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "name_en": "Esat Pasha (Ioannina Corps)",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -973,7 +975,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -982,7 +984,7 @@
     {
      "id": "tr_island",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Νησιού",
+     "name_en": "Island battery",
      "type": "artillery",
      "echelon": "group",
      "at": "island",
@@ -998,7 +1000,7 @@
       "kryovrysi",
       "driskos"
      ],
-     "desc_el": "Στις 2 τα ξημερώματα της 26ης ο 3ος λόχος του Βέργη περνά από τη Γοβριτσά και ορμά με τη λόγχη στο στρατόπεδο του Δρίσκου."
+     "desc_en": "At 2 in the morning on the 26th Vergis's 3rd Company passes through Govritsa and charges the Driskos camp with the bayonet."
     },
     {
      "unit": "gr_rs5",
@@ -1014,7 +1016,7 @@
        39.6686
       ]
      ],
-     "desc_el": "Ο 5ος λόχος του Μαντζουράνη ορμά μαζί με τον 3ο στο στρατόπεδο· ως τις 8 το πρωί είναι ελληνικό."
+     "desc_en": "Mantzouranis's 5th Company charges the camp together with the 3rd; by 8 in the morning it is Greek."
     },
     {
      "unit": "gr_rs2",
@@ -1024,7 +1026,7 @@
       "kryovrysi",
       "ligkiades"
      ],
-     "desc_el": "Ο 2ος λόχος περνά από τη Γοβριτσά και πιάνει τα στενά των Λιγκιάδων."
+     "desc_en": "The 2nd Company passes through Govritsa and seizes the Lingiades defile."
     },
     {
      "unit": "gr_rs6",
@@ -1040,7 +1042,7 @@
        39.662
       ]
      ],
-     "desc_el": "Τη νύχτα της 26ης ο λόχος του Γιοβάνη παίρνει τον λόφο αριστερά της Βίγλας."
+     "desc_en": "On the night of the 26th Giovanis's company takes the hill to the left of Vigla."
     },
     {
      "unit": "gr_rs4",
@@ -1056,7 +1058,7 @@
        39.681
       ]
      ],
-     "desc_el": "Ο 4ος λόχος του Κονδύλη παίρνει τα υψώματα δεξιά της Βίγλας."
+     "desc_en": "Kondylis's 4th Company takes the heights to the right of Vigla."
     },
     {
      "unit": "gr_rs1",
@@ -1072,7 +1074,7 @@
        39.672
       ]
      ],
-     "desc_el": "Ο 1ος λόχος του Δαπόντε ανεβαίνει στα υψώματα πάνω από το Μάζι."
+     "desc_en": "Dapontes's 1st Company climbs to the heights above Mazi."
     },
     {
      "unit": "tr_chass",
@@ -1082,7 +1084,7 @@
       "driskos",
       "vasiliki"
      ],
-     "desc_el": "Αιφνιδιασμένοι, οι άνδρες της φρουράς φεύγουν άτακτα από το στρατόπεδο προς τη Βασιλική, αφήνοντας πίσω 42 σκηνές και όπλα."
+     "desc_en": "Taken by surprise, the men of the garrison flee the camp in disorder towards Vasiliki, leaving behind 42 tents and weapons."
     },
     {
      "unit": "tr_redif",
@@ -1102,7 +1104,7 @@
        39.6589
       ]
      ],
-     "desc_el": "Οι Ρεντίφ της φρουράς κατεβαίνουν άτακτα από τον Δρίσκο προς την όχθη της λίμνης, στις Λογγάδες."
+     "desc_en": "The Redifs of the garrison come down from Driskos in disorder towards the lake shore, at Longades."
     }
    ],
    "lines": [],
@@ -1145,14 +1147,14 @@
   },
   {
    "date_os": "1912-11-26",
-   "time_el": "μεσημέρι – βράδυ",
-   "title_el": "Οι Κρητικοί στις Λιγκιάδες, η 19η Μεραρχία στα Γιάννενα",
-   "text_el": "Κρητικοί εθελοντές συμπλέκονταν ως το μεσημέρι γύρω από το ύψωμα Ζυγός. Το απόγευμα το κύριο σώμα των Γαριβαλδινών έπιασε τη Γοβριτσά και 270 Κρητικοί των Κριάρη και Μακρή τις Λιγκιάδες, όπου αποκρούστηκε μια οθωμανική επίθεση στο σώμα του Πεππίνο. Οι λόχοι του Ρώμα κράτησαν τα υψώματα πάνω από τον δρόμο των Ιωαννίνων και έφτασαν ως κάτω από την Αγία Παρασκευή. Η σύζυγος και η κόρη του Γαριβάλδη έστησαν χειρουργείο στη μονή του Σωτήρος, στα μετόπισθεν. Οι Οθωμανοί είχαν χάσει περίπου 200 νεκρούς. Το ίδιο βράδυ όμως έφτασε στα Γιάννενα η 19η Μεραρχία του Φαΐκ μπέη, περίπου 5.000 άνδρες, ύστερα από πορεία από το Μοναστήρι μέσω Κορυτσάς.",
+   "time_en": "midday – evening",
+   "title_en": "The Cretans at Lingiades, the 19th Division at Ioannina",
+   "text_en": "Cretan volunteers skirmished around Height Zygos until midday. In the afternoon the main body of the Garibaldini occupied Govritsa and 270 Cretans under Kriaris and Makris occupied Lingiades, where an Ottoman attack on Peppino's force was repulsed. Romas's companies held the heights above the Ioannina road and reached as far as just below Agia Paraskevi. Garibaldi's wife and daughter set up a dressing station in the Monastery of the Saviour, in the rear. The Ottomans had lost about 200 dead. That same evening, however, Faik Bey's 19th Division, about 5,000 men, arrived at Ioannina after a march from Monastir via Korytsa.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "name_en": "Matthaiopoulos (Metsovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "metsovo",
@@ -1161,7 +1163,7 @@
     {
      "id": "gr_regbat",
      "side": "greek",
-     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "name_en": "Regular Bn (Metsovo)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "metsovo",
@@ -1170,7 +1172,7 @@
     {
      "id": "gr_dil",
      "side": "greek",
-     "name_el": "Διλοχία τακτικού",
+     "name_en": "Two regular coys",
      "type": "infantry",
      "echelon": "detachment",
      "at": "metsovo",
@@ -1179,7 +1181,7 @@
     {
      "id": "gr_mtn",
      "side": "greek",
-     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "name_en": "Mountain guns (3)",
      "type": "artillery",
      "echelon": "group",
      "at": "metsovo",
@@ -1188,7 +1190,7 @@
     {
      "id": "gr_gar2",
      "side": "greek",
-     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "name_en": "Garibaldini main body",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kryovrysi",
@@ -1197,7 +1199,7 @@
     {
      "id": "gr_cret_b",
      "side": "greek",
-     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "name_en": "Kriaris – Makris Cretans (270)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "ligkiades",
@@ -1206,7 +1208,7 @@
     {
      "id": "gr_pep",
      "side": "greek",
-     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "name_en": "Peppino's Garibaldini (500)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "ligkiades",
@@ -1215,7 +1217,7 @@
     {
      "id": "gr_romas",
      "side": "greek",
-     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "name_en": "Romas – Bardopoulos",
      "type": "hq",
      "echelon": "detachment",
      "at": "driskos",
@@ -1224,7 +1226,7 @@
     {
      "id": "gr_rs1",
      "side": "greek",
-     "name_el": "1ος λόχος (Δαπόντες)",
+     "name_en": "1st Coy (Dapontes)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.957,
@@ -1234,7 +1236,7 @@
     {
      "id": "gr_rs2",
      "side": "greek",
-     "name_el": "2ος λόχος",
+     "name_en": "2nd Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "ligkiades",
@@ -1243,7 +1245,7 @@
     {
      "id": "gr_rs3",
      "side": "greek",
-     "name_el": "3ος λόχος (Βέργης)",
+     "name_en": "3rd Coy (Vergis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "h1053",
@@ -1252,7 +1254,7 @@
     {
      "id": "gr_rs4",
      "side": "greek",
-     "name_el": "4ος λόχος (Κονδύλης)",
+     "name_en": "4th Coy (Kondylis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "agia_paraskevi",
@@ -1261,7 +1263,7 @@
     {
      "id": "gr_rs5",
      "side": "greek",
-     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "name_en": "5th Coy (Mantzouranis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "driskos",
@@ -1270,7 +1272,7 @@
     {
      "id": "gr_rs6",
      "side": "greek",
-     "name_el": "Λόχος Γιοβάνη",
+     "name_en": "Giovanis's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "h1078",
@@ -1279,7 +1281,7 @@
     {
      "id": "gr_cret_a",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές",
+     "name_en": "Cretan volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "h1053",
@@ -1288,7 +1290,7 @@
     {
      "id": "gr_vol_grev",
      "side": "greek",
-     "name_el": "Εθελοντές Γρεβενιτίου",
+     "name_en": "Greveniti volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "greveniti",
@@ -1297,7 +1299,7 @@
     {
      "id": "gr_vol_tris",
      "side": "greek",
-     "name_el": "Εθελοντές Τριστένου",
+     "name_en": "Tristeno volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "tristeno",
@@ -1306,7 +1308,7 @@
     {
      "id": "tr_chass",
      "side": "turkish",
-     "name_el": "23ο Τάγμα Κυνηγών",
+     "name_en": "23rd Rifle Bn",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vasiliki",
@@ -1315,7 +1317,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "name_en": "Redif Bn (Mallakastër)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vasiliki",
@@ -1324,7 +1326,7 @@
     {
      "id": "tr_obty",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Δρίσκου (2 πυρ.)",
+     "name_en": "Driskos battery (2 guns)",
      "type": "artillery",
      "echelon": "group",
      "at": "vasiliki",
@@ -1333,7 +1335,7 @@
     {
      "id": "tr_19v",
      "side": "turkish",
-     "name_el": "19η Μεραρχία (Φαΐκ μπέης)",
+     "name_en": "19th Div. (Faik Bey)",
      "type": "infantry",
      "echelon": "division",
      "at": "ioannina",
@@ -1342,7 +1344,7 @@
     {
      "id": "tr_sbty",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία του Σόροβιτς",
+     "name_en": "Sorovich battery",
      "type": "artillery",
      "echelon": "group",
      "at": "ioannina",
@@ -1351,7 +1353,7 @@
     {
      "id": "tr_esat",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "name_en": "Esat Pasha (Ioannina Corps)",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -1360,7 +1362,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -1369,7 +1371,7 @@
     {
      "id": "tr_island",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Νησιού",
+     "name_en": "Island battery",
      "type": "artillery",
      "echelon": "group",
      "at": "island",
@@ -1385,7 +1387,7 @@
       "kamber_aga",
       "kryovrysi"
      ],
-     "desc_el": "Το απόγευμα της 26ης το κύριο σώμα των Γαριβαλδινών ανεβαίνει από το χάνι του Καμπέρ Αγά και πιάνει τη Γοβριτσά."
+     "desc_en": "On the afternoon of the 26th the main body of the Garibaldini comes up from the Kamber Aga khan and occupies Govritsa."
     },
     {
      "unit": "gr_cret_b",
@@ -1396,7 +1398,7 @@
       "kryovrysi",
       "ligkiades"
      ],
-     "desc_el": "Οι 270 Κρητικοί των Κριάρη και Μακρή περνούν από τη Γοβριτσά και πιάνουν τις Λιγκιάδες, όπου αποκρούεται μια οθωμανική επίθεση στο σώμα του Πεππίνο."
+     "desc_en": "The 270 Cretans of Kriaris and Makris pass through Govritsa and occupy Lingiades, where an Ottoman attack on Peppino's force is repulsed."
     },
     {
      "unit": "gr_rs6",
@@ -1412,7 +1414,7 @@
        39.6575
       ]
      ],
-     "desc_el": "Ο λόχος του Γιοβάνη προχωρά στην κορυφογραμμή ως το ύψωμα 1078, πάνω από τον δρόμο των Ιωαννίνων."
+     "desc_en": "Giovanis's company advances along the ridge as far as Height 1078, above the Ioannina road."
     },
     {
      "unit": "gr_rs4",
@@ -1432,7 +1434,7 @@
        39.6508
       ]
      ],
-     "desc_el": "Ο 4ος λόχος του Κονδύλη προχωρά στην κορυφογραμμή και φτάνει ως κάτω από την Αγία Παρασκευή."
+     "desc_en": "Kondylis's 4th Company advances along the ridge and reaches as far as just below Agia Paraskevi."
     },
     {
      "unit": "tr_19v",
@@ -1448,7 +1450,7 @@
        39.6636
       ]
      ],
-     "desc_el": "Το βράδυ της 26ης η 19η Μεραρχία του Φαΐκ μπέη, περίπου 5.000 άνδρες, φτάνει στα Γιάννενα ύστερα από πορεία από το Μοναστήρι μέσω Κορυτσάς."
+     "desc_en": "On the evening of the 26th Faik Bey's 19th Division, about 5,000 men, arrives at Ioannina after a march from Monastir via Korytsa."
     }
    ],
    "lines": [
@@ -1504,14 +1506,14 @@
   },
   {
    "date_os": "1912-11-27",
-   "time_el": "αυγή",
-   "title_el": "Η αντεπίθεση της 19ης Μεραρχίας",
-   "text_el": "Τη νύχτα η 19η Μεραρχία προχώρησε στο Κουτσελιό και στη Βασιλική. Με τις ενισχύσεις οι Οθωμανοί έφτασαν τις 7.000–10.000, με ισχυρό προβολέα, δύο πολυβόλα και μια πυροβολαρχία που είχαν πάρει στο Σόροβιτς από τη μεραρχία του ίδιου του Ματθαιόπουλου. Τα χαράματα κανονιοβολούσαν το φρούριο της Καστρίτσας και τα πυροβόλα του Νησιού. Το πεζικό χτύπησε από τη Βασιλική τις ελληνικές προφυλακές γύρω από το Χάνι της Λεύκας, ενώ άλλα τμήματα ανέβηκαν από τα νότια, από την κορυφογραμμή του Προφήτη Ηλία, προς τη μονή Τζιόρας και την Αγία Παρασκευή. Ο Ρώμας και ο Μπαρδόπουλος ανέβηκαν έφιπποι στην πρώτη γραμμή με τον 3ο λόχο. Ο λοχαγός Βέργης τραυματίστηκε· ο Μπαρδόπουλος χτυπήθηκε στο αριστερό χέρι αλλά έμεινε στη θέση του.",
+   "time_en": "dawn",
+   "title_en": "The counter-attack of the 19th Division",
+   "text_en": "During the night the 19th Division advanced to Koutselio and Vasiliki. With the reinforcements the Ottomans reached 7,000–10,000, with a powerful searchlight, two machine guns and a battery which they had captured at Sorovich from Matthaiopoulos's own division. At daybreak the Kastritsa fortress and the Island guns opened a bombardment. The infantry struck from Vasiliki at the Greek outposts around the Lefka Khan, while other units climbed from the south, from the Prophitis Ilias ridge, towards the Tziora Monastery and Agia Paraskevi. Romas and Bardopoulos rode up to the front line with the 3rd Company. Captain Vergis was wounded; Bardopoulos was hit in the left arm but stayed at his post.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "name_en": "Matthaiopoulos (Metsovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "baldouma",
@@ -1520,7 +1522,7 @@
     {
      "id": "gr_dil",
      "side": "greek",
-     "name_el": "Διλοχία τακτικού",
+     "name_en": "Two regular coys",
      "type": "infantry",
      "echelon": "detachment",
      "at": "baldouma",
@@ -1529,7 +1531,7 @@
     {
      "id": "gr_mtn",
      "side": "greek",
-     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "name_en": "Mountain guns (3)",
      "type": "artillery",
      "echelon": "group",
      "at": "baldouma",
@@ -1538,7 +1540,7 @@
     {
      "id": "gr_regbat",
      "side": "greek",
-     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "name_en": "Regular Bn (Metsovo)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "metsovo",
@@ -1547,7 +1549,7 @@
     {
      "id": "gr_gar2",
      "side": "greek",
-     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "name_en": "Garibaldini main body",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kryovrysi",
@@ -1556,7 +1558,7 @@
     {
      "id": "gr_cret_b",
      "side": "greek",
-     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "name_en": "Kriaris – Makris Cretans (270)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "ligkiades",
@@ -1565,7 +1567,7 @@
     {
      "id": "gr_pep",
      "side": "greek",
-     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "name_en": "Peppino's Garibaldini (500)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "ligkiades",
@@ -1574,7 +1576,7 @@
     {
      "id": "gr_romas",
      "side": "greek",
-     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "name_en": "Romas – Bardopoulos",
      "type": "hq",
      "echelon": "detachment",
      "lon": 20.944,
@@ -1584,7 +1586,7 @@
     {
      "id": "gr_rs3",
      "side": "greek",
-     "name_el": "3ος λόχος (Βέργης)",
+     "name_en": "3rd Coy (Vergis)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.944,
@@ -1594,7 +1596,7 @@
     {
      "id": "gr_rs1",
      "side": "greek",
-     "name_el": "1ος λόχος (Δαπόντες)",
+     "name_en": "1st Coy (Dapontes)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.957,
@@ -1604,7 +1606,7 @@
     {
      "id": "gr_rs2",
      "side": "greek",
-     "name_el": "2ος λόχος",
+     "name_en": "2nd Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "ligkiades",
@@ -1613,7 +1615,7 @@
     {
      "id": "gr_rs4",
      "side": "greek",
-     "name_el": "4ος λόχος (Κονδύλης)",
+     "name_en": "4th Coy (Kondylis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "agia_paraskevi",
@@ -1622,7 +1624,7 @@
     {
      "id": "gr_rs5",
      "side": "greek",
-     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "name_en": "5th Coy (Mantzouranis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "driskos",
@@ -1631,7 +1633,7 @@
     {
      "id": "gr_rs6",
      "side": "greek",
-     "name_el": "Λόχος Γιοβάνη",
+     "name_en": "Giovanis's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "h1078",
@@ -1640,7 +1642,7 @@
     {
      "id": "gr_cret_a",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές",
+     "name_en": "Cretan volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "h1053",
@@ -1649,7 +1651,7 @@
     {
      "id": "gr_vol_grev",
      "side": "greek",
-     "name_el": "Εθελοντές Γρεβενιτίου",
+     "name_en": "Greveniti volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "greveniti",
@@ -1658,7 +1660,7 @@
     {
      "id": "gr_vol_tris",
      "side": "greek",
-     "name_el": "Εθελοντές Τριστένου",
+     "name_en": "Tristeno volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "tristeno",
@@ -1667,7 +1669,7 @@
     {
      "id": "tr_19v",
      "side": "turkish",
-     "name_el": "19η Μεραρχία (Φαΐκ μπέης)",
+     "name_en": "19th Div. (Faik Bey)",
      "type": "infantry",
      "echelon": "division",
      "at": "vasiliki",
@@ -1676,7 +1678,7 @@
     {
      "id": "tr_19k",
      "side": "turkish",
-     "name_el": "Τμήματα 19ης Μερ. (Κουτσελιό)",
+     "name_en": "19th Div. units (Koutselio)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.965,
@@ -1686,7 +1688,7 @@
     {
      "id": "tr_chass",
      "side": "turkish",
-     "name_el": "23ο Τάγμα Κυνηγών",
+     "name_en": "23rd Rifle Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.94,
@@ -1696,7 +1698,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "name_en": "Redif Bn (Mallakastër)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vasiliki",
@@ -1705,7 +1707,7 @@
     {
      "id": "tr_sbty",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία του Σόροβιτς",
+     "name_en": "Sorovich battery",
      "type": "artillery",
      "echelon": "group",
      "at": "vasiliki",
@@ -1714,7 +1716,7 @@
     {
      "id": "tr_esat",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "name_en": "Esat Pasha (Ioannina Corps)",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -1723,7 +1725,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -1732,7 +1734,7 @@
     {
      "id": "tr_island",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Νησιού",
+     "name_en": "Island battery",
      "type": "artillery",
      "echelon": "group",
      "at": "island",
@@ -1748,7 +1750,7 @@
       "ioannina",
       "vasiliki"
      ],
-     "desc_el": "Τη νύχτα η 19η Μεραρχία προχωρά από τα Γιάννενα στη Βασιλική, απέναντι από τις ελληνικές προφυλακές."
+     "desc_en": "During the night the 19th Division advances from Ioannina to Vasiliki, facing the Greek outposts."
     },
     {
      "unit": "tr_19k",
@@ -1768,7 +1770,7 @@
        39.641
       ]
      ],
-     "desc_el": "Άλλα τμήματα της μεραρχίας βγαίνουν τη νύχτα από τα Γιάννενα και συγκεντρώνονται στο Κουτσελιό."
+     "desc_en": "Other units of the division march out of Ioannina at night and assemble at Koutselio."
     },
     {
      "unit": "tr_19k",
@@ -1784,7 +1786,7 @@
        39.6508
       ]
      ],
-     "desc_el": "Τα χαράματα της 27ης ανεβαίνουν από τα νότια, από την κορυφογραμμή του Προφήτη Ηλία, προς τη μονή Τζιόρας και την Αγία Παρασκευή."
+     "desc_en": "At daybreak on the 27th they climb from the south, from the Prophitis Ilias ridge, towards the Tziora Monastery and Agia Paraskevi."
     },
     {
      "unit": "tr_chass",
@@ -1800,7 +1802,7 @@
        39.649
       ]
      ],
-     "desc_el": "Το οθωμανικό πεζικό χτυπά από τη Βασιλική τις ελληνικές προφυλακές γύρω από το Χάνι της Λεύκας, ενώ κανονιοβολούν η Καστρίτσα και το Νησί."
+     "desc_en": "The Ottoman infantry strikes from Vasiliki at the Greek outposts around the Lefka Khan, while Kastritsa and the Island bombard."
     },
     {
      "unit": "gr_rs3",
@@ -1816,7 +1818,7 @@
        39.649
       ]
      ],
-     "desc_el": "Ο 3ος λόχος, με τον Ρώμα και τον Μπαρδόπουλο έφιππους, ανεβαίνει στην πρώτη γραμμή απέναντι στη Βασιλική· τραυματίζονται ο Βέργης και, στο αριστερό χέρι, ο Μπαρδόπουλος."
+     "desc_en": "The 3rd Company, with Romas and Bardopoulos on horseback, climbs to the front line facing Vasiliki; Vergis is wounded and so, in the left arm, is Bardopoulos."
     },
     {
      "unit": "gr_hq",
@@ -1827,7 +1829,7 @@
       "chrysovitsa",
       "baldouma"
      ],
-     "desc_el": "Ο Ματθαιόπουλος ξεκινά από το Μέτσοβο για το μέτωπο με ενισχύσεις, μέσω Χρυσοβίτσας και της γέφυρας του Μπαλντούμα."
+     "desc_en": "Matthaiopoulos sets out from Metsovo for the front with reinforcements, via Chrysovitsa and the Baldouma bridge."
     }
    ],
    "lines": [
@@ -1903,13 +1905,13 @@
   {
    "date_os": "1912-11-27",
    "time": "11:30",
-   "title_el": "Ενισχύσεις και ο θάνατος του Μακρή",
-   "text_el": "Στις 11.30 έφτασε στον Δρίσκο νέο κρητικό τμήμα, και το μεσημέρι ήρθε ο ίδιος ο Ματθαιόπουλος με τρία ορειβατικά πυροβόλα και μια διλοχία τακτικού στρατού. Επειδή το δεξί πλευρό ήταν ακάλυπτο, έστειλε δύο κρητικούς λόχους στις θέσεις βόρεια από το Μάζι. Ένα άλλο κρητικό τμήμα κατέβηκε από το Μάζι στην όχθη της Παμβώτιδας προς τις Λογγάδες, απώθησε τους Οθωμανούς και εμπόδισε μια απόβαση με βάρκες από τα Γιάννενα. Οι Έλληνες κράτησαν τις θέσεις τους ως το σούρουπο, αλλά σκοτώθηκαν ο Κρητικός οπλαρχηγός Χρήστος Μακρής και ο λοχαγός Βραχνός, και τραυματίστηκαν κι άλλοι αξιωματικοί, ανάμεσά τους ο Σκορδαράς.",
+   "title_en": "Reinforcements and the death of Makris",
+   "text_en": "At 11.30 a fresh Cretan unit reached Driskos, and at midday Matthaiopoulos himself arrived with three mountain guns and two companies of the regular army. Because the right flank was uncovered, he sent two Cretan companies to the positions north of Mazi. Another Cretan unit came down from Mazi to the shore of Lake Pamvotis towards Longades, drove back the Ottomans and prevented a landing by boat from Ioannina. The Greeks held their positions until dusk, but the Cretan chieftain Christos Makris and Captain Vrachnos were killed, and other officers were wounded, among them Skordaras.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "name_en": "Matthaiopoulos (Metsovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "kryovrysi",
@@ -1918,7 +1920,7 @@
     {
      "id": "gr_mtn",
      "side": "greek",
-     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "name_en": "Mountain guns (3)",
      "type": "artillery",
      "echelon": "group",
      "at": "driskos",
@@ -1927,7 +1929,7 @@
     {
      "id": "gr_dil",
      "side": "greek",
-     "name_el": "Διλοχία τακτικού",
+     "name_en": "Two regular coys",
      "type": "infantry",
      "echelon": "detachment",
      "at": "driskos",
@@ -1936,7 +1938,7 @@
     {
      "id": "gr_regbat",
      "side": "greek",
-     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "name_en": "Regular Bn (Metsovo)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "metsovo",
@@ -1945,7 +1947,7 @@
     {
      "id": "gr_cret_c",
      "side": "greek",
-     "name_el": "Κρητικοί (ενίσχυση 27/11)",
+     "name_en": "Cretans (reinforcement 27/11)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.948,
@@ -1955,7 +1957,7 @@
     {
      "id": "gr_cret_b",
      "side": "greek",
-     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "name_en": "Kriaris – Makris Cretans (270)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "loggades",
@@ -1964,7 +1966,7 @@
     {
      "id": "gr_cret_a",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές",
+     "name_en": "Cretan volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "h1053",
@@ -1973,7 +1975,7 @@
     {
      "id": "gr_gar2",
      "side": "greek",
-     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "name_en": "Garibaldini main body",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kryovrysi",
@@ -1982,7 +1984,7 @@
     {
      "id": "gr_pep",
      "side": "greek",
-     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "name_en": "Peppino's Garibaldini (500)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "ligkiades",
@@ -1991,7 +1993,7 @@
     {
      "id": "gr_romas",
      "side": "greek",
-     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "name_en": "Romas – Bardopoulos",
      "type": "hq",
      "echelon": "detachment",
      "lon": 20.944,
@@ -2001,7 +2003,7 @@
     {
      "id": "gr_rs3",
      "side": "greek",
-     "name_el": "3ος λόχος (Βέργης)",
+     "name_en": "3rd Coy (Vergis)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.944,
@@ -2011,7 +2013,7 @@
     {
      "id": "gr_rs1",
      "side": "greek",
-     "name_el": "1ος λόχος (Δαπόντες)",
+     "name_en": "1st Coy (Dapontes)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.957,
@@ -2021,7 +2023,7 @@
     {
      "id": "gr_rs2",
      "side": "greek",
-     "name_el": "2ος λόχος",
+     "name_en": "2nd Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "ligkiades",
@@ -2030,7 +2032,7 @@
     {
      "id": "gr_rs4",
      "side": "greek",
-     "name_el": "4ος λόχος (Κονδύλης)",
+     "name_en": "4th Coy (Kondylis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "agia_paraskevi",
@@ -2039,7 +2041,7 @@
     {
      "id": "gr_rs5",
      "side": "greek",
-     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "name_en": "5th Coy (Mantzouranis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "driskos",
@@ -2048,7 +2050,7 @@
     {
      "id": "gr_rs6",
      "side": "greek",
-     "name_el": "Λόχος Γιοβάνη",
+     "name_en": "Giovanis's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "h1078",
@@ -2057,7 +2059,7 @@
     {
      "id": "gr_vol_grev",
      "side": "greek",
-     "name_el": "Εθελοντές Γρεβενιτίου",
+     "name_en": "Greveniti volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "greveniti",
@@ -2066,7 +2068,7 @@
     {
      "id": "gr_vol_tris",
      "side": "greek",
-     "name_el": "Εθελοντές Τριστένου",
+     "name_en": "Tristeno volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "tristeno",
@@ -2075,7 +2077,7 @@
     {
      "id": "tr_19v",
      "side": "turkish",
-     "name_el": "19η Μεραρχία (Φαΐκ μπέης)",
+     "name_en": "19th Div. (Faik Bey)",
      "type": "infantry",
      "echelon": "division",
      "at": "vasiliki",
@@ -2084,7 +2086,7 @@
     {
      "id": "tr_19k",
      "side": "turkish",
-     "name_el": "Τμήματα 19ης Μερ. (Κουτσελιό)",
+     "name_en": "19th Div. units (Koutselio)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.965,
@@ -2094,7 +2096,7 @@
     {
      "id": "tr_chass",
      "side": "turkish",
-     "name_el": "23ο Τάγμα Κυνηγών",
+     "name_en": "23rd Rifle Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.94,
@@ -2104,7 +2106,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "name_en": "Redif Bn (Mallakastër)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "vasiliki",
@@ -2113,7 +2115,7 @@
     {
      "id": "tr_boats",
      "side": "turkish",
-     "name_el": "Τμήμα με βάρκες",
+     "name_en": "Boat party",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.93,
@@ -2123,7 +2125,7 @@
     {
      "id": "tr_sbty",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία του Σόροβιτς",
+     "name_en": "Sorovich battery",
      "type": "artillery",
      "echelon": "group",
      "at": "vasiliki",
@@ -2132,7 +2134,7 @@
     {
      "id": "tr_esat",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "name_en": "Esat Pasha (Ioannina Corps)",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -2141,7 +2143,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -2150,7 +2152,7 @@
     {
      "id": "tr_island",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Νησιού",
+     "name_en": "Island battery",
      "type": "artillery",
      "echelon": "group",
      "at": "island",
@@ -2176,7 +2178,7 @@
        39.683
       ]
      ],
-     "desc_el": "Στις 11:30 της 27ης φτάνει νέο κρητικό τμήμα· δύο κρητικοί λόχοι στέλνονται στις θέσεις βόρεια από το Μάζι, για να καλύψουν το ακάλυπτο δεξί πλευρό."
+     "desc_en": "At 11:30 on the 27th a fresh Cretan unit arrives; two Cretan companies are sent to the positions north of Mazi, to cover the uncovered right flank."
     },
     {
      "unit": "gr_hq",
@@ -2187,7 +2189,7 @@
       "kamber_aga",
       "kryovrysi"
      ],
-     "desc_el": "Το μεσημέρι της 27ης ο Ματθαιόπουλος φτάνει από τον Μπαλντούμα, μέσω του χανιού του Καμπέρ Αγά, στη Γοβριτσά, με τρία ορειβατικά πυροβόλα και μια διλοχία."
+     "desc_en": "At midday on the 27th Matthaiopoulos arrives from Baldouma, via the Kamber Aga khan, at Govritsa, with three mountain guns and two companies."
     },
     {
      "unit": "gr_mtn",
@@ -2198,7 +2200,7 @@
       "kryovrysi",
       "driskos"
      ],
-     "desc_el": "Τα τρία ορειβατικά πυροβόλα ανεβαίνουν με τον Ματθαιόπουλο από το χάνι του Καμπέρ Αγά, μέσω Γοβριτσάς, στον Δρίσκο."
+     "desc_en": "The three mountain guns go up with Matthaiopoulos from the Kamber Aga khan, via Govritsa, to Driskos."
     },
     {
      "unit": "gr_cret_b",
@@ -2209,7 +2211,7 @@
       "mazia",
       "loggades"
      ],
-     "desc_el": "Ένα κρητικό τμήμα κατεβαίνει από το Μάζι στην όχθη της λίμνης προς τις Λογγάδες, απωθεί τους Οθωμανούς και εμποδίζει την απόβαση· την ίδια μέρα σκοτώνεται ο οπλαρχηγός Μακρής."
+     "desc_en": "A Cretan unit comes down from Mazi to the lake shore towards Longades, drives back the Ottomans and prevents the landing; the same day the chieftain Makris is killed."
     },
     {
      "unit": "tr_boats",
@@ -2225,7 +2227,7 @@
        39.652
       ]
      ],
-     "desc_el": "Οθωμανικό τμήμα επιχειρεί να περάσει με βάρκες από τα Γιάννενα στην ανατολική όχθη, κοντά στις Λογγάδες· οι Κρητικοί το εμποδίζουν."
+     "desc_en": "An Ottoman party attempts to cross by boat from Ioannina to the eastern shore, near Longades; the Cretans prevent it."
     },
     {
      "unit": "tr_19k",
@@ -2241,7 +2243,7 @@
        39.6508
       ]
      ],
-     "desc_el": "Τα τμήματα από το Κουτσελιό συνεχίζουν τις επιθέσεις κατά της Αγίας Παρασκευής· οι Έλληνες κρατούν τις θέσεις τους ως το σούρουπο."
+     "desc_en": "The units from Koutselio continue their attacks on Agia Paraskevi; the Greeks hold their positions until dusk."
     },
     {
      "unit": "tr_19v",
@@ -2257,7 +2259,7 @@
        39.6575
       ]
      ],
-     "desc_el": "Από τη Βασιλική η 19η Μεραρχία χτυπά προς το ύψωμα 1078, χωρίς να το πάρει ως το σούρουπο."
+     "desc_en": "From Vasiliki the 19th Division strikes towards Height 1078, without taking it by dusk."
     }
    ],
    "lines": [
@@ -2332,13 +2334,13 @@
   {
    "date_os": "1912-11-28",
    "time": "07:00",
-   "title_el": "Η επίθεση στα υψώματα 1078 και 1053",
-   "text_el": "Στις 28 Νοεμβρίου οι Οθωμανοί χτύπησαν με περίπου 8.000 άνδρες, 10 ως 20 πυροβόλα και πολλά πολυβόλα. Η πυροβολαρχία μεταφέρθηκε στο Χάνι της Λεύκας, στην όχθη της λίμνης, και έβαλλε κατά των υψωμάτων 1078 και 1053, που κρατούσαν Κρητικοί. Το βάρος έπεσε στο αριστερό των ερυθροχιτώνων, στην Αγία Παρασκευή· εκεί έφτασαν στις 7 το πρωί 44 στρατιώτες με τουφέκια Μάνλιχερ και ένα ορειβατικό πυροβόλο Σνάιντερ-Δαγκλή των 75 χιλ. Στις 9 ο Ματθαιόπουλος έστειλε βιαστικά δύο λόχους από το Γρεβενίτι και εθελοντές από το Μέτσοβο. Οι Οθωμανοί έριξαν στη μάχη και Αλβανούς άτακτους, και η μάχη έγινε σώμα με σώμα. Η φάλαγγα πυρομαχικών από τα Γρεβενά αργούσε και τα φυσίγγια τελείωναν.",
+   "title_en": "The attack on Heights 1078 and 1053",
+   "text_en": "On 28 November the Ottomans attacked with about 8,000 men, 10 to 20 guns and many machine guns. The battery was moved to the Lefka Khan, on the lake shore, and fired on Heights 1078 and 1053, which were held by Cretans. The weight fell on the Redshirts' left, at Agia Paraskevi; 44 soldiers with Mannlicher rifles and a 75 mm Schneider-Danglis mountain gun arrived there at 7 in the morning. At 9 Matthaiopoulos hurriedly sent two companies from Greveniti and volunteers from Metsovo. The Ottomans also threw Albanian irregulars into the fight, and the battle became hand to hand. The ammunition column from Grevena was delayed and the cartridges were running out.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "name_en": "Matthaiopoulos (Metsovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "kryovrysi",
@@ -2347,7 +2349,7 @@
     {
      "id": "gr_mtn",
      "side": "greek",
-     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "name_en": "Mountain guns (3)",
      "type": "artillery",
      "echelon": "group",
      "at": "driskos",
@@ -2356,7 +2358,7 @@
     {
      "id": "gr_dil",
      "side": "greek",
-     "name_el": "Διλοχία τακτικού",
+     "name_en": "Two regular coys",
      "type": "infantry",
      "echelon": "detachment",
      "at": "driskos",
@@ -2365,7 +2367,7 @@
     {
      "id": "gr_gun",
      "side": "greek",
-     "name_el": "Πυροβόλο 75 χιλ. και 44 άνδρες",
+     "name_en": "75 mm gun and 44 men",
      "type": "artillery",
      "echelon": "group",
      "at": "agia_paraskevi",
@@ -2374,7 +2376,7 @@
     {
      "id": "gr_regbat",
      "side": "greek",
-     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "name_en": "Regular Bn (Metsovo)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "metsovo",
@@ -2383,7 +2385,7 @@
     {
      "id": "gr_cret_a",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές",
+     "name_en": "Cretan volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "h1053",
@@ -2392,7 +2394,7 @@
     {
      "id": "gr_cret_b",
      "side": "greek",
-     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "name_en": "Kriaris – Makris Cretans (270)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "h1078",
@@ -2401,7 +2403,7 @@
     {
      "id": "gr_cret_c",
      "side": "greek",
-     "name_el": "Κρητικοί (ενίσχυση 27/11)",
+     "name_en": "Cretans (reinforcement 27/11)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.948,
@@ -2411,7 +2413,7 @@
     {
      "id": "gr_gar2",
      "side": "greek",
-     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "name_en": "Garibaldini main body",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kryovrysi",
@@ -2420,7 +2422,7 @@
     {
      "id": "gr_pep",
      "side": "greek",
-     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "name_en": "Peppino's Garibaldini (500)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "ligkiades",
@@ -2429,7 +2431,7 @@
     {
      "id": "gr_romas",
      "side": "greek",
-     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "name_en": "Romas – Bardopoulos",
      "type": "hq",
      "echelon": "detachment",
      "at": "agia_paraskevi",
@@ -2438,7 +2440,7 @@
     {
      "id": "gr_rs3",
      "side": "greek",
-     "name_el": "3ος λόχος (Βέργης)",
+     "name_en": "3rd Coy (Vergis)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.9715,
@@ -2448,7 +2450,7 @@
     {
      "id": "gr_rs4",
      "side": "greek",
-     "name_el": "4ος λόχος (Κονδύλης)",
+     "name_en": "4th Coy (Kondylis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "agia_paraskevi",
@@ -2457,7 +2459,7 @@
     {
      "id": "gr_rs6",
      "side": "greek",
-     "name_el": "Λόχος Γιοβάνη",
+     "name_en": "Giovanis's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.979,
@@ -2467,7 +2469,7 @@
     {
      "id": "gr_rs5",
      "side": "greek",
-     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "name_en": "5th Coy (Mantzouranis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "driskos",
@@ -2476,7 +2478,7 @@
     {
      "id": "gr_rs1",
      "side": "greek",
-     "name_el": "1ος λόχος (Δαπόντες)",
+     "name_en": "1st Coy (Dapontes)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.957,
@@ -2486,7 +2488,7 @@
     {
      "id": "gr_rs2",
      "side": "greek",
-     "name_el": "2ος λόχος",
+     "name_en": "2nd Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "ligkiades",
@@ -2495,7 +2497,7 @@
     {
      "id": "gr_vol_grev",
      "side": "greek",
-     "name_el": "Εθελοντές Γρεβενιτίου",
+     "name_en": "Greveniti volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "greveniti",
@@ -2504,7 +2506,7 @@
     {
      "id": "gr_vol_tris",
      "side": "greek",
-     "name_el": "Εθελοντές Τριστένου",
+     "name_en": "Tristeno volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "tristeno",
@@ -2513,7 +2515,7 @@
     {
      "id": "gr_vol_mets",
      "side": "greek",
-     "name_el": "Εθελοντές Μετσόβου",
+     "name_en": "Metsovo volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "metsovo",
@@ -2522,7 +2524,7 @@
     {
      "id": "tr_sbty",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία του Σόροβιτς",
+     "name_en": "Sorovich battery",
      "type": "artillery",
      "echelon": "group",
      "at": "lefka_khan",
@@ -2531,7 +2533,7 @@
     {
      "id": "tr_19v",
      "side": "turkish",
-     "name_el": "19η Μεραρχία (Φαΐκ μπέης)",
+     "name_en": "19th Div. (Faik Bey)",
      "type": "infantry",
      "echelon": "division",
      "lon": 20.958,
@@ -2541,7 +2543,7 @@
     {
      "id": "tr_chass",
      "side": "turkish",
-     "name_el": "23ο Τάγμα Κυνηγών",
+     "name_en": "23rd Rifle Bn",
      "type": "infantry",
      "echelon": "battalion",
      "lon": 20.95,
@@ -2551,7 +2553,7 @@
     {
      "id": "tr_19k",
      "side": "turkish",
-     "name_el": "Τμήματα 19ης Μερ. (Κουτσελιό)",
+     "name_en": "19th Div. units (Koutselio)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.965,
@@ -2561,7 +2563,7 @@
     {
      "id": "tr_alb",
      "side": "turkish",
-     "name_el": "Αλβανοί άτακτοι",
+     "name_en": "Albanian irregulars",
      "type": "irregulars",
      "echelon": "group",
      "lon": 20.958,
@@ -2571,7 +2573,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "name_en": "Redif Bn (Mallakastër)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "loggades",
@@ -2580,7 +2582,7 @@
     {
      "id": "tr_esat",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "name_en": "Esat Pasha (Ioannina Corps)",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -2589,7 +2591,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -2598,7 +2600,7 @@
     {
      "id": "tr_island",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Νησιού",
+     "name_en": "Island battery",
      "type": "artillery",
      "echelon": "group",
      "at": "island",
@@ -2614,7 +2616,7 @@
       "vasiliki",
       "lefka_khan"
      ],
-     "desc_el": "Στις 28 Νοεμβρίου η πυροβολαρχία του Σόροβιτς μεταφέρεται από τη Βασιλική στο Χάνι της Λεύκας, στην όχθη, και βάλλει κατά των υψωμάτων 1078 και 1053."
+     "desc_en": "On 28 November the Sorovich battery is moved from Vasiliki to the Lefka Khan, on the shore, and fires on Heights 1078 and 1053."
     },
     {
      "unit": "tr_19v",
@@ -2630,7 +2632,7 @@
        39.6575
       ]
      ],
-     "desc_el": "Η 19η Μεραρχία, μέρος των περίπου 8.000 ανδρών της επίθεσης, χτυπά ξανά το ύψωμα 1078, που το κρατούν Κρητικοί."
+     "desc_en": "The 19th Division, part of the roughly 8,000 men of the attack, strikes again at Height 1078, which is held by Cretans."
     },
     {
      "unit": "tr_chass",
@@ -2646,7 +2648,7 @@
        39.6635
       ]
      ],
-     "desc_el": "Το 23ο Τάγμα Κυνηγών ανεβαίνει από την περιοχή των Λογγάδων κατά του υψώματος 1053."
+     "desc_en": "The 23rd Rifle Battalion climbs from the Longades area against Height 1053."
     },
     {
      "unit": "tr_19k",
@@ -2662,7 +2664,7 @@
        39.6508
       ]
      ],
-     "desc_el": "Τα τμήματα από το Κουτσελιό ρίχνουν το βάρος της επίθεσης στο αριστερό των ερυθροχιτώνων, στην Αγία Παρασκευή."
+     "desc_en": "The units from Koutselio throw the weight of the attack on the Redshirts' left, at Agia Paraskevi."
     },
     {
      "unit": "tr_alb",
@@ -2682,7 +2684,7 @@
        39.6508
       ]
      ],
-     "desc_el": "Οι Οθωμανοί ρίχνουν στη μάχη και Αλβανούς άτακτους, από τη Βασιλική προς την Αγία Παρασκευή· η μάχη γίνεται σώμα με σώμα."
+     "desc_en": "The Ottomans also throw Albanian irregulars into the fight, from Vasiliki towards Agia Paraskevi; the battle becomes hand to hand."
     },
     {
      "unit": "gr_gun",
@@ -2694,7 +2696,7 @@
       "h1078",
       "agia_paraskevi"
      ],
-     "desc_el": "Στις 7 το πρωί ένα ορειβατικό πυροβόλο των 75 χιλ. με 44 στρατιώτες φτάνει από τον Δρίσκο, κατά μήκος της κορυφογραμμής, στην Αγία Παρασκευή."
+     "desc_en": "At 7 in the morning a 75 mm mountain gun with 44 soldiers arrives from Driskos, along the ridge, at Agia Paraskevi."
     },
     {
      "unit": "gr_vol_grev",
@@ -2704,7 +2706,7 @@
       "greveniti",
       "kamber_aga"
      ],
-     "desc_el": "Στις 9 ο Ματθαιόπουλος στέλνει βιαστικά δύο λόχους από το Γρεβενίτι προς το χάνι του Καμπέρ Αγά."
+     "desc_en": "At 9 Matthaiopoulos hurriedly sends two companies from Greveniti towards the Kamber Aga khan."
     },
     {
      "unit": "gr_vol_tris",
@@ -2714,7 +2716,7 @@
       "tristeno",
       "kamber_aga"
      ],
-     "desc_el": "Οι εθελοντές του Τριστένου κατεβαίνουν κι αυτοί προς το χάνι του Καμπέρ Αγά, ως ενίσχυση."
+     "desc_en": "The volunteers of Tristeno also come down towards the Kamber Aga khan, as reinforcement."
     },
     {
      "unit": "gr_vol_mets",
@@ -2724,7 +2726,7 @@
       "metsovo",
       "chrysovitsa"
      ],
-     "desc_el": "Εθελοντές από το Μέτσοβο ξεκινούν βιαστικά για τον Δρίσκο μέσω Χρυσοβίτσας, με διαταγή του Ματθαιόπουλου."
+     "desc_en": "Volunteers from Metsovo set out in haste for Driskos via Chrysovitsa, on Matthaiopoulos's orders."
     }
    ],
    "lines": [
@@ -2801,14 +2803,14 @@
   },
   {
    "date_os": "1912-11-28",
-   "time_el": "09:00 – 12:00",
-   "title_el": "Πέφτει ο Μαβίλης, χάνονται τα υψώματα",
-   "text_el": "Γύρω στις 9 τραυματίστηκαν ο Ρώμας στο δεξί μπράτσο και ο Μπαρδόπουλος, για δεύτερη φορά, στο γόνατο· χτυπήθηκαν επίσης ο Γιοβάνης και ο Χατζηκυριάκος. Ο ποιητής Λορέντζος Μαβίλης, εθελοντής λοχαγός 52 ετών, δέχτηκε δύο σφαίρες στο κεφάλι και πέθανε λίγο αργότερα· έπεσαν και ο Γερακάρης και ο Τοπάλης. Τη διοίκηση πήρε ο Πεππίνο Γαριβάλδης. Στις 11 οι ερυθροχίτωνες άρχισαν να υποχωρούν από την Αγία Παρασκευή· οι Οθωμανοί πήραν τη μονή της Κοιμήσεως και μία ώρα αργότερα τα υψώματα 1078 και 1053. Το μεσημέρι ο Ματθαιόπουλος, φοβούμενος υπερκέραση, διέταξε το απόσπασμα να συμπτυχθεί στο Μέτσοβο μέσω του χανιού του Καμπέρ Αγά.",
+   "time_en": "09:00 – 12:00",
+   "title_en": "Mavilis falls, the heights are lost",
+   "text_en": "At about 9 Romas was wounded in the right arm and Bardopoulos, for the second time, in the knee; Giovanis and Chatzikyriakos were also hit. The poet Lorentzos Mavilis, a volunteer captain aged 52, received two bullets in the head and died shortly afterwards; Gerakaris and Topalis also fell. Peppino Garibaldi took command. At 11 the Redshirts began to withdraw from Agia Paraskevi; the Ottomans took the Monastery of the Dormition and an hour later Heights 1078 and 1053. At midday Matthaiopoulos, fearing envelopment, ordered the detachment to fall back on Metsovo by way of the Kamber Aga khan.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "name_en": "Matthaiopoulos (Metsovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "kryovrysi",
@@ -2817,7 +2819,7 @@
     {
      "id": "gr_mtn",
      "side": "greek",
-     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "name_en": "Mountain guns (3)",
      "type": "artillery",
      "echelon": "group",
      "at": "driskos",
@@ -2826,7 +2828,7 @@
     {
      "id": "gr_dil",
      "side": "greek",
-     "name_el": "Διλοχία τακτικού",
+     "name_en": "Two regular coys",
      "type": "infantry",
      "echelon": "detachment",
      "at": "driskos",
@@ -2835,7 +2837,7 @@
     {
      "id": "gr_gun",
      "side": "greek",
-     "name_el": "Πυροβόλο 75 χιλ. και 44 άνδρες",
+     "name_en": "75 mm gun and 44 men",
      "type": "artillery",
      "echelon": "group",
      "at": "driskos",
@@ -2844,7 +2846,7 @@
     {
      "id": "gr_regbat",
      "side": "greek",
-     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "name_en": "Regular Bn (Metsovo)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "metsovo",
@@ -2853,7 +2855,7 @@
     {
      "id": "gr_romas",
      "side": "greek",
-     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "name_en": "Romas – Bardopoulos",
      "type": "hq",
      "echelon": "detachment",
      "at": "driskos",
@@ -2862,7 +2864,7 @@
     {
      "id": "gr_rs3",
      "side": "greek",
-     "name_el": "3ος λόχος (Βέργης)",
+     "name_en": "3rd Coy (Vergis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "driskos",
@@ -2871,7 +2873,7 @@
     {
      "id": "gr_rs4",
      "side": "greek",
-     "name_el": "4ος λόχος (Κονδύλης)",
+     "name_en": "4th Coy (Kondylis)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.97,
@@ -2881,7 +2883,7 @@
     {
      "id": "gr_rs6",
      "side": "greek",
-     "name_el": "Λόχος Γιοβάνη",
+     "name_en": "Giovanis's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 20.97,
@@ -2891,7 +2893,7 @@
     {
      "id": "gr_rs5",
      "side": "greek",
-     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "name_en": "5th Coy (Mantzouranis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kryovrysi",
@@ -2900,7 +2902,7 @@
     {
      "id": "gr_rs1",
      "side": "greek",
-     "name_el": "1ος λόχος (Δαπόντες)",
+     "name_en": "1st Coy (Dapontes)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "mazia",
@@ -2909,7 +2911,7 @@
     {
      "id": "gr_rs2",
      "side": "greek",
-     "name_el": "2ος λόχος",
+     "name_en": "2nd Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "ligkiades",
@@ -2918,7 +2920,7 @@
     {
      "id": "gr_cret_a",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές",
+     "name_en": "Cretan volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.965,
@@ -2928,7 +2930,7 @@
     {
      "id": "gr_cret_b",
      "side": "greek",
-     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "name_en": "Kriaris – Makris Cretans (270)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.965,
@@ -2938,7 +2940,7 @@
     {
      "id": "gr_cret_c",
      "side": "greek",
-     "name_el": "Κρητικοί (ενίσχυση 27/11)",
+     "name_en": "Cretans (reinforcement 27/11)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.948,
@@ -2948,7 +2950,7 @@
     {
      "id": "gr_pep",
      "side": "greek",
-     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "name_en": "Peppino's Garibaldini (500)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kryovrysi",
@@ -2957,7 +2959,7 @@
     {
      "id": "gr_gar2",
      "side": "greek",
-     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "name_en": "Garibaldini main body",
      "type": "infantry",
      "echelon": "battalion",
      "at": "kryovrysi",
@@ -2966,7 +2968,7 @@
     {
      "id": "gr_vol_grev",
      "side": "greek",
-     "name_el": "Εθελοντές Γρεβενιτίου",
+     "name_en": "Greveniti volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "kamber_aga",
@@ -2975,7 +2977,7 @@
     {
      "id": "gr_vol_tris",
      "side": "greek",
-     "name_el": "Εθελοντές Τριστένου",
+     "name_en": "Tristeno volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 20.98,
@@ -2985,7 +2987,7 @@
     {
      "id": "gr_vol_mets",
      "side": "greek",
-     "name_el": "Εθελοντές Μετσόβου",
+     "name_en": "Metsovo volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "baldouma",
@@ -2994,7 +2996,7 @@
     {
      "id": "tr_19v",
      "side": "turkish",
-     "name_el": "19η Μεραρχία (Φαΐκ μπέης)",
+     "name_en": "19th Div. (Faik Bey)",
      "type": "infantry",
      "echelon": "division",
      "at": "h1078",
@@ -3003,7 +3005,7 @@
     {
      "id": "tr_chass",
      "side": "turkish",
-     "name_el": "23ο Τάγμα Κυνηγών",
+     "name_en": "23rd Rifle Bn",
      "type": "infantry",
      "echelon": "battalion",
      "at": "h1053",
@@ -3012,7 +3014,7 @@
     {
      "id": "tr_19k",
      "side": "turkish",
-     "name_el": "Τμήματα 19ης Μερ. (Κουτσελιό)",
+     "name_en": "19th Div. units (Koutselio)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "agia_paraskevi",
@@ -3021,7 +3023,7 @@
     {
      "id": "tr_alb",
      "side": "turkish",
-     "name_el": "Αλβανοί άτακτοι",
+     "name_en": "Albanian irregulars",
      "type": "irregulars",
      "echelon": "group",
      "lon": 20.968,
@@ -3031,7 +3033,7 @@
     {
      "id": "tr_sbty",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία του Σόροβιτς",
+     "name_en": "Sorovich battery",
      "type": "artillery",
      "echelon": "group",
      "at": "lefka_khan",
@@ -3040,7 +3042,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "name_en": "Redif Bn (Mallakastër)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "loggades",
@@ -3049,7 +3051,7 @@
     {
      "id": "tr_esat",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "name_en": "Esat Pasha (Ioannina Corps)",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -3058,7 +3060,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -3067,7 +3069,7 @@
     {
      "id": "tr_island",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Νησιού",
+     "name_en": "Island battery",
      "type": "artillery",
      "echelon": "group",
      "at": "island",
@@ -3089,7 +3091,7 @@
        39.6575
       ]
      ],
-     "desc_el": "Μία ώρα μετά την πτώση της μονής της Κοιμήσεως η 19η Μεραρχία παίρνει το ύψωμα 1078."
+     "desc_en": "An hour after the fall of the Monastery of the Dormition the 19th Division takes Height 1078."
     },
     {
      "unit": "tr_chass",
@@ -3105,7 +3107,7 @@
        39.6635
       ]
      ],
-     "desc_el": "Την ίδια ώρα το 23ο Τάγμα Κυνηγών παίρνει το ύψωμα 1053."
+     "desc_en": "At the same time the 23rd Rifle Battalion takes Height 1053."
     },
     {
      "unit": "tr_19k",
@@ -3121,7 +3123,7 @@
        39.6508
       ]
      ],
-     "desc_el": "Γύρω στις 9 τραυματίζονται ο Ρώμας και ο Μπαρδόπουλος και πέφτει ο Μαβίλης· στις 11 οι ερυθροχίτωνες αρχίζουν να αφήνουν την Αγία Παρασκευή."
+     "desc_en": "At about 9 Romas and Bardopoulos are wounded and Mavilis falls; at 11 the Redshirts begin to leave Agia Paraskevi."
     },
     {
      "unit": "gr_rs4",
@@ -3145,7 +3147,7 @@
        39.672
       ]
      ],
-     "desc_el": "Στις 11 ο 4ος λόχος αρχίζει να υποχωρεί από την Αγία Παρασκευή προς τον Δρίσκο."
+     "desc_en": "At 11 the 4th Company begins to withdraw from Agia Paraskevi towards Driskos."
     },
     {
      "unit": "gr_cret_a",
@@ -3161,7 +3163,7 @@
        39.675
       ]
      ],
-     "desc_el": "Οι Κρητικοί του υψώματος 1053 το αφήνουν και συμπτύσσονται προς το Μάζι."
+     "desc_en": "The Cretans on Height 1053 leave it and fall back towards Mazi."
     },
     {
      "unit": "gr_romas",
@@ -3172,7 +3174,7 @@
       "kryovrysi",
       "kamber_aga"
      ],
-     "desc_el": "Το μεσημέρι ο Ματθαιόπουλος, φοβούμενος υπερκέραση, διατάζει σύμπτυξη· οι ερυθροχίτωνες, τώρα υπό τον Πεππίνο, κατεβαίνουν μέσω Γοβριτσάς στο χάνι του Καμπέρ Αγά."
+     "desc_en": "At midday Matthaiopoulos, fearing envelopment, orders a withdrawal; the Redshirts, now under Peppino, come down via Govritsa to the Kamber Aga khan."
     }
    ],
    "lines": [
@@ -3228,14 +3230,14 @@
   },
   {
    "date_os": "1912-11-30",
-   "time_el": "28–30 Νοεμβρίου",
-   "title_el": "Υποχώρηση στο Μέτσοβο και τέλος της λεγεώνας",
-   "text_el": "Τα τάγματα των Γαριβαλδινών, που είχαν πολεμήσει λιγότερο, κάλυψαν την υποχώρηση και μάζεψαν τους τραυματίες. Μετά τη γέφυρα του Μπαλντούμα όμως ερυθροχίτωνες και εθελοντές έτρεξαν πανικόβλητοι προς τη Χρυσοβίτσα και το Μέτσοβο, όπου οι τελευταίοι έφτασαν το απόγευμα της 30ής. Οι ενισχύσεις από το Τρίστενο έφτασαν όταν η γραμμή είχε ήδη σπάσει και γύρισαν πίσω. Οι Έλληνες είχαν 200–400 νεκρούς και περίπου 400 τραυματίες, οι Οθωμανοί 1.000–2.000 νεκρούς και τραυματίες. Στις 30 ο Σαπουντζάκης ζήτησε νέα επίθεση στον Δρίσκο· ο Γαριβάλδης αρνήθηκε και διέλυσε τη λεγεώνα. Από τις 3 Δεκεμβρίου έμειναν μόνο 300 Έλληνες ερυθροχίτωνες με τον Ρώμα, και η 19η Μεραρχία γύρισε στις θέσεις της Καστρίτσας.",
+   "time_en": "28–30 November",
+   "title_en": "Retreat to Metsovo and end of the legion",
+   "text_en": "The battalions of the Garibaldini, which had fought less, covered the retreat and collected the wounded. Beyond the Baldouma bridge, however, Redshirts and volunteers fled in panic towards Chrysovitsa and Metsovo, where the last of them arrived on the afternoon of the 30th. The reinforcements from Tristeno arrived when the line had already broken and turned back. The Greeks had 200–400 dead and about 400 wounded, the Ottomans 1,000–2,000 dead and wounded. On the 30th Sapountzakis asked for a fresh attack on Driskos; Garibaldi refused and disbanded the legion. From 3 December only 300 Greek Redshirts remained with Romas, and the 19th Division returned to its positions at Kastritsa.",
    "units": [
     {
      "id": "gr_hq",
      "side": "greek",
-     "name_el": "Ματθαιόπουλος (Απόσπ. Μετσόβου)",
+     "name_en": "Matthaiopoulos (Metsovo Det.)",
      "type": "hq",
      "echelon": "detachment",
      "at": "metsovo",
@@ -3244,7 +3246,7 @@
     {
      "id": "gr_regbat",
      "side": "greek",
-     "name_el": "Τάγμα τακτικού (Μέτσοβο)",
+     "name_en": "Regular Bn (Metsovo)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "metsovo",
@@ -3253,7 +3255,7 @@
     {
      "id": "gr_vol_mets",
      "side": "greek",
-     "name_el": "Εθελοντές Μετσόβου",
+     "name_en": "Metsovo volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "metsovo",
@@ -3262,7 +3264,7 @@
     {
      "id": "gr_romas",
      "side": "greek",
-     "name_el": "Ρώμας – Μπαρδόπουλος",
+     "name_en": "Romas – Bardopoulos",
      "type": "hq",
      "echelon": "detachment",
      "at": "metsovo",
@@ -3271,7 +3273,7 @@
     {
      "id": "gr_rs5",
      "side": "greek",
-     "name_el": "5ος λόχος (Μαντζουράνης)",
+     "name_en": "5th Coy (Mantzouranis)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "metsovo",
@@ -3280,7 +3282,7 @@
     {
      "id": "gr_rs6",
      "side": "greek",
-     "name_el": "Λόχος Γιοβάνη",
+     "name_en": "Giovanis's Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "metsovo",
@@ -3289,7 +3291,7 @@
     {
      "id": "gr_rs1",
      "side": "greek",
-     "name_el": "1ος λόχος (Δαπόντες)",
+     "name_en": "1st Coy (Dapontes)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "chrysovitsa",
@@ -3298,7 +3300,7 @@
     {
      "id": "gr_rs2",
      "side": "greek",
-     "name_el": "2ος λόχος",
+     "name_en": "2nd Coy",
      "type": "infantry",
      "echelon": "detachment",
      "at": "chrysovitsa",
@@ -3307,7 +3309,7 @@
     {
      "id": "gr_mtn",
      "side": "greek",
-     "name_el": "Ορειβατικά πυροβόλα (3)",
+     "name_en": "Mountain guns (3)",
      "type": "artillery",
      "echelon": "group",
      "at": "chrysovitsa",
@@ -3316,7 +3318,7 @@
     {
      "id": "gr_gar2",
      "side": "greek",
-     "name_el": "Κύριο σώμα Γαριβαλδινών",
+     "name_en": "Garibaldini main body",
      "type": "infantry",
      "echelon": "battalion",
      "at": "chrysovitsa",
@@ -3325,7 +3327,7 @@
     {
      "id": "gr_rs3",
      "side": "greek",
-     "name_el": "3ος λόχος (Βέργης)",
+     "name_en": "3rd Coy (Vergis)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 21.035,
@@ -3335,7 +3337,7 @@
     {
      "id": "gr_rs4",
      "side": "greek",
-     "name_el": "4ος λόχος (Κονδύλης)",
+     "name_en": "4th Coy (Kondylis)",
      "type": "infantry",
      "echelon": "detachment",
      "lon": 21.035,
@@ -3345,7 +3347,7 @@
     {
      "id": "gr_cret_c",
      "side": "greek",
-     "name_el": "Κρητικοί (ενίσχυση 27/11)",
+     "name_en": "Cretans (reinforcement 27/11)",
      "type": "irregulars",
      "echelon": "detachment",
      "lon": 21.035,
@@ -3355,7 +3357,7 @@
     {
      "id": "gr_cret_a",
      "side": "greek",
-     "name_el": "Κρητικοί εθελοντές",
+     "name_en": "Cretan volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "baldouma",
@@ -3364,7 +3366,7 @@
     {
      "id": "gr_cret_b",
      "side": "greek",
-     "name_el": "Κρητικοί Κριάρη – Μακρή (270)",
+     "name_en": "Kriaris – Makris Cretans (270)",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "baldouma",
@@ -3373,7 +3375,7 @@
     {
      "id": "gr_pep",
      "side": "greek",
-     "name_el": "Γαριβαλδινοί Πεππίνο (500)",
+     "name_en": "Peppino's Garibaldini (500)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "baldouma",
@@ -3382,7 +3384,7 @@
     {
      "id": "gr_dil",
      "side": "greek",
-     "name_el": "Διλοχία τακτικού",
+     "name_en": "Two regular coys",
      "type": "infantry",
      "echelon": "detachment",
      "at": "kamber_aga",
@@ -3391,7 +3393,7 @@
     {
      "id": "gr_vol_tris",
      "side": "greek",
-     "name_el": "Εθελοντές Τριστένου",
+     "name_en": "Tristeno volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "kamber_aga",
@@ -3400,7 +3402,7 @@
     {
      "id": "gr_vol_grev",
      "side": "greek",
-     "name_el": "Εθελοντές Γρεβενιτίου",
+     "name_en": "Greveniti volunteers",
      "type": "irregulars",
      "echelon": "detachment",
      "at": "greveniti",
@@ -3409,7 +3411,7 @@
     {
      "id": "tr_chass",
      "side": "turkish",
-     "name_el": "23ο Τάγμα Κυνηγών",
+     "name_en": "23rd Rifle Bn",
      "type": "infantry",
      "echelon": "battalion",
      "at": "driskos",
@@ -3418,7 +3420,7 @@
     {
      "id": "tr_redif",
      "side": "turkish",
-     "name_el": "Τάγμα ρεντίφ (Μαλακάστρα)",
+     "name_en": "Redif Bn (Mallakastër)",
      "type": "infantry",
      "echelon": "battalion",
      "at": "mazia",
@@ -3427,7 +3429,7 @@
     {
      "id": "tr_19k",
      "side": "turkish",
-     "name_el": "Τμήματα 19ης Μερ. (Κουτσελιό)",
+     "name_en": "19th Div. units (Koutselio)",
      "type": "infantry",
      "echelon": "detachment",
      "at": "agia_paraskevi",
@@ -3436,7 +3438,7 @@
     {
      "id": "tr_alb",
      "side": "turkish",
-     "name_el": "Αλβανοί άτακτοι",
+     "name_en": "Albanian irregulars",
      "type": "irregulars",
      "echelon": "group",
      "at": "h1078",
@@ -3445,7 +3447,7 @@
     {
      "id": "tr_19v",
      "side": "turkish",
-     "name_el": "19η Μεραρχία (Φαΐκ μπέης)",
+     "name_en": "19th Div. (Faik Bey)",
      "type": "infantry",
      "echelon": "division",
      "at": "kastritsa",
@@ -3454,7 +3456,7 @@
     {
      "id": "tr_sbty",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία του Σόροβιτς",
+     "name_en": "Sorovich battery",
      "type": "artillery",
      "echelon": "group",
      "at": "lefka_khan",
@@ -3463,7 +3465,7 @@
     {
      "id": "tr_esat",
      "side": "turkish",
-     "name_el": "Εσάτ πασάς (Σώμα Ιωαννίνων)",
+     "name_en": "Esat Pasha (Ioannina Corps)",
      "type": "hq",
      "echelon": "corps",
      "at": "ioannina",
@@ -3472,7 +3474,7 @@
     {
      "id": "tr_kastritsa",
      "side": "turkish",
-     "name_el": "Φρούριο Καστρίτσας",
+     "name_en": "Kastritsa fortress",
      "type": "fort",
      "echelon": "fort",
      "at": "kastritsa",
@@ -3481,7 +3483,7 @@
     {
      "id": "tr_island",
      "side": "turkish",
-     "name_el": "Πυροβολαρχία Νησιού",
+     "name_en": "Island battery",
      "type": "artillery",
      "echelon": "group",
      "at": "island",
@@ -3499,7 +3501,7 @@
       "chrysovitsa",
       "metsovo"
      ],
-     "desc_el": "Μετά τη γέφυρα του Μπαλντούμα οι ερυθροχίτωνες τρέχουν πανικόβλητοι προς τη Χρυσοβίτσα και το Μέτσοβο· οι τελευταίοι φτάνουν το απόγευμα της 30ής."
+     "desc_en": "Beyond the Baldouma bridge the Redshirts flee in panic towards Chrysovitsa and Metsovo; the last of them arrive on the afternoon of the 30th."
     },
     {
      "unit": "gr_pep",
@@ -3510,7 +3512,7 @@
       "kamber_aga",
       "baldouma"
      ],
-     "desc_el": "Οι Γαριβαλδινοί του Πεππίνο, που είχαν πολεμήσει λιγότερο, καλύπτουν την υποχώρηση από τη Γοβριτσά ως τον Μπαλντούμα και μαζεύουν τους τραυματίες."
+     "desc_en": "Peppino's Garibaldini, who had fought less, cover the retreat from Govritsa to Baldouma and collect the wounded."
     },
     {
      "unit": "gr_gar2",
@@ -3520,7 +3522,7 @@
       "baldouma",
       "chrysovitsa"
      ],
-     "desc_el": "Το κύριο σώμα των Γαριβαλδινών αποσύρεται από τον Μπαλντούμα στη Χρυσοβίτσα, στον δρόμο του Μετσόβου."
+     "desc_en": "The main body of the Garibaldini withdraws from Baldouma to Chrysovitsa, on the Metsovo road."
     },
     {
      "unit": "gr_vol_tris",
@@ -3530,7 +3532,7 @@
       "kamber_aga",
       "tristeno"
      ],
-     "desc_el": "Οι ενισχύσεις από το Τρίστενο φτάνουν όταν η γραμμή έχει ήδη σπάσει και γυρίζουν στο Τρίστενο."
+     "desc_en": "The reinforcements from Tristeno arrive when the line has already broken and go back to Tristeno."
     },
     {
      "unit": "gr_vol_grev",
@@ -3540,7 +3542,7 @@
       "kamber_aga",
       "greveniti"
      ],
-     "desc_el": "Οι λόχοι του Γρεβενιτίου γυρίζουν από το χάνι του Καμπέρ Αγά στο Γρεβενίτι."
+     "desc_en": "The Greveniti companies return from the Kamber Aga khan to Greveniti."
     },
     {
      "unit": "tr_chass",
@@ -3550,7 +3552,7 @@
       "h1053",
       "driskos"
      ],
-     "desc_el": "Το 23ο Τάγμα Κυνηγών κατεβαίνει από το ύψωμα 1053 και ξαναμπαίνει στο στρατόπεδο του Δρίσκου, που το έχουν αφήσει οι Έλληνες."
+     "desc_en": "The 23rd Rifle Battalion comes down from Height 1053 and re-enters the Driskos camp, which the Greeks have abandoned."
     },
     {
      "unit": "tr_19v",
@@ -3561,7 +3563,7 @@
       "vasiliki",
       "kastritsa"
      ],
-     "desc_el": "Μετά τη μάχη η 19η Μεραρχία κατεβαίνει από το 1078 μέσω Βασιλικής και γυρίζει στις θέσεις της Καστρίτσας."
+     "desc_en": "After the battle the 19th Division comes down from 1078 via Vasiliki and returns to its positions at Kastritsa."
     }
    ],
    "lines": [
@@ -3617,305 +3619,303 @@
  ],
  "sources": [
   {
-   "title": "Battle of Driskos (αγγλική Βικιπαίδεια· ημερομηνίες π.η., ώρες, υψώματα 1078 και 1053, χάνια Καμπέρ Αγά και Λεύκας, απώλειες)",
+   "title": "Battle of Driskos (English Wikipedia; OS dates, times, heights 1078 and 1053, Kamber Aga and Lefka khans, casualties)",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Driskos"
   },
   {
-   "title": "Μάχη του Δρίσκου (ελληνική Βικιπαίδεια)",
-   "url": "https://el.wikipedia.org/wiki/Μάχη_του_Δρίσκου"
+   "title": "Battle of Driskos (Greek Wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%AC%CF%87%CE%B7_%CF%84%CE%BF%CF%85_%CE%94%CF%81%CE%AF%CF%83%CE%BA%CE%BF%CF%85"
   },
   {
-   "title": "Driskos Muharebesi (τουρκική Βικιπαίδεια· 19η Μεραρχία από Μοναστήρι μέσω Κορυτσάς, Κοντοβράκι, Βίγλα–Τουφεκίστρα)",
+   "title": "Driskos Muharebesi (Turkish Wikipedia; 19th Division from Monastir via Korytsa, Kontovraki, Vigla–Toufekistra)",
    "url": "https://tr.wikipedia.org/wiki/Driskos_Muharebesi"
   },
   {
-   "title": "Trapmann, The Greeks Triumphant (1915), κεφ. XIII: Driskos, 23ο Τάγμα Κυνηγών, τάγμα ρεντίφ, Φαΐκ μπέης (ν.η.)",
+   "title": "Trapmann, The Greeks Triumphant (1915), ch. XIII: Driskos, 23rd Rifle Battalion, Redif battalion, Faik Bey (NS)",
    "url": "https://archive.org/stream/greekstriumphan00trap/greekstriumphan00trap_djvu.txt"
   },
   {
-   "title": "Π. Αθανασιάδης, «Η μάχη του Δρίσκου το 1912» (Νεότερη Ελληνική Ιστορία, 2015· εκθέσεις Ρώμα και Μπαρδόπουλου, αφήγηση Καρβούνη)",
+   "title": "P. Athanasiadis, 'The Battle of Driskos in 1912' (Neoteri Elliniki Istoria, 2015; reports of Romas and Bardopoulos, Karvounis's account)",
    "url": "https://sitalkisking.blogspot.com/2015/01/1912.html"
   },
   {
-   "title": "Σαν σήμερα 26 Νοεμβρίου 1912: Αρχίζει η Μάχη του Δρίσκου (athensmagazine.gr)",
+   "title": "On this day, 26 November 1912: the Battle of Driskos begins (athensmagazine.gr)",
    "url": "https://www.athensmagazine.gr/article/life/retromania/312841-san-shmera-26-noembrioy-1912-arxizei-h-maxh-toy-driskoy-photos/"
   },
   {
-   "title": "Η μάχη του Δρίσκου 28/11/1912 (Ἑλλήνων Φῶς, κατά την Ιστορική Συλλογή Βαλκανικών Πολέμων)",
+   "title": "The Battle of Driskos 28/11/1912 (Ellinon Fos, after the Historical Collection of the Balkan Wars)",
    "url": "https://ellinonfos.gr/i-machi-tou-driskou-28-11-1912/"
   },
   {
-   "title": "Η Μάχη του Δρίσκου στα Γιάννενα (Μολών Λαβέ, 2025)",
+   "title": "The Battle of Driskos at Ioannina (Molon Lave, 2025)",
    "url": "https://www.mwlonlave.com/2025/11/28-1912.html"
   },
   {
-   "title": "Κατάληψη του Δρίσκου, η θυσία των Γαριβαλδινών εθελοντών (military-history.gr)",
+   "title": "Capture of Driskos, the sacrifice of the Garibaldian volunteers (military-history.gr)",
    "url": "https://military-history.gr/1912-12-09-driskos-battle/"
   },
   {
-   "title": "Οι Ελληνοαμερικανοί που πολέμησαν για τα Γιάννενα (agon.gr· ο Τύπος της εποχής)",
+   "title": "The Greek Americans who fought for Ioannina (agon.gr; the press of the time)",
    "url": "https://www.agon.gr/istories/45743/oi-ellinoamerikanoi-poy-polemisan-gia-ta-giannena/"
   },
   {
-   "title": "Οι Γαριβαλδινοί και η δράση τους στην απελευθέρωση της Δυτικής Μακεδονίας (greveniotis.gr· λόχοι και αξιωματικοί των ερυθροχιτώνων)",
+   "title": "The Garibaldini and their action in the liberation of Western Macedonia (greveniotis.gr; companies and officers of the Redshirts)",
    "url": "https://greveniotis.gr/istoria-laografia/1504-oi-garivaldinoi-kai-i-drasi-tous-stin-apeleftherosi-tis-dytikis-makedonias/"
   },
   {
-   "title": "Lorentzos Mavilis (αγγλική Βικιπαίδεια)",
+   "title": "Lorentzos Mavilis (English Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Lorentzos_Mavilis"
   },
   {
-   "title": "Μνημείο Λορέντζου Μαβίλη, Δρίσκος (travelioannina.com)",
+   "title": "Monument to Lorentzos Mavilis, Driskos (travelioannina.com)",
    "url": "https://travelioannina.com/en/sights/istorikes-topotesies-12/20-mnemeio-lorentzou-mabile-(driskos)"
   },
   {
-   "title": "Μονή Αγίου Νικολάου Τζιόρας (poimin.gr)",
+   "title": "Monastery of Agios Nikolaos Tzioras (poimin.gr)",
    "url": "https://poimin.gr/?p=300750"
   },
   {
-   "title": "Yanya Corps (αγγλική Βικιπαίδεια· 19η Μεραρχία, Φαΐκ μπέης)",
+   "title": "Yanya Corps (English Wikipedia; 19th Division, Faik Bey)",
    "url": "https://en.wikipedia.org/wiki/Yanya_Corps"
   },
   {
-   "title": "Κρυόβρυση Ιωαννίνων (ελληνική Βικιπαίδεια· παλιά ονομασία Γοβριτσά)",
-   "url": "https://el.wikipedia.org/wiki/Κρυόβρυση_Ιωαννίνων"
+   "title": "Kryovrysi, Ioannina (Greek Wikipedia; former name Govritsa)",
+   "url": "https://el.wikipedia.org/wiki/%CE%9A%CF%81%CF%85%CF%8C%CE%B2%CF%81%CF%85%CF%83%CE%B7_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD"
   },
   {
-   "title": "Kryovrysi, Ioannina (αγγλική Βικιπαίδεια· Εγνατία Μάζια–Μπαλντούμα, Καμπέρ Αγά)",
+   "title": "Kryovrysi, Ioannina (English Wikipedia; Egnatia Mazia–Baldouma, Kamber Aga)",
    "url": "https://en.wikipedia.org/wiki/Kryovrysi,_Ioannina"
   },
   {
-   "title": "Λογγάδες Ιωαννίνων και Μάζια Ιωαννίνων (ελληνική Βικιπαίδεια)",
-   "url": "https://el.wikipedia.org/wiki/Λογγάδες_Ιωαννίνων"
+   "title": "Longades, Ioannina and Mazia, Ioannina (Greek Wikipedia)",
+   "url": "https://el.wikipedia.org/wiki/%CE%9B%CE%BF%CE%B3%CE%B3%CE%AC%CE%B4%CE%B5%CF%82_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD"
   },
   {
-   "title": "OpenStreetMap / Nominatim (Γεφύρι Καμπέρ Αγά, Μπαλτούμα, Βασιλική, Αγ. Παρασκευή, Γρεβενίτι, Τρίστενο, Χρυσοβίτσα)",
+   "title": "OpenStreetMap / Nominatim (Kamber Aga Bridge, Baltouma, Vasiliki, Ag. Paraskevi, Greveniti, Tristeno, Chrysovitsa)",
    "url": "https://nominatim.openstreetmap.org/"
   },
   {
-   "title": "GeoNames: Drískos (όρος και οικισμός)",
+   "title": "GeoNames: Drískos (mountain and settlement)",
    "url": "https://www.geonames.org/search.html?q=Driskos&country=GR"
   }
  ],
- "date_notes": "Το events.json (w1_driskos) δίνει 26 Νοεμβρίου 1912 π.η. χωρίς ημερομηνία λήξης· όλες οι πηγές δίνουν μάχη 26–28 Νοεμβρίου π.η. (9–11 Δεκεμβρίου ν.η.), άρα δεν υπάρχει σύγκρουση. Ο Trapmann (ν.η.) βάζει την επίθεση των Γαριβαλδινών στις 9 Δεκεμβρίου και τη διάσωσή τους από ελληνικό πεζικό στις 10 (= 26 και 27 Νοεμβρίου π.η.). Ώρα της νυχτερινής εφόδου: 02:00 κατά την αγγλική Βικιπαίδεια (λήξη στις 08:00), περίπου 01:00 κατά την τουρκική· η έκθεση του Ρώμα γράφει ότι η μάχη άρχισε στις 8 το πρωί και κράτησε ως τη νύχτα, και το athensmagazine βάζει την κατάληψη των θέσεων ανάμεσα στη Βίγλα και την Τουφεκίστρα στις 13:00· ακολουθήθηκε η αγγλική Βικιπαίδεια. Η αναγνώριση των 60 ανδρών: λίγο πριν από την αυγή της 25ης κατά τον Καρβούνη, μετά τη σύσκεψη του απογεύματος της 25ης κατά τον Μπαρδόπουλο. Ο Πεππίνο έφτασε βορειοανατολικά της Κρυόβρυσης στις 22 (Αθανασιάδης) ή στο χάνι του Καμπέρ Αγά στις 25 (αγγλική Βικιπαίδεια)· ακολουθήθηκε η δεύτερη. Η 19η Μεραρχία έφτασε στα Ιωάννινα το βράδυ της 26ης π.η. κατά τον Trapmann και την κάρτα, ενώ η τουρκική Βικιπαίδεια γράφει τα ξημερώματα της 5ης Δεκεμβρίου ν.η. (22 Νοεμβρίου π.η.)· ακολουθήθηκε ο Trapmann. Η τουρκική Βικιπαίδεια αναφέρει και προηγούμενη σύγκρουση στο Κοντοβράκι στις 22–23 Νοεμβρίου π.η., το neoskosmos τη νύχτα της 25ης· δεν πήρε δικό της βήμα. Το agon.gr, κατά τον Τύπο της εποχής, βάζει την άφιξη του κύριου σώματος του Πεππίνο στις 9 το πρωί της 27ης, ενώ η αγγλική Βικιπαίδεια το απόγευμα της 26ης· ακολουθήθηκε η δεύτερη. Τραυματισμοί της 28ης: Ρώμας και Μπαρδόπουλος στις 9 (Μπαρδόπουλος), ο Ρώμας περίπου στις 9.30 και ο Μαβίλης δέκα λεπτά αργότερα (agon.gr). Εγκατάλειψη του Δρίσκου: διαταγή το μεσημέρι (αγγλική Βικιπαίδεια), εγκατάλειψη το απόγευμα (Μπαρδόπουλος)· άφιξη στο Μέτσοβο το απόγευμα της 30ής. Ο θάνατος του Μαβίλη: 28 Νοεμβρίου σε όλες τις πηγές εκτός από μια λεζάντα του greveniotis.gr (26). Το Μέτσοβο είχε απελευθερωθεί στις 27 Οκτωβρίου κατά την αγγλική Βικιπαίδεια και στις 31 κατά την ελληνική.",
- "notes": "Θέσεις: το Μέτσοβο, η Χρυσοβίτσα, το Γρεβενίτι, το Τρίστενο, η Γοβριτσά (Κρυόβρυση), τα Μάζια (το «Μάζι» των πηγών), οι Λογγάδες, η Βασιλική (Γιάνιστα), οι Λιγκιάδες, το Κουτσελιό, το Νησί και τα Ιωάννινα είναι πραγματικά σημεία. Το χάνι του Καμπέρ Αγά μπήκε στο ομώνυμο γεφύρι του OSM, βορειοανατολικά της Κρυόβρυσης όπως το περιγράφει η αγγλική Βικιπαίδεια· η γέφυρα του Μπαλντούμα στον οικισμό Μπαλτούμα. Το οθωμανικό στρατόπεδο τοποθετήθηκε στο σημείο «Δρίσκος» του GeoNames (όρος). Τα υψώματα 1078 και 1053 δεν εντοπίστηκαν και μπήκαν σχηματικά στην κορυφογραμμή, ανάμεσα στο στρατόπεδο και στην Αγία Παρασκευή. Η Αγία Παρασκευή και η μονή Αγίου Νικολάου Τζιόρας (ή του Όρους) έγιναν ένα σημείο: ο ναΐσκος της Αγίας Παρασκευής και ο ναός του Αγίου Νικολάου βρίσκονται στην παλιά οδό Ιωαννίνων–Μετσόβου, 200 μ. από το μνημείο του Μαβίλη· η ταύτιση του ναού με τη μονή στηρίζεται στην περιγραφή «δυτική πλαγιά του Δρίσκου, 3 χλμ. από τη Βασιλική» και στο ότι εκεί είχε το στρατηγείο του το τάγμα του Μαβίλη. Η «Μονή Τζούρας» του athensmagazine και η «Tzoura» της αγγλικής Βικιπαίδειας θεωρήθηκαν η ίδια μονή. Το Χάνι της Λεύκας («κοντά στη λίμνη») μπήκε σχηματικά στην ανατολική όχθη, ανάμεσα σε Λογγάδες και Βασιλική. Τα «στενά των Λιγκιάδων» ταυτίστηκαν με το χωριό Λιγκιάδες του Μιτσικελιού, και η «Giobourtza»/«Γιοβουρτσά» με τη Γοβριτσά. Δεν εντοπίστηκαν: η μονή της Κοιμήσεως της Θεοτόκου, η μονή του Σωτήρος, τα υψώματα Βίγλα, Τουφεκίστρα και Ζυγός, η κορυφογραμμή του Προφήτη Ηλία (μπήκε σχηματικά νότια της Αγίας Παρασκευής), το Κοντοβράκι και το Λιάπι. Οι θέσεις των λόχων τη νύχτα της 26ης ακολουθούν την έκθεση του Μπαρδόπουλου και είναι σχηματικές· μετά την 26η οι πηγές δεν δίνουν θέσεις ανά λόχο, και οι λόχοι μοιράστηκαν σχηματικά στη γραμμή Αγία Παρασκευή–1078–1053–Μάζια. Ποιο κρητικό τμήμα αντεπιτέθηκε στην όχθη στις 27 και ποιο κρατούσε το 1078 στις 28 δεν λέγεται. Οργάνωση: οι έξι λόχοι των 200 περίπου ανδρών (greveniotis.gr) ήταν τα δύο τάγματα του Ρώμα· ο 4ος λόχος είχε διοικητή τον Παναγιώτη Κονδύλη. Τα δύο τάγματα των Ιταλών και ξένων Γαριβαλδινών φαίνονται ως «Γαριβαλδινοί Πεππίνο» και «κύριο σώμα», γιατί οι πηγές δεν τα ονομάζουν. Το Απόσπασμα Μετσόβου των 3.800: Γαριβαλδινοί και ένα τάγμα τακτικού για την ασφάλεια των μετόπισθεν (αγγλική Βικιπαίδεια)· ο Trapmann γράφει για τη λεγεώνα, δύο νεοσύστατα τάγματα πεζικού και μία πυροβολαρχία. Ο Ματθαιόπουλος ήρθε το μεσημέρι της 27ης με τρία ορειβατικά πυροβόλα και μία διλοχία (Μπαρδόπουλος). Ο βαθμός του: συνταγματάρχης (ελληνικές αναρτήσεις), στρατηγός (αγγλική Βικιπαίδεια), αντισυνταγματάρχης του Μηχανικού (Αθανασιάδης). Οθωμανικές μονάδες: το 23ο Τάγμα Κυνηγών, το τάγμα ρεντίφ «Malakas» (πιθανότατα της Μαλακάστρας) και μία πυροβολαρχία κατά τον Trapmann· 600 άνδρες και 2 πυροβόλα κατά την αγγλική Βικιπαίδεια. Η 19η Μεραρχία χωρίστηκε σχηματικά σε δύο ομάδες, στη Βασιλική και στο Κουτσελιό, όπου κατά την αγγλική Βικιπαίδεια συγκεντρώθηκαν οι Οθωμανοί· τα συντάγματά της δεν αναφέρονται. Η πορεία της προς τα Ιωάννινα σχεδιάστηκε σχηματικά από τα βορειοδυτικά. Το βέλος της απόβασης με βάρκες είναι σχηματικό (Καρβούνης: «στη νότια όχθη της λίμνης»). Αριθμοί: οθωμανική δύναμη 7.000–10.000 (αγγλική Βικιπαίδεια), πάνω από 8.000 (Ρώμας, ελληνικές αναρτήσεις), 7.000–8.000 (military-history.gr), 5.000–6.000 (Ιταλός ανταποκριτής κατά το agon.gr)· 19η Μεραρχία περίπου 5.000 (Trapmann). Πυροβόλα στις 28: 10 (Ρώμας) ή 20 (Μπαρδόπουλος). Απώλειες: 200–400 νεκροί και περίπου 400 τραυματίες Έλληνες, 1.000–2.000 Οθωμανοί νεκροί και τραυματίες (αγγλική Βικιπαίδεια)· πάνω από 200 νεκροί Γαριβαλδινοί και πάνω από 1.400 οθωμανικές απώλειες κατά τις ελληνικές αναρτήσεις. Η διαδρομή υποχώρησης Καμπέρ Αγά–Μπαλντούμα–Χρυσοβίτσα–Μέτσοβο συνδυάζει την αγγλική Βικιπαίδεια και τον Μπαρδόπουλο (μέσω Λιάπι και Χρυσοβίτσας). Η επιστροφή της 19ης Μεραρχίας στην Καστρίτσα είναι της τουρκικής Βικιπαίδειας. Η ιταλική Βικιπαίδεια δεν έχει λήμμα για τη μάχη· το κεφάλαιο του Μπιρτάχα (2019) και οι ιταλικές μελέτες για τους Γαριβαλδινούς του 1912 κυκλοφορούν μόνο σε PDF και δεν διαβάστηκαν.",
  "roster": {
   "gr_hq": {
-   "full_el": "Διοίκηση του Αποσπάσματος Μετσόβου",
-   "parent_el": "Στρατός Ηπείρου (αντιστράτηγος Κωνσταντίνος Σαπουντζάκης)",
-   "commander_el": "Συνταγματάρχης Δημήτριος Ματθαιόπουλος",
-   "strength_el": "Όλο το απόσπασμα ≈ 3.800 άνδρες: οι ερυθροχίτωνες και ένα τάγμα τακτικού για την ασφάλεια των μετόπισθεν",
-   "origin_el": "Ο Ματθαιόπουλος είχε διοικήσει την 5η Μεραρχία στο Σόροβιτς και ανέλαβε το απόσπασμα στο Μέτσοβο στις 23 Νοεμβρίου.",
-   "role_el": "Το μεσημέρι της 27ης έφτασε στον Δρίσκο με τρία ορειβατικά πυροβόλα και μια διλοχία. Το μεσημέρι της 28ης, φοβούμενος υπερκέραση, διέταξε σύμπτυξη στο Μέτσοβο μέσω του χανιού του Καμπέρ Αγά."
+   "full_en": "Command of the Metsovo Detachment",
+   "parent_en": "Army of Epirus (Lieutenant General Konstantinos Sapountzakis)",
+   "commander_en": "Colonel Dimitrios Matthaiopoulos",
+   "strength_en": "The whole detachment ≈ 3,800 men: the Redshirts and one regular battalion to secure the rear",
+   "origin_en": "Matthaiopoulos had commanded the 5th Division at Sorovich and took over the detachment at Metsovo on 23 November.",
+   "role_en": "At midday on the 27th he arrived at Driskos with three mountain guns and two companies. At midday on the 28th, fearing envelopment, he ordered a withdrawal to Metsovo by way of the Kamber Aga khan."
   },
   "gr_regbat": {
-   "full_el": "Τάγμα τακτικού πεζικού του Αποσπάσματος Μετσόβου",
-   "parent_el": "Απόσπασμα Μετσόβου (συνταγματάρχης Δημήτριος Ματθαιόπουλος)",
-   "strength_el": "1 τάγμα",
-   "role_el": "Έμεινε στο Μέτσοβο για την ασφάλεια των μετόπισθεν, όσο οι εθελοντές πολεμούσαν στον Δρίσκο.",
-   "origin_el": "Τάγμα τακτικού στρατού που έφτασε στο Μέτσοβο ανάμεσα στις 17 και στις 20 Νοεμβρίου, για την ασφάλεια των μετόπισθεν (αγγλική Βικιπαίδεια)· ο Τράπμαν γράφει για δύο νεοσύστατα τάγματα πεζικού στο απόσπασμα."
+   "full_en": "Regular infantry battalion of the Metsovo Detachment",
+   "parent_en": "Metsovo Detachment (Colonel Dimitrios Matthaiopoulos)",
+   "strength_en": "1 battalion",
+   "role_en": "It stayed at Metsovo to secure the rear while the volunteers fought at Driskos.",
+   "origin_en": "A battalion of the regular army that arrived at Metsovo between 17 and 20 November, to secure the rear (English Wikipedia); Trapmann writes of two newly raised infantry battalions in the detachment."
   },
   "gr_dil": {
-   "full_el": "Διλοχία τακτικού στρατού",
-   "parent_el": "Απόσπασμα Μετσόβου (συνταγματάρχης Δημήτριος Ματθαιόπουλος)",
-   "strength_el": "2 λόχοι",
-   "role_el": "Ανέβηκε με τον Ματθαιόπουλο στον Δρίσκο το μεσημέρι της 27ης Νοεμβρίου.",
-   "origin_el": "Από τον τακτικό στρατό του Αποσπάσματος Μετσόβου, που κατά τον Τράπμαν είχε δύο νεοσύστατα τάγματα πεζικού. Ανέβηκε από το Μέτσοβο με τον Ματθαιόπουλο."
+   "full_en": "Two companies of the regular army",
+   "parent_en": "Metsovo Detachment (Colonel Dimitrios Matthaiopoulos)",
+   "strength_en": "2 companies",
+   "role_en": "Went up with Matthaiopoulos to Driskos at midday on 27 November.",
+   "origin_en": "From the regular army of the Metsovo Detachment, which according to Trapmann had two newly raised infantry battalions. It came up from Metsovo with Matthaiopoulos."
   },
   "gr_mtn": {
-   "full_el": "Ορειβατικά πυροβόλα του Αποσπάσματος Μετσόβου",
-   "parent_el": "Απόσπασμα Μετσόβου (συνταγματάρχης Δημήτριος Ματθαιόπουλος)",
-   "strength_el": "3 ορειβατικά πυροβόλα",
-   "role_el": "Ανέβηκαν με τον Ματθαιόπουλο στον Δρίσκο το μεσημέρι της 27ης Νοεμβρίου, από το χάνι του Καμπέρ Αγά και τη Γοβριτσά.",
-   "origin_el": "Ορειβατικό πυροβολικό του τακτικού στρατού στο Μέτσοβο· ο Τράπμαν γράφει για μία πυροβολαρχία στο απόσπασμα. Ανέβηκαν από το Μέτσοβο με τον Ματθαιόπουλο."
+   "full_en": "Mountain guns of the Metsovo Detachment",
+   "parent_en": "Metsovo Detachment (Colonel Dimitrios Matthaiopoulos)",
+   "strength_en": "3 mountain guns",
+   "role_en": "Went up with Matthaiopoulos to Driskos at midday on 27 November, from the Kamber Aga khan and Govritsa.",
+   "origin_en": "Mountain artillery of the regular army at Metsovo; Trapmann writes of one battery in the detachment. They came up from Metsovo with Matthaiopoulos."
   },
   "gr_gar2": {
-   "full_el": "Κύριο σώμα των Ιταλών και ξένων Γαριβαλδινών",
-   "parent_el": "Λεγεώνα των Γαριβαλδινών (Ριτσιότι Γαριβάλδης), Απόσπασμα Μετσόβου",
-   "strength_el": "Μέρος από τα δύο τάγματα των Ιταλών και ξένων εθελοντών· όλη η λεγεώνα 2.224 άνδρες σε 4 τάγματα, με παλιά τουφέκια Γκρα",
-   "origin_el": "Ο Ριτσιότι Γαριβάλδης έφτασε στην Αθήνα γύρω στις 20 Οκτωβρίου. Οι εθελοντές του, μόνο 140–200 Ιταλοί και οι άλλοι κυρίως Έλληνες της διασποράς, έφτασαν μέσω Βόλου, Τρικάλων, Καλαμπάκας και Μαλακασίου στο Μέτσοβο ως τις 20 Νοεμβρίου.",
-   "role_el": "Στις 26 Νοεμβρίου έπιασε τη Γοβριτσά, πίσω από τους ερυθροχίτωνες του Ρώμα. Είχε πολεμήσει λιγότερο, και στις 28–29 κάλυψε την υποχώρηση και μάζεψε τους τραυματίες· στις 30 ο Γαριβάλδης διέλυσε τη λεγεώνα.",
-   "commander_el": "Στρατηγός Ριτσιότι Γαριβάλδης, κατά την έκθεση του Ρώμα επικεφαλής των ξένων εθελοντών"
+   "full_en": "Main body of the Italian and foreign Garibaldini",
+   "parent_en": "Garibaldian Legion (Ricciotti Garibaldi), Metsovo Detachment",
+   "strength_en": "Part of the two battalions of Italian and foreign volunteers; the whole legion 2,224 men in 4 battalions, with old Gras rifles",
+   "origin_en": "Ricciotti Garibaldi arrived in Athens around 20 October. His volunteers, only 140–200 of them Italians and the others mainly Greeks of the diaspora, arrived via Volos, Trikala, Kalambaka and Malakasi at Metsovo by 20 November.",
+   "role_en": "On 26 November it occupied Govritsa, behind Romas's Redshirts. It had fought less, and on 28–29 it covered the retreat and collected the wounded; on the 30th Garibaldi disbanded the legion.",
+   "commander_en": "General Ricciotti Garibaldi, according to Romas's report at the head of the foreign volunteers"
   },
   "gr_cret_b": {
-   "full_el": "Κρητικοί εθελοντές των οπλαρχηγών Κριάρη και Χρήστου Μακρή",
-   "parent_el": "Απόσπασμα Μετσόβου",
-   "commander_el": "Οπλαρχηγοί Κριάρης και Χρήστος Μακρής",
-   "strength_el": "270 άνδρες",
-   "origin_el": "Ξεκίνησαν από το Μέτσοβο πίσω από τους ερυθροχίτωνες στις 25 Νοεμβρίου.",
-   "role_el": "Στις 26 έπιασαν τις Λιγκιάδες, όπου αποκρούστηκε μια οθωμανική επίθεση. Στις 27 κατέβηκαν από το Μάζι στην όχθη της λίμνης και εμπόδισαν απόβαση από τα Γιάννενα· την ίδια μέρα σκοτώθηκε ο Μακρής."
+   "full_en": "Cretan volunteers of the chieftains Kriaris and Christos Makris",
+   "parent_en": "Metsovo Detachment",
+   "commander_en": "Chieftains Kriaris and Christos Makris",
+   "strength_en": "270 men",
+   "origin_en": "Set out from Metsovo behind the Redshirts on 25 November.",
+   "role_en": "On the 26th they occupied Lingiades, where an Ottoman attack was repulsed. On the 27th they came down from Mazi to the lake shore and prevented a landing from Ioannina; the same day Makris was killed."
   },
   "gr_romas": {
-   "full_el": "Σώμα Ελλήνων Ερυθροχιτώνων",
-   "parent_el": "Λεγεώνα των Γαριβαλδινών (Ριτσιότι Γαριβάλδης), Απόσπασμα Μετσόβου",
-   "commander_el": "Κόμης Αλέξανδρος Ρώμας, βουλευτής Ζακύνθου· επιτελάρχης και υποδιοικητής ο ταγματάρχης Δημήτριος Μπαρδόπουλος",
-   "strength_el": "2 τάγματα, 6 λόχοι των ≈ 200 ανδρών",
-   "origin_el": "Στρατολογήθηκε στην Αθήνα, στο σπίτι του Ρώμα στην οδό Πατησίων. Έφυγε από τον Πειραιά στις 26 Οκτωβρίου 1912 για τον Βόλο, πήγε με τρένο στη Λάρισα και από εκεί πεζή, μέσω Ελασσόνας, Κοζάνης και Γρεβενών, στο Μέτσοβο.",
-   "role_el": "Οι λόχοι του πήραν τον Δρίσκο με νυχτερινή έφοδο στις 26 Νοεμβρίου και κράτησαν την κορυφογραμμή ως τις 28, όταν τραυματίστηκαν ο Ρώμας και ο Μπαρδόπουλος. Από τις 3 Δεκεμβρίου έμειναν μόνο 300 Έλληνες ερυθροχίτωνες με τον Ρώμα."
+   "full_en": "Corps of Greek Redshirts",
+   "parent_en": "Garibaldian Legion (Ricciotti Garibaldi), Metsovo Detachment",
+   "commander_en": "Count Alexandros Romas, deputy for Zakynthos; chief of staff and second-in-command Major Dimitrios Bardopoulos",
+   "strength_en": "2 battalions, 6 companies of ≈ 200 men",
+   "origin_en": "Recruited in Athens, at Romas's house in Patision Street. Left Piraeus on 26 October 1912 for Volos, went by train to Larissa and from there on foot, via Elassona, Kozani and Grevena, to Metsovo.",
+   "role_en": "Its companies took Driskos by night assault on 26 November and held the ridge until the 28th, when Romas and Bardopoulos were wounded. From 3 December only 300 Greek Redshirts remained with Romas."
   },
   "gr_rs1": {
-   "full_el": "1ος Λόχος των Ελλήνων Ερυθροχιτώνων",
-   "parent_el": "Σώμα Ελλήνων Ερυθροχιτώνων (Αλέξανδρος Ρώμας)",
-   "commander_el": "Λοχαγός Δ. Δαπόντες",
-   "strength_el": "≈ 200 άνδρες",
-   "role_el": "Τη νύχτα της 26ης Νοεμβρίου πήρε τα υψώματα πάνω από το Μάζι και ύστερα κράτησε τη γραμμή προς το Μάζι ως τις 28.",
-   "origin_el": "Ένας από τους λόχους των ≈ 200 ανδρών του Σώματος Ελλήνων Ερυθροχιτώνων, που στρατολόγησε ο Ρώμας στην Αθήνα τον Οκτώβριο του 1912· στρατωνίστηκε στο Πανεπιστήμιο και γυμνάστηκε στα Προπύλαια. Έφυγε από τον Πειραιά στις 26 Οκτωβρίου για τον Βόλο, πήγε με τρένο στη Λάρισα και από εκεί πεζή, μέσω Σερβίων, Κοζάνης, Σιάτιστας και Γρεβενών, έφτασε στο Μέτσοβο γύρω στις 20 Νοεμβρίου."
+   "full_en": "1st Company of the Greek Redshirts",
+   "parent_en": "Corps of Greek Redshirts (Alexandros Romas)",
+   "commander_en": "Captain D. Dapontes",
+   "strength_en": "≈ 200 men",
+   "role_en": "On the night of 26 November it took the heights above Mazi and then held the line towards Mazi until the 28th.",
+   "origin_en": "One of the companies of ≈ 200 men of the Corps of Greek Redshirts, which Romas recruited in Athens in October 1912; it was quartered in the University and drilled at the Propylaea. It left Piraeus on 26 October for Volos, went by train to Larissa and from there on foot, via Servia, Kozani, Siatista and Grevena, arriving at Metsovo around 20 November."
   },
   "gr_rs2": {
-   "full_el": "2ος Λόχος των Ελλήνων Ερυθροχιτώνων",
-   "parent_el": "Σώμα Ελλήνων Ερυθροχιτώνων (Αλέξανδρος Ρώμας)",
-   "strength_el": "≈ 200 άνδρες",
-   "role_el": "Τη νύχτα της 26ης Νοεμβρίου πέρασε από τη Γοβριτσά και έπιασε τα στενά των Λιγκιάδων.",
-   "commander_el": "Μ. Σακόρραφος, κατά τον κατάλογο των λόχων της ιστοσελίδας «Γρεβενιώτης» (εκεί η αρίθμηση των άλλων λόχων διαφέρει εν μέρει από την έκθεση του Μπαρδόπουλου)",
-   "origin_el": "Ένας από τους λόχους των ≈ 200 ανδρών του Σώματος Ελλήνων Ερυθροχιτώνων, που στρατολόγησε ο Ρώμας στην Αθήνα τον Οκτώβριο του 1912· στρατωνίστηκε στο Πανεπιστήμιο και γυμνάστηκε στα Προπύλαια. Έφυγε από τον Πειραιά στις 26 Οκτωβρίου για τον Βόλο, πήγε με τρένο στη Λάρισα και από εκεί πεζή, μέσω Σερβίων, Κοζάνης, Σιάτιστας και Γρεβενών, έφτασε στο Μέτσοβο γύρω στις 20 Νοεμβρίου."
+   "full_en": "2nd Company of the Greek Redshirts",
+   "parent_en": "Corps of Greek Redshirts (Alexandros Romas)",
+   "strength_en": "≈ 200 men",
+   "role_en": "On the night of 26 November it passed through Govritsa and seized the Lingiades defile.",
+   "commander_en": "M. Sakorrafos, according to the list of companies on the 'Greveniotis' website (there the numbering of the other companies differs in part from Bardopoulos's report)",
+   "origin_en": "One of the companies of ≈ 200 men of the Corps of Greek Redshirts, which Romas recruited in Athens in October 1912; it was quartered in the University and drilled at the Propylaea. It left Piraeus on 26 October for Volos, went by train to Larissa and from there on foot, via Servia, Kozani, Siatista and Grevena, arriving at Metsovo around 20 November."
   },
   "gr_rs3": {
-   "full_el": "3ος Λόχος των Ελλήνων Ερυθροχιτώνων",
-   "parent_el": "Σώμα Ελλήνων Ερυθροχιτώνων (Αλέξανδρος Ρώμας)",
-   "commander_el": "Λοχαγός Βάσος Βέργης",
-   "strength_el": "≈ 200 άνδρες",
-   "role_el": "Τη νύχτα της 26ης όρμησε με τη λόγχη στο στρατόπεδο του Δρίσκου. Στις 27 ο Ρώμας και ο Μπαρδόπουλος ανέβηκαν μαζί του στην πρώτη γραμμή, όπου τραυματίστηκε ο Βέργης.",
-   "origin_el": "Ένας από τους λόχους των ≈ 200 ανδρών του Σώματος Ελλήνων Ερυθροχιτώνων, που στρατολόγησε ο Ρώμας στην Αθήνα τον Οκτώβριο του 1912· στρατωνίστηκε στο Πανεπιστήμιο και γυμνάστηκε στα Προπύλαια. Έφυγε από τον Πειραιά στις 26 Οκτωβρίου για τον Βόλο, πήγε με τρένο στη Λάρισα και από εκεί πεζή, μέσω Σερβίων, Κοζάνης, Σιάτιστας και Γρεβενών, έφτασε στο Μέτσοβο γύρω στις 20 Νοεμβρίου."
+   "full_en": "3rd Company of the Greek Redshirts",
+   "parent_en": "Corps of Greek Redshirts (Alexandros Romas)",
+   "commander_en": "Captain Vasos Vergis",
+   "strength_en": "≈ 200 men",
+   "role_en": "On the night of the 26th it charged the Driskos camp with the bayonet. On the 27th Romas and Bardopoulos went up with it to the front line, where Vergis was wounded.",
+   "origin_en": "One of the companies of ≈ 200 men of the Corps of Greek Redshirts, which Romas recruited in Athens in October 1912; it was quartered in the University and drilled at the Propylaea. It left Piraeus on 26 October for Volos, went by train to Larissa and from there on foot, via Servia, Kozani, Siatista and Grevena, arriving at Metsovo around 20 November."
   },
   "gr_rs4": {
-   "full_el": "4ος Λόχος των Ελλήνων Ερυθροχιτώνων",
-   "parent_el": "Σώμα Ελλήνων Ερυθροχιτώνων (Αλέξανδρος Ρώμας)",
-   "commander_el": "Παναγιώτης Κονδύλης, εκπαιδευτικός του Αρσακείου",
-   "strength_el": "≈ 200 άνδρες",
-   "role_el": "Τη νύχτα της 26ης πήρε τα υψώματα δεξιά της Βίγλας και ύστερα έφτασε ως κάτω από την Αγία Παρασκευή. Στις 11 το πρωί της 28ης άρχισε να υποχωρεί από εκεί.",
-   "origin_el": "Ένας από τους λόχους των ≈ 200 ανδρών του Σώματος Ελλήνων Ερυθροχιτώνων, που στρατολόγησε ο Ρώμας στην Αθήνα τον Οκτώβριο του 1912· στρατωνίστηκε στο Πανεπιστήμιο και γυμνάστηκε στα Προπύλαια. Έφυγε από τον Πειραιά στις 26 Οκτωβρίου για τον Βόλο, πήγε με τρένο στη Λάρισα και από εκεί πεζή, μέσω Σερβίων, Κοζάνης, Σιάτιστας και Γρεβενών, έφτασε στο Μέτσοβο γύρω στις 20 Νοεμβρίου."
+   "full_en": "4th Company of the Greek Redshirts",
+   "parent_en": "Corps of Greek Redshirts (Alexandros Romas)",
+   "commander_en": "Panagiotis Kondylis, a teacher at the Arsakeion school",
+   "strength_en": "≈ 200 men",
+   "role_en": "On the night of the 26th it took the heights to the right of Vigla and then reached as far as just below Agia Paraskevi. At 11 in the morning on the 28th it began to withdraw from there.",
+   "origin_en": "One of the companies of ≈ 200 men of the Corps of Greek Redshirts, which Romas recruited in Athens in October 1912; it was quartered in the University and drilled at the Propylaea. It left Piraeus on 26 October for Volos, went by train to Larissa and from there on foot, via Servia, Kozani, Siatista and Grevena, arriving at Metsovo around 20 November."
   },
   "gr_rs5": {
-   "full_el": "5ος Λόχος των Ελλήνων Ερυθροχιτώνων",
-   "parent_el": "Σώμα Ελλήνων Ερυθροχιτώνων (Αλέξανδρος Ρώμας)",
-   "commander_el": "Ανθυπολοχαγός Θ. Μαντζουράνης",
-   "strength_el": "≈ 200 άνδρες",
-   "role_el": "Τη νύχτα της 26ης όρμησε με τον 3ο λόχο, από τη Γοβριτσά, στο στρατόπεδο του Δρίσκου.",
-   "origin_el": "Ένας από τους λόχους των ≈ 200 ανδρών του Σώματος Ελλήνων Ερυθροχιτώνων, που στρατολόγησε ο Ρώμας στην Αθήνα τον Οκτώβριο του 1912· στρατωνίστηκε στο Πανεπιστήμιο και γυμνάστηκε στα Προπύλαια. Έφυγε από τον Πειραιά στις 26 Οκτωβρίου για τον Βόλο, πήγε με τρένο στη Λάρισα και από εκεί πεζή, μέσω Σερβίων, Κοζάνης, Σιάτιστας και Γρεβενών, έφτασε στο Μέτσοβο γύρω στις 20 Νοεμβρίου."
+   "full_en": "5th Company of the Greek Redshirts",
+   "parent_en": "Corps of Greek Redshirts (Alexandros Romas)",
+   "commander_en": "Second Lieutenant Th. Mantzouranis",
+   "strength_en": "≈ 200 men",
+   "role_en": "On the night of the 26th it charged, together with the 3rd Company, from Govritsa, into the Driskos camp.",
+   "origin_en": "One of the companies of ≈ 200 men of the Corps of Greek Redshirts, which Romas recruited in Athens in October 1912; it was quartered in the University and drilled at the Propylaea. It left Piraeus on 26 October for Volos, went by train to Larissa and from there on foot, via Servia, Kozani, Siatista and Grevena, arriving at Metsovo around 20 November."
   },
   "gr_rs6": {
-   "full_el": "Λόχος του Γιοβάνη, των Ελλήνων Ερυθροχιτώνων",
-   "parent_el": "Σώμα Ελλήνων Ερυθροχιτώνων (Αλέξανδρος Ρώμας)",
-   "commander_el": "Γιοβάνης",
-   "strength_el": "≈ 200 άνδρες",
-   "role_el": "Τη νύχτα της 26ης πήρε τον λόφο αριστερά της Βίγλας και ύστερα κράτησε το ύψωμα 1078. Στις 28 τραυματίστηκε ο Γιοβάνης και ο λόχος υποχώρησε.",
-   "origin_el": "Ένας από τους λόχους των ≈ 200 ανδρών του Σώματος Ελλήνων Ερυθροχιτώνων, που στρατολόγησε ο Ρώμας στην Αθήνα τον Οκτώβριο του 1912· στρατωνίστηκε στο Πανεπιστήμιο και γυμνάστηκε στα Προπύλαια. Έφυγε από τον Πειραιά στις 26 Οκτωβρίου για τον Βόλο, πήγε με τρένο στη Λάρισα και από εκεί πεζή, μέσω Σερβίων, Κοζάνης, Σιάτιστας και Γρεβενών, έφτασε στο Μέτσοβο γύρω στις 20 Νοεμβρίου."
+   "full_en": "Giovanis's company, of the Greek Redshirts",
+   "parent_en": "Corps of Greek Redshirts (Alexandros Romas)",
+   "commander_en": "Giovanis",
+   "strength_en": "≈ 200 men",
+   "role_en": "On the night of the 26th it took the hill to the left of Vigla and then held Height 1078. On the 28th Giovanis was wounded and the company withdrew.",
+   "origin_en": "One of the companies of ≈ 200 men of the Corps of Greek Redshirts, which Romas recruited in Athens in October 1912; it was quartered in the University and drilled at the Propylaea. It left Piraeus on 26 October for Volos, went by train to Larissa and from there on foot, via Servia, Kozani, Siatista and Grevena, arriving at Metsovo around 20 November."
   },
   "gr_pep": {
-   "full_el": "Τμήμα Γαριβαλδινών του Πεππίνο Γαριβάλδη",
-   "parent_el": "Λεγεώνα των Γαριβαλδινών (Ριτσιότι Γαριβάλδης)",
-   "commander_el": "Πεππίνο Γαριβάλδης, γιος του Ριτσιότι",
-   "strength_el": "500 άνδρες",
-   "origin_el": "Εθελοντές της λεγεώνας που έφτασαν με τον Ριτσιότι στο Μέτσοβο τον Νοέμβριο του 1912.",
-   "role_el": "Στις 25 Νοεμβρίου έφτασε πρώτο, χωρίς αντίσταση, στο χάνι του Καμπέρ Αγά, και στις 26 αποκρούστηκε μια οθωμανική επίθεση εναντίον του. Στις 28 ο Πεππίνο πήρε τη διοίκηση από τον τραυματισμένο Ρώμα και το τμήμα κάλυψε την υποχώρηση."
+   "full_en": "Peppino Garibaldi's detachment of Garibaldini",
+   "parent_en": "Garibaldian Legion (Ricciotti Garibaldi)",
+   "commander_en": "Peppino Garibaldi, son of Ricciotti",
+   "strength_en": "500 men",
+   "origin_en": "Volunteers of the legion who arrived with Ricciotti at Metsovo in November 1912.",
+   "role_en": "On 25 November it was first to reach, unopposed, the Kamber Aga khan, and on the 26th an Ottoman attack against it was repulsed. On the 28th Peppino took over command from the wounded Romas and the detachment covered the retreat."
   },
   "gr_vol_grev": {
-   "full_el": "Εθελοντές του Γρεβενιτίου",
-   "parent_el": "Απόσπασμα Μετσόβου",
-   "role_el": "Στις 25 Νοεμβρίου ο Ματθαιόπουλος τους διέταξε να κατέβουν προς την Κρυόβρυση. Στις 28, στις 9 το πρωί, δύο λόχοι στάλθηκαν βιαστικά από το Γρεβενίτι, αλλά η γραμμή έσπασε και γύρισαν πίσω.",
-   "strength_el": "2 λόχοι (αγγλική Βικιπαίδεια)",
-   "origin_el": "Εθελοντές που είχαν σταθμεύσει στο χωριό Γρεβενίτι του Ζαγορίου (αγγλική Βικιπαίδεια)."
+   "full_en": "Volunteers of Greveniti",
+   "parent_en": "Metsovo Detachment",
+   "role_en": "On 25 November Matthaiopoulos ordered them to come down towards Kryovrysi. On the 28th, at 9 in the morning, two companies were hurriedly sent from Greveniti, but the line broke and they turned back.",
+   "strength_en": "2 companies (English Wikipedia)",
+   "origin_en": "Volunteers who had been stationed in the Zagori village of Greveniti (English Wikipedia)."
   },
   "gr_vol_tris": {
-   "full_el": "Εθελοντές του Τριστένου",
-   "parent_el": "Απόσπασμα Μετσόβου",
-   "role_el": "Διατάχτηκαν στις 25 Νοεμβρίου να κατέβουν προς την Κρυόβρυση. Έφτασαν στις 28, όταν η γραμμή είχε ήδη σπάσει, και γύρισαν πίσω.",
-   "origin_el": "Εθελοντές που είχαν σταθμεύσει στο χωριό Τρίστενο του Ζαγορίου (αγγλική Βικιπαίδεια)."
+   "full_en": "Volunteers of Tristeno",
+   "parent_en": "Metsovo Detachment",
+   "role_en": "Ordered on 25 November to come down towards Kryovrysi. They arrived on the 28th, when the line had already broken, and turned back.",
+   "origin_en": "Volunteers who had been stationed in the Zagori village of Tristeno (English Wikipedia)."
   },
   "tr_chass": {
-   "full_el": "23ο Τάγμα Κυνηγών (Νιζάμ)",
-   "parent_el": "23η Μεραρχία, Σώμα Ιωαννίνων",
-   "strength_el": "Μαζί με το τάγμα Ρεντίφ και την πυροβολαρχία ≈ 600 άνδρες και 2 πυροβόλα",
-   "origin_el": "Μέρος της μόνιμης φρουράς των Ιωαννίνων (Τράπμαν).",
-   "role_el": "Αιφνιδιάστηκε τα ξημερώματα της 26ης και έφυγε άτακτα προς τη Βασιλική. Στις 27–28 αντεπιτέθηκε με τη 19η Μεραρχία, πήρε το ύψωμα 1053 και ξαναμπήκε στον Δρίσκο."
+   "full_en": "23rd Rifle Battalion (Nizam)",
+   "parent_en": "23rd Division, Ioannina Corps",
+   "strength_en": "Together with the Redif battalion and the battery ≈ 600 men and 2 guns",
+   "origin_en": "Part of the permanent garrison of Ioannina (Trapmann).",
+   "role_en": "Surprised at daybreak on the 26th, it fled in disorder towards Vasiliki. On the 27th–28th it counter-attacked with the 19th Division, took Height 1053 and re-entered Driskos."
   },
   "tr_redif": {
-   "full_el": "Τάγμα Ρεντίφ της Μαλακάστρας",
-   "parent_el": "Εφεδρική Μεραρχία Ιωαννίνων, Σώμα Ιωαννίνων",
-   "origin_el": "Αλβανοί έφεδροι από τη Μαλακάστρα της νότιας Αλβανίας.",
-   "role_el": "Τα ξημερώματα της 26ης έφυγε άτακτα από τον Δρίσκο προς την όχθη της λίμνης, στις Λογγάδες. Ο ταγματάρχης Μεχμέτ Εμίν, επιτελάρχης του φρουρίου, μάζεψε τους φυγάδες (τουρκική Βικιπαίδεια).",
-   "strength_el": "Μαζί με το 23ο Τάγμα Κυνηγών και την πυροβολαρχία η φρουρά του Δρίσκου είχε ≈ 600 άνδρες και 2 πυροβόλα (αγγλική Βικιπαίδεια)· στην αρχή του πολέμου τα τάγματα Ρεντίφ είχαν ≈ 800 τουφέκια το καθένα (Τράπμαν)"
+   "full_en": "Mallakastër Redif Battalion",
+   "parent_en": "Ioannina Reserve Division, Ioannina Corps",
+   "origin_en": "Albanian reservists from Mallakastër in southern Albania.",
+   "role_en": "At daybreak on the 26th it fled in disorder from Driskos towards the lake shore, at Longades. Major Mehmed Emin, chief of staff of the fortress, rallied the fugitives (Turkish Wikipedia).",
+   "strength_en": "Together with the 23rd Rifle Battalion and the battery the Driskos garrison had ≈ 600 men and 2 guns (English Wikipedia); at the start of the war the Redif battalions had ≈ 800 rifles each (Trapmann)"
   },
   "tr_obty": {
-   "full_el": "Οθωμανική πυροβολαρχία του Δρίσκου",
-   "parent_el": "Φρουρά του Δρίσκου, Σώμα Ιωαννίνων",
-   "strength_el": "2 πυροβόλα",
-   "role_el": "Στήριζε τη φρουρά του Δρίσκου ως τη νυχτερινή έφοδο της 26ης Νοεμβρίου.",
-   "origin_el": "Από τη φρουρά των Ιωαννίνων, που στάλθηκε στον Δρίσκο με το 23ο Τάγμα Κυνηγών και το τάγμα Ρεντίφ της Μαλακάστρας (Τράπμαν)."
+   "full_en": "Ottoman battery of Driskos",
+   "parent_en": "Driskos garrison, Ioannina Corps",
+   "strength_en": "2 guns",
+   "role_en": "Supported the Driskos garrison until the night assault of 26 November.",
+   "origin_en": "From the Ioannina garrison, sent to Driskos with the 23rd Rifle Battalion and the Mallakastër Redif battalion (Trapmann)."
   },
   "tr_esat": {
-   "full_el": "Στρατηγείο του Σώματος Ιωαννίνων",
-   "commander_el": "Υποστράτηγος Εσάτ πασάς",
-   "origin_el": "Η μόνιμη διοίκηση της Ηπείρου, με έδρα τα Ιωάννινα.",
-   "role_el": "Έριξε κατά του Δρίσκου τη 19η Μεραρχία, που μόλις είχε φτάσει από το Μοναστήρι. Μετά τη μάχη η μεραρχία γύρισε στις θέσεις της Καστρίτσας.",
-   "strength_el": "≈ 35.000 άνδρες και 102 πυροβόλα (αγγλική Βικιπαίδεια). Ο Τράπμαν το υπολογίζει στις 26 Νοεμβρίου σε 35.900: 23η Μεραρχία 3.900, Μεραρχία Ρεντίφ 6.000, 19η Μεραρχία 5.000, Αλβανοί άτακτοι 3.000 και 18.000 από άλλες μεραρχίες που πλησίαζαν",
-   "parent_el": "Δυτική Στρατιά (Αλή Ριζά πασάς)· στην πράξη το Σώμα Ιωαννίνων πολεμούσε αποκομμένο (Τράπμαν)"
+   "full_en": "Headquarters of the Ioannina Corps",
+   "commander_en": "Major General Esat Pasha",
+   "origin_en": "The permanent command of Epirus, with its headquarters at Ioannina.",
+   "role_en": "Threw against Driskos the 19th Division, which had only just arrived from Monastir. After the battle the division returned to its positions at Kastritsa.",
+   "strength_en": "≈ 35,000 men and 102 guns (English Wikipedia). Trapmann puts it on 26 November at 35,900: 23rd Division 3,900, Redif Division 6,000, 19th Division 5,000, Albanian irregulars 3,000 and 18,000 from other divisions that were approaching",
+   "parent_en": "Western Army (Ali Rıza Pasha); in practice the Ioannina Corps fought cut off (Trapmann)"
   },
   "tr_kastritsa": {
-   "full_el": "Οχυρό της Καστρίτσας",
-   "parent_el": "Οχυρή Περιοχή Ιωαννίνων, Σώμα Ιωαννίνων",
-   "role_el": "Τα χαράματα της 27ης τα πυροβόλα του κανονιοβολούσαν τις ελληνικές θέσεις. Μετά τη μάχη εκεί γύρισε η 19η Μεραρχία.",
-   "origin_el": "Μέρος της οχυρής τοποθεσίας των Ιωαννίνων, που οργανώθηκε σε καιρό ειρήνης με την καθοδήγηση και τα σχέδια της γερμανικής αποστολής (ΓΕΣ). Το οχυρό στεκόταν στο ανατολικό άκρο της ζώνης, πάνω από τη λίμνη."
+   "full_en": "Kastritsa fort",
+   "parent_en": "Ioannina Fortified Area, Ioannina Corps",
+   "role_en": "At daybreak on the 27th its guns bombarded the Greek positions. After the battle the 19th Division returned there.",
+   "origin_en": "Part of the fortified position of Ioannina, which was organised in peacetime under the guidance and plans of the German mission (Hellenic Army General Staff). The fort stood at the eastern end of the zone, above the lake."
   },
   "tr_island": {
-   "full_el": "Πυροβολαρχία στο Νησί της λίμνης των Ιωαννίνων",
-   "parent_el": "Οχυρή Περιοχή Ιωαννίνων, Σώμα Ιωαννίνων",
-   "role_el": "Τα χαράματα της 27ης κανονιοβολούσε μαζί με την Καστρίτσα τις ελληνικές θέσεις πάνω από την ανατολική όχθη."
+   "full_en": "Battery on the Island in the lake of Ioannina",
+   "parent_en": "Ioannina Fortified Area, Ioannina Corps",
+   "role_en": "At daybreak on the 27th it bombarded, together with Kastritsa, the Greek positions above the eastern shore."
   },
   "gr_cret_a": {
-   "full_el": "Κρητικοί εθελοντές του Αποσπάσματος Μετσόβου",
-   "parent_el": "Απόσπασμα Μετσόβου",
-   "role_el": "Ως το μεσημέρι της 26ης συμπλέκονταν γύρω από το ύψωμα Ζυγός. Ύστερα κράτησαν το ύψωμα 1053, που χάθηκε το μεσημέρι της 28ης.",
-   "origin_el": "Το Απόσπασμα Μετσόβου είχε από τον σχηματισμό του, στις 16 Οκτωβρίου 1912, δύο λόχους Κρητικών και σώμα Κρητών και Ηπειρωτών εθελοντών (ΓΕΣ)."
+   "full_en": "Cretan volunteers of the Metsovo Detachment",
+   "parent_en": "Metsovo Detachment",
+   "role_en": "Until midday on the 26th they skirmished around Height Zygos. Afterwards they held Height 1053, which was lost at midday on the 28th.",
+   "origin_en": "From its formation, on 16 October 1912, the Metsovo Detachment had two companies of Cretans and a corps of Cretan and Epirote volunteers (Hellenic Army General Staff)."
   },
   "tr_19v": {
-   "full_el": "19η Μεραρχία Πεζικού",
-   "parent_el": "Από τα τέλη Νοεμβρίου στο Σώμα Ιωαννίνων· πριν στο 7ο Σώμα Στρατού, στη Μακεδονία",
-   "commander_el": "Αντισυνταγματάρχης Αχμέτ Φαΐκ μπέης",
-   "strength_el": "≈ 5.000 άνδρες (Τράπμαν)· με τις ενισχύσεις οι Οθωμανοί έφτασαν τις 7.000–10.000, με προβολέα, δύο πολυβόλα και μια πυροβολαρχία",
-   "origin_el": "Πολέμησε στο Κουμάνοβο. Μετά την ήττα βάδισε από το Μοναστήρι μέσω Κορυτσάς και έφτασε στα Γιάννενα το βράδυ της 26ης Νοεμβρίου.",
-   "role_el": "Τη νύχτα προχώρησε στη Βασιλική και στο Κουτσελιό και στις 27–28 αντεπιτέθηκε στον Δρίσκο. Το μεσημέρι της 28ης πήρε τα υψώματα 1078 και 1053 και ύστερα γύρισε στις θέσεις της Καστρίτσας."
+   "full_en": "19th Infantry Division",
+   "parent_en": "From late November in the Ioannina Corps; previously in VII Corps, in Macedonia",
+   "commander_en": "Lieutenant Colonel Ahmed Faik Bey",
+   "strength_en": "≈ 5,000 men (Trapmann); with the reinforcements the Ottomans reached 7,000–10,000, with a searchlight, two machine guns and a battery",
+   "origin_en": "Fought at Kumanovo. After the defeat it marched from Monastir via Korytsa and arrived at Ioannina on the evening of 26 November.",
+   "role_en": "During the night it advanced to Vasiliki and Koutselio and on the 27th–28th counter-attacked at Driskos. At midday on the 28th it took Heights 1078 and 1053 and then returned to its positions at Kastritsa."
   },
   "tr_sbty": {
-   "full_el": "Πυροβολαρχία που πάρθηκε στο Σόροβιτς",
-   "parent_el": "19η Μεραρχία (αντισυνταγματάρχης Αχμέτ Φαΐκ μπέης)",
-   "origin_el": "Ελληνική πυροβολαρχία που οι Οθωμανοί κυρίευσαν στο Σόροβιτς από την 5η Μεραρχία, τη μεραρχία του Ματθαιόπουλου· ήρθε στα Γιάννενα με τη 19η Μεραρχία.",
-   "role_el": "Στις 28 Νοεμβρίου μεταφέρθηκε στο Χάνι της Λεύκας, στην όχθη της λίμνης, και έβαλλε κατά των υψωμάτων 1078 και 1053.",
-   "strength_el": "≈ 4 πυροβόλα (η κανονική σύνθεση μιας ελληνικής πυροβολαρχίας)"
+   "full_en": "Battery captured at Sorovich",
+   "parent_en": "19th Division (Lieutenant Colonel Ahmed Faik Bey)",
+   "origin_en": "A Greek battery that the Ottomans captured at Sorovich from the 5th Division, Matthaiopoulos's division; it came to Ioannina with the 19th Division.",
+   "role_en": "On 28 November it was moved to the Lefka Khan, on the lake shore, and fired on Heights 1078 and 1053.",
+   "strength_en": "≈ 4 guns (the normal establishment of a Greek battery)"
   },
   "tr_19k": {
-   "full_el": "Τμήματα της 19ης Μεραρχίας από το Κουτσελιό",
-   "parent_el": "19η Μεραρχία (αντισυνταγματάρχης Αχμέτ Φαΐκ μπέης)",
-   "role_el": "Τη νύχτα της 26ης συγκεντρώθηκαν στο Κουτσελιό. Στις 27–28 ανέβαιναν από τα νότια, από την κορυφογραμμή του Προφήτη Ηλία, κατά της μονής Τζιόρας και της Αγίας Παρασκευής, που έπεσε στις 28.",
-   "strength_el": "Μέρος της 19ης Μεραρχίας, που είχε ≈ 5.000 άνδρες (Τράπμαν)",
-   "origin_el": "Τμήματα της 19ης Μεραρχίας, που έφτασε στα Γιάννενα το βράδυ της 26ης Νοεμβρίου από το Μοναστήρι μέσω Κορυτσάς και την ίδια νύχτα συγκεντρώθηκε στο Κουτσελιό."
+   "full_en": "Units of the 19th Division from Koutselio",
+   "parent_en": "19th Division (Lieutenant Colonel Ahmed Faik Bey)",
+   "role_en": "On the night of the 26th they assembled at Koutselio. On the 27th–28th they climbed from the south, from the Prophitis Ilias ridge, against the Tziora Monastery and Agia Paraskevi, which fell on the 28th.",
+   "strength_en": "Part of the 19th Division, which had ≈ 5,000 men (Trapmann)",
+   "origin_en": "Units of the 19th Division, which arrived at Ioannina on the evening of 26 November from Monastir via Korytsa and assembled the same night at Koutselio."
   },
   "gr_cret_c": {
-   "full_el": "Κρητικό τμήμα που ενίσχυσε τον Δρίσκο στις 27 Νοεμβρίου",
-   "parent_el": "Απόσπασμα Μετσόβου",
-   "role_el": "Έφτασε στον Δρίσκο στις 11:30 της 27ης και δύο κρητικοί λόχοι στάλθηκαν στις θέσεις βόρεια από το Μάζι, για να καλύψουν το ακάλυπτο δεξί πλευρό. Υποχώρησε με το απόσπασμα στις 28–30 Νοεμβρίου.",
-   "strength_el": "Τουλάχιστον δύο λόχοι· δύο κρητικοί λόχοι του στάλθηκαν βόρεια από το Μάζι"
+   "full_en": "Cretan unit that reinforced Driskos on 27 November",
+   "parent_en": "Metsovo Detachment",
+   "role_en": "Arrived at Driskos at 11:30 on the 27th and two Cretan companies were sent to the positions north of Mazi, to cover the uncovered right flank. It withdrew with the detachment on 28–30 November.",
+   "strength_en": "At least two companies; two of its Cretan companies were sent north of Mazi"
   },
   "tr_boats": {
-   "full_el": "Οθωμανικό τμήμα με βάρκες",
-   "parent_el": "Σώμα Ιωαννίνων",
-   "role_el": "Στις 27 Νοεμβρίου επιχείρησε να περάσει με βάρκες από τα Γιάννενα στην ανατολική όχθη· το εμπόδισε ένα κρητικό τμήμα στις Λογγάδες."
+   "full_en": "Ottoman boat party",
+   "parent_en": "Ioannina Corps",
+   "role_en": "On 27 November it attempted to cross by boat from Ioannina to the eastern shore; a Cretan unit at Longades prevented it."
   },
   "gr_gun": {
-   "full_el": "Ορειβατικό πυροβόλο Σνάιντερ-Δαγκλή των 75 χιλ. με 44 στρατιώτες",
-   "parent_el": "Απόσπασμα Μετσόβου",
-   "strength_el": "1 ορειβατικό πυροβόλο και 44 άνδρες με τουφέκια Μάνλιχερ",
-   "role_el": "Έφτασε στις 7 το πρωί της 28ης στην Αγία Παρασκευή, όπου έπεσε το βάρος της οθωμανικής επίθεσης."
+   "full_en": "75 mm Schneider-Danglis mountain gun with 44 soldiers",
+   "parent_en": "Metsovo Detachment",
+   "strength_en": "1 mountain gun and 44 men with Mannlicher rifles",
+   "role_en": "Arrived at 7 in the morning on the 28th at Agia Paraskevi, where the weight of the Ottoman attack fell."
   },
   "gr_vol_mets": {
-   "full_el": "Εθελοντές του Μετσόβου",
-   "parent_el": "Απόσπασμα Μετσόβου",
-   "role_el": "Στις 28 Νοεμβρίου ο Ματθαιόπουλος τους έστειλε βιαστικά από το Μέτσοβο ως ενίσχυση· ως το μεσημέρι η γραμμή στον Δρίσκο είχε σπάσει."
+   "full_en": "Volunteers of Metsovo",
+   "parent_en": "Metsovo Detachment",
+   "role_en": "On 28 November Matthaiopoulos hurriedly sent them from Metsovo as reinforcement; by midday the line at Driskos had broken."
   },
   "tr_alb": {
-   "parent_el": "Σώμα Ιωαννίνων",
-   "role_el": "Στις 28 Νοεμβρίου οι Οθωμανοί τους έριξαν στη μάχη για την Αγία Παρασκευή, όπου η μάχη έγινε σώμα με σώμα.",
-   "strength_el": "Όλο το Σώμα Ιωαννίνων είχε τότε ≈ 3.000 Αλβανούς άτακτους (Τράπμαν)"
+   "parent_en": "Ioannina Corps",
+   "role_en": "On 28 November the Ottomans threw them into the fight for Agia Paraskevi, where the battle became hand to hand.",
+   "strength_en": "The whole Ioannina Corps then had ≈ 3,000 Albanian irregulars (Trapmann)"
   }
  }
 }

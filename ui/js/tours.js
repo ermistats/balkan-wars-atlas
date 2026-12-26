@@ -8,19 +8,12 @@
 const TOUR = {list: [], byId: {}, cur: null, idx: 0, on: false, auto: false, deadline: 0, raf: 0, hold: false,
   flyT: 0, saved: null, g: null, card: null, lastKey: ''};
 const TOUR_AUTO_MS = 9000;
-const TOUR_UI = {
-  en: {stories: 'Stories', intro: 'Short narrated tours of the wars. The map flies to each moment, the armies move to that day, and a card tells the story.',
+const TOUR_UI = {stories: 'Stories', intro: 'Short narrated tours of the wars. The map flies to each moment, the armies move to that day, and a card tells the story.',
     start: 'Start', resume: 'Resume', steps: 'steps', min: 'min', next: 'Next', back: 'Back', finish: 'Finish', exit: 'Exit',
     auto: 'Auto-play', step: 'Step', of: 'of', more: 'Read more', w1: 'First Balkan War', w2: 'Second Balkan War', wall: 'Both wars',
-    none: 'No tours yet (history/tours.json).', exitT: 'Exit the tour (Esc)', keys: '← → to step · Esc to exit', running: 'Now playing',
-    mainH: 'Start here: the two wars', mainB: 'Main story', moreSubs: 'More stories', evs: 'events, day by day', playSub: 'The whole war on the timeline, with every event as it happens'},
-  el: {stories: 'Ιστορικό', intro: 'Σύντομες αφηγημένες περιηγήσεις στους πολέμους. Ο χάρτης πετά σε κάθε στιγμή, οι στρατοί κινούνται στη μέρα εκείνη και μια κάρτα αφηγείται την ιστορία.',
-    start: 'Έναρξη', resume: 'Συνέχεια', steps: 'βήματα', min: 'λεπτά', next: 'Επόμενο', back: 'Πίσω', finish: 'Τέλος', exit: 'Έξοδος',
-    auto: 'Αυτόματα', step: 'Βήμα', of: 'από', more: 'Περισσότερα', w1: 'Α΄ Βαλκανικός Πόλεμος', w2: 'Β΄ Βαλκανικός Πόλεμος', wall: 'Και οι δύο πόλεμοι',
-    none: 'Δεν υπάρχουν ακόμη περιηγήσεις.', exitT: 'Έξοδος από την περιήγηση (Esc)', keys: '← → για βήματα · Esc για έξοδο', running: 'Σε εξέλιξη',
-    mainH: 'Ξεκίνα εδώ: οι δύο πόλεμοι', mainB: 'Κύρια ιστορία', moreSubs: 'Περισσότερες ιστορίες', evs: 'γεγονότα, μέρα με τη μέρα', playSub: 'Όλος ο πόλεμος στο χρονολόγιο, κάθε γεγονός τη στιγμή που συμβαίνει'}
-};
-const tu = k => (TOUR_UI[LANG] || TOUR_UI.en)[k] || TOUR_UI.en[k] || k;
+    none: 'The stories could not be loaded. Check the connection and reload the page.', loading: 'Loading the stories…', exitT: 'Exit the tour (Esc)', keys: '← → to step · Esc to exit', running: 'Now playing',
+    mainH: 'Start here: the two wars', mainB: 'Main story', moreSubs: 'More stories', evs: 'events, day by day', playSub: 'The whole war on the timeline, with every event as it happens'};
+const tu = k => TOUR_UI[k] || k;
 const tourWarName = w => String(w) === '1' ? tu('w1') : String(w) === '2' ? tu('w2') : tu('wall');
 
 async function initTours(){
@@ -30,8 +23,7 @@ async function initTours(){
   // 3.23: the battle stories (battlestory.js) run in the same player: the map at the battlefield, the units drawn
   if (typeof bsLoad === 'function') TOUR.list.push(...await bsLoad());
   TOUR.list.forEach(t => TOUR.byId[t.id] = t);
-  // language switch in the History tab: repaint the card and the list
-  const ls = $('#langSeg'); if (ls) ls.addEventListener('click', () => setTimeout(tourRepaint, 0));
+  TOUR.loaded = true;
   addEventListener('keydown', tourKey, true);
   ['pointerdown', 'wheel'].forEach(ev => $('#view').addEventListener(ev, e => { if (TOUR.on && !(TOUR.card && TOUR.card.contains(e.target))) tourPoke(); }, {passive: true}));
   if (TOUR_TAB_ON()) renderTours();
@@ -50,7 +42,7 @@ function tourFromHash(id, step){
 /* ---------------- the Stories tab ---------------- */
 function renderTours(){
   const el = $('#toursBody'); if (!el) return;
-  if (!TOUR.list.length){ el.innerHTML = `<p class="hint pad">${esc(tu('none'))}</p>`; return; }
+  if (!TOUR.list.length){ el.innerHTML = `<p class="hint pad">${esc(tu(TOUR.loaded ? 'none' : 'loading'))}</p>`; return; }
   // the main story of each war first (tours.json "main", else the war's first tour), then the others grouped by war
   const TL_ = TOUR.list.filter(t => t.kind !== 'battle'), BL_ = TOUR.list.filter(t => t.kind === 'battle');
   const wars = [...new Set(TL_.map(t => String(t.war || 'all')))];
@@ -106,7 +98,6 @@ function renderTours(){
   el.querySelectorAll('[data-tgo]').forEach(b => b.onclick = e => { e.stopPropagation(); const t = TOUR.byId[b.dataset.tgo]; startTour(t.id, TOUR.on && TOUR.cur === t ? TOUR.idx : 0); });
   el.querySelectorAll('[data-tplay]').forEach(b => b.onclick = e => { e.stopPropagation(); tourPlayWar(b.dataset.tplay); });
   el.querySelectorAll('.tr-card, .tr-row').forEach(c => c.onclick = e => { if (!e.target.closest('button,a')) c.querySelector('[data-tgo], [data-tplay]').click(); });
-  el.querySelectorAll('[data-tlang]').forEach(b => b.onclick = () => { setLang(b.dataset.tlang); tourRepaint(); });
 }
 // a war's main story: the war played day by day from its first day, the panel slides away and the Events list opens
 // in its place, following the day (stages.js tlSync); each event's row opens as it comes (play.js pbHold)
@@ -192,7 +183,7 @@ function goStep(i){
   tourMark(s);
   paintTourCard();
   if (first) tourFly(s);
-  // the step's page opens only on request ("Περισσότερα →") or a click on the map: the card is the story
+  // the step's page opens only on request ("Read more →") or a click on the map: the card is the story
   if (TOUR_TAB_ON()) renderTours();
   if (TOUR.auto){ if (i >= t.steps.length - 1) setAuto(false); else armAuto(); }
 }
@@ -209,7 +200,7 @@ function tourStage(s){
 /* ---------------- where a step is on the map ---------------- */
 function tourPlacePt(k){
   const d = DOSS[k]; if (!d) return null;
-  if (d.lat != null && d.lon != null && typeof ll2px === 'function'){ const p = ll2px(+d.lon, +d.lat); if (p && inMain(p[0], p[1])) return p; }
+  if (d.lat != null && d.lon != null && typeof ll2px === 'function'){ const p = ll2px(+d.lon, +d.lat); if (p && inFrame([p[0], p[1], p[0], p[1]])) return p; }
   const o = typeof primaryLabel === 'function' ? primaryLabel(d) : null;
   return o ? [(o.b[0] + o.b[2]) / 2, (o.b[1] + o.b[3]) / 2] : null;
 }
@@ -329,7 +320,6 @@ function ensureTourCard(){
     else if (a === 'auto') setAuto(!TOUR.auto);
     else if (a === 't3' && typeof t3Toggle === 'function') t3Toggle();
     else if (a === 'dot') goStep(+b.dataset.i);
-    else if (a === 'lang'){ setLang(b.dataset.l); tourRepaint(); }
     else if (a === 'more'){ const s = TOUR.cur.steps[TOUR.idx], eid = s.event_id || s.more_event; if (eid && evById[eid]) showInfo(() => infoEvent(evById[eid]), {key: 'e' + eid}); else if (s.place_key) showInfo(() => infoPlace(s.place_key), {key: 'p' + s.place_key}); if (isNarrow()) setSheet('half'); }
     else if (a === 'fold'){
       // the reader's own choice; it also lifts an automatic fold (tourLayout) until the sheet is back at its peek
@@ -371,12 +361,12 @@ function paintTourCard(){
       <div class="tc-k"><span class="tc-tour">${esc(tx(t, 'title'))}</span><span class="tc-n">${esc(tu('step'))} ${i + 1} ${esc(tu('of'))} ${n}</span></div>
       <div class="tc-tools">
         ${t.kind === 'battle' && typeof t3Btn === 'function' ? t3Btn() : ''}
-        <button class="tc-fold" data-tact="fold" title="Σύμπτυξη" aria-label="Σύμπτυξη"><svg viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg></button>
+        <button class="tc-fold" data-tact="fold" title="Fold" aria-label="Fold"><svg viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg></button>
         <button class="tc-x" data-tact="exit" title="${esc(tu('exitT'))}" aria-label="${esc(tu('exit'))}"><svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
       </div>
     </header>
     <div class="tc-body">
-      <div class="tc-date">${date}${t.kind === 'battle' && (s.time || s.time_el) ? `<span class="tc-time">${esc(s.time || s.time_el)}</span>` : ''}</div>
+      <div class="tc-date">${date}${t.kind === 'battle' && (s.time || s.time_en) ? `<span class="tc-time">${esc(s.time || s.time_en)}</span>` : ''}</div>
       ${t.kind === 'battle' && typeof bsSidesHTML === 'function' ? bsSidesHTML(t, i) : ''}
       <h2 class="tc-t">${esc(tx(s, 'title'))}</h2>
       <p class="tc-p">${typeof lk === 'function' ? lk(tx(s, 'text')) : esc(tx(s, 'text'))}</p>
