@@ -161,6 +161,8 @@ def main():
         k = args.index('--only'); only = set(args[k + 1].split(',')); del args[k:k + 2]
     if '--cache' in args:
         k = args.index('--cache'); cache = args[k + 1]; del args[k:k + 2]
+    if args:                                  # this run downloads tiles and rewrites the grids: never on a mistyped option
+        sys.exit(__doc__)
     built = {s['id'][3:]: s for s in BB.load(J('history', 'battle_stories.json'))['stories']}
     ip = J('history', 'terrain', 'index.json')
     index = BB.load(ip) if os.path.exists(ip) else {}
