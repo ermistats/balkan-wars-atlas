@@ -34,13 +34,15 @@ async function bake(dir, opts){
 // every place is drawn at several zoom levels: bake_check.py lets them vote and lists the squares that differ. Those are
 // taken again in small batches, a fresh Chrome for each, and bake_patch.py keeps the better of the two.
 async function mend(far, near, FAR, NEAR){
-  const list = `bake_suspects_${far}.json`;
+  const list = `bake_suspects_${far}.json`; let last = '';
   for (let round = 1; round <= 3; round++){
     const r = await run('python', [T('bake_check.py'), far, near, '--list', list]);
     if (r.code) throw new Error(r.out);
     const bad = JSON.parse(readFileSync(list, 'utf8'));
     console.log(`${far} round ${round}: ${bad.length} suspects`);
-    if (!bad.length) break;
+    const ids = JSON.stringify(bad.map(t => t.slice(0, 3)).sort());
+    if (!bad.length || ids === last) break;                 // none left, or the last round changed nothing: odd, but drawn so
+    last = ids;
     const jobs = [], dirs = [];
     for (const [opts, some] of [[FAR, bad.filter(t => t[0] > 0)], [NEAR, bad.filter(t => t[0] <= 0)]]){
       const n = Math.min(N, Math.ceil(some.length / 3));
