@@ -1,23 +1,23 @@
-# old hand-made backups: git keeps the history from now on
-index_next.html
-
-# Python / editor / OS clutter
+# Python, editors, systems
 __pycache__/
 *.pyc
 .venv/
-venv/
 .DS_Store
 Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+.ruff_cache/
 
-# local settings
-
-# ?perf measurement log (serve.py POST /perf)
+# what the tools leave behind
+bake_shots*/
+bake_fix_*/
+bake_suspects_*.json
+perfcheck/
 perf_log.jsonl
-tiles_dig_shots/
-tiles_dig_shots_*/
-tiles_dig_check/
+pipeline/work/
+pipeline/photos/
 
+# hosting
 .vercel
+dist/
